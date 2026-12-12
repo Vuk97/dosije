@@ -1,0 +1,78 @@
+/* Readable metadata and comfortable controls, without changing desktop layouts. */
+@media (max-width: 560px) {
+  :root { --dosije-mobile-text: max(14px, .875rem); }
+
+  /* Directory, Signals and case list. */
+  .directory-shell-kicker,
+  .directory-control > span,
+  .directory-shell .results-count,
+  .comention-badge,
+  .comention small,
+  .cases-scene-count,
+  .cases-scene-top p,
+  .cases-file-meta > span,
+  .cases-file-subtitle,
+  .cases-file-status > :is(small, strong, span),
+  .cases-scene-note,
+  .cases-file-timeline > summary,
+  .cases-file-bottom > :is(span, a),
+  .live-pagination > :is(button, span) {
+    font-size: var(--dosije-mobile-text) !important;
+  }
+
+  /* Home and its investigation/map summaries. */
+  .home-world :is(.world-kicker, .world-step, .world-method, .world-person-number, .world-unknown,
+     .world-hero-foot, .world-sources > a, .world-timeline time, .world-person em, .world-hero-counts > span,
+     .world-case-cover > small, .world-hero-console :is(b, small),
+     .world-case-index a :is(span, small), .world-person small, .home-signals-kicker, .home-signals-note, .home-signals-note > a,
+     .home-signals-head > .text-link, .home-signals-stats a > span, .home-signals-pairs small,
+     .home-map-head p, .home-map-count, .home-map-actions > .text-link, .power-period-note,
+     .home-map-text > summary, .home-map .eyebrow, .wm-eyebrow, .wm-crumb-btn, .wm-chip, .wm-sentence,
+     .wm-map-hint, .wm-plate-name, .wm-plate-sub, .wm-mark, .wm-text > summary, .wm-cover, .hg-eyebrow,
+     .hg-tile > span, .hg-chart-head > span, .hg-bar-label, .hg-bar-n, .hg-hubs-label, .hg-chip,
+     .hg-chip > :is(small, b), .hg-dash-note, .hg-card-kicker > span, .hg-gloss, .hg-split > span,
+     .hg-card-more, .hg-card-more > span, .hg-atlas-sub, .hg-strong-n, .hg-atlas-note,
+     .hg-start-copy > p, .hg-step-no, .hg-step > div > span, .hg-biglink > span > span, .hg-strong li > span),
+  button.preview-share {
+    font-size: var(--dosije-mobile-text) !important;
+  }
+
+  /* Profiles and network: filter labels, captions and evidence. */
+  :is(.profile-kicker, .profile-stats > span, .profile-scope, .profile-tabs > button, .scene-hud label,
+    .scene-paths-title > span, .scene-relation :is(.scene-object small, .scene-object strong, button > span, button > small),
+    .scene-asset-section > summary > span, .scene-note, .scene-more, .scene-empty > span,
+    .net-field label, .network-filters > button, .atlas-time-top > :is(strong, button),
+    .atlas-time-controls :is(output, label), .atlas-time-ticks > span, .network-list-heading :is(span, p),
+    .network-graph-caption, .network-result-count, .investigation-dimensions-kicker,
+    .investigation-dimensions-notice, .investigation-dimension-group :is(p, h4 > span, summary > span, summary > small),
+    .network-document-sources :is(strong, span, small), .network-documents-label,
+    .network-documents :is(p, p > a, p > strong, summary), .network-document-status,
+    .network-document-navigation > a, .network-detail :is(.eyebrow, p, .text-link),
+    .investigation-open > .button) {
+    font-size: var(--dosije-mobile-text) !important;
+  }
+
+  /* Media calendar, cards, source labels and disclosures. */
+  .media-lens :is(.media-lens-actions > small, .media-lens-key > span, .media-lens-controls label,
+    .media-calendar-heading :is(label, span), .media-calendar > p, .media-calendar-grid button :is(span, strong, small),
+    .media-lens-limit, .media-lens-results > p, .media-lens-card-top > :is(span, time),
+    .media-lens-source > :is(a, small), .media-index-heading :is(label, span), .media-index p,
+    .media-index-total, summary, summary > :is(span, small)) {
+    font-size: var(--dosije-mobile-text) !important;
+  }
+
+  :is(main, .directory-shell, .home-world, .person-profile)
+    :is(button, [role="button"], summary, select, input[type="range"]),
+  button.preview-share,
+  label.atlas-compare-toggle {
+    min-block-size: 40px !important;
+    box-sizing: border-box;
+  }
+}
+
+/* The generated static share edition uses a separate stylesheet. */
+@media (max-width: 560px) {
+  main.in :is(.crumbs, .kicker, .badge, .fact > b, .src) {
+    font-size: max(14px, .875rem);
+  }
+}

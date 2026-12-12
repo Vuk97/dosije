@@ -65,11 +65,31 @@
     const people = m.people.length ? `<section class="world-people"><div class="world-section-head"><div><span class="world-kicker">03 / ПОЧНИ ОД ОСОБЕ</span><h2>Лица и њихове везе.</h2><p>Изабери име и испитај појединачне односе у контексту.</p></div><a href="#/ljudi">Све особе ↗</a></div><div class="world-person-list">${m.people.map(({entity:e,count},i)=>`<a class="world-person" href="#/osoba/${encodeURIComponent(e.id)}"><span class="world-person-number">0${i+1}</span><img src="${esc(e.image)}" alt="" loading="lazy" data-name="${esc(e.name)}"><span><strong>${esc(e.name)}</strong><small>${esc(e.role || 'Улога није наведена')}</small><em>${num(count)} различитих повезаних субјеката</em></span><b>↗</b></a>`).join('')}</div><p class="world-method">Избор: четири особе са фотографијом и највише различитих повезаних субјеката према записима са извором, без пријава прихода и хартија од вредности. Број веза није мера утицаја, доказ одговорности или квалитета извора.</p></section>` : '';
     return `<div class="home-world"><section class="world-hero"><div class="world-hero-copy"><span class="world-kicker">ЈАВНЕ УЛОГЕ / ОДНОСИ / ИЗВОРИ</span><h1>Прати траг.<br><em>Провери причу.</em></h1><p>Ко је са ким повезан? Шта се потом догодило? Истражи људе, институције и предмете кроз записе и изворе.</p><button data-action="search" class="world-search">⌕ <span>Потражи име, организацију или предмет</span><b>↗</b></button><div class="world-hero-counts"><span><strong>${num(m.entityCount)}</strong> субјеката</span><span><strong>${num(m.relationCount)}</strong> записа веза</span><span><strong>${num(m.caseCount)}</strong> предмета</span></div></div><div class="world-hero-console"><span class="world-kicker">ИЗАБЕРИ ПОЛАЗНУ ТАЧКУ</span><button type="button" data-action="home-question-map"><b>01</b><span><strong>Ко је повезан са ким?</strong><small>Отвори мапу и изабери везу</small></span>↘</button><a href="#/slucajevi"><b>02</b><span><strong>Како се предмет развијао?</strong><small>Прати догађаје и исходе</small></span>↗</a><a href="#/mediji"><b>03</b><span><strong>Ко обликује извештавање?</strong><small>Истражи медије и мерења</small></span>↗</a><a href="#/izvori"><b aria-hidden="true">04</b><span><strong>На којим изворима почива запис?</strong><small>Прегледај библиотеку извора и доступне прегледе</small></span><i aria-hidden="true">↗</i></a></div><p class="world-hero-foot">Илустрација града није приказ стварног места. Присуство у бази не означава кривицу. Навод, институционални налаз и судска одлука нису исто.</p></section><div class="world-map-intro"><span class="world-kicker">01 / ИСТРАЖИ ОДНОСЕ</span><h2>Иза функције је мрежа записа.</h2><p>Изабери име или линију. Панел открива смер, период, врсту тврдње и повезане изворе.</p></div>${mapHTML || '<p>Мапа тренутно није доступна.</p>'}${timeline}${people}<section class="world-method-panel"><span class="world-kicker">КАКО ЧИТАТИ ДОСИЈЕ</span><h2>Извор је почетак, а исход је питање.</h2><p>Подаци су делимични, а записи могу чекати додатну проверу. Отвори извор, провери датум и остави непотврђено као непознато.</p><a href="#/metodologija">Методологија и ограничења ↗</a></section></div>`;
   }
+  function renderFirst(view) {
+    const [entities, relations, cases] = view.counts;
+    const actorLink = ([id, name, type]) => `<a href="#/${type === 'person' ? 'osoba' : 'subjekt'}/${encodeURIComponent(id)}">${esc(name)}</a>`;
+    const links = view.entries.map(([a,b,url]) => `<li>${actorLink(a)} <span aria-hidden="true">→</span> ${actorLink(b)}${safeURL(url) ? ` · <a href="${esc(safeURL(url))}" rel="noopener noreferrer" target="_blank">Извор ↗</a>` : ''}</li>`).join('');
+    return `<main id="main" class="scene" data-first-view><header class="scene-hud"><a class="scene-brand" href="#/">досије<b>.</b></a></header>
+      <nav class="scene-nav" aria-label="Истражи по теми"><a href="#/ljudi">Људи</a><a href="#/subjekti">Организације</a><a href="#/slucajevi">Предмети</a><a href="#/mreza">Мрежа</a><a href="#/mediji">Медији</a><a href="#/izvori">Извори</a></nav>
+      <div class="home-world"><section class="world-hero"><div class="world-hero-copy"><span class="world-kicker">ЈАВНЕ УЛОГЕ / ОДНОСИ / ИЗВОРИ</span><h1>Прати траг.<br><em>Провери причу.</em></h1>
+      <p>Ко је са ким повезан? Шта се потом догодило? Истражи људе, институције и предмете кроз записе и изворе.</p>
+      <button type="button" data-first-search class="world-search">⌕ <span>Потражи име, организацију или предмет</span><b>↗</b></button>
+      <div class="world-hero-counts"><span><strong>${num(entities)}</strong> субјеката</span><span><strong>${num(relations)}</strong> записа веза</span><span><strong>${num(cases)}</strong> предмета</span></div>
+      <p data-first-status role="status"></p></div><div class="world-hero-console">
+      <span class="world-kicker">ИЗАБЕРИ ПОЛАЗНУ ТАЧКУ</span>
+      <a href="#/mreza"><b>01</b><span><strong>Ко је повезан са ким?</strong><small>Отвори мапу и изабери везу</small></span>↗</a>
+      <a href="#/slucajevi"><b>02</b><span><strong>Како се предмет развијао?</strong><small>Прати догађаје и исходе</small></span>↗</a>
+      <a href="#/mediji"><b>03</b><span><strong>Ко обликује извештавање?</strong><small>Истражи медије и мерења</small></span>↗</a>
+      </div><p class="world-hero-foot">Илустрација града није приказ стварног места. Присуство у бази не означава кривицу.</p></section>
+      <section class="world-map-intro"><span class="world-kicker">01 / ИСТРАЖИ ОДНОСЕ</span><h2>Иза функције је мрежа записа.</h2>
+      ${links ? `<ul>${links}</ul>` : ''}<p>Ово је избор полазних тачака. Отвори мрежу за смер, изворе и период сваке везе.</p>
+      <a href="#/mreza">Отвори мрежу ↗</a></section></div></main>`;
+  }
   if(typeof document!=='undefined')document.addEventListener('error',event=>{
     const image=event.target;
     if(!image.matches?.('.world-person img[data-name]'))return;
     const fallback=document.createElement('span');fallback.className='world-person-fallback';fallback.setAttribute('aria-hidden','true');
     fallback.textContent=image.dataset.name.trim().split(/\s+/).slice(0,2).map(part=>part[0]).join('');image.replaceWith(fallback);
   },true);
-  window.DOSIJE_HOME_WORLD = {render, model};
+  window.DOSIJE_HOME_WORLD = {render, model, renderFirst};
 })();

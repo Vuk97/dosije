@@ -1,3 +1,23 @@
+# Dosije
+
+**Dosije is an open research atlas of public power in Serbia.** It connects people, institutions, companies, money, media and court or administrative cases to dated public sources. Follow a case timeline, inspect a documented relationship, or open the original record. A listing is not an accusation, and an indictment is not a verdict.
+
+[**Start in English**](https://vuk97.github.io/dosije/en/) · [Open the atlas (Serbian)](https://vuk97.github.io/dosije/) · [Browse cases (Serbian)](https://vuk97.github.io/dosije/share/slucajevi/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Српски](#досије)
+
+![The public Dosije homepage, with search and suggested starting points](docs/screenshots/pocetna.jpg)
+
+[See the public municipality map screenshot](docs/screenshots/opstine.jpg). Screenshots show a prior public release; [current coverage](https://vuk97.github.io/dosije/en/#coverage) is calculated from the build.
+
+### Cite a record
+
+Cite Dosije as an index, then cite the original document for the claim. Include the **record title, stable record URL and access date**. If you use the dataset, also give the **public release commit**. See [citation metadata](CITATION.cff) and [public releases](https://github.com/Vuk97/dosije/commits/main/).
+
+### Report a correction
+
+[Open a correction issue](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md) with the record URL, what should change, and the public source and page or section that supports it. GitHub issues are public. Do not attach private data, confidential documents, or full articles. See the [contribution guide](CONTRIBUTING.md) and [legal notice (Serbian)](https://vuk97.github.io/dosije/share/pravno/).
+
+---
+
 <div align="center">
 
 # Досије
@@ -16,14 +36,7 @@
 
 Досије повезује расуте јавне изворе: регистре, ревизорске извештаје, саопштења тужилаштава, судске одлуке и новинарска истраживања. Читалац може да прати запис до изворног документа и да провери шта се касније догодило.
 
-| | |
-|---|---|
-| **76.000+** | субјеката: особа, институција, странака, медија и фирми |
-| **106.000+** | записа о везама, свака са описом, периодом и извором |
-| **146** | случајева са хронологијом, статусом поступка и изворима |
-| **24.500+** | извора, сваки са издавачем и датумом провере |
-| **32.000+** | новинских чланака механички прегледаних: помињања, догађаји, места и парови који се често помињу заједно |
-| **145** | општина и градова на мапи, са регистром функција и медијским догађајима |
+[Обухват јавног издања](https://vuk97.github.io/dosije/en/#coverage) се рачуна из података при свакој објави.
 
 ## Шта можете да урадите
 
@@ -67,16 +80,6 @@
 
 ## О овом спремишту
 
-Ово спремиште садржи готово јавно издање сајта, које GitHub Pages служи на [vuk97.github.io/dosije](https://vuk97.github.io/dosije/). Издање се гради из уредничког спремишта и свака објава замењује цео садржај, па измене не уносите овде ручно. Интерни корпус чланака и истраживачки алати нису део јавног издања.
+Ово спремиште садржи готово јавно издање сајта, које GitHub Pages служи на [vuk97.github.io/dosije](https://vuk97.github.io/dosije/). Издање се гради из уредничког спремишта, а свака објава је нови commit на `main` са списком измена, па измене не уносите овде ручно. Интерни корпус чланака и истраживачки алати нису део јавног издања.
 
 Код је под [MIT лиценцом](LICENSE). Сопствени извози су под CC BY 4.0, уз изузетке наведене у [правној напомени](LEGAL.md). Права на чланке, фотографије и документе трећих лица остају њиховим ауторима; Досије на њих упућује линком. Обриси општина: © сарадници OpenStreetMap, ODbL, преко geoBoundaries ([заслуге](ASSET-CREDITS.md)).
-
----
-
-### English
-
-**Dosije** is an open research atlas of public power in Serbia: people, institutions, parties, media, money and court and administrative cases, each claim tied to a dated source. It holds 76,000+ entities, 106,000+ documented relations, 146 case files with timelines and legal status, 24,500+ sources, and a municipality map of Serbia, and mechanical signals from 32,000+ news articles: mentions, events, places and which names keep appearing together.
-
-Being listed is not an accusation. An indictment is not a verdict. Every case and organisation also has a fast static page that works without JavaScript.
-
-[Open Dosije](https://vuk97.github.io/dosije/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Request a correction](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md)
