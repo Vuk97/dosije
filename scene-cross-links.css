@@ -56,3 +56,11 @@
 .home-signals-pairs small{display:block;opacity:.7;font-size:.76rem}
 .home-signals-note{margin:1rem 0 0;font-size:.8rem;opacity:.75}
 @media(max-width:850px){.home-signals-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.home-signals-pairs{grid-template-columns:1fr}}
+.affiliation-signals .affiliation-signal{margin-top:.45rem;padding-top:.4rem;border-top:1px dashed rgba(127,127,127,.3)}
+.affiliation-signals .affiliation-signal>div{display:flex;flex-wrap:wrap;gap:.35rem;align-items:baseline}
+.affiliation-signals .affiliation-method{margin-top:.8rem}
+.affiliation-signals details p,.affiliation-signals details li{overflow-wrap:anywhere}
+/* The profile and #/signali are dark scenes; this panel sits outside their cards. */
+.scene-mode .affiliation-signals{color:#eef2e8;margin:1rem 0;padding:.9rem 1rem;border:1px solid rgba(238,242,232,.22);border-radius:8px}
+.scene-mode .affiliation-signals a{color:#b9dfb9}
+.scene-mode .affiliation-signals summary{cursor:pointer;font-weight:600}

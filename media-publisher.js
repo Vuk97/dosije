@@ -68,9 +68,9 @@
     };
     const ownershipRows=(owner?.chains||[]).flatMap(chain=>chain.steps.map(step=>{
       const cited=(step.sources||[]).map(src).filter(Boolean);
-      return cited.length?`<li>${esc(step.ownerName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
+      return cited.length&&step.ownerName&&step.toName?`<li>${esc(step.ownerName)} → ${esc(step.toName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
     })).filter(Boolean);
-    const coverage=data?.months.size?`<p>${data.months.size} месеци са датираним чланцима у обрађеном узорку; остали месеци су непознати.</p><details><summary>Чланци у узорку по месецима</summary><ul>${[...data.months].sort(([a],[b])=>b.localeCompare(a)).map(([month,total])=>`<li>${esc(month)} · ${fmt.format(total)}${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Архива за овај медиј</a>`:''}</li>`).join('')}</ul></details>`:'<p>Број обрађених чланака по месецу није доступан за овај медиј у овом издању.</p>';
+    const coverage=data?.months.size?`<p>${data.months.size} месеци са датираним чланцима у обрађеном узорку; остали месеци су непознати.</p><details><summary>Чланци у узорку по месецима</summary>${archiveEnabled?'<p>Јавна архива је засебан избор и не мора обухватити све чланке у обрађеном узорку.</p>':''}<ul>${[...data.months].sort(([a],[b])=>b.localeCompare(a)).map(([month,total])=>`<li>${esc(month)} · ${fmt.format(total)}${archiveEnabled?` · <a data-publisher-month-archive href="#/arhiva?medij=${encodeURIComponent(id)}&amp;mesec=${encodeURIComponent(month)}">Јавна архива: ${esc(month)}</a>`:''}</li>`).join('')}</ul></details>`:'<p>Број обрађених чланака по месецу није доступан за овај медиј у овом издању.</p>';
     const frequencyMonths=data?.months.size&&frequencyView?.publisherRows?[...data.months.keys()].sort().reverse().map(month=>{
       const result=frequencyView.publisherRows(id,month,frequency);
       if(!result)return '';
@@ -93,5 +93,38 @@
       <h2>Поређење истог месеца и истог обима узорка</h2><p>Поређење показује само директне везе чланака са унетим изворима предмета. Неповезан чланак није доказ да медиј није извештавао. Не оцењују се тон, став, намера нити уређивачка одлука.</p>
       ${relative.length?`<details><summary>Разлике у директним везама (${relative.length} предмета)</summary><ul>${relative.join('')}</ul></details>`:data?.monthsWithPeers?.size?'<p>Нема упоредиве разлике у везама; покривеност није потврђена ван узорка.</p>':'<p>Нема упоредивог месеца истог обима; поређење је непознато.</p>'}`};
   }
-  window.DOSIJE_MEDIA_PUBLISHER_VIEW={model,render,roster};
+  let monthReturn = null;
+  if (window.navigation?.addEventListener && window.document?.addEventListener) {
+    window.document.addEventListener('click', event => {
+      if (!event.isTrusted || event.detail !== 0 || event.button !== 0 ||
+          event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      const link = event.target.closest?.('a[data-publisher-month-archive]');
+      const originKey = window.navigation.currentEntry?.key;
+      const origin = window.location.href;
+      if (!link || !originKey || !window.location.hash.startsWith('#/mediji/')) return;
+      monthReturn = {originKey, origin, destination: link.href, stage: 0};
+    });
+    window.navigation.addEventListener('navigate', event => {
+      if (!monthReturn) return;
+      const {originKey, origin, destination, stage} = monthReturn;
+      const next = event.destination;
+      if (stage === 0 && next.url === destination && event.hashChange) monthReturn.stage = 1;
+      else if (stage === 1 && event.navigationType === 'traverse' && event.hashChange &&
+               next.key === originKey && next.url === origin && window.location.href === destination) monthReturn.stage = 2;
+      else monthReturn = null;
+    });
+  }
+  function restoreMonthReturn(root) {
+    if (monthReturn?.stage !== 2 || monthReturn.origin !== window.location.href) return;
+    const {destination} = monthReturn;
+    monthReturn = null;
+    const links = [...root.querySelectorAll('a[data-publisher-month-archive]')].filter(link => link.href === destination);
+    if (links.length !== 1) return;
+    const link = links[0], disclosure = link.closest('details');
+    if (!disclosure) return;
+    disclosure.open = true;
+    link.focus({preventScroll:true});
+    link.scrollIntoView?.({block:'nearest',inline:'nearest',behavior:'instant'});
+  }
+  window.DOSIJE_MEDIA_PUBLISHER_VIEW={model,render,roster,restoreMonthReturn};
 })();

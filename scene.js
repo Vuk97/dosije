@@ -85,6 +85,14 @@
     }
     return `<section class="scene" aria-label="Истраживачка сцена"><header class="scene-hud"><a class="scene-brand" href="#/">досије<b>.</b><span> / ИСТРАЖИ</span></a><button data-action="search">⌕ <span>Претражи</span></button><label>ПЕРИОД <select id="scene-year"><option value="all">Сва раздобља</option>${Array.from({length:77},(_,i)=>2026-i).map(y=>`<option value="${y}" ${year===String(y)?'selected':''}>${y}</option>`).join('')}</select></label></header><div class="scene-grid"><div class="scene-stage">${navigation()}<div class="scene-intro"><span>ИСТРАЖИВАЧКА МАПА / ${escape(labels[e.type]||'СУБЈЕКТ')}</span><h1>${escape(e.name)}</h1><p>${escape(e.role||'Улоге су наведене уз појединачне изворе.')}</p>${year!=='all'?'<small>Опис идентитета није ограничен изабраном годином.</small>':''}</div><div class="scene-focus">${figure(e)}<div><small>ИЗАБРАНИ СУБЈЕКТ</small><strong>${escape(e.name)}</strong></div><button class="scene-report" data-action="contribute" data-kind="ispravka" data-entity="${escape(e.id)}">Пријави грешку на овом запису</button></div>${shortcuts}<div class="scene-filters" aria-label="Врсте односа">${controls}</div><div class="scene-paths" id="scene-relations"><div class="scene-paths-title"><strong>Односи са субјектима</strong><span>${shown.length} од ${visible.length} у овом избору</span></div>${cards||'<p class="scene-no-results">Нема односа у овом избору. Промени филтер или прикажи односе без утврђеног периода.</p>'}</div>${shown.length<visible.length?`<button class="scene-expand" data-scene-more="${limit+8}">Прикажи још односа (${visible.length-shown.length})</button>`:''}<p class="scene-note">Позадина је илустрација, не приказ стварног места. У овај број улазе односи са особама и организацијама; предмети су приказани засебно. Односи без утврђеног периода могу се засебно приказати и њихово важење у изабраној години није потврђено. Један датум не потврђује трајање. Повезаност не доказује одговорност.</p><a class="scene-more" href="#/mreza/${encodeURIComponent(e.id)}${year!=='all'?'?godina='+encodeURIComponent(year):''}">Све везе и филтери →</a>${cases.length?`<section class="scene-case-section" id="scene-cases"><h2 class="scene-subheading">Повезани предмети <small>${cases.length} у бази</small></h2><p>Приказане су улоге овог субјекта. Предмети нису филтрирани изабраном годином.</p><div class="scene-case-list">${caseLinks}</div>${cases.length>4?`<details class="scene-case-more"><summary>Још повезаних предмета (${cases.length-4})</summary><div class="scene-case-list">${cases.slice(4).map(caseLink).join('')}</div></details>`:''}</section>`:''}${assetScene}</div><aside class="scene-drawer" aria-live="polite">${detail}</aside></div></section>`;
   }
+  function caseEvidenceReview(c, rows){
+    const casePending=c.verificationStatus==='AI_SOURCE_REVIEW_PENDING_EDITORIAL';
+    const sourcePending=rows.some(({source})=>source.reviewStatus==='AI_SOURCE_REVIEW_PENDING_EDITORIAL');
+    if(casePending&&sourcePending)return 'Предмет и извори чекају уредничку проверу';
+    if(casePending)return 'Предмет чека уредничку проверу';
+    if(sourcePending)return 'Извор чека уредничку проверу';
+    return '';
+  }
   function caseSentenceBoxes(c,entities,resolve){
     if(c.legalOutcome!=='CONVICTED_FINAL')return '';
     // Only this authored appellate-outcome source attests both named individual terms.
@@ -105,6 +113,7 @@
       const sourceIds=p.judgmentSourceIds.filter(id=>!decisionSourceIds||decisionSourceIds.has(id));
       const {rows}=resolve({sourceIds});
       if(!rows.length)return [];
+      const review=caseEvidenceReview(c,rows);
       const suspended=p.sentenceType==='suspended', home=['home_confinement','кућни затвор'].includes(p.sentenceType),
         custodial=p.sentenceType==='custodial';
       const label=suspended?'УСЛОВНА ОСУДА: УТВРЂЕНА КАЗНА':home?'КУЋНО ИЗВРШЕЊЕ КАЗНЕ ЗАТВОРА':
@@ -114,7 +123,7 @@
         home?'Казна затвора се извршава у стану; то није притвор током поступка. Стварно издржано време није утврђено овим приказом.':
         'Стварно издржано време и касније промене нису утврђени овим приказом.';
       const links=rows.map(({source,url})=>`<li><a class="timeline-source" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(source.title||source.publisher||'Извор одлуке')}</a></li>`).join('');
-      return [`<article class="scene-case-status scene-case-sentence"><small class="eyebrow">${label}</small><strong>${escape(e.name)}: ${amount}${suspended?' условно':home?' кућног затвора':custodial?' затвора':''}</strong><p>${escape(p.role||'Улога није наведена')} · Правноснажна осуда. ${description}</p><ul>${links}</ul></article>`];
+      return [`<article class="scene-case-status scene-case-sentence"><small class="eyebrow">${label}</small><strong>${escape(e.name)}: ${amount}${suspended?' условно':home?' кућног затвора':custodial?' затвора':''}</strong><p>${escape(p.role||'Улога није наведена')} · Правноснажна осуда. ${description}</p>${review?`<p class="scene-review-pending">${escape(review)}</p>`:''}<ul>${links}</ul></article>`];
     });
     return boxes.length?`<section class="scene-case-sentences"><h2 class="scene-subheading">Казне по конкретним одлукама</h2>${boxes.join('')}</section>`:'';
   }
@@ -129,14 +138,7 @@
     const index=Number(ordinals[0]||0);
     const unresolvedBacklink=explicitBacklink&&(unresolvedRevision||ordinals.length!==1||!/^(?:0|[1-9][0-9]*)$/.test(ordinals[0])||!Number.isSafeInteger(index)||index>=c.events.length||!c.events[index]||typeof c.events[index]!=='object'||Array.isArray(c.events[index]));
     const event=unresolvedBacklink?null:(c.events[index]||c.events[0]);
-    const reviewStatus=qualified=>{
-      const casePending=c.verificationStatus==='AI_SOURCE_REVIEW_PENDING_EDITORIAL';
-      const sourcePending=qualified.rows.some(({source})=>source.reviewStatus==='AI_SOURCE_REVIEW_PENDING_EDITORIAL');
-      if(casePending&&sourcePending)return 'Предмет и извори чекају уредничку проверу';
-      if(casePending)return 'Предмет чека уредничку проверу';
-      if(sourcePending)return 'Извор чека уредничку проверу';
-      return '';
-    };
+    const reviewStatus=qualified=>caseEvidenceReview(c,qualified.rows);
     const participants=c.participants.filter(p=>entities.has(p.id)).map(p=>{const e=entities.get(p.id);return `<a class="scene-object scene-case-person" href="${route(e)}">${figure(e)}<span><small>${escape(labels[e.type]||'СУБЈЕКТ')}</small><strong>${escape(e.name)}</strong><small>${escape(p.role||'Улога није наведена')}</small></span></a>`;}).join('');
     const events=c.events.map((item,i)=>{const pending=reviewStatus(resolve(item));return `<button class="scene-event ${event===item?'selected':''}" data-scene-event="${i}" aria-pressed="${event===item}"><small>${escape(item.date||'Датум није наведен')}</small><strong>${escape(item.text||'Опис није наведен')}</strong>${pending?`<small class="scene-review-pending">${escape(pending)}</small>`:''}</button>`;}).join('');
     const riverPayload=window.DOSIJE_CASE_RIVER_DATA?.[c.id];

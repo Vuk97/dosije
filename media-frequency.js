@@ -38,16 +38,16 @@
     return {total, rows};
   }
 
-  function actorTable(rows) {
+  function actorTable(rows, source = '') {
+    if (!rows.length && !source) return '<p>У обрађеном узорку нема препознатих помена. Изаберите медиј за преглед измерених месеци.</p>';
     if (!rows.length) return '<p>Нема података за овај избор.</p>';
     return `<table><thead><tr><th scope="col">Месец</th><th scope="col">Медиј</th><th scope="col">Помињу / сви</th><th scope="col">Удео</th></tr></thead>
       <tbody>${rows.map(row => `<tr><td>${esc(row.month)}</td><td>${esc(row.source)}</td><td>${row.mentions} / ${row.total}</td><td>${share(row.mentions, row.total)}</td></tr>`).join('')}</tbody></table>`;
   }
 
   function renderActor({entityId, data = window.DOSIJE_MEDIA_FREQUENCY}) {
-    if (!usable(data)) return '';
+    if (!usable(data) || !data.buckets.length) return '';
     const rows = actorRows(entityId, data, {includeZero: false});
-    if (!rows.length) return '';
     return `<details class="cross-links-section" data-frequency-actor><summary>Помињања по медијима и месецима</summary><p>${notice}</p>${excludedNotice(data)}
       <label>Медиј <select data-frequency-actor-source><option value="">Сви медији (само препознати помени)</option>${data.sources.map(source => `<option value="${esc(source)}">${esc(source)}</option>`).join('')}</select></label>
       <p data-frequency-actor-status role="status"></p><div data-frequency-actor-rows>${actorTable(rows)}</div></details>`;
@@ -61,7 +61,7 @@
     const result = panel.querySelector('[data-frequency-actor-rows]');
     source.addEventListener('change', () => {
       const rows = actorRows(entityId, data, {source: source.value, includeZero: !!source.value});
-      result.innerHTML = actorTable(rows);
+      result.innerHTML = actorTable(rows, source.value);
       status.textContent = 'Приказано месеци по медију: ' + rows.length + '.';
       if (typeof localize === 'function') localize(panel);
     });

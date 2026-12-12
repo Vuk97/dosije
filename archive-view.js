@@ -28,12 +28,12 @@
 
   function load() {
     if (state.loading) return state.loading;
-    state.loading = fetch('archive/index.json').then(r => {
+    state.loading = fetch('archive/index.json', { cache: 'no-cache' }).then(r => {
       if (!r.ok) throw new Error('index ' + r.status);
       return r.json();
     }).then(index => {
       state.index = index;
-      return Promise.all(index.years.map(entry => fetch(`archive/${entry.year}.json`).then(r => {
+      return Promise.all(index.years.map(entry => fetch(`archive/${entry.year}.json`, { cache: 'no-cache' }).then(r => {
         if (!r.ok) throw new Error(entry.year + ' ' + r.status);
         return r.json();
       })));
@@ -62,7 +62,7 @@
 
   function loadCaseUrls(values) {
     if (values.length !== 1 || !caseIdPattern.test(values[0])) return Promise.resolve(null);
-    return fetch('archive/case-urls.json').then(response => {
+    return fetch('archive/case-urls.json', { cache: 'no-cache' }).then(response => {
       if (!response.ok) return null;
       return response.json();
     }).then(data => {
@@ -148,19 +148,25 @@
       const selectedSource=sourceSelection(p.medij,index.sources);
       if(selectedSource===null)form.medij.insertAdjacentHTML('beforeend',`<option value="${esc(p.medij)}">Медиј није у овом издању</option>`);
       form.q.value = p.q; form.medij.value = selectedSource>=0&&selectedSource!==null?index.sources[selectedSource][0]:p.medij; form.godina.value = p.godina; form.vrsta.value = p.vrsta;
-      if (p.akter && actorAt.has(p.akter)) form['akter-name'].value = index.actors[actorAt.get(p.akter)][1];
+      // A saved canonical actor filter survives even if this edition no longer knows it.
+      const actorField = form['akter-name'];
+      let routeActor = p.akter;
+      if (actorAt.has(routeActor)) actorField.value = index.actors[actorAt.get(routeActor)][1];
 
       const route = id => {
         const entity = entities?.get?.(id);
         return entity && entityRoute ? entityRoute(entity) : null;
       };
       function actorFilter() {
-        const name = form['akter-name'].value.trim();
+        if (routeActor) return actorAt.has(routeActor) ? routeActor : null;
+        const name = actorField.value.trim();
         if (!name) return '';
         const id = actorByName.get(fold(name));
         return id || null;
       }
       function apply(write = true) {
+        // A queued input or reset from a previous view may outlive its route.
+        if (!document.body.contains(view) || !/^#\/?arhiva(?:\?|$)/.test(location.hash)) return;
         const actorId = actorFilter();
         const q = fold(form.q.value);
         const words = q ? q.split(' ') : [];
@@ -172,7 +178,7 @@
           && (!year || row[0].startsWith(year)) && (!kind || row[5].includes(kind))
           && matchesScope(row) && words.every(word => key.includes(word)));
         shown = PAGE;
-        if (write) setParams({ q: form.q.value.trim(), akter: actorId || '', medij: form.medij.value, godina: year, vrsta: kind }, scope);
+        if (write) setParams({ q: form.q.value.trim(), akter: actorId ?? routeActor, medij: form.medij.value, godina: year, vrsta: kind }, scope);
         draw();
       }
       function matchesScope(row) {
@@ -195,8 +201,12 @@
       }
       function draw() {
         const total = state.index.total;
+        const census = state.index.corpusArticles;
+        const censusAvailable = Number.isSafeInteger(census) && state.index.corpusCensusAvailable !== false &&
+          (census > 0 || (census === 0 && state.index.corpusCensusAvailable === true));
+        const censusLabel = censusAvailable ? `${census.toLocaleString('sr-RS')} чланака.` : 'није доступан.';
         count.textContent = matches.length === total
-          ? `${total.toLocaleString('sr-RS')} чланака у јавној архиви. Засебан попис сачуваног корпуса: ${state.index.corpusArticles.toLocaleString('sr-RS')} чланака.`
+          ? `${total.toLocaleString('sr-RS')} чланака у јавној архиви. Засебан попис сачуваног корпуса: ${censusLabel}`
           : `${matches.length.toLocaleString('sr-RS')} од ${total.toLocaleString('sr-RS')} чланака.`;
         if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
         if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
@@ -216,11 +226,15 @@
         explainScope();
       }
       let timer;
-      form.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 180); });
-      form.addEventListener('change', () => apply());
+      function acceptActorEdit(event) {
+        if (event?.target === actorField) routeActor = '';
+      }
+      form.addEventListener('input', event => { acceptActorEdit(event); clearTimeout(timer); timer = setTimeout(apply, 180); });
+      form.addEventListener('change', event => { acceptActorEdit(event); apply(); });
       form.addEventListener('submit', event => { event.preventDefault(); apply(); });
       form.addEventListener('reset', () => {
         clearTimeout(timer);
+        routeActor = '';
         scope = {predmet:[], mesec:[]};
         setTimeout(apply, 0);
       });
