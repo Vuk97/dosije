@@ -7,7 +7,7 @@
   'use strict';
   const types = new Set(['institution','organization','company','party']);
   const person = 'person';
-  const acts = {APPOINTMENT:'appointment', DISMISSAL:'dismissal', REMOVAL:'dismissal'};
+  const acts = {APPOINTMENT:'appointment', ELECTION:'election', DISMISSAL:'dismissal', REMOVAL:'dismissal'};
   const exactId = v => typeof v==='string' && /^[a-z0-9][a-z0-9._-]{0,95}$/i.test(v);
   const rows = v => Array.isArray(v)?v:[];
   const plain = v => typeof v === 'string' ? v.trim() : '';
@@ -55,9 +55,13 @@
       // Graph contract: subject -> institution. Authority is separately authored as an exact ID.
       // eventDate explicitly dates the appointment/dismissal act, not a role's validity or source publication.
       const span=bounds(m.eventDate), label=plain(rel.label);
-      const provenance=[...new Set(rows(rel.sourceIds))].map(id=>sources.get(id)).filter(Boolean)
+      const sourceIds=[...new Set(rows(rel.sourceIds))];
+      const provenance=sourceIds.map(id=>sources.get(id)).filter(Boolean)
         .map(s=>({id:s.id,title:plain(s.title)||s.id,url:publicUrl(s.url)})).filter(s=>s.url);
-      if(!by||!(by.type===person||types.has(by.type))||by.id===who.id||!span||!label||!provenance.length||
+      // A collective election may be shown as a direct event, never as an appointment-chain hop.
+      const invalidElection=action==='election'&&
+        (by?.type!=='institution'||span?.[0]!==span?.[1]||provenance.length!==sourceIds.length);
+      if(invalidElection||!by||!(by.type===person||types.has(by.type))||by.id===who.id||!span||!label||!provenance.length||
          (m.appointeeId!==undefined&&m.appointeeId!==who.id)||
          (m.institutionId!==undefined&&m.institutionId!==where.id)){
         unresolved.add(who.id);unresolved.add(where.id);continue;
@@ -106,7 +110,7 @@
     const {entities,byProfile,unresolved}=cached.model, e=entities.get(id);
     if(!e||!(e.type===person||types.has(e.type)))return '';
     const p=byProfile.get(id), name=key=>esc(entities.get(key)?.name||key);
-    const step=s=>`<li><strong>${name(s.authorityId)} → ${name(s.appointeeId)}</strong> · ${name(s.institutionId)} · <time datetime="${esc(s.date)}">${esc(s.date)}</time> · ${s.action==='dismissal'?'разрешење':'именовање'} · ${confidence[s.confidence]}<p>${esc(s.label)}</p><ul>${s.sources.map(v=>`<li><a href="${esc(v.url)}" rel="noopener noreferrer">${esc(v.title)}</a></li>`).join('')}</ul></li>`;
+    const step=s=>`<li><strong>${name(s.authorityId)} → ${name(s.appointeeId)}</strong> · ${name(s.institutionId)} · <time datetime="${esc(s.date)}">${esc(s.date)}</time> · ${s.action==='dismissal'?'разрешење':s.action==='election'?'избор':'именовање'} · ${confidence[s.confidence]}<p>${esc(s.label)}</p><ul>${s.sources.map(v=>`<li><a href="${esc(v.url)}" rel="noopener noreferrer">${esc(v.title)}</a></li>`).join('')}</ul></li>`;
     const list=(title,items)=>items?.length?`<h3>${title}</h3><ol>${items.map(step).join('')}</ol>`:'';
     const direct=p&&list('Поставио / разрешио',p.appointed)+list('Постављен / разрешен од',p.appointedBy)+list('Записи за институцију',p.institutionActs);
     const chains=p?.chains.length?`<h3>Ланци по институцији и датуму</h3><ul>${p.chains.map(c=>`<li><strong>Сигнал · ${confidence[c.confidence]}</strong><ol>${c.steps.map(step).join('')}</ol></li>`).join('')}</ul>`:
