@@ -1,0 +1,97 @@
+(() => {
+  'use strict';
+  const scope = 'STORED_ANALYZED_CASE_SOURCE_LINKS_ONLY';
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const key = value => typeof value==='string' && /^[a-zA-Z0-9][a-zA-Z0-9_-]{0,179}$/.test(value);
+  const fmt = new Intl.NumberFormat('sr-RS', {maximumFractionDigits:2});
+  const put = (map,k,number) => map.set(k,(map.get(k)||0)+number);
+  const record = (data,id) => data?.scope===scope && key(id) && Object.prototype.hasOwnProperty.call(data.publishers||{},id);
+
+  function model(id, snapshot, frequency) {
+    if (!record(snapshot,id)||frequency?.scope!=='ANALYZED_ARTICLE_CHECKPOINT'
+        ||!Array.isArray(frequency.buckets)||!Array.isArray(frequency.sources)) return null;
+    const months = new Map(), cohort = new Map(), index = new Map();
+    for (const [sourceAt,month,total] of frequency.buckets) {
+      const publisher=frequency.sources[sourceAt];
+      if (!key(publisher)||typeof month!=='string'||!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)||!Number.isSafeInteger(total)||total<1) continue;
+      const cohortKey=month+'/'+total;
+      if (!cohort.has(cohortKey)) cohort.set(cohortKey,new Set());
+      cohort.get(cohortKey).add(publisher);
+      if (!index.has(publisher)) index.set(publisher,new Map());
+      index.get(publisher).set(month,total);
+      if (publisher===id) months.set(month,total);
+    }
+    const findings=new Map(), linkedByPublisherMonth=new Map();
+    for (const [publisher,month,caseId,count] of snapshot.observed||[]) {
+      const total=index.get(publisher)?.get(month);
+      if (!key(caseId)||!total||!Number.isSafeInteger(count)||count<1||count>total) continue;
+      const publisherMonth=publisher+'/'+month;
+      if (!linkedByPublisherMonth.has(publisherMonth)) linkedByPublisherMonth.set(publisherMonth,new Map());
+      linkedByPublisherMonth.get(publisherMonth).set(caseId,count);
+      if (publisher===id) put(findings,caseId,count);
+    }
+    const comparison=new Map(), monthsWithPeers=new Set();
+    for (const [month,total] of months) {
+      const peers=[...cohort.get(month+'/'+total)].filter(p=>p!==id);
+      if (peers.length) monthsWithPeers.add(month);
+      const own=linkedByPublisherMonth.get(id+'/'+month);
+      for (const peer of peers) for (const [caseId,count] of linkedByPublisherMonth.get(peer+'/'+month)||[]) {
+        if (own?.has(caseId)) continue;
+        if (!comparison.has(caseId)) comparison.set(caseId,new Map());
+        const byMonth=comparison.get(caseId);
+        if (!byMonth.has(month)) byMonth.set(month,{total,peers:[]});
+        byMonth.get(month).peers.push({id:peer,count});
+      }
+    }
+    return {months,findings,comparison,monthsWithPeers};
+  }
+
+  const link=id=>`#/mediji/${encodeURIComponent(id)}`;
+  function roster(snapshot, ownership=[]) {
+    const names = new Map(ownership.filter(e=>key(e.id)).map(e=>[e.id,e.name]));
+    if(snapshot?.scope===scope)for(const [id,name] of Object.entries(snapshot.publishers||{}))if(key(id)&&!names.has(id))names.set(id,name);
+    const entries=[...names].sort((a,b)=>String(a[1]).localeCompare(String(b[1]),'sr'));
+    return entries.length?`<details class="media-index"><summary>Досијеи медија</summary><ul class="publisher-directory">${entries.map(([id,name])=>`<li><a href="${link(id)}">${esc(name)}</a></li>`).join('')}</ul></details>`:'';
+  }
+  function render(id,{snapshot,frequency,frequencyView,ownership=[],cases,entities,archiveEnabled=false}={}) {
+    const owner=ownership.find(row=>row.id===id);
+    const known=record(snapshot,id)||!!owner;
+    const heading=known?(owner?.name||snapshot.publishers[id]):'Медиј није једнозначно пронађен';
+    if(!known)return {heading,html:'<p>Нема података за тај идентификатор. <a href="#/mediji">Назад на медије</a></p>'};
+    const data=model(id,snapshot,frequency);
+    const src = source => {
+      try {
+        const url=new URL(source?.url);
+        if(!['https:','http:'].includes(url.protocol)||url.username||url.password)return '';
+        return `<a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${esc(source.publisher||source.title||'Извор')} ↗</a>`;
+      } catch {return '';}
+    };
+    const ownershipRows=(owner?.chains||[]).flatMap(chain=>chain.steps.map(step=>{
+      const cited=(step.sources||[]).map(src).filter(Boolean);
+      return cited.length?`<li>${esc(step.ownerName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
+    })).filter(Boolean);
+    const coverage=data?.months.size?`<p>${data.months.size} месеци са датираним чланцима у обрађеном узорку; остали месеци су непознати.</p><details><summary>Чланци у узорку по месецима</summary><ul>${[...data.months].sort(([a],[b])=>b.localeCompare(a)).map(([month,total])=>`<li>${esc(month)} · ${fmt.format(total)}${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Архива за овај медиј</a>`:''}</li>`).join('')}</ul></details>`:'<p>Број обрађених чланака по месецу није доступан за овај медиј у овом издању.</p>';
+    const frequencyMonths=data?.months.size&&frequencyView?.publisherRows?[...data.months.keys()].sort().reverse().map(month=>{
+      const result=frequencyView.publisherRows(id,month,frequency);
+      if(!result)return '';
+      const rows=result.rows.filter(row=>entities?.get(row.actorId)?.name).map(row=>
+        `<li>${esc(entities.get(row.actorId).name)} · ${fmt.format(row.mentions)} / ${fmt.format(result.total)} (${fmt.format(100*row.mentions/result.total)}%)</li>`);
+      return `<details><summary>${esc(month)} · ${fmt.format(result.total)} чланака</summary>${rows.length?`<ul>${rows.join('')}</ul>`:'<p>Нема препознатих помена у овом узорку.</p>'}</details>`;
+    }).join(''):'';
+    const caseTitle=caseId=>cases?.get(caseId)?.title||'';
+    const caseLink=caseId=>`<a href="#/slucaj/${encodeURIComponent(caseId)}">${esc(caseTitle(caseId))}</a>`;
+    const linked=[...(data?.findings||[])].filter(([c])=>caseTitle(c)).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+    const positives=linked.map(([c,count])=>`<li>${caseLink(c)} · ${fmt.format(count)} повезаних чланака</li>`);
+    const relative=[...(data?.comparison||[])].filter(([c])=>caseTitle(c)).sort((a,b)=>a[0].localeCompare(b[0])).map(([c,months])=>
+      `<li>${caseLink(c)}<ul>${[...months].sort(([a],[b])=>b.localeCompare(a)).map(([month,{total,peers}])=>`<li>${esc(month)}: нема повезаног извора у узорку; ${fmt.format(total)} чланака по медију · ${peers.map(peer=>`<a href="${link(peer.id)}">${esc(snapshot.publishers[peer.id]||peer.id)}</a> (${fmt.format(peer.count)})`).join(' · ')}</li>`).join('')}</ul></li>`);
+    return {heading,html:`<p><a href="#/mediji">Сви медији</a>${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Чланци овог медија у архиви</a>`:''}</p>
+      <h2>Власништво према изворима</h2>${ownershipRows.length?`<ul>${[...new Set(ownershipRows)].join('')}</ul>`:'<p>Власничка веза са проверљивим извором није унета за овај идентификатор.</p>'}
+      <h2>Обрађени чланци</h2>${coverage}
+      <h2>Учесталост помена у обрађеном узорку</h2><p>Механички препознати помени су сигнали ниске поузданости. Удео је број чланака са поменом подељен бројем обрађених датираних чланака тог месеца.</p>
+      ${frequencyMonths?`<details><summary>Отворите месечне уделе</summary>${frequencyMonths}</details>`:'<p>Учесталост није доступна за овај медиј у овом издању.</p>'}
+      <h2>Предмети са повезаним чланком</h2>${positives.length?`<ul>${positives.join('')}</ul>`:data?.months.size?'<p>Нема потврђене везе са извором предмета у овом узорку.</p>':'<p>Покривеност предмета није позната без обрађеног узорка.</p>'}
+      <h2>Поређење истог месеца и истог обима узорка</h2><p>Поређење показује само директне везе чланака са унетим изворима предмета. Неповезан чланак није доказ да медиј није извештавао. Не оцењују се тон, став, намера нити уређивачка одлука.</p>
+      ${relative.length?`<details><summary>Разлике у директним везама (${relative.length} предмета)</summary><ul>${relative.join('')}</ul></details>`:data?.monthsWithPeers?.size?'<p>Нема упоредиве разлике у везама; покривеност није потврђена ван узорка.</p>':'<p>Нема упоредивог месеца истог обима; поређење је непознато.</p>'}`};
+  }
+  window.DOSIJE_MEDIA_PUBLISHER_VIEW={model,render,roster};
+})();

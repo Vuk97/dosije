@@ -1,84 +1,85 @@
+/* Fonts: font-copyrights.txt, font-manrope-ofl.txt, font-source-serif-4-ofl.txt. */
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(font-0.ttf) format('truetype');
+  src: url(font-0.woff) format('woff'), url(font-0.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(font-1.ttf) format('truetype');
+  src: url(font-1.woff) format('woff'), url(font-1.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(font-2.ttf) format('truetype');
+  src: url(font-2.woff) format('woff'), url(font-2.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(font-3.ttf) format('truetype');
+  src: url(font-3.woff) format('woff'), url(font-3.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
   font-weight: 800;
   font-display: swap;
-  src: url(font-4.ttf) format('truetype');
+  src: url(font-4.woff) format('woff'), url(font-4.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(font-5.ttf) format('truetype');
+  src: url(font-5.woff) format('woff'), url(font-5.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: italic;
   font-weight: 600;
   font-display: swap;
-  src: url(font-6.ttf) format('truetype');
+  src: url(font-6.woff) format('woff'), url(font-6.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(font-7.ttf) format('truetype');
+  src: url(font-7.woff) format('woff'), url(font-7.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(font-8.ttf) format('truetype');
+  src: url(font-8.woff) format('woff'), url(font-8.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(font-9.ttf) format('truetype');
+  src: url(font-9.woff) format('woff'), url(font-9.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(font-10.ttf) format('truetype');
+  src: url(font-10.woff) format('woff'), url(font-10.ttf) format('truetype');
 }
 @font-face {
   font-family: 'Source Serif 4';
   font-style: normal;
   font-weight: 800;
   font-display: swap;
-  src: url(font-11.ttf) format('truetype');
+  src: url(font-11.woff) format('woff'), url(font-11.ttf) format('truetype');
 }

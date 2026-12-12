@@ -1,5 +1,6 @@
 /* Corpus archive: every public article record in one place, metadata only.
    Data: archive/index.json and archive/<year>.json from scripts/build_archive.py.
+   Exact case links are optional in archive/case-urls.json.
    A row is [date, sourceIndex, title, url, actorIndexes, kinds]. */
 (function () {
   'use strict';
@@ -51,9 +52,33 @@
     const p = new URLSearchParams(query);
     return { q: p.get('q') || '', akter: p.get('akter') || '', medij: p.get('medij') || '', godina: p.get('godina') || '', vrsta: p.get('vrsta') || '' };
   }
-  function setParams(next) {
+  const caseIdPattern = /^[A-Za-z0-9][A-Za-z0-9_-]{0,179}$/;
+  const monthPattern = /^(?!0000)[0-9]{4}-(?:0[1-9]|1[0-2])$/;
+
+  function scopeParams() {
+    const p = new URLSearchParams(location.hash.split('?')[1] || '');
+    return {predmet:p.getAll('predmet'), mesec:p.getAll('mesec')};
+  }
+
+  function loadCaseUrls(values) {
+    if (values.length !== 1 || !caseIdPattern.test(values[0])) return Promise.resolve(null);
+    return fetch('archive/case-urls.json').then(response => {
+      if (!response.ok) return null;
+      return response.json();
+    }).then(data => {
+      const cases = data?.caseUrls;
+      if (data?.version !== 1 || !cases || typeof cases !== 'object' || Array.isArray(cases)
+          || !Object.hasOwn(cases, values[0])) return null;
+      const urls = cases[values[0]];
+      return Array.isArray(urls) && urls.every(url => typeof url === 'string' && /^https?:\/\//i.test(url))
+        ? new Set(urls) : null;
+    }).catch(() => null);
+  }
+
+  function setParams(next, scope) {
     const p = new URLSearchParams();
     Object.entries(next).forEach(([k, v]) => { if (v) p.set(k, v); });
+    for (const [key, values] of Object.entries(scope)) for (const value of values) p.append(key, value);
     const hash = '#/arhiva' + (p.toString() ? '?' + p.toString() : '');
     history.replaceState(null, '', hash);
   }
@@ -75,10 +100,23 @@
         <label>Ознака <select name="vrsta"><option value="">све</option></select></label>
         <button type="reset">Очисти</button>
       </form>
+      <p data-archive-scope hidden></p>
       <p class="archive-count" role="status" aria-live="polite">Учитава се архива…</p>
       <ol class="archive-list" data-archive-list></ol>
       <button type="button" class="archive-more" data-archive-more hidden>Још чланака</button>
     </section>`;
+  }
+
+  // Prefer the exact stable source ID; still read prior positional links.
+  function sourceSelection(value, sources) {
+    if (!value) return -1;
+    const exact=sources.findIndex(([id])=>id===value);
+    if (exact>=0) return exact;
+    if (/^(0|[1-9][0-9]*)$/.test(value)) {
+      const previous=Number(value);
+      if(Number.isSafeInteger(previous)&&previous<sources.length)return previous;
+    }
+    return null;
   }
 
   function bind(root, { entityRoute, entities } = {}) {
@@ -89,19 +127,27 @@
     const count = view.querySelector('.archive-count');
     const more = view.querySelector('[data-archive-more]');
     let shown = PAGE, matches = [];
-    load().then(({ index }) => {
+    const scopeNote = view.querySelector('[data-archive-scope]');
+    let scope = scopeParams();
+    Promise.all([load(), loadCaseUrls(scope.predmet)]).then(([{ index, rows }, caseUrls]) => {
+      if (caseUrls?.size) {
+        const archiveUrls = new Set(rows.map(({row}) => row[3]));
+        if ([...caseUrls].some(url => !archiveUrls.has(url))) caseUrls = null;
+      }
       if (!document.body.contains(view)) return;
       const actorByName = new Map();
       view.querySelector('#archive-actors').innerHTML = index.actors.map(([id, name]) => {
         actorByName.set(fold(name), id);
         return `<option value="${esc(name)}">`;
       }).join('');
-      form.medij.insertAdjacentHTML('beforeend', index.sources.map(([name, n], i) => `<option value="${i}">${esc(name)} (${n})</option>`).join(''));
+      form.medij.insertAdjacentHTML('beforeend', index.sources.map(([name, n]) => `<option value="${esc(name)}">${esc(name)} (${n})</option>`).join(''));
       form.godina.insertAdjacentHTML('beforeend', index.years.map(y => `<option value="${esc(y.year)}">${esc(y.year)} (${y.count})</option>`).join(''));
       form.vrsta.insertAdjacentHTML('beforeend', index.kinds.map(k => `<option value="${esc(k)}">${esc(KIND_LABELS[k] || k)}</option>`).join(''));
       const actorAt = new Map(index.actors.map(([id], i) => [id, i]));
       const p = params();
-      form.q.value = p.q; form.medij.value = p.medij; form.godina.value = p.godina; form.vrsta.value = p.vrsta;
+      const selectedSource=sourceSelection(p.medij,index.sources);
+      if(selectedSource===null)form.medij.insertAdjacentHTML('beforeend',`<option value="${esc(p.medij)}">Медиј није у овом издању</option>`);
+      form.q.value = p.q; form.medij.value = selectedSource>=0&&selectedSource!==null?index.sources[selectedSource][0]:p.medij; form.godina.value = p.godina; form.vrsta.value = p.vrsta;
       if (p.akter && actorAt.has(p.akter)) form['akter-name'].value = index.actors[actorAt.get(p.akter)][1];
 
       const route = id => {
@@ -119,22 +165,41 @@
         const q = fold(form.q.value);
         const words = q ? q.split(' ') : [];
         const actorIndex = actorId ? actorAt.get(actorId) : -1;
-        const source = form.medij.value === '' ? -1 : Number(form.medij.value);
+        const source = sourceSelection(form.medij.value,index.sources);
         const year = form.godina.value, kind = form.vrsta.value;
-        matches = actorId === null ? [] : state.rows.filter(({ row, key }) =>
+        matches = actorId === null || source === null ? [] : state.rows.filter(({ row, key }) =>
           (actorIndex < 0 || row[4].includes(actorIndex)) && (source < 0 || row[1] === source)
           && (!year || row[0].startsWith(year)) && (!kind || row[5].includes(kind))
-          && words.every(word => key.includes(word)));
+          && matchesScope(row) && words.every(word => key.includes(word)));
         shown = PAGE;
-        if (write) setParams({ q: form.q.value.trim(), akter: actorId || '', medij: form.medij.value, godina: year, vrsta: kind });
+        if (write) setParams({ q: form.q.value.trim(), akter: actorId || '', medij: form.medij.value, godina: year, vrsta: kind }, scope);
         draw();
+      }
+      function matchesScope(row) {
+        const {predmet, mesec} = scope;
+        return (!predmet.length || (caseUrls !== null && caseUrls.has(row[3])))
+          && (!mesec.length || (mesec.length === 1 && monthPattern.test(mesec[0]) && row[0].startsWith(mesec[0] + '-')));
+      }
+      function explainScope() {
+        const caseScope = !!scope.predmet.length, monthScope = !!scope.mesec.length;
+        const invalidMonth = monthScope && (scope.mesec.length !== 1 || !monthPattern.test(scope.mesec[0]));
+        const scopeError = (caseScope && caseUrls === null)
+          ? 'Проверене везе за тај предмет нису доступне у овој архиви.'
+          : invalidMonth ? 'Месец није исправан. Очекујемо формат YYYY-MM.' : '';
+        scopeNote.hidden = !caseScope && !monthScope;
+        scopeNote.textContent = [
+          caseScope ? 'Само проверене везе са предметом; остали чланци могу недостајати.' : '',
+          monthScope && !invalidMonth ? 'Месец: ' + scope.mesec[0] + '.' : ''
+        ].filter(Boolean).join(' ');
+        if (scopeError) count.textContent = scopeError;
       }
       function draw() {
         const total = state.index.total;
         count.textContent = matches.length === total
-          ? `${total.toLocaleString('sr-RS')} чланака у архиви, од ${state.index.corpusArticles.toLocaleString('sr-RS')} у обрађеном корпусу.`
+          ? `${total.toLocaleString('sr-RS')} чланака у јавној архиви. Засебан попис сачуваног корпуса: ${state.index.corpusArticles.toLocaleString('sr-RS')} чланака.`
           : `${matches.length.toLocaleString('sr-RS')} од ${total.toLocaleString('sr-RS')} чланака.`;
         if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
+        if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
         list.innerHTML = matches.slice(0, shown).map(({ row }) => {
           const [date, sourceAt, title, url, actorIdx, kinds] = row;
           const actors = actorIdx.slice(0, 6).map(i => {
@@ -148,12 +213,17 @@
             <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div></li>`;
         }).join('') || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
         more.hidden = matches.length <= shown;
+        explainScope();
       }
       let timer;
       form.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 180); });
       form.addEventListener('change', () => apply());
       form.addEventListener('submit', event => { event.preventDefault(); apply(); });
-      form.addEventListener('reset', () => setTimeout(apply, 0));
+      form.addEventListener('reset', () => {
+        clearTimeout(timer);
+        scope = {predmet:[], mesec:[]};
+        setTimeout(apply, 0);
+      });
       more.addEventListener('click', () => { shown += PAGE; draw(); });
       apply(false);
     }).catch(() => {
@@ -161,5 +231,5 @@
     });
   }
 
-  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load };
+  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load, sourceSelection };
 })();

@@ -25,7 +25,11 @@
       document.head.appendChild(script);
     }));
     appPromise = Promise.all(loads).then(() => {
-      if (searchRequested && isHome()) container.querySelector('button[data-action="search"]')?.click();
+      if (searchRequested && isHome()) {
+        const opener = container.querySelector('.world-search[data-action="search"]')
+          || container.querySelector('button[data-action="search"]');
+        opener?.click();
+      }
     }).catch(() => {
       const status = container.querySelector('[data-first-status]');
       if (status) status.textContent = 'Учитавање није успело. Освежите страницу и покушајте поново.';

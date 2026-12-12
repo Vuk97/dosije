@@ -1,0 +1,30 @@
+[data-corpus-coverage] {
+  max-width: 54rem;
+}
+[data-corpus-coverage] p {
+  margin-block: 1rem;
+}
+[data-corpus-coverage] select {
+  font: inherit;
+  padding: .35rem;
+}
+[data-corpus-coverage] table {
+  margin-block: 1rem;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+[data-corpus-coverage] caption {
+  text-align: left;
+  margin-block: .5rem;
+}
+[data-corpus-coverage] th, [data-corpus-coverage] td {
+  overflow-wrap: anywhere;
+  text-align: left;
+  vertical-align: top;
+  padding: .4rem;
+  border-bottom: 1px solid currentColor;
+}
+[data-corpus-coverage] small {
+  font-size: inherit;
+}

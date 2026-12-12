@@ -1,0 +1,15 @@
+Fonts distributed with the Dosije site
+
+Manrope 4.504 (font-0 through font-4)
+Embedded notice: Copyright 2019 The Manrope Project Authors (https://github.com/sharanda/manrope)
+Full license: font-manrope-ofl.txt (Google Fonts 4.504 intake);
+this upstream file also retains the authors' 2018 copyright notice.
+Source: https://github.com/google/fonts/blob/d5bee0d9645512aa817f47efdd2d54f415345f3c/ofl/manrope/OFL.txt
+
+Source Serif 4 version 4.004 (font-5 through font-11)
+Embedded notice: © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
+Full license: font-source-serif-4-ofl.txt (Adobe's 4.004R release).
+Source: https://github.com/adobe-fonts/source-serif/blob/a9eaef81588dddd479f2275d87b3707ed7ae2847/LICENSE.md
+
+The WOFF containers, when present, store all original font table bytes
+unchanged and add no optional WOFF metadata. The original TTFs are included.

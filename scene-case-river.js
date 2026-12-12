@@ -8,6 +8,9 @@
   const MONTH = /^\d{4}-(?:0[1-9]|1[0-2])$/;
   const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const id = value => typeof value === 'string' && ID.test(value);
+  const publisherKey = value => typeof value === 'string' && value.trim() !== '' &&
+    [...value].length <= 160 && !/\p{Cc}/u.test(value);
+  const cellKey = (publisher, period) => JSON.stringify([publisher, period]);
   const month = value => typeof value === 'string' && MONTH.test(value);
   function publicURL(value) {
     if (typeof value !== 'string') return '';
@@ -26,7 +29,7 @@
     if (!Array.isArray(input.publishers) || !Array.isArray(input.cells)) return null;
     const publishers = new Map();
     for (const p of input.publishers) {
-      if (!p || !id(p.id) || typeof p.name !== 'string' || !p.name.trim() || publishers.has(p.id)) return null;
+      if (!p || !publisherKey(p.id) || typeof p.name !== 'string' || !p.name.trim() || publishers.has(p.id)) return null;
       publishers.set(p.id, p.name);
     }
     const cells = new Map(), months = new Set(), last = new Map(), verifiedEvents = [];
@@ -34,7 +37,7 @@
       if (!c || !publishers.has(c.publisher) || !month(c.month) ||
           !Number.isSafeInteger(c.count) || c.count < 0 || typeof c.complete !== 'boolean' ||
           (c.count === 0 && !c.complete)) return null;
-      const k = c.publisher + '|' + c.month;
+      const k = cellKey(c.publisher,c.month);
       if (cells.has(k)) return null;
       cells.set(k, c);
       months.add(c.month);
@@ -53,7 +56,7 @@
     return {caseID,publishers,cells,last,months:[...months].sort(),events:verifiedEvents.sort((a,b)=>a.date.localeCompare(b.date))};
   }
   function archiveURL(caseID, publisher, period) {
-    return '#/arhiva?' + new URLSearchParams({case:caseID,publisher,month:period});
+    return '#/arhiva?' + new URLSearchParams({predmet:caseID,medij:publisher,mesec:period});
   }
   function render(input, caseID, events) {
     const data = build(input, caseID, events);
@@ -63,7 +66,7 @@
       const end = data.last.get(publisher);
       return '<tr><th scope="row">'+esc(name)+(end ? '<br><small>Последњи уочен: '+esc(end)+'</small>' : '')+'</th>'+
         data.months.map(m => {
-          const c = data.cells.get(publisher+'|'+m);
+          const c = data.cells.get(cellKey(publisher,m));
           if (!c) return '<td><span aria-label="Непознато">?</span></td>';
           const label = String(c.count) + (c.complete ? '' : '+');
           if (!c.count) return '<td><a aria-label="Нема препознатог помена у обрађеном узорку" href="'+esc(archiveURL(caseID,publisher,m))+'">0</a></td>';
@@ -81,7 +84,7 @@
     return '<section class="scene-case-river"><h2>Ток предмета у медијима</h2>'+
       (markers ? '<h3>Документовани догађаји</h3><ol>'+markers+'</ol>' : '')+
       '<div class="scene-case-river-table" tabindex="0" role="region" aria-label="Покривеност по медију и месецу"><table><thead><tr><th scope="col">Медиј</th>'+header+
-      '</tr></thead><tbody>'+overlay+rows+'</tbody></table></div><p>Број је сигнал из обрађеног узорка. „?” значи непознато, „+” непотпун узорак, а нула није доказ прећуткивања или одсуства објава.</p></section>';
+      '</tr></thead><tbody>'+overlay+rows+'</tbody></table></div><p>Број је сигнал из обрађеног узорка. „?” значи непознато, „+” доња граница из чланака са провереном везом са предметом, а нула није доказ прећуткивања или одсуства објава.</p></section>';
   }
   return {archiveURL,build,render};
 });
