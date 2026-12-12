@@ -9,3 +9,13 @@
 .asset-scene-changes{border-left:2px solid #c6d866;margin:1rem 0;padding-left:1rem}.asset-scene-changes h4{margin:0}.asset-scene-changes p,.asset-scene-changes li{line-height:1.5;color:#d0d9d2}.asset-scene-body nav{display:flex;flex-wrap:wrap;gap:.6rem 1rem}.asset-scene a{color:#d5ed7d}.asset-scene-note{font-size:.85rem;margin-bottom:0}
 @media(max-width:500px){.asset-scene{padding:1rem}.asset-scene header h3{font-size:clamp(1.35rem,6vw,1.8rem);line-height:1.2;overflow-wrap:anywhere}.asset-scene header p,.asset-scene-note{overflow-wrap:anywhere}.asset-scene-body{padding-left:1rem}.asset-scene-expand{font-size:.75rem}.asset-scene-card summary{display:grid;grid-template-columns:.8rem minmax(0,1fr);align-items:start;gap:.35rem .75rem}.asset-scene-marker{grid-column:1;grid-row:1 / span 2;margin-top:.3rem}.asset-scene-card summary>span:nth-child(2){min-width:0}.asset-scene-card summary small{font-size:.62rem;letter-spacing:.06em;line-height:1.4;overflow-wrap:anywhere}.asset-scene-expand{grid-column:2;margin:0;justify-self:start}.asset-scene-body dl{grid-template-columns:repeat(2,minmax(0,1fr))}.asset-scene-body dl div:last-child{grid-column:1/-1}.asset-scene-body dd{overflow-wrap:anywhere}}
 .asset-question{margin:1rem 0;border-top:1px solid #53615b}.asset-scene-card .asset-question summary{padding:.8rem 0;color:#f1bf72;font-weight:700}.asset-question p{color:#d0d9d2;line-height:1.5}
+
+@media (max-width: 560px) {
+  .person-profile .asset-scene header > span,
+  .person-profile .asset-scene-card summary small,
+  .person-profile .asset-scene-expand,
+  .person-profile .asset-scene-body dt,
+  .person-profile .asset-scene-note {
+    font-size: max(14px, .875rem);
+  }
+}

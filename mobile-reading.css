@@ -37,6 +37,15 @@
     font-size: var(--dosije-mobile-text) !important;
   }
 
+  /* Expanded text alternatives and case context. */
+  .home-world :is(.wm-textlist small, .wm-note,
+    .home-map-text-grid :is(h3, h4), .home-map-textlist small),
+  .signals-scene .signals-case-context h5 {
+    font-size: var(--dosije-mobile-text) !important;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
   /* Profiles and network: filter labels, captions and evidence. */
   :is(.profile-kicker, .profile-stats > span, .profile-scope, .profile-tabs > button, .scene-hud label,
     .scene-paths-title > span, .scene-relation :is(.scene-object small, .scene-object strong, button > span, button > small),
@@ -74,5 +83,30 @@
 @media (max-width: 560px) {
   main.in :is(.crumbs, .kicker, .badge, .fact > b, .src) {
     font-size: max(14px, .875rem);
+  }
+}
+
+/* Network evidence stays legible without resizing desktop or audit views. */
+@media (max-width: 560px) {
+  .network-scene :is(
+    .network-actor small, .network-relation small, .network-claim, .network-open,
+    .investigation-dimension-events :is(time, small, a),
+    .investigation-dimension-sources :is(a, small),
+    .investigation-dimension-body :is(li, small), .investigation-dimension-question,
+    .network-document code, .accountability-outcome, .accountability-questions small,
+    .accountability-sources summary, .accountability-records summary, .accountability-case small,
+    .person-accountability .timeline-source
+  ) {
+    font-size: var(--dosije-mobile-text) !important;
+  }
+}
+
+/* Case-list disclosures and the illustrated case story use compact desktop metadata. */
+@media (max-width: 560px) {
+  .cases-file-timeline :is(small, p, a),
+  .story-card :is(.story-head :is(.eyebrow, p, .badge, .text-link),
+    .story-scene :is(.story-scene-date, .story-scene-kind, p, .tiny, .timeline-source),
+    .power-period-note) {
+    font-size: var(--dosije-mobile-text) !important;
   }
 }

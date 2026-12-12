@@ -5,3 +5,14 @@
 .media-lens-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:12px 0}.media-lens-actions small{font-size:.78rem;color:var(--lens-muted)}.media-event-signals li small{display:block;margin:4px 0 10px}
 @media(max-width:900px){.media-lens-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.media-calendar-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:560px){.media-lens{padding:16px 12px;border-radius:12px}.media-lens-controls{grid-template-columns:1fr}.media-calendar{padding:13px 10px}.media-calendar-heading{gap:10px}.media-calendar-heading>div{flex-basis:100%}.media-calendar-heading label{flex:1 1 120px}.media-calendar-heading>button{flex:1 1 130px;font-size:.78rem}.media-calendar-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.media-calendar-grid button{padding:9px 6px;min-height:96px}.media-calendar-grid strong{font-size:.75rem}.media-calendar-grid span{font-size:.7rem}.media-calendar-grid small{font-size:.6rem}.media-lens-card{padding:15px}.media-index-heading label{flex-basis:100%}.media-coverage>summary{padding-left:15px}.media-coverage-body{padding:0 15px 15px}}
+
+@media (max-width: 560px) {
+  .media-index-grid :is(a, small, p, li),
+  .media-registry-card :is(a, small, p),
+  .media-coverage-body > p,
+  .media-coverage-body label,
+  .media-coverage-card :is(small, dt, dd),
+  .media-lens-method p {
+    font-size: max(14px, .875rem);
+  }
+}

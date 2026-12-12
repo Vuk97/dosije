@@ -295,7 +295,12 @@
     });
     root.querySelector('[data-media-ownership]').addEventListener('click', () => {
       const archive = root.ownerDocument.querySelector('[data-media-details]');
-      if (archive) {archive.open = true; archive.scrollIntoView({behavior: 'smooth', block: 'start'});}
+      if (archive) {
+        const reduced = root.ownerDocument.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+        archive.open = true;
+        archive.querySelector(':scope > summary')?.focus({preventScroll: true});
+        archive.scrollIntoView({behavior: reduced ? 'instant' : 'smooth', block: 'start'});
+      }
     });
     const coverageSearch = root.querySelector('[data-coverage-search]');
     const coverageRows = [...root.querySelectorAll('[data-coverage-row]')];

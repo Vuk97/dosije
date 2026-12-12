@@ -1,0 +1,44 @@
+/* Keyboard indicators must work on both the light cards and dark site shell. */
+html body :is(a[href], button, input, select, textarea, summary, [role="button"]):focus-visible {
+  outline: 3px solid #101c19 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 2px #fff !important;
+}
+
+@media (forced-colors: active) {
+  html body :is(a[href], button, input, select, textarea, summary, [role="button"]):focus-visible {
+    outline-color: Highlight !important;
+  }
+  .signals-filters button[aria-pressed="true"] > span:first-child {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+  }
+}
+
+/* Small text on pale panels. Keep the dark equivalents unchanged. */
+.world-timeline time,
+.world-method-panel .world-kicker,
+.signals-scene .signals-kind,
+.scene-empty > span,
+.scene-evidence > span { color: #345444; }
+
+.signals-scene .signals-filters button[aria-pressed="true"] b { background: #405e50; }
+.footer-brand span { color: #ed9089; }
+
+/* Case actions and research text shared the shell's dark background. */
+.case-chronology-link,
+.case-research-flow { color: #f1f4ec; }
+.case-chronology-link a,
+.case-research-flow a { color: #ffdb91; }
+
+/* The search examples use the same contrast-safe token as other muted text. */
+.search-dialog #global-search::placeholder { color: var(--muted); opacity: 1; }
+
+/* Evidence metadata sits on the light signals cards. */
+.signals-sources small { color: #345444; }
+.home-map-text-grid h3 {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
