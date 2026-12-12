@@ -4303,6 +4303,15 @@ window.DOSIJE_APPROVED_SOURCE_ADDITIONS = Object.freeze([
     "publisher": "Regulatorno telo za elektronske medije",
     "kind": "document",
     "note": "Rešenje Saveta nosi datum 4.11.2026. (PDF str. 4); propratni dopisi nose datum 9.11.2026. (PDF str. 1–2). Ovo nisu datumi objave, niti potvrda izvršenja mere ili prestanka dozvole."
+  },
+  {
+    "id": "source-494e59ec66f6a5e1d79d",
+    "title": "Jovanjica: Prvo ročište nakon spajanja postupaka",
+    "publisher": "BIRN Serbia",
+    "url": "https://birn.rs/prvo-rociste-u-slucaju-jovanjica-nakon-spajanja-postupka/",
+    "kind": "reporting",
+    "publishedAt": "2024-09-18",
+    "note": "Checked 2026-12-12. Izveštaj sa ročišta: uvod i opis otvaranja ročišta; odeljak „Spajanje predmeta u slučaju Jovanjica“. Navodi iz optužnice nisu utvrđena krivica."
   }
 ].map(source => Object.freeze(source)));
 /* Bibliographic source additions only. No body text, claims or inferred graph edges. */
