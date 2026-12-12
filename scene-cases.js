@@ -109,6 +109,28 @@
       block(groups.unknownRole,'Записи са неразјашњеном врстом датума','Унета врста датума није препозната. Запис је сачуван, али није коришћен за поређење датума догађаја и стања.');
   }
 
+  function institutionalStep(item,sources) {
+    const data=window.DOSIJE_CASE_STEPS_DATA;
+    const kinds=window.DOSIJE_INSTITUTIONAL_STEPS?.kinds;
+    if(!data||!kinds)return '';
+    const row=data.cases?.[item.id];
+    if(!row?.steps?.length)return '<p class="cases-scene-note">Последњи документовани институционални корак: непознат.</p>';
+    const rows=row.steps.map(step=>{
+      const links=(step.sources||[]).map(id=>sources.get(id)).filter(Boolean).flatMap(source=>{
+        try {
+          const url=new URL(source.url);
+          if(!['http:','https:'].includes(url.protocol)||url.username||url.password)return [];
+          return [`<a href="${escape(url.href)}" target="_blank" rel="noopener noreferrer">${escape(source.publisher||'Извор')} ↗</a>`];
+        } catch { return []; }
+      });
+      return links.length?`<li>${escape(date(step.date))} · ${escape(kinds[step.kind])} · ${links.join(' · ')}</li>`:'';
+    }).filter(Boolean);
+    if(!rows.length)return '<p class="cases-scene-note">Последњи документовани институционални корак: непознат.</p>';
+    const age=Array.isArray(row.days)?(row.days[0]===row.days[1]?row.days[0]:row.days.join('–')):null;
+    return `<details class="cases-file-timeline"><summary>Последњи документовани институционални корак</summary><ul>${rows.join('')}</ul>
+      <p>${age===null?'':`Од корака до ${escape(date(data.asOf))}: ${escape(age)} дана. `}Сигнал ограничене поузданости, према унетим изворима; није доказ да каснијег поступања није било.</p></details>`;
+  }
+
   function render({items, sources = new Map((window.DOSIJE_DATA?.sources || []).map(source=>[source.id,source]))}) {
     if (!Array.isArray(items)) throw new TypeError('Cases scene needs the filtered case list.');
     const cards = items.map((item, index) => {
@@ -123,6 +145,7 @@
           ${item.subtitle ? `<p class="cases-file-subtitle">${escape(item.subtitle)}</p>` : ''}</div>
         <div class="cases-file-status"><small>СТАЊЕ ПРЕМА ИЗВОРУ</small><strong>${item.verificationStatus === 'AI_SOURCE_REVIEW_PENDING_EDITORIAL' ? 'По извору: ' : ''}${escape(status.label || 'Статус није наведен')}</strong><span>${status.asOf ? `На дан ${escape(date(status.asOf))}` : 'Датум није наведен'}</span></div>
         ${statusContextNote(item,groups)}
+        ${institutionalStep(item,sources)}
         <details class="cases-file-timeline"><summary>Догађаји у запису (${events.length})</summary>
           ${events.length ? timelinePreview(groups,sources) : '<p>Догађаји нису наведени у овом запису.</p>'}
         </details>

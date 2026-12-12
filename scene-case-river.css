@@ -1,0 +1,5 @@
+.scene-case-river-table { max-width: 100%; overflow-x: auto; }
+.scene-case-river-table table { width: max-content; border-collapse: collapse; }
+.scene-case-river-table :is(th, td) { border: 1px solid currentColor; padding: .35rem .55rem; text-align: left; }
+.scene-case-river-table :is(a, th) { white-space: nowrap; }
+.scene-case-river-events { font-weight: 700; }

@@ -100,5 +100,58 @@
     updateMonths();
   }
 
-  window.DOSIJE_MEDIA_FREQUENCY_VIEW = {actorRows, publisherRows, renderActor, renderMedia, bindActor, bindMedia};
+  const caseScope = 'Ниска поузданост · Ово је сигнал у обрађеном узорку, не доказ намерног прећуткивања. Тражимо пун наслов предмета у насловима чланака или препознате помене актера предмета. Помен актера не мора да се односи на предмет; други називи и непрепознати помени могу изостати.';
+
+  function caseCoverageRows(caseId, month, data) {
+    const coverage = data?.caseCoverage;
+    if (!usable(data) || !coverage?.matches || !Object.hasOwn(coverage.matches, caseId)
+        || !Array.isArray(coverage.matches[caseId]) || !Array.isArray(coverage.missingHeadlineBuckets)) return null;
+    const matching = new Set(coverage.matches[caseId]), incomplete = new Set(coverage.missingHeadlineBuckets);
+    const byOutlet = new Map(data.buckets.flatMap(([outlet, period, total], index) =>
+      period === month && Number.isSafeInteger(total) && total > 0 ? [[outlet, {total,index}]] : []));
+    return data.sources.map((source, outlet) => {
+      const entry = byOutlet.get(outlet);
+      if (!entry) return {source, total:null, state:'unknown'};
+      const state = matching.has(entry.index) ? 'signal' : incomplete.has(entry.index) ? 'unknown' : 'no-match';
+      return {source, total:entry.total, state};
+    });
+  }
+
+  function renderCaseCoverage({caseId = '', cases, data = window.DOSIJE_MEDIA_FREQUENCY} = {}) {
+    if (!usable(data) || !data.caseCoverage?.matches || !data.buckets.length) return '';
+    const options = caseId ? [] : Array.from(cases?.values() || []).filter(c =>
+      c.title && Object.hasOwn(data.caseCoverage.matches,c.id)).sort((a,b) => a.title.localeCompare(b.title,'sr'));
+    if (!caseId && !options.length) return '';
+    const months = [...new Set(data.buckets.map(([,month]) => month))].sort().reverse();
+    return `<details class="media-coverage" data-case-media-coverage><summary>Покривеност предмета у медијима</summary><div class="media-coverage-body">
+      <p>${caseScope}</p><p><a href="#/istrazivanje?view=korpus">Извор: метаподаци обрађеног корпуса</a>. Без измереног узорка или са непотпуним насловима, одсуство помена није утврђено.</p>
+      ${caseId ? '' : `<label>Предмет <select data-case-media-case>${options.map(c => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join('')}</select></label>`}
+      <label>Месец <select data-case-media-month>${months.map(month => `<option value="${esc(month)}">${esc(month)}</option>`).join('')}</select></label>
+      <div data-case-media-rows aria-live="polite"></div></div></details>`;
+  }
+
+  function bindCaseCoverage(root, {caseId = '', data = window.DOSIJE_MEDIA_FREQUENCY, localize} = {}) {
+    const panel = root.querySelector('[data-case-media-coverage]');
+    if (!panel) return;
+    const subject = panel.querySelector('[data-case-media-case]');
+    const month = panel.querySelector('[data-case-media-month]');
+    const result = panel.querySelector('[data-case-media-rows]');
+    const update = () => {
+      const selected = subject?.value || caseId;
+      const rows = caseCoverageRows(selected, month.value, data);
+      if (!rows) result.textContent = 'Нема проверљивог узорка за овај предмет.';
+      else {
+        const labels = {'no-match':'Није препознат помен по наведеном поступку',signal:'Препознат сигнал',unknown:'Непознато'};
+        result.innerHTML = (subject ? `<p><a href="#/slucaj/${encodeURIComponent(selected)}">Отвори предмет</a></p>` : '') +
+          `<table><thead><tr><th scope="col">Медиј</th><th scope="col">Обрађени чланци</th><th scope="col">Сигнал</th></tr></thead><tbody>${rows.map(row =>
+            `<tr><th scope="row">${esc(row.source)}</th><td>${row.total ?? '—'}</td><td>${labels[row.state]}</td></tr>`).join('')}</tbody></table>`;
+      }
+      if (typeof localize === 'function') localize(result);
+    };
+    subject?.addEventListener('change', update);
+    month.addEventListener('change', update);
+    update();
+  }
+
+  window.DOSIJE_MEDIA_FREQUENCY_VIEW = {actorRows, publisherRows, renderActor, renderMedia, bindActor, bindMedia, caseCoverageRows, renderCaseCoverage, bindCaseCoverage};
 })();
