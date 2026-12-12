@@ -9,8 +9,8 @@
  "registryProfiles": 69101,
  "registryConnections": 4731,
  "compactedMB": 29.8,
- "copiedMB": 722.4,
- "totalMB": 825.9,
+ "copiedMB": 721.7,
+ "totalMB": 825.2,
  "paths": [
   "actor-metrics.js",
   "all-images-contained.css",
