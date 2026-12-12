@@ -516,6 +516,7 @@
     if(focusPanel){const title=document.getElementById('home-map-panel-title');if(title)title.focus();}
   }
   function enhanceHome() {
+    if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0])window.DOSIJE_HOME_CORPUS?.mount(app);
     const intro=document.querySelector('.intro');if(!intro)return;
     intro.classList.add('atlas-summary');
     document.querySelectorAll('.intro .stat span').forEach((label,i)=>{label.textContent=['ПРОФИЛА У ПРЕГЛЕДУ','ДОСИЈЕА','ИЗВОРА'][i];});

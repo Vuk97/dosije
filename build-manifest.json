@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 19110,
+ "files": 19111,
  "sharePages": 5183,
  "casePages": 146,
  "subjectPages": 3562,
@@ -18794,6 +18794,7 @@
   "finance-data.js",
   "findings-data.js",
   "headline-events-data.js",
+  "home-corpus.js",
   "home-first-data.js",
   "home-first.js",
   "home-graph.css",
