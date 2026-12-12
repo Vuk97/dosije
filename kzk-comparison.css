@@ -1,0 +1,10 @@
+/* Composes with the evidence-chain stylesheet. Independent columns, not aligned rows. */
+.kzk-compare-columns{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.kzk-compare-columns h4{margin:0 0 .8rem;font-size:1.1rem}
+.kzk-compare-columns h5{margin:.15rem 0 .4rem;font-size:1rem}
+.kzk-compare-date{color:#c6d5e8;font-variant-numeric:tabular-nums}
+@media(max-width:52rem){.kzk-compare-columns{grid-template-columns:minmax(0,1fr)}}
+.kzk-compare-original summary{cursor:pointer;line-height:1.5}
+.kzk-compare-original summary:focus-visible{outline:3px solid #ffdb86;outline-offset:3px}
+.kzk-compare-original small{color:#c6d5e8}
+.kzk-compare-original .evidence-chain-source-list{display:flex;flex-wrap:wrap;gap:.35rem .9rem;list-style:none;padding-left:0}

@@ -1,0 +1,58 @@
+.investigation-evidence {
+  display: grid;
+  gap: .8rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+.investigation-evidence h3,
+.investigation-evidence h4,
+.investigation-evidence h5,
+.investigation-evidence p { margin: 0; }
+.investigation-evidence__subject { font-weight: 700; }
+.investigation-evidence__muted,
+.investigation-evidence__date { font-size: .87rem; }
+.investigation-evidence > section {
+  display: grid;
+  gap: .55rem;
+  padding-block-start: .75rem;
+  border-block-start: 1px solid currentColor;
+  min-width: 0;
+}
+.investigation-evidence h5 { margin-block-start: .45rem; }
+.investigation-evidence ul,
+.investigation-evidence ol { margin: 0; padding-inline-start: 1.35rem; }
+.investigation-evidence li { padding-block: .35rem; }
+.investigation-evidence li + li { border-block-start: 1px dotted currentColor; }
+.investigation-evidence a { text-decoration: underline; text-underline-offset: .15em; }
+.investigation-evidence a:focus-visible { outline: 2px solid currentColor; outline-offset: .2em; }
+.investigation-evidence time { font-variant-numeric: tabular-nums; }
+.investigation-evidence > section[hidden] { display: none; }
+.investigation-evidence__tabs {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .28rem;
+  min-width: 0;
+}
+.investigation-evidence__tabs button {
+  min-height: 2.75rem;
+  overflow-wrap: anywhere;
+  padding: .48rem .35rem;
+  border: 1px solid var(--iw-line, currentColor);
+  border-radius: .3rem;
+  background: var(--iw-field, transparent);
+  color: inherit;
+  font: 700 .84rem/1.25 system-ui,sans-serif;
+  cursor: pointer;
+}
+.investigation-evidence__tabs button[aria-selected='true'] {
+  border-color: var(--iw-green, currentColor);
+  color: var(--iw-green, inherit);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.investigation-evidence [role='tab']:focus-visible,
+.investigation-evidence [role='tabpanel']:focus-visible {
+  outline: 2px solid var(--iw-gold, currentColor);
+  outline-offset: .2rem;
+}

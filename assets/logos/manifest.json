@@ -1,0 +1,99 @@
+{
+  "entries": [
+    {
+      "entityIds": [
+        "skupstina",
+        "national-assembly-serbia"
+      ],
+      "file": "assets/logos/parliament.png",
+      "sourceUrl": "https://www.parlament.gov.rs/images/basic/logo_cir.png",
+      "pageUrl": "https://www.parlament.gov.rs/",
+      "format": "PNG",
+      "bytes": 28883,
+      "accessedAt": "2026-10-24T16:46:19Z"
+    },
+    {
+      "entityIds": [
+        "vlada",
+        "government-serbia",
+        "serbia-government"
+      ],
+      "file": "assets/logos/government.webp",
+      "sourceUrl": "https://www.srbija.gov.rs/img/logo_60x120-2.webp",
+      "pageUrl": "https://www.srbija.gov.rs/",
+      "format": "WebP",
+      "bytes": 12804,
+      "accessedAt": "2026-10-24T16:46:19Z"
+    },
+    {
+      "entityIds": [
+        "ombudsman"
+      ],
+      "file": "assets/logos/ombudsman.png",
+      "sourceUrl": "https://ombudsman.rs/images/logo_ZG.png",
+      "pageUrl": "https://www.ombudsman.rs/",
+      "format": "PNG",
+      "bytes": 18599,
+      "accessedAt": "2026-10-24T16:46:19Z"
+    },
+    {
+      "entityIds": [
+        "eps"
+      ],
+      "file": "assets/logos/eps.png",
+      "sourceUrl": "https://www.eps.rs/_catalogs/masterpage/SNABDEVANJE/Design/img/logo-eps-color.png",
+      "pageUrl": "https://www.eps.rs/",
+      "format": "PNG",
+      "bytes": 6497,
+      "accessedAt": "2026-10-24T16:46:19Z"
+    },
+    {
+      "entityIds": [
+        "telekom-srbija"
+      ],
+      "file": "assets/logos/telekom-srbija.png",
+      "sourceUrl": "https://telekomsrbija.com/wp-content/uploads/2022/10/telekom-logo-1-1-300x43.png",
+      "pageUrl": "https://telekomsrbija.com/",
+      "format": "PNG",
+      "bytes": 5157,
+      "accessedAt": "2026-10-24T16:46:19Z"
+    },
+    {
+      "entityIds": [
+        "predsednistvo"
+      ],
+      "file": "assets/logos/presidency.svg",
+      "sourceUrl": "https://www.predsednik.rs/static/images/logo-cir.svg",
+      "pageUrl": "https://www.predsednik.rs/",
+      "format": "SVG",
+      "bytes": 596572,
+      "accessedAt": "2026-10-24"
+    }
+  ],
+  "missing": [
+    {
+      "entityId": "predsednistvo",
+      "reason": "Official homepage logo is SVG at https://www.predsednik.rs/static/images/logo-cir.svg (596572 bytes), above the 250 KB per-asset limit; no smaller official logo was observed."
+    },
+    {
+      "entityId": "apr",
+      "reason": "No APR entity ID exists in entities.json, so an official APR logo cannot be mapped to a canonical graph entity."
+    },
+    {
+      "entityId": "rem",
+      "reason": "No REM entity ID exists in entities.json, so an official REM logo cannot be mapped to a canonical graph entity."
+    },
+    {
+      "entityId": "dri",
+      "reason": "Official site https://www.dri.rs/ returned HTTP 403 during asset discovery."
+    },
+    {
+      "entityId": "tok",
+      "reason": "Official site https://www.tok.jt.rs/ returned HTTP 403 during asset discovery."
+    },
+    {
+      "entityId": "police-ministry",
+      "reason": "Official site https://www.mup.gov.rs/ reset the connection during asset discovery."
+    }
+  ]
+}

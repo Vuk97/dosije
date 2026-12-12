@@ -1,0 +1,11 @@
+img {
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+  border-radius: 0 !important;
+}
+
+.scene-figure.person { border-radius: 10px; }
+.directory-shell .directory-emblem.person:has(img),
+.atlas-actor-image:has(img),
+.gdisc:has(img) { border-radius: 4px; }

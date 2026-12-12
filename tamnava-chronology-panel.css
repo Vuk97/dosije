@@ -1,0 +1,13 @@
+.tamnava-chronology {
+  border-block-start: 1px solid currentColor;
+  padding-block: .8rem;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.tamnava-chronology :is(h2,h3,p) { margin: 0 0 .45rem; }
+.tamnava-chronology ul { margin: .4rem 0; padding-inline-start: 1.2rem; }
+.tamnava-chronology > ul > li { padding-block: .35rem; }
+.tamnava-chronology > ul > li + li { border-block-start: 1px dotted currentColor; }
+.tamnava-chronology__metadata { font-size: .9em; }
+.tamnava-chronology__citations a { text-decoration: underline; text-underline-offset: .15em; }
+.tamnava-chronology__citations a:focus-visible { outline: 2px solid currentColor; outline-offset: .2em; }

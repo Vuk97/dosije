@@ -1,0 +1,10 @@
+.case-research-flow{margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid currentColor;border-radius:.5rem;overflow-wrap:anywhere}
+.case-research-flow-summary{display:flex;flex-wrap:wrap;gap:1rem;font-weight:600;margin:1rem 0}
+.case-research-flow-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.case-research-flow-columns>section{min-width:0}
+.case-research-flow ol{padding-inline-start:1.4rem}
+.case-research-flow li{margin-bottom:1.2rem}
+.case-research-flow details{padding:.65rem 0}
+.case-research-flow summary{cursor:pointer;font-weight:600}
+.case-research-flow a:focus-visible,.case-research-flow summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:760px){.case-research-flow-columns{grid-template-columns:minmax(0,1fr)}}

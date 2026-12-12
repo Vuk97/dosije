@@ -1,0 +1,9 @@
+.iw .iw__compare:not([hidden]) { margin-block: 1rem; padding: clamp(.7rem,2vw,1.15rem); }
+.iw .ic__columns { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:.6rem; }
+.iw .ic__group { min-inline-size:0; border:1px solid var(--iw-line); padding:.7rem; margin-block:.55rem; overflow-wrap:anywhere; }
+.iw .ic__group h3,.iw .ic__group h4,.iw .ic__name { color:var(--iw-ink); }
+.iw .ic__note { color:var(--iw-muted); margin-block:.25rem; }
+.iw .ic__group a { color:var(--iw-green); text-decoration:underline; text-underline-offset:.2em; }
+.iw .ic__group ul { padding-inline-start:1.1rem; }
+.iw .ic__group li { margin-block:.35rem; }
+@media (max-width:42rem) { .iw .ic__columns { grid-template-columns:minmax(0,1fr); } }

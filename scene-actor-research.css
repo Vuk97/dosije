@@ -1,0 +1,6 @@
+.actor-research-flow{padding:clamp(1rem,3vw,2rem);margin:1rem 0;border:1px solid currentColor;border-radius:.5rem;overflow-wrap:anywhere;min-width:0}
+.actor-research-flow li{margin-bottom:1rem}
+.actor-research-flow ol,.actor-research-flow ul{padding-inline-start:1.4rem}
+.actor-research-flow details{margin:.75rem 0}
+.actor-research-flow summary{cursor:pointer;font-weight:600}
+.actor-research-flow a:focus-visible,.actor-research-flow summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}

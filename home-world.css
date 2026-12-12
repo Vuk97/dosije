@@ -1,0 +1,80 @@
+.home-world{--world-bg:#102c2c;--world-deep:#0b2023;--world-mint:#b9ddbd;--world-gold:#e0bd79;--world-paper:#e8eadb;color:#e8eadb;background:var(--world-deep);overflow:hidden}
+.home-world a{color:inherit;text-decoration:none}.home-world a:focus-visible,.home-world button:focus-visible{outline:3px solid #efd08a;outline-offset:3px}.world-kicker{display:block;font:700 .67rem/1.4 system-ui,sans-serif;letter-spacing:.14em;color:var(--world-mint)}
+.world-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);gap:clamp(2rem,5vw,5rem);padding:clamp(2rem,5vw,5rem);background:linear-gradient(90deg,rgba(10,31,33,.97),rgba(10,31,33,.84) 55%,rgba(10,31,33,.62)),url('assets/istrazivacki-grad.webp') center/cover}.world-hero-copy,.world-hero-console{position:relative;z-index:1}.world-hero h1{font:800 clamp(3rem,6vw,6rem)/.96 system-ui,sans-serif;letter-spacing:-.055em;margin:1.1rem 0;color:#f3f3e6}.world-hero h1 em{font-style:normal;color:var(--world-mint)}.world-hero-copy>p{max-width:48ch;line-height:1.7;color:#c5d6ca}.world-search{display:flex;align-items:center;gap:1rem;width:min(100%,36rem);margin-top:1.8rem;padding:1rem 1.2rem;border:0;border-radius:4px;background:#e8eddd;color:#17392f;text-align:left;font-weight:700}.world-search span{flex:1}.world-hero-counts{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:2rem;color:#c6d6c9;font-size:.75rem}.world-hero-counts strong{display:block;font-size:1.3rem;color:#f4f4e7}.world-hero-console{align-self:center;border:1px solid #6f8b79;background:#102c29e8;padding:1.3rem;box-shadow:0 20px 55px #06181566}.world-hero-console>a{display:flex;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid #557467;color:var(--world-gold)}.world-hero-console>a:last-child{border:0}.world-hero-console>a>b{font-size:.7rem;color:#94b3a0}.world-hero-console>a>span{flex:1}.world-hero-console strong,.world-hero-console small{display:block}.world-hero-console strong{font-size:1rem;color:#eff2e4}.world-hero-console small{margin-top:.3rem;color:#b7cbbc}.world-hero-console>a:hover strong{color:var(--world-gold)}.world-hero-foot{grid-column:1/-1;border-top:1px solid #658073;padding-top:1rem;font-size:.72rem;color:#c3d4c7}
+.world-map-intro,.world-chronicle,.world-people,.world-method-panel{padding:clamp(2rem,5vw,4rem)}.world-map-intro{padding-bottom:1rem}.world-map-intro h2,.world-section-head h2,.world-method-panel h2{font:800 clamp(2rem,4vw,3.5rem)/1.05 system-ui,sans-serif;letter-spacing:-.04em;color:#f0f2e4;margin:.6rem 0}.world-map-intro p,.world-section-head p{color:#bfd0c2;line-height:1.6;max-width:62ch}.home-world .home-map{margin:0 clamp(1rem,5vw,4rem) 0;border:1px solid #739182;background:#e9ecdf;color:#20362e}.home-world .home-map-head{background:#dfe8d7}.home-world .home-map-head h2{color:#1a382f}.home-world .home-map-head p{font-size:.8rem;line-height:1.6;color:#486155}.home-world .home-map-canvas{background-color:#e3ebdc;background-image:radial-gradient(#a8beaa .8px,transparent .8px)}.home-world .home-map-panel,.home-world .home-map-foot,.home-world .home-map-text{background:#edf0e6;color:#20362e}.home-world .home-map a,.home-world .home-map button{color:#244d3c}.home-world .home-map .home-panel-note,.home-world .home-map .power-period-note,.home-world .home-map .home-map-count{color:#516759}.home-world .home-map .power-source{color:#244d3c}.home-world .home-map-text summary{color:#405c4d}
+.world-chronicle{background:#173c36}.world-section-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2rem}.world-section-head>a,.world-case-cover>a,.world-method-panel>a{color:var(--world-gold);font-weight:700;white-space:nowrap}.world-case-board{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr);border:1px solid #688678}.world-case-cover{background:#102d2a;padding:clamp(1.5rem,3vw,2.6rem)}.world-case-cover h3{font:700 clamp(1.6rem,3vw,2.6rem)/1.1 system-ui,sans-serif;letter-spacing:-.03em;margin:1rem 0;color:#f0f2e5}.world-case-cover p{line-height:1.6;color:#cfdbcf}.world-case-cover small{display:block;color:#a9c0ad;margin-top:1rem}.world-case-cover .world-unknown{border-left:2px solid var(--world-gold);padding-left:1rem;font-size:.8rem}.world-case-cover>a{display:inline-block;margin-top:1rem}.world-timeline{list-style:none;margin:0;padding:1rem 2rem;background:#dfe9da;color:#18372e}.world-timeline li{display:grid;grid-template-columns:2rem 1fr;gap:1rem;padding:1.2rem 0;border-bottom:1px solid #b8cbb9}.world-timeline li:last-child{border:0}.world-step{width:1.8rem;height:1.8rem;border:1px solid #7b9a85;border-radius:50%;display:grid;place-items:center;font-size:.65rem;font-weight:700}.world-timeline time{font-weight:700;color:#52715c;font-size:.75rem}.world-timeline p{line-height:1.55;margin:.5rem 0;font-size:.9rem}.world-sources{display:flex;flex-wrap:wrap;gap:.8rem}.world-sources a{font-size:.7rem;text-decoration:underline;color:#315a45}.world-method{font-size:.72rem;line-height:1.6;color:#b5cabb;margin-top:1rem}.world-case-index{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #688678;margin-top:2rem}.world-case-index a{position:relative;padding:1.2rem;border-right:1px solid #688678}.world-case-index a:last-child{border:0}.world-case-index span,.world-case-index strong,.world-case-index small{display:block}.world-case-index span{font-size:.65rem;color:#b9d9bc}.world-case-index strong{margin:.6rem 1rem .5rem 0;color:#f0f3e5}.world-case-index small{color:#aec5b3}.world-case-index b{position:absolute;right:1rem;top:1rem;color:var(--world-gold)}
+.world-people{background:#102c2c}.world-person-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}.world-person{display:flex;gap:1rem;align-items:center;padding:1rem;border:1px solid #628173;background:#173d37}.world-person:hover,.world-case-index a:hover{border-color:#e0bd79}.world-person-number{color:#a9c6b0;font-size:.7rem}.world-person img{width:4rem;height:4rem;object-fit:cover;object-position:top;border-radius:50%;border:2px solid #a1c6a6}.world-person>span:nth-of-type(2){flex:1}.world-person strong,.world-person small,.world-person em{display:block}.world-person strong{color:#f1f2e6}.world-person small{margin:.2rem 0;color:#c5d7c7;line-height:1.4}.world-person em{font-size:.7rem;font-style:normal;color:#a9c9ad}.world-person>b{color:var(--world-gold)}.world-method-panel{background:#dce7d7;color:#1e3e32}.world-method-panel .world-kicker{color:#4e765e}.world-method-panel h2{color:#183b2f}.world-method-panel p{max-width:75ch;line-height:1.7}.world-method-panel>a{display:inline-block;margin-top:1rem;color:#315c42}
+.world-hero-console>button{display:flex;align-items:center;gap:1rem;width:100%;padding:1rem 0;border:0;border-bottom:1px solid #557467;background:transparent;color:var(--world-gold);text-align:left;font:inherit;cursor:pointer}.world-hero-console>button>b{font-size:.7rem;color:#94b3a0}.world-hero-console>button>span{flex:1}.world-hero-console>button strong,.world-hero-console>button small{display:block}.world-hero-console>button strong{font-size:1rem;color:#eff2e4}.world-hero-console>button small{margin-top:.3rem;color:#b7cbbc}.world-hero-console>button:hover strong{color:var(--world-gold)}
+@media(max-width:800px){.world-hero{grid-template-columns:1fr}.world-hero-foot{grid-column:auto}.world-section-head{align-items:start;flex-direction:column}.world-case-board{grid-template-columns:1fr}.world-case-index{grid-template-columns:1fr}.world-case-index a{border-right:0;border-bottom:1px solid #688678}.world-person-list{grid-template-columns:1fr}.home-world .home-map{margin-left:1rem;margin-right:1rem}}
+.world-hero-console>button{display:flex;align-items:center;gap:1rem;width:100%;padding:1rem 0;border:0;border-bottom:1px solid #557467;background:transparent;color:var(--world-gold);text-align:left;cursor:pointer}.world-hero-console>button>b{font-size:.7rem;color:#94b3a0}.world-hero-console>button>span{flex:1}
+
+/* Почетне мапе користе своје локалне токене, без промене осталих страница. */
+.home-world #war-map,.home-world #home-map,.home-world #home-power-map{
+  --ink:#eaf0e2;--paper:#102d2b;--light:#183c35;--muted:#c1d4c3;--line:#577a68;--red:#e6c483;--green:#aad8b6;
+  color:var(--ink)
+}
+.home-world #war-map{margin:0 clamp(1rem,5vw,4rem) 1rem;border:1px solid #739182;background:#102d2b;box-shadow:0 14px 32px #06181544}
+.home-world #war-map .wm-hud{background:#173e36;border-color:#739182}
+.home-world #war-map .wm-stage,.home-world #war-map.wm-full .wm-stage{background:#102e2c;border-color:#739182}
+.home-world #war-map .wm-roads .wm-edge{stroke:#a6c7ad;stroke-opacity:.8}
+.home-world #war-map .wm-roads .wm-edge.claimed{stroke:#efbd83;stroke-opacity:.9}
+.home-world #war-map .wm-chip svg line{stroke:#a6c7ad}
+.home-world #war-map .wm-chip svg line.claimed{stroke:#efbd83}
+.home-world #war-map .wm-stage-legend{background:#173c36ed}
+.home-world #war-map .wm-plate{background:#204b40;border-color:#82a88d;box-shadow:4px 4px 0 #06181577}
+.home-world #war-map .wm-plate-icon .wm-ic{filter:brightness(1.7) saturate(.8)}
+.home-world #war-map .wm-shield-name,.home-world #war-map .wm-bust-name{color:#ecf1e4;background:#102d2bed}
+.home-world #war-map .wm-lead-tag{background:#d6bd85;color:#17362e}
+.home-world #war-map .wm-mark{background:#173c36;color:#f0d69b;border-color:#e6c483}
+.home-world #war-map .wm-selected{box-shadow:0 0 0 3px #102d2b,0 0 0 6px #efd18f,4px 4px 0 #06181577!important}
+.home-world #war-map .wm-bust.wm-selected .wm-medal,.home-world #war-map .wm-bust.wm-selected.wm-hub{box-shadow:0 0 0 3px #102d2b,0 0 0 6px #efd18f}
+.home-world #war-map .wm-tool:hover,.home-world #war-map .wm-full-close:hover,.home-world #war-map a.wm-more:hover{background:#e6c483;color:#16372e}
+.home-world #war-map a.wm-more:hover span{color:#16372e}
+.home-world #war-map .wm-card{background:#173c36;border-color:#a9c7ad;box-shadow:5px 6px 0 #06181588}
+.home-world #war-map .wm-card-row.wm-warn{color:#f0d69b}
+.home-world #war-map .wm-card-row.wm-ok{color:#bce3bd}
+.home-world #war-map :is(button,a,[role="button"]):focus-visible{outline:3px solid #efd18f;outline-offset:3px}
+
+.home-world #home-map{background:#102d2b;border-color:#739182}
+.home-world #home-map .home-map-head,.home-world #home-map .home-map-panel,.home-world #home-map .home-map-foot,.home-world #home-map .home-map-text{background:#173c36;color:#eaf0e2}
+.home-world #home-map .home-map-head h2{color:#f0f2e4}
+.home-world #home-map .eyebrow{color:#e6c483}
+.home-world #home-map .home-map-text summary{color:#c1d4c3}
+.home-world #home-map .home-map-head p,.home-world #home-map .home-panel-note,.home-world #home-map .power-period-note,.home-world #home-map .home-map-count,.home-world #home-map .home-panel-bio,.home-world #home-map .home-panel-counts,.home-world #home-map .home-map-textlist small,.home-world #home-map .power-source small,.home-world #home-map .power-date small{color:#c1d4c3}
+.home-world #home-map .home-map-canvas{background-color:#102e2c;background-image:radial-gradient(#527763 .8px,transparent .8px)}
+.home-world #home-map .power-orbit{stroke:#719981}
+.home-world #home-map .graph-edge{stroke:#a6c7ad}
+.home-world #home-map .graph-edge.attributed{stroke:#efbd83}
+.home-world #home-map .graph-edge.selected{stroke:#f3d48c}
+.home-world #home-map .power-node-card{fill:#214b40;stroke:#9abb9f}
+.home-world #home-map .center .power-node-card{fill:#315f4d;stroke:#c4ddbd}
+.home-world #home-map .selected .power-node-card,.home-world #home-map .edge-end .power-node-card,.home-world #home-map .power-node:hover .power-node-card,.home-world #home-map .power-node:focus .power-node-card{fill:#315f4d;stroke:#f1d391}
+.home-world #home-map .power-node-name{fill:#f0f3e6}.home-world #home-map .power-node-type{fill:#c1d4c3}
+.home-world #home-map .power-avatar{fill:#a6c5a6}.home-world #home-map .power-initials{fill:#17372d}
+.home-world #home-map .home-edge-verb{fill:#f0f3e6;stroke:#102e2c}
+.home-world #home-map :is(a,button){color:#e6efdE}.home-world #home-map .text-link{color:#f1d391;border-color:#f1d391}
+.home-world #home-map :is(.home-panel-case,.power-date,.power-outcome){background:#214b40;color:#eaf0e2;border-color:#739182}
+.home-world #home-map .home-panel-close,.home-world #home-map .button{background:#254e40;border-color:#9abb9f;color:#f0f2e4}
+.home-world #home-map .button:hover,.home-world #home-map .home-panel-close:hover{background:#e6c483;color:#17372d}
+.home-world #home-map :is(button,a,summary,[role="button"],#home-map-canvas):focus-visible{outline:3px solid #efd18f;outline-offset:3px}
+.home-world #home-map .power-node:focus-visible .power-node-card{stroke:#efd18f;stroke-width:4}
+
+.home-world #home-power-map{margin:0;padding:clamp(2rem,5vw,4rem);background:#102c2c}
+.home-world #home-power-map .hg-chart-card{background:#183c35}
+.home-world #home-power-map .hg-bar-track{background:#315a4a}
+.home-world #home-power-map .hg-note{background:#25483a;color:#eaf0e2}
+.home-world #home-power-map .hg-node-label{fill:#eaf0e2}
+.home-world #home-power-map .hg-node-count{paint-order:stroke;stroke:#173c36;stroke-width:2px}
+.home-world #home-power-map .hg-atlas svg line{stroke:#abc8b1}
+.home-world #home-power-map a{color:inherit}.home-world #home-power-map :is(.hg-card-more,.hg-strong-n,.hg-step-no,.hg-biglink em,.hg-chip b){color:#e6c483}
+.home-world #home-power-map :is(a,button,[role="button"]):focus-visible{outline:3px solid #efd18f;outline-offset:3px}
+.home-world #home-power-map .hg-node:focus-visible circle{stroke:#efd18f;stroke-width:4px}
+@media(max-width:640px){.home-world #war-map{margin:0 1rem 1rem}.home-world #war-map .wm-tool{min-height:36px}.home-world #home-power-map{padding:2rem 1rem}}
+.world-person-fallback{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:#395f4f;color:#f2efdc;font-weight:800;flex:none}
+
+/* И остале везе остају читљиве када је једна изабрана. */
+.home-world #home-map .power-graph.has-edge-selection .graph-edge:not(.selected){opacity:.5}
+.home-world #home-map .power-graph.has-edge-selection .power-node:not(.edge-end){opacity:.72}
+.home-world #home-map .power-graph .graph-edge.selected{stroke:#f3d48c;opacity:1}
+.home-world #home-map .power-node-name{fill:#f7f8ed}
+.home-world #home-map .power-node-type{fill:#d5e7d5}

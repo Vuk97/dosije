@@ -1,0 +1,28 @@
+.corpus-atlas{max-width:76rem;margin-inline:auto;line-height:1.5;overflow-wrap:anywhere}
+.corpus-atlas nav ul{list-style:none;padding:0;display:flex;gap:.75rem;flex-wrap:wrap}
+.corpus-atlas :is(summary,a,button){min-block-size:44px}
+.corpus-atlas a{display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.17em}
+.corpus-atlas a[aria-current]{font-weight:750}
+.corpus-atlas :is(a,button,input,summary):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.corpus-atlas-clusters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;padding:0;list-style:none}
+.corpus-atlas-clusters li{min-inline-size:0}
+.corpus-atlas-clusters details{height:100%;border:1px solid currentColor;border-radius:.5rem;padding:.5rem .8rem}
+.corpus-atlas-clusters summary{cursor:pointer}
+.corpus-atlas-clusters meter{display:block;width:100%;height:.65rem}
+.corpus-atlas input{max-inline-size:100%;min-block-size:44px}
+@media(max-width:44rem){.corpus-atlas-clusters{grid-template-columns:minmax(0,1fr)}}
+@media(forced-colors:active){.corpus-atlas-clusters meter{forced-color-adjust:auto}}
+.corpus-atlas-clusters>li{border:1px solid currentColor;border-radius:.5rem;padding:.65rem .85rem}
+.corpus-atlas-clusters li p{margin-block:.2rem .55rem}
+.corpus-atlas-clusters details{height:auto;border:0;padding:0}
+.corpus-atlas-clusters dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .8rem}
+.corpus-atlas-clusters dd{margin:0;text-align:end}
+.atlas-coverage{overflow-wrap:anywhere}
+.atlas-coverage select{min-block-size:44px;max-inline-size:100%}
+.atlas-coverage select:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.atlas-coverage form{display:flex;flex-wrap:wrap;gap:.5rem}
+.atlas-coverage ol{list-style:none;padding:0}
+.atlas-coverage ol li{border-block-end:1px solid currentColor;padding-block:.2rem .45rem}
+.atlas-coverage meter{display:block;inline-size:100%;max-inline-size:30rem}
+.atlas-concentration{border:1px solid currentColor;padding:.65rem 1rem}
+.atlas-concentration ul{padding-inline-start:1.25rem}

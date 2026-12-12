@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f3eb">
+<meta name="description" content="Истражите људе, институције, новац, медије и предмете кроз време, изворе и отворена питања.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Досије">
+<meta property="og:title" content="Досије | Јавност има право да зна">
+<meta property="og:description" content="Истражите људе, институције, новац, медије и предмете кроз време, изворе и отворена питања.">
+<meta property="og:url" content="https://vuk97.github.io/dosije/">
+<meta property="og:image" content="https://vuk97.github.io/dosije/assets/preview/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Досије | Јавност има право да зна">
+<meta name="twitter:description" content="Истражите људе, институције, новац, медије и предмете кроз време, изворе и отворена питања.">
+<meta name="twitter:image" content="https://vuk97.github.io/dosije/assets/preview/default.png">
+<title>Досије | Јавност има право да зна</title>
+<link rel="stylesheet" href="dosije-start.css">
+<script src="dosije-start.js" defer></script>
+</head>
+<body>
+<header><a href="start.html" class="brand" aria-label="Досије, насловна">досије<span>.</span></a><a href="index.html#/" id="full-app">Отвори пуну базу</a></header>
+<main>
+  <section id="cold-home" aria-labelledby="main-title">
+    <p class="kicker">Независна база јавне одговорности</p>
+    <h1 id="main-title">Јавност има право да зна.</h1>
+    <p>Пронађите човека, организацију или предмет. Проверите изворе и пратите везе у пуној бази.</p>
+    <form id="catalog-search" role="search" hidden>
+      <label for="catalog-query">Претрага јавног каталога</label>
+      <div class="search-line"><input id="catalog-query" data-cold-query aria-describedby="catalog-scope" type="search" required maxlength="160" placeholder="Име, организација или назив предмета"><button>Претражи</button></div>
+      <p class="scope" id="catalog-scope">Претрага обухвата називе у каталогу, не и текстове чланака или изворе.</p>
+    </form>
+    <p id="catalog-status" role="status"></p>
+    <ul id="catalog-results" aria-label="Резултати претраге" hidden></ul>
+    <noscript><p>За брзу претрагу је потребан JavaScript.</p></noscript>
+  </section>
+  <section id="cold-case" aria-labelledby="cold-case-title" hidden>
+    <p class="kicker">Предмет · Преглед јавног каталога</p>
+    <h1 id="cold-case-title">Преглед предмета</h1>
+    <p id="cold-case-status" role="status">Учитавање каталога…</p>
+    <p id="cold-case-note" hidden>Овај преглед приказује само назив предмета. Отворите пуну базу за изворе, хронологију и везе.</p>
+    <p id="cold-case-actions" hidden><a id="cold-open-case">Отвори пун предмет и изворе</a> · <a id="cold-open-network" data-cold-open-network>Отвори мрежу веза</a></p>
+    <p><a id="cold-back" href="start.html">Назад на претрагу</a></p>
+  </section>
+  <nav aria-label="Истражи пуну базу">
+    <h2>Истражи базу</h2>
+    <ul>
+      <li><a href="index.html#/slucajevi">Предмети</a></li>
+      <li><a href="index.html#/ljudi">Људи</a></li>
+      <li><a href="index.html#/subjekti">Организације</a></li>
+      <li><a href="index.html#/izvori">Извори</a></li>
+      <li><a href="index.html#/mreza">Мрежа веза</a></li>
+      <li><a href="index.html#/hronologija">Хронологија</a></li>
+      <li><a href="index.html#/novac">Новац</a></li>
+      <li><a href="index.html#/imovina">Имовина</a></li>
+      <li><a href="index.html#/mediji">Медији</a></li>
+      <li><a href="index.html#/istrazivanje">Истраживање</a></li>
+      <li><a href="index.html#/trag">Истражи везе</a></li>
+      <li><a href="index.html#/metodologija">Методологија</a></li>
+    </ul>
+    <details>
+      <summary>Још одељака</summary>
+      <ul>
+        <li><a href="index.html#/opstine">Општине</a></li>
+        <li><a href="index.html#/signali">Питања</a></li>
+        <li><a href="index.html#/tragovi">Предлози веза</a></li>
+        <li><a href="index.html#/nalazi">Сумње и налази</a></li>
+        <li><a href="index.html#/optuzeni">Јавна одговорност</a></li>
+        <li><a href="index.html#/registar">Регистар</a></li>
+        <li><a href="index.html#/revizija">Ревизија</a></li>
+        <li><a href="index.html#/radni-sto">Мој радни сто</a></li>
+        <li><a href="index.html#/doprinesi">Допринеси</a></li>
+      </ul>
+    </details>
+  </nav>
+</main>
+</body>
+</html>

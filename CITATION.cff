@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Ако користите Досије у истраживању или новинарском раду, наведите га овако. If you use Dosije, please cite it as below."
+title: "Досије (Dosije): јавни истраживачки атлас"
+type: dataset
+authors:
+  - name: "Досије"
+url: "https://vuk97.github.io/dosije/"
+repository-code: "https://github.com/Vuk97/dosije"
+license: MIT
+keywords:
+  - Serbia
+  - Србија
+  - accountability
+  - public procurement
+  - corruption research
+  - open data
+  - investigative journalism
+  - knowledge graph

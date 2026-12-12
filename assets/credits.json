@@ -1,0 +1,102 @@
+[
+  {
+    "id": "parliament",
+    "file": "assets/parliament.jpg",
+    "title": "Дом_Народне_Скупштине_Србије.jpg",
+    "author": "Boris Dimitrov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B5_%D0%A1%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5.jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "mali",
+    "file": "assets/mali.jpg",
+    "title": "Siniša_Mali_(cropped_1).jpg",
+    "author": "Ministarstvo finansija Republike Srbije",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sini%C5%A1a_Mali_(cropped_1).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "vucic",
+    "file": "assets/vucic.jpg",
+    "title": "Aleksandar_Vučić_2025_(cropped).jpg",
+    "author": "Oliver Bunic",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aleksandar_Vu%C4%8Di%C4%87_2025_(cropped).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "vulin",
+    "file": "assets/vulin.jpg",
+    "title": "Aleksandar_Vulin_(cropped_1).jpg",
+    "author": "Ministry of Defence of Serbia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aleksandar_Vulin_(cropped_1).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "brnabic",
+    "file": "assets/brnabic.jpg",
+    "title": "Ana_Brnabić_in_2026_3x4_(cropped).jpg",
+    "author": "Jennifer Jacquemart/Service audiovisuel",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ana_Brnabi%C4%87_in_2026_3x4_(cropped).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "ivica-dacic",
+    "file": "assets/ivica-dacic.jpg",
+    "title": "Ivica_Dačić_(cropped).jpg",
+    "author": "European Commission",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ivica_Da%C4%8Di%C4%87_(cropped).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "boris-tadic",
+    "file": "assets/boris-tadic.jpg",
+    "title": "Boris_Tadić_(cropped).jpg",
+    "author": "European Commission",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Boris_Tadi%C4%87_(cropped).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "bojan-pajtic",
+    "file": "assets/bojan-pajtic.jpg",
+    "title": "Бојан_Пајтић_(cropped).jpg",
+    "author": "Faculty of Law, University of Novi Sad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%98%D0%B0%D0%BD_%D0%9F%D0%B0%D1%98%D1%82%D0%B8%D1%9B_(cropped).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "vojislav-kostunica",
+    "file": "assets/vojislav-kostunica.jpg",
+    "title": "Flickr_-_europeanpeoplesparty_-_EPP_Congress_Rome_2006_(68)_(cropped_2).jpg",
+    "author": "European People's Party",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_europeanpeoplesparty_-_EPP_Congress_Rome_2006_(68)_(cropped_2).jpg",
+    "downloadedAt": "2026-10-24"
+  },
+  {
+    "id": "mladjan-dinkic",
+    "file": "assets/mladjan-dinkic.jpg",
+    "title": "Mlađan_Dinkić.jpg",
+    "author": "European People's Party",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mla%C4%91an_Dinki%C4%87.jpg",
+    "downloadedAt": "2026-10-24"
+  }
+]
