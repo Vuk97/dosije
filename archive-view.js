@@ -1,0 +1,165 @@
+/* Corpus archive: every public article record in one place, metadata only.
+   Data: archive/index.json and archive/<year>.json from scripts/build_archive.py.
+   A row is [date, sourceIndex, title, url, actorIndexes, kinds]. */
+(function () {
+  'use strict';
+  const PAGE = 60;
+  const KIND_LABELS = {
+    arrest: 'хапшење', detention: 'притвор', investigation: 'истрага', indictment: 'оптужница',
+    verdict: 'пресуда', resignation: 'оставка', appointment: 'именовање', dismissal: 'разрешење',
+    election: 'избори', procurement: 'набавка', contract: 'уговор', corruption: 'корупција',
+    property: 'имовина', protest: 'протест', 'media-pressure': 'притисак на медије',
+    money: 'новац', pardon: 'помиловање', flight: 'бекство',
+  };
+  const CYR = 'абвгдђежзијклљмнњопрстћуфхцчџш';
+  const LAT = ['a','b','v','g','d','dj','e','z','z','i','j','k','l','lj','m','n','nj','o','p','r','s','t','c','u','f','h','c','c','dz','s'];
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
+  // One folding for titles and queries: Cyrillic to Latin, no diacritics, lower case.
+  function fold(text) {
+    let out = '';
+    for (const ch of String(text || '').toLowerCase()) {
+      const at = CYR.indexOf(ch);
+      out += at >= 0 ? LAT[at] : ch;
+    }
+    return out.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'dj').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  const state = { index: null, rows: null, loading: null, failed: false };
+
+  function load() {
+    if (state.loading) return state.loading;
+    state.loading = fetch('archive/index.json').then(r => {
+      if (!r.ok) throw new Error('index ' + r.status);
+      return r.json();
+    }).then(index => {
+      state.index = index;
+      return Promise.all(index.years.map(entry => fetch(`archive/${entry.year}.json`).then(r => {
+        if (!r.ok) throw new Error(entry.year + ' ' + r.status);
+        return r.json();
+      })));
+    }).then(years => {
+      const rows = [];
+      years.forEach(year => year.rows.forEach(row => rows.push({ row, key: fold(row[2]) })));
+      rows.sort((a, b) => (a.row[0] < b.row[0] ? 1 : a.row[0] > b.row[0] ? -1 : 0));
+      state.rows = rows;
+      return state;
+    }).catch(error => { state.failed = true; throw error; });
+    return state.loading;
+  }
+
+  function params() {
+    const query = location.hash.split('?')[1] || '';
+    const p = new URLSearchParams(query);
+    return { q: p.get('q') || '', akter: p.get('akter') || '', medij: p.get('medij') || '', godina: p.get('godina') || '', vrsta: p.get('vrsta') || '' };
+  }
+  function setParams(next) {
+    const p = new URLSearchParams();
+    Object.entries(next).forEach(([k, v]) => { if (v) p.set(k, v); });
+    const hash = '#/arhiva' + (p.toString() ? '?' + p.toString() : '');
+    history.replaceState(null, '', hash);
+  }
+
+  function shell() {
+    if (!document.querySelector('link[data-archive-css]')) {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet'; link.href = 'archive-view.css'; link.dataset.archiveCss = '1';
+      document.head.appendChild(link);
+    }
+    return `<section class="archive-view" data-archive-view>
+      <p class="archive-note">Чланци у којима је машина препознала јавног актера. Приказујемо само датум, медиј, наслов и линк ка оригиналу. Помен имена није доказ идентитета, радње или кривице, а покривеност медија је делимична.</p>
+      <form class="archive-controls" data-archive-form role="search">
+        <label>Наслов <input type="search" name="q" autocomplete="off" placeholder="нпр. Јовањица или jovanjica"></label>
+        <label>Актер <input name="akter-name" list="archive-actors" autocomplete="off" placeholder="име актера"></label>
+        <datalist id="archive-actors"></datalist>
+        <label>Медиј <select name="medij"><option value="">сви</option></select></label>
+        <label>Година <select name="godina"><option value="">све</option></select></label>
+        <label>Ознака <select name="vrsta"><option value="">све</option></select></label>
+        <button type="reset">Очисти</button>
+      </form>
+      <p class="archive-count" role="status" aria-live="polite">Учитава се архива…</p>
+      <ol class="archive-list" data-archive-list></ol>
+      <button type="button" class="archive-more" data-archive-more hidden>Још чланака</button>
+    </section>`;
+  }
+
+  function bind(root, { entityRoute, entities } = {}) {
+    const view = root.querySelector('[data-archive-view]');
+    if (!view) return;
+    const form = view.querySelector('[data-archive-form]');
+    const list = view.querySelector('[data-archive-list]');
+    const count = view.querySelector('.archive-count');
+    const more = view.querySelector('[data-archive-more]');
+    let shown = PAGE, matches = [];
+    load().then(({ index }) => {
+      if (!document.body.contains(view)) return;
+      const actorByName = new Map();
+      view.querySelector('#archive-actors').innerHTML = index.actors.map(([id, name]) => {
+        actorByName.set(fold(name), id);
+        return `<option value="${esc(name)}">`;
+      }).join('');
+      form.medij.insertAdjacentHTML('beforeend', index.sources.map(([name, n], i) => `<option value="${i}">${esc(name)} (${n})</option>`).join(''));
+      form.godina.insertAdjacentHTML('beforeend', index.years.map(y => `<option value="${esc(y.year)}">${esc(y.year)} (${y.count})</option>`).join(''));
+      form.vrsta.insertAdjacentHTML('beforeend', index.kinds.map(k => `<option value="${esc(k)}">${esc(KIND_LABELS[k] || k)}</option>`).join(''));
+      const actorAt = new Map(index.actors.map(([id], i) => [id, i]));
+      const p = params();
+      form.q.value = p.q; form.medij.value = p.medij; form.godina.value = p.godina; form.vrsta.value = p.vrsta;
+      if (p.akter && actorAt.has(p.akter)) form['akter-name'].value = index.actors[actorAt.get(p.akter)][1];
+
+      const route = id => {
+        const entity = entities?.get?.(id);
+        return entity && entityRoute ? entityRoute(entity) : null;
+      };
+      function actorFilter() {
+        const name = form['akter-name'].value.trim();
+        if (!name) return '';
+        const id = actorByName.get(fold(name));
+        return id || null;
+      }
+      function apply(write = true) {
+        const actorId = actorFilter();
+        const q = fold(form.q.value);
+        const words = q ? q.split(' ') : [];
+        const actorIndex = actorId ? actorAt.get(actorId) : -1;
+        const source = form.medij.value === '' ? -1 : Number(form.medij.value);
+        const year = form.godina.value, kind = form.vrsta.value;
+        matches = actorId === null ? [] : state.rows.filter(({ row, key }) =>
+          (actorIndex < 0 || row[4].includes(actorIndex)) && (source < 0 || row[1] === source)
+          && (!year || row[0].startsWith(year)) && (!kind || row[5].includes(kind))
+          && words.every(word => key.includes(word)));
+        shown = PAGE;
+        if (write) setParams({ q: form.q.value.trim(), akter: actorId || '', medij: form.medij.value, godina: year, vrsta: kind });
+        draw();
+      }
+      function draw() {
+        const total = state.index.total;
+        count.textContent = matches.length === total
+          ? `${total.toLocaleString('sr-RS')} чланака у архиви, од ${state.index.corpusArticles.toLocaleString('sr-RS')} у обрађеном корпусу.`
+          : `${matches.length.toLocaleString('sr-RS')} од ${total.toLocaleString('sr-RS')} чланака.`;
+        if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
+        list.innerHTML = matches.slice(0, shown).map(({ row }) => {
+          const [date, sourceAt, title, url, actorIdx, kinds] = row;
+          const actors = actorIdx.slice(0, 6).map(i => {
+            const [id, name] = index.actors[i];
+            const href = route(id);
+            return href ? `<a class="archive-actor" href="${esc(href)}">${esc(name)}</a>` : `<span class="archive-actor">${esc(name)}</span>`;
+          }).join('');
+          const labels = kinds.map(k => `<span class="archive-kind">${esc(KIND_LABELS[k] || k)}</span>`).join('');
+          return `<li class="archive-row"><div class="archive-meta"><time datetime="${esc(date)}">${esc(date)}</time> · ${esc(index.sources[sourceAt][0])}</div>
+            <a class="archive-title" href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(title)}</a>
+            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div></li>`;
+        }).join('') || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
+        more.hidden = matches.length <= shown;
+      }
+      let timer;
+      form.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 180); });
+      form.addEventListener('change', () => apply());
+      form.addEventListener('submit', event => { event.preventDefault(); apply(); });
+      form.addEventListener('reset', () => setTimeout(apply, 0));
+      more.addEventListener('click', () => { shown += PAGE; draw(); });
+      apply(false);
+    }).catch(() => {
+      count.textContent = 'Архива није део овог издања или није могла да се учита.';
+    });
+  }
+
+  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load };
+})();
