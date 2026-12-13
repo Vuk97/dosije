@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 27297,
+ "files": 27299,
  "sharePages": 5183,
  "casePages": 146,
  "subjectPages": 3562,
@@ -16,8 +16,8 @@
  "corpusCoverageFiles": 1,
  "routeSliceEntries": 5158,
  "routeSliceFiles": 5160,
- "copiedMB": 722.8,
- "totalMB": 892.0,
+ "copiedMB": 723.6,
+ "totalMB": 892.9,
  "paths": [
   "accessibility.css",
   "actor-chronology-scene.js",
@@ -21864,6 +21864,8 @@
   "mobile-reading.css",
   "municipality-geo-data.js",
   "municipality-map.js",
+  "namesakes-data.js",
+  "namesakes.js",
   "office-at-time-data.js",
   "office-dimensions.js",
   "organization-dimensions.json",

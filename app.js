@@ -5279,6 +5279,7 @@
   let atlasWasMobile=atlasHasMedia&&window.matchMedia('(max-width:850px)').matches;
   if(atlasHasMedia)window.addEventListener('resize',()=>{const mobile=window.matchMedia('(max-width:850px)').matches;if(mobile!==atlasWasMobile){atlasWasMobile=mobile;if(document.querySelector('.home-atlas.power-atlas'))refreshAtlasHome();}});
   setInterval(()=>{const route=location.hash.split('/')[1]||'',files=[];if(['istrazivanje','tragovi'].includes(route))files.push('research-state.js');if(route==='radni-sto')files.push('inbox.js');for(const filename of files){const script=document.createElement('script');script.src=filename;script.onload=()=>{script.remove();if(filename==='research-state.js'&&!document.querySelector('dialog[open]'))render(false);};script.onerror=()=>script.remove();document.head.append(script);}},30000);
+  window.DOSIJE_NAMESAKES?.install({revision:()=>D.meta?.revision,localize});
   render();
   maybeRefreshWholeRegistry();
 })();
