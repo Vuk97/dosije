@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml</id>
+ <title>Досије: Виши суд у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/higher-court-belgrade" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/fdbd86e9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/8cfc6e4e</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина констатовала је да је Никола Селаковић 17. новембра 2026. поднео оставку на место министра културе јер је изабран за народног послани…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/e84895e6</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На шестом рочишту изведени су писани докази; суд је одбио предлог одбране да се саслуша представник Државног правобранилаштва, наводе Еуроњуз Србија и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-23. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/a9e9d0fb</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Тужилаштво је саопштило да је Италији упутило замолницу и да је од јавних бележника, Пореске управе и градске управе за јавне приходе тражило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/4a22f996</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Виши суд у Београду првостепено је одбио Шапићеву тужбу против БИРН-а и утврдио, према БИРН-у, битну разлику између пријављене и стварне некре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-29. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/64575f4c</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На трећем рочишту Васић је, према Времену и Машини, оспорио записник са првог саслушања и негирао да је признао кривицу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=6" />
+  <summary type="text">Датум: 2026-06-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/ed5931a9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, почело је суђење; Селаковић је на почетку поступка тврдио да је предмет политички мотивисан.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=5" />
+  <summary type="text">Датум: 2026-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/df339786</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво примило је предмет од посебног одељења Вишег тужилаштва; према саопштењу, у списима није било података о ранији…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-31. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/923181a0</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: ТОК је поднео оптужни предлог против Селаковића, Јелаче, Васића и Ивановића; према БИРН-у и Форбсу Србија, Кушнерова компанија је потом објавила да се…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/bd806912</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина усвојила је посебан закон о пројекту, којим је, према Форбсу Србија и БИРН-у, и законом укинута заштита зграда Генералштаба.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-07. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/e205397a</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Агенција је Вишем јавном тужилаштву у Београду поднела кривичну пријаву, а допуну 29. августа, према саопштењу тужилаштва које преносе Б92 и N…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=1" />
+  <summary type="text">Датум: 2025-08-14. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/e9202ea2</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према Времену и Машини, ТОК је саопштио да је Горан Васић, ухапшен 12. маја, на саслушању признао радњу која му се ставља на терет; Васић је то касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=2" />
+  <summary type="text">Датум: 2025-05-14. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/2204a454</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, Влада Србије донела је одлуке којима зграде Генералштаба и део околног земљишта губе својство културног добра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11-14. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/de18bd69</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, тадашњи министар грађевинарства Горан Весић у име Владе Србије потписао је уговор са компанијом Affinity Global Development Џареда Кушнер…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=0" />
+  <summary type="text">Датум: 2024-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/4270e817</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Према БИРН-у, Агенција за спречавање корупције покренула је ванредну проверу Шапићевог извештаја о имовини и приходима.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/ff1b4ccb</id>
+  <title>Чланак у архиви: Vučić: Besmisleno je učestvovati na predsedničkim izborima, vlast će naći "10 malih satelita"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462109/vucic-besmisleno-je-ucestvovati-na-predsednickim-izborima-vlast-ce-naci-10-malih-satelita" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/fdbc4c0a</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462114/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/f4f53236</id>
+  <title>Чланак у архиви: Dve godine od prebijanja starijeg Novosađanina u policijskoj stanici: Niko nije odgovarao</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462132/dve-godine-od-prebijanja-starijeg-novosadjanina-u-policijskoj-stanici-niko-nije-odgovarao" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/f0d1278a</id>
+  <title>Чланак у архиви: Kamioni čekaju pet sati na Batrovcima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462135/kamioni-cekaju-pet-sati-na-batrovcima" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/e8720022</id>
+  <title>Чланак у архиви: Posle izbora pojačane provere imovine funkcionera: Pod lupom Šapić, Vesić i Đedović Handanović</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462075/posle-izbora-pojacane-provere-imovine-funkcionera-pod-lupom-sapic-vesic-i-djedovic-handanovic" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/da7af6ab</id>
+  <title>Чланак у архиви: Sve hladnije i hladnije, u utorak najviše 5 stpeni</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462110/sve-hladnije-i-hladnije-u-utorak-najvise-5-stpeni" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/d24cbf15</id>
+  <title>Чланак у архиви: Moraće da se sele iz državnih vila: Kako su Brnabić, Vučić i Nikolić došli do luksuznih rezidencija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462117/morace-da-se-sele-iz-drzavnih-vila-kako-su-brnabic-vucic-i-nikolic-dosli-do-luksuznih-rezidencija" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/baf4ba8e</id>
+  <title>Чланак у архиви: Za ubistvo Noe Milivojev svega 14 godina: Detalji zločina lede krv u žilama</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063912/za-ubistvo-noe-milivojev-svega-14-godina-detalji-zlocina-lede-krv-u-zilama-.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/a361df12</id>
+  <title>Чланак у архиви: Jovanov: Još sedam ili osam poslanika SNS podneće ostavke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462055/jovanov-jos-sedam-ili-osam-poslanika-sns-podnece-ostavke" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/9b56bb4d</id>
+  <title>Чланак у архиви: Novosađani danas solidarno uz porodicu Periš: Skup na Trgu slobode</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/461771/novosadjani-danas-solidarno-uz-porodicu-peris-skup-na-trgu-slobode" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/93df5416</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/90021c85</id>
+  <title>Чланак у архиви: Sud presudio u korist odbornika Kreni-Promeni u sporu protiv Informera</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sud-presudio-u-korist-odbornika-kreni-promeni-u-sporu-protiv-informera/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/7b697a99</id>
+  <title>Чланак у архиви: Slobodan univerzitet ponovo traži ostavku rektora Dejana Madića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462062/slobodan-univerzitet-ponovo-trazi-ostavku-rektora-dejana-madica" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/6ffa8e8f</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/6c29e86a</id>
+  <title>Чланак у архиви: Bačena bomba na kafić u Beogradu, nema povređenih</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462112/bacena-bomba-na-kafic-u-beogradu-nema-povredjenih" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/661f577b</id>
+  <title>Чланак у архиви: Bakić: Imamo kandidata za predsednika, naprednjaci nemaju koga da predlože</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462053/bakic-imamo-kandidata-za-predsednika-naprednjaci-nemaju-koga-da-predloze" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/64647e19</id>
+  <title>Чланак у архиви: NUNS: Pritisci na novinarku iz Kragujevca zbog izveštavanja o privatizaciji RTK moraju prestati</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462092/nuns-pritisci-na-novinarku-iz-kragujevca-zbog-izvestavanja-o-privatizaciji-rtk-moraju-prestati" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/5e0a49cd</id>
+  <title>Чланак у архиви: Delegacija EU u Srbiji: Čupić neće prisustvovati Samitu Zapadnog Balkana u Briselu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462139/delegacija-eu-u-srbiji-cupic-nece-prisustvovati-samitu-zapadnog-balkana-u-briselu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/5bafeb7b</id>
+  <title>Чланак у архиви: OSMOSMERKA: Za Beograd</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/461987/osmosmerka-za-beograd" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/55a90bd3</id>
+  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/3b87ad4a</id>
+  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-а: Sud utvrdio da je prijavio bitno drugačiju imovinu od one koju je kupio u Trstu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/aleksandar-sapic-spor-birn-sud-vila-trst/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/38037575</id>
+  <title>Чланак у архиви: Nemačka Generacija Z organizuje proteste po uzoru na srpske studente</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462084/nemacka-generacija-z-organizuje-proteste-po-uzoru-na-srpske-studente" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/3674d3fa</id>
+  <title>Чланак у архиви: Košta: Radujem se skorom sastanku sa Čupićem u Briselu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462037/kosta-radujem-se-skorom-sastanku-sa-cupicem-u-briselu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/2a9120b6</id>
+  <title>Чланак у архиви: Popović imenovan za koordinatora borbe protiv "stranog mešanja u izbore" u pokretu Jedinstvene Rusije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462038/popovic-imenovan-za-koordinatora-borbe-protiv-stranog-mesanja-u-izbore-u-pokretu-jedinstvene-rusije" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/218e65ad</id>
+  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-a zbog teksta o vili u Trstu, mora da plati i troškove suđenja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462104/sapic-izgubio-spor-protiv-birn-a-zbog-teksta-o-vili-u-trstu-mora-da-plati-i-troskove-sudjenja" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/166248bf</id>
+  <title>Чланак у архиви: Šapićev advokat optužio tužioca da radi po diktatu pokreta Kreni-promeni</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462116/sapicev-advokat-optuzio-tuzioca-da-radi-po-diktatu-pokreta-kreni-promeni" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/14af6a74</id>
+  <title>Чланак у архиви: Lepa vest za početak dana: U Novom Sadu rođene 24 bebe</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462034/lepa-vest-za-pocetak-dana-u-novom-sadu-rodjene-24-bebe" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/14a4dd9f</id>
+  <title>Чланак у архиви: Brat Dine Vučinić dobio otkaz na Novosadskom sajmu, bez zvaničnog objašnjenja zašto</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462086/brat-dine-vucinic-dobio-otkaz-na-novosadskom-sajmu-bez-zvanicnog-objasnjenja-zasto" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/103bf976</id>
+  <title>Чланак у архиви: Štimac: Blizu smo dogovora o vladi, poslanici Studentske liste kontrolisaće izvršnu vlast</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462047/stimac-blizu-smo-dogovora-o-vladi-poslanici-studentske-liste-kontrolisace-izvrsnu-vlast" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/0fe68db3</id>
+  <title>Чланак у архиви: Sutra ponovljeni izbori za nacionalne savete manjina na pet biračkih mesta u Subotici i Bujanovcu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462080/sutra-ponovljeni-izbori-za-nacionalne-savete-manjina-na-pet-birackih-mesta-u-subotici-i-bujanovcu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/0120b572</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o slučaju "zvučni top"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462058/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-slucaju-zvucni-top" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/d9e96808</id>
+  <title>Чланак у архиви: Granična policija o Radoičiću i putovanju Vulina, Popovića i Bajatovića za Moskvu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/granicna-policija-o-radoicicu-i-putovanju-vulina-popovica-i-bajatovica-za-moskvu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/d90db2ff</id>
+  <title>Чланак у архиви: Penzionisanja u vrhu vojske: Zašto su potrebne suštinske promene</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/461844/penzionisanja-u-vrhu-vojske-zasto-su-potrebne-sustinske-promene" />
+  <summary type="text">Датум: 2026-11-20. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/c14e0cf2</id>
+  <title>Чланак у архиви: Hteli da ubiju Luku Bojovića: Apelacija potvrdila presudu - evo na koliko su osuđeni!</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/hronika/vesti/1171775/luka-bojovic-presuda-osudjeni" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/bb9722b5</id>
+  <title>Чланак у архиви: Milan Radoičić dobio zabranu ulaska u BiH</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784533/milan-radoicic-zabrana-ulaska-bih" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+</feed>

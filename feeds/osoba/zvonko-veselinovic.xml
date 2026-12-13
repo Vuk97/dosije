@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/zvonko-veselinovic.xml</id>
+ <title>Досије: Звонко Веселиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/zvonko-veselinovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/zvonko-veselinovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/7326fdac</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем пошто се 15. новембра није јавио полицији у складу са мером из по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/4df081eb</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и безбедносним изворима, БиХ је 13. новембра 2026. Радоичићу забранила улазак као претњи по националну безбедност. Време је известило да је Обавештај…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-13. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/0eaf3c94</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ, који се позива на безбедносне изворе у БиХ, Звонко Веселиновић је 11. новембра 2026. преко Сарајева одлетео у Турску са српским пасошем. РСЕ наводи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-11. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/89be552e</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према Forbes Србији, Велика Британија је од децембра 2022. Радоичићу и Веселиновићу изрекла замрзавање имовине и забрану путовања у оквиру глобалних антикорупц…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/aebc8244</id>
+  <title>Нов извор: Milan Radoičić prepustio vlasništvo u šest firmi braći Veselinović</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/milan-radoicic-prepustio-vlasnistvo-u-sest-firmi-braci-veselinovic/" />
+  <summary type="text">Датум: 2023-10-10. Извор: N1 Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/d93db071</id>
+  <title>Нов извор: Treasury Targets Corruption Networks Linked to Transnational Organized Crime</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy0519" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/76098a2d</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Саопштење Трезора САД из 2021. описује повезана лица и компаније, укључујући Инкоп и Гарац инжењеринг. Приказане везе су приписане том органу и ограничене на д…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=0" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/75bad825</id>
+  <title>Функција или улога: Означен санкцијама OFAC-а по Извршној уредби 13818; објављени датум</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy0519" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/c1a51e20</id>
+  <title>Нов извор: Решење број 6/0-02-850/2019-9 о одобрењу концентрације INKOP DOO ĆUPRIJA и Novi Pazar-put d.o.o.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2020/03/18-12-2019-850-INKOP-%C4%86uprija-Novi-pazar-Put.pdf" />
+  <summary type="text">Датум: 2019-12-18. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/333d5dd6</id>
+  <title>Нов извор: Zvonko Veselinović uz Andreja Vučića u predizbornoj kampanji SNS-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/andrej-vucic-i-zvonko-veselinovic-zajedno-u-predizbornoj-kampanji/" />
+  <summary type="text">Датум: 2019-04-16. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/a0a06e18</id>
+  <title>Нов извор: Fotografije dokazuju poznanstvo Andreja Vučića i Zvonka Veselinovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/fotografije-dokazuju-poznanstvo-andreja-vucica-zvonka-veselinovica/" />
+  <summary type="text">Датум: 2019-04-15. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/55c67883</id>
+  <title>Догађај у повезаном предмету: Андреј Вучић у СНС-у: јавна активност и фотографисани сусрети са Звонком Веселиновићем: КРИК је објавио ресторанску фотографију; Веселиновић је негирао сусрет, Андреј није одговорио.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-sns-public-network-and-veselinovic-meetings?dogadjaj=1" />
+  <summary type="text">Датум: 2015-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zvonko-veselinovic/bdfdc760</id>
+  <title>Догађај у повезаном предмету: Андреј Вучић у СНС-у: јавна активност и фотографисани сусрети са Звонком Веселиновићем: Фотографија их приказује у агенцији коју је СНС ангажовао за кампању; БИРН је извео закључак о сарадњи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-sns-public-network-and-veselinovic-meetings?dogadjaj=0" />
+  <summary type="text">Датум: 2014-03. Извор: BIRN.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1.xml</id>
+ <title>Досије: Министарство просвете</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/9544ba48</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар је за Курир изјавио да је разрешење засновано на налазима градске инспекције и уз претходну сагласност покрајинског секр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-21. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/f6a5672b</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министарство просвете саопштило је да је пресуда Основног суда у Новом Саду (седиште у Бачкој Паланци) од 30. октобра 2026. у пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/be2ed588</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Покрајински секретаријат за образовање именовао је нову вршитељку дужности директора, наводи Машина.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/0c451401</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар просвете потписао је решење о разрешењу директора на основу налаза инспекције, према НС Репортеру који преноси Време; Ма…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/57aae936</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Директор је ухапшен; ОЈТ у Бачкој Паланци тражило је притвор због сумње на четири кривична дела неизвршења судске одлуке, а суд ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/e7e16fb5</id>
+  <title>Чланак у архиви: Vlada Srbije se smanjuje: Nema više „bez portfelja“?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/vlada-srbije-ministarstva-portfelji-aleksandra-stimac-aleksandar-cupic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/e50634c9</id>
+  <title>Чланак у архиви: NOVI PROTESTI U TIRANI: Studenti i građani i dalje traže ostavku Edija Rame (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/planeta/10168871/novi-protesti-studenata-i-gradjana-u-tirani" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/bac06553</id>
+  <title>Чланак у архиви: Vučević poručio Dejanu Vuku Stankoviću: Sram te bilo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784672/milos-vucevic-o-dejanu-vuku-stankovicu" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/b98d755b</id>
+  <title>Чланак у архиви: Nastavak demonstracija u Tirani: Protestanti poručili da oko ostavke Edija Rame nema pregovora</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/nastavak-protesta-u-tirani-protestanti-porucili-da-oko-ostavke-edija-rame-nema-pregovora" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/6651e2cb</id>
+  <title>Чланак у архиви: Тирана: демонстранти блокирали улице, полиција поставила водене топове</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804912/tirana-demonstranti-blokirali-ulice-policija-postavila-vodene-topove" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/412b415d</id>
+  <title>Чланак у архиви: Jake policijske snage i vodeni topovi: Novi protesti u Tirani</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/svet/svet/784721/protesti-u-tirani-edi-rama-ostavka" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/320eb092</id>
+  <title>Чланак у архиви: Sanacija krova Grafičko-medijske škole zavisi od Šapića - Vreme</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/sanacija-krova-graficko-medijske-skole-zavisi-od-sapica/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/0844a57c</id>
+  <title>Чланак у архиви: Novi protesti studenata i građana u Tirani, pojačano prisustvo policije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130080/novi-protesti-studenata-i-gradana-u-tirani" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/f5a69e69</id>
+  <title>Чланак у архиви: Danas generalni štrajk u Italiji, protesti u oko 100 gradova</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/danas-generalni-strajk-u-italiji-protesti-u-oko-100-gradova" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/cd924f3c</id>
+  <title>Чланак у архиви: Šta će biti sa nacionalnim udžbenicima: “Nova vlast da preispita izmene zakona i da razmotri stavove nastavnika”</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129989/kakva-je-buducnost-nacionalnih-udzbenika" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/bca19030</id>
+  <title>Чланак у архиви: Građevinski inspektori u Osmoj beogradskoj gimnaziji: Nadležni rekli da će odobriti sredstva za popravku krova</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/graevinski-inspektori-u-osmoj-beogradskoj-gimnaziji-nadleni-rekli-da-ce-odobriti-sredstva-za-popravku-krova/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/a9245377</id>
+  <title>Чланак у архиви: Sukobi na studentskom protestu u Rimu, napadnuto Ministarstvo prosvete</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17063763/sukobi-na-studentskom-protestu-u-rimu-napadnuto-ministarstvo-prosvete.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/8c8e8da2</id>
+  <title>Чланак у архиви: Generalni štrajk u Italiji: Najavljeni protesti u oko 100 gradova</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17062890/generalni-strajk-u-italiji-najavljeni-protesti-u-oko-100-gradova.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/4fb39ab2</id>
+  <title>Чланак у архиви: Danas generalni štrajk u Italiji, protesti u oko 100 gradova</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/129932/danas-generalni-strajk-u-italiji-protesti-u-oko-100-gradova" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/4a1396ca</id>
+  <title>Чланак у архиви: Protest studenata u Rimu: Gađali Ministarstvo prosvete</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/svet/svet/784546/protesti-italija-rim-studenti" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/41087a1b</id>
+  <title>Чланак у архиви: Kreni-promeni: U Osmoj beogradskoj gimnaziji onlajn nastava zbog prokišnjavanja krova</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kreni-promeni-u-osmoj-beogradskoj-gimnaziji-onlajn-nastava-zbog-prokisnjavanja-krova/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/38d091aa</id>
+  <title>Чланак у архиви: HAOS TOKOM STUDENTSKOG PROTESTA U RIMU: Zgrada Ministarstva gađana flašama i drugim predmetima</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1673141/haos-tokom-studentskog-protesta-rimu-zgrada-ministarstva-gadjana-flasama-drugim-predmetima" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/1abfc7bc</id>
+  <title>Чланак у архиви: Протести широм Италије, инциденти у Милану и Ђенови</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804564/protesti-sirom-italije-incidenti-u-milanu-i-denovi" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/260b1a82</id>
+  <title>Чланак у архиви: Roditelji utvrdili nepravilnosti u Četvrtoj: Škola kaže da ne izdaje salu, a fotografije pokazuju drugačije</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/roditelji-utvrdili-nepravilnosti-u-cetvrtoj-skola-kaze-da-ne-izdaje-salu-a-fotografije-pokazuju-drugacije/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/26b8a872</id>
+  <title>Чланак у архиви: Ministarstvo otkrilo detalje o povređenim učenicima OŠ "Despot Stefan Lazarević"</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129707/ministarstvo-prati-slucaj-povredenih-daka-os-despot-stefan-lazarevic" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/5b2b9197</id>
+  <title>Чланак у архиви: Pokrajinski sekretar za obrazovanje: Imenovanje v.d. direktora Jovine gimnazije za nekoliko dana</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/pokrajinski-sekretar-za-obrazovanje-imenovanje-vd-direktora-jovine-gimnazije-za-nekoliko-dana" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/c6b92e1b</id>
+  <title>Чланак у архиви: Roditelji Pete beogradske gimnazije podneli krivičnu prijavu protiv direktora</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/roditelji-pete-beogradske-gimnazije-podneli-krivicnu-prijavu-protiv-direktora-skole/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/80885ce1</id>
+  <title>Чланак у архиви: Konkurs za stipendije za nadarene učenike i studente 2026/2027: Uslovi i prijava</title>
+  <updated>2026-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/konkurs-za-stipendije-za-nadarene-ucenike-i-studente-20262027-uslovi-i-prijava/1y6xpff" />
+  <summary type="text">Датум: 2026-11-08. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/f43b0b62</id>
+  <title>Чланак у архиви: Vlast skrivala rezultate PISA testova: Svaki drugi đak ispod osnovnog nivoa</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/vlast-skrivala-rezultate-pisa-testova-svaki-drugi-djak-ispod-osnovnog-nivoa/" />
+  <summary type="text">Датум: 2026-11-05. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/ab39fb56</id>
+  <title>Чланак у архиви: Postizborni blog - 5.11.</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/postizborni-blog-5-11/" />
+  <summary type="text">Датум: 2026-11-05. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/f1f75c8e</id>
+  <title>Нов извор: Имовина и функције: Dejan Vuk Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036237-dejan-vuk-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/ed5caf48</id>
+  <title>Нов извор: Имовина и функције: Milan Đinđić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021712-milan-djindjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/e77422ad</id>
+  <title>Нов извор: Имовина и функције: Vesna Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33788-vesna-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/e53979d6</id>
+  <title>Нов извор: Имовина и функције: Saša Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43474-sasa-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/da662185</id>
+  <title>Нов извор: Имовина и функције: Anamarija Viček</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32862-anamarija-vicek" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/d378b48a</id>
+  <title>Нов извор: Имовина и функције: Marijana Dukić Mijatović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39989-marijana-dukic-mijatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/cbcd95db</id>
+  <title>Нов извор: Имовина и функције: Vladimir Savić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040275-vladimir-savic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/bd875e78</id>
+  <title>Нов извор: Имовина и функције: David Ivanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032257-david-ivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/b303927d</id>
+  <title>Нов извор: Имовина и функције: Srđan Brajović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002082-srdjan-brajovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/b2a0ef5f</id>
+  <title>Нов извор: Имовина и функције: Borko Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036119-borko-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/ae59df73</id>
+  <title>Нов извор: Имовина и функције: Anđelka Mirković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036627-andjelka-mirkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/aadd54b9</id>
+  <title>Нов извор: Имовина и функције: Snežana Vuković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032584-snezana-vukovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/9ccb7159</id>
+  <title>Нов извор: Имовина и функције: Miloš Blagojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52510-milos-blagojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/701f95bf</id>
+  <title>Нов извор: Имовина и функције: Milan Pašić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55351-milan-pasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/5b04e4fb</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Šuvaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004301-aleksandra-suvakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/4f453d60</id>
+  <title>Нов извор: Имовина и функције: Danka Nešović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040375-danka-nesovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/4be522c7</id>
+  <title>Нов извор: Имовина и функције: Jasmina Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45145-jasmina-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/467410a6</id>
+  <title>Нов извор: Имовина и функције: Aniko Jeras</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54045-aniko-jeras" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/3aa81ab6</id>
+  <title>Нов извор: Имовина и функције: Nermin Balija</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033115-nermin-balija" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1/33d837d3</id>
+  <title>Нов извор: Имовина и функције: Ivan Ćilerdžić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55654-ivan-cilerdzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

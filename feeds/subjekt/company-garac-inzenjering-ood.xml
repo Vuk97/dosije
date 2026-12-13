@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/company-garac-inzenjering-ood.xml</id>
+ <title>Досије: Гарац инжењеринг ООД</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/company-garac-inzenjering-ood.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/company-garac-inzenjering-ood" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/7326fdac</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем пошто се 15. новембра није јавио полицији у складу са мером из по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/4df081eb</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и безбедносним изворима, БиХ је 13. новембра 2026. Радоичићу забранила улазак као претњи по националну безбедност. Време је известило да је Обавештај…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-13. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/0eaf3c94</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ, који се позива на безбедносне изворе у БиХ, Звонко Веселиновић је 11. новембра 2026. преко Сарајева одлетео у Турску са српским пасошем. РСЕ наводи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-11. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/89be552e</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према Forbes Србији, Велика Британија је од децембра 2022. Радоичићу и Веселиновићу изрекла замрзавање имовине и забрану путовања у оквиру глобалних антикорупц…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/e6c0b6b0</id>
+  <title>Нов извор: Istraga protiv Radoičića zbog Banjske i dalje traje, navodi tužilaštvo u Beogradu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/milan-radojicic-banjska-kosovo-beograd-istraga-/33875091.html" />
+  <summary type="text">Датум: 2026-10-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/c3d382da</id>
+  <title>Нов извор: Filipovic: We hope for a lawful Court of Appeals judgment in Banjska case</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/en/news/politics/filipovic-we-hope-lawful-court-appeals-judgment-banjska-case-24-9-2026" />
+  <summary type="text">Датум: 2026-09-24. Извор: Kosovo Online, reporting Radio Kim.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/d25e48b0</id>
+  <title>Нов извор: Kosovo court sentences 3 ethnic Serbs to life, 30 years in prison over 2023 clash</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/kosovo-verdict-banjska-sentence-e15e97be6eb75a00d29403d4e86dafd2" />
+  <summary type="text">Датум: 2026-04-24. Извор: Associated Press.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/272466f3</id>
+  <title>Нов извор: Na Kosovu izricanje presude za Banjsku, u Srbiji nema ni optužnice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srbija-presuda-banjska-optuznica/33740983.html" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/d93db071</id>
+  <title>Нов извор: Treasury Targets Corruption Networks Linked to Transnational Organized Crime</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy0519" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-garac-inzenjering-ood/76098a2d</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Саопштење Трезора САД из 2021. описује повезана лица и компаније, укључујући Инкоп и Гарац инжењеринг. Приказане везе су приписане том органу и ограничене на д…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=0" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+</feed>

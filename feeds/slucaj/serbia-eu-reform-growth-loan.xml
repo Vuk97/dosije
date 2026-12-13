@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/serbia-eu-reform-growth-loan.xml</id>
+ <title>Досије: Зајам ЕУ Србији у оквиру Инструмента за реформе и раст</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/serbia-eu-reform-growth-loan.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-eu-reform-growth-loan/6eac5917</id>
+  <title>Нов догађај у предмету: Према Форбс Србија, на списку нових директних обавеза државе зајам ЕУ од 1,13 милијарди евра за Инструмент за реформе и раст води се као уговор закључен крајем…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan?dogadjaj=2" />
+  <summary type="text">Датум: 2025. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-eu-reform-growth-loan/65f05077</id>
+  <title>Нов догађај у предмету: Влада Србије усвојила је предлог закона о ратификацији зајма.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan?dogadjaj=1" />
+  <summary type="text">Датум: 2024-12-05. Извор: Ministry of European Integration of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-eu-reform-growth-loan/df3a0d9b</id>
+  <title>Нов догађај у предмету: Према одлуци ЕК и објављеном уговору, закључен је уговор о зајму Србије и ЕУ.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan?dogadjaj=0" />
+  <summary type="text">Датум: 2024-11-29. Извор: National Assembly of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-eu-reform-growth-loan/3d1916b4</id>
+  <title>Стање предмета: Уговор закључен крајем 2024; према Форбс Србија, ратификован 2025.</title>
+  <updated>2024-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan" />
+  <summary type="text">Датум: 2024-12-09.</summary>
+ </entry>
+</feed>

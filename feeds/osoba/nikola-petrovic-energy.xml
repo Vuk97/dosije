@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/nikola-petrovic-energy.xml</id>
+ <title>Досије: Никола Петровић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/nikola-petrovic-energy.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/nikola-petrovic-energy" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/2b93b115</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Према ЦИНС-у, држава је само у 2020. од малих хидроелектрана повезаних са Петровићем откупила струју за скоро два милиона евра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=1" />
+  <summary type="text">Датум: 2021-07-27. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/add05a17</id>
+  <title>Нов извор: Milionski poslovi za firmu povezanu sa Nikolom Petrovićem</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/milionski-poslovi-za-firmu-povezanu-sa-nikolom-petrovicem/" />
+  <summary type="text">Датум: 2025-12-22. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/8651588b</id>
+  <title>Догађај у повезаном предмету: Уговори GBG снабдевање са јавним установама: Објављена анализа јавних уговора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/gbg-snabdevanje-public-electricity-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2025-12-22. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/224b3e70</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: CINS је пренео Петровићев деманти у вези са МХЕ Видњиште.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=3" />
+  <summary type="text">Датум: 2024-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/0a9e623d</id>
+  <title>Нов извор: Subvencije za MHE: Nikola Petrović više nije među glavnim igračima</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/subvencije-za-mhe-nikola-petrovic-vise-nije-medju-glavnim-igracima/" />
+  <summary type="text">Датум: 2024-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/2c8fea8a</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Жупањ је добио нешто више од 290.000 евра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=2" />
+  <summary type="text">Датум: 2024. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/76dd7e14</id>
+  <title>Догађај у повезаном предмету: Непријављено власништво над офшор фирмом током мандата у ЕМС-у: Два тужилаштва су саопштила да нису добила документацију и нису покренула поступак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-undeclared-arkshore-ems?dogadjaj=1" />
+  <summary type="text">Датум: 2021-10-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/10c59ac8</id>
+  <title>Нов извор: Tužilaštva slepa za ofšor firme Petrovića i Tončeva</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/bez-istrage-tuzilastava-zbog-otkrica-iz-pandorinih-papira/" />
+  <summary type="text">Датум: 2021-10-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/38a924d7</id>
+  <title>Нов извор: „Barka“ predsednikovog kuma: Petrović sakrio ofšor firmu i račun u Švajcarskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/barka-predsednikovog-kuma-petrovic-sakrio-ofsor-firmu-i-racun-u-svajcarskoj/" />
+  <summary type="text">Датум: 2021-10-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/ca8f5e49</id>
+  <title>Нов извор: Život posle državnog posla: Gde odlaze javni funkcioneri</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/zivot-posle-drzavnog-posla-gde-odlaze-javni-funkcioneri/" />
+  <summary type="text">Датум: 2021-09-15. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/3456ce78</id>
+  <title>Догађај у повезаном предмету: Петровићев прелазак у енергетске фирме без благовремене сагласности: CINS је пријавио да су одбијени касни захтеви.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-post-ems-hydro-approval?dogadjaj=0" />
+  <summary type="text">Датум: 2021-09-15. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/5a72b830</id>
+  <title>Нов извор: Odgovor na reakcije u vezi sa tekstom „Nova elektrana i još više novca za Vučićevog kuma i partnere”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/odgovor-na-reakcije-u-vezi-sa-tekstom-nova-elektrana-i-jos-vise-novca-za-vucicevog-kuma-i-partnere/" />
+  <summary type="text">Датум: 2019-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/919da231</id>
+  <title>Нов извор: Prelazak iz javnog u privatni posao bez uspešne kontrole</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prelazak-iz-javnog-u-privatni-posao-bez-uspesne-kontrole/" />
+  <summary type="text">Датум: 2018-07-30. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/2bfc821f</id>
+  <title>Догађај у повезаном предмету: Непријављено власништво над офшор фирмом током мандата у ЕМС-у: Постао власник фирме током функције у ЕМС-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-undeclared-arkshore-ems?dogadjaj=0" />
+  <summary type="text">Датум: 2016. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-petrovic-energy/17594726</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Пријављено је око 23,4 милиона евра државних исплата.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=0" />
+  <summary type="text">Датум: 2013. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+</feed>

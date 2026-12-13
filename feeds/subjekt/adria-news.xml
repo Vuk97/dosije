@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/adria-news.xml</id>
+ <title>Досије: Adria News S.à r.l.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/adria-news.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/adria-news" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/3318c85e</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: Комисија је по службеној дужности поновила поступак о тој концентрацији и одложила извршење одобрења од 23. јуна до окончања поновљеног поступка. То није пониш…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-20. Извор: Комисија за заштиту конкуренције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/6d295022</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: Комисија за заштиту конкуренције је у скраћеном поступку одобрила да EFMI стекне искључиву контролу над Adria News куповином 100% удела, без услова у изреци. Р…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-06-23. Извор: Комисија за заштиту конкуренције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/cc7cde9b</id>
+  <title>Чланак у архиви: "Pauzirano" rješenje antimonopolske komisije o prodaji N1 Srbija i drugih medija ANN - postupak se ponovo pokreće</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/pauzirano-rjesenje-antimonopolske-komisije-o-prodaji-n1-i-drugih-medija-ann-postupak-se-ponovo-pokrece/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/cb883b12</id>
+  <title>Чланак у архиви: Serbian Competition Commission Reopens Review of Alpac Capital's Media Acquisition</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/serbian-competition-commission-reopens-review-of-alpac-capitals-media-acquisition/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/2cc039bf</id>
+  <title>Чланак у архиви: Komisija za zaštitu konkurencije ponavlja postupak o preuzimanju Adria Newsa</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/komisija-za-zastitu-konkurencije-ponavlja-postupak-o-preuzimanju-adria-newsa-odlozeno-izvrsenje-odluke-o-odobrenju-koncentracije/" />
+  <summary type="text">Датум: 2026-11-20. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/2ace4222</id>
+  <title>Чланак у архиви: "Pauzirano" rešenje antimonopolske komisije o prodaji N1 i drugih medija ANN - postupak se ponovo pokreće</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/pauzirano-resenje-antimonopolske-komisije-o-prodaji-n1-i-drugih-medija-ann-postupak-se-ponovo-pokrece/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/0cde2cf7</id>
+  <title>Чланак у архиви: Komisija ponovo ispituje prodaju N1, Nove, Danasa i Radara, rešenje odloženo</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/komisija-ponovo-ispituje-prodaju-n1-nove-danasa-i-radara-resenje-odlozeno/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/5193738b</id>
+  <title>Нов извор: Luksemburški regulator ispituje ko zaista kontroliše N1 i odluke njegove redakcije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.uns.org.rs/sr/desk/vesti-iz-medija/191966/luksemburski-regulator-ispituje-ko-zaista-kontrolise-n1-i-odluke-njegove-redakcije.html" />
+  <summary type="text">Датум: 2026-10-05. Извор: Udruženje novinara Srbije, izvor Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/c6783758</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: ALIA је од Adria News затражила документа о власништву и одлучивању о програму, са роком за одговор до 9. октобра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-09-29. Извор: Udruženje novinara Srbije, izvor Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/464afd5d</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: United Group је навео да је продаја послова Adria News знатно спроведена, уз преостале кораке по условима споразума.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-08-28. Извор: United Group.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/9b6f1d27</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: N1 је пренео да је српска Комисија одобрила пријављену концентрацију EFMI и Adria News.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-08-27. Извор: N1 Srbija, prenosi saopštenje sindikata i odgovor Komisije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/68ac8087</id>
+  <title>Нов извор: Komisija za zaštitu konkurencije: Odobrena prodaja medija ANN</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/komisija-za-zastitu-konkurencije-odobrena-prodaja-medija-ann/" />
+  <summary type="text">Датум: 2026-08-27. Извор: N1 Srbija, prenosi saopštenje sindikata i odgovor Komisije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/409099b3</id>
+  <title>Нов извор: United Group obavestio menadžment da je prodaja N1 i Nove završena – luksemburške dozvole još nisu stigle</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/united-group-obavestio-menadzment-da-je-prodaja-n1-i-nove-zavrsena-luksemburske-dozvole-jos-nisu-stigle/" />
+  <summary type="text">Датум: 2026-08-26. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/452e818e</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: Интерно обавештење United Group описало је продају више медија као у највећој мери спроведену; пренос дозвола остао је засебан корак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-08-24. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/e1beb030</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: Према подацима APR-а које је пренео Raskrikavanje, Pedro Vargas David је уписан као директор више српских медијских компанија.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-08-17. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/9b46482a</id>
+  <title>Нов извор: Alpac Capital and United Group announce agreement for the sale of Adria News Network</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://united.group/alpac-capital-and-united-group-announce-agreement-for-the-sale-of-adria-news-network/" />
+  <summary type="text">Датум: 2026-05-29. Извор: United Group.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/40620f89</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: Стране су објавиле споразум о продаји Adria News, уз очекивање завршетка у другој половини године након регулаторних одобрења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-05-29. Извор: United Group.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/adria-news/e3237ca6</id>
+  <title>Догађај у повезаном предмету: Промена контроле над медијима Adria News Network: United Group је саопштио да је BC Partners већински власник, а Драган Шолак оснивач и мањински акционар који се повлачи са функције.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/adria-news-control-transition-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-06-16. Извор: United Group.</summary>
+ </entry>
+</feed>

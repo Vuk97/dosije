@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/protekta-ds-donation-treasury-contracts.xml</id>
+ <title>Досије: Протекта груп: прилози ДС-у и уговори са Управом за трезор</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/protekta-ds-donation-treasury-contracts.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/protekta-ds-donation-treasury-contracts/7245de96</id>
+  <title>Нов догађај у предмету: Триван је рекао да су јавни уговори додељени кроз јавне набавке и негирао незаконито поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/protekta-ds-donation-treasury-contracts/07af48f3</id>
+  <title>Нов догађај у предмету: Курир је известио о отвореном поступку процењене вредности 8 милиона динара, у којем је посао заједнички додељен фирмама G4S и Протекта за 7.110.817,08 динара…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2012-02. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/protekta-ds-donation-treasury-contracts/3c41da5f</id>
+  <title>Нов догађај у предмету: Пријављен је још један прилог за кампању од 2 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2012. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/protekta-ds-donation-treasury-contracts/d4a4662f</id>
+  <title>Нов догађај у предмету: Прилог ДС-у од 2 милиона динара; уговор са Управом за трезор о видео-надзору вредан 1,9 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/protekta-ds-donation-treasury-contracts/45bf0b98</id>
+  <title>Стање предмета: Објављени су подаци о прилозима и уговорима; исход контроле или поступка није познат</title>
+  <updated>2020-02-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts" />
+  <summary type="text">Датум: 2020-02-20.</summary>
+ </entry>
+</feed>

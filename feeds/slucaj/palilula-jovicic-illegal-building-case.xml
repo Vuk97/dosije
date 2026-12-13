@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/palilula-jovicic-illegal-building-case.xml</id>
+ <title>Досије: Палилула: оптужница против бившег председника општине Александра Јовичића</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/palilula-jovicic-illegal-building-case.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/palilula-jovicic-illegal-building-case/57990e1c</id>
+  <title>Нов догађај у предмету: КРИК је пренео да је Више јавно тужилаштво у Београду 5. јануара 2022. саопштило да је подигло оптужницу против Јовичића и још десет лица због трговине утицаје…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=1" />
+  <summary type="text">Датум: 2022-01-05. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/palilula-jovicic-illegal-building-case/d30f3367</id>
+  <title>Нов догађај у предмету: Јовичић је негирао оптужбе на првом рочишту.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=3" />
+  <summary type="text">Датум: 2024-02. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/palilula-jovicic-illegal-building-case/bf49f63c</id>
+  <title>Нов догађај у предмету: Оптужница је ступила на правну снагу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=2" />
+  <summary type="text">Датум: 2022-05. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/palilula-jovicic-illegal-building-case/9047286d</id>
+  <title>Нов догађај у предмету: Јовичић је ухапшен средином године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=0" />
+  <summary type="text">Датум: 2021. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/palilula-jovicic-illegal-building-case/961fa083</id>
+  <title>Стање предмета: Оптужница у судском поступку; поновљени почетак суђења најављен у извештају BIRN-а</title>
+  <updated>2024-02-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case" />
+  <summary type="text">Датум: 2024-02-01.</summary>
+ </entry>
+</feed>

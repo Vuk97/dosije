@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml</id>
+ <title>Досије: Више јавно тужилаштво у Новом Саду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4133" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/4d59dcbc</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Времену, Савет факултета разрешио је Дрида дужности декана са 15 гласова за и једним против и изабрао вршиоца дужности…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3735e7b8</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Инсајдеру, Наставно-научно веће факултета једногласно је, са 23 гласа, усвојило предлог за разрешење декана и упутило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/7233bc23</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Инсајдеру и Времену, Виши суд у Новом Саду одредио је обојици притвор до 30 дана, због бојазни од утицаја на сведоке и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-18. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/5d72e02d</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према НС Репортеру, декан Дрид и бивши декан приведени су по налогу ВЈТ-а у Новом Саду, које их сумњичи за злоупотребу служб…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-16. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f8768c16</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према НС Репортеру, седница Наставно-научног већа ДИФ-а о поверењу декану Дриду, заказана за 29. октобар, одложена је.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-29. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/9ef040b5</id>
+  <title>Чланак у архиви: Blagajnik banke pustošio račune klijenata: Falsifikovao potpise i podizao tuđe pare - Evo koju sumu mora hitno da "vrati"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/hronika/region/1171847/bih-zenica-zloupotreba-polozaja" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f78ce4a1</id>
+  <title>Чланак у архиви: Usvojen predlog za razrešenje Patrika Drida sa mesta dekana DIF-a u Novom Sadu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/usvojen-predlog-za-razresenje-patrika-drida-sa-mesta-dekana-dif-a-u-novom-sadu-jednoglasna-odluka/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a1886803</id>
+  <title>Чланак у архиви: Usvojen predlog za razrešenje dekana novosadskog DIF-a Patrika Drida, konačna odluka pred Savetom fakulteta u ponedeljak</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/usvojen-predlog-za-razresenje-dekana-novosadskog-dif-a-patrika-drida-konacna-odluka-pred-savetom-fakulteta-u-ponedeljak" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/964ccb98</id>
+  <title>Чланак у архиви: Patrik Drid razrešen dužnosti dekana DIF Novi Sad</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784570/patrik-drid-razresen-dekan-dif" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/b464172f</id>
+  <title>Чланак у архиви: Pokret za novi početak vojvođanskih Mađara podneo krivičnu prijavu i tri predstavke zbog snimka</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/pokret-za-novi-pocetak-vojvodjanskih-madjara-podneo-krivicnu-prijavu-i-tri-predstavke-zbog-snimka/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a686dc36</id>
+  <title>Чланак у архиви: Uhapšena dva zastupnika udruženja građana u Novom Sadu: Grad oštećen za više od dva miliona</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129812/sumnja-na-zloupotrebu-gradskog-novca-dvoje-uhapsenih-zbog-stete-od-21-milion-dinara" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/92b356f0</id>
+  <title>Чланак у архиви: VJT Novi Sad: Uhapšeni osumnjičeni da su oštetili budžet grada za više od dva miliona dinara</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vjt-novi-sad-uhapseni-osumnjiceni-da-su-ostetili-budzet-grada-za-vise-od-dva-miliona-dinara" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/bd5b2e81</id>
+  <title>Чланак у архиви: Patrik Drid ide u pritvor na 30 dana</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-ide-u-pritvor-na-30-dana-2/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/800a84b4</id>
+  <title>Чланак у архиви: Sud odredio pritvor do 30 dana Patriku Dridu i bivšem dekanu DIF-a u Novom Sadu</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/sud-odredio-pritvor-do-30-dana-patriku-dridu-i-bivsem-dekanu-dif-a-u-novom-sadu" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/50b107ed</id>
+  <title>Чланак у архиви: Tužilaštvo traži pritvor za dekana novosadskog Fakulteta sporta i fizičkog vaspitanja Patrika Drida</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/tuzilastvo-trazi-pritvor-za-dekana-novosadskog-fakulteta-sporta-i-fizickog-vaspitanja-patrika-drida" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f95c6474</id>
+  <title>Чланак у архиви: Ko je Patrik Drid, simbol SNS u Novom Sadu?</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ko-je-patrik-drid-jedan-od-simbola-vlasti-sns-a-u-novom-sadu/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/b95094fe</id>
+  <title>Чланак у архиви: Uhapšena dvojica državljana Bangladeša i jedan iz Srbije zbog sumnje na pranje novca</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/uhapsena-dvojica-drzavljana-bangladesa-i-jedan-iz-srbije-zbog-sumnje-na-pranje-novca" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a3940797</id>
+  <title>Чланак у архиви: Velika akcija u Novom Sadu: Uhapšene tri osobe, evo šta su pokušale da urade na prelazu "Bogojevo"</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/velika-akcija-u-novom-sadu-uhapsene-tri-osobe-evo-sta-su-pokusale-da-urade-na-prelazu/52310pl" />
+  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/8645feaa</id>
+  <title>Чланак у архиви: Priveden Patrik Drid, dekan novosadskog DIF-a?</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/tuzilastvo-priveden-patrik-drid-dekan-novosadskog-dif-a/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/584d9e65</id>
+  <title>Чланак у архиви: Branko Stamenković: Kako je nastala paralelna struktura u tužilaštvu</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3db86798</id>
+  <title>Чланак у архиви: Muke moralnih pobednika</title>
+  <updated>2026-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/opozicija-zlf-ds-nps-eu-sl-sns/" />
+  <summary type="text">Датум: 2026-11-08. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/ab39fb56</id>
+  <title>Чланак у архиви: Postizborni blog - 5.11.</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/postizborni-blog-5-11/" />
+  <summary type="text">Датум: 2026-11-05. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f88b43ad</id>
+  <title>Чланак у архиви: Uhapšen direktor Jovine gimnazije u Novom Sadu</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovina-gimnazija-direktor-hapsenje/33886183.html" />
+  <summary type="text">Датум: 2026-10-28. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/7f8c0dca</id>
+  <title>Чланак у архиви: Poziv koji se ne odbija: Zašto bi tužioci sada trebalo da saslušaju Vučića o padu nadstrešnice</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/poziv-koji-se-ne-odbija-zasto-bi-tuzioci-sada-trebalo-da-saslusaju-vucica-o-padu-nadstresnice/" />
+  <summary type="text">Датум: 2026-10-28. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/8418fd01</id>
+  <title>Нов извор: Имовина и функције: Rajko Vukosavljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41125-rajko-vukosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/308e10d0</id>
+  <title>Нов извор: Имовина и функције: Dragan Crnomarković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48598-dragan-crnomarkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/0d4dcdac</id>
+  <title>Нов извор: Имовина и функције: Stanislava Kolarski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43681-stanislava-kolarski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/fc216212</id>
+  <title>Нов извор: Имовина и функције: Slobodan Josimović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2125-slobodan-josimovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/ec363d3b</id>
+  <title>Нов извор: Имовина и функције: Milorad Trošić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22832-milorad-trosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e4c1837f</id>
+  <title>Нов извор: Имовина и функције: Mirjana Vujičić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8641-mirjana-vujicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e4bf44e8</id>
+  <title>Нов извор: Имовина и функције: Ksenija Bašić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8639-ksenija-basic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/d486ce62</id>
+  <title>Нов извор: Имовина и функције: Miroslav Rakić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21777-miroslav-rakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/cb506aa0</id>
+  <title>Нов извор: Имовина и функције: Zoran Jakovljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5647-zoran-jakovljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/977bf3e9</id>
+  <title>Нов извор: Имовина и функције: Ksenija Dajanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3707-ksenija-dajanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/806baf33</id>
+  <title>Нов извор: Имовина и функције: Zoran Vucelja</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9112-zoran-vucelja" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/464b1c13</id>
+  <title>Нов извор: Имовина и функције: Jelena Stojaković Mustakas</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5620-jelena-stojakovic-mustakas" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3c3f33e4</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Amidžić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4503-aleksandar-amidzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3ab9ae6f</id>
+  <title>Нов извор: Имовина и функције: Mioljub Babić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7266-mioljub-babic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/0de5d9b8</id>
+  <title>Чланак у архиви: Vučić je upravljao svim većim projektima</title>
+  <updated>2026-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/vladan-kuzmanovic-intervju-studentska-lista/" />
+  <summary type="text">Датум: 2026-10-17. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/fe0e02ed</id>
+  <title>Чланак у архиви: Hapšenje zbog pranja novca</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://fonet.rs/drustvo/hronika/36884400/hapsenje-zbog-pranja-novca-.html" />
+  <summary type="text">Датум: 2026-09-15. Извор: fonet.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/68bcf9b6</id>
+  <title>Чланак у архиви: NUNS: Avgust – Nekažnjivost podstiče nasilje – Institucije nemoćne pred napadima na novinare</title>
+  <updated>2026-09-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/nuns-avgust-nekaznjivost-podstice-nasilje-institucije-nemocne-pred-napadima-na-novinare/" />
+  <summary type="text">Датум: 2026-09-04. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/841cbfc6</id>
+  <title>Чланак у архиви: FAMa: Sloboda za Mariju Vasić i sve pritvorene aktiviste - Autonomija</title>
+  <updated>2025-03-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/fama-sloboda-za-mariju-vasic-i-sve-pritvorene-aktiviste/" />
+  <summary type="text">Датум: 2025-03-18. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/5653ffb0</id>
+  <title>Чланак у архиви: CINS Info kviz #60 - 7.2.2025. - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2025-02-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-60-7-2-2025/" />
+  <summary type="text">Датум: 2025-02-06. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/b1800625</id>
+  <title>Чланак у архиви: Stigli zvanični toksikološki nalazi! Sinovi para koji je skočio sa solitera u NS su ubijeni, otkriveno i kako</title>
+  <updated>2024-08-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Crna-hronika/a1962730/otkriveno-kako-su-umrli-decaci-para-koji-je-skocio-sa-zgrade-u-novom-sadu.html" />
+  <summary type="text">Датум: 2024-08-08. Извор: mondo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/7cafa81d</id>
+  <title>Чланак у архиви: Borba protiv korupcije: Spektakl pred kamerama, muk u sudnicama - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2016-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/borba-protiv-korupcije-spektakl-pred-kamerama-muk-u-sudnicama/" />
+  <summary type="text">Датум: 2016-06-02. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e1acdb99</id>
+  <title>Чланак у архиви: Ispumpavanje kopa i budžeta | BIRN</title>
+  <updated>2015-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ispumpavanje-kopa-i-budzeta/" />
+  <summary type="text">Датум: 2015-01-08. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/fa1a851b</id>
+  <title>Чланак у архиви: Država deceniju sarađuje sa višestruko optuživanim biznismenom - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2014-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzava-deceniju-saradjuje-sa-visestruko-optuzivanim-biznismenom/" />
+  <summary type="text">Датум: 2014-01-28. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/beo-cista-energija.xml</id>
+ <title>Досије: „Бео-чиста енергија“ д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/beo-cista-energija.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/beo-cista-energija" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beo-cista-energija/1a9c58d9</id>
+  <title>Чланак у архиви: Grad Smederevo: Odvoz nagomilanog otpada počinje u sredu, potpisan ugovor sa firmom "FCC EKO"</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/grad-smederevo-odvoz-nagomilanog-otpada-pocinje-u-sredu-potpisan-ugovor-sa-firmom-fcc-eko/" />
+  <summary type="text">Датум: 2026-11-24. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beo-cista-energija/495bca94</id>
+  <title>Нов извор: Влада поништила решење за спалионицу отпада Винча: Министарство одобрило студију уз нетачно утврђено чињенично стање</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/vlada-ponistila-resenje-za-spalionicu-otpada-vinca-ministarstvo-odobrilo-studiju-uz-netacno-utvrdeno-cinjenicno-stanje" />
+  <summary type="text">Датум: 2019-01-21. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beo-cista-energija/7b38b5ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Влада је поништила решење Министарства о обиму студије и вратила предмет на поновно одлучивање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=1" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beo-cista-energija/9a7fc8ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Потписан је уговор о јавноприватном партнерству за развој постројења у Винчи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=0" />
+  <summary type="text">Датум: 2017-09. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

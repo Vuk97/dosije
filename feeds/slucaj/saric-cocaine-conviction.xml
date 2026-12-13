@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/saric-cocaine-conviction.xml</id>
+ <title>Досије: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/saric-cocaine-conviction.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/00c21afd</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Врховни касациони суд је укинуо правоснажну пресуду за шверц кокаина, па је поступак поново вођен пред Апелационим судом у Београду.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=9" />
+  <summary type="text">Датум: 2022-03-29. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/d3528db2</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Апелациони суд је саопштио да је још у јуну потврдио казну од 15 година Шарићу; већини саокривљених казне су смањене, а четворица су ослобођена.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=8" />
+  <summary type="text">Датум: 2020-11-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/8de8e192</id>
+  <title>Нов догађај у предмету: Према КРИК-у, у поновљеном поступку Шарић је 2018. првостепено осуђен на 15 година затвора.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=7" />
+  <summary type="text">Датум: 2018. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/04a48497</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Апелациони суд је укинуо првостепену пресуду Шарићу и другима и вратио предмет на поновно суђење, а ослобађајући део пресуде постао је правоснажа…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=6" />
+  <summary type="text">Датум: 2016-05-25. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/bf0bf260</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Специјални суд је у првом степену осудио Шарића на 20 година затвора за организовање групе и шверц око 5,7 тона кокаина; троје оптужених је ослоб…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=5" />
+  <summary type="text">Датум: 2015-07-13. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/82b9affe</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Шарић се после готово пет година бекства предао и у пратњи припадника БИА допутовао на београдски аеродром, два дана после ванредних парламентарн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=4" />
+  <summary type="text">Датум: 2014-03-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/4ba1d07a</id>
+  <title>Нов догађај у предмету: Према КРИК-у, суђење групи почело је у септембру 2010, док је Шарић био у бекству.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=3" />
+  <summary type="text">Датум: 2010-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/b3471c89</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Тужилаштво за организовани криминал подигло је прву оптужницу за шверц кокаина против 20 особа; касније су подигнуте још четири, укупно против 36…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=2" />
+  <summary type="text">Датум: 2010-04. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/6e09ed02</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Србија је у јануару 2010. расписала међународну потерницу за Шарићем.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=1" />
+  <summary type="text">Датум: 2010-01. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/f139a596</id>
+  <title>Нов догађај у предмету: Према КРИК-у, у акцији „Балкански ратник“ српских органа и полиција Уругваја и Аргентине уз америчку DEA на јахти „Мауи“ код Монтевидеа заплењено је око 2,1 то…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=0" />
+  <summary type="text">Датум: 2009-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/bdcc3131</id>
+  <title>Нов догађај у предмету: Виши суд је одбио молбу за условни отпуст; на одлуку је била дозвољена жалба.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=11" />
+  <summary type="text">Датум: 2026-09-25. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/6c37da45</id>
+  <title>Нов догађај у предмету: Према извештају Србије, Апелациони суд је поново осудио Шарића на 14 година затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=10" />
+  <summary type="text">Датум: 2022-05-16. Извор: Република Србија, допринос UNODC-у.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/saric-cocaine-conviction/4d20588f</id>
+  <title>Стање предмета: Правоснажна казна од 14 година; условни отпуст одбијен у септембру 2026.</title>
+  <updated>2026-09-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction" />
+  <summary type="text">Датум: 2026-09-25.</summary>
+ </entry>
+</feed>

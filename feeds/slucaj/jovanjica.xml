@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/jovanjica.xml</id>
+ <title>Досије: Јовањица</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/jovanjica.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/2662bfa9</id>
+  <title>Нов догађај у предмету: Према БИРН-у, на суђењу су приказане поруке из апликације „Разговор“; суд је одложио доказе о Тошићу јер БИА више од шест месеци није одговорила на захтев да с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=13" />
+  <summary type="text">Датум: 2026-06-11. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/a68b06c5</id>
+  <title>Нов догађај у предмету: Према Нова.рс, судско веће је у предмету Јовањица 1 по други пут издвојило из списа бројне доказе, међу њима и око 660 килограма канабиса.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=9" />
+  <summary type="text">Датум: 2023-09. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/079b3d3a</id>
+  <title>Нов догађај у предмету: Према КРИК-у, одређен је притвор од месец дана припадницима полиције и БИА осумњиченим за сарадњу са Колувијином групом, а за припадником ВОА се трагало.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=3" />
+  <summary type="text">Датум: 2020-07-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/cc3b07a1</id>
+  <title>Стање предмета: Спојено суђење у току; последњи прегледани извештај: рочиште 2026-10-15</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/2e57213b</id>
+  <title>Нов догађај у предмету: Тужилаштво је представило додатне преписке, укључујући поруке Колувије са припадником БИА Радосављевићем. Одбрана је оспорила аутентичност и тумачење; суд је о…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=16" />
+  <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/50724814</id>
+  <title>Нов догађај у предмету: КРИК је известио да је тужилац на суђењу представио поруке из групе „Савет за безбедност“ као доказе тужилаштва о покушају утицаја на медије и истрагу. Одбрана…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=15" />
+  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/dc95bd26</id>
+  <title>Нов догађај у предмету: Пред судом су изведене преписке из групе „Савет за безбедност“. Тужилаштво их тумачи као доказ о праћењу акције и покушају утицаја на медије и истрагу; одбрана…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=14" />
+  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/baf38e92</id>
+  <title>Нов догађај у предмету: КРИК је известио да је притвор до 30 дана одређен мушкарцу осумњиченом за напад на полицајца испред куће Митића. Извор не утврђује везу осумњиченог или инциден…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=12" />
+  <summary type="text">Датум: 2025-04-29. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/67094e6e</id>
+  <title>Нов догађај у предмету: Одржано је прво рочиште након спајања поступака у јулу. Суђење је настављено читањем оптужнице у предмету „Јовањица 2“. Оптужбе да су полицајци и припадници БИ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=11" />
+  <summary type="text">Датум: 2024-09-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/0140448c</id>
+  <title>Нов догађај у предмету: Суд је спојио поступке Јовањица 1 и 2 у јединствено суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=10" />
+  <summary type="text">Датум: 2024-07. Извор: IZLAZ.com.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/bc37c02f</id>
+  <title>Нов догађај у предмету: РСЕ је известио да су Миленковић и Митић распоређени ван својих претходних дужности у одељењу за борбу против дроге, десетак дана пре најављеног Миленковићевог…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=8" />
+  <summary type="text">Датум: 2023-08. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/e6530424</id>
+  <title>Нов догађај у предмету: Митић је као сведок оптужио тужиоца Дрецуна за притисак и опструкцију истраге. БИРН је навео да се поступак Дрецуна нашао под лупом након сведочења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=7" />
+  <summary type="text">Датум: 2023-06. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/25e769fe</id>
+  <title>Нов догађај у предмету: БИРН је објавио делове Миленковићевог истражног исказа из марта 2020: он је приписао официру VOA Саши Вујисићу тврдњу да је реч о заједничком пројекту VOA и БИ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=6" />
+  <summary type="text">Датум: 2022-10-20. Извор: N1, preneto istraživanje BIRN-a.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/ce1bb24b</id>
+  <title>Нов догађај у предмету: Вучић је у телевизијском наступу коментарисао Колувијин кућни притвор, указао да није оптужен за убиство и рекао да Колувија пориче да је имао канабис; наредно…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=5" />
+  <summary type="text">Датум: 2021-10-02. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/beecf64a</id>
+  <title>Нов догађај у предмету: Председник Вучић је рекао да је држава решила аферу хапшењем одговорних и оспорио опис случаја као афере.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=4" />
+  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/2dc880b7</id>
+  <title>Нов догађај у предмету: МУП је објавио Миленковићеву изјаву да истрагом није утврђена веза породице Вучић са случајем и да он није трпео притиске од било кога из МУП-а. То је званична…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=2" />
+  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/ecf4ef38</id>
+  <title>Нов догађај у предмету: Полиција је привела Колувију након саобраћајне контроле и претресла имање Јовањица; оптужница касније тврди да је заплењено око 1,6 тона осушеног канабиса.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=1" />
+  <summary type="text">Датум: 2019-11-13. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/36711c02</id>
+  <title>Нов догађај у предмету: КРИК је известио да је полиција претресла имање компаније „Јовањица“ код Старе Пазове, пронашла канабис и ухапсила власника Предрага Колувију. Количину и конте…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=0" />
+  <summary type="text">Датум: 2019-11-13. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovanjica/e3542efd</id>
+  <title>Нов извор: Предраг Колувија: биографија, истраживања и најновије вести</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/predrag-koluvija/" />
+  <summary type="text">Датум није наведен. Извор: КРИК.</summary>
+ </entry>
+</feed>

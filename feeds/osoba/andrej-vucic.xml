@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/andrej-vucic.xml</id>
+ <title>Досије: Андреј Вучић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/andrej-vucic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/andrej-vucic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/ad31d41f</id>
+  <title>Нов извор: Asomakum: Svedoci se posle 11 godina ne sećaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-svedoci-ne-secaju-sudjenje/" />
+  <summary type="text">Датум: 2026-09-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/6aac364f</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН је известио да је саслушано пет сведока, да се предмет води против 13 окривљених и да су тужилачки наводи о симулираним по…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=6" />
+  <summary type="text">Датум: 2026-09-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/d51b06b6</id>
+  <title>Догађај у повезаном предмету: Наводи из Скај порука о Андрејевом утицају у енергетици и полицији: КРИК је објавио извештај; Андреј Вучић је одговорио да су наводи лажи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-energy-and-police-influence-claims?dogadjaj=0" />
+  <summary type="text">Датум: 2025-01-31. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/bdb153a2</id>
+  <title>Нов извор: Skaj poruke: Borba u novosadskom SNS-u oko novca i naklonosti Andreja Vučića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/skaj-poruke-borba-u-novosadskom-sns-u-oko-novca-i-naklonosti-andreja-vucica/" />
+  <summary type="text">Датум: 2025-01-31. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/333d5dd6</id>
+  <title>Нов извор: Zvonko Veselinović uz Andreja Vučića u predizbornoj kampanji SNS-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/andrej-vucic-i-zvonko-veselinovic-zajedno-u-predizbornoj-kampanji/" />
+  <summary type="text">Датум: 2019-04-16. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/a0a06e18</id>
+  <title>Нов извор: Fotografije dokazuju poznanstvo Andreja Vučića i Zvonka Veselinovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/fotografije-dokazuju-poznanstvo-andreja-vucica-zvonka-veselinovica/" />
+  <summary type="text">Датум: 2019-04-15. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/b178655c</id>
+  <title>Нов извор: Sve o Asomakumu i falsifikovanoj ličnoj karti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sve-o-asomakumu-i-falsifikovanoj-licnoj-karti/" />
+  <summary type="text">Датум: 2019-01-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/7beae54b</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Према БИРН-у, оптужница у ширем предмету постала је правоснажна; обухвата трансакције из 2009. и 2010. између десет активних и…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=5" />
+  <summary type="text">Датум: 2017-05. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/e7da9c52</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Привредни апелациони суд потврдио је ништавост оснивачког акта фирме.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=4" />
+  <summary type="text">Датум: 2016-02-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/98a3c400</id>
+  <title>Функција или улога: КРИК је објавио фотографије на којима Андреј Вучић седи са Звонком Веселиновићем у ресторану на Копаонику; фотограф је рекао да није чуо њихов разговор.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/fotografije-dokazuju-poznanstvo-andreja-vucica-zvonka-veselinovica/" />
+  <summary type="text">Датум: 2015-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/55c67883</id>
+  <title>Догађај у повезаном предмету: Андреј Вучић у СНС-у: јавна активност и фотографисани сусрети са Звонком Веселиновићем: КРИК је објавио ресторанску фотографију; Веселиновић је негирао сусрет, Андреј није одговорио.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-sns-public-network-and-veselinovic-meetings?dogadjaj=1" />
+  <summary type="text">Датум: 2015-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/473b4e81</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Након јавне расправе о власништву, Андреј Вучић је поднео тужбу тражећи утврђивање ништавости оснивачког акта и тврдећи да је ф…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=3" />
+  <summary type="text">Датум: 2014-10. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/bdfdc760</id>
+  <title>Догађај у повезаном предмету: Андреј Вучић у СНС-у: јавна активност и фотографисани сусрети са Звонком Веселиновићем: Фотографија их приказује у агенцији коју је СНС ангажовао за кампању; БИРН је извео закључак о сарадњи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-sns-public-network-and-veselinovic-meetings?dogadjaj=0" />
+  <summary type="text">Датум: 2014-03. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/2e304a35</id>
+  <title>Функција или улога: БИРН је известио да је фотографија Андреја Вучића и Звонка Веселиновића настала у рекламној агенцији коју је СНС ангажовао током кампање за изборе у марту 2014…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/andrej-vucic-i-zvonko-veselinovic-zajedno-u-predizbornoj-kampanji/" />
+  <summary type="text">Датум: 2014-03. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/e3e5af72</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН преноси да је Агенција за привредне регистре у септембру 2011. поднела пријаву против Андреја Вучића Првом основном јавном…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=2" />
+  <summary type="text">Датум: 2011-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/c29318e7</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Према БИРН-овом извештају о службеној белешци Пореске полиције, Андреј Вучић је тада негирао да је власник или оснивач Асомакум…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=1" />
+  <summary type="text">Датум: 2010-12. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/andrej-vucic/54c82b35</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН преноси да је Асомакум основан у марту 2010. и да је рачун фирме већ у јуну исте године био у блокади због дуга од 22 мили…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=0" />
+  <summary type="text">Датум: 2010-03. Извор: BIRN.</summary>
+ </entry>
+</feed>

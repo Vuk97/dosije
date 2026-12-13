@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/vinca-waste-plant-environmental-review.xml</id>
+ <title>Досије: Винча: поништено решење о обиму студије утицаја спалионице</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/vinca-waste-plant-environmental-review.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/vinca-waste-plant-environmental-review/7b38b5ed</id>
+  <title>Нов догађај у предмету: Влада је поништила решење Министарства о обиму студије и вратила предмет на поновно одлучивање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=1" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/vinca-waste-plant-environmental-review/9a7fc8ed</id>
+  <title>Нов догађај у предмету: Потписан је уговор о јавноприватном партнерству за развој постројења у Винчи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=0" />
+  <summary type="text">Датум: 2017-09. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/vinca-waste-plant-environmental-review/cea44ab4</id>
+  <title>Стање предмета: Влада поништила управно решење и вратила предмет на поновно одлучивање.</title>
+  <updated>2019-01-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review" />
+  <summary type="text">Датум: 2019-01-21.</summary>
+ </entry>
+</feed>

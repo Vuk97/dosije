@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/serbia-twitter-removal-8558-2020.xml</id>
+ <title>Досије: Твитер уклонио 8.558 налога повезаних са Србијом.</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/serbia-twitter-removal-8558-2020.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-twitter-removal-8558-2020" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-twitter-removal-8558-2020/e09d6d36</id>
+  <title>Стање предмета: Twitter платформска мера објављена 2020; не представља судски налаз.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-twitter-removal-8558-2020" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-twitter-removal-8558-2020/cda2e8a9</id>
+  <title>Нов извор: Castle: Kako srpska vlast manipuliše razumom, a građani za to još i plaćaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/castle-kako-srpska-vlast-manipulise-razumom-a-gradani-za-to-jos-i-placaju/" />
+  <summary type="text">Датум: 2020-06-18. Извор: Balkan Investigative Reporting Network (BIRN).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-twitter-removal-8558-2020/bd01a6ae</id>
+  <title>Нов извор: Serbia: Twitter Takedowns</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://infoops.aspi.org.au/country/serbia/" />
+  <summary type="text">Датум: 2020-05-02. Извор: Australian Strategic Policy Institute, International Cyber Policy Centre.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/serbia-twitter-removal-8558-2020/906d451f</id>
+  <title>Нов догађај у предмету: Twitter Safety је објавио уклањање 8.558 налога због координисане неаутентичне активности у корист владајуће странке Србије и њеног лидера.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-twitter-removal-8558-2020?dogadjaj=0" />
+  <summary type="text">Датум: 2020-04-02. Извор: Twitter Safety.</summary>
+ </entry>
+</feed>

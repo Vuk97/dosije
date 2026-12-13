@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/platform-progress-rs.xml</id>
+ <title>Досије: Progress.rs</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/platform-progress-rs.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/platform-progress-rs" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-progress-rs/5aba6bbd</id>
+  <title>Догађај у повезаном предмету: Ocisti.net: непроверене тврдње о платформи Progress.rs и мрежи налога.: Јужне вести су пренеле табелу са Ocisti.net приписану платформи Progress.rs, са близу 1.300 налога са југа Србије. Лист наводи да табела…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-17. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-progress-rs/6317a55a</id>
+  <title>Догађај у повезаном предмету: Ocisti.net: непроверене тврдње о платформи Progress.rs и мрежи налога.: Ocisti.net је јавно објавио тврдње да је Progress.rs систем координације политичких објава; страница не пружа у прегледаном делу независн…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026. Извор: Није утврђено.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-progress-rs/36bfa3c3</id>
+  <title>Функција или улога: Ocisti.net је објавио непроверене тврдње о Progress.rs.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://ocisti.net/" />
+  <summary type="text">Датум: 2026. Извор: Није утврђено.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-progress-rs/c9ef5c45</id>
+  <title>Нов извор: Оцисти.нет, кориснички предложена база</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://ocisti.net/" />
+  <summary type="text">Датум није наведен. Извор: Није утврђено.</summary>
+ </entry>
+</feed>

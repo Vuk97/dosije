@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/eps-kostolac-industrial-railway.xml</id>
+ <title>Досије: ЕПС: исплате за спорну индустријску пругу до Костолца Б</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/eps-kostolac-industrial-railway.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/d36a4ef2</id>
+  <title>Нов догађај у предмету: TOK је затражио рок за дораду оптужнице.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-15. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/2bfb9359</id>
+  <title>Нов догађај у предмету: Врховни суд је одредио надлежност Специјалног суда.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-06. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/e8b1f15f</id>
+  <title>Нов догађај у предмету: Комесар је отворио проверу околности премештаја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=2" />
+  <summary type="text">Датум: 2023-03-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/c4c84dfd</id>
+  <title>Нов догађај у предмету: Полиција је објавила хапшење шест особа због сумње на малверзације око наводно неизграђене пруге; уследиле су јавне тврдње и деманти о промени тужитељки на пре…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-22. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/d938f2e6</id>
+  <title>Нов догађај у предмету: Савовић је премештена после хапшења; она и тужилаштво различито су описали повод и процедуру.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=0" />
+  <summary type="text">Датум: 2023-02. Извор: Радио-телевизија Србије (РТС).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-kostolac-industrial-railway/7f38e32c</id>
+  <title>Стање предмета: У каснијем извештају Insajder-а без видљивог датума, TOK је рекао да дорађује оптужницу; последњи тачно датирани поступовни корак био је 15. децембар 2025.</title>
+  <updated>2025-12-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway" />
+  <summary type="text">Датум: 2025-12-15.</summary>
+ </entry>
+</feed>

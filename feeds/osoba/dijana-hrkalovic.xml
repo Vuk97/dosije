@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dijana-hrkalovic.xml</id>
+ <title>Досије: Дијана Хркаловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dijana-hrkalovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dijana-hrkalovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/3cd223e3</id>
+  <title>Догађај у повезаном предмету: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама: Према Јужним вестима, Виши суд у Београду саопштио је почетком новембра 2026. да је тадашњи председник Вучић помиловао Дијану Хркаловић…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/18620131</id>
+  <title>Догађај у повезаном предмету: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама: Специјално одељење Вишег суда у Београду првостепено је осудило Хркаловић за трговину утицајем на годину и четири месеца затвора, наводе…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=0" />
+  <summary type="text">Датум: 2025-01-22. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/a15113d0</id>
+  <title>Функција или улога: У поновљеном поступку окончан је доказни поступак и завршне речи су заказане за 29. октобар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zavrsne-reci-pred-drugu-prvostepenu-presudu-dijani-hrkalovic-29-oktobra/" />
+  <summary type="text">Датум: 2026-09-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/345ebc8e</id>
+  <title>Нов извор: Završne reči pred drugu prvostepenu presudu Dijani Hrkalović 29. oktobra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zavrsne-reci-pred-drugu-prvostepenu-presudu-dijani-hrkalovic-29-oktobra/" />
+  <summary type="text">Датум: 2026-09-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/27d6cc99</id>
+  <title>Догађај у повезаном предмету: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама: Настављено је поновљено суђење и извођени су доказни материјали.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=3" />
+  <summary type="text">Датум: 2026-05-13. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/1ab438ef</id>
+  <title>Нов извор: Nastavljeno ponovljeno suđenje Dijani Hrkalović i Dejanu Milenkoviću - iznošeni dokazni materijali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/nastavljeno-ponovljeno-sudjenje-dijani-hrkalovic-i-dejanu-milenkovicu-iznoseni-dokazni-materijali/" />
+  <summary type="text">Датум: 2026-05-13. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/602f94ea</id>
+  <title>Нов извор: Укинута пресуда Дијани Хркаловић, наложено да се суђење понови</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/pretraga/tagStories.html?tag=dijana-hrkalovic&amp;tagId=32270" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/451c2005</id>
+  <title>Функција или улога: Апелациони суд је укинуо првостепену осуђујућу пресуду и наложио поновно суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/pretraga/tagStories.html?tag=dijana-hrkalovic&amp;tagId=32270" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/08031f16</id>
+  <title>Догађај у повезаном предмету: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама: Апелациони суд је укинуо пресуду и наложио поновно суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/e7d3f1a2</id>
+  <title>Нов извор: Одбрана и тужилаштво тражили да се понови суђење Хркаловићевој и осталим окривљенима</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5806100/sudjenje-dijani-hrkalovic.html" />
+  <summary type="text">Датум: 2025-10-14. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/c258c6ca</id>
+  <title>Догађај у повезаном предмету: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама: Тужилаштво и одбрана предложили су Апелационом суду да укине првостепену пресуду.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=1" />
+  <summary type="text">Датум: 2025-10-14. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dijana-hrkalovic/e1bad0a6</id>
+  <title>Нов извор: Policajac osuđen u slučaju Savamala otkriva pozadinu događaja: Rekli su mi da prihvatim krivicu jer je pitanje života i smrti za vlast</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policajac-osudjen-u-slucaju-savamala-otkriva-pozadinu-dogadjaja-rekli-su-mi-da-prihvatim-krivicu-jer-je-pitanje-zivota-i-smrti-za-vlast/" />
+  <summary type="text">Датум: 2022-03-09. Извор: KRIK.</summary>
+ </entry>
+</feed>

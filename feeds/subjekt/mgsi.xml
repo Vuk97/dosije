@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml</id>
+ <title>Досије: Министарство грађевинарства, саобраћаја и инфраструктуре</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/mgsi" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/4a59f389</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је и други захтев за изузеће, поднет 16. новембра, оценивши д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/c9941ac5</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према РСЕ и НС Репортеру, Треће основно јавно тужилаштво у Београду издало је налоге за проналажење и хап…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-10. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/39ebf53f</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија и НС Репортеру, Министарство грађевинарства, саобраћаја и инфраструктуре одбило је за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/3a72ec57</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је захтев за изузеће главног тужиоца Трећег ОЈТ-а и наложило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f8734bcd</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Бехтел је за Форбс Србија навео да се јединична цена није мењала и да раст цене одражава ескалациону формулу из уговора, систем управљања саобраћајем и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=4" />
+  <summary type="text">Датум: 2026-03-16. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d06e23ac</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Форбс Србија је известио да кварталне информације Министарства грађевинарства не наводе ниједан анекс уговора за Моравски коридор, иако их наводе за др…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-29. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/c9049d19</id>
+  <title>Догађај у повезаном предмету: Београдски метро: директно уговарање радова по међудржавном споразуму: Према Forbes Србији, који се позива на неименованог упућеног саговорника, пројекат прве фазе Линије 1 још није добио одобрење Ревизионе ко…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-metro-direct-contracting?dogadjaj=2" />
+  <summary type="text">Датум: 2026-01-12. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/ecb032c6</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Према Форбс Србија, Скупштина је потврдила нови кредит од 260 милиона евра за Моравски коридор од конзорцијума банака уз гаранцију британске извозне кр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-03. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/ba3b49b8</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија, држава је компанији Danube Riverside одобрила подстицај од око 30,1 милиона евра за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-11. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/2fb50fa2</id>
+  <title>Чланак у архиви: NOVI DOKAZI U SLUČAJU GENERALŠTAB: Tužilaštvo i odbrana različito tumače dokumentaciju, nastavak suđenja 21. decembra</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novi-dokazi-u-slucaju-generalstab-tuzilastvo-i-odbrana-razlicito-tumace-dokumentaciju-nastavak-sudjenja-21-decembra/" />
+  <summary type="text">Датум: 2026-11-23. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f9cc3be3</id>
+  <title>Чланак у архиви: Izveštaj DRI: Više od 1,5 milijardi dinara za subvencije, a električna vozila čine manje od 0,3 odsto voznog parka u Srbiji</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/izvestaj-dri-vise-od-15-milijardi-dinara-za-subvencije-a-elektricna-vozila-cine-manje-od-03-odsto-voznog-parka-u-srbiji" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/dc3ca044</id>
+  <title>Чланак у архиви: DRI: Električna vozila čine 0,3 odsto voznog parka, a za subvencije utrošeno 1,5 milijardi dinara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/dri-elektricna-vozila-cine-03-odsto-voznog-parka-a-za-subvencije-utroseno-15-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/597a95b5</id>
+  <title>Чланак у архиви: Predloženi budžeti za 2027: Leskovački za 1,4 milijardi kraći, vranjski za 200 miliona, Pirot računa na evropske fondove</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/predlozeni-budzeti-za-2027-leskovacki-za-14-milijardi-kraci-vranjski-za-200-miliona-pirot-racuna-na-evropske-fondove/" />
+  <summary type="text">Датум: 2026-11-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f040caeb</id>
+  <title>Чланак у архиви: Koridori Srbije: Moravski koridor dobitnik nagrade Međunarodne putne organizacije u Ženevi</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/koridori-srbije-moravski-koridor-dobitnik-nagrade-medunarodne-putne-organizacije-u-zenevi" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/79b14d72</id>
+  <title>Чланак у архиви: Gde su dokazi da su opasni nedostaci na pruzi od Beograda do Subotice otklonjeni</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/otvoreno-pismo-infrastrukturi-zeleznice/" />
+  <summary type="text">Датум: 2026-11-18. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/e8619df2</id>
+  <title>Чланак у архиви: Vlada preusmerila skoro pet milijardi dinara iz rezerve za energetiku, železnicu i pomoć opštinama</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vlada-preusmerila-skoro-pet-milijardi-dinara-iz-rezerve-za-energetiku-zeleznicu-i-pomoc-opstinama" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/1059e29c</id>
+  <title>Чланак у архиви: SPORNE KЕSE S PAPIRIMA IZA BANOVINE: Pokrajinska uprava tvrdi da se uklanja samo otpad iz štamparije</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/sporne-kese-s-papirima-iza-banovine-pokrajinska-uprava-tvrdi-da-se-uklanja-samo-otpad-iz-stamparije/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/85c4b283</id>
+  <title>Чланак у архиви: Uviđaj na gradilištu hotela Jugoslavija</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/uvidjaj-na-gradilistu-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/ee04794f</id>
+  <title>Чланак у архиви: Svetski dan sećanja na žrtve saobraćajnih nezgoda i sistemska odgovornost</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/svetski-dan-secanja-na-zrtve-saobracajnih-nezgoda-i-sistemska-odgovornost/" />
+  <summary type="text">Датум: 2026-11-15. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/6960762e</id>
+  <title>Чланак у архиви: Divlja gradnja uz Nacionalni stadion? Dozvola za železničku stanicu stigla pre nedelju dana, na snimcima objekat skoro pa izgrađen</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/divlja-gradnja-uz-nacionalni-stadion-dozvola-za-zeleznicku-stanicu-stigla-pre-nedelju-dana-na-snimcima-objekat-skoro-pa-izgradjen/" />
+  <summary type="text">Датум: 2026-11-15. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/36784c75</id>
+  <title>Чланак у архиви: Ministarstvo građevinarstva potvrdilo je pisanje „Vremena“ o Generalštabu - Vreme</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ministarstvo-gradjevinarstva-potvrdilo-je-pisanje-vremena-o-generalstabu/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/fc9c8611</id>
+  <title>Чланак у архиви: NALOG ZA HAPŠENJE ZBOG GRADNJE KOD HOTELA JUGOSLAVIJA: Troje odgovornih iz „Milenijum tima“ i „Denjub Riversajda“ pod istragom</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/nalog-za-hapsenje-zbog-gradnje-kod-hotela-jugoslavija-troje-odgovornih-iz-milenijum-tima-i-denjub-riversajda-pod-istragom/" />
+  <summary type="text">Датум: 2026-11-11. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/797fd7c6</id>
+  <title>Чланак у архиви: Nova: Izdat nalog za hapšenje vlasnika Milenijum tima zbog radova na mestu hotela Jugoslavija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nova-izdat-nalog-za-hapsenje-vlasnika-milenijum-tima-zbog-radova-na-mestu-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/602d2ad2</id>
+  <title>Чланак у архиви: Poslovi "Milenijum tima": Kako je rušen hotel „Jugoslavija"</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/milenijum-tim-hotel-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/1b62c6bd</id>
+  <title>Чланак у архиви: Ministarstvo reklo „ne“ zbog više od 30 propusta: Ovo su primedbe na zahtev za građevinsku dozvolu investitora kod hotela Jugoslavija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/ministarstvo-reklo-ne-zbog-vise-od-30-propusta-ovo-su-primedbe-na-zahtev-za-gradjevinsku-dozvolu-investitora-kod-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/8dc6a7b3</id>
+  <title>Чланак у архиви: Odbijen zahtev za izdavanje građevinske dozvole na mestu nekadašnjeg hotela „Jugoslavija”</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/odbijen-zahtev-za-izdavanje-gradevinske-dozvole-na-mestu-nekadasnjeg-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-10. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/02dbc6a3</id>
+  <title>Чланак у архиви: Izdat nalog za hapšenje vlasnika kompanije „Milenijum tim“</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/nova-rs-izdat-nalog-za-hapsenje-vlasnika-kompanije-milenijum-tim/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f6195f47</id>
+  <title>Чланак у архиви: Za uređenje parka Čair više od 600 miliona – Grad Niš izdvaja petinu novca, rok za radove do juna 2028.</title>
+  <updated>2026-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/za-uredjenje-parka-cair-vise-od-600-miliona-grad-nis-izdvaja-petinu-novca-rok-za-radove-do-juna-2028/" />
+  <summary type="text">Датум: 2026-10-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/e6854dc5</id>
+  <title>Чланак у архиви: 'Nešto neobično se noću dešava': Sumnje povodom iznošenja džakova iz institucija u Srbiji</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/unistavanje-dokumentacije-drzavni-organi-izbori/33886712.html" />
+  <summary type="text">Датум: 2026-10-29. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f2ea922e</id>
+  <title>Нов извор: Имовина и функције: Milica Negić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036264-milica-negic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f0ae2b11</id>
+  <title>Нов извор: Имовина и функције: Biljana Popović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31759-biljana-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/df3d32c6</id>
+  <title>Нов извор: Имовина и функције: Slobodan Pajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34331-slobodan-pajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/dd1c6224</id>
+  <title>Нов извор: Имовина и функције: Ivana Despotović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39309-ivana-despotovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/dc014b53</id>
+  <title>Нов извор: Имовина и функције: Lazar Radaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50918-lazar-radakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d9650219</id>
+  <title>Нов извор: Имовина и функције: Vuk Perović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33726-vuk-perovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d4933481</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003742-ljiljana-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d21ffe61</id>
+  <title>Нов извор: Имовина и функције: Goran Kanjavac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030410-goran-kanjavac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cdb2ec15</id>
+  <title>Нов извор: Имовина и функције: Vladimir Mučenski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51573-vladimir-mucenski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cdb246cf</id>
+  <title>Нов извор: Имовина и функције: Dušan Radonjić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33140-dusan-radonjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cd347ec3</id>
+  <title>Нов извор: Имовина и функције: Vesna Jovanović Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007854-vesna-jovanovic-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/ca90239a</id>
+  <title>Нов извор: Имовина и функције: Isidora Burić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021589-isidora-buric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/c5c57cd2</id>
+  <title>Нов извор: Имовина и функције: Tamara Delić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44453-tamara-delic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bc1e8c4d</id>
+  <title>Нов извор: Имовина и функције: Đorđe Milić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35997-djordje-milic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bb8174d5</id>
+  <title>Нов извор: Имовина и функције: Ljubiša Milanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39179-ljubisa-milanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bb1e8aba</id>
+  <title>Нов извор: Имовина и функције: Nena Tomović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35996-nena-tomovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/b8f0d52b</id>
+  <title>Нов извор: Имовина и функције: Marija Borozan</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006088-marija-borozan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/b1c5446e</id>
+  <title>Нов извор: Имовина и функције: Božidar Manić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52843-bozidar-manic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a803812c</id>
+  <title>Нов извор: Имовина и функције: Anita Dimoski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002089-anita-dimoski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a6e0da79</id>
+  <title>Нов извор: Имовина и функције: Nataša Milidragović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33344-natasa-milidragovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a4e0d753</id>
+  <title>Нов извор: Имовина и функције: Saša Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33346-sasa-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

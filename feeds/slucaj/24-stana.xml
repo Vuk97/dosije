@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/24-stana.xml</id>
+ <title>Досије: 24 стана у Бугарској</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/24-stana.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/678c5f2f</id>
+  <title>Нов догађај у предмету: Према КРИК-у, документација коју су прикупили КРИК и бугарски Бивол показала је да је банка одузела шест станова, јер фирме које су их купиле нису плаћале поре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=4" />
+  <summary type="text">Датум: 2019-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/26dd9891</id>
+  <title>Нов догађај у предмету: Према КРИК-у, серијал о пословима градоначелника Малог добио је годишњу награду за истраживачко новинарство НУНС-а и америчке амбасаде у категорији онлајн меди…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=3" />
+  <summary type="text">Датум: 2016-05-05. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/4832d8ab</id>
+  <title>Нов догађај у предмету: КРИК је известио да Мали није желео да објави налаз бугарског графолога о наводно фалсификованом потпису, а да ни Агенција за борбу против корупције, којој је…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=2" />
+  <summary type="text">Датум: 2015-12-01. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/ff221f09</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Агенција за борбу против корупције покренула је проверу да ли је Мали био у сукобу интереса због послова са становима, док се тужилаштво о налази…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=1" />
+  <summary type="text">Датум: 2015-12. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/fe41e45b</id>
+  <title>Нов догађај у предмету: Према КРИК-у, његови новинари објавили су серијал у коме наводе да је Мали као директор две офшор компаније током 2012. и 2013. купио 24 апартмана у летовалишт…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=0" />
+  <summary type="text">Датум: 2015-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/c9d3a91a</id>
+  <title>Нов догађај у предмету: Мали је одбацио тврдњу да је имао 24 стана, рекао да има један стан и позвао надлежне органе да испитају евентуалне неправилности.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=6" />
+  <summary type="text">Датум: 2021-10-05. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/0a46d2e1</id>
+  <title>Нов догађај у предмету: КРИК је у тексту заснованом на документима из пројекта „Пандорини папири“ навео да су куповине обављене током 2012. и 2013. и да је Мали био власник две офшор…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=5" />
+  <summary type="text">Датум: 2021-10-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/24-stana/2bbac038</id>
+  <title>Стање предмета: новинарско истраживање и деманти</title>
+  <updated>2021-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana" />
+  <summary type="text">Датум: 2021-10-05.</summary>
+ </entry>
+</feed>

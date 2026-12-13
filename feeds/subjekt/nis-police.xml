@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/nis-police.xml</id>
+ <title>Досије: Полицијска управа у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/nis-police.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/nis-police" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/5c2437b5</id>
+  <title>Догађај у повезаном предмету: Физички напад на новинарку Тамару Радовановић у Нишу: Према Јужним вестима, напад на новинарку током и после скупа СНС-а у Нишу осудили су НУНС, УНС, АНЕМ и опозиција, а студенти и грађани одржали су скуп подр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/9ab5f2ef</id>
+  <title>Чланак у архиви: Uhapšen mladić u Nišu zbog ometanja dokazivanja: Nudio novac žrtvi napada da ćuti o napadačima</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/uhapsen-mladic-u-nisu-zbog-ometanja-dokazivanja-nudio-novac-zrtvi-napada-da-cuti-o/756127w" />
+  <summary type="text">Датум: 2026-11-13. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/a04a8b26</id>
+  <title>Нов извор: Новинари осећају да не могу да рачунају на подршку полиције и заштиту правног система</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nuns.rs/novinari-osecaju-da-ne-mogu-da-racunaju-na-podrsku-policije-i-zastitu-pravnog-sistema/" />
+  <summary type="text">Датум: 2025-05-23. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/93c5178c</id>
+  <title>Догађај у повезаном предмету: Физички напад на новинарку Тамару Радовановић у Нишу: Тужитељка је затражила идентификацију починиоца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-05. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/e50d7206</id>
+  <title>Чланак у архиви: Raste i broj potpisnika Apela kolegama iz sektora bezbednosti – za zaštitu Ustava tokom izbornog dana</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/raste-i-broj-potpisnika-apela-kolegama-iz-sektora-bezbednosti-za-zastitu-ustava-tokom-izbornog-dana/" />
+  <summary type="text">Датум: 2026-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/e27d1d01</id>
+  <title>Чланак у архиви: Filozofski traži objašnjenje policije nakon vesti o sakrivenoj marihuani: „Pregledali smo kamere, policija nije ulazila u dvorište“</title>
+  <updated>2026-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/filozofski-trazi-objasnjenje-policije-nakon-vesti-o-sakrivenoj-marihuani-pregledali-smo-kamere-policija-nije-ulazila-u-dvoriste/" />
+  <summary type="text">Датум: 2026-09-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/cc90509c</id>
+  <title>Чланак у архиви: Nije bilo oružja i „spiska za odstrel“ – oglasile se Ekonomska škola i policija u Nišu</title>
+  <updated>2026-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nije-bilo-oruzja-i-spiska-za-odstrel-oglasile-se-ekonomska-skola-i-policija-u-nisu/" />
+  <summary type="text">Датум: 2026-09-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/82f35503</id>
+  <title>Чланак у архиви: Niški studenti kažu da ih policija poziva na razgovore zbog okupljanja tokom skupa SNS-a na koji dolazi Vučić</title>
+  <updated>2026-09-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niski-studenti-kazu-da-ih-policija-poziva-na-razgovore-zbog-okupljanja-tokom-skupa-sns-a-na-koji-je-dolazi-vucic/" />
+  <summary type="text">Датум: 2026-09-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/806bc5f9</id>
+  <title>Чланак у архиви: Na godišnjicu obračuna narko-kartela u Boliviji, zapaljeni kamioni „Prevoz kopa“ – niške firme koju je promovisao gradonačelnik</title>
+  <updated>2026-08-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/na-godisnjicu-obracuna-narko-kartela-u-boliviji-zapaljeni-kamioni-prevoz-kopa-niske-firme-koju-je-promovisao-gradonacelnik/" />
+  <summary type="text">Датум: 2026-08-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/b6d8554e</id>
+  <title>Чланак у архиви: Niški studenti: Policija nasilno privela našu koleginicu i nanela joj povrede glave</title>
+  <updated>2026-08-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niski-studenti-policija-nasilno-privela-nasu-koleginicu-i-nanela-joj-povrede-glave/" />
+  <summary type="text">Датум: 2026-08-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/78583c9f</id>
+  <title>Чланак у архиви: Veterinarski institut o uginuću pčela kod Niša: Sumnja se na trovanje hemikalijama</title>
+  <updated>2026-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/veterinarski-institut-o-uginucu-pcela-kod-nisa-sumnja-se-na-trovanje-hemikalijama/" />
+  <summary type="text">Датум: 2026-07-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/0976a067</id>
+  <title>Чланак у архиви: Uginule hiljade pčela u niškom selu Mezgraja, zahtev nadležnima da hitno utvrde uzrok</title>
+  <updated>2026-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/uginule-hiljade-pcela-u-niskom-selu-mezgraja-zahtev-nadleznima-da-hitno-utvrde-uzrok/" />
+  <summary type="text">Датум: 2026-07-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/d4fb6cfb</id>
+  <title>Чланак у архиви: Dan policije u Nišu bez plesa, a uz sirene, rotacije i simulacije udesa</title>
+  <updated>2026-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dan-policije-u-nisu-bez-plesa-a-uz-sirene-rotacije-i-simulacije-udesa/" />
+  <summary type="text">Датум: 2026-06-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/865b3b58</id>
+  <title>Чланак у архиви: Puštena „žena u crvenom“ koju su juče priveli u teretani u Nišu i odveli za Beograd</title>
+  <updated>2026-05-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pustena-zena-u-crvenom-koju-su-juce-priveli-u-teretani-u-nisu-i-odveli-za-beograd/" />
+  <summary type="text">Датум: 2026-05-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/2e4c6224</id>
+  <title>Чланак у архиви: Niška policija najavljuje pojačanu kontrolu saobraćaja zbog prvomajskih praznika</title>
+  <updated>2026-05-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niska-policija-najavljuje-pojacanu-kontrolu-saobracaja-zbog-prvomajskih-praznika/" />
+  <summary type="text">Датум: 2026-05-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/d9d55264</id>
+  <title>Чланак у архиви: Opština Palilula traži još jedan pešački i pojačava nadzor u Dimitrija Tucovića</title>
+  <updated>2026-04-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opstina-palilula-trazi-jos-jedan-pesacki-i-pojacava-nadzor-u-dimitrija-tucovica/" />
+  <summary type="text">Датум: 2026-04-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/279c2821</id>
+  <title>Чланак у архиви: Policija najavljuje fotografisanje i snimanje skupa u Nišu 1. marta</title>
+  <updated>2026-02-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/policija-najavljuje-fotografisanje-i-snimanje-skupa-u-nisu-1-marta/" />
+  <summary type="text">Датум: 2026-02-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/22bcb4ed</id>
+  <title>Чланак у архиви: Odbačena Perišićeva krivična prijava protiv lekara niške Kardiohirurgije</title>
+  <updated>2026-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odbacena-perisiceva-krivicna-prijava-protiv-lekara-niske-kardiohirurgije/" />
+  <summary type="text">Датум: 2026-02-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/000a91c6</id>
+  <title>Чланак у архиви: Opozicija traži proveru bezbednosti svih škola u Nišu nakon pada plafona u jednoj od njih</title>
+  <updated>2026-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/opozicija-trazi-proveru-bezbednosti-svih-skola-u-nisu-nakon-pada-plafona-u-jednoj-od-njih/" />
+  <summary type="text">Датум: 2026-01-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/fdfbda36</id>
+  <title>Чланак у архиви: Šta rade vozači pešacima, ali i gde greše pešaci – policija najavljuje pojačane kontrole</title>
+  <updated>2025-11-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sta-rade-vozaci-pesacima-ali-i-gde-grese-pesaci-policija-najavljuje-pojacane-kontrole/" />
+  <summary type="text">Датум: 2025-11-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/9c163a53</id>
+  <title>Чланак у архиви: Policija najavljuje snimanje i mere bezbednosti pred komemorativni skup u Nišu</title>
+  <updated>2025-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/policija-najavljuje-snimanje-i-mere-bezbednosti-pred-komemorativni-skup-u-nisu/" />
+  <summary type="text">Датум: 2025-10-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/ed830282</id>
+  <title>Чланак у архиви: Studentski i SNS skup skoro istovremeno sutra u Nišu: Policija najavljuje snimanje i mere bezbednosti</title>
+  <updated>2025-10-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studentski-i-sns-skup-skoro-istovremeno-sutra-u-nisu-policija-najavljuje-snimanje-i-mere-bezbednosti/" />
+  <summary type="text">Датум: 2025-10-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/360813a3</id>
+  <title>Чланак у архиви: MUP potvrdio smene u Nišu, novi načelnik je Bojan Đorđević</title>
+  <updated>2025-10-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/mup-potvrdio-smene-u-nisu-novi-nacelnik-je-bojan-djordjevic/" />
+  <summary type="text">Датум: 2025-10-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/8686054a</id>
+  <title>Чланак у архиви: „Indeks je jači od policijskog pendreka“ – niški studenti pružili podršku kolegama u Novom Sadu</title>
+  <updated>2025-08-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/indeks-je-jaci-od-policijskog-pendreka-niski-studenti-pruzili-podrsku-kolegama-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-08-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/46cf1c84</id>
+  <title>Чланак у архиви: Student se žalio da ga inspektori prate na ispitu – dekan niškog Pravnog kaže i oni polagali</title>
+  <updated>2025-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/student-se-zalio-da-ga-inspektori-prate-na-ispitu-dekan-niskog-pravnog-kaze-i-oni-polagali/" />
+  <summary type="text">Датум: 2025-08-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/6d8595af</id>
+  <title>Чланак у архиви: Niški studenti nakon protesta ispred SNS-a: Policija ih saslušava, naprednjaci ih porede sa nacistima</title>
+  <updated>2025-06-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niski-studenti-nakon-protesta-ispred-sns-a-policija-ih-saslusava-naprednjaci-ih-porede-sa-nacistima/" />
+  <summary type="text">Датум: 2025-06-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/41f8d070</id>
+  <title>Чланак у архиви: NPS o saslušavanju studenata u Nišu zbog crvene farbe: Policija kao privatno obezbeđenje SNS-a</title>
+  <updated>2025-06-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/nps-o-saslusavanju-studenata-u-nisu-zbog-crvene-farbe-policija-kao-privatno-obezbedjenje-sns-a/" />
+  <summary type="text">Датум: 2025-06-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/c309c50b</id>
+  <title>Чланак у архиви: Incident nakon protesta u Nišu: Studenti kažu da su umalo pregaženi, policija bez detalja o slučaju</title>
+  <updated>2025-06-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/incident-nakon-protesta-u-nisu-studenti-kazu-da-su-umalo-pregazeni-policija-bez-detalja-o-slucaju/" />
+  <summary type="text">Датум: 2025-06-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/9920d30b</id>
+  <title>Чланак у архиви: Uoči Vučićevog sabora u Nišu: SNS najavljuje spektakl, opozicija upozorava na batinaše i „ćacilend“</title>
+  <updated>2025-05-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/uoci-vucicevog-sabora-u-nisu-sns-najavljuje-spektakl-opozicija-upozorava-na-batinase-i-cacilend/" />
+  <summary type="text">Датум: 2025-05-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/e4f76c92</id>
+  <title>Чланак у архиви: DS podnosi krivičnu prijavu zbog skrnavljenja murala Zoranu Đinđiću u Nišu</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ds-podnosi-krivicnu-prijavu-zbog-skrnavljenja-murala-zoranu-djindjicu-u-nisu/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/2307f553</id>
+  <title>Чланак у архиви: Nacrtani kukasti krst i meta na muralu Zoranu Đinđiću u Nišu</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nacrtani-kukasti-krst-i-meta-na-muralu-zoranu-djindjicu-u-nisu/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/db2690dd</id>
+  <title>Чланак у архиви: Ne zna se ko je uništio mural Zoranu Đinđiću u Nišu, crvene mrlje možda ostanu simbolično</title>
+  <updated>2025-04-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ne-zna-se-ko-je-unistio-mural-zoranu-djindjicu-u-nisu-crvene-mrlje-mozda-ostanu-simbolicno/" />
+  <summary type="text">Датум: 2025-04-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/55be1c00</id>
+  <title>Чланак у архиви: Dekanica niškog Filozofskog traži policijsku zaštitu: Dobijam „prijateljske poruke“ da sam ugrožena</title>
+  <updated>2025-04-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dekanica-niskog-filozofskog-trazi-policijsku-zastitu-dobijam-prijateljske-poruke-da-sam-ugrozena/" />
+  <summary type="text">Датум: 2025-04-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/6dd5c05b</id>
+  <title>Чланак у архиви: SSP Niš: Nadležni organi da objasne zašto je italijanski pijanista deportovan iz Srbije</title>
+  <updated>2025-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ssp-nis-nadlezni-organi-da-objasne-zasto-je-italijanski-pijanista-deportovan-iz-srbije/" />
+  <summary type="text">Датум: 2025-04-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/8a04b865</id>
+  <title>Чланак у архиви: Preminuo Srđan Grekulović, nekadašnji načelnik niške policije</title>
+  <updated>2025-03-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/preminuo-srdjan-grekulovic-nekadasnji-nacelnik-niske-policije/" />
+  <summary type="text">Датум: 2025-03-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/66fabda3</id>
+  <title>Чланак у архиви: Novi detalji istrage u slučaju Milića: Iz niške policije tvrde da ima još sličnih oštećenja na zgradi</title>
+  <updated>2025-03-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-detalji-istrage-u-slucaju-milica-iz-niske-policije-tvrde-da-ima-jos-slicnih-ostecenja-na-zgradi/" />
+  <summary type="text">Датум: 2025-03-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/bcb5731a</id>
+  <title>Чланак у архиви: Rupa u prozoru spavaće sobe, Milić tvrdi da je metak i atentat, niška policija ćuti</title>
+  <updated>2025-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/rupa-u-prozoru-spavace-sobe-milic-tvrdi-da-je-metak-i-atentat-niska-policija-cuti/" />
+  <summary type="text">Датум: 2025-03-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/71dfa39f</id>
+  <title>Чланак у архиви: Oglasio se MUP: Do sada postupali prema 11 osoba zbog nemira u Nišu</title>
+  <updated>2025-03-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/oglasio-se-mup-do-sada-postupali-prema-11-osoba-zbog-nemira-u-nisu/" />
+  <summary type="text">Датум: 2025-03-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/156a56ba</id>
+  <title>Чланак у архиви: Tri studenta iz Niša puštena na slobodu, iz MUP-a bez informacija o broju privedenih</title>
+  <updated>2025-03-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dva-studenta-pustena-na-slobodu-iz-mup-a-bez-informacija-o-broju-privedenih/" />
+  <summary type="text">Датум: 2025-03-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/8c466738</id>
+  <title>Чланак у архиви: Nišlija prvi u Srbiji koji je pozvan i saslušan zbog objave na mrežama o zvučnom topu</title>
+  <updated>2025-03-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nislija-prvi-u-srbiji-koji-je-pozvan-i-saslusan-zbog-objave-na-mrezama-o-zvucnom-topu/" />
+  <summary type="text">Датум: 2025-03-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/67178bc0</id>
+  <title>Чланак у архиви: Uništen mural Zoranu Đinđiću u Nišu</title>
+  <updated>2025-03-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/unisten-mural-zoranu-djindjicu-u-nisu/" />
+  <summary type="text">Датум: 2025-03-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/a5dc780f</id>
+  <title>Чланак у архиви: Uhapšen Nišlija: Zapalio kontejner, pa se požar proširio na kola</title>
+  <updated>2025-03-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/lokal/nis/hronika/110921/uhapsen-nislija-zapalio-kontejner-pa-se-pozar-prosirio-na-kola/vest" />
+  <summary type="text">Датум: 2025-03-11. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/8aece6b3</id>
+  <title>Чланак у архиви: Milić opet saslušan u niškoj policiji, krivičnu prijavu „šetaju“ tužilaštvima</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/milic-opet-saslusan-u-policiji-krivicna-prijava-protiv-niske-kardiohirurgije-prebacena-osnovnom-tuzilastvu/" />
+  <summary type="text">Датум: 2025-02-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/ff3048f7</id>
+  <title>Чланак у архиви: Pao deo fasade zgrade Mašinskog fakulteta u Nišu, nema povređenih</title>
+  <updated>2025-01-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pao-deo-fasade-zgrade-masinskog-fakulteta-u-nisu-nema-povredjenih/" />
+  <summary type="text">Датум: 2025-01-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/1078dced</id>
+  <title>Чланак у архиви: Policija u civilu u Skupštini Niša, opozicija kaže da se vlast plaši studenata</title>
+  <updated>2024-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/policija-u-civilu-u-skupstini-nisa-opozicija-kaze-da-se-vlast-plasi-studenata/" />
+  <summary type="text">Датум: 2024-12-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/553f1e76</id>
+  <title>Чланак у архиви: Ruinirana ambulanta u niškom Popovcu ponovo radi</title>
+  <updated>2024-12-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ruinirana-ambulanta-u-niskom-popovcu-ponovo-radi/" />
+  <summary type="text">Датум: 2024-12-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nis-police/cf987d58</id>
+  <title>Чланак у архиви: "Jovanović pušten na slobodu po isteku kazne"</title>
+  <updated>2019-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/drustvo/3790438/jovanovic-pusten-na-slobodu-po-isteku-kazne.html" />
+  <summary type="text">Датум: 2019-12-27. Извор: rts-public-service.</summary>
+ </entry>
+</feed>

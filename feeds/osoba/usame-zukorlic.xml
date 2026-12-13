@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/usame-zukorlic.xml</id>
+ <title>Досије: Усаме Зукорлић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/usame-zukorlic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/usame-zukorlic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/965fd9e5</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према НС Репортеру, Народна скупштина је 19. новембра 2026. за председника изабрала Александра Чупића, кандидата Студентске листе: за њега је гласа…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/6d7d53a1</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према N1, Народна скупштина новог сазива конституисана је 17. новембра 2026. потврђивањем посланичких мандата; формиране су посланичке групе, а пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/aaee414f</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: НС Репортер је 6. новембра 2026. пренео да је РИК донео решења о додели мандата: „Студентска листа – Студенти побеђују” добила је 140, „Александар…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-06. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/a86f8f2b</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према НС Репортеру, РИК је 5. новембра 2026. усвојио коначне резултате ванредних парламентарних избора од 25. октобра, укључујући поновљено гласање…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/9e844252</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Дан гласања на ванредним изборима за народне посланике, за који је РИК најавио конференције за новинаре о току спровођења избора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-10-25. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/3ef85e9c</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Дан гласања на парламентарним изборима, према најави РИК-а и студентске листе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-10-25. Извор: Студентска листа – Студенти побеђују.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/caefc475</id>
+  <title>Нов извор: Обавештење о одржавању конференција за новинаре</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/809261/obavestenje-o-odrzavanju-konferencija-za-novinare-.php" />
+  <summary type="text">Датум: 2026-10-24. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/1137fb64</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: РИК је најавио конференције наредног дана о току спровођења избора за народне посланике, што потврђује да је гласање још било заказано, а не одржан…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-10-24. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/e4043e29</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: CRTA-ин прелиминарни извештај о кампањи навео је да је Вучић поднео оставку усред кампање; званични подаци Председништва потврђују датум и престана…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-22. Извор: CRTA Election Observation Mission.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/ccd308b6</id>
+  <title>Нов извор: Preliminary report on election campaign</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://crta.plus/updates/preliminary-report-on-election-campaign/" />
+  <summary type="text">Датум: 2026-10-22. Извор: CRTA Election Observation Mission.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/86c25c35</id>
+  <title>Нов извор: Саопштење за медије 12.10.2026. године</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/pres-centar/saopstenja/saopstenje-za-medije-12102026-godine" />
+  <summary type="text">Датум: 2026-10-12. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/6855a9d9</id>
+  <title>Нов извор: 50. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/48f44fde</id>
+  <title>Функција или улога: РИК је листу поставио на место 6 у збирној изборној листи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/036aaee6</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: РИК је утврдио збирну изборну листу кандидата за народне посланике и поставио студентску листу на број 3.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/c92f43bd</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Председништво је забележило примопредају дужности Ани Брнабић као вршиоцу дужности председника.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-28. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/7c83e75f</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Александар Вучић је поднео оставку на функцију председника Републике; Председништво је навело да ће дужност преузети председница Народне скупштине…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-09-27. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/c683cc66</id>
+  <title>Функција или улога: РИК је прогласио листу „Усаме Зукорлић (СПП) Покрет за уједињење” за парламентарне изборе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/681383/23-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-17. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/72f1bc7f</id>
+  <title>Нов извор: 23. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/681383/23-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-17. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/9d49d908</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: РИК је прогласио „Студентску листу – Студенти побеђују” за изборе за народне посланике заказане за 25. октобар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-09-15. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/867ac9d7</id>
+  <title>Нов извор: 20. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/680975/20-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-15. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/ee78ac33</id>
+  <title>Нов извор: Председник Републике расписао парламентарне изборе за 25. октобар</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/998928/predsednik-republike-raspisao-parlamentarne-izbore-za-25-oktobar.php" />
+  <summary type="text">Датум: 2026-09-09. Извор: Влада Републике Србије, пренето од Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/ec85d639</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Потписани су указ о распуштању Народне скупштине и одлука о расписивању ванредних парламентарних избора за 25. октобар; одлука је заведена као ПР б…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-09. Извор: Влада Републике Србије, пренето од Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/1d1979ee</id>
+  <title>Функција или улога: Завршио је мандат министра без портфеља, према биографији Владе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/493639/edin-djerlek.php" />
+  <summary type="text">Датум: 2025-04. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/8e83dac2</id>
+  <title>Функција или улога: Постао је министар без портфеља задужен за помирење, регионалну сарадњу и друштвену стабилност. (до 2025-04)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/493639/edin-djerlek.php" />
+  <summary type="text">Датум: 2024-05. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/ee678e9b</id>
+  <title>Нов извор: Број оверених изјава бирача, избори за народне посланике 2026</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php" />
+  <summary type="text">Датум није наведен. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/8ab5bc46</id>
+  <title>Нов извор: На челу Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/7016b550</id>
+  <title>Нов извор: Биографија Александра Вучића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/biografija" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/1e26c2eb</id>
+  <title>Нов извор: Дан гласања</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://gg.studenti.org.rs/glasanje" />
+  <summary type="text">Датум није наведен. Извор: Студентска листа – Студенти побеђују.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/148dfa32</id>
+  <title>Нов извор: Усаме Зукорлић</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/493639/edin-djerlek.php" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/usame-zukorlic/0dd8aac3</id>
+  <title>Нов извор: Насловна страна Народне скупштине Републике Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0-%D1%81%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0.243.1.html" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>

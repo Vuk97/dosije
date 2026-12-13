@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/valcour-llc.xml</id>
+ <title>Досије: Valcour, LLC</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/valcour-llc.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/valcour-llc" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/81edefc0</id>
+  <title>Чланак у архиви: Posle više od dve godine, Kosovo opet lobira u SAD</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-lobiranje-sad/33900586.html" />
+  <summary type="text">Датум: 2026-11-18. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/998a7bd9</id>
+  <title>Нов извор: Serbia-paid lobbyists brought Vucic interview to Trump’s attention</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/serbia-paid-lobbyists-brought-vucic-interview-to-trumps-attention/" />
+  <summary type="text">Датум: 2026-10-08. Извор: N1 Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/2009c19e</id>
+  <title>Догађај у повезаном предмету: Влада Србије ангажује Valcour за односе с јавношћу у САД: N1 је известио да је Valcour организовао интервју са Вучићем за Breitbart и поруком скренуо Трампу пажњу на објављени интервју; Трамп га је поделио на…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-valcour-public-relations-fara?dogadjaj=2" />
+  <summary type="text">Датум: 2026-05. Извор: N1 Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/ba4f3e10</id>
+  <title>Нов извор: Valcour, LLC extension of consulting agreement with the Republic of Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://efile.fara.gov/docs/7373-Exhibit-AB-20260305-5.pdf" />
+  <summary type="text">Датум: 2026-03-05. Извор: U.S. Department of Justice, FARA eFile.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/0efe7244</id>
+  <title>Догађај у повезаном предмету: Влада Србије ангажује Valcour за односе с јавношћу у САД: Стране су се договориле да исти уговор продуже до 15. новембра 2026, уз месечну накнаду од 65.000 долара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-valcour-public-relations-fara?dogadjaj=1" />
+  <summary type="text">Датум: 2026-02-21. Извор: U.S. Department of Justice, FARA eFile.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/92e13a93</id>
+  <title>Нов извор: Valcour, LLC consulting agreement with the Republic of Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://efile.fara.gov/docs/7373-Exhibit-AB-20241125-2.pdf" />
+  <summary type="text">Датум: 2024-11-25. Извор: U.S. Department of Justice, FARA eFile.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/valcour-llc/8b2c18fe</id>
+  <title>Догађај у повезаном предмету: Влада Србије ангажује Valcour за односе с јавношћу у САД: Република Србија и Valcour потписали су уговор о консултантским услугама од 65.000 долара месечно, уз одређене трошкове.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-valcour-public-relations-fara?dogadjaj=0" />
+  <summary type="text">Датум: 2024-11-15. Извор: U.S. Department of Justice, FARA eFile.</summary>
+ </entry>
+</feed>

@@ -91,7 +91,8 @@
       }
       for (const link of results) {
         const id=routeKey(link.getAttribute('href')), item=index.get(id);
-        if (!item || link.querySelector('[data-namesakes-search]')) continue;
+        // Ranked search already groups same-name records and says how they differ.
+        if (!item || link.hasAttribute?.('data-namesake-grouped') || link.querySelector('[data-namesakes-search]')) continue;
         const identity=link.querySelector('strong'), label=document.createElement('small');
         if (!identity) continue;
         label.dataset.namesakesSearch='';

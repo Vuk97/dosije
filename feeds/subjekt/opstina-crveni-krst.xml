@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/opstina-crveni-krst.xml</id>
+ <title>Досије: Градска општина Црвени Крст</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/opstina-crveni-krst.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/opstina-crveni-krst" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-crveni-krst/7f8e99c7</id>
+  <title>Нов извор: Profil: Darko Bulatović</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/display/disp6/profil.php?disp_id=69" />
+  <summary type="text">Датум: 2018-06-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-crveni-krst/46cd897b</id>
+  <title>Догађај у повезаном предмету: Ниш, општина Црвени Крст: новчана казна за незаконито трошење буџета: Суд га је новчано казнио; према КРИК-у, неплаћена казна је у јулу 2017. преиначена у затворску казну од 30 дана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/crveni-krst-bulatovic-budget-spending?dogadjaj=1" />
+  <summary type="text">Датум: 2016-11. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-crveni-krst/23b9112f</id>
+  <title>Догађај у повезаном предмету: Ниш, општина Црвени Крст: новчана казна за незаконито трошење буџета: ДРИ је поднела прекршајну пријаву против Булатовића као председника општине због ненаменског трошења буџетског новца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/crveni-krst-bulatovic-budget-spending?dogadjaj=0" />
+  <summary type="text">Датум: 2013-12-27. Извор: КРИК.</summary>
+ </entry>
+</feed>

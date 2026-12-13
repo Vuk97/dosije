@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/european-union.xml</id>
+ <title>Досије: Европска унија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/european-union.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/european-union" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/6eac5917</id>
+  <title>Догађај у повезаном предмету: Зајам ЕУ Србији у оквиру Инструмента за реформе и раст: Према Форбс Србија, на списку нових директних обавеза државе зајам ЕУ од 1,13 милијарди евра за Инструмент за реформе и раст води се као уговор закључен…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan?dogadjaj=2" />
+  <summary type="text">Датум: 2025. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/de2ecb2d</id>
+  <title>Чланак у архиви: UPOZORENjE IZ FINSKE: EU potcenjuje vojni potencijal Rusije i provocira Moskvu na uzvratne mere</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1674440/armando-mema-finska-potcenjuje-vojni-potencijal-rusije" />
+  <summary type="text">Датум: 2026-11-24. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/a93109ad</id>
+  <title>Чланак у архиви: Potraga za Vladimirom Mandićem: "Da li je zahvaljujući svojim političkim vezama do sada uživao povlašćeni tretman institucija?"</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/potraga-za-vladimirom-mandicem-da-li-je-zahvaljujuci-svojim-politickim-vezama-do-sada-uzivao-povlasceni-tretman-institucija/" />
+  <summary type="text">Датум: 2026-11-24. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/33b46ffd</id>
+  <title>Чланак у архиви: Halandov (ne)rešiv problem – poljski električar</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/sport/fudbal/lige-petice/287771/halandov-neresiv-problem-poljski-elektricar/vest" />
+  <summary type="text">Датум: 2026-11-24. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/31b357fa</id>
+  <title>Чланак у архиви: PREŽIVELI LOGORAŠI: Na srpskim grobovima podižu spomenik ustaškoj ideologiji</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/drustvo/vesti/1674196/preziveli-logorasi-srpskim-grobovima-podizu-spomenik-ustaskoj-ideologiji" />
+  <summary type="text">Датум: 2026-11-24. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/f5a6b7b3</id>
+  <title>Чланак у архиви: I poslije Dodika Dodik: Šta će biti drugačije?</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/bih-rs-igor-dodik/33904226.html" />
+  <summary type="text">Датум: 2026-11-23. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/d6c25c5a</id>
+  <title>Чланак у архиви: Zuljfaj sa predstavnicima EK i Kancelarije EU na Kosovu o sprovođenju reformi</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/zuljfaj-sa-predstavnicima-ek-i-kancelarije-eu-na-kosovu-o-sprovodjenju-reformi-23-11" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/d05979d7</id>
+  <title>Чланак у архиви: Mucunski sa Orban o evropskoj perspektivi Zapadnog Balkana</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/region/mucunski-sa-orban-o-evropskoj-perspektivi-zapadnog-balkana-23-11-2026" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/c6d2a20d</id>
+  <title>Чланак у архиви: Ambasador Kipra za Euronews Srbija: Odnosi sa Srbijom su bratski, podržavamo njenu EU perspektivu i otvaranje Klastera 3</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/evropa/vesti/253270/ambasador-kipra-za-euronews-srbija/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/bbe5ecce</id>
+  <title>Чланак у архиви: DODIKU MLAĐEM MANDAT ZA VLADU: Poručio da će od prvog dana ministri raditi na stabilnim platama, penzijama, zdravstvenoj zaštiti i obrazovanj</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673724/dodiku-mladjem-mandat-vladu-porucio-prvog-dana-ministri-raditi-stabilnim-platama-penzijama-zdravstvenoj-zastiti-obrazovanj" />
+  <summary type="text">Датум: 2026-11-23. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/b98cc211</id>
+  <title>Чланак у архиви: Diklić: Mudra odluka Čupića da ne ide u Brisel, neće mu to niko zameriti</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/diklic-mudra-odluka-cupica-da-ne-ide-u-brisel-nece-mu-to-niko-zameriti/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/ad9f0735</id>
+  <title>Чланак у архиви: IZOLOVANA: Kaja Kalas je sve više teret za Evropu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1674068/izolovana-kaja-kalas-sve-vise-teret-evropu" />
+  <summary type="text">Датум: 2026-11-23. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/a1af424c</id>
+  <title>Чланак у архиви: Traktori ponovo na ulicama Brisela? Poljoprivrednici EU najavili veliki protest zbog smanjenja budžeta</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/biz/vesti/traktori-ponovo-na-ulicama-brisela-poljoprivrednici-eu-najavili-veliki-protest-zbog-smanjenja-budzeta-2026-11-23" />
+  <summary type="text">Датум: 2026-11-23. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/89cbd9bc</id>
+  <title>Чланак у архиви: Kos: Evropska unija spremna za nove runde proširenja</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/kos-evropska-unija-spremna-za-nove-runde-prosirenja-23-11-2026" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/7eae177e</id>
+  <title>Чланак у архиви: EK za N1 o izostanku Srbije sa Samita Evropske unije i Zapadnog Balkana</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/ek-za-n1-o-izostanku-srbije-sa-samita-evropske-unije-i-zapadnog-balkana/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/7b9f5f3a</id>
+  <title>Чланак у архиви: Mucunski sa Gerapatritisom: Zahvalnost Grčkoj na podršci integraciji regiona u EU</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/region/mucunski-sa-gerapatritisom-zahvalnost-grckoj-na-podrsci-integraciji-regiona-u-eu-23-11" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/6b066ae6</id>
+  <title>Чланак у архиви: Zašto je Zakon o kulturnom nasleđu na Kosovu izazvao reakcije i osporavanja?</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/skupstina-kosova-zakon-kulturno-nasledje-srpska-lista-crkva/33904092.html" />
+  <summary type="text">Датум: 2026-11-23. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/6079495c</id>
+  <title>Чланак у архиви: Novi pritisak na Srbiju iz Brisela: Sprema se rezolucija o Vukovaru koju su pisali Hrvati</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17065904/novi-pritisak-na-srbiju-iz-brisela-sprema-se-rezolucija-o-vukovaru-koju-su-pisali-hrvati.html" />
+  <summary type="text">Датум: 2026-11-23. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/4ee600c1</id>
+  <title>Чланак у архиви: Nacrt Zakona o inspektoratu za srpsku baštinu izazvao buru: SPC i Srpska lista upozoravaju na zaštitu svetinja</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/politika/253250/kosovo-spor-oko-zakona-o-inspektoratu-za-kulturno-naslede/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/4e2f7f9d</id>
+  <title>Чланак у архиви: Kladničanin za Euronews Srbija: Studentska lista kreira novu političku realnost, uz pitanja demokratskih standarda</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/politika/253278/kladnicanin-studentska-lista-menja-parlament-eu-put/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/41e3d409</id>
+  <title>Чланак у архиви: Jovanović na sastanku ministara grupe „Prijatelji Zapadnog Balkana“</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/drzavna-sekretarka-u-msp-srbije-na-sastanku-ministara-grupe-prijatelji-zapadnog" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/04f7443d</id>
+  <title>Чланак у архиви: Odluka koja je šokirala svet! Otkriveno da li će se Rusija vratiti u takmičenja!</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/sport/ostali-sportovi/1674058/rusija-odluka-evropska-unija-sankcije-povratak-takmicenju" />
+  <summary type="text">Датум: 2026-11-23. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/d4afc5fe</id>
+  <title>Чланак у архиви: Brisel menja plan za narednih sedam godina: Manje novca za regione, tehnološkim gigantima stiže novi namet - Košta predlaže dodatne rezove od 44 milijarde evra</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/biz/vesti/brisel-menja-plan-za-narednih-sedam-godina-manje-novca-za-regione-tehnoloskim-gigantima-stize-novi-namet-kosta-predlaze-dodatne-rezove-od-44-milijarde-evra-2026-11-22" />
+  <summary type="text">Датум: 2026-11-22. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/cd3c01e6</id>
+  <title>Чланак у архиви: DVA UPOZORENJA FICA BRISELU: U Srbiji se urušava pravna država, Kijev neće moći da vrati ni cent</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673619/dva-upozorenja-fica-briselu-srbiji-urusava-pravna-drzava-kijev-nece-moci-vrati-cent" />
+  <summary type="text">Датум: 2026-11-22. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/cc67efc1</id>
+  <title>Чланак у архиви: Igor Dodik mandatar za sastav nove Vlade Republike Srpske</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/igor-dodik-mandatar-republika-srpska-vlada-/33902686.html" />
+  <summary type="text">Датум: 2026-11-22. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/bb815cf1</id>
+  <title>Чланак у архиви: Novinar Euronewsa Atila Kert izabran za direktora mađarskog javnog servisa</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/svet/novinar-euronewsa-atila-kert-izabran-za-direktora-madjarskog-javnog-servisa/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/9222e73e</id>
+  <title>Чланак у архиви: UKRAJINA KRADE: Kako najveći lopov u Evropi uništava sopstveni vojno-industrijski kompleks</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1673659/ukrajina-krade-kako-najveci-lopov-evropi-unistava-sopstveni-vojno-industrijski-kompleks" />
+  <summary type="text">Датум: 2026-11-22. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/81241782</id>
+  <title>Чланак у архиви: Spasioci traže preživjele nakon ruskog napada na stambenu zgradu u blizini Kijeva</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/ukrajina-rusija-rat-napad-dronovima/33903554.html" />
+  <summary type="text">Датум: 2026-11-22. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/7e59feb5</id>
+  <title>Чланак у архиви: "Kad nam fašizam zakuca na vrata, reći će: Ja sam sloboda": Sokolovićevo upozorenje s Kruga 99</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/kad-nam-fasizam-zakuca-na-vrata-reci-ce-ja-sam-sloboda-sokolovicevo-upozorenje-s-kruga-99/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/63cd0089</id>
+  <title>Чланак у архиви: SLOVAČKI PREMIJER UPOZORIO EVROPSKU KOMISIJU: Fico: U Srbiji urušavaju državu na isti način kako je to rađeno i u Slovačkoj!</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10169606/robert-fico-srbija-slovacka-politicka-situacija-eu" />
+  <summary type="text">Датум: 2026-11-22. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/53a06545</id>
+  <title>Чланак у архиви: Vize, sankcije, pare: Kako EU planira da produži zabranu ruskim sportistima</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/eu-rusija-sportisti-zabrane-/33902803.html" />
+  <summary type="text">Датум: 2026-11-22. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/28fed43e</id>
+  <title>Чланак у архиви: Srbija do 2030. može da potpiše pristupni sporazum sa EU</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/politika/srbija-do-2030-moze-da-potpise-pristupni-sporazum-sa-eu/2evmhy0" />
+  <summary type="text">Датум: 2026-11-22. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/26fdac3d</id>
+  <title>Чланак у архиви: Studentski pokret pozvao međunarodnu zajednicu da prati nacrt zakona o inspektoratu za kulturno nasleđe na Kosovu</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/studentski-pokret-zabrinut-zbog-nacrta-zakona-o-centralnom-inspektoratu-za-kulturno" />
+  <summary type="text">Датум: 2026-11-22. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/112d1b72</id>
+  <title>Чланак у архиви: ZELENSKI ODBIJEN: Le Pen nema planove da putuje u Kijev</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1673661/zelenski-odbijen-pen-nema-planove-putuje-kijev" />
+  <summary type="text">Датум: 2026-11-22. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/0e77a35b</id>
+  <title>Чланак у архиви: Dinastija Dodik: Sin Igor na putu ka kormilu entitetske vlade, otac Milorad najavljuje blokadu državne vlasti</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/dinastija-dodik-sin-igor-na-putu-ka-kormilu-entitetske-vlade-otac-milorad-najavljuje-blokadu-drzavne-vlasti/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/02a9eb0a</id>
+  <title>Чланак у архиви: TIHA SMENA U EVROPSKOJ DIPLOMATIJI: Kako je Dubravka Šuica potisnula Kaju Kalas i postala glavna veza Brisela sa Izraelom i SAD</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1673517/tiha-smena-evropskoj-diplomatiji-kako-dubravka-suica-potisnula-kaju-kalas-postala-glavna-veza-brisela-izraelom-sad" />
+  <summary type="text">Датум: 2026-11-22. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/ff58ec2f</id>
+  <title>Чланак у архиви: Opsadno stanje u Parizu, danas novi masovni protesti širom zemlje: "Idemo do kraja!" (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/planeta/vesti/1171964/francuska-protesti-troskovi-zivota" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/fc77b882</id>
+  <title>Чланак у архиви: EU se oglasila nakon sastanka sa Čupićem</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17064453/eu-se-oglasila-nakon-sastanka-sa-cupicem.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/f9cac9cd</id>
+  <title>Чланак у архиви: Dejtonski sporazum parafiran prije 31 godinu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/godisnjica-dejtonski-sporazum-mir-bosna-/33903081.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/f4df4e9b</id>
+  <title>Чланак у архиви: EU menja finansijske prioritete: Manji budžet za 204 milijarde evra, veća izdvajanja za odbranu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/eu/eu-menja-finansijske-prioritete-manji-budzet-za-204-milijarde-evra-veca-izdvajanja-za-odbranu" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/ed1b4a9b</id>
+  <title>Чланак у архиви: Eparhija raško-prizrenska: Predlog zakona o Inspektoratu mogao bi da ugrozi zakonom zagarantovana prava SPC</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/drustvo/eparhija-rasko-prizrenska-predlog-zakona-o-centralnom-inspektoratu-mogao-bi-da-ugrozi" />
+  <summary type="text">Датум: 2026-11-21. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/e34c6398</id>
+  <title>Чланак у архиви: Zelenski: Ukrajini nisu zvanično ponuđene bezbednosne garancije na nivou Člana 5 NATO</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130068/zelenski-ukrajini-nisu-zvanicno-ponudene-bezbednosne-garancije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/dbefba65</id>
+  <title>Чланак у архиви: Ukida se 98,5 odsto carina: EU i Indonezija potpisale istorijski trgovinski sporazum</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/ukida-se-985-odsto-carina-eu-i-indonezija-potpisale-istorijski-trgovinski-sporazum" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/dadd20de</id>
+  <title>Чланак у архиви: Subotić o mogućem otključavanju EU fondova: Srbija bi već u decembru mogla do 180 miliona evra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/politika/subotic-o-mogucem-otkljucavanju-evropskih-fondova-srbija-bi-vec-u-decembru-mogla-do-180-miliona-evra" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/da0672d5</id>
+  <title>Чланак у архиви: Danska traži od EU stroža ograničenja za Ruse</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130050/danska-trazi-zabranu-turistickih-viza-za-ruse-i-strozu-kontrolu-ulaska-u-sengen" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/cecb175e</id>
+  <title>Чланак у архиви: Лоше стање земљишта могло би да кошта ЕУ 509 милијарди евра</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804882/lose-stanje-zemljista-moglo-bi-da-kosta-eu-509-milijardi-evra" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/c56383c0</id>
+  <title>Чланак у архиви: Evropa postavila ultimatum za pregovore o Ukrajini! Neće u Moskvu bez ovog uslova</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17064982/evropa-postavila-ultimatum-za-pregovore-o-ukrajini-nece-u-moskvu-bez-ovog-uslova.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/c4f8d832</id>
+  <title>Чланак у архиви: Plaćanje gotovinom u EU ograničava se na 10.000 eura: Šta to znači za kupce iz BiH</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/placanje-gotovinom-u-eu-ogranicava-se-na-10000-eura-sta-to-znaci-za-kupce-iz-bih/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/c2e8afc8</id>
+  <title>Чланак у архиви: Uvid</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/z/24299" />
+  <summary type="text">Датум: 2026-11-21. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/european-union/b79eb9d7</id>
+  <title>Чланак у архиви: Fon der Lajen osudila napad na američko-ukrajinskog državljanina u Danskoj</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/fon-der-lajen-osudila-napad-americko-ukrajinskog-drzavljanina-u-danskoj" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+</feed>

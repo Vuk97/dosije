@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/slobodan-bajin.xml</id>
+ <title>Досије: Слободан Бајин</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/slobodan-bajin.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/slobodan-bajin" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-bajin/a3cd3df5</id>
+  <title>Нов извор: Zatvorske kazne funkcionerima Razvojne banke Vojvodine: Dušan Borovica osuđen na 4 i po godine</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/3423064-zatvorske-kazne-funkcionerima-razvojne-banke-vojvodine-dusan-borovica-osudjen-na-4-i-po-godine" />
+  <summary type="text">Датум: 2021-11-24. Извор: Телеграф, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-bajin/614c7411</id>
+  <title>Догађај у повезаном предмету: Развојна банка Војводине: кредити и гаранције предузећима Боровице: Специјални суд је првостепено осудио Боровицу, Биљану Јовановић, Горана Костића и Слободана Бајина; жалба је била дозвољена.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rbv-borovica-loans?dogadjaj=1" />
+  <summary type="text">Датум: 2021-11-24. Извор: Телеграф, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-bajin/9606903b</id>
+  <title>Нов извор: Narodna banka Srbije oduzela dozvolu za rad Razvojnoj banci Vojvodine</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nbs.rs/sr/scripts/showcontent/index.html?id=6375&amp;konverzija=no" />
+  <summary type="text">Датум: 2013-04-06. Извор: Народна банка Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-bajin/58f9f94c</id>
+  <title>Догађај у повезаном предмету: Развојна банка Војводине: кредити и гаранције предузећима Боровице: НБС је одузела дозволу банци у склопу преноса дела имовине и обавеза.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rbv-borovica-loans?dogadjaj=0" />
+  <summary type="text">Датум: 2013-04-06. Извор: Народна банка Србије.</summary>
+ </entry>
+</feed>

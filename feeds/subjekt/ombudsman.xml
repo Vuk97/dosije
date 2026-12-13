@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ombudsman.xml</id>
+ <title>Досије: Заштитник грађана</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ombudsman.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ombudsman" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/8c57d04e</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Према Форбс Србија, у Службеном гласнику од 5. децембра 2025. објављена је новембарска пресуда Европског суда за људска права по представци предузећа Искра доо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/b210650c</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Према КРИК-у, Више јавно тужилаштво у Београду се почетком јула 2017. огласило ненадлежним и предмет о рушењу проследило Првом основном тужилаштву.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=3" />
+  <summary type="text">Датум: 2017-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/0c635182</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Према ЦИНС-у, полиција Вишем јавном тужилаштву 14 месеци није достављала тражене доказе; после ургенције из септембра 2016, извештај је стигао у јуну 2017, али…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/7df9a5e7</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: РГЗ је одговорио Заштитнику грађана да је решење о парцели 450 КО Савски венац послато 1. јуна, без повратнице. Завод наводи да у својој провери није нашао неп…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06-14. Извор: Републички геодетски завод.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/d5524b3e</id>
+  <title>Чланак у архиви: PRAZNIČNA ŽELJA PRVE DAME SAD: Melanija Tramp najavila moguće primirje između Rusije i Ukrajine do Božića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/planeta/svet/1673397/praznicna-zelja-prve-dame-sad-melanija-tramp-najavila-moguce-primirje-izmedju-rusije-ukrajine-bozica" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/cc1b888b</id>
+  <title>Чланак у архиви: Ovo je praznična želja Melanije Tramp</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/svet/svet/784717/melanija-tramp-bozic" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/af900e1a</id>
+  <title>Чланак у архиви: Melanija Tramp se nada primirju Rusije i Ukrajine do Božića: "Pregovori su već u toku"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/svet/melanija-tramp-se-nada-primirju-rusije-i-ukrajine-do-bozica-pregovori-su-vec-u-toku" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/90618062</id>
+  <title>Чланак у архиви: Važna poruka Melanije Tramp! Rusija i Ukrajina već pregovaraju, a evo kada bi moglo da usledi primirje!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/ukrajina/17064938/vazna-poruka-melanije-tramp-rusija-i-ukrajina-vec-pregovaraju-a-evo-kada-bi-moglo-da-usledi-primirje.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/7ff00058</id>
+  <title>Чланак у архиви: Melanija Tramp: Nadam se da će Rusija i Ukrajina postići primirje do Božića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130071/melanija-tramp-izrazila-nadu-u-primirje-izmedu-rusije-i-ukrajine-do-bozica" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/6f86d158</id>
+  <title>Чланак у архиви: Меланија Трамп се нада новом примирју Русије и Украјине до Божића</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804896/melanija-tramp-se-nada-novom-primirju-rusije-i-ukrajine-do-bozica" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/65003662</id>
+  <title>Чланак у архиви: Evropski sud traži izjašnjenje Srbije o "zvučnom topu": Pravnik ukazao na propuste u istrazi i odgovornost institucija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/evropski-sud-trazi-izjasnjenje-srbije-o-zvucnom-topu-pravnik-ukazao-na-propuste-u-istrazi-i-odgovornost-institucija" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/21ce51d7</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu Srbiji dao rok da se izjasni o zvučnom topu, bez kazne za policijsku torturu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437136-ilic-sud-u-strazburu-srbiji-dao-rok-da-se-izjasni-o-zvucnom-topu-bez-kazne-za-policijsku-torturu" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/013e471e</id>
+  <title>Чланак у архиви: Melanija Tramp iznela veliko očekivanje: Rusija i Ukrajina mogle bi da naprave važan korak do Božića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/ukrajina/vesti/melanija-tramp-iznela-veliko-ocekivanje-rusija-i-ukrajina-mogle-bi-da-naprave-vazan-korak-do-bozica-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/2155aa82</id>
+  <title>Чланак у архиви: Rupa ispunjena ambrozijom koja služi kao javni WC: Novi "ukras" centra Beograda koji ne smeta nikom osim stanarima</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/terazijska-terasa-rupa-ambrozija/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/ab3e5efb</id>
+  <title>Чланак у архиви: Radivojević: Institucija koja apsolutno nije pokazala svoju svrhu je Zaštitnik građana</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/radivojevic-institucija-koja-apsolutno-nije-pokazala-svoju-svrhu-je-zastitnik-gradjana/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/79edcf11</id>
+  <title>Чланак у архиви: Nikolina Sinđelić saslušana u istrazi protiv Krička</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/nikolina-sindjelic-saslusavana-kao-svedok-duze-od-pet-sati-garaza/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/e8b94a40</id>
+  <title>Чланак у архиви: OJT u Novom Sadu: Identifikovan policajac osumnjičen za fizičko zlostavljanje maloletnika u Odžacima</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/ojt-u-novom-sadu-identifikovan-policajac-osumnjicen-za-fizicko-zlostavljanje-maloletnika-u-odzacima" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/0956c0c3</id>
+  <title>Чланак у архиви: Ako se ne utvrdi odgovornost za nedela, biće teško pročistiti BIA</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ako-se-ne-utvrdi-odgovornost-za-dosadasnja-nedela-bice-tesko-procistiti-bia/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/f4507540</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Данас преноси Вучићеву изјаву о одлуци да се објекти сруше ради пројекта, уз његову критику ноћног извођења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=3" />
+  <summary type="text">Датум: 2023-04-24. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/89151166</id>
+  <title>Нов извор: Vučić: Ja sam doneo odluku o rušenju u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/vesti/politika/vucic-ja-sam-doneo-odluku-o-rusenju-u-savamali/" />
+  <summary type="text">Датум: 2023-04-24. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/f7c095da</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: КРИК је известио да је Стаменковић изнео тврдње да су га људи из врха полиције притискали да призна кривицу; у том тренутку судило му се у засебном предмету зб…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=5" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/9c159d68</id>
+  <title>Нов извор: Policajcu osuđenom u slučaju Savamala počelo suđenje za nelegalnu gradnju: Vrh MUP-a predložen za svedoke</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policajcu-osudjenom-u-slucaju-savamala-pocelo-sudjenje-za-nelegalnu-gradnju-vrh-mup-a-predlozen-za-svedoke/" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/fd01dadc</id>
+  <title>Нов извор: Advokat: Stamenković bio odlučan da prizna krivicu u slučaju Savamala</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/advokat-stamenkovic-bio-odlucan-da-prizna-krivicu-u-slucaju-savamala/" />
+  <summary type="text">Датум: 2018-06-04. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/a4468486</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Стаменковић је споразумом признао несавестан рад; казна је пет месеци условно. Одбрана је разликовала осуду од самог рушења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=4" />
+  <summary type="text">Датум: 2018-05-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/66dd8449</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Омбудсман је утврдио да полиција није благовремено реаговала и описао организовано кршење права.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=1" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/6507b5dd</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Заштитник грађана утврдио је да Полицијска управа за град Београд није благовремено и ефикасно поступала по пријавама. Институција је случај оценила као органи…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=1" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/45196af2</id>
+  <title>Нов извор: Полиција у насељу Савамала није благовремено поступила по пријавама грађана</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://ombudsman.rs/index.php/2012-02-07-14-03-33/4723-2016-05-09-14-55-34" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/419771f7</id>
+  <title>Нов извор: Полиција у насељу Савамала није благовремено поступила по пријавама грађана</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.ombudsman.rs/index.php/2012-02-07-14-03-33/4723-2016-05-09-14-55-34" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/fabccb06</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Омбудсман је навео да су грађанима прекршена права током поступања маскиране групе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04-25. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/cb859b8e</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Заштитник грађана је навео да је већем броју грађана у Савамали повређено више права услед насилничког понашања групе маскираних лица.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04-25. Извор: Заштитник грађана Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/72046c64</id>
+  <title>Чланак у архиви: Pašalić tražio od Ministarstva da utvrdi da li su mediji povredili prava zlostavljane dece u Kovinu</title>
+  <updated>2021-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/etika/pasalic-trazio-od-ministarstva-da-utvrdi-da-li-su-mediji-povredili-prava-zlostavljane-dece-u-kovinu/" />
+  <summary type="text">Датум: 2021-02-04. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/726454fb</id>
+  <title>Чланак у архиви: Zaštitnik građana najavio kontrolu Uprave za sprečavanje pranja novca - Raskrikavanje</title>
+  <updated>2020-07-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/zastitnik-gradana-najavio-kontrolu-uprave-za-sprecavanje-pranja-novca/" />
+  <summary type="text">Датум: 2020-07-29. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/63f84e8e</id>
+  <title>Чланак у архиви: Svedočenja o policijskoj brutalnosti: Kako jedan udari, dođe drugi - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2020-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/svedocenja-o-policijskoj-brutalnosti-kako-jedan-udari-dodje-drugi/" />
+  <summary type="text">Датум: 2020-07-10. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/e22d0703</id>
+  <title>Чланак у архиви: Pritisci na pravosuđe: Zaplašene sudije i tužioci i šapate političara osluškuju - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2016-07-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/pritisci-na-pravosudje-zaplasene-sudije-i-tuzioci-i-sapate-politicara-osluskuju/" />
+  <summary type="text">Датум: 2016-07-04. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/d3f60710</id>
+  <title>Чланак у архиви: Šezdeseti monitoring izveštaj ANEMA</title>
+  <updated>2015-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/dokumenti/sezdeseti-monitoring-izvestaj-anema/" />
+  <summary type="text">Датум: 2015-07-30. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/union-roma-serbia.xml</id>
+ <title>Досије: Унија Рома Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/union-roma-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/union-roma-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/union-roma-serbia/c1c489b2</id>
+  <title>Нов извор: Извештај о контроли финансирања трошкова политичких субјеката за избор одборника у скупштине градова Београда, Зрењанина, Панчева и Суботице за 2024. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.acas.rs/storage/page_files/IZVE%C5%A0TAJ%20O%20KONTROLI%20TRO%C5%A0KOVA%20IZBORNE%20KAMPANJE%202024%20BG%20ZR%20PA%20SU.pdf" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/union-roma-serbia/998addfe</id>
+  <title>Функција или улога: Агенција је навела захтеве поводом прелиминарног и коначног извештаја за изборе у Београду.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.acas.rs/storage/page_files/IZVE%C5%A0TAJ%20O%20KONTROLI%20TRO%C5%A0KOVA%20IZBORNE%20KAMPANJE%202024%20BG%20ZR%20PA%20SU.pdf" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/union-roma-serbia/0e3aeacd</id>
+  <title>Догађај у повезаном предмету: Прекршајни захтеви због неподношења извештаја о локалним кампањама 2024.: Агенција је навела захтеве суду због неподношења прелиминарних и коначних извештаја за изборне кампање у више градова.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2024-campaign-finance-reporting?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/union-roma-serbia/c2c9c46e</id>
+  <title>Догађај у повезаном предмету: Прекршајни захтеви због неподношења извештаја о локалним кампањама 2024.: Према извештају Агенције за спречавање корупције, одржани су избори за одборнике у Београду, Зрењанину, Панчеву и Суботици, чије је тро…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2024-campaign-finance-reporting?dogadjaj=0" />
+  <summary type="text">Датум: 2024-06-02. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/union-roma-serbia/092c0947</id>
+  <title>Чланак у архиви: Prepušteni sebi i milostinji</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/romi-u-srbiji-prepusteni-sebi-i-milostinji/" />
+  <summary type="text">Датум: 2026-10-16. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

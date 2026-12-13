@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/vjt-nis.xml</id>
+ <title>Досије: Више јавно тужилаштво у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vjt-nis.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vjt-nis" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/4d03631a</id>
+  <title>Догађај у повезаном предмету: Лесковац: хапшења због набавке за саобраћајницу код стадиона Дубочица: Директор новосадске фирме за којим је била расписана потрага предао се, потврдило је Више тужилаштво у Нишу, према НС Репортеру и Јужним в…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/leskovac-dubocica-road-procurement-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-23. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/98069923</id>
+  <title>Догађај у повезаном предмету: Лесковац: хапшења због набавке за саобраћајницу код стадиона Дубочица: По налогу Вишег јавног тужилаштва у Нишу ухапшено је шест запослених у Градској управи; суд је потом одбио предлог за притвор, наводе Јужн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/leskovac-dubocica-road-procurement-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-19. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/00708763</id>
+  <title>Догађај у повезаном предмету: Лесковац: хапшења због набавке за саобраћајницу код стадиона Дубочица: Према полицији и Вишем тужилаштву у Нишу, Градска управа потписала је уговор са новосадским понуђачем вредан више од 80 милиона динара, уз…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/leskovac-dubocica-road-procurement-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-04-16. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/7a5f40dd</id>
+  <title>Чланак у архиви: Sud nije odredio pritvor za šestoro zaposlenih u Gradskoj upravi Leskovca</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462137/sud-nije-odredio-pritvor-za-sestoro-zaposlenih-u-gradskoj-upravi-leskovca" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/74638d20</id>
+  <title>Чланак у архиви: Zaposleni u Gradskoj upravi Leskovca pušteni da se brane sa slobode</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/zaposleni-u-gradskoj-upravi-leskovca-pusteni-da-se-brane-sa-slobode" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/3bdf751e</id>
+  <title>Чланак у архиви: Sud odbio predlog za pritvor: Šestoro zaposlenih u Gradskoj upravi Leskovca pušteno na slobodu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sud-odbio-predlog-za-pritvor-sestoro-zaposlenih-u-gradskoj-upravi-leskovca-pusteno-na-slobodu/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/79f22216</id>
+  <title>Чланак у архиви: Vlasnik GAT-a u bekstvu zbog tendera u Leskovcu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/vlasnik-gat-bekstvo-tendera-u-leskovcu-firma-dobila-posao-80-miliona-budzet/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/e34d29be</id>
+  <title>Чланак у архиви: Uhapšeno šestoro zaposlenih u Gradskoj upravi Leskovca zbog sumnje na zloupotrebe pri javnoj nabavci</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/uhapseno-sestoro-zaposlenih-u-gradskoj-upravi-leskovca-zbog-sumnje-na-zloupotrebe-pri-javnoj-nabavci/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/dcdeb85e</id>
+  <title>Чланак у архиви: Uhapšeno šestoro zaposlenih u Gradskoj upravi Leskovca</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/uhapseno-sestoro-zaposlenih-u-gradskoj-upravi-leskovca/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/bd9dd533</id>
+  <title>Чланак у архиви: VJT u Nišu proverava da li su u Surdulici glasovi kupovani za robu vrednu 5.000 dinara</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/vjt-u-nisu-proverava-da-li-su-u-surdulici-glasovi-kupovani-za-robu-vrednu-5000-dinara/t65ytmz" />
+  <summary type="text">Датум: 2026-11-19. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/87c9b247</id>
+  <title>Чланак у архиви: Uhapšeno šestoro zaposlenih u Gradskoj upravi Leskovca zbog sumnje na zloupotrebe pri javnoj nabavci</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/uhapseno-sestoro-zaposlenih-u-gradskoj-upravi-leskovca-zbog-sumnje-na-zloupotrebe-pri-javnoj-nabavci" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/26a8434b</id>
+  <title>Чланак у архиви: Niško tužilaštvo naložilo istragu o prijavi kupovine glasova u naseljima u Surdulici</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/nisko-tuzilastvo-nalozilo-istragu-o-prijavi-kupovine-glasova-u-naseljima-u-surdulici/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/4d59af3e</id>
+  <title>Чланак у архиви: Penzionisan komandant „Kobri“ Darko Đošić</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ode-i-komandant-kobri-epidemija-penzija-na-licni-zahtev/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/f8384ce3</id>
+  <title>Чланак у архиви: Bela Palanka: Policija proverava navode iz prijave protiv predsednice Opštinske izborne komisije, saopštilo tužilaštvo</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/bela-palanka-policija-proverava-navode-iz-prijave-protiv-predsednice-opstinske-izborne-komisije-saopstilo-tuzilastvo" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/a1bedab9</id>
+  <title>Чланак у архиви: Tužilaštvo naložilo proveru prijave protiv aktivista SNS u Leskovcu zbog sumnje na kupovinu glasova</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/tuzilastvo-nalozilo-proveru-prijave-protiv-aktivista-sns-u-leskovcu-zbog-sumnje-na-kupovinu-glasova" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/d1294e53</id>
+  <title>Чланак у архиви: Uhapšeno još sedam policajaca zbog smrti Dalibora Dragijevića</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/uhapseno-sedam-policajaca-smrt-dalibor-dragijevic-u-boru/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/fbcf5389</id>
+  <title>Чланак у архиви: Postizborna hapšenja u Srbiji, otvaranje fioka i novi slučajevi</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-hapsenja-posle-izbora/33893970.html" />
+  <summary type="text">Датум: 2026-11-09. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/08abf73a</id>
+  <title>Чланак у архиви: Slučaj Dalibor Dragijević: Smrt u policijskoj stanici pod istragom</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/slucaj-dalibor-dragijevic-smrt-u-policijskoj-stanici-pod-istragom/5956pd7" />
+  <summary type="text">Датум: 2026-11-09. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/1cb831a8</id>
+  <title>Чланак у архиви: Ko je bio Dalibor Dragijević zbog čije smrti su uhapšeni policajci</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/ko-je-bio-dalibor-dragijevic-zbog-cije-smrti-su-uhapseni-policajci/9634ns7" />
+  <summary type="text">Датум: 2026-11-07. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/4ce8ab8d</id>
+  <title>Чланак у архиви: Osmorica pripadnika UKP uhapšena zbog slučaja smrti Dalibora Dragijevića</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/osmorica-pripadnika-ukp-uhapsena-zbog-slucaja-smrti-dalibora-dragijevica/" />
+  <summary type="text">Датум: 2026-11-06. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/c247ac2e</id>
+  <title>Нов извор: Hapšenje u „Ziđinu” u Boru, dva radnika primala mito za informacije o nabavkama</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5563326/.html?print=true" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/15176252</id>
+  <title>Догађај у повезаном предмету: Serbia Zijin Mining: сумња на мито у набавци: Полиција је ухапсила осумњичене по налогу Посебног одељења ВЈТ у Нишу; компанија је навела да сарађује и спроводи интерну проверу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-mining-procurement-bribery?dogadjaj=0" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/0fdda79d</id>
+  <title>Чланак у архиви: Danka – EP 3: Krvava značka - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2026-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/danka-ep-3-krvava-znacka/" />
+  <summary type="text">Датум: 2026-09-16. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/933a2fca</id>
+  <title>Чланак у архиви: Danka – EP 2: Osumnjičeni - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2026-09-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/danka-ep-2-osumnjiceni/" />
+  <summary type="text">Датум: 2026-09-09. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-nis/e504fd49</id>
+  <title>Чланак у архиви: Uhapšen bivši pomoćnik gradonačelnika Bora. Nameštanjem tendera oštetili budžet za više od 16,6 miliona dinara</title>
+  <updated>2025-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/hronika/uhapsen-bivsi-pomocnik-gradonacelnika-bora-namestanjem-tendera-ostetili-budzet-za-vise-od-166-miliona-dinara-1153" />
+  <summary type="text">Датум: 2025-10-28. Извор: glas-zajecara.</summary>
+ </entry>
+</feed>

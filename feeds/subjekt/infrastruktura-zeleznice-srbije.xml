@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/infrastruktura-zeleznice-srbije.xml</id>
+ <title>Досије: Инфраструктура железнице Србије а.д.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/infrastruktura-zeleznice-srbije.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/infrastruktura-zeleznice-srbije" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/0b2d601b</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, пошто је пропао тендер расписан у јулу, Инфраструктура железнице Србије покренула је нову набавку извођача за са…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-24. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/4d373a9f</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, део запослених Телекома већ је у јулу пресељен у зграде на плочи станице, а Дунав осигурање најавило је селидбу…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=2" />
+  <summary type="text">Датум: 2025-07-23. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/b5a402d3</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Forbes Србија је 22. јула 2025. објавио да алманах Београдчвора из 2014. наводи да је плоча станице статички предвиђена за око 14.000…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=1" />
+  <summary type="text">Датум: 2025-07-22. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/9e2abb42</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, који наводи одговор Телекома, за објекат D1 у пословном комплексу станице Београд центар, чији је власник Телеко…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=0" />
+  <summary type="text">Датум: 2025-06-12. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/c4bd570a</id>
+  <title>Нов извор: Odloženo suđenje klanu Belivuk-Miljković zbog sprečenosti člana sudskog veća</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odlozeno-sudjenje-klanu-belivuk-miljkovic-zbog-sprecenosti-clana-sudskog-veca/" />
+  <summary type="text">Датум: 2026-09-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/a9af359f</id>
+  <title>Нов извор: Инфраструктура железнице Србије се коначно огласила о Прокопу, тврде да је безбедан и „демантују“ уговор</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/infrastruktura-zeleznice-srbije-se-konacno-oglasila-o-prokopu-tvrde-da-je-bezbedan-i-demantuju-ugovor" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/56b16af8</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Инфраструктура железнице Србије оспорила је тврдњу о искључивом одлучивању инвеститора и навела да је станица безбедна.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/3d59dc6e</id>
+  <title>Функција или улога: Јавно је одбацило тврдњу да је приватни инвеститор сам одлучивао о носивости плоче и потврдило безбедност станице.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/infrastruktura-zeleznice-srbije-se-konacno-oglasila-o-prokopu-tvrde-da-je-bezbedan-i-demantuju-ugovor" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/cdbe43ff</id>
+  <title>Нов извор: Саопштење о истрази финансијских токова на прузи Нови Сад - Суботица</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://tok.jt.rs/html_tok/saopstenja/saopstenje_20250801_1_lat.pdf" />
+  <summary type="text">Датум: 2025-08-01. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/a7ce9288</id>
+  <title>Нов извор: Пројекат мађарско-српске железнице, деоница Нови Сад - Суботица</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mgsi.gov.rs/lat/node/27734" />
+  <summary type="text">Датум: 2025-06-19. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/6e51e49c</id>
+  <title>Нов извор: Vučić: Nisam potpuno siguran da sam ja Oskar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-nisam-potpuno-siguran-da-sam-ja-oskar/" />
+  <summary type="text">Датум: 2024-03-23. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/3e49edb2</id>
+  <title>Нов извор: Весић: Изградња брзе пруге од Новог Сада до Суботице напредује брзо</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mgsi.gov.rs/lat/aktuelnosti/vesic-izgradnja-brze-pruge-od-novog-sada-do-subotice-napreduje-brzo-zavrseno-74-odsto" />
+  <summary type="text">Датум: 2024-01-27. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/5b0d5a62</id>
+  <title>Нов извор: Ninić: Tužilaštvo postaje servis za zaštitu predstavnika vlasti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ninic-tuzilastvo-postaje-servis-za-zastitu-predstavnika-vlasti/" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/d9b24a56</id>
+  <title>Нов извор: Belivukov iskaz: Vučić mi je tražio razne usluge</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/belivukov-iskaz-vucic-mi-je-trazio-razne-usluge/" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastruktura-zeleznice-srbije/dba4f7d2</id>
+  <title>Чланак у архиви: „Srbijavoz“ obustavio saobraćaj svih vozova</title>
+  <updated>2026-05-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/srbijavoz-obustavio-saobracaj-svih-vozova/" />
+  <summary type="text">Датум: 2026-05-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

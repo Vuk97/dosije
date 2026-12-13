@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/zijin-mining-procurement-bribery.xml</id>
+ <title>Досије: Serbia Zijin Mining: сумња на мито у набавци</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/zijin-mining-procurement-bribery.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-mining-procurement-bribery" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-mining-procurement-bribery/15176252</id>
+  <title>Нов догађај у предмету: Полиција је ухапсила осумњичене по налогу Посебног одељења ВЈТ у Нишу; компанија је навела да сарађује и спроводи интерну проверу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-mining-procurement-bribery?dogadjaj=0" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-mining-procurement-bribery/b61a8eaa</id>
+  <title>Стање предмета: Осумњичени приведени у октобру 2024; истрага, без исхода у извору</title>
+  <updated>2024-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-mining-procurement-bribery" />
+  <summary type="text">Датум: 2024-10-24.</summary>
+ </entry>
+</feed>

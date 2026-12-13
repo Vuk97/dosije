@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-markovic-palma.xml</id>
+ <title>Досије: Драган Марковић Палма</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-markovic-palma.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-markovic-palma" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-markovic-palma/a09d5f57</id>
+  <title>Нов извор: Tužilaštvo o slučaju Palma: Zasad bez dokaza o podvođenju žena u Jagodini, nema krivičnog postupka</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/aktuelno/14412/tuzilastvo-o-slucaju-palma-zasad-bez-dokaza-o-podvodenju-zena-u-jagodini-nema-krivicnog-postupka/vest" />
+  <summary type="text">Датум: 2021-08-27. Извор: Euronews Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-markovic-palma/34232c54</id>
+  <title>Догађај у повезаном предмету: Јагодина: оптужбе о наводном подвођењу и предистражне провере: Тужилаштво је саопштило да нема основа за покретање поступка.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations?dogadjaj=1" />
+  <summary type="text">Датум: 2021-08-27. Извор: Euronews Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-markovic-palma/4ffcd8f9</id>
+  <title>Догађај у повезаном предмету: Јагодина: оптужбе о наводном подвођењу и предистражне провере: Тепић је изнела оптужбе и затражила заштиту сведока.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations?dogadjaj=0" />
+  <summary type="text">Датум: 2021-04-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-markovic-palma/2cb2d1b1</id>
+  <title>Нов извор: Opozicionarka izjavila policiji Jagodine: Najmanje sedam svedoka u slučaju 'Palma'</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/marinika-tepi%C4%87-dragan-markovic-palma-jagodina/31223255.html" />
+  <summary type="text">Датум: 2021-04-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
+</feed>

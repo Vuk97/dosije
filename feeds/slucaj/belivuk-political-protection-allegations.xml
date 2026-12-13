@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/belivuk-political-protection-allegations.xml</id>
+ <title>Досије: Беливуков исказ о политичким контактима и поступање по пријави функционера</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/belivuk-political-protection-allegations.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/181ef8e7</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Прво основно тужилаштво оптужило је двојицу полицајаца СБПОК-а да су при претресу стана осумњичених чланова групе прикрили пронађени пиштољ и нов…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=3" />
+  <summary type="text">Датум: 2022-03-31. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/b26cc5b9</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Више тужилаштво у Београду оптужило је бившег заменика начелника СБПОК-а Горана Папића за трговину утицајем, тврдећи да је утицао да се Марку Миљ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=2" />
+  <summary type="text">Датум: 2021-10-19. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/cfc233f6</id>
+  <title>Нов догађај у предмету: КРИК је известио да су Милош Вучевић (СНС) и Ђорђе Комленски (ПС) 3. августа 2021. поднели кривичну пријаву против Александра Вучића и Александра Вулина, да би…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=1" />
+  <summary type="text">Датум: 2021-08-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/aa107094</id>
+  <title>Нов догађај у предмету: КРИК је известио да је тужилаштво одбацило пријаву након што је саслушало једног сведока; адвокат Нинић је критиковао поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=4" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/7eed1391</id>
+  <title>Нов догађај у предмету: КРИК је објавио да је Беливук у исказу изнео тврдње о контактима и траженим услугама; то су његови наводи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=0" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belivuk-political-protection-allegations/89d68550</id>
+  <title>Стање предмета: Извештавање о исказу и одбаченој пријави; тврдње о контактима оспорене</title>
+  <updated>2022-06-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations" />
+  <summary type="text">Датум: 2022-06-07.</summary>
+ </entry>
+</feed>

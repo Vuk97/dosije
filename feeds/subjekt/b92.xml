@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/b92.xml</id>
+ <title>Досије: Радиодифузно предузеће Б92 а.д.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/b92.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/b92" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/b92/78628e0d</id>
+  <title>Нов извор: Radio Broadcasting Company B92 AD v. Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://hudoc.echr.coe.int/rum?i=001-226417" />
+  <summary type="text">Датум: 2023-09-05. Извор: Европски суд за људска права.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/b92/47671a4f</id>
+  <title>Догађај у повезаном предмету: Набавка H1N1 вакцина 2009: спор о тендеру и границе медијског извештавања: Европски суд је утврдио повреду слободе изражавања у спору Б92 против Србије.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/h1n1-vaccine-procurement-and-b92-judgment?dogadjaj=1" />
+  <summary type="text">Датум: 2023-09-05. Извор: Европски суд за људска права.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/b92/97f5610e</id>
+  <title>Функција или улога: Европски суд је пресудио у предмету представке Б92 против Србије о слободи изражавања.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://hudoc.echr.coe.int/rum?i=001-226417" />
+  <summary type="text">Датум: 2023. Извор: Европски суд за људска права.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/b92/e7e1759b</id>
+  <title>Догађај у повезаном предмету: Набавка H1N1 вакцина 2009: спор о тендеру и границе медијског извештавања: Набавка вакцина против H1N1 постала је предмет истраживачког извештавања и каснијег грађанског спора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/h1n1-vaccine-procurement-and-b92-judgment?dogadjaj=0" />
+  <summary type="text">Датум: 2009. Извор: Европски суд за људска права.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6489.xml</id>
+ <title>Досије: Завод за заштиту споменика културе града Београда</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6489.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6489" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/fdbd86e9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/8cfc6e4e</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина констатовала је да је Никола Селаковић 17. новембра 2026. поднео оставку на место министра културе јер је изабран за народног послани…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/e84895e6</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На шестом рочишту изведени су писани докази; суд је одбио предлог одбране да се саслуша представник Државног правобранилаштва, наводе Еуроњуз Србија и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-23. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/64575f4c</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На трећем рочишту Васић је, према Времену и Машини, оспорио записник са првог саслушања и негирао да је признао кривицу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=6" />
+  <summary type="text">Датум: 2026-06-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/ed5931a9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, почело је суђење; Селаковић је на почетку поступка тврдио да је предмет политички мотивисан.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=5" />
+  <summary type="text">Датум: 2026-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/923181a0</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: ТОК је поднео оптужни предлог против Селаковића, Јелаче, Васића и Ивановића; према БИРН-у и Форбсу Србија, Кушнерова компанија је потом објавила да се…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/bd806912</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина усвојила је посебан закон о пројекту, којим је, према Форбсу Србија и БИРН-у, и законом укинута заштита зграда Генералштаба.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-07. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/e9202ea2</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према Времену и Машини, ТОК је саопштио да је Горан Васић, ухапшен 12. маја, на саслушању признао радњу која му се ставља на терет; Васић је то касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=2" />
+  <summary type="text">Датум: 2025-05-14. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/2204a454</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, Влада Србије донела је одлуке којима зграде Генералштаба и део околног земљишта губе својство културног добра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11-14. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/de18bd69</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, тадашњи министар грађевинарства Горан Весић у име Владе Србије потписао је уговор са компанијом Affinity Global Development Џареда Кушнер…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=0" />
+  <summary type="text">Датум: 2024-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/27010d1b</id>
+  <title>Чланак у архиви: OTKRIVAMO Zelenilo-Beograd nikad nije odobrilo postavljanje šatora u Pionirskom parku: Satelitski snimci pokazuju kako je izgledao Ćacilend</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-zelenilo-beograd-nikad-nije-odobrilo-postavljanje-satora-u-pionirskom-parku-satelitski-snimci-pokazuju-kako-je-izgledao-cacilend/" />
+  <summary type="text">Датум: 2026-11-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/36784c75</id>
+  <title>Чланак у архиви: Ministarstvo građevinarstva potvrdilo je pisanje „Vremena“ o Generalštabu - Vreme</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ministarstvo-gradjevinarstva-potvrdilo-je-pisanje-vremena-o-generalstabu/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/ab62aa5d</id>
+  <title>Чланак у архиви: Udruženje pejzažnih arhitekata: Pionirski park pretrpeo ozbiljna oštećenja, traži se hitna reakcija institucija</title>
+  <updated>2026-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/udruzenje-pejzaznih-arhitekata-pionirski-park-pretrpeo-ozbiljna-ostecenja-trazi-se-hitna-reakcija-institucija/" />
+  <summary type="text">Датум: 2026-11-08. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/fb7ee9cf</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Ivanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030092-aleksandar-ivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/a4d8378c</id>
+  <title>Нов извор: Имовина и функције: Rade Mrlješ</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53042-rade-mrljes" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/418d80ba</id>
+  <title>Нов извор: Имовина и функције: Milica Peruničić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39123-milica-perunicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/80a7a579</id>
+  <title>Нов извор: Имовина и функције: Milica Đurić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24348-milica-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/76b1fdd2</id>
+  <title>Нов извор: Имовина и функције: Olivera Vučković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1810-olivera-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/67a26a34</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Gavrilović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1056-aleksandra-gavrilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6489/dbfb9f99</id>
+  <title>Чланак у архиви: Novi falsifikati ministra Selakovića</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/nikola-selakovic-i-d%d0%b5%d1%98%d0%b0n-durdevic-generastab/" />
+  <summary type="text">Датум: 2026-10-16. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

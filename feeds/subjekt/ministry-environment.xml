@@ -1,0 +1,306 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ministry-environment.xml</id>
+ <title>Досије: Министарство заштите животне средине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ministry-environment.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ministry-environment" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/ef1bda6c</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Forbes Србији, Рио Тинто је пројекат Јадар ставио у фазу „надзора и одржавања“ и наставио смањење броја запослених у Србији; компанија није желе…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=5" />
+  <summary type="text">Датум: 2026-01-15. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/5f22f830</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Нова.рс, Министарство заштите животне средине објавило је да је издало решење о обиму и садржају студије о процени утицаја за пројекат Јадар; уд…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=4" />
+  <summary type="text">Датум: 2024-11. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/e2ed6291</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Машини и Forbes Србији, Уставни суд је у јулу 2024. утврдио да уредба којом је 2022. укинут просторни план за Јадар није била у складу са Уставо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=2" />
+  <summary type="text">Датум: 2024-07. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/20f1f1ae</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Машини, током новембра и децембра 2021. широм Србије одржани су масовни еколошки протести и блокаде путева са захтевом да се пројекат Јадар обус…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=0" />
+  <summary type="text">Датум: 2021-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/8a4e1a1a</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: ЦИНС је у октобру 2020. навео да је компанија Зиђин Бор Копер у јулу 2020. првостепено осуђена због загађења; извор не наводи ток жалбе.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=4" />
+  <summary type="text">Датум: 2020-07. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/ee0c865e</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: Према ЦИНС-у, Бор је 2019. поново сврстан у трећу, најгору категорију квалитета ваздуха, јер је концентрација сумпор-диоксида у центру града 13 пута била опасн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=1" />
+  <summary type="text">Датум: 2019. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/da4f1f8d</id>
+  <title>Чланак у архиви: Država mu pomogla sa 3.500 evra da kupi električno vozilo od 193.500 evra: Izveštaj DRI o subvencijama</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/subvencije-za-elektricna-vozila/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/f9cc3be3</id>
+  <title>Чланак у архиви: Izveštaj DRI: Više od 1,5 milijardi dinara za subvencije, a električna vozila čine manje od 0,3 odsto voznog parka u Srbiji</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/izvestaj-dri-vise-od-15-milijardi-dinara-za-subvencije-a-elektricna-vozila-cine-manje-od-03-odsto-voznog-parka-u-srbiji" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/dc3ca044</id>
+  <title>Чланак у архиви: DRI: Električna vozila čine 0,3 odsto voznog parka, a za subvencije utrošeno 1,5 milijardi dinara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/dri-elektricna-vozila-cine-03-odsto-voznog-parka-a-za-subvencije-utroseno-15-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/90737df7</id>
+  <title>Чланак у архиви: Nastavlja se rušenje objekata na jezeru Gazivode na Kosovu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jezero-gazivode-sever-kosova-rusenje-objekata/33902544.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/4b70f59c</id>
+  <title>Чланак у архиви: "Partijska knjižica bila je jedina referenca": Smederevo zatrpano smećem, građani traže odgovornost</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/smederevo-smece-problem-vanredna-situacija/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/1911153d</id>
+  <title>Чланак у архиви: Ekološki ustanak zahteva uklanjanje cevi iz Rakitske reke</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ekoloski-ustanak-zahteva-uklanjanje-cevi-iz-rakitske-reke/" />
+  <summary type="text">Датум: 2026-11-13. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/ef0c7200</id>
+  <title>Чланак у архиви: Inicijativa „Naše vode“: Posle izbora dele reke na deset godina, građani traže da ministarka Pavkov povuče konkurs</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/inicijativa-nase-vode-posle-izbora-dele-reke-na-deset-godina-gradani-traze-da-ministarka-pavkov-povuce-konkurs/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/1b62c6bd</id>
+  <title>Чланак у архиви: Ministarstvo reklo „ne“ zbog više od 30 propusta: Ovo su primedbe na zahtev za građevinsku dozvolu investitora kod hotela Jugoslavija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/ministarstvo-reklo-ne-zbog-vise-od-30-propusta-ovo-su-primedbe-na-zahtev-za-gradjevinsku-dozvolu-investitora-kod-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/7831cc6a</id>
+  <title>Чланак у архиви: Ekološka udruženja podnela žalbu zbog ugrožavanja staništa zaštićenih vrsta vodozemaca</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ekoloska-udruzenja-podnela-zalbu-zbog-ugrozavanja-stanista-zasticenih-vrsta-vodozemaca/" />
+  <summary type="text">Датум: 2026-11-10. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/b40fd1d3</id>
+  <title>Чланак у архиви: Don Kihot sa Velikog ratnog ostrva</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/don-kihot-sa-velikog-ratnog-ostrva/" />
+  <summary type="text">Датум: 2026-11-02. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/10570af7</id>
+  <title>Чланак у архиви: Nepotrebna, preplaćena i građena na nezakonitim osnovama</title>
+  <updated>2026-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/brana-svrackovo-reportaza-rzav/" />
+  <summary type="text">Датум: 2026-10-25. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/06c9f7a0</id>
+  <title>Нов извор: Rio Tinto – Salami slicing in accordance with “the highest European standards of environmental protection”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://reri.org.rs/en/rio-tinto-salami-slicing-in-accordance-with-the-highest-european-standards-of-environmental-protection/" />
+  <summary type="text">Датум: 2024-10-08. Извор: Regulatorni institut za obnovljivu energiju i životnu sredinu.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/97df6e79</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Министарство је објавило јавни увид у захтев за одређивање обима студије; РЕРИ је тврдио да захтев изоставља прераду и друге делове пројекта.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=3" />
+  <summary type="text">Датум: 2024-09-17. Извор: Regulatorni institut za obnovljivu energiju i životnu sredinu.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/f024338a</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Влада је објавила укидање просторног плана и повезаних управних аката за пројекат Јадар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=1" />
+  <summary type="text">Датум: 2022-01-20. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/dfecd67b</id>
+  <title>Нов извор: Government revokes spatial plan for Jadar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/183853/government-revokes-spatial-plan-for-jadar.php" />
+  <summary type="text">Датум: 2022-01-20. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/cebda612</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: ЦИНС је објавио да је Министарство покренуло поступак због емисија и да су надлежни нашли пропусте у више контрола.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=3" />
+  <summary type="text">Датум: 2020-02-24. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/9a188a11</id>
+  <title>Нов извор: Chinese investor in Court for Pollution in Bor</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/chinese-investor-in-court-for-pollution-in-bor/" />
+  <summary type="text">Датум: 2020-02-24. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/b1275446</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: Према ЦИНС-у, грађани Бора и околних места протестовали су испред управне зграде компаније због вишемесечног загађења ваздуха; према подацима које је ЦИНС приб…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=2" />
+  <summary type="text">Датум: 2019-11-15. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/495bca94</id>
+  <title>Нов извор: Влада поништила решење за спалионицу отпада Винча: Министарство одобрило студију уз нетачно утврђено чињенично стање</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/vlada-ponistila-resenje-za-spalionicu-otpada-vinca-ministarstvo-odobrilo-studiju-uz-netacno-utvrdeno-cinjenicno-stanje" />
+  <summary type="text">Датум: 2019-01-21. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/7b38b5ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Влада је поништила решење Министарства о обиму студије и вратила предмет на поновно одлучивање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=1" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/c559eb23</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: Према ЦИНС-у, рударски басен у Бору приватизовала је крајем 2018. кинеска компанија Зиђин; министарство је од тада, према ЦИНС-у, најмање пет пута утврдило про…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/9a7fc8ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Потписан је уговор о јавноприватном партнерству за развој постројења у Винчи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=0" />
+  <summary type="text">Датум: 2017-09. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/597531d3</id>
+  <title>Чланак у архиви: U septembru najveći rast potrošačkih kredita građana</title>
+  <updated>2026-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/456885/u-septembru-najveci-rast-potrosackih-kredita-gradjana" />
+  <summary type="text">Датум: 2026-10-02. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/147e3812</id>
+  <title>Чланак у архиви: Svoje probleme sa strujom Srbija rešava ogromnim uvozom iz Hrvatske i Bosne</title>
+  <updated>2026-07-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/449353/svoje-probleme-sa-strujom-srbija-resava-ogromnim-uvozom-iz-hrvatske-i-bosne" />
+  <summary type="text">Датум: 2026-07-16. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/246d6832</id>
+  <title>Чланак у архиви: SpaceX prvi put emituje obveznice: Raspolaže sa 100,8 milijardi dolara gotovine</title>
+  <updated>2026-06-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/447015/spacex-prvi-put-emituje-obveznice-raspolaze-sa-1008-milijardi-dolara-gotovine" />
+  <summary type="text">Датум: 2026-06-23. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/c4cee59c</id>
+  <title>Чланак у архиви: Tunel ispod Kadinjače izgradićemo pre kraja 2023. - Istinomer</title>
+  <updated>2026-03-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/tunel-ispod-kadinjace-izgradicemo-pre-kraja-2023/" />
+  <summary type="text">Датум: 2026-03-20. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/044753f1</id>
+  <title>Чланак у архиви: Otkriveno još zlata na Rogozni, Ziđin povećava udeo u australijskoj firmi Strikland</title>
+  <updated>2026-02-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/434254/otkriveno-jos-zlata-na-rogozni-zidjin-povecava-udeo-u-australijskoj-firmi-strikland" />
+  <summary type="text">Датум: 2026-02-05. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/72469728</id>
+  <title>Чланак у архиви: Savić: Na jugu Srbije 5.000 ljudi ostalo bez posla, dovođenje investitora bilo neselektivno i koruptivno</title>
+  <updated>2025-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/426827/savic-na-jugu-srbije-5000-ljudi-ostalo-bez-posla-dovodjenje-investitora-bilo-neselektivno-i-koruptivno" />
+  <summary type="text">Датум: 2025-11-15. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/f8634052</id>
+  <title>Чланак у архиви: Programeri i dalje među najplaćenijim delatnostima: Prosečna plata premašila 300.000 dinara</title>
+  <updated>2025-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/422333/programeri-i-dalje-medju-najplacenijim-delatnostima-prosecna-plata-premasila-300000-dinara" />
+  <summary type="text">Датум: 2025-09-29. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/61f254cf</id>
+  <title>Чланак у архиви: Evropska komisija u izveštaju navela: Svako drugo preduzeće u Srbiji ima problem s korupcijom</title>
+  <updated>2025-07-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/414891/evropska-komisija-u-izvestaju-navela-svako-drugo-preduzece-u-srbiji-ima-problem-s-korupcijom" />
+  <summary type="text">Датум: 2025-07-09. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/de70b4e1</id>
+  <title>Чланак у архиви: Proizvodi iz Srbije ponovo na Kosovu: Uvoz za 116 odsto veći nego prošle godine</title>
+  <updated>2025-07-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/414623/proizvodi-iz-srbije-ponovo-na-kosovu-uvoz-za-116-odsto-veci-nego-prosle-godine" />
+  <summary type="text">Датум: 2025-07-06. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/9e559940</id>
+  <title>Чланак у архиви: Ekonomista Milićević: Netačne tvrdnje da su štete od studentskih blokada ogromne</title>
+  <updated>2025-05-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/410173/ekonomista-milicevic-netacne-tvrdnje-da-su-stete-od-studentskih-blokada-ogromne" />
+  <summary type="text">Датум: 2025-05-19. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/979b0716</id>
+  <title>Чланак у архиви: Cena litijuma u svetu pada: Stručnjaci objašnjavaju zašto</title>
+  <updated>2024-08-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/383527/cena-litijuma-u-svetu-pada-strucnjaci-objasnjavaju-zasto" />
+  <summary type="text">Датум: 2024-08-04. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/209abcd5</id>
+  <title>Чланак у архиви: Đurđević: Srbija najgora u Evropi po pitanju prevremenih smrti zbog zagađenja vazduha - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2023-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/djurdjevic-srbija-najgora-u-evropi-po-pitanju-prevremenih-smrti-zbog-zagadjenja-vazduha/" />
+  <summary type="text">Датум: 2023-11-09. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/5796faf0</id>
+  <title>Чланак у архиви: Švedska ostaje bez gotovine - bukvalno</title>
+  <updated>2023-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/356904/svedska-ostaje-bez-gotovine-bukvalno" />
+  <summary type="text">Датум: 2023-10-29. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/9abd075e</id>
+  <title>Чланак у архиви: Počeli eko-časovi u Srbiji: Pred đacima potpuno nove navike i lekcije - Obrazovanje</title>
+  <updated>2021-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/poceli-eko-casovi-u-srbiji-pred-dacima-potpuno-nove-navike-i-lekcije/" />
+  <summary type="text">Датум: 2021-11-24. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+</feed>

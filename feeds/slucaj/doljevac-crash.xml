@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/doljevac-crash.xml</id>
+ <title>Досије: Несрећа на наплатној рампи Дољевац и спор о снимку</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/doljevac-crash.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/doljevac-crash/83d1792c</id>
+  <title>Нов догађај у предмету: РСЕ је забележио спор о два минута који недостају и објашњење тужилаштва.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=3" />
+  <summary type="text">Датум: 2024-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/doljevac-crash/1fc3eae8</id>
+  <title>Нов догађај у предмету: Према извештају Блица, Станојевић се јавио на издржавање затворске казне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=2" />
+  <summary type="text">Датум: 2022-05-23. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/doljevac-crash/30350ca9</id>
+  <title>Нов догађај у предмету: Апелациони суд у Нишу правоснажно је повећао казну Станојевићу на четири године и шест месеци затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=1" />
+  <summary type="text">Датум: 2021-12-23. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/doljevac-crash/d2210fc4</id>
+  <title>Нов догађај у предмету: У удесу је погинула Станика Глигоријевић; у службеном возилу били су Станојевић и Бабић.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=0" />
+  <summary type="text">Датум: 2019-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/doljevac-crash/7ec65f04</id>
+  <title>Стање предмета: Правоснажна осуђујућа пресуда возачу; спор о снимку није разјашњен у овом изворном пресеку.</title>
+  <updated>2024-01-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash" />
+  <summary type="text">Датум: 2024-01-31.</summary>
+ </entry>
+</feed>

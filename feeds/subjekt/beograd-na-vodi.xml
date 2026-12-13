@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/beograd-na-vodi.xml</id>
+ <title>Досије: Београд на води д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/beograd-na-vodi.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/beograd-na-vodi" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/fe3ff8b5</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према БИРН-у, радови на пијаци у Београду на води изводе се без грађевинске дозволе; захтев поднет 17. марта Министарство грађевинарства је одбацило збо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-15. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/02d03121</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према Форбс Србија, у Службеном гласнику објављена је пресуда Европског суда за људска права из новембра 2025. којом је Србија обавезана да предузећу Ис…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=3" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/938af290</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Скупштина је усвојила измену закона којом се утврђује јавни интерес за експропријацију ради пројекта Београд на води. Предлог за експропријацију подноси…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=7" />
+  <summary type="text">Датум: 2026-08-31. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/b47644e9</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство је решењем 003147312 2026 утврдило да за описану реконструкцију Старог железничког моста за пешачко-бициклистичку намену није потребна проц…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=6" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/4ddabeaa</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство заштите животне средине одлучило је да за реконструкцију обалоутврде десне обале Саве, коју је тражио Београд на води д.о.о., није потребна…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=5" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/37df2a94</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Заштитник грађана објавио је налаз о пропустима при брисању два објекта у Савамали из катастарске евиденције и упутио препоруке Републичком геодетском з…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=2" />
+  <summary type="text">Датум: 2017-05-18. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/b862bfc5</id>
+  <title>Нов извор: Nova dokumenta sa Devičanskih Ostrva: Mali je definitivno bio vlasnik 24 stana</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/nova-dokumenta-sa-devicanskih-ostrva-mali-je-definitivno-bio-vlasnik-24-stana/" />
+  <summary type="text">Датум: 2021-10-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/f3e08f89</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Инсајдер је објавио да је градоначелник Синиша Мали, након провере уговора, потврдио бесплатно коришћење појединих државних зграда после обнове.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=1" />
+  <summary type="text">Датум: 2016-11-10. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/90c9b011</id>
+  <title>Нов извор: Gradonačelnik Beograda: Država ima koristi ako Beograd na vodi preuzme bez naknade upravljanje zgradom Pošta, hotelom Bristol</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/gradonacelnik-beograda-drzava-ima-koristi-ako-beograd-na-vodi-preuzme-bez-naknade-upravljanje-zgradom-posta-hotelom-bristol" />
+  <summary type="text">Датум: 2016-11-10. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/350e4d39</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: БИРН је навео да је одлуком Владе обновљена зграда Београдске задруге дата на коришћење предузећу Београд на води.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=0" />
+  <summary type="text">Датум: 2014-09. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/f5698bd0</id>
+  <title>Нов извор: Država bez kontrole imovine u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/drzava-bez-kontrole-imovine-u-savamali/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/bda9546f</id>
+  <title>Чланак у архиви: Kula Beograd i dalje bez upotrebne dozvole</title>
+  <updated>2025-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/kula-beograd-i-dalje-bez-upotrebne-dozvole/" />
+  <summary type="text">Датум: 2025-11-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/054cde7c</id>
+  <title>Чланак у архиви: Beograd na vodi se ne zaustavlja: Podnet prvi zahtev za gradnju između Ložionice i tržnog centra Galerija</title>
+  <updated>2023-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/beograd-na-vodi-se-ne-zaustavlja-podnet-prvi-zahtev-za-gradnju-izmedju-lozionice-i-trznog-centra-galerija/" />
+  <summary type="text">Датум: 2023-12-20. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/beograd-na-vodi/92a6aec0</id>
+  <title>Чланак у архиви: SAZNAJEMO Beograd na vodi - Zatraženi uslovi za gradnju na mestu glavne autobuske stanice</title>
+  <updated>2023-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/saznajemo-beograd-na-vodi-zatrazeni-uslovi-za-gradnju-na-mestu-glavne-autobuske-stanice/" />
+  <summary type="text">Датум: 2023-11-24. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/vladica-gavrilovic.xml</id>
+ <title>Досије: Владица Гавриловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/vladica-gavrilovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/vladica-gavrilovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladica-gavrilovic/e0ca2d40</id>
+  <title>Нов извор: Iza borbe za natalitet: Milioni čačanskom udruženju na reč</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/iza-borbe-za-natalitet-milioni-cacanskom-udruzenju-na-rec/" />
+  <summary type="text">Датум: 2022-12-20. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladica-gavrilovic/119e762a</id>
+  <title>Догађај у повезаном предмету: Локалне самоуправе: директно финансирање удружења „Три плус“: CINS је објавио процену од око 27 милиона динара додељених од најмање 24 града и општине без конкурса и накнадног надзора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tri-plus-local-funding?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12-20. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladica-gavrilovic/6a4a7046</id>
+  <title>Догађај у повезаном предмету: Локалне самоуправе: директно финансирање удружења „Три плус“: Почиње период у ком су локалне самоуправе директно додељивале средства удружењу за програм картица.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tri-plus-local-funding?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/morava-corridor-cost-and-contract-disclosure.xml</id>
+ <title>Досије: Моравски коридор: раст цене и недоступни уговорни анекси</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/morava-corridor-cost-and-contract-disclosure.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/f8734bcd</id>
+  <title>Нов догађај у предмету: Бехтел је за Форбс Србија навео да се јединична цена није мењала и да раст цене одражава ескалациону формулу из уговора, систем управљања саобраћајем и додатне…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=4" />
+  <summary type="text">Датум: 2026-03-16. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/d06e23ac</id>
+  <title>Нов догађај у предмету: Форбс Србија је известио да кварталне информације Министарства грађевинарства не наводе ниједан анекс уговора за Моравски коридор, иако их наводе за друге путн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-29. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/ecb032c6</id>
+  <title>Нов догађај у предмету: Према Форбс Србија, Скупштина је потврдила нови кредит од 260 милиона евра за Моравски коридор од конзорцијума банака уз гаранцију британске извозне кредитне а…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-03. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/756c6805</id>
+  <title>Нов догађај у предмету: Инсајдер је навео процену од 2,15 милијарди евра и да јавност није могла да провери разлоге повећања кроз уговорне анексе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=1" />
+  <summary type="text">Датум: 2025. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/f77ade1a</id>
+  <title>Нов догађај у предмету: Закључен је комерцијални уговор чија је наведена почетна вредност била 745 милиона евра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=0" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/morava-corridor-cost-and-contract-disclosure/3395715b</id>
+  <title>Стање предмета: Извештаји о расту цене и необјављеним анексима; одговор извођача из марта 2026.</title>
+  <updated>2025-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure" />
+  <summary type="text">Датум: 2025-12-24.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-stevanovic.xml</id>
+ <title>Досије: Драган Стевановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-stevanovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-stevanovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-stevanovic/5a100056</id>
+  <title>Догађај у повезаном предмету: Приватизација имовине ПКБ-а компанији Ал Дахра Србија: Према Н1, Скупштина града Београда вратила је акције ПКБ-а држави без накнаде, после пет година градског власништва и неуспелог покушаја приватизације.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pkb-asset-privatization?dogadjaj=0" />
+  <summary type="text">Датум: 2016-09. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-stevanovic/fd73b513</id>
+  <title>Нов извор: Potpisan ugovor o privatizaciji PKB-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://privreda.gov.rs/lat/aktuelno/vesti-i-saopstenja/potpisan-ugovor-o-privatizaciji-pkb" />
+  <summary type="text">Датум: 2018-10-04. Извор: Ministry of Economy of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-stevanovic/802c4a30</id>
+  <title>Нов извор: El Dahra proglašena kupcem, za PKB ponudila 105,05 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/ekonomija/3258118/.html?print=true" />
+  <summary type="text">Датум: 2018-09-14. Извор: Radio Television of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-stevanovic/6ad4740b</id>
+  <title>Догађај у повезаном предмету: Приватизација имовине ПКБ-а компанији Ал Дахра Србија: РТС је објавио да је Ал Дахра Србија била једини понуђач и да је Министарство прихватило понуду од 105,055 милиона евра за основну имовину; стока је одвој…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pkb-asset-privatization?dogadjaj=1" />
+  <summary type="text">Датум: 2018-09-14. Извор: Radio Television of Serbia.</summary>
+ </entry>
+</feed>

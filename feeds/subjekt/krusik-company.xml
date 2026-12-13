@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/krusik-company.xml</id>
+ <title>Досије: Крушик</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/krusik-company.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/krusik-company" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/fd164735</id>
+  <title>Нов извор: Трагови „врховног команданта“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/afera-krusik-vucic-tok/" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/0d6157cd</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Радар је известио да се последња истражна радња у поступку против Обрадовића догодила у јулу 2021, а да је у Тужилаштву за организовани криминал од децембра 20…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=7" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/a96c6c7e</id>
+  <title>Нов извор: Обрадовић: То што нисам у медијима је моја одлука, питање је зашто нема Крушика</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/obradovic-to-sto-nisam-u-medijima-je-moja-odluka-pitanje-je-zasto-nema-krusika/" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/73928f25</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Обрадовић је рекао да поступак мирује од његовог исказа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=6" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/9da6dc97</id>
+  <title>Нов извор: Извештај о ревизији финансијских извештаја Холдинг корпорације „Крушик“ а.д., Ваљево за 2018. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dri.rs/storage/upload/documents/revision/2020/2020-4-Krusik%20Valjevo%201.pdf" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/5a8a9b5f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ДРИ је у ревизији за 2018. забележила измене цена без писане сагласности и разлике у фактурисању комисионе робе ГИМ-а страним купцима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=5" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/41d81e6f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: КРИК је известио да је запослени у Крушику Александар Обрадовић новинарима доставио документа о пословању фабрике и био ухапшен због сумње на одавање пословне…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/1aeca829</id>
+  <title>Нов извор: Александар Обрадовић пуштен из притвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/aleksandar-obradovic-pusten-iz-pritvora/" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/ba134942</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Агенција за борбу против корупције саопштила је да не налази сукоб интереса, али је навела да није испитивала формирање цена оружја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=3" />
+  <summary type="text">Датум: 2019-12-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/5b1394f2</id>
+  <title>Нов извор: Бранко Стефановић: Правни саветник ГИМ-а у Саудијској Арабији</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/branko-stefanovic-pravni-savetnik-gim-a-u-saudijskoj-arabiji" />
+  <summary type="text">Датум: 2019-12-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/4aa21d46</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ЦИНС је навео истрагу Обрадовића због сумње на одавање пословне тајне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=2" />
+  <summary type="text">Датум: 2019-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/d15b0b36</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН наводи Стефановића као правног саветника ГИМ-а у визном захтеву.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=1" />
+  <summary type="text">Датум: 2018-06. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/91ea3838</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН је објавио да је Бранко Стефановић посетио Крушик као представник ГИМ-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/7ae7ec26</id>
+  <title>Нов извор: О нама</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.yugoimport.com/o-nama" />
+  <summary type="text">Датум није наведен. Извор: Југоимпорт-СДПР.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusik-company/5a7eafa9</id>
+  <title>Нов извор: Адвокат Владимир Гајић: верујем да оптужница неће бити подигнута</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/vesti/advokat-vladimir-gajic-verujem-da-optuznica-nece-biti-podignuta-video" />
+  <summary type="text">Датум није наведен. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

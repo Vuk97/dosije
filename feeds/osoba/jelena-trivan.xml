@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/jelena-trivan.xml</id>
+ <title>Досије: Јелена Триван</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/jelena-trivan.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/jelena-trivan" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/46ec7036</id>
+  <title>Нов извор: Vlast u službi politički podobnih privatnika: Kako firme za obezbeđenje isisavaju pare iz državne kase korišćenjem dobrih veza</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/premium/vlast-u-sluzbi-politicki-podobnih-privatnika-kako-firme-za-obezbedjenje-isisavaju/9ss08wm" />
+  <summary type="text">Датум: 2020-02-20. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/7245de96</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Триван је рекао да су јавни уговори додељени кроз јавне набавке и негирао незаконито поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/0b751c7d</id>
+  <title>Нов извор: Trivankin muž zaradio milione iz državne kase</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/331501/trivankin-muz-zaradio-milione-iz-drzavne-kase" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/07af48f3</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Курир је известио о отвореном поступку процењене вредности 8 милиона динара, у којем је посао заједнички додељен фирмама G4S и Протекта за 7.110.817,…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2012-02. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/3c41da5f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Пријављен је још један прилог за кампању од 2 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2012. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jelena-trivan/d4a4662f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Прилог ДС-у од 2 милиона динара; уговор са Управом за трезор о видео-надзору вредан 1,9 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Blic.</summary>
+ </entry>
+</feed>

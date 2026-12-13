@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9797.xml</id>
+ <title>Досије: Основно јавно тужилаштво у Бачкој Паланци</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9797.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9797" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/9544ba48</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар је за Курир изјавио да је разрешење засновано на налазима градске инспекције и уз претходну сагласност покрајинског секр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-21. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/f6a5672b</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министарство просвете саопштило је да је пресуда Основног суда у Новом Саду (седиште у Бачкој Паланци) од 30. октобра 2026. у пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/be2ed588</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Покрајински секретаријат за образовање именовао је нову вршитељку дужности директора, наводи Машина.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/0c451401</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар просвете потписао је решење о разрешењу директора на основу налаза инспекције, према НС Репортеру који преноси Време; Ма…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/57aae936</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Директор је ухапшен; ОЈТ у Бачкој Паланци тражило је притвор због сумње на четири кривична дела неизвршења судске одлуке, а суд ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/42f9b810</id>
+  <title>Чланак у архиви: Vreme: Direktor Jovine gimnazije razrešen dužnosti</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vreme-direktor-jovine-gimnazije-razresen-duznosti/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/f88b43ad</id>
+  <title>Чланак у архиви: Uhapšen direktor Jovine gimnazije u Novom Sadu</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovina-gimnazija-direktor-hapsenje/33886183.html" />
+  <summary type="text">Датум: 2026-10-28. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/99a21501</id>
+  <title>Нов извор: Имовина и функције: Milica Janičić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035721-milica-janicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/8a578ccf</id>
+  <title>Нов извор: Имовина и функције: Ana-Marija Vulić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43644-ana-marija-vulic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/7892d6d2</id>
+  <title>Нов извор: Имовина и функције: Milan Knežević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33679-milan-knezevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/74c8af61</id>
+  <title>Нов извор: Имовина и функције: Branka Barjamović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48603-branka-barjamovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9797/e3c2ec86</id>
+  <title>Нов извор: Имовина и функције: Milica Đogić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5788-milica-djogic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

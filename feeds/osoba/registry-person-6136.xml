@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-6136.xml</id>
+ <title>Досије: Александар Шапић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-6136.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-6136" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/b92f94b6</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Према Времену и Куриру, Скупштина Београда гласала је о предлогу за разрешење Шапића, који је покренут због повреда одборнице Крени-промени; предлог није усвој…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/a9e9d0fb</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Тужилаштво је саопштило да је Италији упутило замолницу и да је од јавних бележника, Пореске управе и градске управе за јавне приходе тражило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/a6454d0d</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Треће основно јавно тужилаштво поднело је оптужни предлог, на основу исказа сведока, видео-снимака, медицинске документације и налаза вештака, наводи Б92.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-20. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/4a22f996</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Виши суд у Београду првостепено је одбио Шапићеву тужбу против БИРН-а и утврдио, према БИРН-у, битну разлику између пријављене и стварне некре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-29. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/066ce5b6</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Према оптужном предлогу, Шапић је око 21.15 на Новом Београду после краће расправе ударио одборницу, која је задобила повреде лица, врата и руке.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-28. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/df339786</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво примило је предмет од посебног одељења Вишег тужилаштва; према саопштењу, у списима није било података о ранији…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-31. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/e205397a</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Агенција је Вишем јавном тужилаштву у Београду поднела кривичну пријаву, а допуну 29. августа, према саопштењу тужилаштва које преносе Б92 и N…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=1" />
+  <summary type="text">Датум: 2025-08-14. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/8cc003b7</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Нова.рс, 25 трамваја наручених 2024. из Турске још није испоручено, а тендер за 100 трамваја обустављен је пре истека рока, уз навод о…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=3" />
+  <summary type="text">Датум: 2025-05. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/682e40ee</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, поступак је суспендован после поднетог захтева за заштиту права; понуђачи су у примедбама тврдили да услови фаворизују ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=2" />
+  <summary type="text">Датум: 2024-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/18e526f5</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, ГСП је објавио јавни позив за 25 трамваја, са роком за понуде до 7. маја и без продужења које су тражили понуђачи.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=1" />
+  <summary type="text">Датум: 2024-04-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/021dc3df</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, ГСП је током кампање расписао тендер за 20 трамваја и поништио га после недељу дана, уз образложење да набавку преузима…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=0" />
+  <summary type="text">Датум: 2023-11. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/4270e817</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Према БИРН-у, Агенција за спречавање корупције покренула је ванредну проверу Шапићевог извештаја о имовини и приходима.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/ec6db1a8</id>
+  <title>Чланак у архиви: Oglasilo se Treće osnovno tužilaštvo povodom prijave protiv Šapića: Poslata zamolnica u Italiju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/politika/287399/oglasilo-se-trece-osnovno-tuzilastvo-povodom-prijave-protiv-sapica-poslata-zamolnica-u-italiju/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/d7b46ad5</id>
+  <title>Чланак у архиви: Šapićeva imovina pod lupom Tužilaštva: Proveravaju nekretninu u Trstu, bankovne račune i ugovore u Beogradu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sapiceva-imovina-pod-lupom-tuzilastva-proveravaju-nekretninu-u-trstu-bankovne-racune-i-ugovore-u-beogradu/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/d4a5a655</id>
+  <title>Чланак у архиви: Probudite se uz Euronews jutro: Šta odluka o Šapiću i raspodela odbora znače za odnose vlasti i opozicije?</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/politika/253331/aleksandar-sapic-ostaje-na-mestu-gradonacelnika-beograda/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/c223da6f</id>
+  <title>Чланак у архиви: "Nijedan poljoprivrednik neće biti oštećen, ali dozvolite da proverimo još jednom": Šta je sa subvencijama u Beogradu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/nijedan-poljoprivrednik-nece-biti-ostecen-ali-dozvolite-da-proverimo-jos-jednom-sta-je-sa-subvencijama-u-beogradu/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/c1790a6d</id>
+  <title>Чланак у архиви: Odbornica Kreni-promeni: Šapić je danas kamen oko vrata i onima koji su ga izabrali</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odbornica-kreni-promeni-sapic-je-danas-kamen-oko-vrata-i-onima-koji-su-ga-izabrali/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/96ec8a15</id>
+  <title>Чланак у архиви: ALEKSANDAR ŠAPIĆ OSTAJE GRADONAČELNIK BEOGRADA! Posle žestoke sednice u Skupštini grada predlog NIJE USVOJEN</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170006/sednica-skupstine-beograda-rebalans-budzeta-i-razresenje-gradonacelnika" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/768233d4</id>
+  <title>Чланак у архиви: Kreni-promeni: Izbori u Beogradu potrebni što pre, borimo se da svako odgovara bez obzira na funkciju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kreni-promeni-sednica-skupstine-grada-izbori-potrebni-sto-pre/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/704c830c</id>
+  <title>Чланак у архиви: Alimpić: Lokalna vlast najviše utiče na naše živote - nju drži stari režim, borba može još da potraje</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zoran-alimpic-lokalna-vlast-najvise-utice-na-nase-zivote-nju-drzi-stari-rezim/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/3e08bb0f</id>
+  <title>Чланак у архиви: Šta je na dnevnom redu sednice Skupštine Beograda: Rebalans budžeta, smena gradonačelnika...</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/dnevni-red-skupstina-beograda-sednica-rebalans-budzeta-smena-sapica/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/11724b9a</id>
+  <title>Чланак у архиви: Jovanović: Smena Šapića više nije relevantna tema, potrebni su novi izbori</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/jovanovic-smena-sapica-vise-nije-relevantna-tema-potrebni-su-novi-izbori/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/0b7a8f24</id>
+  <title>Чланак у архиви: Stojmenović: SPS i SNS bi išli sa Šapićem na optuženičku klupu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zlf-smena-sapica-beograd/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/f98f2bc6</id>
+  <title>Чланак у архиви: N1 Studio live: Šapić na dnevnom redu</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/najave-emisija/n1-studio-live-sapic-na-dnevnom-redu/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/d7f58c91</id>
+  <title>Чланак у архиви: Skupština Beograda: Novo glasanje za razrešenje Šapića</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/skupstina-beograda-novo-glasanje-za-razresenje-sapica/" />
+  <summary type="text">Датум: 2026-11-22. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/c092a76b</id>
+  <title>Чланак у архиви: Novi dan: Šta donosi sednica Skupštine Beograda?</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/novi-dan-sta-donosi-sednica-skupstine-beograda/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/951c88c1</id>
+  <title>Чланак у архиви: Dušan Čavić o RTS-u: Neću zaboraviti način na koji je izveštavano o napadu na studente kod FDU</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/dusan-cavic-rts-u-necu-zaboraviti-nacin-na-koji-je-izvestavano-o-napadu-na-studente-kod-fdu/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/ff1b4ccb</id>
+  <title>Чланак у архиви: Vučić: Besmisleno je učestvovati na predsedničkim izborima, vlast će naći "10 malih satelita"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462109/vucic-besmisleno-je-ucestvovati-na-predsednickim-izborima-vlast-ce-naci-10-malih-satelita" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/fdbc4c0a</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462114/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/f0d1278a</id>
+  <title>Чланак у архиви: Kamioni čekaju pet sati na Batrovcima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462135/kamioni-cekaju-pet-sati-na-batrovcima" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/e8720022</id>
+  <title>Чланак у архиви: Posle izbora pojačane provere imovine funkcionera: Pod lupom Šapić, Vesić i Đedović Handanović</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462075/posle-izbora-pojacane-provere-imovine-funkcionera-pod-lupom-sapic-vesic-i-djedovic-handanovic" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/e1ef4fc7</id>
+  <title>Чланак у архиви: Da li će Beograd ponovo naplaćivati karte za gradski prevoz?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/beograd-gradski-prevoz-javni-prevoz-saobracaj-naplata-karata/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/d74b053e</id>
+  <title>Чланак у архиви: "Brojni propusti u istrazi" Šapićev advokat: Nikad se nije desilo da se podigne optužni predlog pre ispitivanja svedoka</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/hronika/brojni-propusti-u-istrazi-sapicev-advokat-nikad-se-nije-desilo-da-se-podigne-optuzni-predlog-pre-ispitivanja-svedoka-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/d24cbf15</id>
+  <title>Чланак у архиви: Moraće da se sele iz državnih vila: Kako su Brnabić, Vučić i Nikolić došli do luksuznih rezidencija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462117/morace-da-se-sele-iz-drzavnih-vila-kako-su-brnabic-vucic-i-nikolic-dosli-do-luksuznih-rezidencija" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/c48c3d72</id>
+  <title>Чланак у архиви: U ponedeljak Skupština grada o rebalansu budžeta i inicijativi za razrešenje Šapića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4436900-u-ponedeljak-skupstina-grada-o-rebalansu-budzeta-i-inicijativi-za-razresenje-sapica" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/a361df12</id>
+  <title>Чланак у архиви: Jovanov: Još sedam ili osam poslanika SNS podneće ostavke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462055/jovanov-jos-sedam-ili-osam-poslanika-sns-podnece-ostavke" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/a3541a24</id>
+  <title>Чланак у архиви: Šapićev advokat: Tužilac krši ovlašćenja i standardne zakonske procedure</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sapicev-advokat-tuzilac-krsi-ovlascenja-i-standardne-zakonske-procedure/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/9fe2b828</id>
+  <title>Чланак у архиви: Једна од тема – предлог за разрешење градоначелника</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804776/jedna-od-tema-predlog-za-razresenje-gradonacelnika" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/842a1895</id>
+  <title>Чланак у архиви: ADVOKAT ALEKSANDRA ŠAPIĆA O OPTUŽNOM PREDLOGU: "Brojni propusti u istrazi, nisu ispitani ključni svedoci"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673395/advokat-aleksandra-sapica-optuznom-predlogu-brojni-propusti-istrazi-nisu-ispitani-kljucni-svedoci" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/6c29e86a</id>
+  <title>Чланак у архиви: Bačena bomba na kafić u Beogradu, nema povređenih</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462112/bacena-bomba-na-kafic-u-beogradu-nema-povredjenih" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/661f577b</id>
+  <title>Чланак у архиви: Bakić: Imamo kandidata za predsednika, naprednjaci nemaju koga da predlože</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462053/bakic-imamo-kandidata-za-predsednika-naprednjaci-nemaju-koga-da-predloze" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/648d1cfb</id>
+  <title>Чланак у архиви: Presuda: Šapić izgubio spor protiv BIRN-а, navodi novinara tačni</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/visi-sud-odbio-tuzbu-sapic-birn-vila-trst/" />
+  <summary type="text">Датум: 2026-11-21. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/64647e19</id>
+  <title>Чланак у архиви: NUNS: Pritisci na novinarku iz Kragujevca zbog izveštavanja o privatizaciji RTK moraju prestati</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462092/nuns-pritisci-na-novinarku-iz-kragujevca-zbog-izvestavanja-o-privatizaciji-rtk-moraju-prestati" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/5e0a49cd</id>
+  <title>Чланак у архиви: Delegacija EU u Srbiji: Čupić neće prisustvovati Samitu Zapadnog Balkana u Briselu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462139/delegacija-eu-u-srbiji-cupic-nece-prisustvovati-samitu-zapadnog-balkana-u-briselu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/5bafeb7b</id>
+  <title>Чланак у архиви: OSMOSMERKA: Za Beograd</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/461987/osmosmerka-za-beograd" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/55a90bd3</id>
+  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/4fedbbd0</id>
+  <title>Чланак у архиви: Advokat Aleksandra Šapića o optužnom predlogu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784714/aleksandar-sapic-advokat-optuznica" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/49b2905b</id>
+  <title>Чланак у архиви: Branilac Aleksandra Šapića: Optužni predlog podignut bez ispitivanja svedoka koji je bio blizu mesta incidenta</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/branilac-aleksandra-sapica-optuzni-predlog-podignut-bez-ispitivanja-svedoka-koji-je-bio-blizu-mesta-incidenta" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/3b87ad4a</id>
+  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-а: Sud utvrdio da je prijavio bitno drugačiju imovinu od one koju je kupio u Trstu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/aleksandar-sapic-spor-birn-sud-vila-trst/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6136/38037575</id>
+  <title>Чланак у архиви: Nemačka Generacija Z organizuje proteste po uzoru na srpske studente</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462084/nemacka-generacija-z-organizuje-proteste-po-uzoru-na-srpske-studente" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+</feed>

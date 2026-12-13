@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/nikola-halas.xml</id>
+ <title>Досије: Никола Халас</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/nikola-halas.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/nikola-halas" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-halas/edc939b2</id>
+  <title>Нов извор: Горан Кнежевић правоснажно ослобођен оптужби за малверзације у Зрењанину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/goran-knezevic-pravosnazno-oslobodjen-optuzbi-za-malverzacije-u-zrenjaninu/z8egd54" />
+  <summary type="text">Датум: 2013-12-13. Извор: Блиц, пренос Фонета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-halas/10a3a572</id>
+  <title>Догађај у повезаном предмету: Зрењанин: поступак о располагању градским земљиштем: Апелациони суд је потврдио ослобађање Кнежевића и сарадника, а осуду Халаса укинуо ради поновног суђења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-land-case?dogadjaj=2" />
+  <summary type="text">Датум: 2013-12-13. Извор: Блиц, пренос Фонета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-halas/975a0274</id>
+  <title>Догађај у повезаном предмету: Зрењанин: поступак о располагању градским земљиштем: Специјални суд је ослободио Кнежевића и 18 сарадника, а Халаса осудио на годину дана затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-land-case?dogadjaj=1" />
+  <summary type="text">Датум: 2012-11-01. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nikola-halas/fb39f489</id>
+  <title>Догађај у повезаном предмету: Зрењанин: поступак о располагању градским земљиштем: Оптужба се односила на располагање градским земљиштем.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-land-case?dogadjaj=0" />
+  <summary type="text">Датум: 2006-20. Извор: РТС.</summary>
+ </entry>
+</feed>

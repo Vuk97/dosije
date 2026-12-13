@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/jagodina-markovic-allegations.xml</id>
+ <title>Досије: Јагодина: оптужбе о наводном подвођењу и предистражне провере</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/jagodina-markovic-allegations.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jagodina-markovic-allegations/34232c54</id>
+  <title>Нов догађај у предмету: Тужилаштво је саопштило да нема основа за покретање поступка.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations?dogadjaj=1" />
+  <summary type="text">Датум: 2021-08-27. Извор: Euronews Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jagodina-markovic-allegations/4ffcd8f9</id>
+  <title>Нов догађај у предмету: Тепић је изнела оптужбе и затражила заштиту сведока.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations?dogadjaj=0" />
+  <summary type="text">Датум: 2021-04-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jagodina-markovic-allegations/04b38630</id>
+  <title>Стање предмета: Тужилаштво није нашло основ за покретање поступка, 27. август 2021.</title>
+  <updated>2021-08-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jagodina-markovic-allegations" />
+  <summary type="text">Датум: 2021-08-27.</summary>
+ </entry>
+</feed>

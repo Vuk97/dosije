@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/predrag-rankovic.xml</id>
+ <title>Досије: Предраг Ранковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/predrag-rankovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/predrag-rankovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-rankovic/a84d7b83</id>
+  <title>Догађај у повезаном предмету: Хепи ТВ: званични власник и јавни наводи о стварној контроли: РЕМ је навео Идеограм д.о.о. као стопроцентног власника пружаоца услуге Хепи ТВ; профил Media Ownership Monitor-а разликује тај упис од непотврђени…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/happy-tv-official-and-claimed-control?dogadjaj=0" />
+  <summary type="text">Датум: 2024-01-31. Извор: Regulatorno telo za elektronske medije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-rankovic/fd501feb</id>
+  <title>Нов извор: Happy TV, Media Ownership Monitor Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.serbia.mom-gmr.org/en/media/detail/outlet/happy-tv/" />
+  <summary type="text">Датум није наведен. Извор: BIRN i Reporters Without Borders.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-rankovic/8a2df5b7</id>
+  <title>Нов извор: Nacionalna Happy TV, registar pružalaca medijskih usluga</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rem.rs/sr/registar-pruzalaca-medijskih-usluga/1471" />
+  <summary type="text">Датум није наведен. Извор: Regulatorno telo za elektronske medije.</summary>
+ </entry>
+</feed>

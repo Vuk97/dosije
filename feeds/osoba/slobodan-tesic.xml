@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/slobodan-tesic.xml</id>
+ <title>Досије: Слободан Тешић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/slobodan-tesic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/slobodan-tesic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/dcb0e550</id>
+  <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Према РСЕ, који преноси саопштење Управе граничне полиције, Вулин је 3. новембра 2026. отпутовао у Москву; авион је враћен ради поновне безбедносне провере јед…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-sankcije?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-03. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/70f7ecbf</id>
+  <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Према Forbes Србији, Вулин се у јулу 2024. и даље налазио на америчкој санкционој листи, при чему је Forbes навео да није на њој због Русије.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-sankcije?dogadjaj=1" />
+  <summary type="text">Датум: 2024-07-24. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/a806c5cf</id>
+  <title>Догађај у повезаном предмету: Тешић: мрежа компанија и санкције: Према Forbes Србији (24. јул 2024), Велика Британија је Тешићу од децембра 2022. изрекла замрзавање имовине и забрану путовања у оквиру глобалних антикорупцијс…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tesic-mreza?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/fd164735</id>
+  <title>Нов извор: Трагови „врховног команданта“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/afera-krusik-vucic-tok/" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/0d6157cd</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Радар је известио да се последња истражна радња у поступку против Обрадовића догодила у јулу 2021, а да је у Тужилаштву за организовани криминал од децембра 20…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=7" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/e86a186e</id>
+  <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Министарство финансија САД је 2023. објавило санкциону одлуку о Вулину. У образложењу износи наводе о корупцији и односу са Слободаном Тешићем. Ово је админист…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-sankcije?dogadjaj=0" />
+  <summary type="text">Датум: 2023-07-11. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/d8b82848</id>
+  <title>Нов извор: Treasury Sanctions Official Linked to Corruption in Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy1606" />
+  <summary type="text">Датум: 2023-07-11. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/73928f25</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Обрадовић је рекао да поступак мирује од његовог исказа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=6" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/9da6dc97</id>
+  <title>Нов извор: Извештај о ревизији финансијских извештаја Холдинг корпорације „Крушик“ а.д., Ваљево за 2018. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dri.rs/storage/upload/documents/revision/2020/2020-4-Krusik%20Valjevo%201.pdf" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/5a8a9b5f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ДРИ је у ревизији за 2018. забележила измене цена без писане сагласности и разлике у фактурисању комисионе робе ГИМ-а страним купцима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=5" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/41d81e6f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: КРИК је известио да је запослени у Крушику Александар Обрадовић новинарима доставио документа о пословању фабрике и био ухапшен због сумње на одавање пословне…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/1aeca829</id>
+  <title>Нов извор: Александар Обрадовић пуштен из притвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/aleksandar-obradovic-pusten-iz-pritvora/" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/ba30d7a3</id>
+  <title>Догађај у повезаном предмету: Тешић: мрежа компанија и санкције: Трезор САД је 2019. објавио одлуке о компанијама које доводи у везу са Слободаном Тешићем. Документ се позива и на санкционе одлуке из 2017. Наводи о власништв…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tesic-mreza?dogadjaj=0" />
+  <summary type="text">Датум: 2019-12-09. Извор: Министарство финансија САД.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/ba134942</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Агенција за борбу против корупције саопштила је да не налази сукоб интереса, али је навела да није испитивала формирање цена оружја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=3" />
+  <summary type="text">Датум: 2019-12-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/055cd0c8</id>
+  <title>Нов извор: Министарство финансија САД уводи санкције корупционашким мрежама и мрежама материјалне подршке</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/sm849" />
+  <summary type="text">Датум: 2019-12-09. Извор: Министарство финансија САД.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/4aa21d46</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ЦИНС је навео истрагу Обрадовића због сумње на одавање пословне тајне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=2" />
+  <summary type="text">Датум: 2019-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/d15b0b36</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН наводи Стефановића као правног саветника ГИМ-а у визном захтеву.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=1" />
+  <summary type="text">Датум: 2018-06. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/91ea3838</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН је објавио да је Бранко Стефановић посетио Крушик као представник ГИМ-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slobodan-tesic/5a7eafa9</id>
+  <title>Нов извор: Адвокат Владимир Гајић: верујем да оптужница неће бити подигнута</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/vesti/advokat-vladimir-gajic-verujem-da-optuznica-nece-biti-podignuta-video" />
+  <summary type="text">Датум није наведен. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

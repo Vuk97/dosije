@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/veljko-belivuk.xml</id>
+ <title>Досије: Вељко Беливук</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/veljko-belivuk.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/veljko-belivuk" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/2a752bce</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Према Новој, на суђењу је завршено испитивање окривљеног сарадника Срђана Лалића, а на ред су дошла још двојица у истом својству; суђење се…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=4" />
+  <summary type="text">Датум: 2023-02-24. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/181ef8e7</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: Према КРИК-у, Прво основно тужилаштво оптужило је двојицу полицајаца СБПОК-а да су при претресу стана осумњичених чланова групе прикр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=3" />
+  <summary type="text">Датум: 2022-03-31. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/18259ad0</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: КРИК је известио да је почетак суђења Беливуку и групи за пет убистава 8. марта 2022. одложен, јер су браниоци и оптужени тражили изузеће ту…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=3" />
+  <summary type="text">Датум: 2022-03-08. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/b26cc5b9</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: Према КРИК-у, Више тужилаштво у Београду оптужило је бившег заменика начелника СБПОК-а Горана Папића за трговину утицајем, тврдећи да…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=2" />
+  <summary type="text">Датум: 2021-10-19. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/cfc233f6</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: КРИК је известио да су Милош Вучевић (СНС) и Ђорђе Комленски (ПС) 3. августа 2021. поднели кривичну пријаву против Александра Вучића…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=1" />
+  <summary type="text">Датум: 2021-08-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/7414c171</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Према КРИК-у, група је после вишемесечне истраге оптужена за пет убистава; оптужница се, према том извору, углавном ослања на поруке из апли…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=1" />
+  <summary type="text">Датум: 2021-08. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/a6a2ade1</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Према КРИК-у, Беливук и његови сарадници ухапшени су у фебруару 2021. због сумње на низ убистава.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=0" />
+  <summary type="text">Датум: 2021-02. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/e7e98a75</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Изведени су нови докази на суђењу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=6" />
+  <summary type="text">Датум: 2026-10-05. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/c84315fd</id>
+  <title>Нов извор: Novi dokazi na suđenju klanu Belivuka: Prikazan plavi rokovnik</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/novi-dokazi-na-sudjenju-klanu-belivuka-prikazan-plavi-rokovnik-evo-sta-krije/cjybhdm" />
+  <summary type="text">Датум: 2026-10-05. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/c4bd570a</id>
+  <title>Нов извор: Odloženo suđenje klanu Belivuk-Miljković zbog sprečenosti člana sudskog veća</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odlozeno-sudjenje-klanu-belivuk-miljkovic-zbog-sprecenosti-clana-sudskog-veca/" />
+  <summary type="text">Датум: 2026-09-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/0d7280f6</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Суђење је одложено због спречености члана судског већа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=5" />
+  <summary type="text">Датум: 2026-09-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/aa107094</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: КРИК је известио да је тужилаштво одбацило пријаву након што је саслушало једног сведока; адвокат Нинић је критиковао поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=4" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/5b0d5a62</id>
+  <title>Нов извор: Ninić: Tužilaštvo postaje servis za zaštitu predstavnika vlasti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ninic-tuzilastvo-postaje-servis-za-zastitu-predstavnika-vlasti/" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/b13cd06a</id>
+  <title>Функција или улога: Потврђена је оптужница против групе, укључујући пет тешких убистава, отмицу и трговину дрогом као наводе оптужбе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4551936/potvrdjena-optuznica-protiv-belivukove-grupe.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/5a3c9a05</id>
+  <title>Нов извор: Potvrđena optužnica protiv Belivukove grupe</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4551936/potvrdjena-optuznica-protiv-belivukove-grupe.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/538c009d</id>
+  <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: Потврђена је оптужница против групе, укључујући Беливука и Марка Миљковића као наводне организаторе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-group-trial?dogadjaj=2" />
+  <summary type="text">Датум: 2021-10-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/d9b24a56</id>
+  <title>Нов извор: Belivukov iskaz: Vučić mi je tražio razne usluge</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/belivukov-iskaz-vucic-mi-je-trazio-razne-usluge/" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/7eed1391</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: КРИК је објавио да је Беливук у исказу изнео тврдње о контактима и траженим услугама; то су његови наводи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=0" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+</feed>

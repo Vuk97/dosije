@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-19956.xml</id>
+ <title>Досије: Јасмина Војиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-19956.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-19956" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/e2955269</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, Градски штаб за ванредне ситуације прогласио је ванредну ситуацију због опасности од заразних болести, је…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-18. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/a5faaad5</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према НС Репортеру, ОЈТ и ПУ у Смедереву саопштили су да су градоначелница, начелница Градске управе и директор ЈКП…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/54c6e21d</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, ЈКП „Зеленило и гробља“ потписало је уговор са приватном фирмом о пријему и депоновању отпада на санитарн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/62bed6d6</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, ЈКП „Зеленило и гробља“ затворило је градску депонију у Годомину и почело да одлаже отпад код Радинца, бл…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/d5cb23e3</id>
+  <title>Чланак у архиви: Krstić o neodvoženju otpada: Sve deluje kao odmazda prema građanima Smedereva, direktni krivci za situaciju su SNS i SPS</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/smederevo-smece-deluje-kao-vrsta-odmazde-prema-gradjanima/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/53556766</id>
+  <title>Чланак у архиви: (VIDEO) Na ulicama Smedereva i dalje nagomilano smeće</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/video-na-ulicama-smedereva-i-dalje-nagomilano-smece/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/91325ae1</id>
+  <title>Чланак у архиви: Velika količina smeća u Smederevu: Na snazi vanredna situacija zbog opasnosti od zaraznih bolesti</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17063587/velika-kolicina-smeca-u-smederevu-na-snazi-vanredna-situacija-zbog-opasnosti-od-zaraznih-bolesti.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/61d9512b</id>
+  <title>Чланак у архиви: Smeće progutalo Smederevo! Jezivi prizori na ulicama, građani strahuju šta ih tek čeka</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17064327/smece-progutalo-smederevo-jezivi-prizori-na-ulicama-gradjani-strahuju-sta-ih-tek-ceka.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/75ef4892</id>
+  <title>Чланак у архиви: JKP „Zelenilo i groblja“ Smederevo: Naše ekipe raspoređene na više lokacija, obavlja se prikupljanje otpada</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/jkp-zelenilo-i-groblja-smederevo-nase-ekipe-rasporedene-na-vise-lokacija-obavlja-se-prikupljanje-otpada" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/2460bbba</id>
+  <title>Чланак у архиви: Grad Smederevo: Normalizacija odvoženja komunalnog otpada očekuje se sledeće nedelje</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/grad-smederevo-normalizacija-odvozenja-komunalnog-otpada-ocekuje-se-sledece-nedelje" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/e30b1b4d</id>
+  <title>Чланак у архиви: REAKCIJA NAKON PRIVOĐENJA FUNKCIONERA: Vučević poručio da se politički protivnici progone do poslednjeg dana i poručio stop teroru</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/reakcija-nakon-privodjenja-funkcionera-vucevic-porucio-da-se-politicki-protivnici-progone-do-poslednjeg-dana-i-porucio-stop-teroru/" />
+  <summary type="text">Датум: 2026-11-13. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/014ee23c</id>
+  <title>Чланак у архиви: Uhapšena gradonačelnica Smedereva sa još dve osobe</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/uhapsena-gradonacelnica-smedereva-sa-jos-dve-osobe/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/a234011c</id>
+  <title>Функција или улога: Градоначелник / Град Смедерево. Именовао: Скупштина града Смедерева.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19956-jasmina-vojinovic" />
+  <summary type="text">Датум: 2024-02-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/3d5c2c00</id>
+  <title>Функција или улога: Председник привременог органа / Град Смедерево. Именовао: Скупштина града Смедерева.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19956-jasmina-vojinovic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/d394c034</id>
+  <title>Функција или улога: Члан управног одбора / Центар за социјални рад Смедерево. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19956-jasmina-vojinovic" />
+  <summary type="text">Датум: 2010-09-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/f2369584</id>
+  <title>Нов извор: Имовина и функције: Jasmina Vojinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19956-jasmina-vojinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

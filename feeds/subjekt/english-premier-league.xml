@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/english-premier-league.xml</id>
+ <title>Досије: Премијер лига Енглеске</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/english-premier-league.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/english-premier-league" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/af7abbc3</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: На тренутном списку емитера Премијер лиге Arena Sport је наведен за Србију и неколико суседних територија за сезоне 2025/26–2027/28.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=3" />
+  <summary type="text">Датум: 2025. Извор: Premier League.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/e23162a0</id>
+  <title>Нов извор: EKSKLUZIVNO Telekom ostao dužan konsultantu za kupovinu prava na Premijer ligu: Britanci morali da traže izvršenje</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/ulaganje/ekskluzivno-telekom-ostao-duzan-konsultantu-za-kupovinu-prava-na-premijer-ligu-britanci-morali-da-traze-izvrsenje/" />
+  <summary type="text">Датум: 2024-10-25. Извор: Forbes Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/ac2877cf</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: Future Media Services је тражио извршење за фактуру од 620.000 евра по основу накнаде за успех. Forbes је известио да је суд дозволио извршењ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=2" />
+  <summary type="text">Датум: 2024-09. Извор: Forbes Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/c9738d08</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: SportBusiness/N1 је известио да је пријављена цена више од 700 одсто виша од 12 милиона евра по сезони у претходном циклусу и раст приписао н…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=1" />
+  <summary type="text">Датум: 2021-10-12. Извор: N1 / SportBusiness.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/396b53a4</id>
+  <title>Нов извор: Telekom Srbija platio prava na Premijer ligu uz povećanje od više od 700 odsto</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/sportbusiness-o-telekomu-i-kupovini-prava-za-premijer-ligu/" />
+  <summary type="text">Датум: 2021-10-12. Извор: N1 / SportBusiness.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/c74edaa5</id>
+  <title>Нов извор: Yet another state Telekom Serbia odd deal - € 100 mil per season for EPL matches</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/yet-another-telekom-serbia-odd-deal-e-100-mil-per-season-for-epl-matches/" />
+  <summary type="text">Датум: 2021-07-20. Извор: N1 / Beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/0bfa6e14</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: Beta/N1 је известио о Телекомовом уговору о правима на Премијер лигу за шест сезона, по око 100 милиона евра по сезони, и пренео изјаву дирек…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2021-07-20. Извор: N1 / Beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/ececfff2</id>
+  <title>Функција или улога: Према извештајима, Телеком Србија је добио ексклузивна права за сезоне 2022–2028.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/yet-another-telekom-serbia-odd-deal-e-100-mil-per-season-for-epl-matches/" />
+  <summary type="text">Датум: 2021. Извор: N1 / Beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/english-premier-league/abc79519</id>
+  <title>Нов извор: Premier League Broadcast Deals &amp; Broadcasting Rights 2025-28</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.premierleague.com/en/media/broadcasters" />
+  <summary type="text">Датум није наведен. Извор: Premier League.</summary>
+ </entry>
+</feed>

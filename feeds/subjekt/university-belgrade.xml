@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/university-belgrade.xml</id>
+ <title>Досије: Универзитет у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/university-belgrade.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/university-belgrade" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/07bb5649</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику одбацио је жалбу ректорке Иванке Поповић и Синише Малог на одлуку Већа ФОН-а из октобра 2019. ЦИНС је нав…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=5" />
+  <summary type="text">Датум: 2021-07-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/701ce0ea</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у и КРИК-у, Сенат Универзитета у Београду једногласно је поништио докторску дисертацију Синише Малог.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/d192d459</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета утврдио је неакадемско понашање, јер су у делу дисертације дословно преузимани туђи текстови…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=3" />
+  <summary type="text">Датум: 2019-11-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/67fb3de0</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета оценио је мишљење стручне комисије ФОН-а као непотпуно и противречно, поништио одлуку Већа и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=1" />
+  <summary type="text">Датум: 2019-07-15. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/ab39fb56</id>
+  <title>Чланак у архиви: Postizborni blog - 5.11.</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/postizborni-blog-5-11/" />
+  <summary type="text">Датум: 2026-11-05. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/b01ca40d</id>
+  <title>Нов извор: Izbor novog rektora Beogradskog univerziteta uz pritiske i propuste</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-04-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/16a3d828</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: BIRN је забележио спор о предлагању кандидата за новог ректора и наводе о процедуралним проблемима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=2" />
+  <summary type="text">Датум: 2021-03. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/7ee928a1</id>
+  <title>Функција или улога: BIRN је известио о пријави коју је ДРИ поднела против тадашње ректорке након извештаја о платама и јавним набавкама.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-02. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/56272433</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: ДРИ је поднела кривичну пријаву против тадашње ректорке Иванке Поповић, известио је BIRN.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=1" />
+  <summary type="text">Датум: 2021-02. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/c414da2f</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: Ревизијски извештај је, према BIRN-у, утврдио исплате плата без правног основа и неправилности у набавкама.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=0" />
+  <summary type="text">Датум: 2020-12. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/6b79d0e3</id>
+  <title>Нов извор: Podnosioci žalbi: doktorat Malog je plagijat, Odbor beži od odgovornosti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/podnosioci-zalbi-doktorat-malog-je-plagijat-odbor-bezi-od-odgovornosti/" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/2f63d613</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: CINS је известио о четири жалбе Универзитету и тврдњи подносилаца да је трећина рада плагирана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=2" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/0e0bb23e</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Стручна комисија ФОН-а оценила је да није било неакадемског понашања, а Наставно-научно веће се сложило.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=0" />
+  <summary type="text">Датум: 2019-04. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/78755e84</id>
+  <title>Чланак у архиви: „Drž’te rektora“ i zle studente u blokadi</title>
+  <updated>2026-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/kolumna/aleksej-kisjuhas/drzte-rektora-i-zle-studente-u-blokadi/" />
+  <summary type="text">Датум: 2026-09-13. Извор: danas-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/b7769685</id>
+  <title>Чланак у архиви: Издаја Косова гаси Универзитет - Без Цензуре</title>
+  <updated>2026-04-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/c/kolumne/izdaja-kosova-gasi-univerzitet" />
+  <summary type="text">Датум: 2026-04-04. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/d5ef3475</id>
+  <title>Чланак у архиви: Akademija strukovnih studija Beograd - Obrazovanje</title>
+  <updated>2021-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/akademija/akademija-strukovnih-studija-beograd/" />
+  <summary type="text">Датум: 2021-07-30. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/2a509a84</id>
+  <title>Чланак у архиви: Izbor novog rektora Beogradskog univerziteta uz pritiske i propuste | BIRN</title>
+  <updated>2021-04-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-04-23. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/b7755305</id>
+  <title>Чланак у архиви: Do master diplome FON-a obilazno preko Mokre Gore | BIRN</title>
+  <updated>2020-07-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/do-master-diplome-fon-a-obilazno-preko-mokre-gore/" />
+  <summary type="text">Датум: 2020-07-02. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/university-belgrade/da151e88</id>
+  <title>Чланак у архиви: Kako smo istražili doktorat Jorgovanke Tabaković - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2017-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/kako-smo-istrazili-doktorat-jorgovanke-tabakovic/" />
+  <summary type="text">Датум: 2017-01-20. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

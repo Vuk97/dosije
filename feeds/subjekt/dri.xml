@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/dri.xml</id>
+ <title>Досије: Државна ревизорска институција Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/dri.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/dri" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/b3f66931</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Инсајдер је, позивајући се на ДРИ, известио да је правноснажном прекршајном пресудом Србијагас кажњен са 600.000, а директор Бајатовић са 190.000 динара, као…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-22. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/36211481</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према одговору ДРИ Инсајдеру, ДРИ је Прекршајном суду у Новом Саду поднела захтев за покретање прекршајног поступка због непримењивања закона о јавним набавк…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=1" />
+  <summary type="text">Датум: 2022-02-17. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/b379021f</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према Радару, Општина Барајево, Србијагас и Promont Group потписали су уговор о пословно-техничкој сарадњи за гасификацију без поступка јавне набавке, по пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=0" />
+  <summary type="text">Датум: 2018-03-01. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/f2c3962c</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Форбс Србија је именовао добављаче и известио да је конкурс за директора Србијагаса остао незавршен.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=4" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/a5d9075a</id>
+  <title>Нов извор: Резиме: Извештај о ревизији правилности пословања Јавног предузећа „Србијагас“, Нови Сад, за 2024. годину, у делу који се односи на мере исправљања по Извештај…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_RI_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_0B38CBF0-8E5B-4F3D-BC38-CAB141337564.pdf" />
+  <summary type="text">Датум: 2025-09-17. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/c56eaba4</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Објављен је извештај о мерама исправљања са препоруком да се за гасификацију спроводе јавне набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=3" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/82b3c4c9</id>
+  <title>Нов извор: Извештај о ревизији правилности пословања ЈП „Србијагас“ за 2024. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_IZV_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_C64BD099-FC26-42FC-9571-80331F39FDF7.pdf" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/43607317</id>
+  <title>Функција или улога: Објавила је налаз да Србијагас није спровео јавне набавке за наведене радове на гасификацији.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_IZV_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_C64BD099-FC26-42FC-9571-80331F39FDF7.pdf" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/fd164735</id>
+  <title>Нов извор: Трагови „врховног команданта“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/afera-krusik-vucic-tok/" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/0d6157cd</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Радар је известио да се последња истражна радња у поступку против Обрадовића догодила у јулу 2021, а да је у Тужилаштву за организовани криминал од децембра 20…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=7" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/94f03f03</id>
+  <title>Функција или улога: ДРИ је објавила системски извештај о правилности и ефикасности јавних набавки у установама средњег образовања.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/aktuelnost/predstavljen-objedinjeni-izvestaj-o-reviziji-pravilnosti-i-svrsisxodnosti-poslovanja-pravilnost-i-efikasnost-postupka-javnix-nabavki-u-ustanovama-srednjeg-obrazovanja" />
+  <summary type="text">Датум: 2024-02-19. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/5b43777c</id>
+  <title>Догађај у повезаном предмету: Набавке у установама средњег образовања: налази ДРИ: ДРИ је представила налазе о непокренутим набавкама, слабом планирању и неправилностима у поступцима и реализацији уговора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/secondary-school-procurement-audit?dogadjaj=1" />
+  <summary type="text">Датум: 2024-02-19. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/152ba7e9</id>
+  <title>Нов извор: Predstavljen Objedinjeni izveštaj o reviziji pravilnosti i svrsishodnosti poslovanja „Pravilnost i efikasnost postupka javnih nabavki u ustanovama srednjeg obr…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/aktuelnost/predstavljen-objedinjeni-izvestaj-o-reviziji-pravilnosti-i-svrsisxodnosti-poslovanja-pravilnost-i-efikasnost-postupka-javnix-nabavki-u-ustanovama-srednjeg-obrazovanja" />
+  <summary type="text">Датум: 2024-02-19. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/36265559</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Послеревизиони резиме ДРИ, објављен 17. септембра 2025, наводи да је Србијагас током 2024. набављао радове на гасификацији по раније закљученим уговорима и а…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=2" />
+  <summary type="text">Датум: 2024. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/673da504</id>
+  <title>Догађај у повезаном предмету: Набавке у установама средњег образовања: налази ДРИ: ДРИ је спровела комбиновану ревизију девет домова ученика и 15 локалних самоуправа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/secondary-school-procurement-audit?dogadjaj=0" />
+  <summary type="text">Датум: 2022. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/b01ca40d</id>
+  <title>Нов извор: Izbor novog rektora Beogradskog univerziteta uz pritiske i propuste</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-04-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/16a3d828</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: BIRN је забележио спор о предлагању кандидата за новог ректора и наводе о процедуралним проблемима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=2" />
+  <summary type="text">Датум: 2021-03. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/56272433</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: ДРИ је поднела кривичну пријаву против тадашње ректорке Иванке Поповић, известио је BIRN.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=1" />
+  <summary type="text">Датум: 2021-02. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/c414da2f</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: Ревизијски извештај је, према BIRN-у, утврдио исплате плата без правног основа и неправилности у набавкама.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=0" />
+  <summary type="text">Датум: 2020-12. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/73928f25</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Обрадовић је рекао да поступак мирује од његовог исказа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=6" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/9da6dc97</id>
+  <title>Нов извор: Извештај о ревизији финансијских извештаја Холдинг корпорације „Крушик“ а.д., Ваљево за 2018. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dri.rs/storage/upload/documents/revision/2020/2020-4-Krusik%20Valjevo%201.pdf" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/5a8a9b5f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ДРИ је у ревизији за 2018. забележила измене цена без писане сагласности и разлике у фактурисању комисионе робе ГИМ-а страним купцима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=5" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/41d81e6f</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: КРИК је известио да је запослени у Крушику Александар Обрадовић новинарима доставио документа о пословању фабрике и био ухапшен због сумње на одавање пословне…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/1aeca829</id>
+  <title>Нов извор: Александар Обрадовић пуштен из притвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/aleksandar-obradovic-pusten-iz-pritvora/" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/ba134942</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: Агенција за борбу против корупције саопштила је да не налази сукоб интереса, али је навела да није испитивала формирање цена оружја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=3" />
+  <summary type="text">Датум: 2019-12-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/055cd0c8</id>
+  <title>Нов извор: Министарство финансија САД уводи санкције корупционашким мрежама и мрежама материјалне подршке</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/sm849" />
+  <summary type="text">Датум: 2019-12-09. Извор: Министарство финансија САД.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/4aa21d46</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: ЦИНС је навео истрагу Обрадовића због сумње на одавање пословне тајне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=2" />
+  <summary type="text">Датум: 2019-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/7f8e99c7</id>
+  <title>Нов извор: Profil: Darko Bulatović</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/display/disp6/profil.php?disp_id=69" />
+  <summary type="text">Датум: 2018-06-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/d15b0b36</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН наводи Стефановића као правног саветника ГИМ-а у визном захтеву.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=1" />
+  <summary type="text">Датум: 2018-06. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/91ea3838</id>
+  <title>Догађај у повезаном предмету: Крушик и узбуњивач: БИРН је објавио да је Бранко Стефановић посетио Крушик као представник ГИМ-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/46cd897b</id>
+  <title>Догађај у повезаном предмету: Ниш, општина Црвени Крст: новчана казна за незаконито трошење буџета: Суд га је новчано казнио; према КРИК-у, неплаћена казна је у јулу 2017. преиначена у затворску казну од 30 дана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/crveni-krst-bulatovic-budget-spending?dogadjaj=1" />
+  <summary type="text">Датум: 2016-11. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/23b9112f</id>
+  <title>Догађај у повезаном предмету: Ниш, општина Црвени Крст: новчана казна за незаконито трошење буџета: ДРИ је поднела прекршајну пријаву против Булатовића као председника општине због ненаменског трошења буџетског новца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/crveni-krst-bulatovic-budget-spending?dogadjaj=0" />
+  <summary type="text">Датум: 2013-12-27. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/fb83e26e</id>
+  <title>Догађај у повезаном предмету: Крушевац: поништавање тендера за угаљ и ризик за грејање: CINS је објавио налаз о поништеним тендерима и ризику за грејање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-toplana-coal-procurement?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-28. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/b6f0562c</id>
+  <title>Нов извор: Problematične nabavke i krediti ugrozili kruševačku Toplanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/problematicne-nabavke-i-krediti-ugrozili-krusevacku-toplanu/" />
+  <summary type="text">Датум: 2013-02-28. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/7950829b</id>
+  <title>Догађај у повезаном предмету: Крушевац: поништавање тендера за угаљ и ризик за грејање: Почиње период у ком је „Инеск-Морава“ била главни добављач угља Топлани.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-toplana-coal-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2009. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dri/5a7eafa9</id>
+  <title>Нов извор: Адвокат Владимир Гајић: верујем да оптужница неће бити подигнута</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/vesti/advokat-vladimir-gajic-verujem-da-optuznica-nece-biti-podignuta-video" />
+  <summary type="text">Датум није наведен. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

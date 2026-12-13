@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/meho-mahmutovic.xml</id>
+ <title>Досије: Мехо Махмутовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/meho-mahmutovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/meho-mahmutovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/meho-mahmutovic/e18f3f18</id>
+  <title>Нов извор: Grad Novi Pazar mimo zakona uložio milion i po evra u izgradnju stadiona</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/grad-novi-pazar-mimo-zakona-ulozio-milion-i-po-evra-u-izgradnju-stadiona/" />
+  <summary type="text">Датум: 2013-04-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/meho-mahmutovic/0d3c1f61</id>
+  <title>Догађај у повезаном предмету: Нови Пазар: поништена набавка за реконструкцију стадиона: CINS је известио да су Републичка комисија и Врховни касациони суд поништили набавку.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-pazar-stadium-procurement?dogadjaj=1" />
+  <summary type="text">Датум: 2013-04-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/meho-mahmutovic/2a7e1cdd</id>
+  <title>Догађај у повезаном предмету: Нови Пазар: поништена набавка за реконструкцију стадиона: Град је спровео набавку и уговорио радове на стадиону у вредности од око 165 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-pazar-stadium-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

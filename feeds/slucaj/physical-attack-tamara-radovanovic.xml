@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/physical-attack-tamara-radovanovic.xml</id>
+ <title>Досије: Физички напад на новинарку Тамару Радовановић у Нишу</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/physical-attack-tamara-radovanovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/physical-attack-tamara-radovanovic/5c2437b5</id>
+  <title>Нов догађај у предмету: Према Јужним вестима, напад на новинарку током и после скупа СНС-а у Нишу осудили су НУНС, УНС, АНЕМ и опозиција, а студенти и грађани одржали су скуп подршке…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/physical-attack-tamara-radovanovic/93c5178c</id>
+  <title>Нов догађај у предмету: Тужитељка је затражила идентификацију починиоца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-05. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/physical-attack-tamara-radovanovic/93c74ee8</id>
+  <title>Стање предмета: Тужитељка је затражила идентификацију и доказе; исход није објављен.</title>
+  <updated>2025-05-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic" />
+  <summary type="text">Датум: 2025-05-23.</summary>
+ </entry>
+</feed>

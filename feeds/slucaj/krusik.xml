@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/krusik.xml</id>
+ <title>Досије: Крушик и узбуњивач</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/krusik.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/0d6157cd</id>
+  <title>Нов догађај у предмету: Радар је известио да се последња истражна радња у поступку против Обрадовића догодила у јулу 2021, а да је у Тужилаштву за организовани криминал од децембра 20…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=7" />
+  <summary type="text">Датум: 2025-07-20. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/73928f25</id>
+  <title>Нов догађај у предмету: Обрадовић је рекао да поступак мирује од његовог исказа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=6" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/5a8a9b5f</id>
+  <title>Нов догађај у предмету: ДРИ је у ревизији за 2018. забележила измене цена без писане сагласности и разлике у фактурисању комисионе робе ГИМ-а страним купцима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=5" />
+  <summary type="text">Датум: 2019-12-30. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/41d81e6f</id>
+  <title>Нов догађај у предмету: КРИК је известио да је запослени у Крушику Александар Обрадовић новинарима доставио документа о пословању фабрике и био ухапшен због сумње на одавање пословне…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/ba134942</id>
+  <title>Нов догађај у предмету: Агенција за борбу против корупције саопштила је да не налази сукоб интереса, али је навела да није испитивала формирање цена оружја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=3" />
+  <summary type="text">Датум: 2019-12-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/4aa21d46</id>
+  <title>Нов догађај у предмету: ЦИНС је навео истрагу Обрадовића због сумње на одавање пословне тајне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=2" />
+  <summary type="text">Датум: 2019-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/d15b0b36</id>
+  <title>Нов догађај у предмету: БИРН наводи Стефановића као правног саветника ГИМ-а у визном захтеву.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=1" />
+  <summary type="text">Датум: 2018-06. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/91ea3838</id>
+  <title>Нов догађај у предмету: БИРН је објавио да је Бранко Стефановић посетио Крушик као представник ГИМ-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/5a7eafa9</id>
+  <title>Нов извор: Адвокат Владимир Гајић: верујем да оптужница неће бити подигнута</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/vesti/advokat-vladimir-gajic-verujem-da-optuznica-nece-biti-podignuta-video" />
+  <summary type="text">Датум није наведен. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusik/edb6d216</id>
+  <title>Стање предмета: Медијско извештавање, ревизија и јавно описани поступци без потврђене правоснажне одлуке</title>
+  <updated>2025-07-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusik" />
+  <summary type="text">Датум: 2025-07-20.</summary>
+ </entry>
+</feed>

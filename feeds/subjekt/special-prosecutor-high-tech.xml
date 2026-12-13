@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/special-prosecutor-high-tech.xml</id>
+ <title>Досије: Посебно јавно тужилаштво за високотехнолошки криминал</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/special-prosecutor-high-tech.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/special-prosecutor-high-tech" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-prosecutor-high-tech/66a3a64f</id>
+  <title>Нов извор: Стална радна група за безбедност новинара: подаци о нападима на новинаре од јануара до марта 2023. године</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nuns.rs/stalna-radna-grupa-za-bezbednost-novinara-podaci-o-napadima-na-novinare-od-januara-do-marta-2023-godine/" />
+  <summary type="text">Датум: 2023-05-25. Извор: Независно удружење новинара Србије, пренето из Цензоловке.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-prosecutor-high-tech/50725a15</id>
+  <title>Догађај у повезаном предмету: Онлајн претња новинару Пери Јововићу: Отворено поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/online-threat-pera-jovovic?dogadjaj=0" />
+  <summary type="text">Датум: 2023. Извор: Независно удружење новинара Србије, пренето из Цензоловке.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-prosecutor-high-tech/25165c9c</id>
+  <title>Догађај у повезаном предмету: Пријављене претње уреднику Срђану Нонићу: Спровођене су радње.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-pursuit-srdjan-nonic?dogadjaj=0" />
+  <summary type="text">Датум: 2023. Извор: Независно удружење новинара Србије, пренето из Цензоловке.</summary>
+ </entry>
+</feed>

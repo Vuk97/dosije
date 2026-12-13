@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/srpska-napredna-stranka.xml</id>
+ <title>Досије: Српска напредна странка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/srpska-napredna-stranka.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/srpska-napredna-stranka" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/5aba6bbd</id>
+  <title>Догађај у повезаном предмету: Ocisti.net: непроверене тврдње о платформи Progress.rs и мрежи налога.: Јужне вести су пренеле табелу са Ocisti.net приписану платформи Progress.rs, са близу 1.300 налога са југа Србије. Лист наводи да табела…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-17. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/b53a41a6</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: РИК је одлуком 02 бр. 013-1759/26 одредио бирачка места у иностранству за председничке изборе, укључујући Беч. Одлука се не бави октобарским притужбама.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-06. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/b4fb3aff</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: Министарство је објавило да бирачи у иностранству могу да се пријаве за председничке изборе 27. децембра до поноћи 5. децембра. Амбасада у Бечу тражи поновне п…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-26. Извор: Министарство државне управе и локалне самоуправе.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/33862f0b</id>
+  <title>Догађај у повезаном предмету: СНС и координисане онлајн кампање: Прелиминарни налази међународне посматрачке мисије наводе координисану неаутентичну активност у коментарима која је на Фејсбуку и Иксу појачавала поруке владај…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/onlajn-kampanje?dogadjaj=3" />
+  <summary type="text">Датум: 2026-10-26. Извор: ОЕБС/ОДИХР.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/08ad8b23</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Одлука конзорцијума од 20. новембра 2017, коју је објавио ЦИНС, одобрава поклањање простора СНС-у и предвиђа каснији уговор о поклону. Одлука не показује да ј…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=6" />
+  <summary type="text">Датум: 2017-11-20. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/61370b72</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Годишњи финансијски извештај СНС-а за 2017. наводи неновчани прилог од 156.574.200 динара за пословни простор на Новом Београду. То је податак из пријаве стра…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=4" />
+  <summary type="text">Датум: 2017. Извор: Српска напредна странка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/d25e6b70</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Према истом извештају, простор је предат купцу 23. децембра 2016. Извештај не бележи упис власништва странке.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=3" />
+  <summary type="text">Датум: 2016-12-23. Извор: Агенција за лиценцирање стечајних управника.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/044f033b</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Извештај стечајног управника (предмет 24.Ст.71/2013) бележи продају 590 m² пословног простора на јавном надметању 11. октобра 2016, по фактури од 30.850.000 д…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=2" />
+  <summary type="text">Датум: 2016-10-11. Извор: Агенција за лиценцирање стечајних управника.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/ff1b4ccb</id>
+  <title>Чланак у архиви: Vučić: Besmisleno je učestvovati na predsedničkim izborima, vlast će naći "10 malih satelita"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462109/vucic-besmisleno-je-ucestvovati-na-predsednickim-izborima-vlast-ce-naci-10-malih-satelita" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/fdbc4c0a</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462114/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/f0d1278a</id>
+  <title>Чланак у архиви: Kamioni čekaju pet sati na Batrovcima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462135/kamioni-cekaju-pet-sati-na-batrovcima" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/e8720022</id>
+  <title>Чланак у архиви: Posle izbora pojačane provere imovine funkcionera: Pod lupom Šapić, Vesić i Đedović Handanović</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462075/posle-izbora-pojacane-provere-imovine-funkcionera-pod-lupom-sapic-vesic-i-djedovic-handanovic" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/e5f144d7</id>
+  <title>Чланак у архиви: Spremite bensedin! Vukadinović priznao ono što njihove pristalice ne žele da čuju! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171845/djordje-vukadinovic-nova-vlast-studnetska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/dfe8ac6b</id>
+  <title>Чланак у архиви: СНС се обратила међународним институцијама због одлука Студентске листе у Скупштини</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804939/sns-se-obratila-medunarodnim-institucijama-zbog-odluka-studentske-liste-u-skupstini" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/dc48ed9a</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama: Studentska lista nedemokratski preuzima pozicije u parlamentu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673430/ana-brnabic-sns-studenska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/d8da05b4</id>
+  <title>Чланак у архиви: Vučićeva udarna poruka iz Narodne skupštine! Pogledajte dobro ovaj video (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171946/aleksandar-vucic-srbija-pobedjuje-politika" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/d282a09d</id>
+  <title>Чланак у архиви: SNS se žali međunarodnim institucijama na ugrožavanje demokratije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sns-se-zali-medjunarodne-institucije-demokratija/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/d24cbf15</id>
+  <title>Чланак у архиви: Moraće da se sele iz državnih vila: Kako su Brnabić, Vučić i Nikolić došli do luksuznih rezidencija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462117/morace-da-se-sele-iz-drzavnih-vila-kako-su-brnabic-vucic-i-nikolic-dosli-do-luksuznih-rezidencija" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/c785dc37</id>
+  <title>Чланак у архиви: "Ostali smo zajedno i ne odustajemo!" Brnabić razgovarala sa članovima SNS-a o svim izazovima i planovima (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171940/ana-brnabic-sns-politika" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/c5a23938</id>
+  <title>Чланак у архиви: Odbornici: Brat Dine Vučinić dobio otkaz, 10 godina nije dolazio na posao</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odbornici-brat-dine-vucinic-dobio-otkaz-10-godina-nije-dolazio-na-posao/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/bac06553</id>
+  <title>Чланак у архиви: Vučević poručio Dejanu Vuku Stankoviću: Sram te bilo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784672/milos-vucevic-o-dejanu-vuku-stankovicu" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/b8173fbc</id>
+  <title>Чланак у архиви: Bakić: SL ima kandidata za predsednika Srbije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/jovo-bakic-studentska-lista-predsednik-srbija/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/b45195b1</id>
+  <title>Чланак у архиви: Vučić: U sadašnjim uslovima besmisleno je učestvovati na predsedničkim izborima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130032/vucic-o-predsednickim-izborima-i-poslanicima-studentske-liste" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/a4f6ab06</id>
+  <title>Чланак у архиви: Вучевић огорчен због смене директора Јовине гимназије: Мученички је ухапшен, а сада га смењује наш министар</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804851/vucevic-ogorcen-zbog-smene-direktora-jovine-gimnazije-mucenicki-je-uhapsen-a-sada-ga-smenjuje-nas-ministar" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/a361df12</id>
+  <title>Чланак у архиви: Jovanov: Još sedam ili osam poslanika SNS podneće ostavke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462055/jovanov-jos-sedam-ili-osam-poslanika-sns-podnece-ostavke" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/9e166f81</id>
+  <title>Чланак у архиви: Брнабићева: Више од 1,7 милиона гласова обавезује нас да наставимо борбу</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804858/brnabiceva-vise-od-1-7-miliona-glasova-obavezuje-nas-da-nastavimo-borbu" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/9aa7dbf4</id>
+  <title>Чланак у архиви: Ana Brnabić obilazi opštinske odbore SNS širom Beograda: Glavu gore! Da se zahvalim našim ljudima što su pokazali hrabrost i neustrašivost (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/info/ana-brnabic-obilazi-opstinske-odbore-sns-sirom-beograda-glavu-gore-da-se-zahvalim-nasim-ljudima-sto-su-pokazali-hrabrost-i-neustrasivost-video-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/9728dfbc</id>
+  <title>Чланак у архиви: Predsednik SNS o razlogu gubitka na izborima: "Naši ljudi su dosadili nekim građanima"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437119-predsednik-sns-o-razlogu-gubitka-na-izborima-nasi-ljudi-su-dosadili-nekim-gradjanima" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/92726d9a</id>
+  <title>Чланак у архиви: "SRAMOTA! NIJE MOGAO DA IZDRŽI NI MESEC DANA!" Vučević žestoko kritikovao Dejana Vuka Stankovića: Sram vas bilo!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168622/milos-vucevic-kritikovao-dejana-vuka-stankovica-zbog-smene-direktora-jovine-gimnazije" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/8e5be556</id>
+  <title>Чланак у архиви: "Što je teror "Studentske liste" veći, to će naša borba biti jača": Brnabić uputila snažnu poruku - Glavu gore, Srbija će pobediti! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1172011/ana-brnabic-sns-oo-aleksandar-vucic" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/7e6f1347</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama:SL nedemokratski preuzima pozicije u parlamentu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130086/apel-sns-a-stranim-institucijama-zbog-poteza-studentske-liste-u-parlamentu" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/7e056cde</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama zbog Studentske liste</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784734/sns-medjunarodne-institucije-studentska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/7d430190</id>
+  <title>Чланак у архиви: Bakić: Imamo kandidata za predsedničke izbore, ali još ne izlazimo sa imenom</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/jovo-bakic-imamo-kandidata-za-predsednicke-izbore-ali-jos-ne-izlazimo-sa-imenom/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/71c2ad9d</id>
+  <title>Чланак у архиви: Vučević: SNS mora da se menja i da ima nove ljude, Vučić da napravi suštinske promene</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130041/vucevic-sns-mora-da-se-menja-i-da-ima-nove-ljude" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/6c29e86a</id>
+  <title>Чланак у архиви: Bačena bomba na kafić u Beogradu, nema povređenih</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462112/bacena-bomba-na-kafic-u-beogradu-nema-povredjenih" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/661f577b</id>
+  <title>Чланак у архиви: Bakić: Imamo kandidata za predsednika, naprednjaci nemaju koga da predlože</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462053/bakic-imamo-kandidata-za-predsednika-naprednjaci-nemaju-koga-da-predloze" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/64647e19</id>
+  <title>Чланак у архиви: NUNS: Pritisci na novinarku iz Kragujevca zbog izveštavanja o privatizaciji RTK moraju prestati</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462092/nuns-pritisci-na-novinarku-iz-kragujevca-zbog-izvestavanja-o-privatizaciji-rtk-moraju-prestati" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/5e0a49cd</id>
+  <title>Чланак у архиви: Delegacija EU u Srbiji: Čupić neće prisustvovati Samitu Zapadnog Balkana u Briselu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462139/delegacija-eu-u-srbiji-cupic-nece-prisustvovati-samitu-zapadnog-balkana-u-briselu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/5bafeb7b</id>
+  <title>Чланак у архиви: OSMOSMERKA: Za Beograd</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/461987/osmosmerka-za-beograd" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/55a90bd3</id>
+  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/514c4534</id>
+  <title>Чланак у архиви: ANA BRNABIĆ OBILAZI OPŠTINSKE ODBORE SNS ŠIROM BEOGRADA: Glavu gore! Da se zahvalim našim ljudima što su pokazali hrabrost i neustrašivost</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168963/ana-brnabic-obilazi-opstinske-odbore-sns" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/47ce959b</id>
+  <title>Чланак у архиви: PORUKA KOJA (NI)JE DOBRA Zašto opozicija, iako ima 103 poslanika, nema nijednog potpredsednika u Skupštini?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168456/opozicija-bez-potpredsednika-u-skupstini-usledile-brojne-reakcije" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/3db877df</id>
+  <title>Чланак у архиви: Demokratija po njihovoj meri – teror većine! Štimac otkrila kako Studentska lista zamišlja vlast! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171856/aleksandra-stimac-nova-vlast-skupstina" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/38a46e39</id>
+  <title>Чланак у архиви: Skupština ubuduće: Kako se odnositi prema SNS-u?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/atmosfera-u-skupstini-ubuduce-odgovornost-studentske-liste-kako-se-odnositi-prema-sns-u/" />
+  <summary type="text">Датум: 2026-11-21. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/38037575</id>
+  <title>Чланак у архиви: Nemačka Generacija Z organizuje proteste po uzoru na srpske studente</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462084/nemacka-generacija-z-organizuje-proteste-po-uzoru-na-srpske-studente" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/372e0c34</id>
+  <title>Чланак у архиви: Brat Dine Vučinić nije dolazio na posao više od 10 godina</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/brat-dina-vucinic-posao-novisadski-sajam-novi-sad-otkaz/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/36eba6d9</id>
+  <title>Чланак у архиви: IMAMO KANDIDATA ZA PREDSEDNIČKE IZBORE Jovo Bakić otkrio plan Studentske liste i objasnio zašto ne odustaje od funkcije ministra policije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168595/jovo-bakic-najavljuje-kandidata-za-predsednika-srbije" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/3674d3fa</id>
+  <title>Чланак у архиви: Košta: Radujem se skorom sastanku sa Čupićem u Briselu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462037/kosta-radujem-se-skorom-sastanku-sa-cupicem-u-briselu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/361f13dd</id>
+  <title>Чланак у архиви: ANA BRNABIĆ POSETILA SNS NA VOŽDOVCU: Snaga stranke je u ljudima koji su ostali spremni da nastave da rade i da se svim srcem bore za Srbiju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168711/ana-brnabic-razgovarala-sa-clanovima-sns-vozdovac" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srpska-napredna-stranka/2c49b124</id>
+  <title>Чланак у архиви: LSV o izboru Tibora Lazara za potpredsednika: Mađarska zajednica dobila autentičnog predstavnika</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/lsv-madjarska-zajednica-dobila-autenticnog-predstavnika-izborom-tibora-lazara-za-potpredsednika/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/odihr.xml</id>
+ <title>Досије: Канцеларија ОЕБС-а за демократске институције и људска права</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/odihr.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/odihr" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/30d6ca18</id>
+  <title>Догађај у повезаном предмету: Наводи о притисцима на јавне службенике током локалних избора 2024.: Међународни посматрачи забележили су наводе о притиску на јавне запослене да присуствују скуповима и гласају за СНС.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2024-public-sector-pressure?dogadjaj=0" />
+  <summary type="text">Датум: 2024-06-02. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/9c7736a2</id>
+  <title>Функција или улога: Објавила је завршни извештај о парламентарним изборима одржаним 17. децембра 2023.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/sites/default/files/f/documents/1/3/563505_0.pdf" />
+  <summary type="text">Датум: 2024-02-28. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/8c6c7b65</id>
+  <title>Нов извор: Republic of Serbia Early Parliamentary Elections 17 December 2023: ODIHR Election Observation Mission Final Report</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/sites/default/files/f/documents/1/3/563505_0.pdf" />
+  <summary type="text">Датум: 2024-02-28. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/26d04e7c</id>
+  <title>Нов извор: Republic of Serbia Local Elections, 2 June 2024: ODIHR Election Observation Mission Final Report</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/sites/default/files/f/documents/3/8/575488_1.pdf" />
+  <summary type="text">Датум: 2024. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/5f9928ad</id>
+  <title>Нов извор: Voters had political alternatives in Serbia’s elections but they were marred by overwhelming ruling party advantage, international observers say</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/odihr/elections/serbia/560698" />
+  <summary type="text">Датум: 2023-12-18. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/09d79402</id>
+  <title>Догађај у повезаном предмету: Налази посматрача о притисцима и случајевима куповине гласова 2023.: Посматрачи су навели да је изборни процес био обележен притисцима на бираче, укључујући случајеве куповине гласова.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2023-vote-buying-reports?dogadjaj=0" />
+  <summary type="text">Датум: 2023-12-18. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/4908154d</id>
+  <title>Догађај у повезаном предмету: Наводи о притисцима на запослене у јавном сектору током кампање 2023.: ОДИХР је забележио бројне наводе о притисцима, нарочито на запослене у јавном сектору, да подрже владајућу странку и учествују на њеним ск…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2023-public-employee-pressure?dogadjaj=0" />
+  <summary type="text">Датум: 2023-12. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/e731704b</id>
+  <title>Нов извор: Serbia’s elections offered diverse political options, but shortcomings led to an uneven playing field, international observers say</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/odihr/elections/515171" />
+  <summary type="text">Датум: 2022-04-04. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/855ef38b</id>
+  <title>Догађај у повезаном предмету: ОДИХР-ови налази о притисцима на запослене и употреби јавних ресурса 2022.: ОДИХР је објавио да су притисци на запослене у јавном сектору и употреба јавних ресурса допринели неједнаким изборним условима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2022-public-worker-pressure?dogadjaj=1" />
+  <summary type="text">Датум: 2022-04-04. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/4d2e022e</id>
+  <title>Функција или улога: Објавила је налазе посматрачке мисије о изборима одржаним 3. априла 2022.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/odihr/elections/515171" />
+  <summary type="text">Датум: 2022-04-04. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/0646da5e</id>
+  <title>Догађај у повезаном предмету: ОДИХР-ови налази о притисцима на запослене и употреби јавних ресурса 2022.: Према ОДИХР-у, у Србији су одржани избори које је пратила међународна посматрачка мисија; ОДИХР је оцену изборних услова објавио наре…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2022-public-worker-pressure?dogadjaj=0" />
+  <summary type="text">Датум: 2022-04-03. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/75ec5a54</id>
+  <title>Чланак у архиви: Birački spisak pred izbore: Podaci bez nezavisne revizije | BIRN</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/biracki-spisak-neprovereni-podaci-opstrukcije/" />
+  <summary type="text">Датум: 2026-10-19. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/64527757</id>
+  <title>Чланак у архиви: Utisak nedelje – Sofija Mandić, Miloš Bešić i Đorđe Pavićević</title>
+  <updated>2024-06-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/utisak-nedelje-sofija-mandic-milos-besic-i-djordje-pavicevic/" />
+  <summary type="text">Датум: 2024-06-05. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/d7774453</id>
+  <title>Чланак у архиви: CINS Info kviz #14 - 1.3.2024. - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2024-03-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-14-1-3-2024/" />
+  <summary type="text">Датум: 2024-03-01. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/odihr/68fb44a9</id>
+  <title>Чланак у архиви: Tajni nacrt: Šta sve donose izmene pravila o finansiranju izborne kampanje</title>
+  <updated>2021-07-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/tajni-nacrt-sta-sve-donose-izmene-pravila-o-finansiranju-izborne-kampanje/" />
+  <summary type="text">Датум: 2021-07-07. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/threats-ana-lalic-hegedis.xml</id>
+ <title>Досије: Претње новинарки Ани Лалић Хегедиш и пресуда Милораду Шешуму</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/threats-ana-lalic-hegedis.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/threats-ana-lalic-hegedis/43a40c5d</id>
+  <title>Нов догађај у предмету: Објављено је да је Виши суд изрекао условну казну од осам месеци, забрану приласка и комуникације годину дана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis?dogadjaj=1" />
+  <summary type="text">Датум: 2026-03-12. Извор: Удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/threats-ana-lalic-hegedis/d7838e9b</id>
+  <title>Нов догађај у предмету: Суд је утврдио да је Шешум са Фејсбук налога објавио претњу и послао поруке новинарки.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis?dogadjaj=0" />
+  <summary type="text">Датум: 2024-03-09. Извор: Удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/threats-ana-lalic-hegedis/aab2ccbd</id>
+  <title>Стање предмета: Виши суд је осудио окривљеног; правоснажност није наведена.</title>
+  <updated>2026-03-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis" />
+  <summary type="text">Датум: 2026-03-12.</summary>
+ </entry>
+</feed>

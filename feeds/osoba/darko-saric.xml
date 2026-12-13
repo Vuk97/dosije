@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/darko-saric.xml</id>
+ <title>Досије: Дарко Шарић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/darko-saric.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/darko-saric" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/00c21afd</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, Врховни касациони суд је укинуо правоснажну пресуду за шверц кокаина, па је поступак поново вођен пред Апелационим судом у Београду.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=9" />
+  <summary type="text">Датум: 2022-03-29. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/d3528db2</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, Апелациони суд је саопштио да је још у јуну потврдио казну од 15 година Шарићу; већини саокривљених казне су смањене, а четворица су ослобођена.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=8" />
+  <summary type="text">Датум: 2020-11-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/8de8e192</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, у поновљеном поступку Шарић је 2018. првостепено осуђен на 15 година затвора.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=7" />
+  <summary type="text">Датум: 2018. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/04a48497</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према ЦИНС-у, Апелациони суд је укинуо првостепену пресуду Шарићу и другима и вратио предмет на поновно суђење, а ослобађајући део пресуде постао је правосна…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=6" />
+  <summary type="text">Датум: 2016-05-25. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/bf0bf260</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према ЦИНС-у, Специјални суд је у првом степену осудио Шарића на 20 година затвора за организовање групе и шверц око 5,7 тона кокаина; троје оптужених је осл…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=5" />
+  <summary type="text">Датум: 2015-07-13. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/82b9affe</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, Шарић се после готово пет година бекства предао и у пратњи припадника БИА допутовао на београдски аеродром, два дана после ванредних парламента…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=4" />
+  <summary type="text">Датум: 2014-03-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/4ba1d07a</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, суђење групи почело је у септембру 2010, док је Шарић био у бекству.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=3" />
+  <summary type="text">Датум: 2010-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/b3471c89</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, Тужилаштво за организовани криминал подигло је прву оптужницу за шверц кокаина против 20 особа; касније су подигнуте још четири, укупно против…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=2" />
+  <summary type="text">Датум: 2010-04. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/6e09ed02</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, Србија је у јануару 2010. расписала међународну потерницу за Шарићем.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=1" />
+  <summary type="text">Датум: 2010-01. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/f139a596</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према КРИК-у, у акцији „Балкански ратник“ српских органа и полиција Уругваја и Аргентине уз америчку DEA на јахти „Мауи“ код Монтевидеа заплењено је око 2,1…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=0" />
+  <summary type="text">Датум: 2009-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/b6b7b2af</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: Званични распоред суда наводио је јавне седнице у предмету Кж1 По1 9/26 до 30. октобра 2026.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-26. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/d6ee06e2</id>
+  <title>Нов извор: Ekskluzivno: Nove Skaj prepiske - Andrej glavni, kume</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/ekskluzivno-skaj-prepiske-andrej-glavni-kume/" />
+  <summary type="text">Датум: 2026-10-22. Извор: Radar.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/96ee11a5</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Radar је приписао поруке из јуна и јула 2020. Шарићу и његовом рођаку, који их повезују са Вучићем.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-22. Извор: Radar.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/c177a4f9</id>
+  <title>Нов извор: Nastavljena sednica za odlučivanje o žalbama na presudu Šariću i ostalima</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/hronika/nastavljena-sednica-za-odlucivanje-o-zalbama-na-presudu-saricu-i-ostalima_1752954.html" />
+  <summary type="text">Датум: 2026-10-20. Извор: Radio-televizija Vojvodine, Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/1a3e7138</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: Апелациони суд је наставио седницу о жалбама; распоред наводи јавне седнице до 30. октобра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=4" />
+  <summary type="text">Датум: 2026-10-20. Извор: Radio-televizija Vojvodine, Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/be47d00c</id>
+  <title>Нов извор: Darko Šarić ostaje u zatvoru: Viši sud odbio molbu za uslovni otpust</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/aktuelno/244475/visi-sud-odbio-molbu-darka-sarica-za-uslovni-otpust/vest" />
+  <summary type="text">Датум: 2026-09-25. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/bdcc3131</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Виши суд је одбио молбу за условни отпуст; на одлуку је била дозвољена жалба.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=11" />
+  <summary type="text">Датум: 2026-09-25. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/c92fc8e8</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: KRIK је известио да жалбе још нису биле прослеђене Апелационом суду и да пресуда није била правоснажна.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=3" />
+  <summary type="text">Датум: 2026-04-08. Извор: KRIK, reporting confirmations from the Appeals Court and Higher Court in Belgrade.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/9417c4e6</id>
+  <title>Нов извор: Presuda Šariću ni posle godinu dana nije stigla u Apelacioni sud</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/presuda-saricu-ni-posle-godinu-dana-nije-stigla-u-apelacioni-sud/" />
+  <summary type="text">Датум: 2026-04-08. Извор: KRIK, reporting confirmations from the Appeals Court and Higher Court in Belgrade.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/7656b3fe</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Стефановић и Парезановић су негирали контакт са криминалцима и чињење услуга.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-08. Извор: KRIK, reporting confirmations from the Appeals Court and Higher Court in Belgrade.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/166ad5b6</id>
+  <title>Нов извор: Republic of Serbia Questionnaire Answers: Organized Crime</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://track.unodc.org/uploads/documents/UNCAC/WorkingGroups/workinggroup4/2025-June-17-20/Contributions-Organized-Crime/Serbia_EN.pdf" />
+  <summary type="text">Датум: 2025-06-17. Извор: Република Србија, допринос UNODC-у.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/bb775400</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: Виши суд је осудио Шарића на шест година за покушај дискредитације, а ослободио га оптужбе за планирање убиства.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=2" />
+  <summary type="text">Датум: 2025-04-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/a50d76fe</id>
+  <title>Нов извор: Šariću šest godina zatvora za pokušaj diskreditacije svedoka saradnika</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/saricu-sest-godina-zatvora-za-pokusaj-diskreditacije-svedoka-saradnika/" />
+  <summary type="text">Датум: 2025-04-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/6e51e49c</id>
+  <title>Нов извор: Vučić: Nisam potpuno siguran da sam ja Oskar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-nisam-potpuno-siguran-da-sam-ja-oskar/" />
+  <summary type="text">Датум: 2024-03-23. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/07a7ddbd</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Вучић је рекао да није сигуран да ли је он Оскар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=3" />
+  <summary type="text">Датум: 2024-03-22. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/78273781</id>
+  <title>Нов извор: Brnabić: Vučić nije Oskar, a KRIK je ispostava stranih službi</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/vesti/drustvo/brnabic-vucic-oskar-krik/" />
+  <summary type="text">Датум: 2024-03-07. Извор: Danas.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/44325459</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Брнабић је негирала да је Вучић Оскар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=2" />
+  <summary type="text">Датум: 2024-03-07. Извор: Danas.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/bf0137c2</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Тужилаштво није отворило истрагу и рекло је да нема доказе за надимке; Парезановић је негирао контакт.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=1" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/78ac45f6</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: Судско веће је у новембру 2023. из доказа издвојило полицијске извештаје о идентификацији Sky налога. Поруке су остале у доказном м…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=1" />
+  <summary type="text">Датум: 2023-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/73124cb3</id>
+  <title>Нов извор: Kako je Šarić uređivao medije iz pritvorske ćelije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/saric-uredjivao-medije-iz-pritvorske-celije/" />
+  <summary type="text">Датум: 2023-01-23. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/2bfa100c</id>
+  <title>Догађај у повезаном предмету: Предмет против Шарића због покушаја дискредитације сведока Небојше Јоксовића: BIRN је анализирао оптужницу и Sky поруке о медијској кампањи против Јоксовића.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-joksovic-discreditation-proceeding?dogadjaj=0" />
+  <summary type="text">Датум: 2023-01-23. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/c37a2a6b</id>
+  <title>Функција или улога: Апелациони суд га је, према извештају Србије, поново огласио кривим и осудио на 14 година затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://track.unodc.org/uploads/documents/UNCAC/WorkingGroups/workinggroup4/2025-June-17-20/Contributions-Organized-Crime/Serbia_EN.pdf" />
+  <summary type="text">Датум: 2022-05-16. Извор: Република Србија, допринос UNODC-у.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/6c37da45</id>
+  <title>Догађај у повезаном предмету: Дарко Шарић: предмет кријумчарења 5,7 тона кокаина: Према извештају Србије, Апелациони суд је поново осудио Шарића на 14 година затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-cocaine-conviction?dogadjaj=10" />
+  <summary type="text">Датум: 2022-05-16. Извор: Република Србија, допринос UNODC-у.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/4931b429</id>
+  <title>Догађај у повезаном предмету: Тврдње о помоћи функционера Шарићевој групи и идентитету Оскара: Пријава против групе означила је функционере као помагаче; они нису били окривљени у тој пријави.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/saric-official-assistance-and-oskar-alias?dogadjaj=0" />
+  <summary type="text">Датум: 2022-04-15. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/darko-saric/e20cbe9e</id>
+  <title>Нов извор: Zakazana suđenja</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://bg.ap.sud.rs/tekst/432/zakazana-sudjenja.php" />
+  <summary type="text">Датум није наведен. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/alta-banka-license-revocation-2026.xml</id>
+ <title>Досије: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/alta-banka-license-revocation-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/9c7e8e89</id>
+  <title>Нов догађај у предмету: Привредни суд у Београду покренуо је ликвидацију АЛТА лизинга, а за ликвидационог управника одређена је Агенција за осигурање депозита.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-20. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/74f48d33</id>
+  <title>Нов догађај у предмету: НБС је донела решење о одузимању дозволе за финансијски лизинг друштву АЛТА лизинг, према Вечерњим новостима и Алу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-17. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/05224c7e</id>
+  <title>Нов догађај у предмету: Народна банка Северне Македоније објавила је поступак продаје 95,3 одсто акција АЛТА банке Битољ, чији је власник АЛТА банка Београд у стечају; прва аукција за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/83de2ac7</id>
+  <title>Нов догађај у предмету: Исплата осигураних депозита преко Поштанске штедионице почела је 13. новембра 2026. на 57 локација, наводи НС Репортер; до 17. новембра исплаћено је, према под…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-13. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/d1290fdf</id>
+  <title>Нов догађај у предмету: Привредни суд у Београду покренуо је стечај и именовао Агенцију за осигурање депозита за стечајног управника; исплата осигураних депозита до 50.000 евра најављ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-03. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/c5c07f9e</id>
+  <title>Нов догађај у предмету: По налогу ТОК-а приведен је власник банке са још две особе, због сумње на износење новца из трезора, наводе БИРН и N1 БиХ.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/3ead2810</id>
+  <title>Нов догађај у предмету: Према Времену, НБС је 2. новембра 2026. одузела дозволу за издавање електронског новца и пружање платних услуга друштву Alta Group DOO Београд, раније познатом…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-02. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/bcfdc449</id>
+  <title>Нов догађај у предмету: Према НС Репортеру, Централна банка Црне Горе одузела је дозволу за платне услуге друштву Alta Pay Group из Подгорице, а Народна банка Северне Македоније увела…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/88ba96de</id>
+  <title>Нов догађај у предмету: Према НС Репортеру, Виши суд у Београду одредио је притвор до 30 дана власнику банке и двојици запослених због опасности од утицаја на сведоке и понављања дела…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/1244bcbc</id>
+  <title>Нов догађај у предмету: Извршни одбор НБС одузео је банци дозволу за рад; полиција је истог дана почела претрес банке, који је према N1 БиХ трајао више од 30 сати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-31. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/alta-banka-license-revocation-2026/3456f356</id>
+  <title>Стање предмета: Стечај банке и ликвидација лизинг друштва у току; поступак ТОК-а без оптужнице.</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026" />
+  <summary type="text">Датум: 2026-11-21.</summary>
+ </entry>
+</feed>

@@ -84,10 +84,21 @@
       }
     }
     const order=(a,b)=>b.date.localeCompare(a.date)||a.relationId.localeCompare(b.relationId);
-    for (const a of steps) {
+    // Different relation/source IDs can describe the same observation. Collapse
+    // exact observations only for chain ranking, retaining direct audit rows.
+    // Labels, confidence and exact URL locators keep distinct evidence separate.
+    const observation = s => JSON.stringify([s.authorityId,s.appointeeId,s.institutionId,
+      s.action,s.date,s.label,s.confidence,[...new Set(s.sources.map(v=>v.url))].sort()]);
+    const observations=new Map(steps.map(s=>[s,observation(s)]));
+    const seenChains=new Set();
+    for(const items of outgoing.values())items.sort(order);
+    for (const a of [...steps].sort(order)) {
       if(a.action!=='appointment')continue;
       for(const b of outgoing.get(a.institutionId+'|'+a.appointeeId)||[]){
         if(a.last>=b.first||a.authorityId===b.appointeeId)continue;
+        const key=JSON.stringify([observations.get(a),observations.get(b)]);
+        if(seenChains.has(key))continue;
+        seenChains.add(key);
         const chain={steps:[a,b],confidence:[a,b].some(s=>s.confidence==='disputed')?'disputed':
           [a,b].every(s=>s.confidence==='documented')?'documented':'attributed'};
         for(const id of new Set([a.authorityId,a.appointeeId,b.appointeeId,a.institutionId]))profile(id).chains.push(chain);

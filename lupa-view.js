@@ -1,0 +1,143 @@
+/* Лупа: приказ истраживачких алата. Не зна ништа о појединачном алату; чита само lupa-data.js. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.DOSIJE_LUPA_VIEW = api;
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  const PAGE = 30;
+  const LEVELS = ['висока', 'средња', 'ниска'];
+  const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeHref = (value) => (/^https:\/\/[^\s"'<>]+$/.test(String(value || '')) ? String(value) : '');
+  const srDate = (iso) => {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+    return m ? `${Number(m[3])}. ${Number(m[2])}. ${m[1]}.` : '';
+  };
+  const fold = (text) => String(text || '').toLocaleLowerCase('sr');
+
+  function params(hash) {
+    const raw = String(hash || '').replace(/^#\/?(lupa)?\??/, '');
+    const out = { alat: '', nivo: '', organ: '', q: '', trag: '', n: PAGE };
+    for (const part of raw.split('&')) {
+      if (!part) continue;
+      const at = part.indexOf('=');
+      const key = at < 0 ? part : part.slice(0, at);
+      let value = at < 0 ? '' : part.slice(at + 1);
+      try { value = decodeURIComponent(value.replace(/\+/g, ' ')); } catch (_) { value = ''; }
+      if (key === 'n') out.n = Math.max(PAGE, Math.min(5000, Number.parseInt(value, 10) || PAGE));
+      else if (key in out) out[key] = value.slice(0, 200);
+    }
+    if (out.nivo && !LEVELS.includes(out.nivo)) out.nivo = '';
+    return out;
+  }
+
+  function link(base, state, change) {
+    const next = Object.assign({}, state, change);
+    const parts = [];
+    for (const key of ['alat', 'nivo', 'organ', 'q', 'trag']) if (next[key]) parts.push(`${key}=${encodeURIComponent(next[key])}`);
+    if (next.n && next.n !== PAGE) parts.push(`n=${next.n}`);
+    return `${base}${parts.join('&')}`;
+  }
+
+  function select(tool, state) {
+    const needle = fold(state.q);
+    return tool.findings.filter((f) => (!state.nivo || f.level === state.nivo)
+      && (!state.organ || f.group === state.organ)
+      && (!needle || fold(`${f.text} ${f.group} ${(f.facts || []).map((x) => x[1]).join(' ')}`).includes(needle)));
+  }
+
+  function finding(data, tool, f, ctx, state, open) {
+    const actors = (f.actors || []).map((i) => data.entities[i]).filter(Boolean)
+      .map((e) => `<a class="lupa-actor" href="${esc(ctx.profile)}${encodeURIComponent(e[0])}">${esc(e[1])}</a>`).join('');
+    const sources = (f.sources || []).map((i) => data.sources[i]).filter((s) => s && safeHref(s[2]))
+      .map((s) => `<li><a href="${esc(safeHref(s[2]))}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a> <span>${esc(s[1])}</span></li>`).join('');
+    const facts = (f.facts || []).map((x) => `<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('');
+    const head = ((tool.rowHeadBy || {})[f.regime] || tool.rowHead || []).map((h) => `<th scope="col">${esc(h)}</th>`).join('');
+    const rows = (f.rows || []).map((r) => `<tr>${r.map((cell) => `<td>${esc(srDate(cell) || cell || 'отворено')}</td>`).join('')}</tr>`).join('');
+    const hidden = f.rowsHidden ? `<p class="lupa-muted">Још ${esc(f.rowsHidden)} записа је у извору.</p>` : '';
+    const why = (f.why || []).map((w) => `<li>${esc(w)}</li>`).join('');
+    const next = (tool.next || []).map((w) => `<li>${esc(w)}</li>`).join('');
+    return `<article class="lupa-finding lupa-${LEVELS.indexOf(f.level)}" id="${esc(f.id)}">
+      <header><span class="lupa-level">Поузданост: ${esc(f.level)}</span>${f.group ? `<a class="lupa-group" href="${esc(link(ctx.base, state, { organ: f.group, trag: '', n: PAGE }))}">${esc(f.group)}</a>` : ''}<a class="lupa-perma" href="${esc(link(ctx.base, { alat: tool.id }, { trag: f.id }))}" title="Стална веза до овог трага">#</a></header>
+      <p class="lupa-text">${esc(f.text)}</p>
+      ${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
+      ${actors ? `<p class="lupa-actors">${actors}</p>` : ''}
+      <details${open ? ' open' : ''}><summary>Записи, извор и шта још проверити</summary>
+        ${rows ? `<table class="lupa-rows"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>${hidden}` : ''}
+        ${why ? `<h4>Зашто овај ниво поузданости</h4><ul>${why}</ul>` : ''}
+        ${next ? `<h4>Шта још проверити</h4><ul>${next}</ul>` : ''}
+        ${sources ? `<h4>Извор</h4><ul class="lupa-sources">${sources}</ul>` : ''}
+      </details>
+    </article>`;
+  }
+
+  function toolPanel(data, tool, state, ctx) {
+    const legal = (tool.legal || []).map((l) => {
+      const href = safeHref(l[3]);
+      return `<li><b>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(l[0])}</a>` : esc(l[0])}</b> (${esc(l[2])}): ${esc(l[1])}</li>`;
+    }).join('');
+    const limits = (tool.limits || []).map((l) => `<li>${esc(l)}</li>`).join('');
+    const levels = LEVELS.map((l) => `<li><b>${esc(l)}</b>: ${esc((tool.levels || {})[l] || '')}</li>`).join('');
+    const groupColumn = Number.isInteger(tool.table && tool.table.groupColumn) ? tool.table.groupColumn : 0;
+    const table = tool.table && tool.table.rows.length ? `<section class="lupa-table"><h3>${esc(tool.table.title)}</h3><table><thead><tr>${tool.table.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${tool.table.rows.map((r) => `<tr>${r.map((cell, i) => i === groupColumn
+      ? `<th scope="row"><a href="${esc(link(ctx.base, state, { organ: cell, trag: '', n: PAGE }))}">${esc(cell)}</a></th>`
+      : `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>` : '';
+    const chosen = state.trag ? tool.findings.filter((f) => f.id === state.trag) : select(tool, state);
+    const shown = chosen.slice(0, state.n);
+    const chips = [''].concat(LEVELS).map((l) => `<a class="lupa-chip${state.nivo === l ? ' active' : ''}" href="${esc(link(ctx.base, state, { nivo: l, trag: '', n: PAGE }))}">${l ? `${esc(l)} (${esc((tool.counts || {})[l] || 0)})` : 'сви нивои'}</a>`).join('');
+    const active = [state.organ ? `${tool.groupLabel || 'орган'}: ${state.organ}` : '', state.q ? `текст: ${state.q}` : '', state.trag ? 'један траг' : ''].filter(Boolean);
+    const more = chosen.length > shown.length ? `<p><a class="lupa-more" href="${esc(link(ctx.base, state, { n: state.n + PAGE * 2 }))}">Прикажи још (${esc(chosen.length - shown.length)})</a></p>` : '';
+    return `<section class="lupa-tool">
+      <h2>${esc(tool.question)}</h2>
+      <p class="lupa-how">${esc(tool.how)}</p>
+      <details class="lupa-method"><summary>Правни основ, нивои поузданости и ограничења</summary>
+        ${legal ? `<h4>Правни основ</h4><ul>${legal}</ul>` : ''}
+        <h4>Нивои поузданости</h4><ul>${levels}</ul>
+        ${limits ? `<h4>Шта алат не види</h4><ul>${limits}</ul>` : ''}
+      </details>
+      ${table}
+      <form class="lupa-filter" data-lupa-form><div class="lupa-chips">${chips}</div>
+        <label>Тражи у траговима <input type="search" name="q" value="${esc(state.q)}" placeholder="реч из трага"></label><button type="submit">Тражи</button>
+        ${active.length ? `<span class="lupa-active">${esc(active.join(' · '))} <a href="${esc(link(ctx.base, { alat: tool.id }, {}))}">поништи</a></span>` : ''}
+      </form>
+      <p class="lupa-count" role="status">${esc(chosen.length)} ${chosen.length === 1 ? 'траг' : 'трагова'}${tool.omitted ? `. Још ${esc(tool.omitted)} слабијих није у овом издању.` : '.'}</p>
+      <div class="lupa-findings">${shown.map((f) => finding(data, tool, f, ctx, state, Boolean(state.trag))).join('') || '<p class="lupa-muted">Нема трагова за овај избор.</p>'}</div>
+      ${more}
+    </section>`;
+  }
+
+  function page(data, state, ctx) {
+    ctx = Object.assign({ base: '#', profile: 'index.html#/mreza/' }, ctx || {});
+    if (!data || !Array.isArray(data.tools) || !data.tools.length) return '<section class="lupa"><p>Лупа није део овог издања.</p></section>';
+    state = Object.assign(params(''), state || {});
+    let tool = data.tools.find((t) => t.id === state.alat);
+    if (!tool && state.trag) tool = data.tools.find((t) => t.findings.some((f) => f.id === state.trag));
+    tool = tool || data.tools[0];
+    state.alat = tool.id;
+    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} трагова</span></a>`).join('');
+    return `<section class="lupa">
+      <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
+      <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>
+      <nav class="lupa-tabs" aria-label="Алати">${tabs}</nav>
+      ${toolPanel(data, tool, state, ctx)}
+    </section>`;
+  }
+
+  function mount(node, data, win) {
+    const render = () => {
+      const state = params(win.location.hash);
+      node.innerHTML = page(data, state, { base: '#', profile: 'index.html#/mreza/' });
+      if (state.trag) { const hit = win.document.getElementById(state.trag); if (hit) hit.scrollIntoView(); }
+    };
+    node.addEventListener('submit', (event) => {
+      const form = event.target.closest('[data-lupa-form]');
+      if (!form) return;
+      event.preventDefault();
+      win.location.hash = link('', params(win.location.hash), { q: form.elements.q.value.trim(), trag: '', n: PAGE });
+    });
+    win.addEventListener('hashchange', render);
+    render();
+  }
+
+  return { PAGE, LEVELS, esc, safeHref, srDate, params, link, select, page, mount };
+});

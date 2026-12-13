@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/vladimir-putin.xml</id>
+ <title>Досије: Владимир Путин</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/vladimir-putin.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/vladimir-putin" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-putin/f43e8f5a</id>
+  <title>Догађај у повезаном предмету: Путинова честитка Вучићу после избора 2022.: Председништво Србије саопштило је да је Путин у телефонском разговору честитао Вучићу победу на председничким изборима, а СНС-у резултат на парламентарним.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/putin-congratulates-vucic-2022?dogadjaj=0" />
+  <summary type="text">Датум: 2022-04-06. Извор: President of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-putin/78df5864</id>
+  <title>Нов извор: Telefonski razgovor sa predsednikom Ruske Federacije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/lat/pres-centar/saopstenja/telefonski-razgovor-sa-predsednikom-ruske-federacije-30934" />
+  <summary type="text">Датум: 2022-04-06. Извор: President of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-putin/5ed85db3</id>
+  <title>Нов извор: Serbia grateful to Russia for overall support</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/121608/serbia-grateful-to-russia-for-overall-support.php" />
+  <summary type="text">Датум: 2017-03-27. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-putin/410cf03a</id>
+  <title>Догађај у повезаном предмету: Путинова јавна подршка Вучићу током председничке кампање 2017.: Вучић се током председничке кампање састао са Путином у Москви. Влада Србије пренела је њихове изјаве о билатералним односима; БИРН је известио д…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/putin-public-support-vucic-2017?dogadjaj=0" />
+  <summary type="text">Датум: 2017-03-27. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-putin/2052a402</id>
+  <title>Нов извор: Putin Wishes Vucic Luck in Serbian Presidential Election</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dev.balkaninsight.com/2017/03/27/putin-wishes-vucic-luck-in-serbian-presidential-election-03-27-2017/bi/all-balkan-countries" />
+  <summary type="text">Датум: 2017-03-27. Извор: Balkan Insight (BIRN).</summary>
+ </entry>
+</feed>

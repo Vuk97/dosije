@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/covid-ventilator-intermediary-transaction.xml</id>
+ <title>Досије: Посао са 400 респиратора током пандемије: посредници и враћени новац</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/covid-ventilator-intermediary-transaction.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/covid-ventilator-intermediary-transaction/57d07059</id>
+  <title>Нов догађај у предмету: Посланик Александар Мартиновић је у Скупштини изнео податак да је укупно наручено 3.967 респиратора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=1" />
+  <summary type="text">Датум: 2020-04-30. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/covid-ventilator-intermediary-transaction/7371e120</id>
+  <title>Нов догађај у предмету: Србија је издвојила 8,9 милиона евра за пошиљку од 400 респиратора; набавка је отказана, а новац је, према сведочењима учесника, враћен РФЗО-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=0" />
+  <summary type="text">Датум: 2020. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/covid-ventilator-intermediary-transaction/333ed0b8</id>
+  <title>Стање предмета: Истраживачки извештај о отказаној набавци и привредном спору</title>
+  <updated>2020-07-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction" />
+  <summary type="text">Датум: 2020-07-01.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/meta-serbia-cib-takedown-2022-2023.xml</id>
+ <title>Досије: Meta уклонила координисану неаутентичну мрежу у Србији.</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/meta-serbia-cib-takedown-2022-2023.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/meta-serbia-cib-takedown-2022-2023" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/meta-serbia-cib-takedown-2022-2023/385f2eb9</id>
+  <title>Стање предмета: Meta платформска мера за Q4 2022 објављена у фебруару 2023; правни исход није утврђен.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/meta-serbia-cib-takedown-2022-2023" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/meta-serbia-cib-takedown-2022-2023/54299a66</id>
+  <title>Нов догађај у предмету: Meta је објавила извештај о уклањању мреже пореклом из Србије и атрибуцији њених веза са запосленима СНС-а и државним службеницима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/meta-serbia-cib-takedown-2022-2023?dogadjaj=0" />
+  <summary type="text">Датум: 2023-02-23. Извор: Мета.</summary>
+ </entry>
+</feed>

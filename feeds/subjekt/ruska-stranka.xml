@@ -1,0 +1,327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ruska-stranka.xml</id>
+ <title>Досије: Руска странка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ruska-stranka.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ruska-stranka" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/18eb076d</id>
+  <title>Чланак у архиви: Rusija odbacila američki prijedlog sigurnosnih garancija za Ukrajinu: „Čak je i kvazičlanstvo u NATO-u neprihvatljivo“</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/svijet/rusija-odbacila-americki-prijedlog-sigurnosnih-garancija-za-ukrajinu-cak-je-i-kvaziclanstvo-u-nato-u-neprihvatljivo/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/d3187cb0</id>
+  <title>Чланак у архиви: Šoškić o NIS: Rešenje treba tražiti u pregovorima sa ruskim vlasnicima, ne u nacionalizaciji</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/soskic-o-nis-resenje-treba-traziti-u-pregovorima-sa-ruskim-vlasnicima-ne-u-nacionalizaciji/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/8543ee3d</id>
+  <title>Чланак у архиви: Ukrajina se nada da bi Oleški mogao poslužiti kao model za šire primirje, saopštila delegacija u Vašingtonu</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/ukrajina-primirje-oleski-model-prekid-vatre/33892868.html" />
+  <summary type="text">Датум: 2026-11-07. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c4c41a87</id>
+  <title>Чланак у архиви: Nova vlast i stari problem sa NIS-om: Ima li MOL alternativu sem nacionalizacije</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/nova-vlast-i-stari-problem-sa-nis-om-ima-li-mol-alternativu-sem-nacionalizacije/" />
+  <summary type="text">Датум: 2026-11-05. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/3b0317eb</id>
+  <title>Чланак у архиви: Okrenuh prvi put na Informer, ništa posebno – tuga kao takva</title>
+  <updated>2026-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/kolumna/bratislav-braca-markovic/okrenuh-prvi-put-na-informer-nista-posebno-tuga-kao-takva/" />
+  <summary type="text">Датум: 2026-10-31. Извор: danas-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/4a64c188</id>
+  <title>Чланак у архиви: GLASOVI IZ DIJASPORE: „Studentska lista“ ubedljivo prva na biračkim mestima u inostranstvu – osvojila preko 57.000 glasova</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/glasovi-iz-dijaspore-studentska-lista-ubedljivo-prva-na-birackim-mestima-u-inostranstvu-osvojila-preko-57-000-glasova/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/827faa2d</id>
+  <title>Чланак у архиви: Najveća izlaznost (71,50%) u Srbiji je bila 1990. godine i 2000. godine (71,55%)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/najveca-izlaznost-7150-u-srbiji-je-bila-1990-godine-i-2000-godine-7155/" />
+  <summary type="text">Датум: 2026-10-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c1c489b2</id>
+  <title>Нов извор: Извештај о контроли финансирања трошкова политичких субјеката за избор одборника у скупштине градова Београда, Зрењанина, Панчева и Суботице за 2024. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.acas.rs/storage/page_files/IZVE%C5%A0TAJ%20O%20KONTROLI%20TRO%C5%A0KOVA%20IZBORNE%20KAMPANJE%202024%20BG%20ZR%20PA%20SU.pdf" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/77c27c97</id>
+  <title>Функција или улога: Агенција је навела захтеве за покретање прекршајног поступка поводом прелиминарног извештаја за Београд, Зрењанин и Чачак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.acas.rs/storage/page_files/IZVE%C5%A0TAJ%20O%20KONTROLI%20TRO%C5%A0KOVA%20IZBORNE%20KAMPANJE%202024%20BG%20ZR%20PA%20SU.pdf" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/0e3aeacd</id>
+  <title>Догађај у повезаном предмету: Прекршајни захтеви због неподношења извештаја о локалним кампањама 2024.: Агенција је навела захтеве суду због неподношења прелиминарних и коначних извештаја за изборне кампање у више градова.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2024-campaign-finance-reporting?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c2c9c46e</id>
+  <title>Догађај у повезаном предмету: Прекршајни захтеви због неподношења извештаја о локалним кампањама 2024.: Према извештају Агенције за спречавање корупције, одржани су избори за одборнике у Београду, Зрењанину, Панчеву и Суботици, чије је тро…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2024-campaign-finance-reporting?dogadjaj=0" />
+  <summary type="text">Датум: 2024-06-02. Извор: Агенција за спречавање корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/2e5d36ba</id>
+  <title>Чланак у архиви: SNS i Studentska lista u svim biračkim odborima u Nišu, predstavnike imaju i liste Mađara i Rusa i po selima i po Medijani</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/sns-i-studentska-lista-u-svim-birackim-odborima-u-nisu-predstavnike-imaju-i-liste-madjara-i-rusa-i-po-selima-i-po-medijani/" />
+  <summary type="text">Датум: 2026-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/fafc6463</id>
+  <title>Чланак у архиви: Izborne liste pod lupom: Ko stoji iza njih | BIRN</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izborne-liste-pod-lupom-ko-stoji-iza-njih/" />
+  <summary type="text">Датум: 2026-10-21. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/b5a5376c</id>
+  <title>Чланак у архиви: Veruješ li meni ili svojim očima</title>
+  <updated>2026-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/ulazak-u-finis-nedelju-dana-do-izbora/" />
+  <summary type="text">Датум: 2026-10-15. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c5a3f1f4</id>
+  <title>Чланак у архиви: Na izbornoj listi Liberalno zelene stranke trećina kandidata južnjaci</title>
+  <updated>2026-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-izbornoj-listi-liberalno-zelene-stranke-trecina-kandidata-juznjaci/" />
+  <summary type="text">Датум: 2026-10-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c83111e7</id>
+  <title>Чланак у архиви: Propali pregovori MOL-a i Gasproma o NIS-u: Ko će i kada svirati kraj</title>
+  <updated>2026-10-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propali-pregovori-mol-a-i-gasproma-o-nis-u-ko-ce-i-kada-svirati-kraj/" />
+  <summary type="text">Датум: 2026-10-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/8a80cad9</id>
+  <title>Чланак у архиви: Na listi „Autentična desnica“ 31 južnjak – Nišlijka Slađana Miletić četvrta</title>
+  <updated>2026-09-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-autenticna-desnica-31-juznjak-nislijka-sladjana-miletic-cetvrta/" />
+  <summary type="text">Датум: 2026-09-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/eabd991a</id>
+  <title>Чланак у архиви: Niški „Rus“ Tihomir Perić pri vrhu liste Ruske stranke za parlamentarne izbore</title>
+  <updated>2026-09-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niski-rus-tihomir-peric-pri-vrhu-liste-ruske-stranke-za-parlamentarne-izbore/" />
+  <summary type="text">Датум: 2026-09-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/04f65ce0</id>
+  <title>Чланак у архиви: Smenjena sa mesta načelnika Uprave jer može u penziju, pa imenovana za pomoćnicu gradonačelnika Niša</title>
+  <updated>2026-09-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smenjena-sa-mesta-nacelnika-uprave-jer-moze-u-penziju-pa-izmenovana-za-pomocnicu-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2026-09-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/94f80749</id>
+  <title>Чланак у архиви: Pet pitanja Forbes Srbija učesnicima u trci za parlament: Ko ima rešenja za ekonomske izazove u izborno (ne)vreme</title>
+  <updated>2026-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/pet-pitanja-forbes-srbija-ucesnicima-u-trci-za-parlament-ko-ima-resenja-za-ekonomske-izazove-u-izborno-nevreme/" />
+  <summary type="text">Датум: 2026-09-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/63c07a2c</id>
+  <title>Чланак у архиви: Formirana nova manjinska koalicija u Nišu, najavljuju samostalan izlazak na izbore</title>
+  <updated>2026-07-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/formirana-nova-manjinska-koalicija-u-nisu-najavljuju-samostalan-izlazak-na-izbore/" />
+  <summary type="text">Датум: 2026-07-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/9bd31218</id>
+  <title>Чланак у архиви: Niška opozicija ujedinjeno bojkotuje hitnu sednicu Skupšine</title>
+  <updated>2026-03-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niska-opozicija-ujedinjeno-bojkotuje-hitnu-sednicu-skupsine/" />
+  <summary type="text">Датум: 2026-03-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/488cae3d</id>
+  <title>Чланак у архиви: Niška opozicija traži raspuštanje gradske Skupštine posle osuđujuće presude Igoru Novakoviću</title>
+  <updated>2026-03-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niska-opozicija-trazi-raspustanje-gradske-skupstine-posle-osudjujuce-presude-igoru-novakovicu/" />
+  <summary type="text">Датум: 2026-03-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/6c6cf661</id>
+  <title>Чланак у архиви: Šta sve do sada znamo o – lokalnim izborima u 10 opština? - Istinomer</title>
+  <updated>2026-03-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izbori-2026/sta-sve-do-sada-znamo-o-lokalnim-izborima-u-10-opstina/" />
+  <summary type="text">Датум: 2026-03-17. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/47e11aaa</id>
+  <title>Чланак у архиви: Putovanje gradonačelnika u SAD: Milić pita da li će osnovati američku manjinsku listu, Pavlović kaže – stranka platila put</title>
+  <updated>2026-03-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/putovanje-gradonacelnika-u-sad-milic-pita-da-li-ce-osnovati-americku-manjinsku-listu-pavlovic-kaze-stranka-platila-put/" />
+  <summary type="text">Датум: 2026-03-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/ae5526b0</id>
+  <title>Чланак у архиви: Poslanica Eraković o Fakultetu srpskih studija u Nišu: Da li će izučavati (ne)Rusku stranku i „krađu izbora 2024. u Nišu“</title>
+  <updated>2025-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/poslanica-erakovic-o-fakultetu-srpskih-studija-u-nisu-da-li-ce-izucavati-nerusku-stranku-i-kradju-izbora-2024-u-nisu/" />
+  <summary type="text">Датум: 2025-10-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/4109d123</id>
+  <title>Чланак у архиви: Ko su kandidati za direktore 4 javna preduzeća u Nišu – Ždraljević, Banđur, Krstić, v. d. direktora i bivši direktori</title>
+  <updated>2025-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/ko-su-kandidati-za-direktore-4-javna-preduzeca-u-nisu-zdravljevic-bandjur-krstic-v-d-direktora-i-bivsi-direktori/" />
+  <summary type="text">Датум: 2025-09-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/adb894dc</id>
+  <title>Чланак у архиви: Opsadno stanje u Kosjeriću zbog ponavljanja glasanja na jednom izbornom mestu</title>
+  <updated>2025-07-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/opsadno-stanje-u-kosjericu-zbog-ponavljanja-glasanja-na-jednom-izbornom-mestu/" />
+  <summary type="text">Датум: 2025-07-02. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/3a6a280a</id>
+  <title>Чланак у архиви: Novi pomoćnik gradonačelnika Niša Boban Mančev</title>
+  <updated>2025-06-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-pomocnik-gradonacelnika-nisa-boban-mancev/" />
+  <summary type="text">Датум: 2025-06-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/b9bb45d8</id>
+  <title>Чланак у архиви: Godinu dana od istorijskih lokalnih izbora u Nišu – izborna matematika naspram izborne volje</title>
+  <updated>2025-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/godinu-dana-od-istorijskih-lokalnih-izbora-u-nisu-izborna-matematika-naspram-izborne-volje/" />
+  <summary type="text">Датум: 2025-06-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/ae73c796</id>
+  <title>Чланак у архиви: „Kreni-promeni“ traži istragu zbog imenovanja „Rusa“ za pomoćnika gradonačelnika Niša</title>
+  <updated>2025-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/kreni-promeni-trazi-istragu-zbog-imenovanja-rusa-za-pomocnika-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2025-05-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/6c0b3f0e</id>
+  <title>Чланак у архиви: Niški „Rus“ o imenovanju za pomoćnika gradonačelnika: Nije politička trgovina, već konkretizacija podrške</title>
+  <updated>2025-05-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niski-rus-o-imenovanju-za-pomocnika-gradonacelnika-nije-politicka-trgovina-vec-konkretizacija-podrske/" />
+  <summary type="text">Датум: 2025-05-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/03544c78</id>
+  <title>Чланак у архиви: Zakazana nova sednica niške Skupštine – na dnevnom redu tačke o izmeni GUP-a i PDR-a Medijane</title>
+  <updated>2025-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/zakazana-nova-sednica-niske-skupstine-na-dnevnom-redu-tacke-o-izmeni-gup-a-i-pdr-a-medijane/" />
+  <summary type="text">Датум: 2025-05-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/efa1ffe4</id>
+  <title>Чланак у архиви: Posle 18 i po sati završena sednica Skupštine Niša -„Rus“ podneo ostavku, Novaković traži testiranje na narkotike</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/posle-18-i-po-sati-zavrsena-sednica-skupstine-nisa-rus-podneo-ostavku-novakovic-trazi-testiranje-na-narkotike/" />
+  <summary type="text">Датум: 2025-04-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/c9c0b67d</id>
+  <title>Чланак у архиви: PSG o izboru „Rusa“ za pomoćnika gradonačelnika Niša: Ruganje građanima i politička trgovina</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/psg-o-izboru-rusa-za-pomocnika-gradonacelnika-nisa-ruganje-gradjanima-i-politicka-trgovina/" />
+  <summary type="text">Датум: 2025-04-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/8eb98591</id>
+  <title>Чланак у архиви: Juče odbornik, danas pomoćnik – „Rus“ imenovan za pomoćnika gradonačelnika</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/juce-odbornik-danas-pomocnik-rus-imenovan-za-pomocnika-gradonacelnika/" />
+  <summary type="text">Датум: 2025-04-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/dff2142f</id>
+  <title>Чланак у архиви: Stanković iz Strazbura: Evropski parlament osudio korupciju i podržao studente</title>
+  <updated>2025-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/stankovic-iz-strazbura-evropski-parlament-osudio-korupciju-i-podrzao-studente/" />
+  <summary type="text">Датум: 2025-02-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/3ead748d</id>
+  <title>Чланак у архиви: „Niš dobija Rusku stranku 2“ – odbornici SNS osnivaju „manjinski pokret“ i zaobilaze cenzus</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/odbornici-sns-u-nisu-osnivaju-manjinski-pokret-i-zaobilaze-cenzus/" />
+  <summary type="text">Датум: 2025-02-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/f30dac94</id>
+  <title>Чланак у архиви: Ruska stranka se hitno predomislila – ipak ostaje uz SNS u Nišu</title>
+  <updated>2025-02-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ruska-stranka-se-hitno-predomislila-ipak-ostaje-uz-sns-u-nisu/" />
+  <summary type="text">Датум: 2025-02-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/9316302b</id>
+  <title>Чланак у архиви: Ruska stranka traži od „ključnog“ Perića da prestane da podržava vlast SNS u Nišu</title>
+  <updated>2025-02-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ruska-stranka-trazi-od-kljucnog-perica-da-prestane-da-podrzava-vlast-sns-u-nisu/" />
+  <summary type="text">Датум: 2025-02-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/1e93720e</id>
+  <title>Чланак у архиви: NIS vredi bar četiri milijarde evra: Postoje dve opcije za otkup ruskog dela i obe su pogrešne</title>
+  <updated>2025-01-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/nis-vredi-bar-cetiri-milijarde-evra-postoje-dve-opcije-za-otkup-i-obe-su-pogresne/" />
+  <summary type="text">Датум: 2025-01-14. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/6a1bae77</id>
+  <title>Чланак у архиви: Nakon maratonske sednice: SNS opet na vlasti u Nišu</title>
+  <updated>2024-08-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nakon-maratonske-sednice-sns-opet-na-vlasti-u-nisu/" />
+  <summary type="text">Датум: 2024-08-14. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/fea985ba</id>
+  <title>Чланак у архиви: Nove žalbe dolaze sa juga: Ne smiruju se tenzije u Nišu nakon lokalnih izbora</title>
+  <updated>2024-07-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nove-zalbe-dolaze-sa-juga-ne-smiruju-se-tenzije-u-nisu-nakon-lokalnih-izbora/" />
+  <summary type="text">Датум: 2024-07-04. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/ddc58e45</id>
+  <title>Чланак у архиви: Utisak nedelje – Bojana Savović, Dragan Milić i Filip Švarm</title>
+  <updated>2024-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/utisak-nedelje-bojana-savovic-dragan-milic-i-filip-svarm/" />
+  <summary type="text">Датум: 2024-06-11. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ruska-stranka/975e6306</id>
+  <title>Чланак у архиви: U Beogradu vlast osvojili naprednjaci: Napeto samo u tri opštine</title>
+  <updated>2024-06-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/u-beogradu-vlast-osvojili-naprednjaci-napeto-samo-u-tri-opstine/" />
+  <summary type="text">Датум: 2024-06-04. Извор: nova-rs.</summary>
+ </entry>
+</feed>

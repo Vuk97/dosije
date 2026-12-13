@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml</id>
+ <title>Досије: Треће основно јавно тужилаштво у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9153" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/b92f94b6</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Према Времену и Куриру, Скупштина Београда гласала је о предлогу за разрешење Шапића, који је покренут због повреда одборнице Крени-промени; предлог није усвој…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/a9e9d0fb</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Тужилаштво је саопштило да је Италији упутило замолницу и да је од јавних бележника, Пореске управе и градске управе за јавне приходе тражило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/a6454d0d</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Треће основно јавно тужилаштво поднело је оптужни предлог, на основу исказа сведока, видео-снимака, медицинске документације и налаза вештака, наводи Б92.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-20. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/4a59f389</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је и други захтев за изузеће, поднет 16. новембра, оценивши д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/c9941ac5</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према РСЕ и НС Репортеру, Треће основно јавно тужилаштво у Београду издало је налоге за проналажење и хап…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-10. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/39ebf53f</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија и НС Репортеру, Министарство грађевинарства, саобраћаја и инфраструктуре одбило је за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/3a72ec57</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је захтев за изузеће главног тужиоца Трећег ОЈТ-а и наложило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/4a22f996</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Виши суд у Београду првостепено је одбио Шапићеву тужбу против БИРН-а и утврдио, према БИРН-у, битну разлику између пријављене и стварне некре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-29. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/066ce5b6</id>
+  <title>Догађај у повезаном предмету: Шапић: оптужни предлог за тешку телесну повреду: Према оптужном предлогу, Шапић је око 21.15 на Новом Београду после краће расправе ударио одборницу, која је задобила повреде лица, врата и руке.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-bodily-injury-charge-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-28. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/df339786</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво примило је предмет од посебног одељења Вишег тужилаштва; према саопштењу, у списима није било података о ранији…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-31. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ba3b49b8</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија, држава је компанији Danube Riverside одобрила подстицај од око 30,1 милиона евра за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-11. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/e205397a</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Агенција је Вишем јавном тужилаштву у Београду поднела кривичну пријаву, а допуну 29. августа, према саопштењу тужилаштва које преносе Б92 и N…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=1" />
+  <summary type="text">Датум: 2025-08-14. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/4270e817</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Према БИРН-у, Агенција за спречавање корупције покренула је ванредну проверу Шапићевог извештаја о имовини и приходима.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/d74b053e</id>
+  <title>Чланак у архиви: "Brojni propusti u istrazi" Šapićev advokat: Nikad se nije desilo da se podigne optužni predlog pre ispitivanja svedoka</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/hronika/brojni-propusti-u-istrazi-sapicev-advokat-nikad-se-nije-desilo-da-se-podigne-optuzni-predlog-pre-ispitivanja-svedoka-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/842a1895</id>
+  <title>Чланак у архиви: ADVOKAT ALEKSANDRA ŠAPIĆA O OPTUŽNOM PREDLOGU: "Brojni propusti u istrazi, nisu ispitani ključni svedoci"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673395/advokat-aleksandra-sapica-optuznom-predlogu-brojni-propusti-istrazi-nisu-ispitani-kljucni-svedoci" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/4fedbbd0</id>
+  <title>Чланак у архиви: Advokat Aleksandra Šapića o optužnom predlogu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784714/aleksandar-sapic-advokat-optuznica" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/26b68a79</id>
+  <title>Чланак у архиви: Šapićev advokat o optužnom predlogu: Tužilac nije saslušao ključnog svedoka koji je bio udaljen dva metra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130060/prelic-o-slucaju-sapic-tuzilac-je-radio-po-diktatu-politicke-organizacije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/0cfde899</id>
+  <title>Чланак у архиви: Prelić: Tužilac u slučaju protiv Šapića radio po diktatu političke organizacije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437159-prelic-tuzilac-u-slucaju-protiv-sapica-radio-po-diktatu-politicke-organizacije" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/025bab6c</id>
+  <title>Чланак у архиви: Шапићев адвокат: Тужилац није саслушао сведока који је био на два метра од инцидента</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804876/sapicev-advokat-tuzilac-nije-saslusao-svedoka-koji-je-bio-na-dva-metra-od-incidenta" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/e7a7ac52</id>
+  <title>Чланак у архиви: Шапић под лупом тужилаштва: Пријава због имовине, оптужен и за напад на одборницу</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804606/sapic-pod-lupom-tuzilastva-prijava-zbog-imovine-optuzen-i-za-napad-na-odbornicu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/acaea6d6</id>
+  <title>Чланак у архиви: Šapić optužen za nanošenje teških telesnih povreda odbornici na Novom Beogradu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130003/sapic-optuzen-za-nanosenje-teskih-telesnih-povreda-odbornici-na-novom-beogradu" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/a598b399</id>
+  <title>Чланак у архиви: Šapić optužen za nanošenje teških telesnih povreda odbornici: Tužilaštvo traži najmanje tri godine zatvora</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/sapic-optuzen-za-nanosenje-teskih-telesnih-povreda-odbornici-tuzilastvo-trazi-najmanje-tri-godine-zatvora" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/8b175a0b</id>
+  <title>Чланак у архиви: "T. M. slomio vilicu": Oglasilo se Treće OJT o optužnom predlogu protiv Šapića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436751-t-m-slomio-vilicu-oglasilo-se-trece-ojt-o-optuznom-predlogu-protiv-sapica" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/86aa06cb</id>
+  <title>Чланак у архиви: Treće osnovno javno tužilaštvo u Beogradu podnelo optužni predlog protiv gradonačelnika Šapića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063949/trece-osnovno-javno-tuzilastvo-u-beogradu-podnelo-optuzni-predlog-protiv-gradonacelnika-sapica.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/665d225a</id>
+  <title>Чланак у архиви: Treće osnovno tužilaštvo podnelo optužni predlog protiv Šapića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784543/gradonacelnik-aleksandar-sapic-optuzni-predlog" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/5c5bf7f8</id>
+  <title>Чланак у архиви: Manojlović: Optužni predlog protiv Šapića nije dovoljan, očekujemo osuđujuću presudu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/manojlovic-optuzni-predlog-protiv-sapica-nije-dovoljan-ocekujemo-osudjujucu-presudu/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/5870b73b</id>
+  <title>Чланак у архиви: Tužilaštvo podnelo optužni predlog protiv Šapića zbog teške telesne povrede, traži najmanje tri godine zatvora</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/tuzilastvo-podnelo-optuzni-predlog-protiv-sapica-zbog-teske-telesne-povrede-trazi-najmanje-tri-godine-zatvora" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/095c170a</id>
+  <title>Чланак у архиви: Tužilaštvo podnelo optužni predlog protiv Šapića, traže najmanje tri godine zatvora</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/trece-osnovno-javno-tuzilastvo-podnelo-optuzni-predlog-protiv-gradonacelnika-sapica/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ece485c3</id>
+  <title>Чланак у архиви: Šestoro osumnjičenih za pretnje Brankici Stanković saslušano, tužilaštvo traži pritvor</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/sestoro-osumnjicenih-za-pretnje-brankici-stankovic-saslusano-tuzilastvo-trazi-pritvor" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/d7d82ee4</id>
+  <title>Чланак у архиви: Treće osnovno javno tužilaštvo: U predmetima bespravne gradnje isti kriterijumi za sve, bez obzira na položaj i uticaj</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/trece-osnovno-javno-tuzilastvo-u-predmetima-bespravne-gradnje-isti-kriterijumi-za-sve-bez-obzira-na-polozaj-i-uticaj" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/5ca606e5</id>
+  <title>Чланак у архиви: „Belgrade Eye“: Tužilaštvo najavljuje prijave policajcima</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/belgrade-eye-panoramski-tocak-tuzilastvo-policija-milenijum-tim/" />
+  <summary type="text">Датум: 2026-11-17. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/fdb2e204</id>
+  <title>Чланак у архиви: Još šest osoba uhapšeno zbog sumnje Ugrožavanja bezbednosti novinarke Brankice Stanković</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/jos-sest-osoba-uhapseno-zbog-sumnje-ugrozavanja-bezbednosti-novinarke-brankice-stankovic/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/dc046558</id>
+  <title>Чланак у архиви: Još šest osoba privedeno zbog sumnje da su počinile krivično delo ugrožavanje sigurnosti glavne urednice Insajdera Brankice Stanković</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/sest-osoba-privedeno-zbog-sumnje-da-su-pocinile-krivicno-delo-ugrozavanje-sigurnosti-glavne-urednice-insajdera-brankice-stankovic" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/3d7fe294</id>
+  <title>Чланак у архиви: Treće OJT: Zbog radova na "Belgrade eye" bez građevinske dozvole izdat usmeni nalog za hapšenje odgovornih iz "Beograda na vodi" i "Milenijum tima", ali opet p…</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/trece-ojt-zbog-radova-na-belgrade-eye-bez-gradevinske-dozvole-izdat-usmeni-nalog-za-hapsenje-odgovornih-iz-beograda-na-vodi-i-milenijum-tima-ali-opet-podnet-zahtev-za-izuzece" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/aa693787</id>
+  <title>Чланак у архиви: Sudski veštak potvrdio: Šapić teško povredio odbornicu Mićić</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/aleksandar-sapic-tatjana-micic/" />
+  <summary type="text">Датум: 2026-11-12. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/9d5d0324</id>
+  <title>Чланак у архиви: Oglasilo se Treće osnovno javno tužilaštvo povodom istrage u slučaju "Millennium Team" i "Danube Riverside"</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/oglasilo-se-trece-osnovno-javno-tuzilastvo-povodom-istrage-u-slucaju-millennium-team/dp0763r" />
+  <summary type="text">Датум: 2026-11-11. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/797fd7c6</id>
+  <title>Чланак у архиви: Nova: Izdat nalog za hapšenje vlasnika Milenijum tima zbog radova na mestu hotela Jugoslavija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nova-izdat-nalog-za-hapsenje-vlasnika-milenijum-tima-zbog-radova-na-mestu-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/602d2ad2</id>
+  <title>Чланак у архиви: Poslovi "Milenijum tima": Kako je rušen hotel „Jugoslavija"</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/milenijum-tim-hotel-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/584d9e65</id>
+  <title>Чланак у архиви: Branko Stamenković: Kako je nastala paralelna struktura u tužilaštvu</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/376bcccf</id>
+  <title>Чланак у архиви: Nakon sastanka sa Vulinom, Lavrov poručio da Rusija ostaje posvećena svim sporazumima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/vulin-lavrov-srbija-rusija-gas-/33895502.html" />
+  <summary type="text">Датум: 2026-11-11. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/fc043f72</id>
+  <title>Нов извор: Имовина и функције: Simonida Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54492-simonida-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/f51e2c12</id>
+  <title>Нов извор: Имовина и функције: Jelena Savković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41142-jelena-savkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/f41e2a7f</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Dobrić Kovčić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41141-ljiljana-dobric-kovcic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ef71bf46</id>
+  <title>Нов извор: Имовина и функције: Dunja Ilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014035-dunja-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ee71bdb3</id>
+  <title>Нов извор: Имовина и функције: Maja Delić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014036-maja-delic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ed71bc20</id>
+  <title>Нов извор: Имовина и функције: Nikola Marković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014037-nikola-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/e632cb94</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Milić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53460-aleksandar-milic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/c4b327c6</id>
+  <title>Нов извор: Имовина и функције: Marica Arsenović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57185-marica-arsenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/c3b32633</id>
+  <title>Нов извор: Имовина и функције: Marina Jevtić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57186-marina-jevtic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/c339be5d</id>
+  <title>Нов извор: Имовина и функције: Ana Klipa</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041461-ana-klipa" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/democratic-party.xml</id>
+ <title>Досије: Демократска странка (ДС)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-16T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/democratic-party.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/democratic-party" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/0459abca</id>
+  <title>Чланак у архиви: DS i ZLF poželeli sreću Studentskoj listi</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ds-i-zlf-pozeleli-srecu-studentskoj-listi/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/46ec7036</id>
+  <title>Нов извор: Vlast u službi politički podobnih privatnika: Kako firme za obezbeđenje isisavaju pare iz državne kase korišćenjem dobrih veza</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/premium/vlast-u-sluzbi-politicki-podobnih-privatnika-kako-firme-za-obezbedjenje-isisavaju/9ss08wm" />
+  <summary type="text">Датум: 2020-02-20. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/1ee2eac8</id>
+  <title>Нов извор: Престао посланички мандат новоизабраним министрима</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/173821/prestao-poslanicki-mandat-novoizabranim-ministrima.php" />
+  <summary type="text">Датум: 2012-07-27. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/7245de96</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Триван је рекао да су јавни уговори додељени кроз јавне набавке и негирао незаконито поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/0b751c7d</id>
+  <title>Нов извор: Trivankin muž zaradio milione iz državne kase</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/331501/trivankin-muz-zaradio-milione-iz-drzavne-kase" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/07af48f3</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Курир је известио о отвореном поступку процењене вредности 8 милиона динара, у којем је посао заједнички додељен фирмама G4S и Протекта за 7.110.817,…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2012-02. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/3c41da5f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Пријављен је још један прилог за кампању од 2 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2012. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/d4a4662f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Прилог ДС-у од 2 милиона динара; уговор са Управом за трезор о видео-надзору вредан 1,9 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/818bbe0b</id>
+  <title>Нов извор: Коначни резултати избора за народне посланике 2007</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/poslanici/2007/izbori%20parlament%202007.pdf" />
+  <summary type="text">Датум: 2007-02-13. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/8ab5bc46</id>
+  <title>Нов извор: На челу Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/4f4c6a3a</id>
+  <title>Нов извор: Прва седница Народне скупштине</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Прва_седница_Народне_скупштине.21055.43.html" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/2764265e</id>
+  <title>Чланак у архиви: DS: U opljačkanoj Srbiji gotovo svaki četvrti čovek živi na ivici siromaštva - Naslovi.net</title>
+  <updated>2026-08-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://naslovi.net/2026-08-09/nedeljnik/ds-u-opljackanoj-srbiji-gotovo-svaki-cetvrti-covek-zivi-na-ivici-siromastva/42198928" />
+  <summary type="text">Датум: 2026-08-09. Извор: naslovi-news-aggregator.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/32a35453</id>
+  <title>Чланак у архиви: Kongres Mladih evropskih socijalista rezolucijom podržao studentsku borbu u Srbiji - Autonomija</title>
+  <updated>2025-07-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/kongres-mladih-evropskih-socijalista-rezolucijom-podrzao-studentsku-borbu-u-srbiji/" />
+  <summary type="text">Датум: 2025-07-19. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/6e76fa7d</id>
+  <title>Чланак у архиви: Gordana Čomić: Imovina, zarada, biografija | KRIK</title>
+  <updated>2018-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=66&amp;ime=Gordana_Comic" />
+  <summary type="text">Датум: 2018-05-07. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/6e40d0fe</id>
+  <title>Чланак у архиви: Belgrade elections: Lists of opposition parties feature 13 candidates who violated law</title>
+  <updated>2018-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/belgrade-elections-lists-of-opposition-parties-feature-13-candidates-who-violated-law/" />
+  <summary type="text">Датум: 2018-02-25. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/1d63899d</id>
+  <title>Чланак у архиви: Tužilaštva u Srbiji: Nove obaveze, stari problemi</title>
+  <updated>2018-01-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/tuzilastva-u-srbiji-nove-obaveze-stari-problemi/" />
+  <summary type="text">Датум: 2018-01-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/86d17b07</id>
+  <title>Чланак у архиви: Šutanovac oslobođen optužbi da je prikrivao imovinu</title>
+  <updated>2017-08-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sutanovac-oslobodjen-optuzbi-da-je-prikrivao-imovinu/" />
+  <summary type="text">Датум: 2017-08-04. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/9acc984e</id>
+  <title>Чланак у архиви: Stranke medijima nakon izbora ostale dužne milione dinara</title>
+  <updated>2017-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/stranke-medijima-nakon-izbora-ostale-duzne-milione-dinara/" />
+  <summary type="text">Датум: 2017-01-08. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/e822075b</id>
+  <title>Чланак у архиви: Žustro o 11 milijardi za subvencije stranim investicijama</title>
+  <updated>2016-12-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a213293-Zustro-o-11-milijardi-za-subvencije/" />
+  <summary type="text">Датум: 2016-12-08. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/2c5fb508</id>
+  <title>Чланак у архиви: Budući ministar Knežević držao u sefu preko 160 hiljada evra za finansiranje DS-a</title>
+  <updated>2016-08-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/buduci-ministar-knezevic-drzao-u-sefu-preko-160-hiljada-evra-za-finansiranje-ds-a/" />
+  <summary type="text">Датум: 2016-08-09. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/democratic-party/9d427c37</id>
+  <title>Чланак у архиви: Agencija za borbu protiv korupcije vodila postupak protiv petine poslanika Narodne skupštine</title>
+  <updated>2016-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-za-borbu-protiv-korupcije-vodila-postupak-protiv-petine-poslanika-narodne-skupstine/" />
+  <summary type="text">Датум: 2016-06-22. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

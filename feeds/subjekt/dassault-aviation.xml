@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/dassault-aviation.xml</id>
+ <title>Досије: Dassault Aviation</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/dassault-aviation.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/dassault-aviation" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dassault-aviation/9899eb83</id>
+  <title>Догађај у повезаном предмету: Уговор Србије са Dassault Aviation за авионе Rafale: Према Форбс Србија, који наводи податке из предлога завршног рачуна буџета за 2025, Србија се у мају 2025. задужила код конзорцијума француских банака за 1,…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-france-rafale-purchase?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dassault-aviation/8fef016e</id>
+  <title>Нов извор: Contract to purchase 12 Rafale aircraft signed</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mod.gov.rs/eng/21545/potpisan-ugovor-o-nabavci-12-aviona-rafal21545" />
+  <summary type="text">Датум: 2024-08-29. Извор: Ministry of Defence of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dassault-aviation/6c4ad158</id>
+  <title>Нов извор: Serbia acquires 12 Rafale fighters</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2024/08/PR_Dassault-Aviation_Serbia-V4.pdf" />
+  <summary type="text">Датум: 2024-08-29. Извор: Dassault Aviation.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/dassault-aviation/2d743692</id>
+  <title>Догађај у повезаном предмету: Уговор Србије са Dassault Aviation за авионе Rafale: Министар одбране Србије и извршни директор Dassault Aviation разменили су потписани уговор за 12 авиона Rafale.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-france-rafale-purchase?dogadjaj=0" />
+  <summary type="text">Датум: 2024-08-29. Извор: Ministry of Defence of Serbia.</summary>
+ </entry>
+</feed>

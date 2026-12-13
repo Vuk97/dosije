@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/china-exim-bank.xml</id>
+ <title>Досије: Export-Import Bank of China</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/china-exim-bank.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/china-exim-bank" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/5236bb74</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: Форбс Србија је известио да је Министарство грађевинарства четврти пут одбило захтев ЕПС-а за употребну дозволу за влажни електростатички филтер блока Б3. Е…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=3" />
+  <summary type="text">Датум: 2025-07-21. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/aaecca7b</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: ЦИНС је одговорио на демант ЕПС-а, који је тврдио да ће блок Б3 имати позитивне ефекте јер ће један постојећи блок бити угашен; ЦИНС је остао при налазу да…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=2" />
+  <summary type="text">Датум: 2016-07-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/c6d4aa78</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: Према ЦИНС-у, Управни суд је оценио незаконитом одлуку министарства о сагласности на студију о процени утицаја за нови блок, јер није образложено зашто није…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=1" />
+  <summary type="text">Датум: 2016-06-24. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/efae4eac</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: Датиран је уговор о повлашћеном купчевом кредиту између Владе Србије и Кинеске Ексим банке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=0" />
+  <summary type="text">Датум: 2014-12-17. Извор: Open Government Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/1b967695</id>
+  <title>Нов извор: Preferential Buyer Credit Loan Agreement on Phase II of the Kostolac-B Package Project</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvorenavlada.rs/pz-zajam-kostolac-srbija-kineska-eksport-import-banka082-lat-docx-2/" />
+  <summary type="text">Датум није наведен. Извор: Open Government Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank/fffec9e2</id>
+  <title>Чланак у архиви: China in the Balkans</title>
+  <updated>2000-01-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://china.balkaninsight.com/index.php/node/2145" />
+  <summary type="text">Датум: 2000-01-01. Извор: balkaninsight.</summary>
+ </entry>
+</feed>

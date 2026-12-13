@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/media-ownership-telekom-mondo.xml</id>
+ <title>Досије: Власничке промене и регулаторно одобрење за куповину Монда</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/media-ownership-telekom-mondo.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/media-ownership-telekom-mondo/77a93329</id>
+  <title>Нов догађај у предмету: Forbes Србија је 27. јануара 2026. известио да је већински удео у српском Mondo Inc-у недавно прешао на Телеком Србија. Извештај не наводи датум закључења тран…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-27. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/media-ownership-telekom-mondo/0a9e7d73</id>
+  <title>Стање предмета: Концентрација одобрена 2024; према Forbes Србији, већински удео прешао на Телеком (јануар 2026)</title>
+  <updated>2026-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo" />
+  <summary type="text">Датум: 2026-10-25.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/media-ownership-telekom-mondo/88bfe4a5</id>
+  <title>Нов догађај у предмету: Комисија је одобрила предложено стицање 80 одсто Монда од стране Телекома Србија; решење не доказује закључење трансакције.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=2" />
+  <summary type="text">Датум: 2024-10-07. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/media-ownership-telekom-mondo/2e4e8545</id>
+  <title>Нов догађај у предмету: Комисији је као акт о концентрацији достављено писмо о намерама од 10. јула 2024, које предвиђа будуће стицање 80% удела у Mondo INC; решење од 7. октобра 2024…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=1" />
+  <summary type="text">Датум: 2024-07-10. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/media-ownership-telekom-mondo/f4b29172</id>
+  <title>Нов догађај у предмету: Комисија је одобрила Мондову концентрацију, стицањем појединачне контроле над Адриа медиа групом и наведеним зависним друштвима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=0" />
+  <summary type="text">Датум: 2018-12-05. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+</feed>

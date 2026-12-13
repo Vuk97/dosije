@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ministry-economy-serbia.xml</id>
+ <title>Досије: Министарство привреде Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ministry-economy-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ministry-economy-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/4a59f389</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је и други захтев за изузеће, поднет 16. новембра, оценивши д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/c9941ac5</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према РСЕ и НС Репортеру, Треће основно јавно тужилаштво у Београду издало је налоге за проналажење и хап…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-10. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/39ebf53f</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија и НС Репортеру, Министарство грађевинарства, саобраћаја и инфраструктуре одбило је за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/3a72ec57</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је захтев за изузеће главног тужиоца Трећег ОЈТ-а и наложило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/ba3b49b8</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према Форбсу Србија, држава је компанији Danube Riverside одобрила подстицај од око 30,1 милиона евра за…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-11. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/5a100056</id>
+  <title>Догађај у повезаном предмету: Приватизација имовине ПКБ-а компанији Ал Дахра Србија: Према Н1, Скупштина града Београда вратила је акције ПКБ-а држави без накнаде, после пет година градског власништва и неуспелог покушаја приватизације.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pkb-asset-privatization?dogadjaj=0" />
+  <summary type="text">Датум: 2016-09. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/fd73b513</id>
+  <title>Нов извор: Potpisan ugovor o privatizaciji PKB-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://privreda.gov.rs/lat/aktuelno/vesti-i-saopstenja/potpisan-ugovor-o-privatizaciji-pkb" />
+  <summary type="text">Датум: 2018-10-04. Извор: Ministry of Economy of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/802c4a30</id>
+  <title>Нов извор: El Dahra proglašena kupcem, za PKB ponudila 105,05 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/ekonomija/3258118/.html?print=true" />
+  <summary type="text">Датум: 2018-09-14. Извор: Radio Television of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-economy-serbia/6ad4740b</id>
+  <title>Догађај у повезаном предмету: Приватизација имовине ПКБ-а компанији Ал Дахра Србија: РТС је објавио да је Ал Дахра Србија била једини понуђач и да је Министарство прихватило понуду од 105,055 милиона евра за основну имовину; стока је одвој…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pkb-asset-privatization?dogadjaj=1" />
+  <summary type="text">Датум: 2018-09-14. Извор: Radio Television of Serbia.</summary>
+ </entry>
+</feed>

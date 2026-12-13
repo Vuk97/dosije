@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/vinci-airports.xml</id>
+ <title>Досије: „Ванси ерпортс“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vinci-airports.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vinci-airports" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vinci-airports/c4cec392</id>
+  <title>Нов извор: Уговор о концесији београдског аеродрома, упркос обећањима, није објављен до краја године</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/emisije/tema/ugovor-o-koncesiji-beogradskog-aerodroma-uprkos-obecanjima-nije-objavljen-do-kraja-godine" />
+  <summary type="text">Датум: 2019-01-04. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vinci-airports/ad86df32</id>
+  <title>Догађај у повезаном предмету: Концесија Аеродрома Никола Тесла: необјављен уговор и непознате државне обавезе: Представници Владе и концесионар потписали су уговор о концесији на 25 година.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-airport-concession-disclosure?dogadjaj=1" />
+  <summary type="text">Датум: 2018-03-22. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vinci-airports/7e405b47</id>
+  <title>Догађај у повезаном предмету: Концесија Аеродрома Никола Тесла: необјављен уговор и непознате државне обавезе: Инсајдер је забележио да уговор није објављен до краја године упркос ранијим најавама.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-airport-concession-disclosure?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

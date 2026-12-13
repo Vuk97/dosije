@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/sasa-jankovic.xml</id>
+ <title>Досије: Саша Јанковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/sasa-jankovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/sasa-jankovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/b210650c</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Према КРИК-у, Више јавно тужилаштво у Београду се почетком јула 2017. огласило ненадлежним и предмет о рушењу проследило Првом основном тужилаштву.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=3" />
+  <summary type="text">Датум: 2017-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/0c635182</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Према ЦИНС-у, полиција Вишем јавном тужилаштву 14 месеци није достављала тражене доказе; после ургенције из септембра 2016, извештај је стигао у јуну 2017, али…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/f7c095da</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: КРИК је известио да је Стаменковић изнео тврдње да су га људи из врха полиције притискали да призна кривицу; у том тренутку судило му се у засебном предмету зб…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=5" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/9c159d68</id>
+  <title>Нов извор: Policajcu osuđenom u slučaju Savamala počelo suđenje za nelegalnu gradnju: Vrh MUP-a predložen za svedoke</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policajcu-osudjenom-u-slucaju-savamala-pocelo-sudjenje-za-nelegalnu-gradnju-vrh-mup-a-predlozen-za-svedoke/" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/fd01dadc</id>
+  <title>Нов извор: Advokat: Stamenković bio odlučan da prizna krivicu u slučaju Savamala</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/advokat-stamenkovic-bio-odlucan-da-prizna-krivicu-u-slucaju-savamala/" />
+  <summary type="text">Датум: 2018-06-04. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/a4468486</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Стаменковић је споразумом признао несавестан рад; казна је пет месеци условно. Одбрана је разликовала осуду од самог рушења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=4" />
+  <summary type="text">Датум: 2018-05-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/66dd8449</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Омбудсман је утврдио да полиција није благовремено реаговала и описао организовано кршење права.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=1" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/45196af2</id>
+  <title>Нов извор: Полиција у насељу Савамала није благовремено поступила по пријавама грађана</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://ombudsman.rs/index.php/2012-02-07-14-03-33/4723-2016-05-09-14-55-34" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-jankovic/fabccb06</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Омбудсман је навео да су грађанима прекршена права током поступања маскиране групе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04-25. Извор: Заштитник грађана.</summary>
+ </entry>
+</feed>

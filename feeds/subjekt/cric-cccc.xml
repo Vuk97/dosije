@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/cric-cccc.xml</id>
+ <title>Досије: Заједничко предузеће Чајна Рејлвеј Интернешнал - Чајна Комјуникејшенс Констракшн (ЈВ ЦРИЦ-ЦЦЦЦ)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/cric-cccc.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/cric-cccc" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/8fbad181</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Према РСЕ, од 17. новембра 2026. блокирани су рачуни кинеског подизвођача CCECC Balkan на прузи Нови Сад – мађарска граница, по привременој мери Пореске управе…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/2ba87a11</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Према Форбс Србија, истрага ТОК-а о могућој злоупотреби средстава у пројекту реконструкције још траје, а финансијско вештачење, према сазнањима листа, још није…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-01. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/9e47bd0c</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Преглед јавне листе саопштења ТОК-а није открио каснију објаву о диспозитиву овог предмета. Ово је граница претраге, а не доказ да није било интерног процесног…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-24. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/f839dbf6</id>
+  <title>Нов извор: SAZNAJEMO JTOK čeka policiju: Istraga protiv Vesića i Momirovića u slučaju Nadstrešnica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/hronika/saznajemo-jtok-godinu-dana-ceka-policiju-istraga-protiv-vesica-i-momirovica-tapka-u-mestu-zbog-nedostavljenih-izvestaja-ukp/" />
+  <summary type="text">Датум: 2026-07-30. Извор: Нова, Тања Миловановић.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/2881b2b0</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Нова објављује одговор ЈТОК-а о истрази која траје и недостављеним целовитим извештајима УКП-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=4" />
+  <summary type="text">Датум: 2026-07-30. Извор: Нова, Тања Миловановић.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/a39e4afd</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Тужилаштво је навело да истрага још траје, да недостаје документација коју је тражило од других органа и да због истека шест месеци није било услова за одлуку…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-30. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/1cfa6e21</id>
+  <title>Нов извор: Саопштење за јавност, 30. јануар 2026.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://tok.jt.rs/html_tok/saopstenja/saopstenje_20260130_lat.pdf" />
+  <summary type="text">Датум: 2026-01-30. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/cdbe43ff</id>
+  <title>Нов извор: Саопштење о истрази финансијских токова на прузи Нови Сад - Суботица</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://tok.jt.rs/html_tok/saopstenja/saopstenje_20250801_1_lat.pdf" />
+  <summary type="text">Датум: 2025-08-01. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/228c2513</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: ТОК је саопштио да је отворио истрагу и навео сумњу да су анекси уговора омогућили извођачу корист. Саопштење износи тужилачке наводе, не судски налаз.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=2" />
+  <summary type="text">Датум: 2025-08-01. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/10e39fad</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Према каснијем саопштењу тужилаштва, тог дана је донета наредба о спровођењу истраге о новчаним токовима у вези са железничким пројектом; међу осумњиченима су…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=1" />
+  <summary type="text">Датум: 2025-08-01. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/a7ce9288</id>
+  <title>Нов извор: Пројекат мађарско-српске железнице, деоница Нови Сад - Суботица</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mgsi.gov.rs/lat/node/27734" />
+  <summary type="text">Датум: 2025-06-19. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/4f998182</id>
+  <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Јавно тужилаштво за организовани криминал саопштило је да је 12. децембра 2024. формирало тим за анализу финансијских токова у предмету пада надстрешнице и пре…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-12. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/2072db14</id>
+  <title>Нов извор: Саопштење за јавност, 12. фебруар 2025.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.tok.jt.rs/html_tok/saopstenja/saopstenje_20250212_lat.pdf" />
+  <summary type="text">Датум: 2025-02-12. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cric-cccc/53ee55ff</id>
+  <title>Нов извор: Јавно доступна листа саопштења Јавног тужилаштва за организовани криминал</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://tok.jt.rs/html_tok/saopstenja_lat.htm" />
+  <summary type="text">Датум није наведен. Извор: Јавно тужилаштво за организовани криминал.</summary>
+ </entry>
+</feed>

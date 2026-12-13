@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/agrobanka.xml</id>
+ <title>Досије: Пољопривредна банка Агробанка а.д. Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/agrobanka.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/agrobanka" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/93a3c64f</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: Према Forbes Србији, Агробанка је 13. фебруара 2024. избрисана из регистра привредних субјеката АПР-а, на основу правоснажног решења о закључењу стечаја.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=5" />
+  <summary type="text">Датум: 2024-02-13. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/4c403d01</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: Према Forbes Србији, Привредни суд у Београду донео је 22. децембра 2023. решење о закључењу стечајног поступка над Агробанком.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=4" />
+  <summary type="text">Датум: 2023-12-22. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/281eb5a3</id>
+  <title>Нов извор: „Agrobanka“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://prosudikosudi.rs/predmet.php?id=201117170651&amp;naziv=Agrobanka" />
+  <summary type="text">Датум: 2023-12-18. Извор: КРИК, Просуди ко суди.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/bfc5984b</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: Апелациони суд је укинуо пресуду и наложио поновно суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=3" />
+  <summary type="text">Датум: 2023-03. Извор: КРИК, Просуди ко суди.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/4be4a453</id>
+  <title>Нов извор: Rev2 2829/2020 3.5.15.4</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vrh.sud.rs/sr-lat/node/58997" />
+  <summary type="text">Датум: 2021-12-09. Извор: Врховни касациони суд Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/690bade6</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: Првостепено је осуђено десет лица; Антонићу се судило одвојено.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=2" />
+  <summary type="text">Датум: 2021-02. Извор: КРИК, Просуди ко суди.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/e487fd77</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: Врховни касациони суд у одлуци од 9. децембра 2021. наводи да је стечај над Пољопривредном банком Агробанком отворен решењем Привредног суда у Београду Ст. 371…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=1" />
+  <summary type="text">Датум: 2012-06-20. Извор: Врховни касациони суд Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/51f6234a</id>
+  <title>Нов извор: Народна банка Србије је одузела дозволу за рад Пољопривредној банци Агробанци а.д. Београд</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nbs.rs/sr_RS/scripts/showcontent/index.html?id=5797&amp;konverzija=no" />
+  <summary type="text">Датум: 2012-05-25. Извор: Народна банка Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/519ee102</id>
+  <title>Догађај у повезаном предмету: Агробанка: спорни кредити и штета банци: НБС је одузела дозволу за рад због недовољног капитала у односу на преузети ризик.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/agrobanka-credit-proceedings?dogadjaj=0" />
+  <summary type="text">Датум: 2012-05-25. Извор: Народна банка Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/agrobanka/35d9ce06</id>
+  <title>Функција или улога: НБС јој је одузела дозволу за рад и именовала Агенцију за осигурање депозита за администратора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nbs.rs/sr_RS/scripts/showcontent/index.html?id=5797&amp;konverzija=no" />
+  <summary type="text">Датум: 2012-05-25. Извор: Народна банка Србије.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vulin.xml</id>
+ <title>Досије: Александар Вулин</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vulin.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-vulin" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/dcb0e550</id>
+  <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Према РСЕ, који преноси саопштење Управе граничне полиције, Вулин је 3. новембра 2026. отпутовао у Москву; авион је враћен ради поновне безбедносне провере јед…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-sankcije?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-03. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/2662bfa9</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према БИРН-у, на суђењу су приказане поруке из апликације „Разговор“; суд је одложио доказе о Тошићу јер БИА више од шест месеци није одговорила на захтев да с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=13" />
+  <summary type="text">Датум: 2026-06-11. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/70f7ecbf</id>
+  <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Према Forbes Србији, Вулин се у јулу 2024. и даље налазио на америчкој санкционој листи, при чему је Forbes навео да није на њој због Русије.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-sankcije?dogadjaj=1" />
+  <summary type="text">Датум: 2024-07-24. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/a68b06c5</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према Нова.рс, судско веће је у предмету Јовањица 1 по други пут издвојило из списа бројне доказе, међу њима и око 660 килограма канабиса.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=9" />
+  <summary type="text">Датум: 2023-09. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/079b3d3a</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према КРИК-у, одређен је притвор од месец дана припадницима полиције и БИА осумњиченим за сарадњу са Колувијином групом, а за припадником ВОА се трагало.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=3" />
+  <summary type="text">Датум: 2020-07-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/aee7a107</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: КРИК је 19. октобра 2017. известио да је ТОК после обуставе предмет проследио Првом основном јавном тужилаштву ради провере пријаве имовине и да је и то тужила…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=5" />
+  <summary type="text">Датум: 2017-10-19. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/4244054f</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, тужитељки ТОК-а је у јуну 2017. стигао полицијски извештај; полиција није разговарала с Вулином ни с наведеном зајмодавком. Тужилаштво је потом о…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=3" />
+  <summary type="text">Датум: 2017-06. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/b00e50f0</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, Агенција за борбу против корупције је у децембру 2015. пријавила Вулина Тужилаштву за организовани криминал, јер није могао да објасни порекло но…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=2" />
+  <summary type="text">Датум: 2015-12. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/20ecef02</id>
+  <title>Чланак у архиви: BiH zabranila ulazak Radoičiću i Veselinoviću, ali granica i dalje porozna</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/bih-zabranila-ulazak-radoicicu-i-veselinovicu-ali-granica-i-dalje-porozna/" />
+  <summary type="text">Датум: 2026-11-23. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/bd3ee3e7</id>
+  <title>Чланак у архиви: OGLASIO SE ALEKSANDAR VULIN: I 1995. i 1918. Srbi su preživeli zato što su bili jedni uz druge</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168714/aleksandar-vulin-o-dejtonskom-sporazumu-borba-se-nastavlja" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/55a90bd3</id>
+  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/d9e96808</id>
+  <title>Чланак у архиви: Granična policija o Radoičiću i putovanju Vulina, Popovića i Bajatovića za Moskvu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/granicna-policija-o-radoicicu-i-putovanju-vulina-popovica-i-bajatovica-za-moskvu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/cdf97409</id>
+  <title>Чланак у архиви: MUP Srbije: Granična policija prilikom Vulinovog leta za Moskvu radila u skladu sa zakonom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mup-srbije-granicna-policija-prilikom-vulinovog-leta-za-moskvu-radila-u-skladu-sa-zakonom/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/cd924f3c</id>
+  <title>Чланак у архиви: Šta će biti sa nacionalnim udžbenicima: “Nova vlast da preispita izmene zakona i da razmotri stavove nastavnika”</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129989/kakva-je-buducnost-nacionalnih-udzbenika" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/c2d2d7bd</id>
+  <title>Чланак у архиви: UGP: Postupamo u skladu sa zakonom, mediji da se uzdrže od spekulacija</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17063844/ugp-postupamo-u-skladu-sa-zakonom-mediji-da-se-uzdrze-od-spekulacija.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/c2a44a6f</id>
+  <title>Чланак у архиви: Oglasila se Granična policija o Vulinovom letu i Radoičiću: Sve urađeno po zakonu, načelnik tražio kompletnu proveru</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/oglasila-se-granicna-policija-o-vulinovom-letu-i-radoicicu-sve-uradeno-po-zakonu-nacelnik-trazio-kompletnu-proveru" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/ba845969</id>
+  <title>Чланак у архиви: Imena koja se pominju za predsednika Srbije</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/predsednicki-izbori-decembar-kandidati-studentska-lista-sns/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/b5329686</id>
+  <title>Чланак у архиви: ANEM: BIA tajno nadzirala pet novinara i aktivista u Moravičkom okrugu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/anem-bia-tajno-nadzirala-pet-novinara-i-aktivista-u-moravickom-okrugu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/b38d7452</id>
+  <title>Чланак у архиви: RSE: Moskva ministru Nenadu Popoviću poverila borbu protiv "stranog mešanja"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/rse-moskva-ministru-nenadu-popovicu-poverila-borbu-protiv-stranog-mesanja/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/a786b7ea</id>
+  <title>Чланак у архиви: Вулин: Очекујем продужење гасног аранжмана са Русијом, али ће оно бити опрезно</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804734/vulin-ocekujem-produzenje-gasnog-aranzmana-sa-rusijom-ali-ce-ono-biti-oprezno" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/9ecc3b0a</id>
+  <title>Чланак у архиви: Šta se krije iza vraćanja aviona za Moskvu? Granična policija otkrila detalje o Aleksandru Vulinu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4436797-sta-se-krije-iza-vracanja-aviona-za-moskvu-granicna-policija-otkrila-detalje-o-aleksandru-vulinu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/9897cf24</id>
+  <title>Чланак у архиви: Oglasio se MUP: "Granična kontrola sprovodi se u skladu sa zakonom i propisanim procedurama"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/hronika/286707/oglasio-se-mup-granicna-kontrola-sprovodi-se-u-skladu-sa-zakonom-i-propisanim-procedurama/vest" />
+  <summary type="text">Датум: 2026-11-20. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/6da6fc46</id>
+  <title>Чланак у архиви: MUP se oglasio o Vulinu i Radoičiću: Nemaju pravnih smetnji za slobodan prelazak granice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436739-mup-se-oglasio-o-vulinu-i-radoicicu-nemaju-pravnih-smetnji-za-slobodan-prelazak-granice" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/68a5b01f</id>
+  <title>Чланак у архиви: Totalni nadzor i propagandna akcija bivšeg režima</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-u-cacku-nadzor-ozon-press-ds/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/5bc271a4</id>
+  <title>Чланак у архиви: Moskva ministru iz Srbije poverila borbu protiv 'stranog mešanja'</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/nenad-popovic-mesanje-izbori-rusija-srbija/33902701.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/44cc4c60</id>
+  <title>Чланак у архиви: Kako je Vulin napustio Srbiju? Oglasila se granična policija: "Lica sa zabranom ili aktivnom potragom ne mogu zakonito preći granicu"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673190/kako-vulin-izasao-srbije-oglasila-granicna-policija-lica-zabranom-ili-aktivnom-potragom-mogu-zakonito-preci-granicu" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/3c844812</id>
+  <title>Чланак у архиви: УГП: Поступамо у складу са законом, нека се медији уздрже од спекулација</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804629/ugp-postupamo-u-skladu-sa-zakonom-neka-se-mediji-uzdrze-od-spekulacija" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/3bd812af</id>
+  <title>Чланак у архиви: MUP povodom Vulina u avionu: Gledali smo mu pasoš, ne i kofer</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/mup-povodom-vulina-u-avionu-gledali-smo-mu-pasos-ne-i-kofer/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/3a975bea</id>
+  <title>Чланак у архиви: Granična policija o Vulinu i Radoičiću: Izdali hitno saopštenje</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784556/milan-radoicic-aleksandar-vulin-policija" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/2959615d</id>
+  <title>Чланак у архиви: ANEM, NUNS i UNS traže istragu o tajnom nadzoru novinara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/anem-tajni-nadzor-bia-nad-nasim-clanicama-ozonpressom-i-cemaforumom-trazimo-hitnu-istragu/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/10196696</id>
+  <title>Чланак у архиви: Granična policija Srbije o Radoičiću i Vulinu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/granicna-policija-radoicic-vulin/33902690.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/09366641</id>
+  <title>Чланак у архиви: Čačani pod tajnim nadzorom BIA: "Kao da mi je neko virio kroz ključaonicu kupatila dok se kupam"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/cacani-pod-tajnim-nadzorom-bia-kao-da-mi-je-neko-virio-kroz-kljucaonicu-kupatila-dok-se-kupam/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/e073b5f3</id>
+  <title>Чланак у архиви: BIA prisluškivala novinare i aktiviste u Čačku: "Bukvalno su ceo centar grada stavili pod nadzor"</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/bia-prisluskivala-novinare-i-aktiviste-u-cacku-bukvalno-su-ceo-centar-grada-stavili-pod-nadzor/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/6d9fda87</id>
+  <title>Чланак у архиви: Serbian intelligence agency surveilled journalists, activists in Cacak</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/serbian-intelligence-agency-surveilled-journalists-activists-in-cacak/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/525ef875</id>
+  <title>Чланак у архиви: Padovi vojnih letelica u Srbiji od 2010. godine</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/nesrece-pad-vojni-avioni-vazduhoplovi-srbija/33900422.html" />
+  <summary type="text">Датум: 2026-11-17. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/5db792e6</id>
+  <title>Чланак у архиви: Poverenje i razrešenje: Koji su zakonski koraci pri razrešenju direktora BIA</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/poverenje-i-razresenje-koji-su-zakonski-koraci-pri-razresenju-direktora-bia/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/7f6c3f2b</id>
+  <title>Чланак у архиви: VULIN SA LAVROVOM U RUSKOJ PRESTONICI: Obostrano korisna saradnja i novi ugovor za Srbijagas u fokusu razgovora</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/vulin-sa-lavrovom-u-ruskoj-prestonici-obostrano-korisna-saradnja-i-novi-ugovor-za-srbijagas-u-fokusu-razgovora/" />
+  <summary type="text">Датум: 2026-11-11. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/bc1101c5</id>
+  <title>Чланак у архиви: OPTUŽBE NA RAČUN NOVE VLASTI: Vučić pita ko će platiti štetu i narušavanje ugleda zbog incidenta na letu za Moskvu</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/optuzbe-na-racun-nove-vlasti-vucic-pita-ko-ce-platiti-stetu-i-narusavanje-ugleda-zbog-incidenta-na-letu-za-moskvu/" />
+  <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/42593913</id>
+  <title>Чланак у архиви: Vučić o slučaju Vulin: Vratili avion u Beograd da bi se cijela Evropa smijala, Informer će ugasiti za desetak dana</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/vucic-o-slucaju-vulin-vratili-avion-u-beograd-da-bi-se-cijela-evropa-smijala-informer-ce-ugasiti-za-desetak-dana/" />
+  <summary type="text">Датум: 2026-11-05. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/e0ddfae0</id>
+  <title>Чланак у архиви: Vulin opravdano interesantno lice i javnosti i nadležnim organima</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vulin-opravdano-interesantno-lice-i-javnosti-i-nadleznim-organima/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/5d0a2fc3</id>
+  <title>Чланак у архиви: Oglasilo se tužilaštvo o avionu koji je leteo za Moskvu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/oglasilo-se-tuzilastvo-o-avionu-koji-je-leteo-za-moskvu/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/18bf003c</id>
+  <title>Чланак у архиви: HITNO NAREĐENJE SA AERODROMA „NIKOLA TESLA“: Avion Er Srbije vraćen u Beograd radi dodatne provere jednog putnika</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/hitno-naredjenje-sa-aerodroma-nikola-tesla-avion-er-srbije-vracen-u-beograd-radi-dodatne-provere-jednog-putnika/" />
+  <summary type="text">Датум: 2026-11-04. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/c5e9542a</id>
+  <title>Чланак у архиви: Čistilište gordih</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/sps-opozicija-posle-izbora-cistiliste-gordih/" />
+  <summary type="text">Датум: 2026-10-30. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/46af2686</id>
+  <title>Функција или улога: Председник надзорног одбора / Ј.П.Србијагас. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22194-aleksandar-vulin" />
+  <summary type="text">Датум: 2025-05-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/a7045503</id>
+  <title>Функција или улога: Потпредседник Владе / Влада Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22194-aleksandar-vulin" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/b12a85b3</id>
+  <title>Нов извор: Hronologija slučaja „tetka iz Kanade“</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/hronologija-slucaja-tetka-iz-kanade/" />
+  <summary type="text">Датум: 2018-05-10. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/ac35f647</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: КРИК у хронологији наводи да су поступци обустављени. Завршне одлуке нису независно прочитане у овој интеграцији.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=7" />
+  <summary type="text">Датум: 2018-05-10. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/937d47d6</id>
+  <title>Нов извор: Uprava: Zatamnjena transakcija nije u vezi s Vulinom</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/uprava-zatamnjena-transakcija-nije-u-vezi-s-vulinom/" />
+  <summary type="text">Датум: 2018-01-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/5f4d16aa</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: КРИК преноси саопштење Управе да се раније повезана затамњена трансакција не односи на Вулина и овај стан. Није укључена у његове новчане токове.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=6" />
+  <summary type="text">Датум: 2018-01-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/78f2b3ce</id>
+  <title>Нов извор: Vulin: Rekao sam šta sam imao o tetki iz Kanade</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vulin-rekao-sam-sta-sam-imao-o-tetki-iz-kanade/" />
+  <summary type="text">Датум: 2017-10-15. Извор: KRIK.</summary>
+ </entry>
+</feed>

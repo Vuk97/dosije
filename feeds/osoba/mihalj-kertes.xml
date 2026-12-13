@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/mihalj-kertes.xml</id>
+ <title>Досије: Михаљ Кертес</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mihalj-kertes.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mihalj-kertes" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/7abd60e9</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Према КРИК-у и ЦИНС-у, Врховни касациони суд је по захтеву тужилаштва утврдио да је Апелациони суд, одбацивши фотокопије као доказ, у ослобађајућем делу…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=4" />
+  <summary type="text">Датум: 2016-06. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/dd8d0e25</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Према ЦИНС-у, Посебно одељење Вишег суда у Београду у поновљеном поступку ослободило је Суботића, а део оптужбе одбачен је због застарелости. Тужилаштво…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=3" />
+  <summary type="text">Датум: 2014-07-18. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/787de8cb</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Према ЦИНС-у, Апелациони суд је 2013. укинуо првостепену осуђујућу пресуду из 2011. и вратио предмет на поновно суђење. Два ЦИНС-ова текста наводе разли…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=2" />
+  <summary type="text">Датум: 2013. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/851aeb29</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Према ЦИНС-у, Суботић је у Србији оптужен за учешће у шверцу цигарета, заједно са бившим директором Савезне управе царина Михаљем Кертесом и још 13 особ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=0" />
+  <summary type="text">Датум: 2007-11-30. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/e6b92fb5</id>
+  <title>Функција или улога: Апелациони суд је потврдио исход којим је Кертес ослобођен или су оптужбе одбијене због застарелости.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a120862-Cane-Subotic-oslobodjen-za-sverc-cigareta/" />
+  <summary type="text">Датум: 2016-06-02. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/6a961cbb</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Апелациони суд је правоснажно окончао поступак ослобађањем у једном делу и одбијањем застарелих оптужби у другом.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=5" />
+  <summary type="text">Датум: 2016-06-02. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/7deb3f7e</id>
+  <title>Догађај у повезаном предмету: Предмет шверца цигарета против Станка Суботића и других: Првостепена осуда на шест година затвора из 2011. касније је укинута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/subotic-cigarette-smuggling?dogadjaj=1" />
+  <summary type="text">Датум: 2011-10-11. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/84b75ddc</id>
+  <title>Нов извор: Belgrade Court Acquits Stanko Subotic of Cigarette Smuggling Charges in Final Ruling</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/news/belgrade-court-acquits-stanko-subotic-of-cigarette-smuggling-charges-in-final-ruling" />
+  <summary type="text">Датум није наведен. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mihalj-kertes/09426bb1</id>
+  <title>Нов извор: Stanko Subotić pravosnažno oslobođen za šverc cigareta</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a120862-Cane-Subotic-oslobodjen-za-sverc-cigareta/" />
+  <summary type="text">Датум није наведен. Извор: N1.</summary>
+ </entry>
+</feed>

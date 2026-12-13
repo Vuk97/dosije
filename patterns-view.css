@@ -1,0 +1,42 @@
+/* Обрасци: сигнали са доказима и нивоом поузданости, не оптужбе. */
+.patterns-view, .patterns-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; color: var(--directory-ink, #eef1df); min-width: 0; }
+.patterns-view > *, .patterns-panel > * { min-width: 0; }
+.patterns-panel { margin: 1.5rem auto; max-width: 72rem; padding: 1rem 1.2rem; border: 1px solid #4c6d63; background: rgba(13, 38, 36, .92); }
+.patterns-panel h2 { margin: 0; font: 600 1.35rem/1.25 Georgia, serif; color: #fff; }
+.pattern-intro { margin: 0; max-width: 72ch; color: var(--directory-muted, #c4d4c5); font-size: .95rem; line-height: 1.5; }
+.pattern-caution { margin: 0; font-size: .84rem; line-height: 1.45; color: #f3dca8; }
+.pattern-caution-lead { padding: .55rem .75rem; border-left: 3px solid var(--directory-accent, #f1c77f); background: rgba(241, 199, 127, .08); max-width: 72ch; }
+.pattern-counts { border-collapse: collapse; font-size: .9rem; max-width: 100%; }
+.pattern-counts caption { text-align: left; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--directory-muted, #c4d4c5); padding-bottom: .35rem; }
+.pattern-counts th, .pattern-counts td { padding: .35rem .6rem; border-bottom: 1px solid #2f4d47; text-align: right; }
+.pattern-counts th[scope="row"], .pattern-counts thead th:first-child { text-align: left; }
+.pattern-counts a, .patterns-view a, .patterns-panel a { color: #cfe8c9; }
+.pattern-filters { display: grid; gap: .45rem; }
+.pattern-filters div { display: flex; flex-wrap: wrap; gap: .35rem; }
+.pattern-chip { font-size: .82rem; padding: .25rem .6rem; border: 1px solid #4c6d63; border-radius: 2px; text-decoration: none; color: #dfe9da !important; }
+.pattern-chip.is-active { border-color: var(--directory-accent, #f1c77f); color: var(--directory-accent, #f1c77f) !important; font-weight: 700; }
+.pattern-scope, .pattern-count { margin: 0; font-weight: 700; }
+.pattern-list { display: grid; gap: .8rem; }
+.pattern-card, .pattern-mini { border: 1px solid #3d5e55; border-left-width: 4px; padding: .8rem 1rem; display: grid; gap: .45rem; min-width: 0; background: rgba(8, 28, 26, .55); }
+.pattern-high { border-left-color: #f1c77f; }
+.pattern-medium { border-left-color: #9cc7a4; }
+.pattern-low { border-left-color: #6f8a82; }
+.pattern-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--directory-muted, #c4d4c5); }
+.pattern-kind { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--directory-muted, #c4d4c5); }
+.pattern-level { font-weight: 700; color: #fff; }
+.pattern-text, .pattern-mini p { margin: 0; font: 600 1.02rem/1.45 Georgia, serif; color: #fff; overflow-wrap: anywhere; }
+.pattern-meta { margin: 0; font-size: .88rem; color: #dfe9da; overflow-wrap: anywhere; }
+.pattern-details summary { cursor: pointer; font-size: .88rem; color: var(--directory-accent, #f1c77f); }
+.pattern-why { margin: .4rem 0; padding-left: 1.1rem; font-size: .86rem; color: #dfe9da; }
+.pattern-evidence { margin: .4rem 0 0; padding-left: 1.2rem; display: grid; gap: .55rem; }
+.pattern-evidence-row { font-size: .88rem; }
+.pattern-evidence-meta { font-size: .8rem; color: var(--directory-muted, #c4d4c5); }
+.pattern-evidence-text { margin: .15rem 0; color: #eef1df; overflow-wrap: anywhere; }
+.pattern-sources { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.pattern-source { font-size: .8rem; overflow-wrap: anywhere; }
+.pattern-missing, .pattern-empty { color: var(--directory-muted, #c4d4c5); font-size: .85rem; }
+.pattern-rules { font-size: .88rem; color: #dfe9da; }
+.pattern-rules summary { cursor: pointer; color: var(--directory-accent, #f1c77f); }
+.pattern-all { font-weight: 700; }
+.patterns-view a:focus-visible, .patterns-panel a:focus-visible, .pattern-details summary:focus-visible, .pattern-rules summary:focus-visible { outline: 3px solid var(--directory-accent, #f1c77f); outline-offset: 2px; }
+@media (max-width: 640px) { .pattern-counts { display: block; overflow-x: auto; font-size: .8rem; } .pattern-counts th, .pattern-counts td { padding: .3rem .35rem; } }

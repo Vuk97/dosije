@@ -6,7 +6,7 @@
   // Static link previews exist for sections, cases and organizations. People open by direct link.
   const previewKinds = new Set(['slucaj', 'subjekt']);
   const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  const sections = new Set(['ljudi', 'subjekti', 'slucajevi', 'mreza', 'nalazi', 'optuzeni', 'izvori', 'hronologija', 'registar', 'istrazivanje', 'registar-imovine', 'imovina', 'javne-izjave', 'mediji', 'novac', 'poredjenje', 'tragovi', 'signali', 'revizija', 'metodologija', 'pravno', 'zasluge', 'doprinesi']);
+  const sections = new Set(['ljudi', 'subjekti', 'slucajevi', 'mreza', 'nalazi', 'optuzeni', 'izvori', 'hronologija', 'registar', 'istrazivanje', 'registar-imovine', 'imovina', 'javne-izjave', 'mediji', 'novac', 'poredjenje', 'tragovi', 'signali', 'revizija', 'o-projektu', 'metodologija', 'pravno', 'zasluge', 'doprinesi']);
   const validId = /^[A-Za-z0-9][A-Za-z0-9._~-]*$/;
 
   function urlForHash(hash) {

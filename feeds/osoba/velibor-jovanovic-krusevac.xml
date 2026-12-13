@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/velibor-jovanovic-krusevac.xml</id>
+ <title>Досије: Велибор Јовановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/velibor-jovanovic-krusevac.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/velibor-jovanovic-krusevac" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/08ad8b23</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Одлука конзорцијума од 20. новембра 2017, коју је објавио ЦИНС, одобрава поклањање простора СНС-у и предвиђа каснији уговор о поклону. Одлука не показује да ј…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=6" />
+  <summary type="text">Датум: 2017-11-20. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/61370b72</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Годишњи финансијски извештај СНС-а за 2017. наводи неновчани прилог од 156.574.200 динара за пословни простор на Новом Београду. То је податак из пријаве стра…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=4" />
+  <summary type="text">Датум: 2017. Извор: Српска напредна странка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/d25e6b70</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Према истом извештају, простор је предат купцу 23. децембра 2016. Извештај не бележи упис власништва странке.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=3" />
+  <summary type="text">Датум: 2016-12-23. Извор: Агенција за лиценцирање стечајних управника.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/044f033b</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Извештај стечајног управника (предмет 24.Ст.71/2013) бележи продају 590 m² пословног простора на јавном надметању 11. октобра 2016, по фактури од 30.850.000 д…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=2" />
+  <summary type="text">Датум: 2016-10-11. Извор: Агенција за лиценцирање стечајних управника.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/0a874820</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: ЦИНС је објавио да се бивши руководилац сектора Агенције сећа рада на предмету, али није могао да потврди његов ток; последњи познати корак било је прикупљање…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=7" />
+  <summary type="text">Датум: 2022-05-27. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/014aef61</id>
+  <title>Нов извор: Match Without a Referee: How Cases of Misuse of SNS Funding Collapsed</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/match-without-a-referee-how-cases-of-misuse-of-sns-funding-collapsed/" />
+  <summary type="text">Датум: 2022-05-27. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/0f5618f3</id>
+  <title>Нов извор: Radoica Milosavljević među 27 donatora prostorija SNS-u</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/radoica-milosavljevic-medju-27-donatora-prostorija-sns-u/" />
+  <summary type="text">Датум: 2019-02-14. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/9b76a277</id>
+  <title>Нов извор: Nedozvoljena donacija SNS-u od 1,3 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/nedozvoljena-donacija-sns-u-od-13-miliona-evra/" />
+  <summary type="text">Датум: 2019-01-22. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/52ee42f6</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Према ЦИНС-у, СНС је добио простор на поклон, пријављен у вредности од 156 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=5" />
+  <summary type="text">Датум: 2017-11. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/9f37bf3b</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Према ЦИНС-у, Јовановић је купио простор за нешто мање од 31 милион динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=1" />
+  <summary type="text">Датум: 2016-10. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/velibor-jovanovic-krusevac/10e76519</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Према ЦИНС-у, формиран је конзорцијум од 27 лица ради куповине простора; појединачни удели у његовом уговору нису одређени.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=0" />
+  <summary type="text">Датум: 2016-09. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+</feed>

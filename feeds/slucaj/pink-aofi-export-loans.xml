@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/pink-aofi-export-loans.xml</id>
+ <title>Досије: Зајмови државног АОФИ-ја компанији Пинк</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/pink-aofi-export-loans.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/5cff71ca</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Пинк је од државе добио најмање 1,28 милијарди динара извозних кредита, а у залогама су пронађени уговори о кредиту и гаранцији из 2014, године у…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=6" />
+  <summary type="text">Датум: 2019-09-18. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/c6d0fc1b</id>
+  <title>Нов догађај у предмету: ЦИНС је 24. јануара 2018. известио да Влада још није поступила по захтеву Повереника, да је Повереник АОФИ-ју изрекао две казне од укупно 200.000 динара и да ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=5" />
+  <summary type="text">Датум: 2018-01-24. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/4668a7a1</id>
+  <title>Нов догађај у предмету: ЦИНС је објавио податке о две АОФИ-јеве услуге Пинку, гаранцији и кредиту, укупно 3,9 милиона евра, и навео да агенција шест месеци није одговорила на захтев з…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=3" />
+  <summary type="text">Датум: 2016-05-30. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/beaff1a8</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у (16. мај 2016), Повереник за информације од јавног значаја затражио је од Владе да обезбеди извршење његовог решења о приступу подацима о уговорим…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=2" />
+  <summary type="text">Датум: 2016-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/8b387f86</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, АОФИ је фирми Pink International Company издао гаранцију до 2,5 милиона евра у корист АИК банке, у години у којој се Пинк налазио на листама најв…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=0" />
+  <summary type="text">Датум: 2014-08. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/85259ed0</id>
+  <title>Нов догађај у предмету: Пинк је добио краткорочни зајам од нешто више од 3,2 милиона евра; трезорски подаци указују да је тај износ био део шире помоћи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=4" />
+  <summary type="text">Датум: 2017-03. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/75dd6c55</id>
+  <title>Нов догађај у предмету: Ранији извештај ЦИНС-а навео је кредит од 1,4 милиона евра за уговоре са телекомуникационим операторима у Сарајеву и Подгорици.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=1" />
+  <summary type="text">Датум: 2014-12. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-aofi-export-loans/c0cda93b</id>
+  <title>Стање предмета: Зајмови пријављени у истраживању ЦИНС-а; услови и намена нису јавно разјашњени</title>
+  <updated>2018-01-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans" />
+  <summary type="text">Датум: 2018-01-25.</summary>
+ </entry>
+</feed>

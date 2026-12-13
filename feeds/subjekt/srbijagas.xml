@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/srbijagas.xml</id>
+ <title>Досије: Јавно предузеће „Србијагас“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/srbijagas.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/srbijagas" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/b3f66931</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Инсајдер је, позивајући се на ДРИ, известио да је правноснажном прекршајном пресудом Србијагас кажњен са 600.000, а директор Бајатовић са 190.000 динара, као…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-22. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/36211481</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према одговору ДРИ Инсајдеру, ДРИ је Прекршајном суду у Новом Саду поднела захтев за покретање прекршајног поступка због непримењивања закона о јавним набавк…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=1" />
+  <summary type="text">Датум: 2022-02-17. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/b379021f</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према Радару, Општина Барајево, Србијагас и Promont Group потписали су уговор о пословно-техничкој сарадњи за гасификацију без поступка јавне набавке, по пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=0" />
+  <summary type="text">Датум: 2018-03-01. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/c57245aa</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Bubalo</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58078-aleksandar-bubalo" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/b2fb7534</id>
+  <title>Нов извор: Имовина и функције: Rudolf Tot</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47722-rudolf-tot" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/aa9717f9</id>
+  <title>Нов извор: Имовина и функције: Ivana Vukajlović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043005-ivana-vukajlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/a1e3240f</id>
+  <title>Нов извор: Имовина и функције: Nemanja Vilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002053-nemanja-vilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/7585202e</id>
+  <title>Нов извор: Имовина и функције: Vladimir Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39206-vladimir-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/732a0aa4</id>
+  <title>Нов извор: Имовина и функције: Maja Vukadinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025367-maja-vukadinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/67a43638</id>
+  <title>Нов извор: Имовина и функције: Veljko Kovačević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41030-veljko-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/5f146eb5</id>
+  <title>Нов извор: Имовина и функције: Goran Mandić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5027384-goran-mandic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/573b6b14</id>
+  <title>Нов извор: Имовина и функције: Slobodan Tomović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35132-slobodan-tomovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/3c2497c5</id>
+  <title>Нов извор: Имовина и функције: Ana Rodić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46591-ana-rodic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/248f19e1</id>
+  <title>Нов извор: Имовина и функције: Svetlana Vučić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35799-svetlana-vucic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/1f4e47da</id>
+  <title>Нов извор: Имовина и функције: Radmila Mitrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45858-radmila-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/fb9de69b</id>
+  <title>Нов извор: Имовина и функције: Miodrag Šijački</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/16105-miodrag-sijacki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/e3db6d44</id>
+  <title>Нов извор: Имовина и функције: Zoran Jovčić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29595-zoran-jovcic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/e1db6a1e</id>
+  <title>Нов извор: Имовина и функције: Laza Đurđević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29593-laza-djurdjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/df0e8d86</id>
+  <title>Нов извор: Aleksandar Vulin: prijave imovine</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22194-aleksandar-vulin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/d31470b1</id>
+  <title>Нов извор: Имовина и функције: Veljko Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21655-veljko-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/d2146f1e</id>
+  <title>Нов извор: Имовина и функције: Saša Pešić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21654-sasa-pesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/d1146d8b</id>
+  <title>Нов извор: Имовина и функције: Dragan Cvetković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21657-dragan-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/d0146bf8</id>
+  <title>Нов извор: Имовина и функције: Saša Černicin</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21656-sasa-cernicin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/cedfc7bf</id>
+  <title>Нов извор: Имовина и функције: Marija Obradović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22498-marija-obradovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/ce1468d2</id>
+  <title>Нов извор: Имовина и функције: Aurora Rotariu Planjanin</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21658-aurora-rotariu-planjanin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/c1ae63ee</id>
+  <title>Нов извор: Имовина и функције: Branko Jokić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24006-branko-jokic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/bf9dbafe</id>
+  <title>Нов извор: Имовина и функције: Ivana Dinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22501-ivana-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/adaa719f</id>
+  <title>Нов извор: Имовина и функције: Vladimir Bijelović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2597-vladimir-bijelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/a85a1823</id>
+  <title>Нов извор: Имовина и функције: Igor Bečić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/779-igor-becic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/8bbadb71</id>
+  <title>Нов извор: Имовина и функције: Živko Aleksić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1705-zivko-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/7805d4f8</id>
+  <title>Нов извор: Имовина и функције: Predrag Grgić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1113-predrag-grgic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/6f3b874c</id>
+  <title>Нов извор: Имовина и функције: Boris Barjaktarović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1698-boris-barjaktarovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/5e32fd6b</id>
+  <title>Нов извор: Имовина и функције: Damir Petromanjanc</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7316-damir-petromanjanc" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/3cbe789f</id>
+  <title>Нов извор: Имовина и функције: Slavko Sladojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1259-slavko-sladojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/3bca1284</id>
+  <title>Нов извор: Имовина и функције: Sreten Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18007-sreten-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/39d1339f</id>
+  <title>Нов извор: Имовина и функције: Zoran Janković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29262-zoran-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/34c4df46</id>
+  <title>Нов извор: Имовина и функције: Vesna Đurović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24095-vesna-djurovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/22371e0d</id>
+  <title>Нов извор: Имовина и функције: Goran Milićević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1482-goran-milicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/1f1faa30</id>
+  <title>Нов извор: Имовина и функције: Muamer Redžović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23614-muamer-redzovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/1e3717c1</id>
+  <title>Нов извор: Имовина и функције: Sanja Ćupurdija</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1486-sanja-cupurdija" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/154a6b4d</id>
+  <title>Нов извор: Имовина и функције: Božidar Protić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5536-bozidar-protic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/13aa21d3</id>
+  <title>Нов извор: Имовина и функције: Dragan Karanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23075-dragan-karanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/12338528</id>
+  <title>Нов извор: Имовина и функције: Miroslav Stanković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4082-miroslav-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/112eb7ad</id>
+  <title>Нов извор: Пријављена имовина: Душан Бајатовић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/0a937657</id>
+  <title>Нов извор: Имовина и функције: Dejan Milijanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25222-dejan-milijanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/00753df1</id>
+  <title>Нов извор: Имовина и функције: Vesna Rakočević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2803-vesna-rakocevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/f2c3962c</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Форбс Србија је именовао добављаче и известио да је конкурс за директора Србијагаса остао незавршен.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=4" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/5bab0bb0</id>
+  <title>Нов извор: Србијагас и даље послове гасификације додељује без тендера</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ko-gasifikuje-srbiju-mimo-tendera-medju-bajatovicevim-partnerima-ima-i-osumnjicenih-da-su-ostetili-srbijagas/" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/a5d9075a</id>
+  <title>Нов извор: Резиме: Извештај о ревизији правилности пословања Јавног предузећа „Србијагас“, Нови Сад, за 2024. годину, у делу који се односи на мере исправљања по Извештај…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_RI_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_0B38CBF0-8E5B-4F3D-BC38-CAB141337564.pdf" />
+  <summary type="text">Датум: 2025-09-17. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/srbijagas/c56eaba4</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Објављен је извештај о мерама исправљања са препоруком да се за гасификацију спроводе јавне набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=3" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+</feed>

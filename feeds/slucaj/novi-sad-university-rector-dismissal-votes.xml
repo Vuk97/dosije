@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/novi-sad-university-rector-dismissal-votes.xml</id>
+ <title>Досије: Универзитет у Новом Саду: неуспели покушаји разрешења ректора Дејана Мадића</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/novi-sad-university-rector-dismissal-votes.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/61b305eb</id>
+  <title>Нов извор: Патрик Дрид дефинитивно више није декан ДИФ-а</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-dif-dekan/" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/0e9856c2</id>
+  <title>Нов догађај у предмету: Према N1, на седници Сената 13 од 20 присутних чланова гласало је за разрешење, четворо против; за утврђивање предлога потребно је 15 гласова, па ректор остаје…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/26e95587</id>
+  <title>Нов догађај у предмету: Према N1, академска мрежа Слободан универзитет Нови Сад дала је ректору рок од 72 сата да поднесе оставку и најавила поступак разрешења.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=2" />
+  <summary type="text">Датум: 2026-10-26. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/58adb2c5</id>
+  <title>Нов догађај у предмету: Према Машини, Сенат није утврдио предлог за разрешење ректора: седам чланова гласало је за, 11 против, један је био уздржан.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=1" />
+  <summary type="text">Датум: 2025-11-20. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/632eda9e</id>
+  <title>Нов догађај у предмету: Према N1, запослени на Универзитету у Новом Саду тражили су оставку ректора Мадића на почетку блокада факултета.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=0" />
+  <summary type="text">Датум: 2024-12. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-university-rector-dismissal-votes/1b9b8512</id>
+  <title>Стање предмета: Ректор остаје на функцији; Сенат 23. новембра 2026. није утврдио предлог за разрешење.</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes" />
+  <summary type="text">Датум: 2026-11-23.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/nbs.xml</id>
+ <title>Досије: Народна банка Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/nbs.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/nbs" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/dc82f594</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НИН-у и Вечерњим новостима, банка је осудила нове позиве на подизање новца и затражила од надлежних органа да исп…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-22. Извор: НИН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/9c7e8e89</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Привредни суд у Београду покренуо је ликвидацију АЛТА лизинга, а за ликвидационог управника одређена је Агенција за осигурање депозита.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-20. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/86639c4a</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НС Репортеру, на првој аукцији превременог откупа држава је од банке откупила обвезнице номиналне вредности 15 ми…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-20. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/74f48d33</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: НБС је донела решење о одузимању дозволе за финансијски лизинг друштву АЛТА лизинг, према Вечерњим новостима и Алу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-17. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/05224c7e</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Народна банка Северне Македоније објавила је поступак продаје 95,3 одсто акција АЛТА банке Битољ, чији је власник АЛТА банка Београд у стечају; прв…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/83de2ac7</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Исплата осигураних депозита преко Поштанске штедионице почела је 13. новембра 2026. на 57 локација, наводи НС Репортер; до 17. новембра исплаћено ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-13. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/d1290fdf</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Привредни суд у Београду покренуо је стечај и именовао Агенцију за осигурање депозита за стечајног управника; исплата осигураних депозита до 50.000…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-03. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/c5c07f9e</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: По налогу ТОК-а приведен је власник банке са још две особе, због сумње на износење новца из трезора, наводе БИРН и N1 БиХ.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/3ead2810</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према Времену, НБС је 2. новембра 2026. одузела дозволу за издавање електронског новца и пружање платних услуга друштву Alta Group DOO Београд, ран…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-02. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/e509930e</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НС Репортеру, министар Синиша Мали најавио је превремени откуп државних обвезница ради ликвидности Поштанске штед…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/bcfdc449</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према НС Репортеру, Централна банка Црне Горе одузела је дозволу за платне услуге друштву Alta Pay Group из Подгорице, а Народна банка Северне Маке…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/88ba96de</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према НС Репортеру, Виши суд у Београду одредио је притвор до 30 дана власнику банке и двојици запослених због опасности од утицаја на сведоке и по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/1244bcbc</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Извршни одбор НБС одузео је банци дозволу за рад; полиција је истог дана почела претрес банке, који је према N1 БиХ трајао више од 30 сати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-31. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/3f9c6eda</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: ЦИНС је 21. децембра 2017. известио да Универзитет Едуконс годину дана после објављивања анализе није покренуо проверу плагиј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=6" />
+  <summary type="text">Датум: 2017-12-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/edab2c61</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: Према ЦИНС-у, дан после објаве анализе двоје опозиционих посланика предложило је измене Закона о високом образовању, а академ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=5" />
+  <summary type="text">Датум: 2016-12-22. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/9c37654d</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: Према ЦИНС-у, Едуконс је копију дисертације доставио дан после објаве текста о казни Повереника.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=3" />
+  <summary type="text">Датум: 2016-06-10. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/2d484af3</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: Према ЦИНС-у, Повереник за информације од јавног значаја наложио је Едуконсу да у року од три дана достави копију дисертације…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=2" />
+  <summary type="text">Датум: 2016-05-30. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/0b698dac</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: Према ЦИНС-у, његови новинари су у априлу 2014. затражили од Универзитета Едуконс копију дисертације по закону о приступу инф…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=1" />
+  <summary type="text">Датум: 2014-04. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/a74fdb7a</id>
+  <title>Нов извор: Jorgovanka Tabaković plagirala značajan deo doktorata</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/jorgovanka-tabakovic-plagirala-znacajan-deo-doktorata/" />
+  <summary type="text">Датум: 2016-12-21. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/2a2576a1</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: CINS је објавио поређење и свој налаз о више од 20 одсто текста без цитирања.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=4" />
+  <summary type="text">Датум: 2016-12-21. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/aa85cab9</id>
+  <title>Функција или улога: Истраживање CINS-а односило се на докторску дисертацију актуелне гувернерке НБС.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/jorgovanka-tabakovic-plagirala-znacajan-deo-doktorata/" />
+  <summary type="text">Датум: 2016. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/d5974626</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању: Табаковић је одбранила дисертацију на Факултету за услужни бизнис Универзитета Едуконс.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+</feed>

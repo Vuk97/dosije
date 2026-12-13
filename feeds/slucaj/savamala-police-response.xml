@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/savamala-police-response.xml</id>
+ <title>Досије: Савамала: рушење објеката и поступање полиције</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/savamala-police-response.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/b210650c</id>
+  <title>Нов догађај у предмету: Према КРИК-у, Више јавно тужилаштво у Београду се почетком јула 2017. огласило ненадлежним и предмет о рушењу проследило Првом основном тужилаштву.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=3" />
+  <summary type="text">Датум: 2017-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/0c635182</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, полиција Вишем јавном тужилаштву 14 месеци није достављала тражене доказе; после ургенције из септембра 2016, извештај је стигао у јуну 2017, али…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/f7c095da</id>
+  <title>Нов догађај у предмету: КРИК је известио да је Стаменковић изнео тврдње да су га људи из врха полиције притискали да призна кривицу; у том тренутку судило му се у засебном предмету зб…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=5" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/a4468486</id>
+  <title>Нов догађај у предмету: Стаменковић је споразумом признао несавестан рад; казна је пет месеци условно. Одбрана је разликовала осуду од самог рушења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=4" />
+  <summary type="text">Датум: 2018-05-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/66dd8449</id>
+  <title>Нов догађај у предмету: Омбудсман је утврдио да полиција није благовремено реаговала и описао организовано кршење права.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=1" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/fabccb06</id>
+  <title>Нов догађај у предмету: Омбудсман је навео да су грађанима прекршена права током поступања маскиране групе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04-25. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala-police-response/da98467c</id>
+  <title>Стање предмета: Институционални налаз Омбудсмана из 2016; један полицијски службеник је одвојено правоснажно санкционисан споразумом.</title>
+  <updated>2022-06-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response" />
+  <summary type="text">Датум: 2022-06-28.</summary>
+ </entry>
+</feed>

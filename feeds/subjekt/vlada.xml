@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/vlada.xml</id>
+ <title>Досије: Влада Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vlada.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vlada" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/f194da5b</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Рок у ком Влада Србије, према Времену, треба Европском суду да достави изјашњење о представци.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=5" />
+  <summary type="text">Датум: 2027-01-15. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/bf70083b</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Рок у ком Влада, према Машини, треба Европском суду да достави изјашњење о представкама.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=4" />
+  <summary type="text">Датум: 2027-01-14. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/fdbd86e9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/8cfc6e4e</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина констатовала је да је Никола Селаковић 17. новембра 2026. поднео оставку на место министра културе јер је изабран за народног послани…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/e84895e6</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На шестом рочишту изведени су писани докази; суд је одбио предлог одбране да се саслуша представник Државног правобранилаштва, наводе Еуроњуз Србија и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-23. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/5c8753ea</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, шест организација цивилног друштва затражило је од Врховног јавног тужилаштва хитну одлуку о н…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/9afec633</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, Европски суд за људска права доставио је Влади Србије представку 35 учесника протеста и затраж…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-20. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/a383e72d</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, комисија Врховног јавног тужилаштва у извештају је утврдила пропусте ВЈТ-а у Београду у овом п…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/0095114b</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, Европски суд за људска права покренуо је поступак по двема представкама повређених студената…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/878b76fb</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, која преноси БИРН, Вучић је помиловао правоснажно осуђеног за смрт двојице радника у Лучанима…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=2" />
+  <summary type="text">Датум: 2026-09-27. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/2a4117ce</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према N1 и Времену, Више јавно тужилаштво у Београду предмет је окончало службеном белешком, иако је, према т…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=1" />
+  <summary type="text">Датум: 2026-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/64575f4c</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: На трећем рочишту Васић је, према Времену и Машини, оспорио записник са првог саслушања и негирао да је признао кривицу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=6" />
+  <summary type="text">Датум: 2026-06-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/ed5931a9</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, почело је суђење; Селаковић је на почетку поступка тврдио да је предмет политички мотивисан.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=5" />
+  <summary type="text">Датум: 2026-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/95e4ce78</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Према Форбс Србија, Путеви Србије су навели да им је налог за путоказе ка ЕКСПО-у издат 30. јануара 2026, без тендера, а њихов део посла вреди 23,8 ми…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=6" />
+  <summary type="text">Датум: 2026-01-30. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/923181a0</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: ТОК је поднео оптужни предлог против Селаковића, Јелаче, Васића и Ивановића; према БИРН-у и Форбсу Србија, Кушнерова компанија је потом објавила да се…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/bd806912</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Народна скупштина усвојила је посебан закон о пројекту, којим је, према Форбсу Србија и БИРН-у, и законом укинута заштита зграда Генералштаба.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-07. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/9fd2c7dd</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Нова.рс, председник Вучић је помиловао четворицу активиста СНС-а оптужених за напад у Новом Саду и на…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=1" />
+  <summary type="text">Датум: 2025-07. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/e9202ea2</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према Времену и Машини, ТОК је саопштио да је Горан Васић, ухапшен 12. маја, на саслушању признао радњу која му се ставља на терет; Васић је то касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=2" />
+  <summary type="text">Датум: 2025-05-14. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/0b7a4345</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према N1, током великог протеста у Београду учесници су пријавили тегобе које повезују са звучним уређајем, а…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=0" />
+  <summary type="text">Датум: 2025-03-15. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/e934319e</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, у Новом Саду су нападнути студенти палицама, а међу оптуженима су била четворица активиста СН…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=0" />
+  <summary type="text">Датум: 2025-01-28. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/2204a454</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, Влада Србије донела је одлуке којима зграде Генералштаба и део околног земљишта губе својство културног добра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11-14. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/de18bd69</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Према БИРН-у, тадашњи министар грађевинарства Горан Весић у име Владе Србије потписао је уговор са компанијом Affinity Global Development Џареда Кушнер…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=0" />
+  <summary type="text">Датум: 2024-05. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/168d48f2</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи посебан уговор о пројектовању и изградњи модуларних објеката у зонама Б и Е. Однос према децембарском уговору није утврђен.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=8" />
+  <summary type="text">Датум: 2026-05-19. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/9b93914e</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи закључак Владе да се наведени радови јавног инвеститора воде као један пројекат.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=7" />
+  <summary type="text">Датум: 2026-03-26. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/975c8349</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи потписан уговор о пројектовању и изградњи у зонама Б и Е.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=5" />
+  <summary type="text">Датум: 2025-12-08. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/cf6e07f6</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи споразум о управљању имовином између Републичке дирекције за имовину и организатора ЕКСПО-а.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=4" />
+  <summary type="text">Датум: 2025-11-13. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/af74ae31</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: ДРИ наводи додатни аванс од 44,9 милиона евра на терет резерве уговора за зону А. Ревизија га разликује од неплаћених радова по изменама уговора.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=3" />
+  <summary type="text">Датум: 2024-12-23. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/4e9edb27</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: ДРИ наводи да је решењем од 11. јуна 2024. распоређено плаћање почетног аванса од 25 одсто по уговору за зону А.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=2" />
+  <summary type="text">Датум: 2024-06-11. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/85a8591e</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Република Србија и Power Construction Corporation of China потписали су уговор о изградњи ЕКСПО објеката у зони А. ДРИ наводи уговорену вредност од 79…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=1" />
+  <summary type="text">Датум: 2024-03-27. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/4e16b696</id>
+  <title>Чланак у архиви: Počeo 32. Festival autorskog filma: Rumunski reditelj se obratio publici "Znajte da svi pratimo šta se događa kod vas"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/zabava/kultura/10168503/otvoren-32-festival-autorskog-filma-u-beogradu" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/4cdaa4c5</id>
+  <title>Чланак у архиви: "Probudio sam se u očerupanoj, izgladneloj i godinama trovanoj zemlji" Snažne poruke obeležile otvaranje 32. Festivala autorskog filma</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/zabava/kultura/10168542/snazne-poruke-na-32-festivalu-autorskog-filma" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/1886bf38</id>
+  <title>Чланак у архиви: FAF: Konačno festival koji je napunio salu - Vreme</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/faf-konacno-festival-koji-je-napunio-salu/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/ddc2f33a</id>
+  <title>Чланак у архиви: Društvo za zaštitu ptica: Megalomanska solarna elektrana u Banatu ugrožava prirodna staništa</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/drustvo-za-zastitu-ptica-megalomanska-solarna-elektrana-u-banatu-ugrozava-prirodna-stanista/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/d0596455</id>
+  <title>Чланак у архиви: Počeo 32. Festival autorskog filma</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/pop-i-kultura/film-tv/4436972-poceo-32-festival-autorskog-filma" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/cb4bdf96</id>
+  <title>Чланак у архиви: Mali otkrio šta se događalo nakon gašenja Alta banke: "Ljudi su počeli da podižu novac, zavladala je panika"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17063141/mali-otkrio-sta-se-dogadjalo-nakon-gasenja-alta-banke-ljudi-su-poceli-da-podizu-novac-zavladala-je-panika.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/78f6f68d</id>
+  <title>Чланак у архиви: Otvoren Festival autorskog filma: Uručena nagrada "Rising Voices", prikazani filmovi "Snevanje" i "Fjord"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/kultura/otvoren-festival-autorskog-filma-urucena-nagrada-rising-voices-prikazani-filmovi-snevanje-i-fjord/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/721a0923</id>
+  <title>Чланак у архиви: Od ribnjaka do građevinskog zemljišta: Ptice Donjeg Potamišja ponovo ugrožava megalomanska solarna elektrana</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/zeleni-kutak/od-ribnjaka-do-gradjevinskog-zemljista-ptice-donjeg-potamisje-ponovo-ugrozava-megalomanska-solarna-elektrana/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/ef5ea1a4</id>
+  <title>Чланак у архиви: Sani Bećirović izabran za novog direktora Partizana</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/sport-klub/kosarka/sani-becirovic-novi-direktor-kk-partizan/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/9eff271b</id>
+  <title>Чланак у архиви: Vlada Srbije nastavila rad u tehničkom mandatu, usvojeni važni dokumenti</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129818/odrzana-sednica-vlade-srbije-doneto-vise-odluka-i-zakljucaka" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/860024a3</id>
+  <title>Чланак у архиви: Sani Bećirović novi direktor KK Partizan: Klub otkrio koliki mu je budžet</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/sport/kosarka/sani-becirovic-novi-direktor-kk-partizan" />
+  <summary type="text">Датум: 2026-11-19. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/80cc9695</id>
+  <title>Чланак у архиви: Tehnička vlada usvojila više odluka za funkcionisanje institucija, ali nije navela šta je tačno usvojeno</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/tehnicka-vlada-usvojila-vise-odluka-za-funkcionisanje-institucija-ali-nije-navela-sta-je-tacno-usvojeno" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/c6e90895</id>
+  <title>Чланак у архиви: Danilo Jerinić, direktor kompanije "EXPO 2027": "Obavljamo aktivnosti u okviru jasno definisanih nadležnosti, dokumentacija o javnim nabavkama dostupna svima"</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/danilo-jerinic-direktor-kompanije-expo-2027-obavljamo-aktivnosti-u-okviru-jasno/m8bmk58" />
+  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/d4fd22ce</id>
+  <title>Чланак у архиви: Izjasnite se i postupite povodom neetičnog delovanja dr Marka Lensa</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/otvoreno-pismo-profesora-medicinskog-fakulteta/" />
+  <summary type="text">Датум: 2026-11-13. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/42661b7d</id>
+  <title>Чланак у архиви: Zaposlenima u Zavodu za biocide nisu isplaćene plate 2 meseca</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/zaposlenima-u-zavodu-za-biocide-nisu-isplacene-plate-dva-meseca/" />
+  <summary type="text">Датум: 2026-11-13. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/5db792e6</id>
+  <title>Чланак у архиви: Poverenje i razrešenje: Koji su zakonski koraci pri razrešenju direktora BIA</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/poverenje-i-razresenje-koji-su-zakonski-koraci-pri-razresenju-direktora-bia/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/584d9e65</id>
+  <title>Чланак у архиви: Branko Stamenković: Kako je nastala paralelna struktura u tužilaštvu</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/d5398198</id>
+  <title>Чланак у архиви: Studentska lista: Nova vlada Srbije će hitno predstaviti mere za stabilizaciju Idea marketa</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/studentska-lista-nova-vlada-srbije-ce-hitno-predstaviti-mere-za-stabilizaciju-idea-marketa/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/086d4138</id>
+  <title>Чланак у архиви: Afera „Zastava servis” godinama potresa Kragujevac</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/slucaj-zastava-servis-afera-koja-godinama-potresa-kragujevac/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/6bf60cda</id>
+  <title>Чланак у архиви: Univerzitet u Severnoj Mitrovici odbacuje optužbe nastavnika za politički uticaj</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-univerzitet-severna-mitrovica-politicki-uticaj/33891626.html" />
+  <summary type="text">Датум: 2026-11-05. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/5359a21b</id>
+  <title>Чланак у архиви: Uhapšen komandant SAJ-a Igor Žmirić - KRIK</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/uhapsen-komandant-saj-a-igor-zmiric/" />
+  <summary type="text">Датум: 2026-11-04. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

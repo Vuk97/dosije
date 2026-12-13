@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/krusevac-gasic-family-contracts.xml</id>
+ <title>Досије: Крушевац: уговори градске управе са породичним фирмама градоначелника</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/krusevac-gasic-family-contracts.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/8854970c</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, БИРН и ЦИНС објавили су у мају 2015. истраживање о уговорима Крушевца са фирмама Гашићеве породице, које је Агенција касније потврдила својим реш…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=4" />
+  <summary type="text">Датум: 2015-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/d20a48ee</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, који се позива на решење Агенције, Гашић је као градоначелник закључио други уговор са фирмом ADD Production, у власништву своје супруге.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2014-02-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/ad8154b6</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, који се позива на решење Агенције, Градска управа Крушевца закључила је уговор са фирмом BNZ Higijenic, чији је сувласник градоначелников син.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/caa23108</id>
+  <title>Нов догађај у предмету: Према БИРН-у (28. септембар 2015), Агенција за борбу против корупције утврдила је да је Гашић као градоначелник био у сукобу интереса због четири уговора са фи…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=5" />
+  <summary type="text">Датум: 2015-09. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/8c146b1f</id>
+  <title>Нов догађај у предмету: Градска управа закључила је уговор са BNZ-Higijenic.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2014-03-03. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/3d54a1e4</id>
+  <title>Нов догађај у предмету: Гашић је као градоначелник потписао уговоре са ADD Production, фирмом своје супруге.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2013. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krusevac-gasic-family-contracts/00bf29f6</id>
+  <title>Стање предмета: Агенција утврдила повреду и изрекла меру јавног објављивања; датум одлуке није наведен у отвореном тексту</title>
+  <updated>2015-09-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts" />
+  <summary type="text">Датум: 2015-09-28.</summary>
+ </entry>
+</feed>

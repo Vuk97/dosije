@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2757.xml</id>
+ <title>Досије: Агенција за осигурање депозита</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2757.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2757" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/9c7e8e89</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Привредни суд у Београду покренуо је ликвидацију АЛТА лизинга, а за ликвидационог управника одређена је Агенција за осигурање депозита.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-20. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/74f48d33</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: НБС је донела решење о одузимању дозволе за финансијски лизинг друштву АЛТА лизинг, према Вечерњим новостима и Алу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-17. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/05224c7e</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Народна банка Северне Македоније објавила је поступак продаје 95,3 одсто акција АЛТА банке Битољ, чији је власник АЛТА банка Београд у стечају; прв…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/83de2ac7</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Исплата осигураних депозита преко Поштанске штедионице почела је 13. новембра 2026. на 57 локација, наводи НС Репортер; до 17. новембра исплаћено ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-13. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/d1290fdf</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Привредни суд у Београду покренуо је стечај и именовао Агенцију за осигурање депозита за стечајног управника; исплата осигураних депозита до 50.000…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-03. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/c5c07f9e</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: По налогу ТОК-а приведен је власник банке са још две особе, због сумње на износење новца из трезора, наводе БИРН и N1 БиХ.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/3ead2810</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према Времену, НБС је 2. новембра 2026. одузела дозволу за издавање електронског новца и пружање платних услуга друштву Alta Group DOO Београд, ран…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-02. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/bcfdc449</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према НС Репортеру, Централна банка Црне Горе одузела је дозволу за платне услуге друштву Alta Pay Group из Подгорице, а Народна банка Северне Маке…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/88ba96de</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Према НС Репортеру, Виши суд у Београду одредио је притвор до 30 дана власнику банке и двојици запослених због опасности од утицаја на сведоке и по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/1244bcbc</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Извршни одбор НБС одузео је банци дозволу за рад; полиција је истог дана почела претрес банке, који је према N1 БиХ трајао више од 30 сати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-31. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/f80d6ef8</id>
+  <title>Чланак у архиви: Privredni sud u Beogradu pokrenuo postupak likvidacije nad Alta lizingom</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462069/privredni-sud-u-beogradu-pokrenuo-postupak-likvidacije-nad-alta-lizingom" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/f25a1132</id>
+  <title>Чланак у архиви: Poštanska štedionica: Isplaćeno više od 40 odsto osiguranih depozita Alta banke u dinarima i evrima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-40-odsto-osiguranih-depozita-alta-banke-u-dinarima-i-evrima" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/f19d0131</id>
+  <title>Чланак у архиви: Клијентима „Алта банке” исплаћено више од 91 милион евра и скоро шест милијарди динара</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804841/klijentima-alta-banke-isplaceno-vise-od-91-milion-evra-i-skoro-sest-milijardi-dinara" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/ed120698</id>
+  <title>Чланак у архиви: NBS: Fič ponovo potvrdio pozitivan izgled Srbije za dobijanje investicionog rejtinga</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130019/fic-ponovo-potvrdio-pozitivan-izgled-srbije-za-dobijanje-investicionog-rejtinga" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/e92e961a</id>
+  <title>Чланак у архиви: Pokrenuta likvidacija ALTA Leasinga, poverioci imaju 90 dana za prijavu potraživanja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130024/alta-leasing-ide-u-likvidaciju" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/dcd09b70</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Isplaćeno 42,71 odsto osiguranih depozita Alta banke u stečaju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462059/banka-postanska-stedionica-isplaceno-4271-odsto-osiguranih-depozita-alta-banke-u-stecaju" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/caf94e6a</id>
+  <title>Чланак у архиви: Pokrenuta likvidacija i Alta leasinga: NBS im oduzela dozvolu zbog Alta banke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/pokrenuta-likvidacija-i-alta-leasinga-nbs-im-oduzela-dozvolu-zbog-alta-banke/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/c289c635</id>
+  <title>Чланак у архиви: Posle Alta banke, i "Alta lizing" u postupku likvidacije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064690/posle-alta-banke-i-alta-lizing-u-postupku-likvidacije.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/b24c07ab</id>
+  <title>Чланак у архиви: Alta leasing u likvidaciji: Ugovori klijenata ostaju na snazi, rate se plaćaju na novi račun</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/alta-leasing-u-likvidaciji-ugovori-klijenata-ostaju-na-snazi-rate-se-placaju-na-novi-racun" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/aa49c8db</id>
+  <title>Чланак у архиви: Покренута ликвидација „Алта Лизинга” након одузимања дозволе за рад</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804832/pokrenuta-likvidacija-alta-lizinga-nakon-oduzimanja-dozvole-za-rad" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/a223b260</id>
+  <title>Чланак у архиви: Važno obaveštenje za sve klijente Alta Leasinga: Pokrenuta likvidacija, ali obaveze ostaju na snazi - evo šta se dešava sa ugovorima i šta korisnici moraju da…</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/biz/vesti/vazno-obavestenje-za-sve-klijente-alta-leasinga-pokrenuta-likvidacija-ali-obaveze-ostaju-na-snazi-evo-sta-se-desava-sa-ugovorima-i-sta-korisnici-moraju-da-znaju-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/852ef432</id>
+  <title>Чланак у архиви: Nemar koji bi mogao da košta 740 miliona evra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/alta-banka-uzroci-i-posledice-propasti/" />
+  <summary type="text">Датум: 2026-11-21. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/7604910e</id>
+  <title>Чланак у архиви: Nemačka auto-industrija u krizi: Šta određuje opstanak automobilske proizvodnje</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129941/kriza-i-reforme-u-auto-industriji-zasto-nemacka-zaostaje-za-konkurencijom" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/56e13b69</id>
+  <title>Чланак у архиви: Ako sada primate penziju od 65.000 dinara, evo koliko će vam tačno leći na račun posle povećanja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130047/kolika-ce-vam-biti-penzija-posle-povisice-od-75-odsto-ako-sada-primate-65000-dinara" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/50e7e3b6</id>
+  <title>Чланак у архиви: Agencija za osiguranje depozita: Svi ugovori klijenata Alta Leasing ostaju na snazi bez obzira na likvidaciju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130078/aod-svi-ugovori-klijenata-kompanije-alta-leasing-ostaju-vazeci-uprkos-likvidaciji" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/4dc70648</id>
+  <title>Чланак у архиви: Isplata depozita Alta banke u toku: Poštanska štedionica objavila koliko je novca vraćeno klijentima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/isplata-depozita-alta-banke-u-toku-postanska-stedionica-objavila-koliko-je-novca-vraceno-klijentima" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/4755ee73</id>
+  <title>Чланак у архиви: Уговори Алта лизинга остају важећи упркос ликвидацији, рате се редовно отплаћују</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804917/ugovori-alta-lizinga-ostaju-vazeci-uprkos-likvidaciji-rate-se-redovno-otplacuju" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/3d3a86f9</id>
+  <title>Чланак у архиви: Forbes pregled nedelje: Ko će se naplatiti kroz srečaj Alta banke, a ko se može osloboditi plaćanja članarine za PKS</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/forbes-pregled-nedelje-ko-ce-se-naplatiti-kroz-srecaj-alta-banke-a-ko-se-moze-osloboditi-placanja-clanarine-za-pks/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/3462120f</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Isplaćeno 42,71 odsto osiguranih depozita Alta banke u stečaju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130028/bps-dosad-isplatila-4271-odsto-osiguranih-depozita-alta-banke-u-stecaju" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/26f26c4a</id>
+  <title>Чланак у архиви: NBS: Agencija Fič potvrdila pozitivne izglede da Srbija dobije investicioni kreditni rejting</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462111/nbs-agencija-fic-potvrdila-pozitivne-izglede-da-srbija-dobije-investicioni-kreditni-rejting" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/22f98147</id>
+  <title>Чланак у архиви: POSLE BANKE, GASI SE I LIZING: Pokrenuta likvidacija Alta lizinga, NBS oduzela dozvolu za rad</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673391/posle-banke-gasi-lizing-pokrenuta-likvidacija-alta-lizinga-nbs-oduzela-dozvolu-rad" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/097a86a1</id>
+  <title>Чланак у архиви: Klijentima Alta banke isplaćeno više od 90 miliona evra: Evo ko ima pravo na novac i kako da ga dobije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/biznis/vesti/784664/banka-postanska-stedionica-isplata-novca" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/094207fc</id>
+  <title>Чланак у архиви: ISPLAĆENA GOTOVO POLOVINA DEPOZITA ALTA BANKE: Poštanska štedionica klijentima dosad podelila 5,87 milijardi dinara i 91,23 miliona evra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673312/isplacena-gotovo-polovina-depozita-alta-banke-postanska-stedionica-klijentima-dosad-podelila-5-87-milijardi-dinara-91-23-miliona-evra" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/450c2a5d</id>
+  <title>Чланак у архиви: Kako i do kada štediše Alta banke mogu da podignu novac: Slobodno još 14.200 termina</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/isplata-depozita-alta-banke-slobodno-jos-14200-termina/5p87ptf" />
+  <summary type="text">Датум: 2026-11-20. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/1cba55fa</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Novac u Alta banci tek treba pronaći: Ko će se naplatiti kroz stečaj i koliko će sve trajati</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-novac-u-alta-banci-tek-treba-pronaci-ko-ce-se-naplatiti-kroz-stecaj-i-koliko-ce-sve-trajati/" />
+  <summary type="text">Датум: 2026-11-20. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/a8de5a6b</id>
+  <title>Чланак у архиви: Deponenti Alta banke mogu da podnesu reklamacije i zahtevaju potvrde za isplatu depozita</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129817/gradani-mogu-da-uloze-reklamacije-zbog-isplate-depozita-alta-banke" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/8d326e83</id>
+  <title>Чланак у архиви: Agencija za osiguranje depozita objavila gde se mogu podneti primedbe u vezi sa isplatom depozita Alta banke</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/agencija-primedbe-u-vezi-sa-isplatom-depozita-alta-banke-mogu-se-podneti-toj-banci-banci-postanska-stedionica-i-u-agenciji-za-osiguranje-depozita" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/e7be937f</id>
+  <title>Чланак у архиви: Narodna banka: Oduzimanje dozvole za rad Alta banci neće ugroziti stabilnost bankarskog sistema Srbije</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129705/nbs-bankarski-sistem-stabilan-uprkos-oduzimanju-dozvole-alta-banci" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/b39d92c6</id>
+  <title>Чланак у архиви: Alta lizing: Šta će biti sa vozilima Hitne pomoći</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/alta-lizing-poslovi-sa-drzavom-hitna-pomoc-sanitetska-vozila/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/a85ba0ec</id>
+  <title>Чланак у архиви: Deponenti Alta banke zahteve za potvrde mogu podneti svakog radnog dana od 9 do 15 časova</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129716/deponenti-alta-banke-mogu-do-potvrda-za-isplatu-depozita-radnim-danima-od-9-do-15-casova" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/049bcc07</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Isplaćena petina depozita Alta banke</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129689/isplacena-petina-depozita-klijentima-alta-banke" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/ce11ba7d</id>
+  <title>Чланак у архиви: Deponentima Alta banke isplaćeno 32,8 miliona evra i 1,98 milijardi dinara</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/deponentima-alta-banke-isplaceno-328-miliona-evra-i-198-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-17. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/c87fc685</id>
+  <title>Чланак у архиви: Agencija za osiguranje depozita: Prijave ne konkurs za poverenika u postupku stečaja nad Alta bankom do 20. novembra</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/agencija-za-osiguranje-depozita-prijave-ne-konkurs-za-poverenika-u-postupku-stecaja-nad-alta-bankom-do-20-novembra" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/c48dc975</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Nastavlja se isplata osiguranih depozita deponentima Alta banke u stečaju</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/banka-postanska-stedionica-nastavlja-se-isplata-osiguranih-depozita-deponentima-alta-banke-u-stecaju" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/a39385cd</id>
+  <title>Чланак у архиви: Odgovor v.d. direktorke Agencije za osiguranje depozita povodom teksta u Forbes Srbija</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/odgovor-v-d-direktorke-agencije-za-osiguranje-depozita-povodom-teksta-u-forbes-srbija/" />
+  <summary type="text">Датум: 2026-11-17. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/7b47769e</id>
+  <title>Чланак у архиви: Alta banka: Krediti povezani sa direktorkom Agencije za osiguranje depozita</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/alta-banka-ljubica-pantelic-krediti-sukob-interesa/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/28bc5094</id>
+  <title>Чланак у архиви: OTKRIVAMO Direktorka Agencije za osiguranje depozita porodično povezana sa kreditima od 1,6 miliona evra u Alta banci: Sukob interesa ili ne?</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/otkrivamo-direktorka-agencije-za-osiguranje-depozita-porodicno-povezana-sa-kreditima-od-16-miliona-evra-u-alta-banci-sukob-interesa-ili-ne/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/b0b97aed</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Produžen rad zbog isplate depozita Alta banke, termin zakazalo 16.450 klijenata</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/banka-postanska-stedionica-produzen-rad-zbog-isplate-depozita-alta-banke-termin/4mt6466" />
+  <summary type="text">Датум: 2026-11-13. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/ae3b949c</id>
+  <title>Чланак у архиви: POČELA ISPLATA KLIJENTIMA ALTA BANKE! Već 14.500 ljudi zakazalo termin: Evo gde možete da podignete novac do 50.000 evra i koja dokumenta su vam OBAVEZNA</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/isplata-depozita-klijentima-alta-banke-do-50000-evra-spisak-ekspozitura-postanske/k0ml126" />
+  <summary type="text">Датум: 2026-11-13. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2757/9b7e0403</id>
+  <title>Чланак у архиви: Macurin brat kupio vilu kreditom ALTA banke | BIRN</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/firma-macurinog-brata-kupila-vilu-na-dedinju-kreditom-alta-banke/" />
+  <summary type="text">Датум: 2026-11-13. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

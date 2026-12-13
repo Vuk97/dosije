@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/karic-mobtel-parallel-proceedings.xml</id>
+ <title>Досије: Поступци против Богољуба Карића у вези са Мобтелом</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/karic-mobtel-parallel-proceedings.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/71eab5b4</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, за Карићем је расписана потерница; две недеље касније покренута је друга истрага о наводно увећаној вредности улога БК Трејда у Мобтелу.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=1" />
+  <summary type="text">Датум: 2006-02-04. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/b3086e57</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, тадашње Окружно јавно тужилаштво у Београду покренуло је прву истрагу против Карића због наводног извлачења новца из Мобтела.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=0" />
+  <summary type="text">Датум: 2006-01-17. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/051d718f</id>
+  <title>Нов догађај у предмету: Тужилаштво је обуставило посебну истрагу о оснивачком улогу у Мобтелу након што вештачење није утврдило противправну корист од опреме БК Трејда.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=4" />
+  <summary type="text">Датум: 2016-12-27. Извор: Radio Television of Serbia (RTS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/c80e3426</id>
+  <title>Нов догађај у предмету: Суд је обуставио гоњење због застарелости.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=3" />
+  <summary type="text">Датум: 2016-01. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/5f94d6ac</id>
+  <title>Нов догађај у предмету: Карић је оптужен за наводно извлачење новца из Мобтела; оптужба је преквалификована 2013.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=2" />
+  <summary type="text">Датум: 2010-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/karic-mobtel-parallel-proceedings/41541ab6</id>
+  <title>Стање предмета: Одвојени поступци окончани по различитим основама; нема утврђеног ослобађања након суђења</title>
+  <updated>2016-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings" />
+  <summary type="text">Датум: 2016-12-27.</summary>
+ </entry>
+</feed>

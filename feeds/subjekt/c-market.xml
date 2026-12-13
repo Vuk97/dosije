@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/c-market.xml</id>
+ <title>Досије: Ц маркет а.д. Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/c-market.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/c-market" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/985e0a56</id>
+  <title>Нов извор: C MARKET</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/cmarket" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/4635e4db</id>
+  <title>Нов извор: DOSIJE C MARKET Kako je propala jedna od najvećih istraga sporne privatizacije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/ekonomija/dosije-c-market-kako-je-propala-jedna-od-najvecih-istraga-sporne-privatizacije/vbl0l9z" />
+  <summary type="text">Датум: 2016-09-02. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/62c186ef</id>
+  <title>Догађај у повезаном предмету: Ц маркет: преузимање акција и обустављена провера: Према документу до којег је дошао Блиц, одлучено је да нема основа за покретање кривичног поступка.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=2" />
+  <summary type="text">Датум: 2013-08-30. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/fb774b50</id>
+  <title>Функција или улога: Фирма Primer C стекла је 74,5 одсто акција према хронологији ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/cmarket" />
+  <summary type="text">Датум: 2005-12-07. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/0953bd52</id>
+  <title>Догађај у повезаном предмету: Ц маркет: преузимање акција и обустављена провера: Primer C је преузео 74,5 одсто акција, према хронологији ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=1" />
+  <summary type="text">Датум: 2005-12-07. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/c-market/0106aa70</id>
+  <title>Догађај у повезаном предмету: Ц маркет: преузимање акција и обустављена провера: Потписан је меморандум о разумевању око акција малих акционара, према ЦИНС-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=0" />
+  <summary type="text">Датум: 2005-08-19. Извор: ЦИНС.</summary>
+ </entry>
+</feed>

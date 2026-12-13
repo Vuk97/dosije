@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/hip-azotara.xml</id>
+ <title>Досије: ХИП Азотара Панчево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/hip-azotara.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/hip-azotara" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/e005c490</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Према ЦИНС-у, који преноси саопштење МУП-а, ухапшени су Драган Ђурић и још двојица одговорних лица фирми због сумње на злоупотребе при набавци субве…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=3" />
+  <summary type="text">Датум: 2014-07-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/6146943a</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Према ЦИНС-у, који преноси изјаву специјалног тужиоца РТС-у, бивши министар пољопривреде Саша Драгин приведен је са још осам особа због сумње да је…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=1" />
+  <summary type="text">Датум: 2012-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/51e2fd1e</id>
+  <title>Нов извор: Донете одлуке: Саша Драгин и др.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://bg.ap.sud.rs/tekst/433/donete-odluke.php" />
+  <summary type="text">Датум: 2026-05-06. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/da2b91f6</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Апелациони суд у Београду објавио је 6. маја 2026. сажетак одлуке од 6. марта 2026. у предмету Саша Драгин и др. Објава потврђује судску радњу у пре…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=5" />
+  <summary type="text">Датум: 2026-03-06. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/a5b414fd</id>
+  <title>Нов извор: Presuda u slučaju "Azotara": Oslobođen optužbe nekadašnji ministar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/aktuelno/154538/presuda-u-slucaju-azotara-osloboden-optuzbe-nekadasnji-ministar/vest" />
+  <summary type="text">Датум: 2025-01-23. Извор: Еуроневс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/59c8cbe7</id>
+  <title>Функција или улога: Изречена је првостепена пресуда; жалбе су биле дозвољене.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/srbija/aktuelno/154538/presuda-u-slucaju-azotara-osloboden-optuzbe-nekadasnji-ministar/vest" />
+  <summary type="text">Датум: 2025-01-23. Извор: Еуроневс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/270e4c53</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Првостепеном пресудом Драгин је ослобођен, 19 лица осуђено, а оптужба за двоје одбијена.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=4" />
+  <summary type="text">Датум: 2025-01-23. Извор: Еуроневс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/09c3c606</id>
+  <title>Нов извор: AZOTARA</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/azotara" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/124c114b</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Тужилаштво је подигло једну од три оптужнице у предмету продаје ђубрива.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=2" />
+  <summary type="text">Датум: 2013-05-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/84d96418</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Почетни период продаја обухваћених оптужницом, према извештају ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=0" />
+  <summary type="text">Датум: 2009-07-01. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/30207dcd</id>
+  <title>Чланак у архиви: OTKRIVAMO Američka kompanija zbog Azotare pisala Vučićevom šefu kabineta: Forbes Srbija imao uvid u prepisku</title>
+  <updated>2026-03-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/otkrivamo-americka-kompanija-zbog-azotare-pisala-vucicevom-sefu-kabineta-forbes-srbija-imao-uvid-u-prepisku/" />
+  <summary type="text">Датум: 2026-03-12. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/20e07b33</id>
+  <title>Чланак у архиви: SAZNAJEMO Obrisana zaloga na Azotari, Amerikanci pokrenuli novi sudski postupak</title>
+  <updated>2026-03-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/saznajemo-obrisana-zaloga-na-azotari-amerikanci-pokrenuli-novi-sudski-postupak/" />
+  <summary type="text">Датум: 2026-03-05. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/77dfa9a9</id>
+  <title>Чланак у архиви: Dragan Đurić ponovo uhapšen</title>
+  <updated>2014-07-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/dragan-djuric-ponovo-uhapsen/" />
+  <summary type="text">Датум: 2014-07-11. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

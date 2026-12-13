@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ministry-agriculture-environment.xml</id>
+ <title>Досије: Министарство пољопривреде и заштите животне средине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ministry-agriculture-environment.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ministry-agriculture-environment" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/eea0be98</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: ЦИНС је објавио истраживање да је уговор прекршен од почетка, а раскинут тек после више од две године, док је инвестиција од преко тр…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=5" />
+  <summary type="text">Датум: 2019-07-19. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/b30f097c</id>
+  <title>Нов извор: Multimillion Investment by a Public Official’s Son Falls Through</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/multimillion-investment-by-a-public-officials-son-falls-through/" />
+  <summary type="text">Датум: 2019-07-19. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/f9464dc3</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: Према ЦИНС-у, његови новинари су на парцели код Пожежена у марту 2019. затекли необрађено земљиште, без трага најављене електране; фи…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=4" />
+  <summary type="text">Датум: 2019-03. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/ad6a6ee5</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: Министарство је раскинуло уговор јер компанија није прибавила енергетску дозволу; навело је да није било упознато са незаконитошћу и…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=3" />
+  <summary type="text">Датум: 2019-01. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/0e06fdb6</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: Према ЦИНС-у, директор и сувласник Д&amp;Д Енерџија потписао је са тадашњим министарством пољопривреде уговор о закупу више од 140 хектар…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=2" />
+  <summary type="text">Датум: 2016-12. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/587802ee</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: Према ЦИНС-у, на дан расписивања конкурса за закуп земљишта фирма Д&amp;Д Енерџи још није постојала; основана је и пријавила се последњег…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=1" />
+  <summary type="text">Датум: 2016-09-01. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/0fcb648e</id>
+  <title>Догађај у повезаном предмету: Велико Градиште: закуп државног земљишта за неизграђену биомасну електрану: Расписан је конкурс посебно намењен закупу земљишта за биомасну електрану; Д&amp;Д Енерџи је била једини понуђач.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veliko-gradiste-biomass-land-lease?dogadjaj=0" />
+  <summary type="text">Датум: 2016-09. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-agriculture-environment/f4b89d00</id>
+  <title>Чланак у архиви: Eksploatacija šljunka: državi dužni preko pet miliona evra - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2015-01-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/eksploatacija-sljunka-drzavi-duzni-preko-pet-miliona-evra/" />
+  <summary type="text">Датум: 2015-01-14. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

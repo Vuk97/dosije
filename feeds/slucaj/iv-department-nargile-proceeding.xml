@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/iv-department-nargile-proceeding.xml</id>
+ <title>Досије: Инспектори IV одељења: поступак поводом инцидента са изнајмљеним наргилама</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/iv-department-nargile-proceeding.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/iv-department-nargile-proceeding" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/iv-department-nargile-proceeding/fd03f37c</id>
+  <title>Стање предмета: Суђење у току; доказни поступак настављен 2026-04-29</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/iv-department-nargile-proceeding" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/iv-department-nargile-proceeding/c9e49bc2</id>
+  <title>Нов догађај у предмету: Настављено је извођење доказа; није било завршних речи или пресуде.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/iv-department-nargile-proceeding?dogadjaj=1" />
+  <summary type="text">Датум: 2026-04-29. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/iv-department-nargile-proceeding/3f572390</id>
+  <title>Нов догађај у предмету: БИРН наводи да је оптужни предлог поднет два дана пре Исаковљевог сведочења у Јовањици. Н1 је раније датум повезао са даном сведочења и пренео да је Више јавно…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/iv-department-nargile-proceeding?dogadjaj=0" />
+  <summary type="text">Датум: 2023-09-04. Извор: BIRN Srbija.</summary>
+ </entry>
+</feed>

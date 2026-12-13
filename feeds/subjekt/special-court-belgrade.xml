@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/special-court-belgrade.xml</id>
+ <title>Досије: Специјални суд у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/special-court-belgrade.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/special-court-belgrade" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/d6ee06e2</id>
+  <title>Нов извор: Ekskluzivno: Nove Skaj prepiske - Andrej glavni, kume</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/ekskluzivno-skaj-prepiske-andrej-glavni-kume/" />
+  <summary type="text">Датум: 2026-10-22. Извор: Radar.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/9417c4e6</id>
+  <title>Нов извор: Presuda Šariću ni posle godinu dana nije stigla u Apelacioni sud</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/presuda-saricu-ni-posle-godinu-dana-nije-stigla-u-apelacioni-sud/" />
+  <summary type="text">Датум: 2026-04-08. Извор: KRIK, reporting confirmations from the Appeals Court and Higher Court in Belgrade.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/602f94ea</id>
+  <title>Нов извор: Укинута пресуда Дијани Хркаловић, наложено да се суђење понови</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/pretraga/tagStories.html?tag=dijana-hrkalovic&amp;tagId=32270" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/e7d3f1a2</id>
+  <title>Нов извор: Одбрана и тужилаштво тражили да се понови суђење Хркаловићевој и осталим окривљенима</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5806100/sudjenje-dijani-hrkalovic.html" />
+  <summary type="text">Датум: 2025-10-14. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/166ad5b6</id>
+  <title>Нов извор: Republic of Serbia Questionnaire Answers: Organized Crime</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://track.unodc.org/uploads/documents/UNCAC/WorkingGroups/workinggroup4/2025-June-17-20/Contributions-Organized-Crime/Serbia_EN.pdf" />
+  <summary type="text">Датум: 2025-06-17. Извор: Република Србија, допринос UNODC-у.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/a50d76fe</id>
+  <title>Нов извор: Šariću šest godina zatvora za pokušaj diskreditacije svedoka saradnika</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/saricu-sest-godina-zatvora-za-pokusaj-diskreditacije-svedoka-saradnika/" />
+  <summary type="text">Датум: 2025-04-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/74bb668a</id>
+  <title>Нов извор: Rights groups denounce acquittal of former Serbian security officers accused of killing a journalist</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/8129c7fcb0974ebe927d484587d818b9" />
+  <summary type="text">Датум: 2024-02-03. Извор: Associated Press.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/5a3c9a05</id>
+  <title>Нов извор: Potvrđena optužnica protiv Belivukove grupe</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4551936/potvrdjena-optuznica-protiv-belivukove-grupe.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/839c83a5</id>
+  <title>Нов извор: Калинићу и Симовићу потврђене казне од по 30 година затвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/161656/kalinicu-i-simovicu-potvrdjene-kazne-od-po-30-godina-zatvora.php" />
+  <summary type="text">Датум: 2011-10-24. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/2781d3f1</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: Након одобреног поновног поступка, суд је поново потврдио казне од по 30 година за Калинића и Симовића.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=2" />
+  <summary type="text">Датум: 2011-10-24. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/25e41bd6</id>
+  <title>Нов извор: Presude carinskoj mafiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/867482/.html?print=true" />
+  <summary type="text">Датум: 2011-06-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/48d195bc</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: После права на поступак у трећем степену због максималне казне, Врховни суд је одбио жалбе одбране Улемека и Јовановића; извори од 24.11.…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=1" />
+  <summary type="text">Датум: 2009-11-24. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/22ee6bc9</id>
+  <title>Нов извор: Врховни суд потврдио казне Улемеку и Јовановићу за убиство Ђинђића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/113228/Hronika/Vrhovni-sud-potvrdio-kazne-Ulemeku-i-Jovanovicu-za-ubistvo-Dindica" />
+  <summary type="text">Датум: 2009-11-24. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/105dfd95</id>
+  <title>Нов извор: Maksimalne kazne za Đinđićeve ubice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/321231/.html?print=true" />
+  <summary type="text">Датум: 2009-11-24. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/f5a2dffb</id>
+  <title>Нов извор: Supreme Court verifies sentences for murder of Prime Minister Djindjic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/52131/supreme-court-verifies-sentences-for-murder-of-prime-minister-djindjic.php" />
+  <summary type="text">Датум: 2008-12-29. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/3139f097</id>
+  <title>Нов извор: Assassins of prime minister Zoran Djindjic get maximum sentence</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/34291" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/222a429f</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: Суд је осудио дванаест лица; Улемек је осуђен за организовање убиства, а Јовановић за пуцање на премијера.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=0" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/1a9355db</id>
+  <title>Функција или улога: Изречена је пресуда против чланова групе осуђених за убиство премијера Зорана Ђинђића.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/34291" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/424736e7</id>
+  <title>Нов извор: Arrest of customs officers to clear up frauds in customs sector</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/29436/arrest-of-customs-officers-to-clear-up-frauds-in-customs-sector.php" />
+  <summary type="text">Датум: 2006-11-28. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/e20cbe9e</id>
+  <title>Нов извор: Zakazana suđenja</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://bg.ap.sud.rs/tekst/432/zakazana-sudjenja.php" />
+  <summary type="text">Датум није наведен. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/7a9cdcb7</id>
+  <title>Чланак у архиви: Subotić oslobođen zbog novih dokaza i zastarelosti</title>
+  <updated>2014-07-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/subotic-oslobodjen-zbog-novih-dokaza-i-zastarelosti/" />
+  <summary type="text">Датум: 2014-07-18. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

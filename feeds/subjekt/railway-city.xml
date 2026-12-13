@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/railway-city.xml</id>
+ <title>Досије: „Рејлвеј Сити“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/railway-city.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/railway-city" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/0b2d601b</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, пошто је пропао тендер расписан у јулу, Инфраструктура железнице Србије покренула је нову набавку извођача за са…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-24. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/4d373a9f</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, део запослених Телекома већ је у јулу пресељен у зграде на плочи станице, а Дунав осигурање најавило је селидбу…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=2" />
+  <summary type="text">Датум: 2025-07-23. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/b5a402d3</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Forbes Србија је 22. јула 2025. објавио да алманах Београдчвора из 2014. наводи да је плоча станице статички предвиђена за око 14.000…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=1" />
+  <summary type="text">Датум: 2025-07-22. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/9e2abb42</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Према Forbes Србији, који наводи одговор Телекома, за објекат D1 у пословном комплексу станице Београд центар, чији је власник Телеко…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=0" />
+  <summary type="text">Датум: 2025-06-12. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/a9af359f</id>
+  <title>Нов извор: Инфраструктура железнице Србије се коначно огласила о Прокопу, тврде да је безбедан и „демантују“ уговор</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/infrastruktura-zeleznice-srbije-se-konacno-oglasila-o-prokopu-tvrde-da-je-bezbedan-i-demantuju-ugovor" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/railway-city/56b16af8</id>
+  <title>Догађај у повезаном предмету: Прокоп: уговорни услов о оцени носивости и спор о безбедности конструкције: Инфраструктура железнице Србије оспорила је тврдњу о искључивом одлучивању инвеститора и навела да је станица безбедна.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/prokop-station-contract-and-structural-oversight?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

@@ -22,7 +22,7 @@ const classify=hash=>{const result=routeValue(hash);return typeof result==='obje
 let promise;
 function load(){
   if(promise)return promise;
-    const pin='08ace1b2cce321db5f39b9102a36262b47bdf2f53c508886f5fb5cc26a18c656', ceiling=98304;
+    const pin='2ca57996cbd4208a3dfadc8ef3aa0053f2a503e380ddbd2e2e846163ee2cd563', ceiling=98304;
     const asset=(tag,attrs)=>new Promise((resolve,reject)=>{
       const node=w.document.createElement(tag);
       for(const [k,v] of Object.entries(attrs))node[k]=v;

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/zemun-clan.xml</id>
+ <title>Досије: Земунски клан</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/zemun-clan.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/zemun-clan" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/839c83a5</id>
+  <title>Нов извор: Калинићу и Симовићу потврђене казне од по 30 година затвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/161656/kalinicu-i-simovicu-potvrdjene-kazne-od-po-30-godina-zatvora.php" />
+  <summary type="text">Датум: 2011-10-24. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/2781d3f1</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: Након одобреног поновног поступка, суд је поново потврдио казне од по 30 година за Калинића и Симовића.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=2" />
+  <summary type="text">Датум: 2011-10-24. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/48d195bc</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: После права на поступак у трећем степену због максималне казне, Врховни суд је одбио жалбе одбране Улемека и Јовановића; извори од 24.11.…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=1" />
+  <summary type="text">Датум: 2009-11-24. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/22ee6bc9</id>
+  <title>Нов извор: Врховни суд потврдио казне Улемеку и Јовановићу за убиство Ђинђића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/113228/Hronika/Vrhovni-sud-potvrdio-kazne-Ulemeku-i-Jovanovicu-za-ubistvo-Dindica" />
+  <summary type="text">Датум: 2009-11-24. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/105dfd95</id>
+  <title>Нов извор: Maksimalne kazne za Đinđićeve ubice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/321231/.html?print=true" />
+  <summary type="text">Датум: 2009-11-24. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/f5a2dffb</id>
+  <title>Нов извор: Supreme Court verifies sentences for murder of Prime Minister Djindjic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/52131/supreme-court-verifies-sentences-for-murder-of-prime-minister-djindjic.php" />
+  <summary type="text">Датум: 2008-12-29. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/60607d8f</id>
+  <title>Функција или улога: Чланови групе су осуђени у предмету убиства премијера.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/34291" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/3139f097</id>
+  <title>Нов извор: Assassins of prime minister Zoran Djindjic get maximum sentence</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/34291" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/zemun-clan/222a429f</id>
+  <title>Догађај у повезаном предмету: Убиство премијера Зорана Ђинђића: осуђујућа пресуда припадницима групе: Суд је осудио дванаест лица; Улемек је осуђен за организовање убиства, а Јовановић за пуцање на премијера.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/djindjic-assassination-zemun-group?dogadjaj=0" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+</feed>

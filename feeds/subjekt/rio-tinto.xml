@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/rio-tinto.xml</id>
+ <title>Досије: Rio Tinto plc</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/rio-tinto.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/rio-tinto" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/ef1bda6c</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Forbes Србији, Рио Тинто је пројекат Јадар ставио у фазу „надзора и одржавања“ и наставио смањење броја запослених у Србији; компанија није желе…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=5" />
+  <summary type="text">Датум: 2026-01-15. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/5f22f830</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Нова.рс, Министарство заштите животне средине објавило је да је издало решење о обиму и садржају студије о процени утицаја за пројекат Јадар; уд…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=4" />
+  <summary type="text">Датум: 2024-11. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/e2ed6291</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Машини и Forbes Србији, Уставни суд је у јулу 2024. утврдио да уредба којом је 2022. укинут просторни план за Јадар није била у складу са Уставо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=2" />
+  <summary type="text">Датум: 2024-07. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/20f1f1ae</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Машини, током новембра и децембра 2021. широм Србије одржани су масовни еколошки протести и блокаде путева са захтевом да се пројекат Јадар обус…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=0" />
+  <summary type="text">Датум: 2021-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/06c9f7a0</id>
+  <title>Нов извор: Rio Tinto – Salami slicing in accordance with “the highest European standards of environmental protection”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://reri.org.rs/en/rio-tinto-salami-slicing-in-accordance-with-the-highest-european-standards-of-environmental-protection/" />
+  <summary type="text">Датум: 2024-10-08. Извор: Regulatorni institut za obnovljivu energiju i životnu sredinu.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/97df6e79</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Министарство је објавило јавни увид у захтев за одређивање обима студије; РЕРИ је тврдио да захтев изоставља прераду и друге делове пројекта.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=3" />
+  <summary type="text">Датум: 2024-09-17. Извор: Regulatorni institut za obnovljivu energiju i životnu sredinu.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/f024338a</id>
+  <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Влада је објавила укидање просторног плана и повезаних управних аката за пројекат Јадар.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jadar-environmental-assessment-scope?dogadjaj=1" />
+  <summary type="text">Датум: 2022-01-20. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/dfecd67b</id>
+  <title>Нов извор: Government revokes spatial plan for Jadar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/183853/government-revokes-spatial-plan-for-jadar.php" />
+  <summary type="text">Датум: 2022-01-20. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rio-tinto/db18fce6</id>
+  <title>Чланак у архиви: OTKRIVAMO Rio Tinto želi i drugi rudnik u Srbiji: Šta rade kod Bora i u kakvim su poslovnim vezama sa Ziđinom</title>
+  <updated>2024-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-rio-tinto-zeli-i-drugi-rudnik-u-srbiji-sta-rade-kod-bora-i-u-kakvim-su-poslovnim-vezama-sa-zidjinom/" />
+  <summary type="text">Датум: 2024-12-26. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

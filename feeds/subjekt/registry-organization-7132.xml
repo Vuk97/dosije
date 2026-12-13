@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-7132.xml</id>
+ <title>Досије: ЈКП зеленило и гробља Смедерево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-7132.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-7132" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/e2955269</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, Градски штаб за ванредне ситуације прогласио је ванредну ситуацију због опасности од заразних болести, је…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-18. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/a5faaad5</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према НС Репортеру, ОЈТ и ПУ у Смедереву саопштили су да су градоначелница, начелница Градске управе и директор ЈКП…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/54c6e21d</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, ЈКП „Зеленило и гробља“ потписало је уговор са приватном фирмом о пријему и депоновању отпада на санитарн…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/62bed6d6</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Према N1, ЈКП „Зеленило и гробља“ затворило је градску депонију у Годомину и почело да одлаже отпад код Радинца, бл…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/75ef4892</id>
+  <title>Чланак у архиви: JKP „Zelenilo i groblja“ Smederevo: Naše ekipe raspoređene na više lokacija, obavlja se prikupljanje otpada</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/jkp-zelenilo-i-groblja-smederevo-nase-ekipe-rasporedene-na-vise-lokacija-obavlja-se-prikupljanje-otpada" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/2460bbba</id>
+  <title>Чланак у архиви: Grad Smederevo: Normalizacija odvoženja komunalnog otpada očekuje se sledeće nedelje</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/grad-smederevo-normalizacija-odvozenja-komunalnog-otpada-ocekuje-se-sledece-nedelje" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/3a80ee60</id>
+  <title>Чланак у архиви: Smederevo: Proglašena vanredna situacija zbog problema sa odlaganjem komunalnog otpada</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/smederevo-proglasena-vanredna-situacija-zbog-problema-sa-odlaganjem-komunalnog-otpada" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7132/4488b18d</id>
+  <title>Нов извор: Имовина и функције: Miroslav Ilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024576-miroslav-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

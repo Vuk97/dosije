@@ -1,0 +1,16 @@
+[data-official-registers] { max-width: 62rem; }
+[data-official-registers] table { width: 100%; border-collapse: collapse; margin-block: 1rem; }
+[data-official-registers] th, [data-official-registers] td { text-align: left; vertical-align: top; padding: .4rem; border-bottom: 1px solid var(--line, currentColor); overflow-wrap: anywhere; }
+[data-official-registers] button { font: inherit; padding: .2rem .5rem; cursor: pointer; }
+[data-official-registers] select, [data-official-registers] input { font: inherit; padding: .35rem; max-width: 100%; }
+.official-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .75rem; margin-block: 1rem; }
+.official-facts div { border: 1px solid var(--line, currentColor); padding: .6rem; }
+.official-facts dt { font-size: .85em; color: var(--muted, inherit); }
+.official-facts dd { margin: 0; font-weight: 700; font-size: 1.15em; }
+.official-bar { background: linear-gradient(to right, color-mix(in srgb, var(--green, #32705b) 30%, transparent) var(--official-share, 0%), transparent var(--official-share, 0%)); }
+.official-map svg { width: 100%; max-width: 30rem; height: auto; display: block; }
+.official-map path { fill: var(--green, #32705b); stroke: var(--ink, currentColor); stroke-width: .4; }
+.official-map figcaption, .official-source { font-size: .9em; color: var(--muted, inherit); }
+.official-panel { border-top: 1px solid var(--line, currentColor); margin-top: 1.5rem; padding-top: 1rem; }
+.official-stations { overflow-x: auto; }
+@media (max-width: 40rem) { [data-official-registers] th, [data-official-registers] td { padding: .3rem .2rem; font-size: .9em; } }

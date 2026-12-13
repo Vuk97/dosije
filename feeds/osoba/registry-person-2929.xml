@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2929.xml</id>
+ <title>Досије: Загорка Доловац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2929.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2929" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/6edbad12</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Према Инсајдеру, Стефановић је поднео кривичну пријаву против председника комисије и дисциплинску пријаву против једног њеног…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-21. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/4ae00bc3</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: ТОК је за N1 потврдио да је по извештају формиран предмет.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/9cab3197</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Више јавно тужилаштво у Београду објавило је анализу извештаја са изјашњењима тужилаца који су поступали у седам предмета, нав…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-16. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/4348b29e</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Врховно јавно тужилаштво објавило је први извештај комисије о раду Вишег тужилаштва у Београду и истог дана га доставило ТОК-у…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-10. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/7178edcb</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Дан после свог изјашњења на извештај комисије, Више тужилаштво у Београду саопштило је да члан комисије Бранко Стаменковић врш…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/3a8f3f19</id>
+  <title>Чланак у архиви: "Nova" piše: U kojim gradovima je najizvesniji pad lokalnih vlasti</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/drustvo/nova-pise-u-kojim-gradovima-je-najizvesniji-pad-lokalnih-vlasti/" />
+  <summary type="text">Датум: 2026-11-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/eea1929d</id>
+  <title>Чланак у архиви: Srbija do 15. januara treba da se izjasni o „zvučnom topu“</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/srbija-evropski-sud-za-ljudska-prava-zvucni-top-vladica-ilic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e589b289</id>
+  <title>Чланак у архиви: Formirani krivični i disciplinski predmeti povodom izveštaja o radu VJT-a u Beogradu: Koji su mogući ishodi?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/formirani-krivicni-i-disciplinski-predmeti-povodom-izvestaja-o-radu-vjt-a-u-beogradu-koji-su-moguci-ishodi" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/c3437cbf</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o zvučnom topu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-zvucnom-topu/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/9883b9fc</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15.januara da se izjasni o slučaju zvučni top</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-posle-izbora-/33889138.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/65003662</id>
+  <title>Чланак у архиви: Evropski sud traži izjašnjenje Srbije o "zvučnom topu": Pravnik ukazao na propuste u istrazi i odgovornost institucija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/evropski-sud-trazi-izjasnjenje-srbije-o-zvucnom-topu-pravnik-ukazao-na-propuste-u-istrazi-i-odgovornost-institucija" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/6352dcdb</id>
+  <title>Чланак у архиви: Vladica Ilić (BCLJP): Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o zvučnom topu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vladica-ilic-bcljp-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-zvucnom-topu" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/21ce51d7</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu Srbiji dao rok da se izjasni o zvučnom topu, bez kazne za policijsku torturu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437136-ilic-sud-u-strazburu-srbiji-dao-rok-da-se-izjasni-o-zvucnom-topu-bez-kazne-za-policijsku-torturu" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/0120b572</id>
+  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o slučaju "zvučni top"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462058/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-slucaju-zvucni-top" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/40394a2c</id>
+  <title>Чланак у архиви: Lojalisti u potrazi za nepostojećim ugledom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/novi-odnos-snaga-tuzilastvo/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/1059e29c</id>
+  <title>Чланак у архиви: SPORNE KЕSE S PAPIRIMA IZA BANOVINE: Pokrajinska uprava tvrdi da se uklanja samo otpad iz štamparije</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/sporne-kese-s-papirima-iza-banovine-pokrajinska-uprava-tvrdi-da-se-uklanja-samo-otpad-iz-stamparije/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/9fb72e8a</id>
+  <title>Чланак у архиви: Stefanović se obraća Savetu Evrope i Evropskoj komisiji zbog VJT</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/stefanovic-savet-evrope-evropska-komisija-izvestaj-vjt/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/90767d0c</id>
+  <title>Чланак у архиви: Glavni tužilac VJT-a u Beogradu Nenad Stefanović najavio obraćanje međunarodnim institucijama zbog nalaza Komisije Vrhovnog tužilaštva</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/glavni-tuzilac-vjt-a-u-beogradu-nenad-stefanovic-najavio-obracanje-medunarodnim-institucijama-zbog-nalaza-komisije-vrhovnog-tuzilastva" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/df0d714f</id>
+  <title>Чланак у архиви: Gde je Milan Radoičić</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/milan-radoicic-zvonko-veselinovic-moskva-srbija-banjska/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/ccae2d2b</id>
+  <title>Чланак у архиви: Komisija Vrhovnog tužilaštva: Nenad Stefanović uspostavio „paratužilački sistem“ - KRIK</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/komisija-vrhovnog-tuzilastva-nenad-stefanovic-uspostavio-paratuzilacki-sistem/" />
+  <summary type="text">Датум: 2026-11-11. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/88239a4f</id>
+  <title>Чланак у архиви: VJT: Izveštaj Komisije VrJT je najbrutalniji vid zastrašivanja</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/vjt-izvestaj-komisije-vrjt-je-najbrutalniji-vid-zastrasivanja-javnih-tuzilaca/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/584d9e65</id>
+  <title>Чланак у архиви: Branko Stamenković: Kako je nastala paralelna struktura u tužilaštvu</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/2df02c8d</id>
+  <title>Чланак у архиви: Anketna komisija nas je upozoravala</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/anketna-komisija-vrhovno-javno-tuzilastvo-vise-javno-tuzilastvo-nenad-stefanovic/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/2dd82c67</id>
+  <title>Чланак у архиви: VJT reagovalo na izveštaj Komisije VrJT: Navodi neutemeljeni</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/vise-javno-tuzilastvo-reagovalo-na-izvestaj-komisije-vrjt-navodi-neutemeljeni/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/fbcf5389</id>
+  <title>Чланак у архиви: Postizborna hapšenja u Srbiji, otvaranje fioka i novi slučajevi</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-hapsenja-posle-izbora/33893970.html" />
+  <summary type="text">Датум: 2026-11-09. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/62506be5</id>
+  <title>Чланак у архиви: Komisija Vrhovnog javnog tužilaštva preuzela 34 predmeta, među njima „Zvučni top“, „Rektorat“ i „Vista Rica“</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/danas-komisija-vrhovnog-javnog-tuzilastva-preuzela-34-predmeta-medu-njima-zvucni-top-rektorat-i-vista-rica/" />
+  <summary type="text">Датум: 2026-11-06. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/a44d64ad</id>
+  <title>Чланак у архиви: Deset dana od izbora</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/deset-dana-od-izbora-ko-je-sve-uhapsen-i-smenjen-i-kako-to-odjednom/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/258ddc70</id>
+  <title>Чланак у архиви: Kako bezbedno razmontirati partijsku tajnu policiju - Vreme</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/kako-bezbedno-razmontirati-partijsku-tajnu-policiju/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/ecd717ec</id>
+  <title>Чланак у архиви: DOLOVAC POKRENULA POLICIJU: Krivično delo iz člana 328. KZ za sve koji uništavaju službene pečate i spise u državnim službama</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/dolovac-pokrenula-policiju-krivicno-delo-iz-clana-328-kz-za-sve-koji-unistavaju-sluzbene-pecate-i-spise-u-drzavnim-sluzbama/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e8fb67b7</id>
+  <title>Чланак у архиви: Sumnje na uništavanje dokumenata u srpskim institucijama na Kosovu: Ko je nadležan da reaguje?</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srpske-institucije-dokumenti-unistavanje/33887517.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/ad81ed30</id>
+  <title>Чланак у архиви: CINS Info kviz #149 - 30.10.2026.</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-149-30-10-2026/" />
+  <summary type="text">Датум: 2026-10-30. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/9b10a2c3</id>
+  <title>Чланак у архиви: Fond PIO u Srbiji: Seckanje materijala uobičajena praksa</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-pio-seckanje-materijala/33887294.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/320976f8</id>
+  <title>Чланак у архиви: Pet dana od pobede Studentske liste: Šta je promenjeno?</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-izbori-promene-vlast/33887447.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e6854dc5</id>
+  <title>Чланак у архиви: 'Nešto neobično se noću dešava': Sumnje povodom iznošenja džakova iz institucija u Srbiji</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/unistavanje-dokumentacije-drzavni-organi-izbori/33886712.html" />
+  <summary type="text">Датум: 2026-10-29. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/da7d47ad</id>
+  <title>Чланак у архиви: MINISTARSTVO PRAVDE APELOVALO NA MEDIJE: Zaustavite širenje tenzija, provere tužilaštava su redovna procedura</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/ministarstvo-pravde-apelovalo-na-medije-zaustavite-sirenje-tenzija-provere-tuzilastava-su-redovna-procedura/" />
+  <summary type="text">Датум: 2026-10-29. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/72f43849</id>
+  <title>Чланак у архиви: Vrhovna tužiteljka Srbije naložila hitne mjere zbog mogućeg uništavanja dokumenata u institucijama</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-vrhovna-tuziteljka-mere/33886729.html" />
+  <summary type="text">Датум: 2026-10-29. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/baad4310</id>
+  <title>Чланак у архиви: NADZOR NAD RADOM TUŽILAŠTVA: Pet tužilaca Vrhovnog javnog tužilaštva dobilo uvid u tražene predmete u Beogradu</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/nadzor-nad-radom-tuzilastva-pet-tuzilaca-vrhovnog-javnog-tuzilastva-dobilo-uvid-u-trazene-predmete-u-beogradu/" />
+  <summary type="text">Датум: 2026-10-28. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/c092a805</id>
+  <title>Функција или улога: Републички јавни тужилац / Републичко Јавно тужилаштво. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2929-zagorka-dolovac" />
+  <summary type="text">Датум: 2022-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e8446c26</id>
+  <title>Нов извор: Имовина и функције: Zagorka Dolovac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2929-zagorka-dolovac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/ec51aef7</id>
+  <title>Чланак у архиви: Prvo bi trebalo demontirati BIA i RTS</title>
+  <updated>2026-10-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/marinika-tepic-prvo-demontirati-bia-i-rts/" />
+  <summary type="text">Датум: 2026-10-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/c14e6c7b</id>
+  <title>Чланак у архиви: Spržena pravda</title>
+  <updated>2026-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/milovan-milivojevic-lucani-sprzena-pravda/" />
+  <summary type="text">Датум: 2026-10-05. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/8cf82ac3</id>
+  <title>Чланак у архиви: Šta znači set pravosudnih zakona koje će vladajuća većina usvojiti: politička odmazda po hitnom postupku</title>
+  <updated>2026-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/sta-znaci-set-pravosudnih-zakona-koje-ce-vladajuca-vecina-usvojiti-politicka-odmazda-po-hitnom-postupku/" />
+  <summary type="text">Датум: 2026-01-20. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/dae67515</id>
+  <title>Чланак у архиви: CINS Info kviz #106 - 26.12.2025.</title>
+  <updated>2025-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-106-26-12-2025/" />
+  <summary type="text">Датум: 2025-12-25. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e0731297</id>
+  <title>Чланак у архиви: CINS Info kviz #81 – 4.7.2025.</title>
+  <updated>2025-07-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-81-4-7-2025/" />
+  <summary type="text">Датум: 2025-07-03. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e8325a16</id>
+  <title>Чланак у архиви: Narodna stranka u Nišu prikuplja potpise za smenu Zagorke Dolovac: „Vreme je da institucije vratimo u okvire zakona“</title>
+  <updated>2025-06-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/narodna-stranka-u-nisu-prikuplja-potpise-za-smenu-zagorke-dolovac-vreme-je-da-institucije-vratimo-u-okvire-zakona/" />
+  <summary type="text">Датум: 2025-06-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/f39f30e5</id>
+  <title>Чланак у архиви: Zbor građana Medijane i buka s Palilulcima</title>
+  <updated>2025-04-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zbor-gradjana-medijane-i-buka-s-palilulcima/" />
+  <summary type="text">Датум: 2025-04-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/f5658d05</id>
+  <title>Чланак у архиви: Anketna komisija: Postupak u Beogradu za pad nadstrešnice pokrenut u cilju kontaminiranja postupka u Novom Sadu</title>
+  <updated>2025-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-postupak-u-beogradu-za-pad-nadstresnice-pokrenut-u-cilju-kontaminiranja-postupka-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-04-02. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/ff6df535</id>
+  <title>Чланак у архиви: Studenti (ne)će pred Zagorku Dolovac</title>
+  <updated>2024-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/studenti-nece-pred-zagorku-dolovac/" />
+  <summary type="text">Датум: 2024-12-26. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/a8e6b001</id>
+  <title>Чланак у архиви: Jovanjica: Apelacija još bez odluke o izdvajanju dokaza | BIRN</title>
+  <updated>2024-01-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/apelacioni-sud-bez-odluke-o-izdvajanju-dokaza-u-slucaju-jovanjica/" />
+  <summary type="text">Датум: 2024-01-12. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2929/e2f9af72</id>
+  <title>Чланак у архиви: KRIK dobitnik specijalnog priznanja za istraživačko novinarstvo</title>
+  <updated>2021-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krik-dobitnik-specijalnog-priznanja-za-istrazivacko-novinarstvo/" />
+  <summary type="text">Датум: 2021-05-07. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/2023-public-resource-promotion.xml</id>
+ <title>Досије: Наводи о страначкој промоцији јавних пројеката у кампањи 2023.</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/2023-public-resource-promotion.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2023-public-resource-promotion" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/2023-public-resource-promotion/8c6c7b65</id>
+  <title>Нов извор: Republic of Serbia Early Parliamentary Elections 17 December 2023: ODIHR Election Observation Mission Final Report</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://odihr.osce.org/sites/default/files/f/documents/1/3/563505_0.pdf" />
+  <summary type="text">Датум: 2024-02-28. Извор: OSCE Office for Democratic Institutions and Human Rights.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/2023-public-resource-promotion/a37bed00</id>
+  <title>Нов догађај у предмету: ЦРТА је описала промотивне објаве о обнови шеталишта, здравствених установа и других јавних пројеката на налозима локалних одбора СНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2023-public-resource-promotion?dogadjaj=0" />
+  <summary type="text">Датум: 2023-11. Извор: CRTA.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/2023-public-resource-promotion/f654291e</id>
+  <title>Стање предмета: ЦРТА-ин завршни извештај објављен у фебруару 2024.</title>
+  <updated>2024-02-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/2023-public-resource-promotion" />
+  <summary type="text">Датум: 2024-02.</summary>
+ </entry>
+</feed>

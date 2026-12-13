@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/azotara-fertilizer-sales.xml</id>
+ <title>Досије: Азотара: продаја регресираног ђубрива и првостепена пресуда</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/azotara-fertilizer-sales.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/e005c490</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, који преноси саопштење МУП-а, ухапшени су Драган Ђурић и још двојица одговорних лица фирми због сумње на злоупотребе при набавци субвенционисаног…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=3" />
+  <summary type="text">Датум: 2014-07-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/6146943a</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, који преноси изјаву специјалног тужиоца РТС-у, бивши министар пољопривреде Саша Драгин приведен је са још осам особа због сумње да је субвенциони…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=1" />
+  <summary type="text">Датум: 2012-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/5430e7b1</id>
+  <title>Стање предмета: Првостепена пресуда из јануара 2025; Апелациони суд донео одлуку 6. марта 2026, исход по жалбама није утврђен</title>
+  <updated>2026-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales" />
+  <summary type="text">Датум: 2026-10-25.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/da2b91f6</id>
+  <title>Нов догађај у предмету: Апелациони суд у Београду објавио је 6. маја 2026. сажетак одлуке од 6. марта 2026. у предмету Саша Драгин и др. Објава потврђује судску радњу у предмету; сам…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=5" />
+  <summary type="text">Датум: 2026-03-06. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/270e4c53</id>
+  <title>Нов догађај у предмету: Првостепеном пресудом Драгин је ослобођен, 19 лица осуђено, а оптужба за двоје одбијена.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=4" />
+  <summary type="text">Датум: 2025-01-23. Извор: Еуроневс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/124c114b</id>
+  <title>Нов догађај у предмету: Тужилаштво је подигло једну од три оптужнице у предмету продаје ђубрива.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=2" />
+  <summary type="text">Датум: 2013-05-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/84d96418</id>
+  <title>Нов догађај у предмету: Почетни период продаја обухваћених оптужницом, према извештају ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=0" />
+  <summary type="text">Датум: 2009-07-01. Извор: ЦИНС.</summary>
+ </entry>
+</feed>

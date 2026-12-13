@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/sartid.xml</id>
+ <title>Досије: Сартид а.д. Смедерево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/sartid.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/sartid" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/dab098ae</id>
+  <title>Нов извор: Posledice ostale, krivičnog dela nema</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/prica/posledice-ostale-krivicnog-dela-nema" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/81cebfa7</id>
+  <title>Догађај у повезаном предмету: Сартид: питања о стечајном поступку и продаји железаре: ЦИНС је Сартид навео међу случајевима у којима је истрага још трајала.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sartid-bankruptcy-sale?dogadjaj=2" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/f99baae7</id>
+  <title>Догађај у повезаном предмету: Сартид: питања о стечајном поступку и продаји железаре: Представници Савета јавно су изложили сумње и питања у вези са стечајем и продајом Сартида.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sartid-bankruptcy-sale?dogadjaj=1" />
+  <summary type="text">Датум: 2004-02-24. Извор: Влада Републике Србије, саопштење о наводима Савета за борбу против корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/66ae4519</id>
+  <title>Нов извор: Elementi korupcije prisutni u stečajnom postupku nad "Sartidom"</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-02/24/343820.html" />
+  <summary type="text">Датум: 2004-02-24. Извор: Влада Републике Србије, саопштење о наводима Савета за борбу против корупције.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/771c8897</id>
+  <title>Функција или улога: Продаја железаре америчкој компанији US Steel према ЦИНС-овом прегледу случајева.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/prica/posledice-ostale-krivicnog-dela-nema" />
+  <summary type="text">Датум: 2003. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sartid/4cb77eab</id>
+  <title>Догађај у повезаном предмету: Сартид: питања о стечајном поступку и продаји железаре: Железара је продата америчком US Steel-у, према ЦИНС-овом прегледу случајева.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sartid-bankruptcy-sale?dogadjaj=0" />
+  <summary type="text">Датум: 2003. Извор: ЦИНС.</summary>
+ </entry>
+</feed>

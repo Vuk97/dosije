@@ -1,8 +1,8 @@
 # Dosije
 
-**Dosije is an open research atlas of public power in Serbia.** It connects people, institutions, companies, money, media and court or administrative cases to dated public sources. Follow a case timeline, inspect a documented relationship, or open the original record. A listing is not an accusation, and an indictment is not a verdict.
+**Dosije is an open investigative site that follows power in Serbia over the years.** It uncovers and connects documented traces of crime, corruption and abuse of power, shows who works with whom (people, companies, public bodies, contracts and money), and links events across years to the actors involved, always with a dated public source. Follow a case timeline, inspect a documented relationship, or open the original record. A listing is not an accusation, and an indictment is not a verdict.
 
-[**Start in English**](https://vuk97.github.io/dosije/en/) · [Open the atlas (Serbian)](https://vuk97.github.io/dosije/) · [Browse cases (Serbian)](https://vuk97.github.io/dosije/share/slucajevi/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Српски](#досије)
+[**Start in English**](https://vuk97.github.io/dosije/en/) · [Open the atlas (Serbian)](https://vuk97.github.io/dosije/) · [Browse cases (Serbian)](https://vuk97.github.io/dosije/share/slucajevi/) · [About the project (Serbian)](https://vuk97.github.io/dosije/share/o-projektu/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Српски](#досије)
 
 ![The public Dosije homepage, with search and suggested starting points](docs/screenshots/pocetna.jpg)
 
@@ -24,9 +24,9 @@ Cite Dosije as an index, then cite the original document for the claim. Include 
 
 **Прати траг. Провери причу.**
 
-Јавни истраживачки атлас о људима, институцијама, новцу, медијима и судским и управним предметима у Србији. Свака тврдња има извор, датум и статус.
+Истраживачки сајт који прати моћ у Србији кроз године: открива и повезује документоване трагове криминала, корупције и злоупотребе власти, показује ко с ким ради и повезује догађаје кроз године са актерима. Свака тврдња има извор, датум и статус.
 
-[**Отвори Досије**](https://vuk97.github.io/dosije/) · [Случајеви](https://vuk97.github.io/dosije/share/slucajevi/) · [Институције и фирме](https://vuk97.github.io/dosije/share/subjekti/) · [Методологија](https://vuk97.github.io/dosije/share/metodologija/) · [Предложи исправку](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md)
+[**Отвори Досије**](https://vuk97.github.io/dosije/) · [Случајеви](https://vuk97.github.io/dosije/share/slucajevi/) · [Институције и фирме](https://vuk97.github.io/dosije/share/subjekti/) · [О пројекту](https://vuk97.github.io/dosije/share/o-projektu/) · [Методологија](https://vuk97.github.io/dosije/share/metodologija/) · [Предложи исправку](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md)
 
 ![Почетна страна Досијеа](docs/pocetna.jpg)
 
@@ -65,7 +65,7 @@ Cite Dosije as an index, then cite the original document for the claim. Include 
 - Линија на графу има опис, период и извор. Заједнички помен у чланку није веза.
 - Када каснији исход није утврђен, пише „није потврђен у овој бази“.
 
-Детаљно: [методологија](https://vuk97.github.io/dosije/share/metodologija/) и [правна напомена](LEGAL.md).
+Детаљно: [мисија и границе](https://vuk97.github.io/dosije/share/o-projektu/), [методологија](https://vuk97.github.io/dosije/share/metodologija/) и [правна напомена](LEGAL.md).
 
 ## Исправке, демантији и права на податке
 

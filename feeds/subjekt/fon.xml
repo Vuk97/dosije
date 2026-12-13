@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/fon.xml</id>
+ <title>Досије: Факултет организационих наука Универзитета у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/fon.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/fon" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/07bb5649</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику одбацио је жалбу ректорке Иванке Поповић и Синише Малог на одлуку Већа ФОН-а из октобра 2019. ЦИНС је нав…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=5" />
+  <summary type="text">Датум: 2021-07-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/701ce0ea</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у и КРИК-у, Сенат Универзитета у Београду једногласно је поништио докторску дисертацију Синише Малог.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/d192d459</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета утврдио је неакадемско понашање, јер су у делу дисертације дословно преузимани туђи текстови…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=3" />
+  <summary type="text">Датум: 2019-11-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/67fb3de0</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета оценио је мишљење стручне комисије ФОН-а као непотпуно и противречно, поништио одлуку Већа и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=1" />
+  <summary type="text">Датум: 2019-07-15. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/6b79d0e3</id>
+  <title>Нов извор: Podnosioci žalbi: doktorat Malog je plagijat, Odbor beži od odgovornosti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/podnosioci-zalbi-doktorat-malog-je-plagijat-odbor-bezi-od-odgovornosti/" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/2f63d613</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: CINS је известио о четири жалбе Универзитету и тврдњи подносилаца да је трећина рада плагирана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=2" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/0e0bb23e</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Стручна комисија ФОН-а оценила је да није било неакадемског понашања, а Наставно-научно веће се сложило.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=0" />
+  <summary type="text">Датум: 2019-04. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/fon/55be8911</id>
+  <title>Функција или улога: Комисија и Наставно-научно веће оценили су да није било неакадемског понашања; Универзитет у Београду је затим разматрао четири жалбе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/podnosioci-zalbi-doktorat-malog-je-plagijat-odbor-bezi-od-odgovornosti/" />
+  <summary type="text">Датум: 2019. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+</feed>

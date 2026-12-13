@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/apex-solution-technology.xml</id>
+ <title>Досије: „Апекс Солушн Технолоџи“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/apex-solution-technology.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/apex-solution-technology" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/b49124b9</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, неколико компанија из састава турског Кенткарта поднело је у априлу 2024. захтев за арбитражу против Србије пред Међународни…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=5" />
+  <summary type="text">Датум: 2024-04. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/fa5030b5</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, градоначелник Шапић донео је 2023. одлуку о једностраном раскиду уговора, уз образложење да се наплата карата враћа под упра…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=4" />
+  <summary type="text">Датум: 2023. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/ab5a093b</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, иако су представници СНС-а у опозицији најављивали раскид уговора, 2021. потписан је нови уговор на 13 година.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=3" />
+  <summary type="text">Датум: 2021. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/295143ae</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: ЦИНС и БИРН су објавили да Апекс по уговору добија 8,53 одсто прихода од карата, да му је систем поверен на десет година и да је у првој години п…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=2" />
+  <summary type="text">Датум: 2013-05-23. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/d21a7604</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, систем БусПлус почео је да ради 2011, а уговор о наплати карата закључен је на десет година.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=1" />
+  <summary type="text">Датум: 2011. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/73a5a19c</id>
+  <title>Нов извор: До БусПлуса кроз рупе у систему</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
+  <summary type="text">Датум: 2012-07-13. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/d963a490</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Град је потписао уговор са конзорцијумом који је предводио Апекс након конкурса са једном исправном понудом.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=0" />
+  <summary type="text">Датум: 2010-09. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/apex-solution-technology/b6d97805</id>
+  <title>Функција или улога: Град Београд је потписао уговор са конзорцијумом који је предводио Апекс.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
+  <summary type="text">Датум: 2010-09. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

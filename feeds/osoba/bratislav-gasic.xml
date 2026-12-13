@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml</id>
+ <title>Досије: Братислав Гашић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bratislav-gasic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2662bfa9</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према БИРН-у, на суђењу су приказане поруке из апликације „Разговор“; суд је одложио доказе о Тошићу јер БИА више од шест месеци није одговорила на захтев да с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=13" />
+  <summary type="text">Датум: 2026-06-11. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/a68b06c5</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према Нова.рс, судско веће је у предмету Јовањица 1 по други пут издвојило из списа бројне доказе, међу њима и око 660 килограма канабиса.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=9" />
+  <summary type="text">Датум: 2023-09. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/079b3d3a</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према КРИК-у, одређен је притвор од месец дана припадницима полиције и БИА осумњиченим за сарадњу са Колувијином групом, а за припадником ВОА се трагало.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=3" />
+  <summary type="text">Датум: 2020-07-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/8854970c</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, БИРН и ЦИНС објавили су у мају 2015. истраживање о уговорима Крушевца са фирмама Гашићеве породице, које је Агенција касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=4" />
+  <summary type="text">Датум: 2015-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/297a8ce7</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Према РСЕ, Министарство одбране је у априлу 2015. објавило извештаје обе комисије: као основни узрок наведен је људски фактор при управљању летелицом у сложени…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=2" />
+  <summary type="text">Датум: 2015-04. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/d20a48ee</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Гашић је као градоначелник закључио други уговор са фирмом ADD Production, у власништву с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2014-02-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ad8154b6</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Градска управа Крушевца закључила је уговор са фирмом BNZ Higijenic, чији је сувласник гр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/f70d02a3</id>
+  <title>Чланак у архиви: Komemoracija majoru Goranu Bulajiću: Bio je naš ponos, naša čast i naša snaga</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/komemoracija-majoru-goranu-bulajicu-bio-je-nas-ponos-nasa-cast-i-nasa-snaga/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/e534189d</id>
+  <title>Чланак у архиви: Komemoracija majoru Goranu Bulajiću održana u Domu vazduhoplovstva u Zemunu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/komemoracija-majoru-goranu-bulajicu-odrzana-u-domu-vazduhoplovstva-u-zemunu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b22aad73</id>
+  <title>Чланак у архиви: Šta Šešelj zna o ubistvu Ivanovića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/sta-seselj-zna-o-ubistvu-ivanovica-trajkovic-objavila-prijavu-iz-2022/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/8ea97cf6</id>
+  <title>Чланак у архиви: Одржан комеморативни скуп у спомен мајору Горану Булајићу</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804665/odrzan-komemorativni-skup-u-spomen-majoru-goranu-bulajicu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/f48e63fc</id>
+  <title>Чланак у архиви: Goran Živaljević, bivši zamenik direktora BIA, za NIN: Nikad više partijska Služba</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129607/goran-zivaljevic-bivsi-zamenik-direktora-bia-za-nin-nikad-vise-partijska-sluzba" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/4d59af3e</id>
+  <title>Чланак у архиви: Penzionisan komandant „Kobri“ Darko Đošić</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ode-i-komandant-kobri-epidemija-penzija-na-licni-zahtev/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/acdfc9f4</id>
+  <title>Чланак у архиви: OBJAVLJENO IME STRADALOG PILOTA: Poginuo iskusni pilot major Goran Bulajić, rođen 1973. godine u Beogradu</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/objaveljeno-ime-stradalog-pilota-poginuo-iskusni-pilot-major-goran-bulajic-rodjen-1973-godine-u-beogradu/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/66c0b771</id>
+  <title>Чланак у архиви: Poginuo pilot Vojske Srbije u padu aviona „Mig-29“ kod Stare Pazove</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/rts-poginuo-pilot-vojske-srbije-u-padu-aviona-mig-29-kod-stare-pazove" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/d9a03d3d</id>
+  <title>Чланак у архиви: Bez reforme službe nema ni promena</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/bozo-prelevic-intervju-bia-mup-orlic-sns/" />
+  <summary type="text">Датум: 2026-11-14. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b787faef</id>
+  <title>Чланак у архиви: CINS Info kviz #151 - 13.11.2026.</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-151-13-11-2026/" />
+  <summary type="text">Датум: 2026-11-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/05fc65a6</id>
+  <title>Чланак у архиви: Progon počeo kada sam stala uz studente</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/tatjana-adzic-progon-poceo-kada-sam-stala-uz-studente/" />
+  <summary type="text">Датум: 2026-11-13. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ece11369</id>
+  <title>Чланак у архиви: Optuženi napustili sudnicu na pomen istraživanja Radara o Skaj prepiskama</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/vucic-i-parezanovic-bice-pozvani-za-svedoke-na-sudenju-darku-saricu/" />
+  <summary type="text">Датум: 2026-11-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/34763bce</id>
+  <title>Чланак у архиви: Uhapšeni policajci zbog ubistva Dalibora Dragijevića</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/uhapseni-policajci-zbog-ubistva-dalibora-dragijevica/" />
+  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/98370fb5</id>
+  <title>Чланак у архиви: Vreme je da se BIA raspusti</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-vladimir-orlic-prisluskivanje/" />
+  <summary type="text">Датум: 2026-11-05. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/456d08b4</id>
+  <title>Чланак у архиви: Gde je nestao patrijarh Porfirije</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/da-li-je-novac-koji-je-vlada-uplatila-spc-zavrsio-u-moskvi-preko-alta-banke/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/258ddc70</id>
+  <title>Чланак у архиви: Kako bezbedno razmontirati partijsku tajnu policiju - Vreme</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/kako-bezbedno-razmontirati-partijsku-tajnu-policiju/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/9a309e28</id>
+  <title>Функција или улога: Министар / Министарство одбране. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/9cfef169</id>
+  <title>Функција или улога: Министар / Министарство одбране. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5e539a37</id>
+  <title>Функција или улога: Одборник / Скупштина града Крушевца. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2024-01-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ba45526b</id>
+  <title>Функција или улога: Министар / Министарство унутрашњих послова. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5a65934b</id>
+  <title>Нов извор: Пријављена имовина: Братислав Гашић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/31630d48</id>
+  <title>Нов извор: Suđenje u postupku Jovanjica: Advokati pokušali da ospore autentičnost poruka iz aplikacije „Razgovor“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://izlaz.com/sudjenje-u-postupku-jovanjica-advokati-pokusali-da-ospore-autenticnost-poruka-iz-aplikacije-razgovor/" />
+  <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2e57213b</id>
+  <title>Догађај у повезаном предмету: Јовањица: Тужилаштво је представило додатне преписке, укључујући поруке Колувије са припадником БИА Радосављевићем. Одбрана је оспорила аутентичност и тумачење; суд је о…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=16" />
+  <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/d2bbc485</id>
+  <title>Нов извор: Суђење „Јовањица“: „Предраг Колувија је штићена индиректна личност обе службе“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/sudjenje-jovanjica-predrag-koluvija-je-sticena-indirektna-licnost-obe-sluzbe/" />
+  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/50724814</id>
+  <title>Догађај у повезаном предмету: Јовањица: КРИК је известио да је тужилац на суђењу представио поруке из групе „Савет за безбедност“ као доказе тужилаштва о покушају утицаја на медије и истрагу. Одбрана…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=15" />
+  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/dc95bd26</id>
+  <title>Догађај у повезаном предмету: Јовањица: Пред судом су изведене преписке из групе „Савет за безбедност“. Тужилаштво их тумачи као доказ о праћењу акције и покушају утицаја на медије и истрагу; одбрана…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=14" />
+  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/1c2e48de</id>
+  <title>Нов извор: Jovanjica: „Vojne službe i BIA mogu da stopiraju medije i istragu“ – šta je pisalo u tajnoj grupi</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-koluvija-policija-bia-tajna-grupa/" />
+  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b800a628</id>
+  <title>Нов извор: Određen pritvor napadaču na policajca ispred kuće inspektora Mitića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odredjen-pritvor-napadacu-na-policajca-ispred-kuce-inspektora-mitica/" />
+  <summary type="text">Датум: 2025-04-30. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/baf38e92</id>
+  <title>Догађај у повезаном предмету: Јовањица: КРИК је известио да је притвор до 30 дана одређен мушкарцу осумњиченом за напад на полицајца испред куће Митића. Извор не утврђује везу осумњиченог или инциден…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=12" />
+  <summary type="text">Датум: 2025-04-29. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/67094e6e</id>
+  <title>Догађај у повезаном предмету: Јовањица: Одржано је прво рочиште након спајања поступака у јулу. Суђење је настављено читањем оптужнице у предмету „Јовањица 2“. Оптужбе да су полицајци и припадници БИ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=11" />
+  <summary type="text">Датум: 2024-09-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/0140448c</id>
+  <title>Догађај у повезаном предмету: Јовањица: Суд је спојио поступке Јовањица 1 и 2 у јединствено суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=10" />
+  <summary type="text">Датум: 2024-07. Извор: IZLAZ.com.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b2be1e1d</id>
+  <title>Нов извор: Pet odgovora o smeni dvojice policajaca u Srbiji i slučaju 'Jovanjica'</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovanjica-srbija-slobodan-milenkovic-dusan-mitic/32570859.html" />
+  <summary type="text">Датум: 2023-08-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/bc37c02f</id>
+  <title>Догађај у повезаном предмету: Јовањица: РСЕ је известио да су Миленковић и Митић распоређени ван својих претходних дужности у одељењу за борбу против дроге, десетак дана пре најављеног Миленковићевог…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=8" />
+  <summary type="text">Датум: 2023-08. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/e6530424</id>
+  <title>Догађај у повезаном предмету: Јовањица: Митић је као сведок оптужио тужиоца Дрецуна за притисак и опструкцију истраге. БИРН је навео да се поступак Дрецуна нашао под лупом након сведочења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=7" />
+  <summary type="text">Датум: 2023-06. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5e84b979</id>
+  <title>Нов извор: Neobjavljeni iskaz Slobodana Milenkovića o pritiscima da se Jovanjica zataška</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/neobjavljeni-iskaz-slobodana-milenkovica-o-pritiscima-da-se-jovanjica-zataska/" />
+  <summary type="text">Датум: 2022-10-20. Извор: N1, preneto istraživanje BIRN-a.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/25e769fe</id>
+  <title>Догађај у повезаном предмету: Јовањица: БИРН је објавио делове Миленковићевог истражног исказа из марта 2020: он је приписао официру VOA Саши Вујисићу тврдњу да је реч о заједничком пројекту VOA и БИ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=6" />
+  <summary type="text">Датум: 2022-10-20. Извор: N1, preneto istraživanje BIRN-a.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ca4f82f1</id>
+  <title>Нов извор: Pacijenti koji se leče marihuanom krive vlasti u Srbiji za diskriminaciju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-marihuana-jovanjica/31512118.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ce1bb24b</id>
+  <title>Догађај у повезаном предмету: Јовањица: Вучић је у телевизијском наступу коментарисао Колувијин кућни притвор, указао да није оптужен за убиство и рекао да Колувија пориче да је имао канабис; наредно…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=5" />
+  <summary type="text">Датум: 2021-10-02. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/beecf64a</id>
+  <title>Догађај у повезаном предмету: Јовањица: Председник Вучић је рекао да је држава решила аферу хапшењем одговорних и оспорио опис случаја као афере.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=4" />
+  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/725ff00a</id>
+  <title>Нов извор: Vučić: Država je rešila aferu Jovanjica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/31113859.html" />
+  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/43cef6d3</id>
+  <title>Нов извор: Načelnik Milenković: Nije pronađena bilo kakva veza porodice Vučić sa Jovanjicom</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://rtv.rs/sr_lat/hronika/nacelnik-milenkovic-nije-pronadjena-bilo-kakva-veza-porodice-vucic-sa-jovanjicom_1083053.html" />
+  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2dc880b7</id>
+  <title>Догађај у повезаном предмету: Јовањица: МУП је објавио Миленковићеву изјаву да истрагом није утврђена веза породице Вучић са случајем и да он није трпео притиске од било кога из МУП-а. То је званична…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=2" />
+  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ecf4ef38</id>
+  <title>Догађај у повезаном предмету: Јовањица: Полиција је привела Колувију након саобраћајне контроле и претресла имање Јовањица; оптужница касније тврди да је заплењено око 1,6 тона осушеног канабиса.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=1" />
+  <summary type="text">Датум: 2019-11-13. Извор: BIRN Srbija.</summary>
+ </entry>
+</feed>

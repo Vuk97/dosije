@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/zeljko-mitrovic.xml</id>
+ <title>Досије: Жељко Митровић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/zeljko-mitrovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/zeljko-mitrovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/6508fecd</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Према мониторингу BIRODI-ја који преноси Машина, после избора 2026. ТВ Пинк је знатно променио тон извештавања о Вучићу, али је Студентску ли…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-19. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/5cff71ca</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: Према ЦИНС-у, Пинк је од државе добио најмање 1,28 милијарди динара извозних кредита, а у залогама су пронађени уговори о кредиту и гаранцији из 2014, године у…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=6" />
+  <summary type="text">Датум: 2019-09-18. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/c6d0fc1b</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: ЦИНС је 24. јануара 2018. известио да Влада још није поступила по захтеву Повереника, да је Повереник АОФИ-ју изрекао две казне од укупно 200.000 динара и да ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=5" />
+  <summary type="text">Датум: 2018-01-24. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/4668a7a1</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: ЦИНС је објавио податке о две АОФИ-јеве услуге Пинку, гаранцији и кредиту, укупно 3,9 милиона евра, и навео да агенција шест месеци није одговорила на захтев з…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=3" />
+  <summary type="text">Датум: 2016-05-30. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/beaff1a8</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: Према ЦИНС-у (16. мај 2016), Повереник за информације од јавног значаја затражио је од Владе да обезбеди извршење његовог решења о приступу подацима о уговорим…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=2" />
+  <summary type="text">Датум: 2016-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/7bfe77d1</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, Пинку је одложено плаћање дуга од 389,1 милиона динара на 60 рата; Пореска управа годинама није достављала уговоре, па критеријуми нису познати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=3" />
+  <summary type="text">Датум: 2016-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/56c8a8c3</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, плаћање новог дуга ТВ Пинк од 197,5 милиона динара одложено је на 12 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=2" />
+  <summary type="text">Датум: 2014-10. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/8b387f86</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: Према ЦИНС-у, АОФИ је фирми Pink International Company издао гаранцију до 2,5 милиона евра у корист АИК банке, у години у којој се Пинк налазио на листама најв…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=0" />
+  <summary type="text">Датум: 2014-08. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/91e75bf3</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, нови споразум омогућио је Пинку да 705,01 милиона динара пореског дуга плати у 15 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=1" />
+  <summary type="text">Датум: 2013-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/a3b5d905</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, ТВ Пинк је са Пореском управом потписала споразум да дуг од 231,2 милиона динара плати у шест рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2012-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/53b5dc52</id>
+  <title>Нов извор: Otkrivamo podatke koje REM krije: Kako su u kampanji izveštavali Pink, Hepi, Prva i B92</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.uns.org.rs/sr/desk/vesti-iz-medija/155022/cins-otkrivamo-podatke-koje-rem-krije--kako-su-u-kampanji-izvestavali-pink-hepi-prva-i-b92.html" />
+  <summary type="text">Датум: 2024-01-25. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/2e1b163d</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Мониторинг изборног програма забележио је преко 18 сати за листу окупљену око СНС-а и око 14 сати за активности председника Вучића на ТВ Пинк.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=5" />
+  <summary type="text">Датум: 2023-12. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/a8e98a7e</id>
+  <title>Нов извор: Александру Митровићу годину дана кућног затвора јер је возилом усмртио девојку</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/hronika/4456013/aleksandar-mitrovic-andrea-bojanic.html" />
+  <summary type="text">Датум: 2021-07-24. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/340700d8</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Апелациони суд је правноснажно повећао казну на 12 месеци кућног затвора са електронским надзором и забрану управљања возилима…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=9" />
+  <summary type="text">Датум: 2021-07-24. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/fc5dda78</id>
+  <title>Нов извор: Mitrovićevim firmama država ponovo odložila plaćanje milionskog poreskog duga</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/mitrovicevim-firmama-drzava-ponovo-odlozila-placanje-milionskog-poreskog-duga/" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/8f1d787e</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: ЦИНС је објавио да су фирмама одложени порески дугови у укупном износу од око 35,6 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=5" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/a2785cfc</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према записницима и уговорима које је прегледао ЦИНС, две фирме су дуг требало да отплаћују у 24 једнаке месечне рате.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=4" />
+  <summary type="text">Датум: 2021-02. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/8d338423</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: После поновљеног суђења, Први основни суд је за саобраћајно дело изрекао 11 месеци кућног затвора са електронским надзором и је…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=8" />
+  <summary type="text">Датум: 2020-10-06. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/61921dda</id>
+  <title>Нов извор: Prvi osnovni sud u Beogradu izrekao presudu: Mitroviću 11 meseci kućnog zatvora</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/hronika/zlocin/923644/prvi-osnovni-sud-beogradu-izrekao-presudu-mitrovicu-11-meseci-kucnog-zatvora" />
+  <summary type="text">Датум: 2020-10-06. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/f37bc9c1</id>
+  <title>Нов извор: Sinu Željka Mitrovića se ponavlja suđenje za saobraćajku</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_lat/hronika/sinu-zeljka-mitrovica-se-ponavlja-sudjenje-za-saobracajku_1085012.html" />
+  <summary type="text">Датум: 2020-01-16. Извор: Радио-телевизија Војводине, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/77c2c861</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Апелациони суд је укинуо прву пресуду и наложио поновно суђење за саобраћајно дело. Оптужба за непружање помоћи одбијена је збо…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=7" />
+  <summary type="text">Датум: 2019-12-10. Извор: Радио-телевизија Војводине, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/95588af0</id>
+  <title>Нов извор: Sinu Željka Mitrovića 12 meseci kućnog zatvora, otac nastradale i tužilaštvo najavljuju žalbu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vesti.istinomer.rs/vesti/2019/07/03/sinu-zeljka-mitrovica-12-meseci-kucnog-zatvora-otac-nastradale-i-tuzilastvo-najavljuju-zalbu/" />
+  <summary type="text">Датум: 2019-07-03. Извор: Истиномер, пренос извештаја Н1 и Раскрикавања.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/5a2ff665</id>
+  <title>Функција или улога: После првостепене пресуде, јавно је тврдио да је суд осудио његовог сина само зато што је његов син.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vesti.istinomer.rs/vesti/2019/07/03/sinu-zeljka-mitrovica-12-meseci-kucnog-zatvora-otac-nastradale-i-tuzilastvo-najavljuju-zalbu/" />
+  <summary type="text">Датум: 2019-07-02. Извор: Истиномер, пренос извештаја Н1 и Раскрикавања.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/3bef3ca9</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Први основни суд је првостепено осудио Митровића на укупно 12 месеци кућног затвора за саобраћајно дело и непружање помоћи и за…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=6" />
+  <summary type="text">Датум: 2019-07-02. Извор: Истиномер, пренос извештаја Н1 и Раскрикавања.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/a2c07c96</id>
+  <title>Нов извор: Ispovest na Pinku: Otac devojke koju je pregazio Aleksandar Mitrović kaže da je ubeđen da Željko nije uticao na sud</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/ispovest-na-pinku-otac-devojke-koju-je-pregazio-aleksandar-mitrovic-ubedjen-sam-da/08bj5tj" />
+  <summary type="text">Датум: 2018-10-09. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/2e3c76c5</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Отац Андрее Бојанић појаснио је да ранију формулацију о суђењу 'уцењеном Жељку' није изнео као доказ директне интервенције: рек…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=5" />
+  <summary type="text">Датум: 2018-10-09. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/fd66d670</id>
+  <title>Нов извор: Željko Mitrović: Među najvećim smo izvoznicima u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/zeljko-mitrovic-medju-najvecim-smo-izvoznicima-u-srbiji/" />
+  <summary type="text">Датум: 2018-01-25. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/85259ed0</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: Пинк је добио краткорочни зајам од нешто више од 3,2 милиона евра; трезорски подаци указују да је тај износ био део шире помоћи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=4" />
+  <summary type="text">Датум: 2017-03. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/74a00632</id>
+  <title>Нов извор: Pink ima sva prava da me podržava</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/pink-ima-sva-prava-da-me-podrzava/" />
+  <summary type="text">Датум: 2016-02-08. Извор: Istinomer.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/1bc63130</id>
+  <title>Функција или улога: Александар Вучић је у телевизијском интервјуу рекао да Пинк има право да подржава рад Владе; изјава је објављена 2016. године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/pink-ima-sva-prava-da-me-podrzava/" />
+  <summary type="text">Датум: 2015-12-29. Извор: Istinomer.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/0f6fb458</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Премијер Вучић је на ТВ Прва рекао да Пинк подржава рад Владе и да на то има право.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=4" />
+  <summary type="text">Датум: 2015-12-29. Извор: Istinomer.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/139c09ac</id>
+  <title>Нов извор: Beli i crni medijski perjanici, automedijska i autonovinarska cenzura</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/beli-i-crni-medijski-perjanici-automedijska-i-autonovinarska-cenzura/" />
+  <summary type="text">Датум: 2015-05-28. Извор: Istinomer, analysis by BIRODI director Zoran Gavrilović.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/75dd6c55</id>
+  <title>Догађај у повезаном предмету: Зајмови државног АОФИ-ја компанији Пинк: Ранији извештај ЦИНС-а навео је кредит од 1,4 милиона евра за уговоре са телекомуникационим операторима у Сарајеву и Подгорици.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-aofi-export-loans?dogadjaj=1" />
+  <summary type="text">Датум: 2014-12. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/b0e5e75d</id>
+  <title>Функција или улога: Компанија Пинк добила је зајам од АОФИ-ја; каснији извештај ЦИНС-а наводи укупно готово 10,5 милиона евра за период од 2014. године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/zeljko-mitrovic-medju-najvecim-smo-izvoznicima-u-srbiji/" />
+  <summary type="text">Датум: 2014. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/4566d583</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Поређење BIRODI-ја забележило је више позитивног извештавања о СНС-у него 2012. године и да прилог о изборним активностима Демократске странк…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=3" />
+  <summary type="text">Датум: 2014. Извор: Istinomer, analysis by BIRODI director Zoran Gavrilović.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/8f8c4c2b</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Апелациони суд је укинуо притвор током истраге и наредио пуштање. Према објављеном судском образложењу, чињеница да постоје оче…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=4" />
+  <summary type="text">Датум: 2013-10-04. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/6b11154a</id>
+  <title>Нов извор: Ukinut pritvor sinu Željka Mitrovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/1409684/Ukinut%2Bpritvor%2Bsinu%2B%C5%BDeljka%2BMitrovi%C4%87a.html" />
+  <summary type="text">Датум: 2013-10-04. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/dd29462b</id>
+  <title>Нов извор: Mitrović: Sam pišem komentare koje objavljujemo o Blicu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.uns.org.rs/sr/desk/vesti-iz-medija/18284/mitrovic-sam-pisem-komentare-koje-objavljujemo-o-blicu.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Удружење новинара Србије, пренос Политике.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/c718ca25</id>
+  <title>Нов извор: Rat TV Pinka i Blica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Prenosimo/1373944/Rat%2BTV%2B%22Pinka%22%2Bi%2B%22Blica%22.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/c7093634</id>
+  <title>Нов извор: TV Pink upozorenje</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://rem.rs/sr-lat/arhiva/vesti/2013/08/tv-pink-upozorenje-a-dozvola-za-mrezu-k5-u-petak" />
+  <summary type="text">Датум: 2013-08-07. Извор: Republička radiodifuzna agencija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/a1ea11b0</id>
+  <title>Функција или улога: Рекао је да лично пише Pink-ове коментаре о Блицу и порекао да је сукоб са листом политички или да га је Pink покренуо.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.uns.org.rs/sr/desk/vesti-iz-medija/18284/mitrovic-sam-pisem-komentare-koje-objavljujemo-o-blicu.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Удружење новинара Србије, пренос Политике.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/66b6f96d</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: РТС и Политика описали су вишенедељни сукоб Пинка и Блица након што је Блиц извештавао о судару. Пинк је емитовао увредљиве фот…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=3" />
+  <summary type="text">Датум: 2013-08-07. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/5219b959</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: РРА је изрекла меру упозорења емитеру ТВ Пинк због кршења Закона о радиодифузији, Закона о јавном информисању и Кодекса о понашању емитера и…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=2" />
+  <summary type="text">Датум: 2013-08-07. Извор: Republička radiodifuzna agencija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/98dbf01e</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Александар Митровић је возилом ударио седамнаестогодишњу Андреу Бојанић на пешачком прелазу у Устаничкој улици. Коначна пресуда…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=2" />
+  <summary type="text">Датум: 2013-07-18. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/dc67a108</id>
+  <title>Нов извор: Đilas i Mitrović: Totalni rat</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://uns.org.rs/sr/desk/vesti-iz-medija/17598/djilas-i-mitrovic-totalni-rat.html" />
+  <summary type="text">Датум: 2013-06-22. Извор: Informer, preneto u UNS-u.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/c87db01e</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Тадашњи извештај Информера о јавном спору приписао је Митровићу двонедељне оптужбе на рачун Ђиласа. Овај извештај не утврђује датум почетка к…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=1" />
+  <summary type="text">Датум: 2013-06-22. Извор: Informer, preneto u UNS-u.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/05f462a4</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: Пре судара, Жељко Митровић је јавно критиковао Драгана Ђиласа, а ТВ Пинк је преносио скупове СНС-а. Августовски извештај Полити…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=1" />
+  <summary type="text">Датум: 2013-06. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/f2bb782f</id>
+  <title>Догађај у повезаном предмету: Смрт Андрее Бојанић у саобраћајном судару и поступак против Александра Митровића: СНС је пред изборе приговорила регулатору да Пинк фаворизује Демократску странку; то је страначка тврдња забележена у Бети, не…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mitrovic-fatal-traffic-collision?dogadjaj=0" />
+  <summary type="text">Датум: 2012-04-10. Извор: Б92, пренос Бете.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/6dfb8d3f</id>
+  <title>Нов извор: SNS se žalila RRA na TV Pink</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/info/izbori2012/vesti?dd=10&amp;mm=04&amp;nav_id=599220&amp;version=print&amp;yyyy=2012" />
+  <summary type="text">Датум: 2012-04-10. Извор: Б92, пренос Бете.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-mitrovic/8dbd233d</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Ретроспективна анализа BIRODI-ја навела је да је позитиван тон извештавања ТВ Пинк о Драгану Ђиласу током изборне кампање био 68 одсто; анали…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=0" />
+  <summary type="text">Датум: 2012. Извор: Istinomer, analysis by BIRODI director Zoran Gavrilović.</summary>
+ </entry>
+</feed>

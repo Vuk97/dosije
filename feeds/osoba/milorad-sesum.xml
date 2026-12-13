@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/milorad-sesum.xml</id>
+ <title>Досије: Милорад Шешум</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milorad-sesum.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milorad-sesum" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-sesum/43a40c5d</id>
+  <title>Догађај у повезаном предмету: Претње новинарки Ани Лалић Хегедиш и пресуда Милораду Шешуму: Објављено је да је Виши суд изрекао условну казну од осам месеци, забрану приласка и комуникације годину дана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis?dogadjaj=1" />
+  <summary type="text">Датум: 2026-03-12. Извор: Удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-sesum/1a684622</id>
+  <title>Нов извор: АНЕМ: осуђен због претњи смрћу Ани Лалић Хегедиш на условну казну затвора од осам месеци</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.uns.org.rs/sr/desk/vesti-iz-medija/185453/anem-osudjen-zbog-pretnji-smrcu-ani-lalic-hegedis-na-uslovnu-kaznu-zatvora-od-osam-meseci.html" />
+  <summary type="text">Датум: 2026-03-12. Извор: Удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-sesum/d7838e9b</id>
+  <title>Догађај у повезаном предмету: Претње новинарки Ани Лалић Хегедиш и пресуда Милораду Шешуму: Суд је утврдио да је Шешум са Фејсбук налога објавио претњу и послао поруке новинарки.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-ana-lalic-hegedis?dogadjaj=0" />
+  <summary type="text">Датум: 2024-03-09. Извор: Удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+</feed>

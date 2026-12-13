@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/threats-pursuit-srdjan-nonic.xml</id>
+ <title>Досије: Пријављене претње уреднику Срђану Нонићу</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/threats-pursuit-srdjan-nonic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-pursuit-srdjan-nonic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/threats-pursuit-srdjan-nonic/25165c9c</id>
+  <title>Нов догађај у предмету: Спровођене су радње.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-pursuit-srdjan-nonic?dogadjaj=0" />
+  <summary type="text">Датум: 2023. Извор: Независно удружење новинара Србије, пренето из Цензоловке.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/threats-pursuit-srdjan-nonic/b5d3dbe7</id>
+  <title>Стање предмета: Поступци су били у току према извештају од 25. маја 2023.</title>
+  <updated>2023-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/threats-pursuit-srdjan-nonic" />
+  <summary type="text">Датум: 2023-05-25.</summary>
+ </entry>
+</feed>

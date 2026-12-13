@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/bechtel-enka-consortium.xml</id>
+ <title>Досије: Конзорцијум „Бехтел–Енка“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/bechtel-enka-consortium.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/bechtel-enka-consortium" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/f8734bcd</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Бехтел је за Форбс Србија навео да се јединична цена није мењала и да раст цене одражава ескалациону формулу из уговора, систем управљања саобраћајем и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=4" />
+  <summary type="text">Датум: 2026-03-16. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/d06e23ac</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Форбс Србија је известио да кварталне информације Министарства грађевинарства не наводе ниједан анекс уговора за Моравски коридор, иако их наводе за др…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-29. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/ecb032c6</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Према Форбс Србија, Скупштина је потврдила нови кредит од 260 милиона евра за Моравски коридор од конзорцијума банака уз гаранцију британске извозне кр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-03. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/62e9a04d</id>
+  <title>Нов извор: Отворен ауто-пут, затворена питања: Како је Моравски коридор поскупео са 745 милиона на 2,15 милијарди евра</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/otvoren-autoput-zatvorena-pitanja-kako-je-moravski-koridor-poskupeo-sa-745-milliona-na-215-milijardi-evra-video" />
+  <summary type="text">Датум: 2025-12-24. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/756c6805</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Инсајдер је навео процену од 2,15 милијарди евра и да јавност није могла да провери разлоге повећања кроз уговорне анексе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=1" />
+  <summary type="text">Датум: 2025. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/f77ade1a</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Закључен је комерцијални уговор чија је наведена почетна вредност била 745 милиона евра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=0" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/28253ef5</id>
+  <title>Функција или улога: Закључен је комерцијални уговор за изградњу Моравског коридора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/otvoren-autoput-zatvorena-pitanja-kako-je-moravski-koridor-poskupeo-sa-745-milliona-na-215-milijardi-evra-video" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/15982adc</id>
+  <title>Чланак у архиви: Potvrđen još jedan kredit države za Moravski koridor: Cena puta gotovo utrostručena, završetak kasni više od dve godine</title>
+  <updated>2025-12-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/potvrdjen-jos-jedan-kredit-drzave-za-moravski-koridor-cena-puta-gotovo-utrostrucena-zavrsetak-kasni-vise-od-dve-godine/" />
+  <summary type="text">Датум: 2025-12-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bechtel-enka-consortium/752a68b1</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Kako bacamo milijarde evra: Politički projekti bez ekonomske i drugih logika</title>
+  <updated>2024-10-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-kako-bacamo-milijarde-evra-politicki-projekti-bez-ekonomske-i-drugih-logika/" />
+  <summary type="text">Датум: 2024-10-03. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

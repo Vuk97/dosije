@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/tamara-radovanovic.xml</id>
+ <title>Досије: Тамара Радовановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/tamara-radovanovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/tamara-radovanovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tamara-radovanovic/5c2437b5</id>
+  <title>Догађај у повезаном предмету: Физички напад на новинарку Тамару Радовановић у Нишу: Према Јужним вестима, напад на новинарку током и после скупа СНС-а у Нишу осудили су НУНС, УНС, АНЕМ и опозиција, а студенти и грађани одржали су скуп подр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tamara-radovanovic/a04a8b26</id>
+  <title>Нов извор: Новинари осећају да не могу да рачунају на подршку полиције и заштиту правног система</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nuns.rs/novinari-osecaju-da-ne-mogu-da-racunaju-na-podrsku-policije-i-zastitu-pravnog-sistema/" />
+  <summary type="text">Датум: 2025-05-23. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tamara-radovanovic/93c5178c</id>
+  <title>Догађај у повезаном предмету: Физички напад на новинарку Тамару Радовановић у Нишу: Тужитељка је затражила идентификацију починиоца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/physical-attack-tamara-radovanovic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-05. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+</feed>

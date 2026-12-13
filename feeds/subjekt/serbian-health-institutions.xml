@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbian-health-institutions.xml</id>
+ <title>Досије: Здравствене установе у Србији</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbian-health-institutions.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbian-health-institutions" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/13ca3992</id>
+  <title>Нов извор: Bolnice širom Srbije kupovale opremu od biznismena koji je zbog mita uhapšen u Hrvatskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/drustvo/bolnice-kupovale-opremu-od-biznismena-uhapsenog-u-hrvatskoj/" />
+  <summary type="text">Датум: 2024-11-19. Извор: Nova.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/d3742884</id>
+  <title>Нов извор: Secret Contract: How Serbia Bought Medical Equipment During the Pandemic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/4f023cea</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: CINS је објавио уговор вредан више од 64 милиона евра и анализу поверљиве набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/57d07059</id>
+  <title>Догађај у повезаном предмету: Посао са 400 респиратора током пандемије: посредници и враћени новац: Посланик Александар Мартиновић је у Скупштини изнео податак да је укупно наручено 3.967 респиратора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=1" />
+  <summary type="text">Датум: 2020-04-30. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/c7dfdf7b</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: РФЗО је обуставио две јавне набавке за заштитну опрему, према CINS-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=0" />
+  <summary type="text">Датум: 2020-03-16. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/7371e120</id>
+  <title>Догађај у повезаном предмету: Посао са 400 респиратора током пандемије: посредници и враћени новац: Србија је издвојила 8,9 милиона евра за пошиљку од 400 респиратора; набавка је отказана, а новац је, према сведочењима учесника, враћен РФЗ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=0" />
+  <summary type="text">Датум: 2020. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/31a98822</id>
+  <title>Функција или улога: Државне здравствене установе биле су крајњи корисници опреме обухваћене уговорима РФЗО-а и спорним послом са 400 респиратора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2020. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/8744e510</id>
+  <title>Нов извор: Respiratori: Kozmetičari, trgovci oružjem i tužbe za prevaru</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/respiratori-kozmeticari-trgovci-oruzjem-i-tuzbe-za-prevaru/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-health-institutions/e8d536da</id>
+  <title>Чланак у архиви: Galenika: Rast poslovanja i savremene terapije u borbi protiv gojaznosti</title>
+  <updated>2026-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/galenika-rast-poslovanja-i-savremene-terapije-u-borbi-protiv-gojaznosti" />
+  <summary type="text">Датум: 2026-07-21. Извор: una-newsroom.</summary>
+ </entry>
+</feed>

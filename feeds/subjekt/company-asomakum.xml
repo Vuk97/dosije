@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/company-asomakum.xml</id>
+ <title>Досије: Асомакум</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/company-asomakum.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/company-asomakum" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/1dd8136d</id>
+  <title>Чланак у архиви: Asomakum: Falsifikovanim rešenjima vraćani PIB-ovi firmama | BIRN</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-falsifikovana-resenja-vracanje-pib-fantomskim-firmama/" />
+  <summary type="text">Датум: 2026-11-18. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/ad31d41f</id>
+  <title>Нов извор: Asomakum: Svedoci se posle 11 godina ne sećaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-svedoci-ne-secaju-sudjenje/" />
+  <summary type="text">Датум: 2026-09-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/6aac364f</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН је известио да је саслушано пет сведока, да се предмет води против 13 окривљених и да су тужилачки наводи о симулираним по…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=6" />
+  <summary type="text">Датум: 2026-09-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/b178655c</id>
+  <title>Нов извор: Sve o Asomakumu i falsifikovanoj ličnoj karti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sve-o-asomakumu-i-falsifikovanoj-licnoj-karti/" />
+  <summary type="text">Датум: 2019-01-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/7beae54b</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Према БИРН-у, оптужница у ширем предмету постала је правоснажна; обухвата трансакције из 2009. и 2010. између десет активних и…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=5" />
+  <summary type="text">Датум: 2017-05. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/e7da9c52</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Привредни апелациони суд потврдио је ништавост оснивачког акта фирме.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=4" />
+  <summary type="text">Датум: 2016-02-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/5f01e03f</id>
+  <title>Функција или улога: Привредни апелациони суд потврдио је првостепену одлуку о ништавости оснивачког акта фирме.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sve-o-asomakumu-i-falsifikovanoj-licnoj-karti/" />
+  <summary type="text">Датум: 2016-02-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/473b4e81</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Након јавне расправе о власништву, Андреј Вучић је поднео тужбу тражећи утврђивање ништавости оснивачког акта и тврдећи да је ф…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=3" />
+  <summary type="text">Датум: 2014-10. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/e3e5af72</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН преноси да је Агенција за привредне регистре у септембру 2011. поднела пријаву против Андреја Вучића Првом основном јавном…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=2" />
+  <summary type="text">Датум: 2011-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/c29318e7</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: Према БИРН-овом извештају о службеној белешци Пореске полиције, Андреј Вучић је тада негирао да је власник или оснивач Асомакум…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=1" />
+  <summary type="text">Датум: 2010-12. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/9afd236c</id>
+  <title>Функција или улога: Фирма је основана и регистрована на име Андреја Вучића, према БИРН-овом прегледу документације.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sve-o-asomakumu-i-falsifikovanoj-licnoj-karti/" />
+  <summary type="text">Датум: 2010-03. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/54c82b35</id>
+  <title>Догађај у повезаном предмету: Асомакум: спор о злоупотреби идентитета и кривични поступак због фиктивних фирми: БИРН преноси да је Асомакум основан у марту 2010. и да је рачун фирме већ у јуну исте године био у блокади због дуга од 22 мили…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=0" />
+  <summary type="text">Датум: 2010-03. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/2f6dfb8b</id>
+  <title>Чланак у архиви: Ponovo odloženo ročište u slučaju Asomakum | BIRN</title>
+  <updated>2025-01-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-ponovo-odlozeno-rociste/" />
+  <summary type="text">Датум: 2025-01-31. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/c1f6b3ba</id>
+  <title>Чланак у архиви: Slučaj Asomakum: Ponovo odloženo pripremno ročište | BIRN</title>
+  <updated>2024-03-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-pripremno-rociste-odlozeno-cetvrti-put/" />
+  <summary type="text">Датум: 2024-03-29. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/24b0ff98</id>
+  <title>Чланак у архиви: Asomakum: Ponovo odloženo suđenje | BIRN</title>
+  <updated>2021-10-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-ponovo-odlozeno-sudenje/" />
+  <summary type="text">Датум: 2021-10-06. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/progress-ocisti-claims-2026.xml</id>
+ <title>Досије: Ocisti.net: непроверене тврдње о платформи Progress.rs и мрежи налога.</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/progress-ocisti-claims-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/progress-ocisti-claims-2026/5aba6bbd</id>
+  <title>Нов догађај у предмету: Јужне вести су пренеле табелу са Ocisti.net приписану платформи Progress.rs, са близу 1.300 налога са југа Србије. Лист наводи да табела није званична и да тач…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-17. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/progress-ocisti-claims-2026/0f20cf62</id>
+  <title>Стање предмета: Јавно објављена, непроверена оптужба аутора Ocisti.net; методологија и потврда нису утврђене.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/progress-ocisti-claims-2026/6317a55a</id>
+  <title>Нов догађај у предмету: Ocisti.net је јавно објавио тврдње да је Progress.rs систем координације политичких објава; страница не пружа у прегледаном делу независну потврду методологије…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/progress-ocisti-claims-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026. Извор: Није утврђено.</summary>
+ </entry>
+</feed>

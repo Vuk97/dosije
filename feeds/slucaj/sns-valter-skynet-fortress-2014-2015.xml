@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/sns-valter-skynet-fortress-2014-2015.xml</id>
+ <title>Досије: СНС: Валтер, СкајНет и Тврђава, наводи о координацији коментара 2014–2015.</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/sns-valter-skynet-fortress-2014-2015.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-valter-skynet-fortress-2014-2015" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-valter-skynet-fortress-2014-2015/662f1124</id>
+  <title>Стање предмета: Историјски медијски и истраживачки извештаји; правни исход није утврђен у прегледаним изворима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-valter-skynet-fortress-2014-2015" />
+  <summary type="text">Датум: 2026-10-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-valter-skynet-fortress-2014-2015/ecdb1e56</id>
+  <title>Нов догађај у предмету: Студија из 2026. описује извештај Teleprompter-а о мрежи Валтер, СкајНет и веб апликацији Тврђава, уз изричиту атрибуцију тих навода извору.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-valter-skynet-fortress-2014-2015?dogadjaj=1" />
+  <summary type="text">Датум: 2015. Извор: European Journal of Communication.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-valter-skynet-fortress-2014-2015/2fb0e72a</id>
+  <title>Нов догађај у предмету: SHARE Lab наводи да су извештаји Teleprompter-а из 2014. описивали употребу СкајНет програма за координацију активности на интернет порталима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-valter-skynet-fortress-2014-2015?dogadjaj=0" />
+  <summary type="text">Датум: 2014. Извор: SHARE Lab.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/banjska-serbia-investigation.xml</id>
+ <title>Досије: Бањска: кривична истрага против Милана Радоичића у Србији</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/banjska-serbia-investigation.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/991dbb18</id>
+  <title>Нов догађај у предмету: Виши суд у Београду донео је 17. новембра 2026. решење о притвору и расписивању потернице за Радоичићем, што је суд потврдио РСЕ; БИРН је известио о истој одлу…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/2f0c7072</id>
+  <title>Нов догађај у предмету: Главни тужилац ВЈТ у Београду Ненад Стефановић рекао је, према РСЕ, да оптужница није подигнута јер доказна грађа тражена од Косова преко мисије EULEX још није…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/37f76d1d</id>
+  <title>Нов догађај у предмету: Према БИРН-у и РСЕ, Радоичић се 15. новембра 2026. није јавио у полицијску станицу Савски венац, како му је суд наложио; БИРН наводи да се последњи пут јавио 1…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-15. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/4ba0df10</id>
+  <title>Нов догађај у предмету: Према БИРН-у, Виши суд у Београду је 30. септембра 2026. последњи пут продужио Радоичићу меру забране напуштања боравишта, уз одузет пасош и обавезу јављања по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-30. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/40b2170f</id>
+  <title>Нов догађај у предмету: Више јавно тужилаштво у Београду потврдило је РСЕ-у да истрага против Радоичића и даље траје. Тужилаштво је раније најављивало оптужницу за крај 2024. или поче…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=4" />
+  <summary type="text">Датум: 2026-10-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/7ea91222</id>
+  <title>Нов догађај у предмету: Виши суд је за РСЕ потврдио да су на снази обавеза јављања полицији првог и петнаестог у месецу и ограничења напуштања пребивалишта, одласка на Косово и напушт…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=2" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/1b43d22b</id>
+  <title>Нов догађај у предмету: Српска полиција га је привела, а тужилаштво га је испитало као осумњиченог за више кривичних дела у вези са догађајима у Бањској; суд га је сутрадан пустио уз…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=1" />
+  <summary type="text">Датум: 2023-10. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/a14fbbcb</id>
+  <title>Нов догађај у предмету: Радоичић је преко адвоката јавно рекао да је организовао групу и логистичке припреме за дешавања у Бањској; у истој изјави негирао је помоћ или претходно обаве…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=0" />
+  <summary type="text">Датум: 2023-09-29. Извор: N1 Beograd.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/7ce352b1</id>
+  <title>Стање предмета: Истрага траје без оптужнице; Виши суд 17. новембра 2026. одредио притвор и расписао потерницу</title>
+  <updated>2026-10-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation" />
+  <summary type="text">Датум: 2026-10-12.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/kbv-datacom.xml</id>
+ <title>Досије: KBV Datacom</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/kbv-datacom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/kbv-datacom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/3e4118c9</id>
+  <title>Чланак у архиви: Milenijum tim - kompanija na stabilnim nogama ili na ivici: Studentska lista se pita za mnogo toga</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/milenijum-tim-kompanija-na-stabilnim-nogama-ili-na-ivici-studentska-lista-se-pita-za-mnogo-toga/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/cee00951</id>
+  <title>Догађај у повезаном предмету: Школарине деце Синише Малог плаћене преко офшор компанија: Тужилаштво је потврдило ознаку строго поверљиво.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-children-school-fees-offshore-payments?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05-23. Извор: Vreme.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/fe02bbad</id>
+  <title>Нов извор: Pricey Private School Tuition for Serbian Official’s Children Was Paid Through Offshore Companies</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/investigation/pricey-private-school-tuition-for-serbian-officials-children-was-paid-through-offshore-companies" />
+  <summary type="text">Датум: 2025-05-06. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/009036a4</id>
+  <title>Догађај у повезаном предмету: Школарине деце Синише Малог плаћене преко офшор компанија: Мали је суду рекао да су школарину плаћали пријатељи из иностранства.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-children-school-fees-offshore-payments?dogadjaj=0" />
+  <summary type="text">Датум: 2016. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/3ead910e</id>
+  <title>Чланак у архиви: Ko se sve uselio u Prokop: Popunjavanje prostora uveliko u toku</title>
+  <updated>2025-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ko-se-sve-uselio-u-prokop-popunjavanje-prostora-uveliko-u-toku/" />
+  <summary type="text">Датум: 2025-11-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kbv-datacom/13f70ab8</id>
+  <title>Чланак у архиви: „Izvršeni su radovi neophodni za bezbedno kretanje putnika“: Šta je Vlada Srbije dosad objavila od dokumentacije za stanicu u Novom Sadu</title>
+  <updated>2024-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/izvrseni-su-radovi-neophodni-za-bezbedno-kretanje-putnika-sta-je-vlada-srbije-dosad-objavila-od-dokumentacije-za-stanicu-u-novom-sadu/" />
+  <summary type="text">Датум: 2024-12-12. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

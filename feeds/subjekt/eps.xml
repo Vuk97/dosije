@@ -1,0 +1,306 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/eps.xml</id>
+ <title>Досије: Електропривреда Србије (ЕПС)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/eps.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/eps" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2b93b115</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Према ЦИНС-у, држава је само у 2020. од малих хидроелектрана повезаних са Петровићем откупила струју за скоро два милиона евра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=1" />
+  <summary type="text">Датум: 2021-07-27. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/6f2c0b8e</id>
+  <title>Чланак у архиви: Indonežanski ugalj na čekanju u luci Konstanca, u Srbiju stigle značajno manje količine</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/indonezanski-ugalj-na-cekanju-u-luci-konstanca-u-srbiju-stigle-znacajno-manje-kolicine/" />
+  <summary type="text">Датум: 2026-11-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/5e4f0513</id>
+  <title>Чланак у архиви: Kosovo zabranilo trgovinu električnom energijom sa srpskim kompanijama zbog blokade prekograničnih linija</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-elektricna-energija-srbija-kompanije/33899533.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/21fa590c</id>
+  <title>Чланак у архиви: EPS: Najveći dužnici su Železara Smederevo, Resavica, GSP, MUP - Vreme</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/eps-najveci-duznici-su-zelezara-smederevo-resavica-gsp-mup/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/be41f847</id>
+  <title>Чланак у архиви: Milijarde, saradnja sa državom, pa stečaj: Kako je poslovala Alta banka?</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/alta-stecaj-davor-macura-srbija-banka/33889733.html" />
+  <summary type="text">Датум: 2026-11-04. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/6b4cd72a</id>
+  <title>Чланак у архиви: „Zastava Kovačnica“ bez struje, 220 radnika na prinudnom odmoru: Ko snosi odgovornost za stanje energetskog sistema?</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/zastava-kovacnica-bez-struje-220-radnika-na-prinudnom-odmoru-ko-snosi-odgovornost-za-stanje-energetskog-sistema/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/af6192a1</id>
+  <title>Чланак у архиви: Državna preduzeća iz Srbije kažu da im nije ugroženo poslovanje nakon stečaja Alta banke</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/alta-banka-ste%c4%8daj-javna-preduzeca-srbija/33889807.html" />
+  <summary type="text">Датум: 2026-11-03. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/3f44673c</id>
+  <title>Чланак у архиви: EPS: Zbog oduzimanja licence Alta banci nije ugroženo naše poslovanje i finansijska stabilnost preduzeća</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/eps-zbog-oduzimanja-licence-alta-banci-nisu-ugrozeni-poslovanje-i-finansijska-stabilnost/" />
+  <summary type="text">Датум: 2026-11-03. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2418e5e1</id>
+  <title>Чланак у архиви: Sindikat: GSP Beograd preti obustava isporuke gasa, struje i goriva zbog dugova</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/sindikat-gsp-beograd-preti-obustava-isporuke-gasa-struije-i-goriva-zbog-dugova/" />
+  <summary type="text">Датум: 2026-10-29. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/6df8d398</id>
+  <title>Нов извор: Још нема оптужнице против Грчића због малверзација у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/4ce88cdc</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: КРИК је навео да је истрага прешла у надлежност ТОК-а, да чека финансијско вештачење и да оптужница није подигнута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=1" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/add05a17</id>
+  <title>Нов извор: Milionski poslovi za firmu povezanu sa Nikolom Petrovićem</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/milionski-poslovi-za-firmu-povezanu-sa-nikolom-petrovicem/" />
+  <summary type="text">Датум: 2025-12-22. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/8651588b</id>
+  <title>Догађај у повезаном предмету: Уговори GBG снабдевање са јавним установама: Објављена анализа јавних уговора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/gbg-snabdevanje-public-electricity-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2025-12-22. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/d36a4ef2</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: TOK је затражио рок за дораду оптужнице.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-15. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2bfb9359</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Врховни суд је одредио надлежност Специјалног суда.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-06. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/ebd5cff2</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: ВЈТ је саопштило да је покренуло истрагу против 15 лица због сумњи у злоупотребу набавки ЕПС-а током 2018-2021.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/57457b21</id>
+  <title>Нов извор: Саопштење о хапшењима поводом јавних набавки у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://beograd.vjt.rs/aktuelnosti/saopstenje-893/?language=sr_lat" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2d6e1366</id>
+  <title>Функција или улога: Тужилаштво је саопштило сумњу на злоупотребе набавки током 2018-2021.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://beograd.vjt.rs/aktuelnosti/saopstenje-893/?language=sr_lat" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/224b3e70</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: CINS је пренео Петровићев деманти у вези са МХЕ Видњиште.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=3" />
+  <summary type="text">Датум: 2024-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/0a9e623d</id>
+  <title>Нов извор: Subvencije za MHE: Nikola Petrović više nije među glavnim igračima</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/subvencije-za-mhe-nikola-petrovic-vise-nije-medju-glavnim-igracima/" />
+  <summary type="text">Датум: 2024-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2c8fea8a</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Жупањ је добио нешто више од 290.000 евра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=2" />
+  <summary type="text">Датум: 2024. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/e8b1f15f</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Комесар је отворио проверу околности премештаја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=2" />
+  <summary type="text">Датум: 2023-03-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/47b0aa90</id>
+  <title>Нов извор: Šta se zna o slučaju EPS zbog kog su navodno smenjene tužiteljke u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/tuzilastvo-korupcija-srbija-elektroprivreda/32290502.html" />
+  <summary type="text">Датум: 2023-02-27. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/c4c84dfd</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Полиција је објавила хапшење шест особа због сумње на малверзације око наводно неизграђене пруге; уследиле су јавне тврдње и деманти о промени тужитељки…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-22. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/d938f2e6</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Савовић је премештена после хапшења; она и тужилаштво различито су описали повод и процедуру.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=0" />
+  <summary type="text">Датум: 2023-02. Извор: Радио-телевизија Србије (РТС).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/821b9840</id>
+  <title>Функција или улога: БИРН наводи да је ЕПС набавио опрему преко фирме ИнтелСек.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум: 2019-20. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/5a72b830</id>
+  <title>Нов извор: Odgovor na reakcije u vezi sa tekstom „Nova elektrana i još više novca za Vučićevog kuma i partnere”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/odgovor-na-reakcije-u-vezi-sa-tekstom-nova-elektrana-i-jos-vise-novca-za-vucicevog-kuma-i-partnere/" />
+  <summary type="text">Датум: 2019-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/17594726</id>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Пријављено је око 23,4 милиона евра државних исплата.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=0" />
+  <summary type="text">Датум: 2013. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/4e0a5d5c</id>
+  <title>Нов извор: Vrhovni sud utvrdio koje tužilaštvo je nadležno za slučaj zloupotreba u EPS-u, da li će uskoro biti optužnice?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/eps-nadleznima-dostavio-dokaze-o-poslovima-gradnje-pruge-kod-kostolca-u-kojima-je-ostecen-pre-pet-i-po-godina-sudenja-jos-nema" />
+  <summary type="text">Датум није наведен. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/37bfde50</id>
+  <title>Нов извор: Прислушни центри унутар ЕПС-а са опремом тајних служби</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум није наведен. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/1b967695</id>
+  <title>Нов извор: Preferential Buyer Credit Loan Agreement on Phase II of the Kostolac-B Package Project</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvorenavlada.rs/pz-zajam-kostolac-srbija-kineska-eksport-import-banka082-lat-docx-2/" />
+  <summary type="text">Датум није наведен. Извор: Open Government Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/dae67515</id>
+  <title>Чланак у архиви: CINS Info kviz #106 - 26.12.2025.</title>
+  <updated>2025-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-106-26-12-2025/" />
+  <summary type="text">Датум: 2025-12-25. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/441c431b</id>
+  <title>Чланак у архиви: CINS Info kviz #61 - 14.2.2025.</title>
+  <updated>2025-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-61-14-2-2025/" />
+  <summary type="text">Датум: 2025-02-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/359b95e9</id>
+  <title>Чланак у архиви: INTERVJU Julija Novikova, dama koja „lovi“ hakere na dark vebu: Niko nije bezbedan od sajber napada</title>
+  <updated>2024-10-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/intervju-julija-novikova-dama-koja-lovi-hakere-na-dark-vebu-niko-nije-bezbedan-od-sajber-napada/" />
+  <summary type="text">Датум: 2024-10-20. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/b6daa8fc</id>
+  <title>Чланак у архиви: CINS Info kviz #10 - 26.01.2024.</title>
+  <updated>2024-01-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-10-26-01-2024/" />
+  <summary type="text">Датум: 2024-01-26. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/1d1049f4</id>
+  <title>Чланак у архиви: Demostat: Struja za privredu skače na 120 evra po megavat satu</title>
+  <updated>2022-09-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://bizlife.rs/demostat-struja-za-privredu-skace-na-120-evra-po-megavat-satu/" />
+  <summary type="text">Датум: 2022-09-20. Извор: bizlife.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/a056ce75</id>
+  <title>Чланак у архиви: Obnovljivi izvori energije: Još tri miliona evra za MHE povezane sa Vučićevim kumom - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2022-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/obnovljivi-izvori-energije-jos-tri-miliona-evra-za-mhe-povezane-sa-vucicevim-kumom-2/" />
+  <summary type="text">Датум: 2022-03-02. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/d7afeda0</id>
+  <title>Чланак у архиви: Posledice rada istraživačkih novinara - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2017-08-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/posledice-rada-istrazivackih-novinara/" />
+  <summary type="text">Датум: 2017-08-31. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/6876560e</id>
+  <title>Чланак у архиви: EPS raspisao tender za očitavanje brojila</title>
+  <updated>2017-05-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a247590-EPS-raspisao-tender-za-ocitavanje-brojila/" />
+  <summary type="text">Датум: 2017-05-09. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/c665a563</id>
+  <title>Чланак у архиви: Termoelektrana ne može imati pozitivne efekte na životnu sredinu</title>
+  <updated>2016-07-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/termoelektrana-ne-moze-imati-pozitivne-efekte-na-zivotnu-sredinu/" />
+  <summary type="text">Датум: 2016-07-26. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/0d2597da</id>
+  <title>Чланак у архиви: Ako EPS naplati dugovanja, struja ne mora da poskupi</title>
+  <updated>2015-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a120694-Ako-EPS-naplati-dugovanja-struja-ne-mora-da-poskupi/" />
+  <summary type="text">Датум: 2015-12-24. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/afa7e872</id>
+  <title>Чланак у архиви: Tajnim ugovorom do strujomera</title>
+  <updated>2014-07-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/tajnim-ugovorom-do-strujomera/" />
+  <summary type="text">Датум: 2014-07-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

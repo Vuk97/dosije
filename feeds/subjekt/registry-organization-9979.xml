@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9979.xml</id>
+ <title>Досије: Градска управа града Београда - Секретаријат за јавни превоз</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9979.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9979" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/8cc003b7</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Нова.рс, 25 трамваја наручених 2024. из Турске још није испоручено, а тендер за 100 трамваја обустављен је пре истека рока, уз навод о…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=3" />
+  <summary type="text">Датум: 2025-05. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/682e40ee</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, поступак је суспендован после поднетог захтева за заштиту права; понуђачи су у примедбама тврдили да услови фаворизују ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=2" />
+  <summary type="text">Датум: 2024-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/18e526f5</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, ГСП је објавио јавни позив за 25 трамваја, са роком за понуде до 7. маја и без продужења које су тражили понуђачи.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=1" />
+  <summary type="text">Датум: 2024-04-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/021dc3df</id>
+  <title>Догађај у повезаном предмету: Набавке трамваја за Београд: поништени и обустављени тендери ГСП-а: Према Форбсу Србија, ГСП је током кампање расписао тендер за 20 трамваја и поништио га после недељу дана, уз образложење да набавку преузима…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-gsp-tram-procurement-2023-2025?dogadjaj=0" />
+  <summary type="text">Датум: 2023-11. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/e9c7aac4</id>
+  <title>Нов извор: Имовина и функције: Slaven Andrić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006773-slaven-andric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/40e45301</id>
+  <title>Нов извор: Имовина и функције: Predrag Pantić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031224-predrag-pantic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/2f91ac38</id>
+  <title>Нов извор: Имовина и функције: Radovan Kremić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14731-radovan-kremic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9979/26d0cd5f</id>
+  <title>Нов извор: Имовина и функције: Milomir Vidaković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9431-milomir-vidakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

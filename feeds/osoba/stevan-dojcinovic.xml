@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/stevan-dojcinovic.xml</id>
+ <title>Досије: Стеван Дојчиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/stevan-dojcinovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/stevan-dojcinovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/stevan-dojcinovic/a07492af</id>
+  <title>Догађај у повезаном предмету: Коначна грађанска пресуда због објављених тврдњи о уреднику КРИК-а: Апелациони суд је одбио жалбу као неосновану и потврдио првостепену пресуду.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/informer-dojcinovic-civil-judgment?dogadjaj=2" />
+  <summary type="text">Датум: 2019-03-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/stevan-dojcinovic/966989b1</id>
+  <title>Нов извор: Potvrđena presuda Informeru zbog neistina o uredniku KRIK-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/potvrdena-presuda-informeru-zbog-neistina-o-uredniku-krik-a/" />
+  <summary type="text">Датум: 2019-03-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/stevan-dojcinovic/03c13c7b</id>
+  <title>Догађај у повезаном предмету: Коначна грађанска пресуда због објављених тврдњи о уреднику КРИК-а: Виши суд у Београду досудио је 130.000 динара због повреде части и угледа и 20.000 динара због повреде приватности.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/informer-dojcinovic-civil-judgment?dogadjaj=1" />
+  <summary type="text">Датум: 2018-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/stevan-dojcinovic/48635bfe</id>
+  <title>Догађај у повезаном предмету: Коначна грађанска пресуда због објављених тврдњи о уреднику КРИК-а: Стеван Дојчиновић је покренуо парницу против Инсајдер тима и уредника због низа текстова Информера.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/informer-dojcinovic-civil-judgment?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/stevan-dojcinovic/a2780a4c</id>
+  <title>Нов извор: Informer, Media Ownership Monitor Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://serbia.mom-gmr.org/sr/mediji/detail/outlet/informer-2/" />
+  <summary type="text">Датум није наведен. Извор: BIRN i Reporters Without Borders.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbia-tax-administration.xml</id>
+ <title>Досије: Пореска управа Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbia-tax-administration.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbia-tax-administration" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/7bfe77d1</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, Пинку је одложено плаћање дуга од 389,1 милиона динара на 60 рата; Пореска управа годинама није достављала уговоре, па критеријуми нису познати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=3" />
+  <summary type="text">Датум: 2016-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/56c8a8c3</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, плаћање новог дуга ТВ Пинк од 197,5 милиона динара одложено је на 12 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=2" />
+  <summary type="text">Датум: 2014-10. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/91e75bf3</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, нови споразум омогућио је Пинку да 705,01 милиона динара пореског дуга плати у 15 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=1" />
+  <summary type="text">Датум: 2013-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/a3b5d905</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према ЦИНС-у, ТВ Пинк је са Пореском управом потписала споразум да дуг од 231,2 милиона динара плати у шест рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2012-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/fc5dda78</id>
+  <title>Нов извор: Mitrovićevim firmama država ponovo odložila plaćanje milionskog poreskog duga</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/mitrovicevim-firmama-drzava-ponovo-odlozila-placanje-milionskog-poreskog-duga/" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/8f1d787e</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: ЦИНС је објавио да су фирмама одложени порески дугови у укупном износу од око 35,6 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=5" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/a2785cfc</id>
+  <title>Догађај у повезаном предмету: Репрограми пореског дуга фирми Жељка Митровића: Према записницима и уговорима које је прегледао ЦИНС, две фирме су дуг требало да отплаћују у 24 једнаке месечне рате.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=4" />
+  <summary type="text">Датум: 2021-02. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/38f549a9</id>
+  <title>Чланак у архиви: Frilenserima ističe rok za prijavu poreza</title>
+  <updated>2026-10-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/frilenserima-istice-rok-za-prijavu-poreza/" />
+  <summary type="text">Датум: 2026-10-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/c60a68e7</id>
+  <title>Чланак у архиви: Poreska uprava upozorava na pokušaje zloupotrebe elektronske pošte tog državnog organa</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/poreska-uprava-upozorava-na-pokusaje-zloupotrebe-elektronske-poste-tog-drzavnog-organa/" />
+  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/50b9eb41</id>
+  <title>Чланак у архиви: OTKRIVAMO Kako su poznati biznismeni kupili i prodali stotine hektara zemlje iz restitucije u Vojvodini: Priča u više identičnih i neobičnih činova</title>
+  <updated>2026-04-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-kako-su-poznati-biznismeni-kupili-i-prodali-stotine-hektara-zemlje-iz-restitucije-u-vojvodini-prica-u-vise-identicnih-i-neobicnih-cinova/" />
+  <summary type="text">Датум: 2026-04-12. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/813c23e2</id>
+  <title>Чланак у архиви: Na jugu 1.431 milioner, u Nišu za oko 700 manje nego godinu pre</title>
+  <updated>2025-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/na-jugu-1-431-milioner-u-nisu-za-oko-700-manje-nego-godinu-pre/" />
+  <summary type="text">Датум: 2025-07-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-tax-administration/6dc559be</id>
+  <title>Чланак у архиви: Studentski savezi netransparentno troše studentski novac</title>
+  <updated>2012-07-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/studentski-savezi-netransparentno-trose-studentski-novac/" />
+  <summary type="text">Датум: 2012-07-27. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

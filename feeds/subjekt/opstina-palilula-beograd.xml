@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/opstina-palilula-beograd.xml</id>
+ <title>Досије: Градска општина Палилула, Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/opstina-palilula-beograd.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/opstina-palilula-beograd" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-palilula-beograd/57990e1c</id>
+  <title>Догађај у повезаном предмету: Палилула: оптужница против бившег председника општине Александра Јовичића: КРИК је пренео да је Више јавно тужилаштво у Београду 5. јануара 2022. саопштило да је подигло оптужницу против Јовичића и још десет л…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=1" />
+  <summary type="text">Датум: 2022-01-05. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-palilula-beograd/d30f3367</id>
+  <title>Догађај у повезаном предмету: Палилула: оптужница против бившег председника општине Александра Јовичића: Јовичић је негирао оптужбе на првом рочишту.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=3" />
+  <summary type="text">Датум: 2024-02. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-palilula-beograd/bf49f63c</id>
+  <title>Догађај у повезаном предмету: Палилула: оптужница против бившег председника општине Александра Јовичића: Оптужница је ступила на правну снагу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=2" />
+  <summary type="text">Датум: 2022-05. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-palilula-beograd/9047286d</id>
+  <title>Догађај у повезаном предмету: Палилула: оптужница против бившег председника општине Александра Јовичића: Јовичић је ухапшен средином године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/palilula-jovicic-illegal-building-case?dogadjaj=0" />
+  <summary type="text">Датум: 2021. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-palilula-beograd/53f6a1f8</id>
+  <title>Нов извор: Suđenje Jovičiću kreće ispočetka</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sudjenje-jovicicu-krece-ispocetka/" />
+  <summary type="text">Датум није наведен. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+</feed>

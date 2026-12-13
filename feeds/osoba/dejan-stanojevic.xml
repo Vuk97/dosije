@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dejan-stanojevic.xml</id>
+ <title>Досије: Дејан Станојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dejan-stanojevic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dejan-stanojevic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/83d1792c</id>
+  <title>Догађај у повезаном предмету: Несрећа на наплатној рампи Дољевац и спор о снимку: РСЕ је забележио спор о два минута који недостају и објашњење тужилаштва.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=3" />
+  <summary type="text">Датум: 2024-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/4dce6aea</id>
+  <title>Нов извор: Za nestala dva minuta snimka u slučaju 'Doljevac' niko neće odgovarati</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/amp/slucaj-doljevac-snimak/32799654.html" />
+  <summary type="text">Датум: 2024-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/7c96412b</id>
+  <title>Нов извор: Babićev vozač sam došao u zatvor: Osuđeni za težak udes u Doljevcu posle tri i po godine konačno iza rešetaka</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/babicev-vozac-sam-dosao-u-zatvor-osudjeni-za-tezak-udes-u-doljevcu-posle-tri-i-po/pb96r5y" />
+  <summary type="text">Датум: 2022-05-24. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/1fc3eae8</id>
+  <title>Догађај у повезаном предмету: Несрећа на наплатној рампи Дољевац и спор о снимку: Према извештају Блица, Станојевић се јавио на издржавање затворске казне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=2" />
+  <summary type="text">Датум: 2022-05-23. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/30350ca9</id>
+  <title>Догађај у повезаном предмету: Несрећа на наплатној рампи Дољевац и спор о снимку: Апелациони суд у Нишу правоснажно је повећао казну Станојевићу на четири године и шест месеци затвора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=1" />
+  <summary type="text">Датум: 2021-12-23. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-stanojevic/d2210fc4</id>
+  <title>Догађај у повезаном предмету: Несрећа на наплатној рампи Дољевац и спор о снимку: У удесу је погинула Станика Глигоријевић; у службеном возилу били су Станојевић и Бабић.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/doljevac-crash?dogadjaj=0" />
+  <summary type="text">Датум: 2019-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+</feed>

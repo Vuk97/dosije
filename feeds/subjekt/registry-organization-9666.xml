@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9666.xml</id>
+ <title>Досије: Регулаторно тело за електронске медије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9666.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9666" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/edc8ca8d</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према Машини, РЕМ је Информеру забранио две емисије на 15 и 10 дана и рекламе на седам дана, Б92 рекламе на два дана, Курир упозорио, а пр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-16. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/8c69a795</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према N1 БиХ, РЕМ је Информеру изрекао две забране емитовања „Колегијума“ (10 и 15 дана), петодневну забрану реклама и упозорење због неоз…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-10. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/0aef68ea</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према НС Репортеру, Савет РЕМ-а покренуо је испитне поступке против Информера, Курира, Б92 и К1 због могућег кршења правила кампање и избо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/ff337f0b</id>
+  <title>Чланак у архиви: Vreme je da svet čuje istinu! Britanski "The Telegraph" objavio svedočenje naše novinarke - Sloboda medija nije samo za liberale! (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171836/britanski-telegraf-informer-gasenje" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/e02c69fa</id>
+  <title>Чланак у архиви: Srbija četvrta među šest zemalja Zapadnog Balkana po zastupljenosti različitosti u medijima</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/srbija-cetvrta-medu-sest-zemalja-zapadnog-balkana-po-zastupljenosti-razlicitosti-u-medijima/" />
+  <summary type="text">Датум: 2026-11-20. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/e96e9e85</id>
+  <title>Чланак у архиви: REM izrekao nove mere Informeru: Zabrana „Info jutra“, „Srpskog dnevnika“ i reklama</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/rem-izrekao-nove-mere-informeru-zabrana-info-jutra-srpskog-dnevnika-i-reklama" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/6dfcfeaf</id>
+  <title>Чланак у архиви: Vučićevi ljudi na ulici, Studentska lista u vlasti: Kuda vodi tranzicija u Srbiji?</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/studentska-lista-srbija-izbori-vucic/33897975.html" />
+  <summary type="text">Датум: 2026-11-14. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/b6a9c412</id>
+  <title>Чланак у архиви: Aleksandar Timofejev novi glavni urednik televizije Prva</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/aleksandar-timofejev-novi-glavni-urednik-televizije-prva/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/defcc79e</id>
+  <title>Чланак у архиви: Golgota Dragana J. Vučićevića</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/informer-i-dalje-na-kablu/" />
+  <summary type="text">Датум: 2026-11-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/d1d68f86</id>
+  <title>Нов извор: Имовина и функције: Božidar Zečević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006793-bozidar-zecevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/c696d24c</id>
+  <title>Нов извор: Имовина и функције: Snežana Miljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5039230-snezana-miljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/a66455b2</id>
+  <title>Нов извор: Имовина и функције: Radoje Kujović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41524-radoje-kujovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/9a9a68c7</id>
+  <title>Нов извор: Имовина и функције: Stevica Smederevac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5039873-stevica-smederevac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/6cc79bae</id>
+  <title>Нов извор: Имовина и функције: Ira Prodanov Krajišnik</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041802-ira-prodanov-krajisnik" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/6c162885</id>
+  <title>Нов извор: Имовина и функције: Nemanja Tasić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013615-nemanja-tasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/60b40112</id>
+  <title>Нов извор: Имовина и функције: Dubravka Valić Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041886-dubravka-valic-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/5d51188a</id>
+  <title>Нов извор: Имовина и функције: Olivera Zekić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38151-olivera-zekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/591e1e1b</id>
+  <title>Нов извор: Имовина и функције: Višnja Aranđelović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57098-visnja-arandjelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/4b0a103c</id>
+  <title>Нов извор: Имовина и функције: Milorad Vukašinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005314-milorad-vukasinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/22ce29cd</id>
+  <title>Нов извор: Имовина и функције: Miloš Garić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031721-milos-garic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/81e19988</id>
+  <title>Нов извор: Имовина и функције: Judita Popović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/396-judita-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/6ffbc95a</id>
+  <title>Нов извор: Имовина и функције: Milan Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17592-milan-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/31e4b519</id>
+  <title>Нов извор: Имовина и функције: Goran Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3008-goran-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/0deba3f3</id>
+  <title>Нов извор: Имовина и функције: Rodoljub Šabić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/421-rodoljub-sabic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/0b48015e</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Janković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/268-aleksandra-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/15b57c06</id>
+  <title>Чланак у архиви: REM meri minute, a ODIHR izbornu neravnopravnost</title>
+  <updated>2026-10-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/rem-meri-minute-odihr-izbornu-neravnopravnost/" />
+  <summary type="text">Датум: 2026-10-14. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/a77a7769</id>
+  <title>Чланак у архиви: REM pao na prvom ispitu: Bez nadzora kontroverzne televizije tokom predizborne kampanje</title>
+  <updated>2026-09-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/rem-pao-na-prvom-ispitu-bez-nadzora-kontroverzne-televizije-tokom-predizborne-kampanje/" />
+  <summary type="text">Датум: 2026-09-30. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/6a38a66f</id>
+  <title>Чланак у архиви: Шабић: Измене изборних закона козметичке, тврдње власти о испуњавању ОДИХР препорука - лицемерне - Без Цензуре</title>
+  <updated>2026-05-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/c/vesti/politika/sabic-izmene-izbornih-zakona-kozmeticke-tvrdnje-vlasti-o-ispunjavanju-odihr-preporuka-licemerne" />
+  <summary type="text">Датум: 2026-05-06. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/942c1526</id>
+  <title>Чланак у архиви: Građanske inicijative: Skupština i Vlada da prekinu manipulacije kod izbora članova Saveta REM-a</title>
+  <updated>2025-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/gradjanske-inicijative-skupstina-i-vlada-da-prekinu-manipulacije-kod-izbora-clanova-saveta-rem-a/" />
+  <summary type="text">Датум: 2025-01-19. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/fd13152f</id>
+  <title>Чланак у архиви: Tužilaštvo pokrenulo istragu zbog pretnji smrću ambasadoru SAD i Gruhonjiću - Autonomija</title>
+  <updated>2024-04-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/americkom-ambasadoru-u-srbiji-prete-smrcu-na-drustvenim-mrezama/" />
+  <summary type="text">Датум: 2024-04-18. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/299236b1</id>
+  <title>Чланак у архиви: Tabloidi: Izveštaj ODIHR-a pokazao da su izbori bili regularni - Raskrikavanje</title>
+  <updated>2024-02-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/tabloidi-izvestaj-odihr-a-pokazao-da-su-izbori-bili-regularni/" />
+  <summary type="text">Датум: 2024-02-28. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/87ab8ef8</id>
+  <title>Чланак у архиви: Nove Pinkove emisije - gde su granice parodije? - Istinomer</title>
+  <updated>2023-08-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/nove-pinkove-emisije-gde-su-granice-parodije/" />
+  <summary type="text">Датум: 2023-08-16. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/cf6727e0</id>
+  <title>Чланак у архиви: Specijalna izvestiteljka UN: Javni diskurs u Srbiji toksičan, govor mržnje najviše šire tabloidi</title>
+  <updated>2023-04-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/336977/specijalna-izvestiteljka-un-javni-diskurs-u-srbiji-toksican-govor-mrznje-najvise-sire-tabloidi" />
+  <summary type="text">Датум: 2023-04-06. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9666/d3f60710</id>
+  <title>Чланак у архиви: Šezdeseti monitoring izveštaj ANEMA</title>
+  <updated>2015-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/dokumenti/sezdeseti-monitoring-izvestaj-anema/" />
+  <summary type="text">Датум: 2015-07-30. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

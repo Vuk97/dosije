@@ -1,0 +1,320 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/bia.xml</id>
+ <title>Досије: Безбедносно-информативна агенција</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/bia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/bia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/9ff32de8</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према Времену и N1, Миливојевић је на конференцији за медије тврдио да је у БИА две године радио центар за праћ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/97f781b8</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према N1, БИА није одговорила на питање да ли су тврдње тачне.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/90f4f5b4</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према N1, МУП и Дирекција полиције саопштили су да ниједан припадник полиције није био ангажован на описаним по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/fdbc4c0a</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462114/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/93df5416</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/6ffa8e8f</id>
+  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/22d98d4a</id>
+  <title>Чланак у архиви: Put zaborava ili nova prilika: Budućnost stranaka u trenutnom odnosu političkih snaga</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/put-zaborava-ili-nova-prilika-buducnost-stranaka-u-trenutnom-odnosu-politickih-snaga/" />
+  <summary type="text">Датум: 2026-11-21. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/b5329686</id>
+  <title>Чланак у архиви: ANEM: BIA tajno nadzirala pet novinara i aktivista u Moravičkom okrugu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/anem-bia-tajno-nadzirala-pet-novinara-i-aktivista-u-moravickom-okrugu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/87fef5ed</id>
+  <title>Чланак у архиви: NUNS traži istragu i smenu Vladimira Orlića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/nuns-vladimir-orlic-mediji-istraga-bia/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/68a5b01f</id>
+  <title>Чланак у архиви: Totalni nadzor i propagandna akcija bivšeg režima</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-u-cacku-nadzor-ozon-press-ds/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/529884a5</id>
+  <title>Чланак у архиви: Studentkinja Ivana Milenković nakon obustave postupka: Niko ne sme da bude iznad zakona</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/studentkinja-ivana-milenkovic-nakon-obustave-postupka-niko-ne-sme-da-bude-iznad-zakona/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/3521875d</id>
+  <title>Чланак у архиви: Granična policija: Milan Radoičić ne može da pređe državnu granicu na zakonit način</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/granicna-policija-milan-radoicic-ne-moze-da-predje-drzavnu-granicu-na-zakonit-nacin/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/2bb7e9c6</id>
+  <title>Чланак у архиви: Gde je Radoičić?</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/da-li-je-milan-radoicic-pobegao-u-rusiju/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/2959615d</id>
+  <title>Чланак у архиви: ANEM, NUNS i UNS traže istragu o tajnom nadzoru novinara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/anem-tajni-nadzor-bia-nad-nasim-clanicama-ozonpressom-i-cemaforumom-trazimo-hitnu-istragu/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/ebad8c50</id>
+  <title>Чланак у архиви: RSE: Radoičiću zabranjen ulazak u BiH</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/region/rse-radoicicu-zabranjen-ulazak-u-bih/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/e073b5f3</id>
+  <title>Чланак у архиви: BIA prisluškivala novinare i aktiviste u Čačku: "Bukvalno su ceo centar grada stavili pod nadzor"</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/bia-prisluskivala-novinare-i-aktiviste-u-cacku-bukvalno-su-ceo-centar-grada-stavili-pod-nadzor/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/9e663685</id>
+  <title>Чланак у архиви: Mreža integriteta BCBP pita: Ko je naredio da BIA nadzire novinara Nebojšu Jovanovića</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mreza-integriteta-bcbp-pita-ko-je-naredio-da-bia-nadzire-novinara-nebojsu-jovanovica/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/15192afe</id>
+  <title>Чланак у архиви: Kako je mogao da nestane Milan Radoičić?</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-milan-radoicic-poraz-sns/33901199.html" />
+  <summary type="text">Датум: 2026-11-18. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/a911892b</id>
+  <title>Чланак у архиви: Milan Radoičić se nije javio policiji po nalogu suda</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/birn-milan-radoicic-se-nije-javio-policiji-po-nalogu-suda/" />
+  <summary type="text">Датум: 2026-11-17. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/8976396e</id>
+  <title>Чланак у архиви: ANEM: MUP i BIA da ukinu zabranu ulaska u zemlju osnivaču podgoričkih Vijesti Željku Ivanoviću</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/anem-mup-i-bia-da-ukinu-zabranu-ulaska-u-zemlju-osnivacu-podgorickih-vijesti-zeljku-ivanovicu" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/ec272056</id>
+  <title>Чланак у архиви: Vučićev embargo na izvoz oružja zaobiđen, državna firma zaradila milione</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/oruzje-srbija-izvoz-uvoz-vojska-naoruzanje-jugoimport-sdpr/33898151.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/1a0a3cfe</id>
+  <title>Чланак у архиви: Majić: Tužilaštva štitila vlast umesto da gone krivce</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/majic-tuzilastva-stitila-vlast-umesto-gonjenja-pocinilaca-krivicnih-dela/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/0b20088a</id>
+  <title>Чланак у архиви: „Vreme" saznaje: Viši sud zna da li se Radoičić javio policiji, ali to ne saopštava</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/milan-radoicic-javljanje-policija-15-novembar/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/0459abca</id>
+  <title>Чланак у архиви: DS i ZLF poželeli sreću Studentskoj listi</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ds-i-zlf-pozeleli-srecu-studentskoj-listi/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/df0d714f</id>
+  <title>Чланак у архиви: Gde je Milan Radoičić</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/milan-radoicic-zvonko-veselinovic-moskva-srbija-banjska/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/9e4af5bc</id>
+  <title>Чланак у архиви: Agencija ne sme da dobije nove političke gospodare</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/otvoreno-pismo-uzbunjivaca-iz-bia/" />
+  <summary type="text">Датум: 2026-11-13. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/270238cf</id>
+  <title>Чланак у архиви: Postizborni blog - 13.11.</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/postizborni-blog-13-11/" />
+  <summary type="text">Датум: 2026-11-13. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/759e271c</id>
+  <title>Чланак у архиви: Poslednji lov na veštice</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-poslednji-lov-na-vestice/" />
+  <summary type="text">Датум: 2026-11-12. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/5db792e6</id>
+  <title>Чланак у архиви: Poverenje i razrešenje: Koji su zakonski koraci pri razrešenju direktora BIA</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/poverenje-i-razresenje-koji-su-zakonski-koraci-pri-razresenju-direktora-bia/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/3af03061</id>
+  <title>Чланак у архиви: Umesto da se krijete iza BIA, odgovorite na pitanja</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/umesto-da-se-krijete-iza-bia-odgovorite-na-pitanja/" />
+  <summary type="text">Датум: 2026-11-12. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/125d490d</id>
+  <title>Чланак у архиви: Radar javlja da je smenjen funkcioner BIA, BIA: „Hibridni napad“</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/radar-javlja-da-je-smenjen-funkcioner-bia-agencija-kaze-ovo-je-hibridni-napad/" />
+  <summary type="text">Датум: 2026-11-12. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/82a786ab</id>
+  <title>Чланак у архиви: Novi Radar: BIA se raspada pred našim očima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/novi-radar-bia-prelevic-adzic-poreska-alta/" />
+  <summary type="text">Датум: 2026-11-11. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/1cbe006f</id>
+  <title>Чланак у архиви: Smenjen zamenik direktora BIA Tomislav Radovanović</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/smenjen-zamenik-direktora-bia-tomislav-radovanovic/" />
+  <summary type="text">Датум: 2026-11-11. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/f3327197</id>
+  <title>Чланак у архиви: Vučić i Parezanović svedočiće na suđenju Darku Šariću</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/vucic-parezanovic-svedoci-sudjenje-darko-saric/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/2432d5fd</id>
+  <title>Чланак у архиви: Ukinuta poternica za novosadskim aktivistima u egzilu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ukinuta-poternica-za-novosadskim-aktivistima-u-egzilu/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/a0d4e418</id>
+  <title>Чланак у архиви: Zagorka Dolovac naložila kontrolu svih tužilaštava – prve provere u Višem tužilaštvu u Beogradu - KRIK</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/zagorka-dolovac-nalozila-kontrolu-svih-tuzilastava-prve-provere-u-visem-tuzilastvu-u-beogradu/" />
+  <summary type="text">Датум: 2026-10-28. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/d8b82848</id>
+  <title>Нов извор: Treasury Sanctions Official Linked to Corruption in Serbia</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy1606" />
+  <summary type="text">Датум: 2023-07-11. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/22f1cf37</id>
+  <title>Чланак у архиви: „Javljeno mi je da hoće da me gepekuju, da će izvesna ekipa iz Beograda doći“: Bivšem radniku „Ziđina“ stigle pretnje nakon što je govorio o trovanju u kompani…</title>
+  <updated>2026-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/javljeno-mi-je-da-hoce-da-me-gepekuju-da-ce-izvesna-ekipa-iz-beograda-doci-bivsem-radniku-zi-ina-stigle-pretnje-nakon-sto-je-govorio-o-trovanju-u-kompaniji-15615" />
+  <summary type="text">Датум: 2026-10-09. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/b4a9f1df</id>
+  <title>Чланак у архиви: Jovanjica: Na sudu prikazane poruke iz aplikacije „Razgovor“ | BIRN</title>
+  <updated>2026-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-poruke-aplikacija-razgovor/" />
+  <summary type="text">Датум: 2026-06-11. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/50568d5d</id>
+  <title>Чланак у архиви: Jovanjica: Na sudu prikazana Koluvijina prepiska | BIRN</title>
+  <updated>2026-06-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-koluvija-prepiske-okrivljeni-svedoci/" />
+  <summary type="text">Датум: 2026-06-09. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/b728b82e</id>
+  <title>Чланак у архиви: BIA pozvala više od 10 studenata na razgovor zbog Vojne parade - Bez Cenzure</title>
+  <updated>2025-09-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/kolumne/bia-pozvala-vise-od-10-studenata-na-razgovor-zbog-vojne-parade" />
+  <summary type="text">Датум: 2025-09-19. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/209de046</id>
+  <title>Чланак у архиви: Jovanjica: Suđenje nastavljeno, odbrane odložene | BIRN</title>
+  <updated>2025-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-sudjenje-nastavljeno-koluvija-odbrana/" />
+  <summary type="text">Датум: 2025-05-27. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/bb55b240</id>
+  <title>Чланак у архиви: Cellebrite prekida saradnju u Srbiji zbog zloupotreba | BIRN</title>
+  <updated>2025-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/cellebrite-obustavlja-saradnju-sa-srbijom-zbog-zloupotrebe-tehnologija/" />
+  <summary type="text">Датум: 2025-02-26. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/bia/05d3060b</id>
+  <title>Чланак у архиви: Ubistvo Ćuruvije nekažnjeno, presuda pod lupom</title>
+  <updated>2024-02-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/ubistvo-curuvije-nekaznjeno-presuda-pod-lupom/" />
+  <summary type="text">Датум: 2024-02-14. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

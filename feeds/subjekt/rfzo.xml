@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/rfzo.xml</id>
+ <title>Досије: Републички фонд за здравствено осигурање</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/rfzo.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/rfzo" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/f915dd65</id>
+  <title>Чланак у архиви: Javni poziv za vantelesnu oplodnju u Žitištu: Finansijska pomoć do 150.000 dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/javni-poziv-za-vantelesnu-oplodnju-u-zitistu-finansijska-pomoc-do-150000-dinara/yrkm5wx" />
+  <summary type="text">Датум: 2026-11-21. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/49fcc368</id>
+  <title>Чланак у архиви: Nagrađena Kancelarija za IT za e-Bolovanje</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/nagradjena-kancelarija-za-it-za-e-bolovanje/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/1b485f77</id>
+  <title>Чланак у архиви: Srbija pola godine bez lekova za VTO o trošku države</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/vantelesna-oplodnja-vto-rfzo-drzava-lecenje-pacijenti/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/42661b7d</id>
+  <title>Чланак у архиви: Zaposlenima u Zavodu za biocide nisu isplaćene plate 2 meseca</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/zaposlenima-u-zavodu-za-biocide-nisu-isplacene-plate-dva-meseca/" />
+  <summary type="text">Датум: 2026-11-13. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/87869237</id>
+  <title>Чланак у архиви: Zaposleni u Apoteci Beograd traže da ih preuzme Republički fond za zdravstveno osiguranje</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/zaposleni-u-apoteci-beograd-traze-da-ih-preuzme-republicki-fond-za-zdravstveno-osiguranje/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/13ca3992</id>
+  <title>Нов извор: Bolnice širom Srbije kupovale opremu od biznismena koji je zbog mita uhapšen u Hrvatskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/drustvo/bolnice-kupovale-opremu-od-biznismena-uhapsenog-u-hrvatskoj/" />
+  <summary type="text">Датум: 2024-11-19. Извор: Nova.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/d3742884</id>
+  <title>Нов извор: Secret Contract: How Serbia Bought Medical Equipment During the Pandemic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/4f023cea</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: CINS је објавио уговор вредан више од 64 милиона евра и анализу поверљиве набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/57d07059</id>
+  <title>Догађај у повезаном предмету: Посао са 400 респиратора током пандемије: посредници и враћени новац: Посланик Александар Мартиновић је у Скупштини изнео податак да је укупно наручено 3.967 респиратора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=1" />
+  <summary type="text">Датум: 2020-04-30. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/c7dfdf7b</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: РФЗО је обуставио две јавне набавке за заштитну опрему, према CINS-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=0" />
+  <summary type="text">Датум: 2020-03-16. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/6ce7239a</id>
+  <title>Функција или улога: РФЗО је обуставио претходно најављене набавке маски, рукавица и дезинфекционих средстава, известио је CINS.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2020-03-16. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/7371e120</id>
+  <title>Догађај у повезаном предмету: Посао са 400 респиратора током пандемије: посредници и враћени новац: Србија је издвојила 8,9 милиона евра за пошиљку од 400 респиратора; набавка је отказана, а новац је, према сведочењима учесника, враћен РФЗ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-ventilator-intermediary-transaction?dogadjaj=0" />
+  <summary type="text">Датум: 2020. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfzo/8744e510</id>
+  <title>Нов извор: Respiratori: Kozmetičari, trgovci oružjem i tužbe za prevaru</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/respiratori-kozmeticari-trgovci-oruzjem-i-tuzbe-za-prevaru/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Srbija.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/c-market-takeover.xml</id>
+ <title>Досије: Ц маркет: преузимање акција и обустављена провера</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/c-market-takeover.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/c-market-takeover/62c186ef</id>
+  <title>Нов догађај у предмету: Према документу до којег је дошао Блиц, одлучено је да нема основа за покретање кривичног поступка.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=2" />
+  <summary type="text">Датум: 2013-08-30. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/c-market-takeover/0953bd52</id>
+  <title>Нов догађај у предмету: Primer C је преузео 74,5 одсто акција, према хронологији ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=1" />
+  <summary type="text">Датум: 2005-12-07. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/c-market-takeover/0106aa70</id>
+  <title>Нов догађај у предмету: Потписан је меморандум о разумевању око акција малих акционара, према ЦИНС-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover?dogadjaj=0" />
+  <summary type="text">Датум: 2005-08-19. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/c-market-takeover/fc7f8a9c</id>
+  <title>Стање предмета: Тужилаштво одлучило да нема основа за кривични поступак, 2013-08-30</title>
+  <updated>2016-09-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/c-market-takeover" />
+  <summary type="text">Датум: 2016-09-02.</summary>
+ </entry>
+</feed>

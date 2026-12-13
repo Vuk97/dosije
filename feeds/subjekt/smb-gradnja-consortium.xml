@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/smb-gradnja-consortium.xml</id>
+ <title>Досије: Конзорцијум који предводи „СМБ градња“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/smb-gradnja-consortium.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/smb-gradnja-consortium" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/smb-gradnja-consortium/914187a1</id>
+  <title>Нов извор: Обустављен тендер за изградњу Тиршове 2</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/obustavljen-tender-za-izgradnju-tirsove-2" />
+  <summary type="text">Датум: 2024-03-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/smb-gradnja-consortium/bc5a3535</id>
+  <title>Догађај у повезаном предмету: Тиршова 2: обустављен тендер након једине понуде изнад процене: Обустављен је поступак након једине понуде која је премашила процењену вредност.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tirsova-2-tender-cancellation?dogadjaj=0" />
+  <summary type="text">Датум: 2023. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

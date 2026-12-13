@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/zijin-cerovo-2-land-and-permit.xml</id>
+ <title>Досије: Церово 2: сеча шуме и почетак радова пре дозволе</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/zijin-cerovo-2-land-and-permit.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-cerovo-2-land-and-permit/e355d404</id>
+  <title>Нов догађај у предмету: ЦИНС је објавио истраживање према коме је Зиђин почео радове на копу Церово 2 пре дозволе; полицијски записник прослеђен је Основном тужилаштву у Бору, које ни…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit?dogadjaj=3" />
+  <summary type="text">Датум: 2021-12-23. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-cerovo-2-land-and-permit/201c8432</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Министарство финансија тек у априлу 2019, због „хитности радова“, дозволило је Зиђину улазак на посед, месец дана после сече шуме; компанија је с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit?dogadjaj=2" />
+  <summary type="text">Датум: 2019-04. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-cerovo-2-land-and-permit/48f8d0d1</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, катастар у Бору уписао је парцеле на подручју будућег копа на рударски басен у новембру 2018, непосредно пред продају РТБ-а кинеском инвеститору;…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit?dogadjaj=0" />
+  <summary type="text">Датум: 2018-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-cerovo-2-land-and-permit/410985ad</id>
+  <title>Нов догађај у предмету: Власник земљишта је затекао посечену шуму; ЦИНС је касније утврдио да су радови на руднику почели пре дозволе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit?dogadjaj=1" />
+  <summary type="text">Датум: 2019-03. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-cerovo-2-land-and-permit/b4d0003a</id>
+  <title>Стање предмета: Истраживачки налаз ЦИНС-а, 23. децембар 2021</title>
+  <updated>2021-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-cerovo-2-land-and-permit" />
+  <summary type="text">Датум: 2021-12-23.</summary>
+ </entry>
+</feed>

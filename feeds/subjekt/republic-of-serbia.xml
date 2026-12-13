@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/republic-of-serbia.xml</id>
+ <title>Досије: Република Србија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/republic-of-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/republic-of-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/77a93329</id>
+  <title>Догађај у повезаном предмету: Власничке промене и регулаторно одобрење за куповину Монда: Forbes Србија је 27. јануара 2026. известио да је већински удео у српском Mondo Inc-у недавно прешао на Телеком Србија. Извештај не наводи датум закљ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-27. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/5236bb74</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: Форбс Србија је известио да је Министарство грађевинарства четврти пут одбило захтев ЕПС-а за употребну дозволу за влажни електростатички филтер блока Б3. Е…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=3" />
+  <summary type="text">Датум: 2025-07-21. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/6eac5917</id>
+  <title>Догађај у повезаном предмету: Зајам ЕУ Србији у оквиру Инструмента за реформе и раст: Према Форбс Србија, на списку нових директних обавеза државе зајам ЕУ од 1,13 милијарди евра за Инструмент за реформе и раст води се као уговор закључен…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-eu-reform-growth-loan?dogadjaj=2" />
+  <summary type="text">Датум: 2025. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/037b3006</id>
+  <title>Догађај у повезаном предмету: Кредит Уједињених Арапских Емирата Србији: Према N1, Влада је почетком октобра 2016. потписала нов, засебан кредит Фонда за развој Абу Дабија од милијарду долара уз камату од 2,25 одсто, са пет година з…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uae-billion-dollar-serbia-loan?dogadjaj=1" />
+  <summary type="text">Датум: 2016-10-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/aaecca7b</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: ЦИНС је одговорио на демант ЕПС-а, који је тврдио да ће блок Б3 имати позитивне ефекте јер ће један постојећи блок бити угашен; ЦИНС је остао при налазу да…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=2" />
+  <summary type="text">Датум: 2016-07-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/c6d4aa78</id>
+  <title>Догађај у повезаном предмету: Кредит Кинеске Ексим банке за другу фазу Костолца Б: Према ЦИНС-у, Управни суд је оценио незаконитом одлуку министарства о сагласности на студију о процени утицаја за нови блок, јер није образложено зашто није…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kostolac-b-china-exim-loan?dogadjaj=1" />
+  <summary type="text">Датум: 2016-06-24. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/fc8b180b</id>
+  <title>Чланак у архиви: Udarno! Vučićević otkrio šok informacije: Pukla tikva na Studentskoj listi - Katarina Šćepanović nezadovoljna jer nije dobila ništa</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171870/dragan-j-vucicevic-katarina-scepanovic-studenti" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/f99481bf</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica prodala državne obveznice za 15 milijardi dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130062/bps-prodala-deo-drzavnih-obveznica-na-1-aukciji-prevremenog-otkupa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/f915dd65</id>
+  <title>Чланак у архиви: Javni poziv za vantelesnu oplodnju u Žitištu: Finansijska pomoć do 150.000 dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/javni-poziv-za-vantelesnu-oplodnju-u-zitistu-finansijska-pomoc-do-150000-dinara/yrkm5wx" />
+  <summary type="text">Датум: 2026-11-21. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/e5f144d7</id>
+  <title>Чланак у архиви: Spremite bensedin! Vukadinović priznao ono što njihove pristalice ne žele da čuju! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171845/djordje-vukadinovic-nova-vlast-studnetska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/dfe8ac6b</id>
+  <title>Чланак у архиви: СНС се обратила међународним институцијама због одлука Студентске листе у Скупштини</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804939/sns-se-obratila-medunarodnim-institucijama-zbog-odluka-studentske-liste-u-skupstini" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/dc48ed9a</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama: Studentska lista nedemokratski preuzima pozicije u parlamentu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673430/ana-brnabic-sns-studenska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/c785dc37</id>
+  <title>Чланак у архиви: "Ostali smo zajedno i ne odustajemo!" Brnabić razgovarala sa članovima SNS-a o svim izazovima i planovima (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171940/ana-brnabic-sns-politika" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/c67ef868</id>
+  <title>Чланак у архиви: Поштанска штедионица продала држави обвезнице за 15 милијарди динара</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804877/postanska-stedionica-prodala-drzavi-obveznice-za-15-milijardi-dinara" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/bdf179b7</id>
+  <title>Чланак у архиви: Država počela prevremeni otkup obveznica: Poštanska štedionica najavila jačanje likvidnosti</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/drzava-pocela-prevremeni-otkup-obveznica-postanska-stedionica-najavila-jacanje-likvidnosti" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/a0850dd2</id>
+  <title>Чланак у архиви: Čupić se sastao s delegacijom EU u Srbiji</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/aleksandar-cupic-skupstina-srbije-evropska-unija/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/9fea996d</id>
+  <title>Чланак у архиви: Aleksandar Čupić jutros na liturgiji u Raški: Predsednik Skupštine pevao crkvene pesme sa vernicima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437118-aleksandar-cupic-jutros-na-liturgiji-u-raski-predsednik-skupstine-pevao-crkvene-pesme-sa-vernicima" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/95943392</id>
+  <title>Чланак у архиви: Kuku i lele! Šta napriča blokader Voštinić: Ljudi manje trube u saobraćaju zbog pobede Studentske liste (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171971/predrag-vostinic-insajder-gostovanje-saobracaj" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/8e5be556</id>
+  <title>Чланак у архиви: "Što je teror "Studentske liste" veći, to će naša borba biti jača": Brnabić uputila snažnu poruku - Glavu gore, Srbija će pobediti! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1172011/ana-brnabic-sns-oo-aleksandar-vucic" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/8ac5c381</id>
+  <title>Чланак у архиви: "Fič" potvrdio kreditni rejting Srbije BB+ sa pozitivnim izgledima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064459/fic-potvrdio-kreditni-rejting-srbije-bb-sa-pozitivnim-izgledima.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/852ef432</id>
+  <title>Чланак у архиви: Nemar koji bi mogao da košta 740 miliona evra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/alta-banka-uzroci-i-posledice-propasti/" />
+  <summary type="text">Датум: 2026-11-21. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/7e6f1347</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama:SL nedemokratski preuzima pozicije u parlamentu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130086/apel-sns-a-stranim-institucijama-zbog-poteza-studentske-liste-u-parlamentu" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/78a533de</id>
+  <title>Чланак у архиви: Vučićeva kosovska politika je propala</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/kosovo-srbija-vucic-sns-studenti-srpska-lista/" />
+  <summary type="text">Датум: 2026-11-21. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/75a2bcc8</id>
+  <title>Чланак у архиви: Jovo Bakić za Novu: Pripremam se za ministra policije, ako ostanem u Skupštini, voleo bih da i Vučić bude tu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437155-jovo-bakic-za-novu-pripremam-za-ministra-policije-ako-ostanem-u-skupstini-voleo-bih-da-i-vucic-bude-tu" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/742d9443</id>
+  <title>Чланак у архиви: Aleksandar Čupić pozvan na samit EU i Zapadnog Balkana, ali neće moći da prisustvuje</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437054-aleksandar-cupic-pozvan-na-samit-eu-i-zapadnog-balkana-izrazio-zaljenje-sto-nece-moci-da-prisustvuje" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/6e270c25</id>
+  <title>Чланак у архиви: Poslanici moraju da prijave imovinu i prihode: Šta sve Agencija proverava, a šta ostaje skriveno od javnosti</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130001/imovina-poslanika-skupstine-srbije-sta-agencija-proverava-a-sta-nije-javno" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/608e1f2d</id>
+  <title>Чланак у архиви: Vučić otkrio šok podatke: Spomenuo rejting gledanosti Skupštine na N1 i na RTS-u dok je on izlagao, pa progovorio o zapošljavanju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171998/aleksandar-vucic-gledanost-skupstina-n1-rts-nsz" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/5753f29f</id>
+  <title>Чланак у архиви: Menjali i propise da bi se uselili, sada moraju da idu iz državnih vila: Gde će Brnabić, Nikolić i Vučić</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/menjali-i-propise-da-bi-se-uselili-sada-moraju-da-idu-iz-drzavnih-vila-gde-ce-brnabic-nikolic-i-vucic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/514c4534</id>
+  <title>Чланак у архиви: ANA BRNABIĆ OBILAZI OPŠTINSKE ODBORE SNS ŠIROM BEOGRADA: Glavu gore! Da se zahvalim našim ljudima što su pokazali hrabrost i neustrašivost</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168963/ana-brnabic-obilazi-opstinske-odbore-sns" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/4db246b5</id>
+  <title>Чланак у архиви: Šta ako više ljudi prijavi istu kuću? Advokat ukazao na nejasnoće u zakonu "Svoj na svome"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/sta-ako-vise-ljudi-prijavi-istu-kucu-advokat-ukazao-na-nejasnoce-u-zakonu-svoj-na-svome" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/4771b463</id>
+  <title>Чланак у архиви: Tri doktorke stigle u vrh Narodne skupštine: Žene koje će voditi sednice srpskog parlamenta</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437221-tri-doktorke-stigle-u-vrh-narodne-skupstine-ovo-su-zene-koje-ce-voditi-sednice-srpskog-parlamenta" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/3db877df</id>
+  <title>Чланак у архиви: Demokratija po njihovoj meri – teror većine! Štimac otkrila kako Studentska lista zamišlja vlast! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171856/aleksandra-stimac-nova-vlast-skupstina" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/3710640d</id>
+  <title>Чланак у архиви: Линта: Очување Дејтонског споразума кључно за стабилност БиХ</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804862/linta-ocuvanje-dejtonskog-sporazuma-kljucno-za-stabilnost-bih" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/2c5a464c</id>
+  <title>Чланак у архиви: Ogromni su pritisci, hapse nevine ljude! Vučić progovorio o predstavnicima Studentske liste - Ljudi su sve mogli da vide... (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171829/aleksandar-vucic-politika-informer" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/2c49b124</id>
+  <title>Чланак у архиви: LSV o izboru Tibora Lazara za potpredsednika: Mađarska zajednica dobila autentičnog predstavnika</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/lsv-madjarska-zajednica-dobila-autenticnog-predstavnika-izborom-tibora-lazara-za-potpredsednika/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/230437a1</id>
+  <title>Чланак у архиви: Srpska napredna stranka pisala međunarodnim institucijama nakon izbora potpredsednika Skupštine Srbije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437248-srpska-napredna-stranka-pisala-medjunarodnim-institucijama-nakon-izbora-potpredsednika-skupstine-srbije" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/18b4b043</id>
+  <title>Чланак у архиви: Borba za dominaciju! Na Studentskoj listi ne smeju ni Instagram da otvore – a sve zbog jednog čoveka! (FOTO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171866/ilija-srdanovic-nova-vlast-studentska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/1886bf38</id>
+  <title>Чланак у архиви: FAF: Konačno festival koji je napunio salu - Vreme</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/faf-konacno-festival-koji-je-napunio-salu/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/1874f79d</id>
+  <title>Чланак у архиви: "Da su stari Grci gledali našu Skupštinu ovih dana...": Miletić ovako ismejala "Studentsku listu", pa spomenula i "ovaploćenje antičkog ideala lepote" (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171805/minja-miletic-skupstina-vucic-politika" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/084e1532</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama: "Studentska lista nedemokratski preuzima pozicije u parlamentu"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17065112/sns-pisala-medjunarodnim-institucijama-studentska-lista-nedemokratski-preuzima-pozicije-u-parlamentu.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/034e8139</id>
+  <title>Чланак у архиви: Mijenjali propise da bi se uselili, sada moraju otići iz državnih vila: Gdje će Brnabić, Nikolić i Vučić?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/mijenjali-propise-da-bi-se-uselili-sada-moraju-otici-iz-drzavnih-vila-gdje-ce-brnabic-nikolic-i-vucic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/f5c4129e</id>
+  <title>Чланак у архиви: Tužilaštvo odustalo od optužbe protiv devetoro studenata</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784503/studenti-privedeni-posle-vidovdana" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/f40d1604</id>
+  <title>Чланак у архиви: Studenti žestoko odgovorili Dodiku: "Do jučer nismo imali šta tražiti u RS, a danas nam čestitate. Mi ne zaboravljamo"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/studenti-zestoko-odgovorili-dodiku-do-jucer-nismo-imali-sta-traziti-u-rs-a-danas-nam-cestitate-mi-ne-zaboravljamo/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/e97b6f38</id>
+  <title>Чланак у архиви: "On je agent stranog uticaja, nemački čovek": Branko Pavlović o Jovu Bakiću - Znam to iz prve ruke! (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171792/branko-pavlovic-jovo-bakic-nemacki-agent" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/e89b40cb</id>
+  <title>Чланак у архиви: Da li se iza ovih zidova kriju Čupićeve nekretnine?! Pojavio se snimak zgrade na Voždovcu o kojoj svi pričaju (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171815/aleksandar-cupic-vozdovac-zgrada-nekretnine" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/e6f4d3af</id>
+  <title>Чланак у архиви: Srbija otkupila državne obveznice za 15 milijardi dinara: Otkup i u cilju jačanja likvidnosti Poštanske štedionice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/srbija-otkupila-drzavne-obveznice-za-15-milijardi-dinara-otkup-i-u-cilju-jacanja-likvidnosti-postanske-stedionice" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/de88925b</id>
+  <title>Чланак у архиви: Кompanija „Dunav osiguranje” u 2026. godini obara rekorde</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17063937/kompanija-dunav-osiguranje-u-2026-godini-obara-rekorde.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/c6989131</id>
+  <title>Чланак у архиви: KOMPANIJA „DUNAV OSIGURANJE” U 2026. GODINI OBARA REKORDE: Interesi osiguranika i akcionara i integritet i prava zaposlenih na prvom mestu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673171/kompanija-dunav-osiguranje-2026-godini-obara-rekorde-interesi-osiguranika-akcionara-integritet-prava-zaposlenih-prvom-mestu" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/bc0feb6b</id>
+  <title>Чланак у архиви: Ovo je dokaz šta je urađeno poslednjih deset godina! Svetski gigant "Fič" objavio istorijske podatke o Srbiji - Oglasio se Siniša Mali</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171819/agencija-fic-investicioni-rejting-srbija-mali" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/republic-of-serbia/b8ba506b</id>
+  <title>Чланак у архиви: Da li ovo plenum šalje naređenja?! Snimak iz Skupštine šokirao narod: Pogledajte tajne signale poslanika Studentske liste (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171812/skupstina-aleksandar-cupic-studentska-lista" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+</feed>

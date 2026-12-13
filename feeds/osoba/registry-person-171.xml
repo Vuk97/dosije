@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-171.xml</id>
+ <title>Досије: Срђан Миливојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-171.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-171" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/9ff32de8</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према Времену и N1, Миливојевић је на конференцији за медије тврдио да је у БИА две године радио центар за праћ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/97f781b8</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према N1, БИА није одговорила на питање да ли су тврдње тачне.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/90f4f5b4</id>
+  <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према N1, МУП и Дирекција полиције саопштили су да ниједан припадник полиције није био ангажован на описаним по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bia-hybrid-threats-centre-surveillance-claims-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/870b9d83</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/171-srdjan-milivojevic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/c9203e5e</id>
+  <title>Функција или улога: Одборник / Скупштина града Крушевца. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/171-srdjan-milivojevic" />
+  <summary type="text">Датум: 2024-01-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/80bc946e</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/171-srdjan-milivojevic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-171/5b48e2f1</id>
+  <title>Нов извор: Имовина и функције: Srđan Milivojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/171-srdjan-milivojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/roads-opened-before-completion-and-use-permit.xml</id>
+ <title>Досије: Лајковац–Иверак и Пожаревац–Голубац: отварање путева у пробном раду пре завршетка</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/roads-opened-before-completion-and-use-permit.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/roads-opened-before-completion-and-use-permit" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/roads-opened-before-completion-and-use-permit/d3fe4f0f</id>
+  <title>Нов догађај у предмету: Деоница Лајковац–Иверак свечано је отворена за саобраћај са дозволом за пробни рад, без употребне дозволе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/roads-opened-before-completion-and-use-permit?dogadjaj=1" />
+  <summary type="text">Датум: 2025-02-01. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/roads-opened-before-completion-and-use-permit/9ead52dc</id>
+  <title>Нов догађај у предмету: Инжењер Коридора Србије повређен је током контроле радова на деоници Лајковац–Иверак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/roads-opened-before-completion-and-use-permit?dogadjaj=0" />
+  <summary type="text">Датум: 2025. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/roads-opened-before-completion-and-use-permit/7528e67a</id>
+  <title>Стање предмета: Извештај о пробном раду, незавршеним радовима и неодговореним питањима надзора.</title>
+  <updated>2025-06-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/roads-opened-before-completion-and-use-permit" />
+  <summary type="text">Датум: 2025-06-19.</summary>
+ </entry>
+</feed>

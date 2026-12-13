@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/telekom-srbija.xml</id>
+ <title>Досије: Телеком Србија а.д.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/telekom-srbija.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/telekom-srbija" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/77a93329</id>
+  <title>Догађај у повезаном предмету: Власничке промене и регулаторно одобрење за куповину Монда: Forbes Србија је 27. јануара 2026. известио да је већински удео у српском Mondo Inc-у недавно прешао на Телеком Србија. Извештај не наводи датум закљ…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=3" />
+  <summary type="text">Датум: 2026-01-27. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/e6447bc5</id>
+  <title>Нов извор: Имовина и функције: Verica Arsić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31900-verica-arsic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/df7685b4</id>
+  <title>Нов извор: Имовина и функције: Slavica Kljajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41342-slavica-kljajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/be79a6ac</id>
+  <title>Нов извор: Имовина и функције: Simo Potkonjak</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32568-simo-potkonjak" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/bd0268bb</id>
+  <title>Нов извор: Имовина и функције: Milena Parlić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022154-milena-parlic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/a13eafab</id>
+  <title>Нов извор: Имовина и функције: Dušan Todorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040947-dusan-todorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/a0ad2e54</id>
+  <title>Нов извор: Имовина и функције: Marina Maletić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5044124-marina-maletic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/98a09cef</id>
+  <title>Нов извор: Имовина и функције: Vuk Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5023801-vuk-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/7119ffd6</id>
+  <title>Нов извор: Имовина и функције: Snežana Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40273-snezana-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/67a43638</id>
+  <title>Нов извор: Имовина и функције: Veljko Kovačević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41030-veljko-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/64690e8a</id>
+  <title>Нов извор: Имовина и функције: Velibor Stoilkov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043291-velibor-stoilkov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/5bbeed76</id>
+  <title>Нов извор: Имовина и функције: Viktorija Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029817-viktorija-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/51615192</id>
+  <title>Нов извор: Имовина и функције: Milan Latinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52177-milan-latinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/50392178</id>
+  <title>Нов извор: Имовина и функције: Snežana Panić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35103-snezana-panic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/09ea158a</id>
+  <title>Нов извор: Имовина и функције: Slaviša Antić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46068-slavisa-antic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/06d4b5f3</id>
+  <title>Нов извор: Имовина и функције: Željko Vasiljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025555-zeljko-vasiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/052dc143</id>
+  <title>Нов извор: Имовина и функције: Nikola Nešić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41901-nikola-nesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/c11e4445</id>
+  <title>Нов извор: Имовина и функције: Stanislava Mitrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8423-stanislava-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/bcac1d78</id>
+  <title>Нов извор: Имовина и функције: Saša Begović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24071-sasa-begovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/a6421959</id>
+  <title>Нов извор: Имовина и функције: Sanja Agatonović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4531-sanja-agatonovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/95abc555</id>
+  <title>Нов извор: Имовина и функције: Slavčo Vladimirov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14888-slavco-vladimirov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/69fed122</id>
+  <title>Нов извор: Имовина и функције: Jasmina Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8178-jasmina-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/5a3ac66b</id>
+  <title>Нов извор: Имовина и функције: Vesna Vuletić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8780-vesna-vuletic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/388db07b</id>
+  <title>Нов извор: Имовина и функције: Zoran Sarić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23718-zoran-saric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/31720f8b</id>
+  <title>Нов извор: Пријављена имовина: Томислав Момировић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002754-tomislav-momirovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/13fd1220</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Pešić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5319-aleksandra-pesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/128d63e6</id>
+  <title>Нов извор: Maja Gojković: funkcije i prijave imovine</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22350-maja-gojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/08dfe359</id>
+  <title>Нов извор: Имовина и функције: Zoran Vukašinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24212-zoran-vukasinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/b9e5f7c1</id>
+  <title>Нов извор: STRATEGIC INVESTMENT IN DIGITAL CONTENT FUTURE: Telekom Srbija strengthens digital capacities by taking over Mondo Inc</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://mts.rs/About-Telekom/Media-center/a129321-STRATEGIC-INVESTMENT-IN-DIGITAL-CONTENT-FUTURE.html" />
+  <summary type="text">Датум: 2026-01-13. Извор: Telekom Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/165c947f</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: уговор о улагању и партнерству са Wireless Media: Телеком је објавио да је стекао 80% Mondo Inc и навео да трансакција обухвата Firefly Productions; саопштење не наводи да ли је искоришћена опц…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-wireless-media-2018-agreement?dogadjaj=6" />
+  <summary type="text">Датум: 2026-01-13. Извор: Telekom Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/b83b1e82</id>
+  <title>Нов извор: Kurir u rukama Telekoma: Državni operator postao većinski vlasnik Mondo INC</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/kurir-u-rukama-telekoma-drzavni-operator-postao-vecinski-vlasnik-mondo-inc/" />
+  <summary type="text">Датум: 2026-01-12. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/e0144fed</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: уговор о улагању и партнерству са Wireless Media: Према N1, који се позвао на податке Агенције за привредне регистре, Телеком Србија стекао је 80% Mondo Inc, а WMG Media задржао 20%.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-wireless-media-2018-agreement?dogadjaj=5" />
+  <summary type="text">Датум: 2025-12-31. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/af7abbc3</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: На тренутном списку емитера Премијер лиге Arena Sport је наведен за Србију и неколико суседних територија за сезоне 2025/26–2027/28.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=3" />
+  <summary type="text">Датум: 2025. Извор: Premier League.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/e23162a0</id>
+  <title>Нов извор: EKSKLUZIVNO Telekom ostao dužan konsultantu za kupovinu prava na Premijer ligu: Britanci morali da traže izvršenje</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/ulaganje/ekskluzivno-telekom-ostao-duzan-konsultantu-za-kupovinu-prava-na-premijer-ligu-britanci-morali-da-traze-izvrsenje/" />
+  <summary type="text">Датум: 2024-10-25. Извор: Forbes Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/d4cb8f39</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: уговор о улагању и партнерству са Wireless Media: Комисија за заштиту конкуренције одобрила је да Телеком Србија стекне појединачну контролу над Mondo Inc куповином 80% удела.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-wireless-media-2018-agreement?dogadjaj=4" />
+  <summary type="text">Датум: 2024-10-07. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/ab99b7ce</id>
+  <title>Нов извор: Решење број 6/0-02-735/2024-10 о одобрењу концентрације Телеком Србија - Mondo INC</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2026/02/Telekom-Srbija-ad-MONDO.pdf" />
+  <summary type="text">Датум: 2024-10-07. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/88bfe4a5</id>
+  <title>Догађај у повезаном предмету: Власничке промене и регулаторно одобрење за куповину Монда: Комисија је одобрила предложено стицање 80 одсто Монда од стране Телекома Србија; решење не доказује закључење трансакције.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=2" />
+  <summary type="text">Датум: 2024-10-07. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/ac2877cf</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: Future Media Services је тражио извршење за фактуру од 620.000 евра по основу накнаде за успех. Forbes је известио да је суд дозволио извршењ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=2" />
+  <summary type="text">Датум: 2024-09. Извор: Forbes Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/2e4e8545</id>
+  <title>Догађај у повезаном предмету: Власничке промене и регулаторно одобрење за куповину Монда: Комисији је као акт о концентрацији достављено писмо о намерама од 10. јула 2024, које предвиђа будуће стицање 80% удела у Mondo INC; решење од 7. ок…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=1" />
+  <summary type="text">Датум: 2024-07-10. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/8c4221a2</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: уговор о улагању и партнерству са Wireless Media: N1 је известио о преносу дуга од 28 милиона евра унутар Wireless Media Group и поменуо могућност да Телеком уђе у власништво; чланак то описује…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-wireless-media-2018-agreement?dogadjaj=3" />
+  <summary type="text">Датум: 2024. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/b9c13ccf</id>
+  <title>Нов извор: Извештај о ревизији финансијских извештаја Министарства финансија, Београд, за 2021. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mfin.gov.rs/upload/media/ImvGFB_633a976e3a44a.pdf" />
+  <summary type="text">Датум: 2022-06-06. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/c9738d08</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: SportBusiness/N1 је известио да је пријављена цена више од 700 одсто виша од 12 милиона евра по сезони у претходном циклусу и раст приписао н…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=1" />
+  <summary type="text">Датум: 2021-10-12. Извор: N1 / SportBusiness.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/396b53a4</id>
+  <title>Нов извор: Telekom Srbija platio prava na Premijer ligu uz povećanje od više od 700 odsto</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/sportbusiness-o-telekomu-i-kupovini-prava-za-premijer-ligu/" />
+  <summary type="text">Датум: 2021-10-12. Извор: N1 / SportBusiness.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/c74edaa5</id>
+  <title>Нов извор: Yet another state Telekom Serbia odd deal - € 100 mil per season for EPL matches</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/english/news/yet-another-telekom-serbia-odd-deal-e-100-mil-per-season-for-epl-matches/" />
+  <summary type="text">Датум: 2021-07-20. Извор: N1 / Beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/0bfa6e14</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: права преноса Премијер лиге и трошкови консултанта: Beta/N1 је известио о Телекомовом уговору о правима на Премијер лигу за шест сезона, по око 100 милиона евра по сезони, и пренео изјаву дирек…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-premier-league-rights-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2021-07-20. Извор: N1 / Beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/f4b29172</id>
+  <title>Догађај у повезаном предмету: Власничке промене и регулаторно одобрење за куповину Монда: Комисија је одобрила Мондову концентрацију, стицањем појединачне контроле над Адриа медиа групом и наведеним зависним друштвима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/media-ownership-telekom-mondo?dogadjaj=0" />
+  <summary type="text">Датум: 2018-12-05. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/5ede74fe</id>
+  <title>Нов извор: Решење Комисије за заштиту конкуренције о концентрацији Мондо инц. и Адриа медиа групе</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2019/05/05122018-728-Mondo-Adriagrupa-sr.pdf" />
+  <summary type="text">Датум: 2018-12-05. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/753b9a06</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: уговор о улагању и партнерству са Wireless Media: Према Media Ownership Monitor-у, Mondo Inc постао је власник Adria Media Group; прегледани докази не утврђују да је Телеком финансирао ту купов…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-wireless-media-2018-agreement?dogadjaj=2" />
+  <summary type="text">Датум: 2018-12. Извор: Media Ownership Monitor Serbia / BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/65962cf1</id>
+  <title>Нов извор: Telekom kupio Kopernikus za 195 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/telekom-kupio-kopernikus-za-195-miliona-evra/" />
+  <summary type="text">Датум: 2018-11-06. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/telekom-srbija/cb05d1bf</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: куповина Kopernikus Technology: Раскрикавање је известило да пратећи документи показују цене удела од укупно 195 милиона евра; навело је да главни купопродајни уговор није јавно доступан.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-kopernikus-acquisition-2018?dogadjaj=1" />
+  <summary type="text">Датум: 2018-11-01. Извор: Raskrikavanje.</summary>
+ </entry>
+</feed>

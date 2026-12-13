@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/protekta-grup.xml</id>
+ <title>Досије: Протекта груп</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-15T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/protekta-grup.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/protekta-grup" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/4df13054</id>
+  <title>Чланак у архиви: Usluge obezbeđenja od Ekspa naplaćuje T&amp;M grup solušn</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/odgovor-profesora-obradovica-i-radonjica-vlasniku-i-direktoru-dobergarda/" />
+  <summary type="text">Датум: 2026-11-15. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/629cd38d</id>
+  <title>Чланак у архиви: Za obezbeđenja Ekspa do sada nismo dobili ni dinar</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/za-obezbedenje-ekspa-nismo-dobili-ni-dinar/" />
+  <summary type="text">Датум: 2026-11-09. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/3b8f4aca</id>
+  <title>Чланак у архиви: Novih 63 miliona evra za stare povlašćene partnere</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kome-je-ekspo-poverio-poslove-obezbedenja/" />
+  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/46ec7036</id>
+  <title>Нов извор: Vlast u službi politički podobnih privatnika: Kako firme za obezbeđenje isisavaju pare iz državne kase korišćenjem dobrih veza</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/premium/vlast-u-sluzbi-politicki-podobnih-privatnika-kako-firme-za-obezbedjenje-isisavaju/9ss08wm" />
+  <summary type="text">Датум: 2020-02-20. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/7245de96</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Триван је рекао да су јавни уговори додељени кроз јавне набавке и негирао незаконито поступање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/0b751c7d</id>
+  <title>Нов извор: Trivankin muž zaradio milione iz državne kase</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/331501/trivankin-muz-zaradio-milione-iz-drzavne-kase" />
+  <summary type="text">Датум: 2012-07-23. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/07af48f3</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Курир је известио о отвореном поступку процењене вредности 8 милиона динара, у којем је посао заједнички додељен фирмама G4S и Протекта за 7.110.817,…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2012-02. Извор: Kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/3c41da5f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Пријављен је још један прилог за кампању од 2 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2012. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/protekta-grup/d4a4662f</id>
+  <title>Догађај у повезаном предмету: Протекта груп: прилози ДС-у и уговори са Управом за трезор: Прилог ДС-у од 2 милиона динара; уговор са Управом за трезор о видео-надзору вредан 1,9 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/protekta-ds-donation-treasury-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2011. Извор: Blic.</summary>
+ </entry>
+</feed>

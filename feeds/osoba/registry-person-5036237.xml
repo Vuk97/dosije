@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036237.xml</id>
+ <title>Досије: Дејан Вук Станковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036237.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5036237" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/9544ba48</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар је за Курир изјавио да је разрешење засновано на налазима градске инспекције и уз претходну сагласност покрајинског секр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-21. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/f6a5672b</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министарство просвете саопштило је да је пресуда Основног суда у Новом Саду (седиште у Бачкој Паланци) од 30. октобра 2026. у пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/be2ed588</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Покрајински секретаријат за образовање именовао је нову вршитељку дужности директора, наводи Машина.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/0c451401</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Министар просвете потписао је решење о разрешењу директора на основу налаза инспекције, према НС Репортеру који преноси Време; Ма…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/57aae936</id>
+  <title>Догађај у повезаном предмету: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука: Директор је ухапшен; ОЈТ у Бачкој Паланци тражило је притвор због сумње на четири кривична дела неизвршења судске одлуке, а суд ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/ff096774</id>
+  <title>Чланак у архиви: OGLASIO SE DEJAN VUK STANKOVIĆ POSLE KRITIKA LIDERA SNS! Evo šta ministar prosvete kaže o smeni direktora Jovine gimnazije: Nema mesta političkim napadima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168780/dejan-vuk-stankovic-o-smeni-direktora-jovine-gimnazije" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/bac06553</id>
+  <title>Чланак у архиви: Vučević poručio Dejanu Vuku Stankoviću: Sram te bilo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784672/milos-vucevic-o-dejanu-vuku-stankovicu" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/a4f6ab06</id>
+  <title>Чланак у архиви: Вучевић огорчен због смене директора Јовине гимназије: Мученички је ухапшен, а сада га смењује наш министар</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804851/vucevic-ogorcen-zbog-smene-direktora-jovine-gimnazije-mucenicki-je-uhapsen-a-sada-ga-smenjuje-nas-ministar" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/6cd864e8</id>
+  <title>Чланак у архиви: "NEMA MESTA POLITIČKIM NAPADIMA": Oglasio se Dejan Vuk Stanković posle kritika lidera SNS o smeni direktora Jovine gimnazije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673437/nema-mesta-politickim-napadima-oglasio-dejan-vuk-stankovic-posle-kritika-lidera-sns-smeni-direktora-jovine-gimnazije" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/3682cd0d</id>
+  <title>Чланак у архиви: Vučević uputio kritike na rad ministra prosvete: Niste mogli da izdržite ni mesec dana, sram vas bilo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17064689/vucevic-uputio-kritike-na-rad-ministra-prosvete-niste-mogli-da-izdrzite-ni-mesec-dana-sram-vas-bilo.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/cd924f3c</id>
+  <title>Чланак у архиви: Šta će biti sa nacionalnim udžbenicima: “Nova vlast da preispita izmene zakona i da razmotri stavove nastavnika”</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129989/kakva-je-buducnost-nacionalnih-udzbenika" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/c0e931d5</id>
+  <title>Чланак у архиви: JOVINA GIMNAZIJA DOBIJA NOVO RUKOVODSTVO: Vršilac dužnosti direktora biće imenovan u narednim danima</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/jovina-gimnazija-dobija-novo-rukovodstvo-vrsilac-duznosti-direktora-bice-imenovan-u-narednim-danima/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/b4a1e171</id>
+  <title>Чланак у архиви: POSLE SMENE STOJKOVIĆA NOVI ZAHTEV ZA JOVINU GIMNAZIJU: NSPRS traži da Maja Milutinović bude v.d. direktora</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/posle-smene-stojkovica-novi-zahtev-za-jovinu-gimnaziju-nsprs-trazi-da-maja-milutinovic-bude-v-d-direktora/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/75b4cdd9</id>
+  <title>Чланак у архиви: „Vreme" saznaje: Direktor Jovine gimnazije razrešen dužnosti</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/vreme-saznaje-razresen-direktor-jovine-gimnazije/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/42f9b810</id>
+  <title>Чланак у архиви: Vreme: Direktor Jovine gimnazije razrešen dužnosti</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vreme-direktor-jovine-gimnazije-razresen-duznosti/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/2a8e4a5b</id>
+  <title>Чланак у архиви: RAZREŠEN DIREKTOR JOVINE GIMNAZIJE RADIVOJE STOJKOVIĆ: Ministar Stanković potpisao rešenje</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/razresen-direktor-jovine-gimnazije-radivoje-stojkovic-ministar-stankovic-potpisao-resenje/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/5e954e24</id>
+  <title>Чланак у архиви: NACIONALNI UDŽBENICI MOGU BITI UKINUTI: Stanković kaže da je odluka na novom ministru prosvete</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/nacionalni-udzbenici-mogu-biti-ukinuti-stankovic-kaze-da-je-odluka-na-novom-ministru-prosvete/" />
+  <summary type="text">Датум: 2026-11-15. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/a4dd37e3</id>
+  <title>Чланак у архиви: JOVINA GIMNAZIJA: Ministarstvo predložilo vanredni inspekcijski nadzor nakon presude protiv Stojkovića</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/jovina-gimnazija-ministarstvo-predlozilo-vanredni-inspekcijski-nadzor-nakon-presude-protiv-stojkovica/" />
+  <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/70224165</id>
+  <title>Функција или улога: Министар / Министарство просвете. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036237-dejan-vuk-stankovic" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/f1f75c8e</id>
+  <title>Нов извор: Имовина и функције: Dejan Vuk Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036237-dejan-vuk-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/b527e0ce</id>
+  <title>Чланак у архиви: Za nameštaj u novom studentskom domu u Nišu 690.000 evra, završetak naredne akademske godine</title>
+  <updated>2026-10-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/za-namestaj-u-novom-studentskom-domu-u-nisu-690-000-evra-zavrsetak-naredne-akademske-godine/" />
+  <summary type="text">Датум: 2026-10-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/c2b01837</id>
+  <title>Чланак у архиви: Prelasci i sporne saglasnosti – Fakultet srpskih studija dobio pojačanja, ne još i dozvolu, ministar „nagoveštava pomake“</title>
+  <updated>2026-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/prelasci-i-sporne-saglasnosti-fakultet-srpskih-studija-dobio-pojacanja-ne-jos-i-dozvolu-ministar-nagovestava-pomake/" />
+  <summary type="text">Датум: 2026-10-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/415af184</id>
+  <title>Чланак у архиви: Ministar prosvete priznao da sprovodi osvetu nad Filozofskim fakultetom u Nišu</title>
+  <updated>2026-09-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ministar-prosvete-priznao-da-sprovodi-osvetu-nad-filozofskim-fakultetom-u-nisu/" />
+  <summary type="text">Датум: 2026-09-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/785f550b</id>
+  <title>Чланак у архиви: Studentski dom u Nišu i „Skadar na Bojani“ – novo obećanje ministra i firma poznata Nišlijama</title>
+  <updated>2026-04-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studentski-dom-u-nisu-i-skadar-na-bojani-novo-obecanje-ministra-i-firma-poznata-nislijama/" />
+  <summary type="text">Датум: 2026-04-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/000a91c6</id>
+  <title>Чланак у архиви: Opozicija traži proveru bezbednosti svih škola u Nišu nakon pada plafona u jednoj od njih</title>
+  <updated>2026-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/opozicija-trazi-proveru-bezbednosti-svih-skola-u-nisu-nakon-pada-plafona-u-jednoj-od-njih/" />
+  <summary type="text">Датум: 2026-01-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/f16b5379</id>
+  <title>Чланак у архиви: Potpisan ugovor o nastavku izgradnje Studentskog doma u Nišu koja je počela pre 17 godina – dat novi rok od 12 meseci</title>
+  <updated>2026-01-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/potpisan-ugovor-o-nastavku-izgradnje-studentskog-doma-u-nisu-koja-je-pocela-pre-17-godina-dat-novi-rok-od-12-meseci/" />
+  <summary type="text">Датум: 2026-01-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/ed0b3764</id>
+  <title>Чланак у архиви: Sud poništio rešenje Ministarstva – Vera Dujaković vraćena na funkciju direktorke niškog „Sremca“</title>
+  <updated>2026-01-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sud-ponistio-resenje-ministarstva-vera-dujakovic-vracena-na-funkciju-direktorke-niskog-sremca/" />
+  <summary type="text">Датум: 2026-01-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/bbbf070f</id>
+  <title>Чланак у архиви: Srednjoškolci bojkotovali nastavu i blokirali raskrsnicu u Nišu</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/srednjoskolci-bojkotovali-nastavu-i-blokirali-raskrsnicu-u-nisu/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/4add6db0</id>
+  <title>Чланак у архиви: Studenti pozivaju na hitan skup ispred „Niš TV“-a zbog gostovanja ministra prosvete</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-pozivaju-na-hitan-skup-ispred-nis-tv-zbog-gostovanja-ministra-prosvete/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/38975673</id>
+  <title>Чланак у архиви: Ministar prosvete: Neki profesori su želeli da svoju sreću potraže van Filozofskog, ne vidim da je tu bilo šta sporno</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ministar-prosvete-neki-profesori-su-zeleli-da-svoju-srecu-potraze-van-filozofskog-ne-vidim-da-je-tu-bilo-sta-sporno/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/0a8f0306</id>
+  <title>Чланак у архиви: Studenti i građani protestovali ispred „Niš TV“: Ministru prosvete poruka da podnese ostavku</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-i-gradjani-protestovali-ispred-nis-tv-ministru-prosvete-poruka-da-podnese-ostavku/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/39f74f42</id>
+  <title>Чланак у архиви: Nagrada za 3 pobunjene gimnazije, među njima i niška „Stevan Sremac“</title>
+  <updated>2025-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nagrada-za-3-pobunjene-gimnazije-medju-njima-i-niska-stevan-sremac/" />
+  <summary type="text">Датум: 2025-11-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/504a7400</id>
+  <title>Чланак у архиви: Profesori niškog „Sremca“ naišli na zaključana vrata nastavničke kancelarije, direktorka ćuti</title>
+  <updated>2025-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/profesori-niskog-sremca-naisli-na-zakljucana-vrata-nastavnicke-kancelarije-direktorka-cuti/" />
+  <summary type="text">Датум: 2025-11-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/59e2d278</id>
+  <title>Чланак у архиви: Đaci niškog „Sremca“ obustavili bojkot nastave</title>
+  <updated>2025-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/djaci-niskog-sremca-obustavili-bojkot-nastave/" />
+  <summary type="text">Датум: 2025-09-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/ad2db0ad</id>
+  <title>Чланак у архиви: Nastavnici niškog „Sremca“ učenicima: Bojkot nastave u ovom trenutku nije dobro rešenje</title>
+  <updated>2025-09-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nastavnici-niskog-sremca-ucenicima-bojkot-nastave-u-ovom-trenutku-nije-dobro-resenje/" />
+  <summary type="text">Датум: 2025-09-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/27496559</id>
+  <title>Чланак у архиви: „Bahato otpuštanje nastavnika Sremca je osveta“ – iz Milićeve grupe i PODES-a traže njihov povratak u školu</title>
+  <updated>2025-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bahato-otpustanje-nastavnika-sremca-je-osveta-iz-miliceve-grupe-i-podes-a-traze-njihov-povratak-u-skolu/" />
+  <summary type="text">Датум: 2025-09-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/53ab2c02</id>
+  <title>Чланак у архиви: Podrška učenicima i profesorima niškog „Sremca“ – okupljanje u dvorištu škole i blokada ulice</title>
+  <updated>2025-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/podrska-ucenicima-i-profesorima-niskog-sremca-okupljanje-u-dvoristu-skole-i-blokada-ulice/" />
+  <summary type="text">Датум: 2025-09-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/021e5e32</id>
+  <title>Чланак у архиви: Profesori tri niške gimnazije zabrinuti zbog „Sremca“ – pozivaju institucije da zaštite zaposlene</title>
+  <updated>2025-09-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/profesori-tri-niske-gimnazije-zabrinuti-zbog-sremca-pozivaju-institucije-da-zastite-zaposlene/" />
+  <summary type="text">Датум: 2025-09-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/7017831c</id>
+  <title>Чланак у архиви: Profesorka niškog „Sremca“ reagovala zbog nepoznatog muškarca u učionici, pa završila u policiji</title>
+  <updated>2025-09-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/profesorka-niskog-sremca-reagovala-zbog-nepoznatog-muskarca-u-ucionici-pa-zavrsila-u-policiji/" />
+  <summary type="text">Датум: 2025-09-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/d5ac9423</id>
+  <title>Чланак у архиви: Nova v. d. direktorke niškog „Sremca“ se izvinjava zbog lanaca i katanaca</title>
+  <updated>2025-08-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nova-v-d-direktorke-niskog-sremca-se-izvinjava-zbog-lanaca-i-katanaca/" />
+  <summary type="text">Датум: 2025-08-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/fb4040f9</id>
+  <title>Чланак у архиви: Smenjena direktorka „Sremca“, ona kaže – odmazda</title>
+  <updated>2025-08-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smenjena-direktorka-sremca-ona-kaze-odmazda/" />
+  <summary type="text">Датум: 2025-08-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/1659e2bc</id>
+  <title>Чланак у архиви: 16 godina od početka gradnje i nova obećanja o završetku Studentskog doma u Nišu – novi tender u septembru</title>
+  <updated>2025-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/16-godina-od-pocetka-gradnje-i-nova-obecanja-o-zavrsetku-studentskog-doma-u-nisu-novi-tender-u-septembru/" />
+  <summary type="text">Датум: 2025-07-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/29e3c22e</id>
+  <title>Чланак у архиви: Nastavljeno polaganje prijemnih na Univerzitetu u Beogradu: Rangiranje kandidata biće poseban problem zbog uputstva ministartsva</title>
+  <updated>2025-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavljeno-polaganje-prijemnih-na-univerzitetu-u-beogradu-rangiranje-kandidata-bice-poseban-problem-zbog-uputstva-ministartsva/" />
+  <summary type="text">Датум: 2025-07-28. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/873880f9</id>
+  <title>Чланак у архиви: Studenti ne odustaju: Prošlo je osam mesec od početka pobune, a nije prošao dan da im vlast i njeni mediji nisu pretili, blatili, vređali i ponižavali</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/studenti-ne-odustaju-proslo-je-osam-mesec-od-pocetka-pobune-a-nije-prosao-dan-da-im-vlast-i-njeni-mediji-nisu-pretili-blatili-vredjali-i-ponizavali/" />
+  <summary type="text">Датум: 2025-07-23. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/10404a81</id>
+  <title>Чланак у архиви: Ministar ratnog kabineta zreo za smenu</title>
+  <updated>2025-07-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/ministar-ratnog-kabineta-zreo-za-smenu/" />
+  <summary type="text">Датум: 2025-07-16. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/077cb348</id>
+  <title>Чланак у архиви: Mirjana Nikolić, rektorka Univerziteta umetnosti: Imamo fer odnos sa studentima, dekani predlažu hibridnu blokadu</title>
+  <updated>2025-05-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/mirjana-nikolic-rektorka-univerziteta-umetnosti-imamo-fer-odnos-sa-studentima-dekani-predlazu-hibridnu-blokadu/" />
+  <summary type="text">Датум: 2025-05-23. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/69cf4880</id>
+  <title>Чланак у архиви: Ministar prosvete do zvanja vanrednog profesora dupliranjem sopstvenih radova</title>
+  <updated>2025-05-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/ministar-prosvete-do-zvanja-vanrednog-profesora-dupliranjem-sopstvenih-radova/" />
+  <summary type="text">Датум: 2025-05-15. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/6fa1b3e9</id>
+  <title>Чланак у архиви: U ekspozeu novog premijera ne vidimo ništa dugoročno – Srđan Verbić</title>
+  <updated>2025-04-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/u-ekspozeu-novog-premijera-ne-vidimo-nista-dugorocno-srdjan-verbic/" />
+  <summary type="text">Датум: 2025-04-17. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/021bbb17</id>
+  <title>Чланак у архиви: CINS Info kviz #70 – 18.4.2025.</title>
+  <updated>2025-04-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-70-18-4-2025/" />
+  <summary type="text">Датум: 2025-04-17. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036237/3e87d4ea</id>
+  <title>Чланак у архиви: Ko je Dejan Vuk Stanković: Novi ministar prosvete od samog starta protiv studentskih blokada</title>
+  <updated>2025-04-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/406943/ko-je-dejan-vuk-stankovic-novi-ministar-prosvete-od-samog-starta-protiv-studentskih-blokada" />
+  <summary type="text">Датум: 2025-04-14. Извор: 021-newsroom.</summary>
+ </entry>
+</feed>

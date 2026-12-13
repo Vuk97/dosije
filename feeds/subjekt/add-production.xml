@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/add-production.xml</id>
+ <title>Досије: „ADD Production“ д.о.о. Крушевац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/add-production.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/add-production" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/8854970c</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, БИРН и ЦИНС објавили су у мају 2015. истраживање о уговорима Крушевца са фирмама Гашићеве породице, које је Агенција касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=4" />
+  <summary type="text">Датум: 2015-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/d20a48ee</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Гашић је као градоначелник закључио други уговор са фирмом ADD Production, у власништву с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2014-02-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/ad8154b6</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Градска управа Крушевца закључила је уговор са фирмом BNZ Higijenic, чији је сувласник гр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/f1578e78</id>
+  <title>Нов извор: Bratislav Gašić u sukobu interesa</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/bratislav-gasic-u-sukobu-interesa/" />
+  <summary type="text">Датум: 2015-09-28. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/caa23108</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према БИРН-у (28. септембар 2015), Агенција за борбу против корупције утврдила је да је Гашић као градоначелник био у сукобу интереса због…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=5" />
+  <summary type="text">Датум: 2015-09. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/8c146b1f</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Градска управа закључила је уговор са BNZ-Higijenic.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2014-03-03. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/3d54a1e4</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Гашић је као градоначелник потписао уговоре са ADD Production, фирмом своје супруге.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2013. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/add-production/4f136552</id>
+  <title>Нов извор: Gašić iz budžeta plaćao firme svoje porodice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/gasic-iz-budzeta-placao-firme-svoje-porodice/" />
+  <summary type="text">Датум није наведен. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+</feed>

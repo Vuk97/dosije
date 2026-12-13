@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/sns-call-center-police-prosecutor-delay.xml</id>
+ <title>Досије: Предистражна провера пријаве о СНС кол-центру: кашњење и промена полицијског одељења</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/sns-call-center-police-prosecutor-delay.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/c0218d0d</id>
+  <title>Нов догађај у предмету: ЦИНС је 5. децембра 2023. известио да је Транспарентност Србија поднела пријаву Агенцији за спречавање корупције и тражила да испита улогу удружења у чијим су…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay?dogadjaj=2" />
+  <summary type="text">Датум: 2023-12-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/286245c9</id>
+  <title>Нов догађај у предмету: ЦИНС је 4. децембра 2023. известио да су кандидати Јелена Јеринић и Ђорђе Павићевић Првом основном тужилаштву у Београду поднели кривичну пријаву у вези са рад…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay?dogadjaj=1" />
+  <summary type="text">Датум: 2023-12-04. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/db0689f2</id>
+  <title>Нов догађај у предмету: МУП је пријавио пренос предмета у одељење за корупцију.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay?dogadjaj=4" />
+  <summary type="text">Датум: 2026-07-08. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/7ca144b9</id>
+  <title>Нов догађај у предмету: Више тужилаштво је вратило пријаву због недостатка доказа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay?dogadjaj=3" />
+  <summary type="text">Датум: 2024-01. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/1e27fe6a</id>
+  <title>Нов догађај у предмету: Прво основно тужилаштво је затражило полицијске провере.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay?dogadjaj=0" />
+  <summary type="text">Датум: 2023-12. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sns-call-center-police-prosecutor-delay/adecf4bf</id>
+  <title>Стање предмета: Предистражне провере су биле отворене; полицијски извештај није јавно објављен, а пријава остаје без коначне одлуке</title>
+  <updated>2026-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-call-center-police-prosecutor-delay" />
+  <summary type="text">Датум: 2026-09-17.</summary>
+ </entry>
+</feed>

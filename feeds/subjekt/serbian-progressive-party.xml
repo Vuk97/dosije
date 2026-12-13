@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbian-progressive-party.xml</id>
+ <title>Досије: Српска напредна странка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbian-progressive-party.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbian-progressive-party" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-progressive-party/77dc5318</id>
+  <title>Нов извор: Стефановић изабран за председника Народне скупштине Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/173600/stefanovic-izabran-za-predsednika-narodne-skupstine-srbije.php" />
+  <summary type="text">Датум: 2012-07-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-progressive-party/ae14f9d8</id>
+  <title>Догађај у повезаном предмету: Споразум о сарадњи СНС-а и Јединствене Русије: СНС је објавио потписивање споразума са Јединственом Русијом у Санкт Петербургу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-united-russia-party-agreement?dogadjaj=0" />
+  <summary type="text">Датум: 2010-10-27. Извор: Serbian Progressive Party.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-progressive-party/27556ebc</id>
+  <title>Нов извор: Jedinstvena Rusija i SNS potpisale Sporazum o saradnji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sns.org.rs/lat/novosti/vesti/jedinstvena-rusija-i-sns-potpisale-sporazum-o-saradnji" />
+  <summary type="text">Датум: 2010-10-27. Извор: Serbian Progressive Party.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-progressive-party/79215ec0</id>
+  <title>Нов извор: Predlog odluke o izboru Vlade sa biografijama kandidata</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/lat/pdf/akta_procedura/2014/predlog%20sastava%20vlade%202014%20Lat.pdf" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/zeljko-vojnovic-vienna.xml</id>
+ <title>Досије: Жељко Војновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/zeljko-vojnovic-vienna.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/zeljko-vojnovic-vienna" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/b53a41a6</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: РИК је одлуком 02 бр. 013-1759/26 одредио бирачка места у иностранству за председничке изборе, укључујући Беч. Одлука се не бави октобарским притужбама.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-06. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/b4fb3aff</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: Министарство је објавило да бирачи у иностранству могу да се пријаве за председничке изборе 27. децембра до поноћи 5. децембра. Амбасада у Бечу тражи поновне п…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-26. Извор: Министарство државне управе и локалне самоуправе.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/ad0f6de8</id>
+  <title>Нов извор: U Austriji podnete prijave nakon otkrića KRIK-a o manipulacijama u vezi sa izborima</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/u-austriji-podnete-prijave-nakon-otkrica-krik-a-o-manipulacijama-u-vezi-sa-izborima/" />
+  <summary type="text">Датум: 2026-10-23. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/8a5da1aa</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: КРИК извештава о пријавама аустријским органима.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-10-23. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/e8d08aa2</id>
+  <title>Нов извор: Tajni snimci dokazuju manipulacije u vezi sa prijavljivanjem za glasanje u Beču</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tajni-snimci-dokazuju-manipulacije-u-vezi-sa-prijavljivanjem-za-glasanje-u-becu/" />
+  <summary type="text">Датум: 2026-10-21. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/9e0fc0da</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: КРИК објављује истраживање и одговоре саговорника.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-21. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/660c92e3</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: Министарство објављује поступак за гласање у иностранству.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-09. Извор: Министарство државне управе и локалне самоуправе.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zeljko-vojnovic-vienna/39c15d8b</id>
+  <title>Нов извор: Обавештавају се бирачи који имају боравиште у иностранству о остваривању бирачког права на изборима који ће бити одржани 25. октобра 2026. године</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://mduls.gov.rs/obavestenja/obavestava-birace-koji-imaju-boraviste-u-inostranstvu-o-ostvarivanju-birackog-prava-na-izborima-koji-ce-biti-odrzani-25-oktobra-2026-godine/" />
+  <summary type="text">Датум: 2026-09-09. Извор: Министарство државне управе и локалне самоуправе.</summary>
+ </entry>
+</feed>

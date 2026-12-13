@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/milan-radoicic.xml</id>
+ <title>Досије: Милан Радоичић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milan-radoicic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milan-radoicic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/d24bfa8f</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем, јер се 15. новембра није јавио у полицијску станицу; раније је,…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/991dbb18</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Виши суд у Београду донео је 17. новембра 2026. решење о притвору и расписивању потернице за Радоичићем, што је суд потврдио РСЕ; БИРН је известио о и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/7326fdac</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем пошто се 15. новембра није јавио полицији у складу са мером из по…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/4b4a8a4d</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Према РСЕ, главни тужилац Вишег јавног тужилаштва у Београду рекао је да оптужница у Србији због Бањске није подигнута јер тражени докази са Косова, преко миси…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/2f0c7072</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Главни тужилац ВЈТ у Београду Ненад Стефановић рекао је, према РСЕ, да оптужница није подигнута јер доказна грађа тражена од Косова преко мисије EULEX…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/37f76d1d</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Према БИРН-у и РСЕ, Радоичић се 15. новембра 2026. није јавио у полицијску станицу Савски венац, како му је суд наложио; БИРН наводи да се последњи пу…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-15. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/4df081eb</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ и безбедносним изворима, БиХ је 13. новембра 2026. Радоичићу забранила улазак као претњи по националну безбедност. Време је известило да је Обавештај…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-13. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/0eaf3c94</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према РСЕ, који се позива на безбедносне изворе у БиХ, Звонко Веселиновић је 11. новембра 2026. преко Сарајева одлетео у Турску са српским пасошем. РСЕ наводи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-11. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/4ba0df10</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Према БИРН-у, Виши суд у Београду је 30. септембра 2026. последњи пут продужио Радоичићу меру забране напуштања боравишта, уз одузет пасош и обавезу ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-30. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/382c002d</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Према РСЕ и БИРН-у, Виши суд у Београду одбио је захтев тужилаштва за притвор и Радоичићу одредио забрану напуштања боравишта, одузимање пасоша, забрану одласк…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=1" />
+  <summary type="text">Датум: 2023-10-04. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/b7e61451</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Према Новој, Радоичић је у Србији ухапшен и задржан 48 сати због сумње на удруживање ради вршења кривичног дела, набавку и држање оружја и угрожавање опште сиг…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=0" />
+  <summary type="text">Датум: 2023-10-03. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/89be552e</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Према Forbes Србији, Велика Британија је од децембра 2022. Радоичићу и Веселиновићу изрекла замрзавање имовине и забрану путовања у оквиру глобалних антикорупц…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/e6c0b6b0</id>
+  <title>Нов извор: Istraga protiv Radoičića zbog Banjske i dalje traje, navodi tužilaštvo u Beogradu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/milan-radojicic-banjska-kosovo-beograd-istraga-/33875091.html" />
+  <summary type="text">Датум: 2026-10-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/40b2170f</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Више јавно тужилаштво у Београду потврдило је РСЕ-у да истрага против Радоичића и даље траје. Тужилаштво је раније најављивало оптужницу за крај 2024.…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=4" />
+  <summary type="text">Датум: 2026-10-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/a6dd892d</id>
+  <title>Функција или улога: РСЕ је известио да се појавио на предизборном скупу СНС-а у Крагујевцу; само присуство не утврђује државну умешаност у догађаје у Бањској.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/milan-radojicic-banjska-kosovo-beograd-istraga-/33875091.html" />
+  <summary type="text">Датум: 2026-10. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/cdac14f2</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Бранилац Максимовића је рекла да још није поднела жалбу јер је одбрану тек претходне недеље примила целу пресуду; оспорила је доказну основу за осуду клијента…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=4" />
+  <summary type="text">Датум: 2026-09-24. Извор: Kosovo Online, reporting Radio Kim.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/c3d382da</id>
+  <title>Нов извор: Filipovic: We hope for a lawful Court of Appeals judgment in Banjska case</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/en/news/politics/filipovic-we-hope-lawful-court-appeals-judgment-banjska-case-24-9-2026" />
+  <summary type="text">Датум: 2026-09-24. Извор: Kosovo Online, reporting Radio Kim.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/d25e48b0</id>
+  <title>Нов извор: Kosovo court sentences 3 ethnic Serbs to life, 30 years in prison over 2023 clash</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/kosovo-verdict-banjska-sentence-e15e97be6eb75a00d29403d4e86dafd2" />
+  <summary type="text">Датум: 2026-04-24. Извор: Associated Press.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/8c9b02ff</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Основни суд у Приштини осудио је Благоја Спасојевића и Владимира Толића на доживотни затвор, а Душана Максимовића на 30 година. Те првостепене пресуде односе с…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=3" />
+  <summary type="text">Датум: 2026-04-24. Извор: President of the Republic of Kosovo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/7ea91222</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Виши суд је за РСЕ потврдио да су на снази обавеза јављања полицији првог и петнаестог у месецу и ограничења напуштања пребивалишта, одласка на Косово…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=2" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/43ec0fb6</id>
+  <title>Нов извор: Acting President Haxhiu: today the constitutional order of Kosovo spoke, which Sergeant Afrim Bunjaku defended to the end</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://president-ksgov.net/en/acting-president-haxhiu-today-the-constitutional-order-of-kosovo-spoke-which-sergeant-afrim-bunjaku-defended-to-the-end/" />
+  <summary type="text">Датум: 2026-04-24. Извор: President of the Republic of Kosovo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/272466f3</id>
+  <title>Нов извор: Na Kosovu izricanje presude za Banjsku, u Srbiji nema ni optužnice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srbija-presuda-banjska-optuznica/33740983.html" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/97d05a97</id>
+  <title>Нов извор: Šta kosovska optužnica kaže o Banjskoj?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-optuznica-banjska/33117893.html" />
+  <summary type="text">Датум: 2024-09-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/79ab7429</id>
+  <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Специјално тужилаштво Косова објавило је да је подигло оптужницу против 45 лица. Према извештају РСЕ заснованом на оптужници, Радоичића терети и за омогућавање…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=2" />
+  <summary type="text">Датум: 2024-09-11. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/1b43d22b</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Српска полиција га је привела, а тужилаштво га је испитало као осумњиченог за више кривичних дела у вези са догађајима у Бањској; суд га је сутрадан п…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=1" />
+  <summary type="text">Датум: 2023-10. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/f3628d5d</id>
+  <title>Функција или улога: Преко адвоката је јавно преузео одговорност за организацију догађаја у Бањској и поднео оставку на место потпредседника Српске листе; у изјави је порекао помоћ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/milan-radoicic-preuzeo-na-sebe-svu-odgovornost-za-banjsku/" />
+  <summary type="text">Датум: 2023-09-29. Извор: N1 Beograd.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/a14fbbcb</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Радоичић је преко адвоката јавно рекао да је организовао групу и логистичке припреме за дешавања у Бањској; у истој изјави негирао је помоћ или претхо…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=0" />
+  <summary type="text">Датум: 2023-09-29. Извор: N1 Beograd.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/9d4e894b</id>
+  <title>Нов извор: Milan Radoičić priznao da je organizovao grupu u Banjskoj i preuzeo svu odgovornost</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/milan-radoicic-preuzeo-na-sebe-svu-odgovornost-za-banjsku/" />
+  <summary type="text">Датум: 2023-09-29. Извор: N1 Beograd.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/f77340f6</id>
+  <title>Функција или улога: Означен санкцијама OFAC-а по Извршној уредби 13818; објављени датум</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy0519" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/d93db071</id>
+  <title>Нов извор: Treasury Targets Corruption Networks Linked to Transnational Organized Crime</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/jy0519" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/76098a2d</id>
+  <title>Догађај у повезаном предмету: Веселиновић, Радоичић и повезане фирме: Саопштење Трезора САД из 2021. описује повезана лица и компаније, укључујући Инкоп и Гарац инжењеринг. Приказане везе су приписане том органу и ограничене на д…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mreza-veselinovic?dogadjaj=0" />
+  <summary type="text">Датум: 2021-12-08. Извор: Министарство финансија САД, OFAC.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/c1a51e20</id>
+  <title>Нов извор: Решење број 6/0-02-850/2019-9 о одобрењу концентрације INKOP DOO ĆUPRIJA и Novi Pazar-put d.o.o.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2020/03/18-12-2019-850-INKOP-%C4%86uprija-Novi-pazar-Put.pdf" />
+  <summary type="text">Датум: 2019-12-18. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+</feed>

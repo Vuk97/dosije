@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/national-assembly-serbia.xml</id>
+ <title>Досије: Народна скупштина Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/national-assembly-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/national-assembly-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/1818d888</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина је констатовала да је Николи Селаковићу (култура) и Адријани Месаровић (привреда) мандат у Влади престао даном потврђивања…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/9a197fb9</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Инсајдеру, Србија још није имала нову Владу; ако она не буде формирана пре 20. децембра, законског рока за буџет за 2027, држава од 1. ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/807b1ff7</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Алу, Чупић је у емисији „Утисак недеље” рекао да ће председнички избори бити одржани 27. децембра и да Студентска листа има кандидата чи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-22. Извор: Ало.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/3281184f</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Б92, Студентска листа објавила је водич о формирању Владе: мандатара предлаже Чупић као вршилац дужности председника Републике, а од кон…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-22. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/33cc5915</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Машини, Чупић је изјавио да ће председничке изборе расписати у наредних неколико дана, јер законски рок истиче 27. новембра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-20. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/cab044a4</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, Александар Чупић са Студентске листе изабран је за председника Скупштине са 140 гласова. Према Машини, тиме је од Ане Брна…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/82adf27b</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина новог сазива конституисана је потврђивањем посланичких мандата; председник Скупштине тог дана још није изабран.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/bc951ced</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1 БиХ, Александар Вучић је у гостовању на ТВ Пинк рекао да је изабран за шефа посланичке групе своје листе у новом сазиву и да ће ту ду…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-14. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/563b49f1</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, РИК је доделио мандате: Студентској листи 140, листи „Александар Вучић – Уједињена Србија” 103, а мањинским листама укупно…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-06. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/a3533d77</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према РСЕ, Студентска листа је на ванредним парламентарним изборима убедљиво победила СНС, па ће после 14 година власти напредњака њени послан…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-25. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/e250a3e8</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Чупић је као председник Скупштине потписао одлуку о расписивању избора за председника Републике; Министарство државне управе обавестило је бир…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/5a225af9</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Александар Вучић поднео је оставку на функцију председника Републике; Председништво је навело да ту дужност преузима председница Народне скупш…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-27. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/c4bd570a</id>
+  <title>Нов извор: Odloženo suđenje klanu Belivuk-Miljković zbog sprečenosti člana sudskog veća</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odlozeno-sudjenje-klanu-belivuk-miljkovic-zbog-sprecenosti-clana-sudskog-veca/" />
+  <summary type="text">Датум: 2026-09-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/6e51e49c</id>
+  <title>Нов извор: Vučić: Nisam potpuno siguran da sam ja Oskar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-nisam-potpuno-siguran-da-sam-ja-oskar/" />
+  <summary type="text">Датум: 2024-03-23. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/5b0d5a62</id>
+  <title>Нов извор: Ninić: Tužilaštvo postaje servis za zaštitu predstavnika vlasti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ninic-tuzilastvo-postaje-servis-za-zastitu-predstavnika-vlasti/" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/d9b24a56</id>
+  <title>Нов извор: Belivukov iskaz: Vučić mi je tražio razne usluge</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/belivukov-iskaz-vucic-mi-je-trazio-razne-usluge/" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/national-assembly-serbia/77dc5318</id>
+  <title>Нов извор: Стефановић изабран за председника Народне скупштине Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/173600/stefanovic-izabran-za-predsednika-narodne-skupstine-srbije.php" />
+  <summary type="text">Датум: 2012-07-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/savamala.xml</id>
+ <title>Досије: Савамала: ко је заштитио грађане?</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/savamala.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/8c57d04e</id>
+  <title>Нов догађај у предмету: Према Форбс Србија, у Службеном гласнику од 5. децембра 2025. објављена је новембарска пресуда Европског суда за људска права по представци предузећа Искра доо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/7df9a5e7</id>
+  <title>Нов догађај у предмету: РГЗ је одговорио Заштитнику грађана да је решење о парцели 450 КО Савски венац послато 1. јуна, без повратнице. Завод наводи да у својој провери није нашао неп…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06-14. Извор: Републички геодетски завод.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/f4507540</id>
+  <title>Нов догађај у предмету: Данас преноси Вучићеву изјаву о одлуци да се објекти сруше ради пројекта, уз његову критику ноћног извођења.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=3" />
+  <summary type="text">Датум: 2023-04-24. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/6507b5dd</id>
+  <title>Нов догађај у предмету: Заштитник грађана утврдио је да Полицијска управа за град Београд није благовремено и ефикасно поступала по пријавама. Институција је случај оценила као органи…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=1" />
+  <summary type="text">Датум: 2016-05-09. Извор: Заштитник грађана Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/cb859b8e</id>
+  <title>Нов догађај у предмету: Заштитник грађана је навео да је већем броју грађана у Савамали повређено више права услед насилничког понашања групе маскираних лица.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=0" />
+  <summary type="text">Датум: 2016-04-25. Извор: Заштитник грађана Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/savamala/11ab68c1</id>
+  <title>Стање предмета: Институционални налаз, каснија јавна изјава о пројекту и пресуда ЕСЉП о накнади предузећу (2025)</title>
+  <updated>2023-04-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala" />
+  <summary type="text">Датум: 2023-04-24.</summary>
+ </entry>
+</feed>

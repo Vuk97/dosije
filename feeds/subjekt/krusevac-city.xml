@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/krusevac-city.xml</id>
+ <title>Досије: Град Крушевац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/krusevac-city.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/krusevac-city" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/8854970c</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, БИРН и ЦИНС објавили су у мају 2015. истраживање о уговорима Крушевца са фирмама Гашићеве породице, које је Агенција касније…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=4" />
+  <summary type="text">Датум: 2015-05. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/d20a48ee</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Гашић је као градоначелник закључио други уговор са фирмом ADD Production, у власништву с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=2" />
+  <summary type="text">Датум: 2014-02-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/ad8154b6</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према ЦИНС-у, који се позива на решење Агенције, Градска управа Крушевца закључила је уговор са фирмом BNZ Higijenic, чији је сувласник гр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-26. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/e87d6c67</id>
+  <title>Чланак у архиви: "Namirivanje članova SNS": Gradska uprava u Kruševcu dobila 140 zahteva za zapošljavanje u stalni radni odnos</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/namirivanje-clanova-sns-gradska-uprava-u-krusevcu-dobila-140-zahteva-za-zaposljavanje-u-stalni-radni-odnos/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/7fd9d4d8</id>
+  <title>Чланак у архиви: MALO KO ZNA ŠTA OVAJ KRUŠEVLJANIN ČUVA VEĆ 50 GODINA: U rukama mu je neprocenjivo blago kneza Lazara o kom se i knjige pišu (FOTO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/srbija/10168454/kolekcija-novca-kneza-lazara-u-krusevcu" />
+  <summary type="text">Датум: 2026-11-20. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/00d5beb3</id>
+  <title>Чланак у архиви: Jednodnevni izlet za penzionere za 2.000 dinara! Evo detalja i broja za prijavu</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/pomoc-drzave/izlet-za-penzionere-cena-2000-dinara-obilazak-manastira-gradac-i-pavlica/g6bxjh8" />
+  <summary type="text">Датум: 2026-11-15. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/f1578e78</id>
+  <title>Нов извор: Bratislav Gašić u sukobu interesa</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/bratislav-gasic-u-sukobu-interesa/" />
+  <summary type="text">Датум: 2015-09-28. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/caa23108</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Према БИРН-у (28. септембар 2015), Агенција за борбу против корупције утврдила је да је Гашић као градоначелник био у сукобу интереса због…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=5" />
+  <summary type="text">Датум: 2015-09. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/8c146b1f</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Градска управа закључила је уговор са BNZ-Higijenic.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=3" />
+  <summary type="text">Датум: 2014-03-03. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/3d54a1e4</id>
+  <title>Догађај у повезаном предмету: Крушевац: уговори градске управе са породичним фирмама градоначелника: Гашић је као градоначелник потписао уговоре са ADD Production, фирмом своје супруге.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-gasic-family-contracts?dogadjaj=0" />
+  <summary type="text">Датум: 2013. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/4f136552</id>
+  <title>Нов извор: Gašić iz budžeta plaćao firme svoje porodice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/gasic-iz-budzeta-placao-firme-svoje-porodice/" />
+  <summary type="text">Датум није наведен. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krusevac-city/39d86ac3</id>
+  <title>Чланак у архиви: Bratislav Gašić u sukobu interesa - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2015-09-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bratislav-gasic-u-sukobu-interesa/" />
+  <summary type="text">Датум: 2015-09-28. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

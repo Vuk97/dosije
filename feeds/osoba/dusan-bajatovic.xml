@@ -1,0 +1,355 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dusan-bajatovic.xml</id>
+ <title>Досије: Душан Бајатовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dusan-bajatovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dusan-bajatovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/b3f66931</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Инсајдер је, позивајући се на ДРИ, известио да је правноснажном прекршајном пресудом Србијагас кажњен са 600.000, а директор Бајатовић са 190.000 динара, као…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-22. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/36211481</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према одговору ДРИ Инсајдеру, ДРИ је Прекршајном суду у Новом Саду поднела захтев за покретање прекршајног поступка због непримењивања закона о јавним набавк…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=1" />
+  <summary type="text">Датум: 2022-02-17. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/b379021f</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Према Радару, Општина Барајево, Србијагас и Promont Group потписали су уговор о пословно-техничкој сарадњи за гасификацију без поступка јавне набавке, по пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=0" />
+  <summary type="text">Датум: 2018-03-01. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/d9e96808</id>
+  <title>Чланак у архиви: Granična policija o Radoičiću i putovanju Vulina, Popovića i Bajatovića za Moskvu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/granicna-policija-o-radoicicu-i-putovanju-vulina-popovica-i-bajatovica-za-moskvu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/cdf97409</id>
+  <title>Чланак у архиви: MUP Srbije: Granična policija prilikom Vulinovog leta za Moskvu radila u skladu sa zakonom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mup-srbije-granicna-policija-prilikom-vulinovog-leta-za-moskvu-radila-u-skladu-sa-zakonom/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/ae072f3e</id>
+  <title>Чланак у архиви: Gas do daske</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/otkrivena-korupcija-u-barajevu/" />
+  <summary type="text">Датум: 2026-11-17. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/ad05bd6f</id>
+  <title>Чланак у архиви: Ko su vlasnici „Milenijum tima“ čije hapšenje traži tužilaštvo? - KRIK</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ko-su-vlasnici-milenijum-tima-cije-hapsenje-trazi-tuzilastvo/" />
+  <summary type="text">Датум: 2026-11-12. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/cbb2298b</id>
+  <title>Чланак у архиви: Ko su vlasnici Milenijum tima i kako su izgradili poslovno carstvo</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/milenijum-tim-ivan-bosnjak-stojan-vujko/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/376bcccf</id>
+  <title>Чланак у архиви: Nakon sastanka sa Vulinom, Lavrov poručio da Rusija ostaje posvećena svim sporazumima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/vulin-lavrov-srbija-rusija-gas-/33895502.html" />
+  <summary type="text">Датум: 2026-11-11. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/f0abbace</id>
+  <title>Чланак у архиви: Ožalošćena porodica 2</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/kolumna/vladimir-jokic/ozaloscena-porodica-2-2/" />
+  <summary type="text">Датум: 2026-11-07. Извор: danas-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/bc1101c5</id>
+  <title>Чланак у архиви: OPTUŽBE NA RAČUN NOVE VLASTI: Vučić pita ko će platiti štetu i narušavanje ugleda zbog incidenta na letu za Moskvu</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/optuzbe-na-racun-nove-vlasti-vucic-pita-ko-ce-platiti-stetu-i-narusavanje-ugleda-zbog-incidenta-na-letu-za-moskvu/" />
+  <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/e0ddfae0</id>
+  <title>Чланак у архиви: Vulin opravdano interesantno lice i javnosti i nadležnim organima</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vulin-opravdano-interesantno-lice-i-javnosti-i-nadleznim-organima/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/6dd057fa</id>
+  <title>Чланак у архиви: Avion koji je vraćen u Beograd sa leta za Moskvu, sleteo u rusku prestonicu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/beograd-moskva-avion-let-vulin-popovic-bajatovic/33890279.html" />
+  <summary type="text">Датум: 2026-11-04. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/6ae8c841</id>
+  <title>Чланак у архиви: Bajatović: Krenuo za Moskvu zbog problema sa Alta bankom i gasa</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/dusan-bajatovic-er-srbija-let-za-moskvu/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/5d0a2fc3</id>
+  <title>Чланак у архиви: Oglasilo se tužilaštvo o avionu koji je leteo za Moskvu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/oglasilo-se-tuzilastvo-o-avionu-koji-je-leteo-za-moskvu/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/18bf003c</id>
+  <title>Чланак у архиви: HITNO NAREĐENJE SA AERODROMA „NIKOLA TESLA“: Avion Er Srbije vraćen u Beograd radi dodatne provere jednog putnika</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/hitno-naredjenje-sa-aerodroma-nikola-tesla-avion-er-srbije-vracen-u-beograd-radi-dodatne-provere-jednog-putnika/" />
+  <summary type="text">Датум: 2026-11-04. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/a80395de</id>
+  <title>Чланак у архиви: Vraćen avion na letu iz Beograda za Moskvu, među putnicima bili Vulin i Popović</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-avion-moskva/33889940.html" />
+  <summary type="text">Датум: 2026-11-03. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/ef006bab</id>
+  <title>Чланак у архиви: ODNOSI SRBIJE I RUSIJE NAKON GLASANJA: Direktor Srbijagasa jasnog stava – sačuvaćemo političko i energetsko partnerstvo</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/odnosi-srbije-i-rusije-nakon-glasanja-direktor-srbijagasa-jasnog-stava-sacuvacemo-politicko-i-energetsko-partnerstvo/" />
+  <summary type="text">Датум: 2026-10-27. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/f63ad92e</id>
+  <title>Функција или улога: Посланик / Скупштина АП Војводине. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум: 2024-02-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/0f007be1</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/2d2efa86</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/4da707f0</id>
+  <title>Функција или улога: Председник Скупштине / Нови Сад Гас д.о.о.. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум: 2020-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/f25f499e</id>
+  <title>Функција или улога: Генерални Директор / ЈП Србијагас Нови Сад. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум: 2012-11-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/112eb7ad</id>
+  <title>Нов извор: Пријављена имовина: Душан Бајатовић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/85-dusan-bajatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/f2c3962c</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Форбс Србија је именовао добављаче и известио да је конкурс за директора Србијагаса остао незавршен.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=4" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/5bab0bb0</id>
+  <title>Нов извор: Србијагас и даље послове гасификације додељује без тендера</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ko-gasifikuje-srbiju-mimo-tendera-medju-bajatovicevim-partnerima-ima-i-osumnjicenih-da-su-ostetili-srbijagas/" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/a5d9075a</id>
+  <title>Нов извор: Резиме: Извештај о ревизији правилности пословања Јавног предузећа „Србијагас“, Нови Сад, за 2024. годину, у делу који се односи на мере исправљања по Извештај…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_RI_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_0B38CBF0-8E5B-4F3D-BC38-CAB141337564.pdf" />
+  <summary type="text">Датум: 2025-09-17. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/c56eaba4</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Објављен је извештај о мерама исправљања са препоруком да се за гасификацију спроводе јавне набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=3" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/82b3c4c9</id>
+  <title>Нов извор: Извештај о ревизији правилности пословања ЈП „Србијагас“ за 2024. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/storage/newaudits/2025_%D0%A1%D0%95%D0%9A%D0%A2%D0%9E%D0%A0%204_IZV_%D0%88%D0%90%D0%92%D0%9D%D0%9E%20%D0%9F%D0%A0%D0%95%D0%94%D0%A3%D0%97%D0%95%D0%8B%D0%95%20%22%D0%A1%D0%A0%D0%91%D0%98%D0%88%D0%90%D0%93%D0%90%D0%A1%22%2C%20%D0%9D%D0%9E%D0%92%D0%98%20%D0%A1%D0%90%D0%94_P_C64BD099-FC26-42FC-9571-80331F39FDF7.pdf" />
+  <summary type="text">Датум: 2025-09-15. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/36265559</id>
+  <title>Догађај у повезаном предмету: Србијагас: гасификација без поступка јавне набавке: Послеревизиони резиме ДРИ, објављен 17. септембра 2025, наводи да је Србијагас током 2024. набављао радове на гасификацији по раније закљученим уговорима и а…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/srbijagas-gasification-audit?dogadjaj=2" />
+  <summary type="text">Датум: 2024. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/359b96d5</id>
+  <title>Функција или улога: Форбс Србија је навео да је мандат истекао, а конкурс није окончан до 2024.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ko-gasifikuje-srbiju-mimo-tendera-medju-bajatovicevim-partnerima-ima-i-osumnjicenih-da-su-ostetili-srbijagas/" />
+  <summary type="text">Датум: 2016. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/d1a2757b</id>
+  <title>Чланак у архиви: Gasna elektrana kod Niša do 2030. godine, potpisan ugovor o osnivanju posebnog preduzeća</title>
+  <updated>2026-09-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gasna-elektrana-kod-nisa-do-2030-godine-potpisan-ugovor-o-osnivanju-posebnog-preduzeca/" />
+  <summary type="text">Датум: 2026-09-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/244efb79</id>
+  <title>Чланак у архиви: Drastičan rast u Zbiljićevim firmama od ulaska Mađara: Za Forbes Srbija odgovaraju da li će promena vlasti u Budimpešti uticati na planove</title>
+  <updated>2026-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/drastican-rast-u-zbiljicevim-firmama-od-ulaska-madjara-za-forbes-srbija-odgovaraju-da-li-ce-promena-vlasti-u-budimpesti-uticati-na-planove/" />
+  <summary type="text">Датум: 2026-05-25. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/2b9d95e3</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Šta je dovršeno, a šta nedovršeno ostalo iza osovine Orban-Vučić: Zaostavština po službenoj dužnosti</title>
+  <updated>2026-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-sta-je-dovrseno-a-sta-nedovrseno-ostalo-iza-osovine-orban-vucic-zaostavstina-po-sluzbenoj-duznosti/" />
+  <summary type="text">Датум: 2026-04-15. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/2a4eac11</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Kvazi liberalizacija na Bajatovićev način: Da li je osnivanje Gas infrastrukture u skladu sa propisima i šta Rusi imaju sa tim</title>
+  <updated>2025-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-kvazi-liberalizacija-na-bajatovicev-nacin-da-li-je-osnivanje-gas-infrastrukture-u-skladu-sa-propisima-i-sta-rusi-imaju-sa-tim/" />
+  <summary type="text">Датум: 2025-12-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/b0033b86</id>
+  <title>Чланак у архиви: „Bankrot politike prema Rusiji“: Srbija plaća cenu proruske politike kroz NIS, kaže Srećko Đukić</title>
+  <updated>2025-12-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/bankrot-politike-prema-rusiji-srbija-placa-cenu-proruske-politike-kroz-nis-kaze-srecko-dukic/" />
+  <summary type="text">Датум: 2025-12-02. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/1773b55f</id>
+  <title>Чланак у архиви: Nenad Gujaničić za Forbes Magazin: EU će imati razumevanja za novi aranžman s Rusijom</title>
+  <updated>2025-05-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/nenad-gujanicic-za-forbes-magazin-eu-ce-imati-razumevanja-za-novi-aranzman-s-rusijom/" />
+  <summary type="text">Датум: 2025-05-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/2edf9da4</id>
+  <title>Чланак у архиви: U ponoć ističe rok za odlaganje sankcija NIS-u, šta sledi? – Jelica Putniković i Nenad Gujaničić</title>
+  <updated>2025-03-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/u-ponoc-istice-rok-za-odlaganje-sankcija-nis-u-sta-sledi-jelica-putnikovic-i-nenad-gujanicic/" />
+  <summary type="text">Датум: 2025-03-28. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/f97dae10</id>
+  <title>Чланак у архиви: Utorak je dan D za NIS</title>
+  <updated>2025-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/utorak-je-dan-d-za-nis/" />
+  <summary type="text">Датум: 2025-02-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/20e33d64</id>
+  <title>Чланак у архиви: RSD1.4 Billion for MPs, Money Goes Even to Inactive Ones</title>
+  <updated>2020-06-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/rsd1-4-billion-for-mps-money-goes-even-to-inactive-ones/" />
+  <summary type="text">Датум: 2020-06-18. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/76dc024e</id>
+  <title>Чланак у архиви: Dušan Bajatović: Sumnje u prikrivanje imovine i milioni za SPS</title>
+  <updated>2020-06-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/dusan-bajatovic-sumnje-u-prikrivanje-imovine-i-milioni-za-sps/" />
+  <summary type="text">Датум: 2020-06-03. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/00fb96e8</id>
+  <title>Чланак у архиви: REM’s Secret Report: Televisions before Elections Served to Vučić</title>
+  <updated>2019-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/rems-secret-report-televisions-before-elections-served-to-vucic/" />
+  <summary type="text">Датум: 2019-12-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/b1c541cf</id>
+  <title>Чланак у архиви: Krkobabić o planu za selo: Zemljište i 10.000 evra po osobi</title>
+  <updated>2017-07-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a287483-Krkobabic-plan-povratka-mladih-na-selo/" />
+  <summary type="text">Датум: 2017-07-31. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/b49cac8d</id>
+  <title>Чланак у архиви: Edifying punishment for irresponsible officials</title>
+  <updated>2017-07-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/edifying-punishment-for-irresponsible-officials/" />
+  <summary type="text">Датум: 2017-07-17. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/9d427c37</id>
+  <title>Чланак у архиви: Agencija za borbu protiv korupcije vodila postupak protiv petine poslanika Narodne skupštine</title>
+  <updated>2016-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-za-borbu-protiv-korupcije-vodila-postupak-protiv-petine-poslanika-narodne-skupstine/" />
+  <summary type="text">Датум: 2016-06-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/735f0cd2</id>
+  <title>Чланак у архиви: Anti-Corruption Agency Brought Proceedings against 1/5 of MPs</title>
+  <updated>2016-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/anti-corruption-agency-brought-proceedings-against-1-5-of-mps/" />
+  <summary type="text">Датум: 2016-06-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/314f2f19</id>
+  <title>Чланак у архиви: Bajatović: Gas neće poskupeti u 2016.</title>
+  <updated>2016-01-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a124213-Bajatovic-Gas-nece-poskupeti-u-2016/" />
+  <summary type="text">Датум: 2016-01-07. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/08c4a7ef</id>
+  <title>Чланак у архиви: Partije se i dalje ne odriču državnih firmi</title>
+  <updated>2015-12-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a114263-Partije-se-ne-odricu-drzavnih-firmi/" />
+  <summary type="text">Датум: 2015-12-01. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusan-bajatovic/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

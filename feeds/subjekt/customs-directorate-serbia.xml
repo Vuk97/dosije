@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/customs-directorate-serbia.xml</id>
+ <title>Досије: Управа царина Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/customs-directorate-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/customs-directorate-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/f0da342b</id>
+  <title>Чланак у архиви: Cene pečenja rastu, otkupna cena svinja pada: Ko zarađuje?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/pecenje-sve-skuplje-pred-sezonu-slava-sta-od-toga-imaju-stocari/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/67075c55</id>
+  <title>Догађај у повезаном предмету: „Царинска мафија“: фиктивни извоз камиона и царинска превара: РТС је известио о пресудама и забранама рада у Управи царина; жалба је била дозвољена.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/customs-mafia-fraud-convictions?dogadjaj=1" />
+  <summary type="text">Датум: 2011-06-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/25e41bd6</id>
+  <title>Нов извор: Presude carinskoj mafiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/867482/.html?print=true" />
+  <summary type="text">Датум: 2011-06-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/21d5f4a1</id>
+  <title>Функција или улога: РТС је известио о пресудама службеницима Управе царина у предмету групе ухапшене 2006. године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/867482/.html?print=true" />
+  <summary type="text">Датум: 2011-06-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/7eb1ccfc</id>
+  <title>Догађај у повезаном предмету: „Царинска мафија“: фиктивни извоз камиона и царинска превара: Полиција је ухапсила 17 цариника и привредника под сумњом за више облика царинске преваре.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/customs-mafia-fraud-convictions?dogadjaj=0" />
+  <summary type="text">Датум: 2006-11-28. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/customs-directorate-serbia/424736e7</id>
+  <title>Нов извор: Arrest of customs officers to clear up frauds in customs sector</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/29436/arrest-of-customs-officers-to-clear-up-frauds-in-customs-sector.php" />
+  <summary type="text">Датум: 2006-11-28. Извор: Влада Републике Србије.</summary>
+ </entry>
+</feed>

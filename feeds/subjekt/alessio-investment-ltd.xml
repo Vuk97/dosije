@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/alessio-investment-ltd.xml</id>
+ <title>Досије: Alessio Investment Ltd.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/alessio-investment-ltd.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/alessio-investment-ltd" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/alessio-investment-ltd/cee00951</id>
+  <title>Догађај у повезаном предмету: Школарине деце Синише Малог плаћене преко офшор компанија: Тужилаштво је потврдило ознаку строго поверљиво.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-children-school-fees-offshore-payments?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05-23. Извор: Vreme.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/alessio-investment-ltd/fe02bbad</id>
+  <title>Нов извор: Pricey Private School Tuition for Serbian Official’s Children Was Paid Through Offshore Companies</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/investigation/pricey-private-school-tuition-for-serbian-officials-children-was-paid-through-offshore-companies" />
+  <summary type="text">Датум: 2025-05-06. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/alessio-investment-ltd/b862bfc5</id>
+  <title>Нов извор: Nova dokumenta sa Devičanskih Ostrva: Mali je definitivno bio vlasnik 24 stana</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/nova-dokumenta-sa-devicanskih-ostrva-mali-je-definitivno-bio-vlasnik-24-stana/" />
+  <summary type="text">Датум: 2021-10-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/alessio-investment-ltd/009036a4</id>
+  <title>Догађај у повезаном предмету: Школарине деце Синише Малог плаћене преко офшор компанија: Мали је суду рекао да су школарину плаћали пријатељи из иностранства.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-children-school-fees-offshore-payments?dogadjaj=0" />
+  <summary type="text">Датум: 2016. Извор: OCCRP.</summary>
+ </entry>
+</feed>

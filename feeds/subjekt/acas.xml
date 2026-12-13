@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/acas.xml</id>
+ <title>Досије: Агенција за спречавање корупције</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/acas.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/acas" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/a9e9d0fb</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Тужилаштво је саопштило да је Италији упутило замолницу и да је од јавних бележника, Пореске управе и градске управе за јавне приходе тражило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4a22f996</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Виши суд у Београду првостепено је одбио Шапићеву тужбу против БИРН-а и утврдио, према БИРН-у, битну разлику између пријављене и стварне некре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=3" />
+  <summary type="text">Датум: 2026-09-29. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/df339786</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво примило је предмет од посебног одељења Вишег тужилаштва; према саопштењу, у списима није било података о ранији…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-31. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/e205397a</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Агенција је Вишем јавном тужилаштву у Београду поднела кривичну пријаву, а допуну 29. августа, према саопштењу тужилаштва које преносе Б92 и N…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=1" />
+  <summary type="text">Датум: 2025-08-14. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4270e817</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Према БИРН-у, Агенција за спречавање корупције покренула је ванредну проверу Шапићевог извештаја о имовини и приходима.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=0" />
+  <summary type="text">Датум: 2018. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/aee7a107</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: КРИК је 19. октобра 2017. известио да је ТОК после обуставе предмет проследио Првом основном јавном тужилаштву ради провере пријаве имовине и да је и то тужила…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=5" />
+  <summary type="text">Датум: 2017-10-19. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4244054f</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, тужитељки ТОК-а је у јуну 2017. стигао полицијски извештај; полиција није разговарала с Вулином ни с наведеном зајмодавком. Тужилаштво је потом о…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=3" />
+  <summary type="text">Датум: 2017-06. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/b00e50f0</id>
+  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, Агенција за борбу против корупције је у децембру 2015. пријавила Вулина Тужилаштву за организовани криминал, јер није могао да објасни порекло но…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=2" />
+  <summary type="text">Датум: 2015-12. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/e8720022</id>
+  <title>Чланак у архиви: Posle izbora pojačane provere imovine funkcionera: Pod lupom Šapić, Vesić i Đedović Handanović</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462075/posle-izbora-pojacane-provere-imovine-funkcionera-pod-lupom-sapic-vesic-i-djedovic-handanovic" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/d24cbf15</id>
+  <title>Чланак у архиви: Moraće da se sele iz državnih vila: Kako su Brnabić, Vučić i Nikolić došli do luksuznih rezidencija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462117/morace-da-se-sele-iz-drzavnih-vila-kako-su-brnabic-vucic-i-nikolic-dosli-do-luksuznih-rezidencija" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/6e270c25</id>
+  <title>Чланак у архиви: Poslanici moraju da prijave imovinu i prihode: Šta sve Agencija proverava, a šta ostaje skriveno od javnosti</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130001/imovina-poslanika-skupstine-srbije-sta-agencija-proverava-a-sta-nije-javno" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/648d1cfb</id>
+  <title>Чланак у архиви: Presuda: Šapić izgubio spor protiv BIRN-а, navodi novinara tačni</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/visi-sud-odbio-tuzbu-sapic-birn-vila-trst/" />
+  <summary type="text">Датум: 2026-11-21. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/5753f29f</id>
+  <title>Чланак у архиви: Menjali i propise da bi se uselili, sada moraju da idu iz državnih vila: Gde će Brnabić, Nikolić i Vučić</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/menjali-i-propise-da-bi-se-uselili-sada-moraju-da-idu-iz-drzavnih-vila-gde-ce-brnabic-nikolic-i-vucic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/3b87ad4a</id>
+  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-а: Sud utvrdio da je prijavio bitno drugačiju imovinu od one koju je kupio u Trstu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/aleksandar-sapic-spor-birn-sud-vila-trst/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/218e65ad</id>
+  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-a zbog teksta o vili u Trstu, mora da plati i troškove suđenja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462104/sapic-izgubio-spor-protiv-birn-a-zbog-teksta-o-vili-u-trstu-mora-da-plati-i-troskove-sudjenja" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/034e8139</id>
+  <title>Чланак у архиви: Mijenjali propise da bi se uselili, sada moraju otići iz državnih vila: Gdje će Brnabić, Nikolić i Vučić?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/mijenjali-propise-da-bi-se-uselili-sada-moraju-otici-iz-drzavnih-vila-gdje-ce-brnabic-nikolic-i-vucic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/e7a7ac52</id>
+  <title>Чланак у архиви: Шапић под лупом тужилаштва: Пријава због имовине, оптужен и за напад на одборницу</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804606/sapic-pod-lupom-tuzilastva-prijava-zbog-imovine-optuzen-i-za-napad-na-odbornicu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4e3beb1c</id>
+  <title>Чланак у архиви: Ko iz skupštine ima tajkune: Vučić proziva poslanike Studentske liste, a ne govori o stranačkim kolegama sa ogromnom imovinom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/vucic-proziva-poslanike-studentske-liste-cuti-o-tajkunima-iz-sns-a/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/2d78a939</id>
+  <title>Чланак у архиви: Oglasilo se tužilaštvo o slučaju Aleksandra Šapića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436638-oglasilo-se-tuzilastvo-o-slucaju-aleksandra-sapica" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/135cbd7a</id>
+  <title>Чланак у архиви: Agencija za sprečavanje korupcije se "probudila" posle izbora: Pod lupom imovina Šapića, Vesića i Đedović Handanović</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/agencija-za-sprecavanje-korupcije-posle-izbora-imovina-funkcionera/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/11400a00</id>
+  <title>Чланак у архиви: Novinarka o prijavi Agencije: Provera Šapićeve imovine trajala više od sedam godina, to nije uobičajeno</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/novinarka-birn-a-o-prijavi-agencije-provera-sapiceve-imovine-trajala-vise-od-sedam-godina-to-nije-uobicajeno/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/fbefd5ae</id>
+  <title>Чланак у архиви: Da li će Aleksandar Čupić danas postati predsednik Skupštine?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/skupstina-srbije-izbor-predsednika-cupic-radenovic-vucic/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/f37dc71d</id>
+  <title>Чланак у архиви: Agencija za sprečavanje korupcije: Krivična prijava protiv Šapića</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/sedam-dugih-godina-krivicna-prijava-protiv-sapica-predmet-je-tajan/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/ee672d85</id>
+  <title>Чланак у архиви: Direktor "Čistoće" Donald Božić završio fakultet na Sokocu, Budi heroj ukazuje na nelogičnosti</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/461759/direktor-cistoce-donald-bozic-zavrsio-fakultet-na-sokocu-budi-heroj-ukazuje-na-nelogicnosti" />
+  <summary type="text">Датум: 2026-11-19. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/edbdc3f2</id>
+  <title>Чланак у архиви: Ko je Aleksandar Čupić, novi predsjednik Skupštine Srbije?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/ko-je-aleksandar-cupic-predsjednik-skupstine-srbije/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/dfda2049</id>
+  <title>Чланак у архиви: Ko je Aleksandar Čupić, novi predsednik Skupštine Srbije: Docent, otac šestoro dece i poljoprivrednik</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129697/aleksandar-cupic-biografija-novog-predsednika-skupstine" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/dc6479bb</id>
+  <title>Чланак у архиви: Čupić predsednik Skupštine, u toku izbor potpredsednika</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/aleksandar-cupic-izabran-za-predsednika-skupstine-srbije/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/c2513638</id>
+  <title>Чланак у архиви: Aleksandar Čupić izabran za predsednika Skupštine Srbije</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/aleksandar-cupic-izabran-za-predsednika-skupstine-srbije" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/b464172f</id>
+  <title>Чланак у архиви: Pokret za novi početak vojvođanskih Mađara podneo krivičnu prijavu i tri predstavke zbog snimka</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/pokret-za-novi-pocetak-vojvodjanskih-madjara-podneo-krivicnu-prijavu-i-tri-predstavke-zbog-snimka/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/9172b886</id>
+  <title>Чланак у архиви: Novi dan: Novi predsednik - nove Skupštine</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/najave-emisija/novi-dan-novi-predsednik-nove-skupstine/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/8341f102</id>
+  <title>Чланак у архиви: Ministar Beriša terao zaposlene na miting SNS</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/izjasnite-se-do-13h-kako-je-ministar-berisa-zvao-na-miting-sns/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4fc354c1</id>
+  <title>Чланак у архиви: Agencija podnela krivičnu prijavu protiv Aleksandra Šapića | BIRN</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/krivicna-prijava-protiv-aleksandra-sapica-nakon-provere-imovine/" />
+  <summary type="text">Датум: 2026-11-19. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/3b980df7</id>
+  <title>Чланак у архиви: Završen treći dan zasedanja novog saziva parlamenta: Izabrano šest potpredsednika i generalni sekretar Narodne skupštine</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/politika/treci-dan-zasedanja-novog-saziva-parlamenta-cupic-i-radenovic-kandidati-za-celnu-funkciju" />
+  <summary type="text">Датум: 2026-11-19. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/06dcd44a</id>
+  <title>Чланак у архиви: Završen treći dan Skupštine: Izglasani predsednik, potpredsednici i generalna sekretarka</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129781/sednica-skupstine-srbije-aleksandar-cupic-izabran-za-predsednika" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/bd5b2e81</id>
+  <title>Чланак у архиви: Patrik Drid ide u pritvor na 30 dana</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-ide-u-pritvor-na-30-dana-2/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/67993442</id>
+  <title>Чланак у архиви: Šoškić odgovorio na optužbe Vučića na račun Čupića</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/politika/soskic-odgovorio-na-optuzbe-vucica-na-racun-cupica/v2603tj" />
+  <summary type="text">Датум: 2026-11-18. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/3b310db5</id>
+  <title>Чланак у архиви: Čupić: Bivša vlast se nije pomirila sa realnošću, podneću izveštaj o imovini i dati priliku za izvinjenje</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129776/cupic-vucic-govorio-pet-sati-bivsa-vlast-se-nije-pomirila-sa-realnoscu" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/a39385cd</id>
+  <title>Чланак у архиви: Odgovor v.d. direktorke Agencije za osiguranje depozita povodom teksta u Forbes Srbija</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/odgovor-v-d-direktorke-agencije-za-osiguranje-depozita-povodom-teksta-u-forbes-srbija/" />
+  <summary type="text">Датум: 2026-11-17. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/73c34b7d</id>
+  <title>Чланак у архиви: Crnogorska Agencija za sprečavanje korupcije: Đukanović bio u sukobu interesa zbog plaćenog puta u Sen Trope</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/crnogorska-agencija-za-sprecavanje-korupcije-dukanovic-bio-u-sukobu-interesa-zbog-placenog-puta-u-sen-trope" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/629cee34</id>
+  <title>Чланак у архиви: Aleksandar Čupić: Kandidat Studenske liste za predsednika Skupštine</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/aleksandar-cupic-kandidat-predsednik-skupstine-studentska-lista/" />
+  <summary type="text">Датум: 2026-11-17. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/232501b0</id>
+  <title>Чланак у архиви: Siniša Mali podneo ostavku na mesto gradskog odbornika</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/sinisa-mali-ostavka-odbornik-beograd-nespojivost-funkcija/" />
+  <summary type="text">Датум: 2026-11-17. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/f95c6474</id>
+  <title>Чланак у архиви: Ko je Patrik Drid, simbol SNS u Novom Sadu?</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ko-je-patrik-drid-jedan-od-simbola-vlasti-sns-a-u-novom-sadu/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/ea085b2e</id>
+  <title>Чланак у архиви: KRIK: Bivša ministarka rudarstva Đedović Handanović prijavljena tužilaštvu zbog prikrivanja imovine</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/krik-bivsa-ministarka-rudarstva-dedovic-handanovic-prijavljena-tuzilastvu-zbog-prikrivanja-imovine/" />
+  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/c6da3fa5</id>
+  <title>Чланак у архиви: Krivična prijava protiv tužiteljke za ratne zločine Snežane Stanojković</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/krivicna-prijava-protiv-tuziteljke-za-ratne-zlocine-snezane-stanojkovic/z33979h" />
+  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/b7a1b3a1</id>
+  <title>Чланак у архиви: Krivična prijava protiv tužiteljke za ratne zločine u Srbiji</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/krivicna-prijava-tuziteljka-ratni-zlocini-srbija/33899540.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/7b47769e</id>
+  <title>Чланак у архиви: Alta banka: Krediti povezani sa direktorkom Agencije za osiguranje depozita</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/alta-banka-ljubica-pantelic-krediti-sukob-interesa/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/7a4d7af0</id>
+  <title>Чланак у архиви: Prijava protiv Đedović Handanović zbog prikrivanja imovine</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/agencija-prijavila-dubravku-djedovic-handanovic-zbog-imovine/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4b1eb492</id>
+  <title>Чланак у архиви: Jovana Joksimović napušta Tanjug</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/jovana-joksimovic-napusta-tanjug-potvrdjeno-je-vremenu/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/28bc5094</id>
+  <title>Чланак у архиви: OTKRIVAMO Direktorka Agencije za osiguranje depozita porodično povezana sa kreditima od 1,6 miliona evra u Alta banci: Sukob interesa ili ne?</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/otkrivamo-direktorka-agencije-za-osiguranje-depozita-porodicno-povezana-sa-kreditima-od-16-miliona-evra-u-alta-banci-sukob-interesa-ili-ne/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/9acef177</id>
+  <title>Чланак у архиви: Nenad Popović kupio dva stana u luksuznom letovalištu</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/nenad-popovic-kupio-dva-stana-lustica/" />
+  <summary type="text">Датум: 2026-11-15. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

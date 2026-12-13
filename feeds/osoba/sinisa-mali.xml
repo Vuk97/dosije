@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml</id>
+ <title>Досије: Синиша Мали</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/sinisa-mali" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/1818d888</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина је констатовала да је Николи Селаковићу (култура) и Адријани Месаровић (привреда) мандат у Влади престао даном потврђивања…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/9a197fb9</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Инсајдеру, Србија још није имала нову Владу; ако она не буде формирана пре 20. децембра, законског рока за буџет за 2027, држава од 1. ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/dc82f594</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НИН-у и Вечерњим новостима, банка је осудила нове позиве на подизање новца и затражила од надлежних органа да исп…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-22. Извор: НИН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/807b1ff7</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Алу, Чупић је у емисији „Утисак недеље” рекао да ће председнички избори бити одржани 27. децембра и да Студентска листа има кандидата чи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-22. Извор: Ало.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/3281184f</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Б92, Студентска листа објавила је водич о формирању Владе: мандатара предлаже Чупић као вршилац дужности председника Републике, а од кон…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-22. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/86639c4a</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НС Репортеру, на првој аукцији превременог откупа држава је од банке откупила обвезнице номиналне вредности 15 ми…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-20. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/33cc5915</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Машини, Чупић је изјавио да ће председничке изборе расписати у наредних неколико дана, јер законски рок истиче 27. новембра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-20. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/cab044a4</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, Александар Чупић са Студентске листе изабран је за председника Скупштине са 140 гласова. Према Машини, тиме је од Ане Брна…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/82adf27b</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина новог сазива конституисана је потврђивањем посланичких мандата; председник Скупштине тог дана још није изабран.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/bc951ced</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1 БиХ, Александар Вучић је у гостовању на ТВ Пинк рекао да је изабран за шефа посланичке групе своје листе у новом сазиву и да ће ту ду…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-14. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/563b49f1</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, РИК је доделио мандате: Студентској листи 140, листи „Александар Вучић – Уједињена Србија” 103, а мањинским листама укупно…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-06. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/e509930e</id>
+  <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НС Репортеру, министар Синиша Мали најавио је превремени откуп државних обвезница ради ликвидности Поштанске штед…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/a3533d77</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према РСЕ, Студентска листа је на ванредним парламентарним изборима убедљиво победила СНС, па ће после 14 година власти напредњака њени послан…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-25. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/fe3ff8b5</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према БИРН-у, радови на пијаци у Београду на води изводе се без грађевинске дозволе; захтев поднет 17. марта Министарство грађевинарства је одбацило збо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-15. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/02d03121</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према Форбс Србија, у Службеном гласнику објављена је пресуда Европског суда за људска права из новембра 2025. којом је Србија обавезана да предузећу Ис…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=3" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/07bb5649</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику одбацио је жалбу ректорке Иванке Поповић и Синише Малог на одлуку Већа ФОН-а из октобра 2019. ЦИНС је нав…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=5" />
+  <summary type="text">Датум: 2021-07-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/701ce0ea</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у и КРИК-у, Сенат Универзитета у Београду једногласно је поништио докторску дисертацију Синише Малог.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/d192d459</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета утврдио је неакадемско понашање, јер су у делу дисертације дословно преузимани туђи текстови…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=3" />
+  <summary type="text">Датум: 2019-11-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/678c5f2f</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: Према КРИК-у, документација коју су прикупили КРИК и бугарски Бивол показала је да је банка одузела шест станова, јер фирме које су их купиле нису плаћале поре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=4" />
+  <summary type="text">Датум: 2019-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/67fb3de0</id>
+  <title>Догађај у повезаном предмету: Докторска дисертација Синише Малог: жалбе и академска оцена: Према ЦИНС-у, Одбор за професионалну етику Универзитета оценио је мишљење стручне комисије ФОН-а као непотпуно и противречно, поништио одлуку Већа и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=1" />
+  <summary type="text">Датум: 2019-07-15. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/26dd9891</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: Према КРИК-у, серијал о пословима градоначелника Малог добио је годишњу награду за истраживачко новинарство НУНС-а и америчке амбасаде у категорији онлајн меди…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=3" />
+  <summary type="text">Датум: 2016-05-05. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/4832d8ab</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: КРИК је известио да Мали није желео да објави налаз бугарског графолога о наводно фалсификованом потпису, а да ни Агенција за борбу против корупције, којој је…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=2" />
+  <summary type="text">Датум: 2015-12-01. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/ff221f09</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: Према КРИК-у, Агенција за борбу против корупције покренула је проверу да ли је Мали био у сукобу интереса због послова са становима, док се тужилаштво о налази…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=1" />
+  <summary type="text">Датум: 2015-12. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/fe41e45b</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: Према КРИК-у, његови новинари објавили су серијал у коме наводе да је Мали као директор две офшор компаније током 2012. и 2013. купио 24 апартмана у летовалишт…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=0" />
+  <summary type="text">Датум: 2015-10. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/e250a3e8</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Чупић је као председник Скупштине потписао одлуку о расписивању избора за председника Републике; Министарство државне управе обавестило је бир…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/938af290</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Скупштина је усвојила измену закона којом се утврђује јавни интерес за експропријацију ради пројекта Београд на води. Предлог за експропријацију подноси…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=7" />
+  <summary type="text">Датум: 2026-08-31. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/b47644e9</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство је решењем 003147312 2026 утврдило да за описану реконструкцију Старог железничког моста за пешачко-бициклистичку намену није потребна проц…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=6" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/4ddabeaa</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство заштите животне средине одлучило је да за реконструкцију обалоутврде десне обале Саве, коју је тражио Београд на води д.о.о., није потребна…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=5" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/37df2a94</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Заштитник грађана објавио је налаз о пропустима при брисању два објекта у Савамали из катастарске евиденције и упутио препоруке Републичком геодетском з…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=2" />
+  <summary type="text">Датум: 2017-05-18. Извор: Заштитник грађана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/b2f39325</id>
+  <title>Чланак у архиви: ŠTA AKO NE BUDE VLADE DO 20. DECEMBRA?! Tada bi trebalo da se usvoji budžet za 2027, bez toga idemo na PRIVREMENO FINANSIRANJE</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10171741/sta-ako-vlada-srbije-ne-bude-izabrana-do-20-decembra" />
+  <summary type="text">Датум: 2026-11-24. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/c1790a6d</id>
+  <title>Чланак у архиви: Odbornica Kreni-promeni: Šapić je danas kamen oko vrata i onima koji su ga izabrali</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odbornica-kreni-promeni-sapic-je-danas-kamen-oko-vrata-i-onima-koji-su-ga-izabrali/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/89ac12ee</id>
+  <title>Чланак у архиви: Cure rokovi za donošenje budžeta za 2027. godinu, a Srbija još nema vladu: Šta bi značilo privremeno finansiranje?</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/cure-rokovi-za-donosenje-budzeta-za-2027-godinu-a-srbija-jos-nema-vladu-sta-bi-znacilo-privremeno-finansiranje" />
+  <summary type="text">Датум: 2026-11-23. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/768233d4</id>
+  <title>Чланак у архиви: Kreni-promeni: Izbori u Beogradu potrebni što pre, borimo se da svako odgovara bez obzira na funkciju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kreni-promeni-sednica-skupstine-grada-izbori-potrebni-sto-pre/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/0b7a8f24</id>
+  <title>Чланак у архиви: Stojmenović: SPS i SNS bi išli sa Šapićem na optuženičku klupu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zlf-smena-sapica-beograd/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/bdf179b7</id>
+  <title>Чланак у архиви: Država počela prevremeni otkup obveznica: Poštanska štedionica najavila jačanje likvidnosti</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/drzava-pocela-prevremeni-otkup-obveznica-postanska-stedionica-najavila-jacanje-likvidnosti" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/8ac5c381</id>
+  <title>Чланак у архиви: "Fič" potvrdio kreditni rejting Srbije BB+ sa pozitivnim izgledima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064459/fic-potvrdio-kreditni-rejting-srbije-bb-sa-pozitivnim-izgledima.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/5f35a905</id>
+  <title>Чланак у архиви: Obradović i Radonjić reagovali na odgovor direktora EXPO: Jerinić čas jeste, čas nije nadležan</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/obradovic-i-radonjic-reagovali-na-odgovor-direktora-expo-jerinic-cas-jeste-cas-nije-nadlezan/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/3b19bdf9</id>
+  <title>Чланак у архиви: VUČIĆ ODRŽAO ČAS U PARLAMENTU: Deset izjava koje su obeležile konstitutivnu sednicu Narodne skupštine</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673070/vucic-odrzao-cas-parlamentu-deset-izjava-koje-obelezile-konstitutivnu-sednicu-narodne-skupstine" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/27c5ea30</id>
+  <title>Чланак у архиви: POŠTANSKA ŠTEDIONICA PRODAJE DRŽAVNE OBVEZNICE: Na prvoj aukciji otkupljeno 15 milijardi dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/postanska-stedionica-prodaje-drzavne-obveznice-na-prvoj-aukciji-otkupljeno-15-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-21. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/1996024d</id>
+  <title>Чланак у архиви: Šarović kritikuje Studentsku listu: ''Ja vas molim da počnete da ispunjavate obećanja građanima Srbije...'' (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/info/sarovic-kritikuje-studentsku-listu-ja-vas-molim-da-pocnete-da-ispunjavate-obecanja-gradanima-srbije-video-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/e6f4d3af</id>
+  <title>Чланак у архиви: Srbija otkupila državne obveznice za 15 milijardi dinara: Otkup i u cilju jačanja likvidnosti Poštanske štedionice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/srbija-otkupila-drzavne-obveznice-za-15-milijardi-dinara-otkup-i-u-cilju-jacanja-likvidnosti-postanske-stedionice" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/d43f90ff</id>
+  <title>Чланак у архиви: Fitch potvrdio pozitivne izglede Srbije za dobijanje investicionog kreditnog rejtinga! Mali: Takav rezultat se ne postiže preko noći, već doslednim radom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064409/fitch-potvrdio-pozitivne-izglede-srbije-za-dobijanje-investicionog-kreditnog-rejtinga-mali-takav-rezultat-se-ne-postize-preko-noci-vec-doslednim-radom.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/cb4bdf96</id>
+  <title>Чланак у архиви: Mali otkrio šta se događalo nakon gašenja Alta banke: "Ljudi su počeli da podižu novac, zavladala je panika"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17063141/mali-otkrio-sta-se-dogadjalo-nakon-gasenja-alta-banke-ljudi-su-poceli-da-podizu-novac-zavladala-je-panika.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/bc0feb6b</id>
+  <title>Чланак у архиви: Ovo je dokaz šta je urađeno poslednjih deset godina! Svetski gigant "Fič" objavio istorijske podatke o Srbiji - Oglasio se Siniša Mali</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171819/agencija-fic-investicioni-rejting-srbija-mali" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/acffa5e1</id>
+  <title>Чланак у архиви: Srbija prevremeno otkupila državne obveznice za 15 milijardi: Cilj jačanje likvidnosti Poštanske štedionice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/srbija-prevremeno-otkupila-drzavne-obveznice-za-15-milijardi-cilj-jacanje-likvidnosti-postanske-stedionice" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/a6d17056</id>
+  <title>Чланак у архиви: Mali: Uprkos haosu i neizvesnosti u Srbiji, javne finansije su stabilne</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17062865/mali-uprkos-haosu-i-neizvesnosti-u-srbiji-javne-finansije-su-stabilne.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/9b48d82e</id>
+  <title>Чланак у архиви: Агенција Фич потврдила кредитни рејтинг Србије на нивоу ББ+</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804799/agencija-fic-potvrdila-kreditni-rejting-srbije-na-nivou-bb" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/987a1505</id>
+  <title>Чланак у архиви: Objavljen današnji kurs evra: Dinar neznatno oslabio, poznata i vrednost dolara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129909/kurs-evra-danas-20-novembra-nbs-objavila-novu-vrednost-dinara-i-dolara" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/9294bf61</id>
+  <title>Чланак у архиви: Šta će biti sa Ekspom i Nacionalnim stadionom? Kapitalni projekti pod znakom pitanja</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17062925/sta-ce-biti-sa-ekspom-i-nacionalnim-stadionom-kapitalni-projekti-pod-znakom-pitanja.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/8673513b</id>
+  <title>Чланак у архиви: Srbiji potvrđen kreditni rejting na nivou BB+</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/biznis/vesti/784630/srbija-kreditni-rejting-bb-fic" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+</feed>

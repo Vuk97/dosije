@@ -1,0 +1,40 @@
+/* Праћење: значка непрегледаних промена, одељак „Шта је ново“ и ознаке у хронологији. */
+.follow-unseen{display:inline-flex;align-items:center;justify-content:center;min-width:1.35em;height:1.35em;margin-left:.35em;padding:0 .35em;border-radius:999px;background:#a52b27;color:#fff;font-size:.72em;font-weight:800;line-height:1}
+.global-workspace .follow-unseen{color:#fff}
+.follow-news{border-top:3px solid #a52b27}
+.follow-news .section-actions{margin:.6rem 0 1rem}
+.follow-items{display:grid;gap:1rem}
+.follow-item{border:1px solid var(--line,#d4d1c5);background:var(--light,#faf9f3);padding:1rem 1.1rem;border-radius:4px}
+.follow-item.has-news{border-left:4px solid #a52b27}
+.follow-item header{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem}
+.follow-item h3{margin:0;font-size:1.05rem}
+.follow-count{display:inline-flex;align-items:center;justify-content:center;min-width:1.7em;height:1.7em;padding:0 .4em;border-radius:999px;background:#a52b27;color:#fff;font-weight:800;font-size:.8rem}
+.follow-count.zero{background:#d4d1c5;color:#282924}
+.follow-item header .text-link{margin-left:auto}
+.follow-rows{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.6rem}
+.follow-row{border-top:1px solid var(--line,#d4d1c5);padding-top:.55rem}
+.follow-row p{margin:.2rem 0 0;overflow-wrap:anywhere}
+.follow-row-meta{font-size:.78rem;color:var(--muted,#73736a)}
+.follow-kind{font-weight:800;color:#7c2320;text-transform:uppercase;letter-spacing:.04em;font-size:.72rem}
+.follow-row-context{display:block;font-size:.8rem;color:var(--muted,#73736a);margin-top:.15rem}
+.follow-empty{margin:.6rem 0 0;color:var(--muted,#73736a)}
+.follow-subjects{list-style:none;padding:0;display:grid;gap:.5rem}
+.follow-case-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:1rem 0;padding:.8rem 1rem;border:1px solid #527266;border-left:4px solid #789786;border-radius:6px;background:#18302f;color:#e8eddd}
+.follow-case-strip.has-news{border-left-color:#f1c77f}
+.follow-case-strip p{margin:0;flex:1 1 18rem}
+.follow-case-strip .text-link,.follow-case-strip a{color:#f1c77f}
+.follow-new-marker{display:inline-block;margin-top:.45rem;padding:.12rem .45rem;border-radius:3px;background:#f1c77f;color:#1c2b27;font-size:.68rem;font-weight:800;letter-spacing:.02em}
+.scene-event .follow-new-marker{display:block;width:max-content;max-width:100%}
+@media (prefers-reduced-motion:no-preference){.follow-new-marker{transition:opacity .2s}}
+.follow-more{margin-top:.6rem}
+.follow-more summary{cursor:pointer;font-weight:700;color:#7c2320}
+/* Канал вести (Atom) по запису: „Претплати се (RSS/Atom)“ поред дугмета за праћење. */
+.item-feed-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.item-feed-link{display:inline-flex;align-items:center;gap:.5em;padding:11px 14px;border:1px solid var(--line,#d4d1c5);font-size:10px;font-weight:700;line-height:1.5;color:inherit;text-decoration:none;white-space:nowrap}
+.item-feed-link::before{content:'';width:.65em;height:.65em;border-radius:50%;background:#d9782a;flex-shrink:0}
+.item-feed-link:hover{border-color:currentColor}
+.profile-hero-actions .item-feed-link{font-size:inherit;padding:.6rem .8rem;border-color:#8aad96;border-radius:3px;color:#edf0df}
+.item-feed-help p{max-width:760px;font-size:12px;line-height:1.85;color:var(--muted,#73736a)}
+.item-feed-list{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.4rem;font-size:12px}
+.item-feed-list .item-feed-link{padding:2px 8px;font-size:9px}
+.follow-case-strip .item-feed-link{border-color:#527266;padding:9px 12px;font-size:inherit}

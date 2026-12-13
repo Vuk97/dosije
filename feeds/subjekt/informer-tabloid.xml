@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/informer-tabloid.xml</id>
+ <title>Досије: Информер</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/informer-tabloid.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/informer-tabloid" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/informer-tabloid/edc8ca8d</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према Машини, РЕМ је Информеру забранио две емисије на 15 и 10 дана и рекламе на седам дана, Б92 рекламе на два дана, Курир упозорио, а пр…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-16. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/informer-tabloid/8c69a795</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према N1 БиХ, РЕМ је Информеру изрекао две забране емитовања „Колегијума“ (10 и 15 дана), петодневну забрану реклама и упозорење због неоз…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-10. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/informer-tabloid/0aef68ea</id>
+  <title>Догађај у повезаном предмету: РЕМ: мере против телевизија због кршења правила изборне кампање 2026.: Према НС Репортеру, Савет РЕМ-а покренуо је испитне поступке против Информера, Курира, Б92 и К1 због могућег кршења правила кампање и избо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rem-campaign-broadcaster-measures-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/informer-tabloid/dc67a108</id>
+  <title>Нов извор: Đilas i Mitrović: Totalni rat</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://uns.org.rs/sr/desk/vesti-iz-medija/17598/djilas-i-mitrovic-totalni-rat.html" />
+  <summary type="text">Датум: 2013-06-22. Извор: Informer, preneto u UNS-u.</summary>
+ </entry>
+</feed>

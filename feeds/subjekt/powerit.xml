@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/powerit.xml</id>
+ <title>Досије: „ПауерИТ“ д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/powerit.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/powerit" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/powerit/d8c3ff30</id>
+  <title>Догађај у повезаном предмету: МХЕ Велика Плоча: пријава због спорних докумената за енергетску дозволу: Грађанска група је поднела кривичну пријаву Посебном одељењу за сузбијање корупције ВЈТ у Краљеву.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mhe-velika-ploca-false-documents?dogadjaj=1" />
+  <summary type="text">Датум: 2025-06-26. Извор: N1 Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/powerit/3e6a66fc</id>
+  <title>Нов извор: Krivična prijava zbog falsifikovanih dokumenata za MHE u Prijepolju: Građani traže poništenje dozvole</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/krivicna-prijava-zbog-falsifikovanih-dokumenata-za-mhe-u-prijepolju-gradjani-traze-ponistenje-dozvole/" />
+  <summary type="text">Датум: 2025-06-26. Извор: N1 Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/powerit/ad547992</id>
+  <title>Догађај у повезаном предмету: МХЕ Велика Плоча: пријава због спорних докумената за енергетску дозволу: Издата је енергетска дозвола; подносиоци пријаве су тврдили да су услови за воду датирани касније и да их Србијаводе није издало.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mhe-velika-ploca-false-documents?dogadjaj=0" />
+  <summary type="text">Датум: 2024-03-13. Извор: N1 Srbija.</summary>
+ </entry>
+</feed>

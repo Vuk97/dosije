@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/banjska-kosovo-proceedings.xml</id>
+ <title>Досије: Бањска: поступак Специјалног тужилаштва Косова</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/banjska-kosovo-proceedings.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/d24bfa8f</id>
+  <title>Нов догађај у предмету: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем, јер се 15. новембра није јавио у полицијску станицу; раније је,…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/4b4a8a4d</id>
+  <title>Нов догађај у предмету: Према РСЕ, главни тужилац Вишег јавног тужилаштва у Београду рекао је да оптужница у Србији због Бањске није подигнута јер тражени докази са Косова, преко миси…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/382c002d</id>
+  <title>Нов догађај у предмету: Према РСЕ и БИРН-у, Виши суд у Београду одбио је захтев тужилаштва за притвор и Радоичићу одредио забрану напуштања боравишта, одузимање пасоша, забрану одласк…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=1" />
+  <summary type="text">Датум: 2023-10-04. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/b7e61451</id>
+  <title>Нов догађај у предмету: Према Новој, Радоичић је у Србији ухапшен и задржан 48 сати због сумње на удруживање ради вршења кривичног дела, набавку и држање оружја и угрожавање опште сиг…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=0" />
+  <summary type="text">Датум: 2023-10-03. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/cdac14f2</id>
+  <title>Нов догађај у предмету: Бранилац Максимовића је рекла да још није поднела жалбу јер је одбрану тек претходне недеље примила целу пресуду; оспорила је доказну основу за осуду клијента…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=4" />
+  <summary type="text">Датум: 2026-09-24. Извор: Kosovo Online, reporting Radio Kim.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/8c9b02ff</id>
+  <title>Нов догађај у предмету: Основни суд у Приштини осудио је Благоја Спасојевића и Владимира Толића на доживотни затвор, а Душана Максимовића на 30 година. Те првостепене пресуде односе с…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=3" />
+  <summary type="text">Датум: 2026-04-24. Извор: President of the Republic of Kosovo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/272466f3</id>
+  <title>Нов извор: Na Kosovu izricanje presude za Banjsku, u Srbiji nema ni optužnice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srbija-presuda-banjska-optuznica/33740983.html" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/79ab7429</id>
+  <title>Нов догађај у предмету: Специјално тужилаштво Косова објавило је да је подигло оптужницу против 45 лица. Према извештају РСЕ заснованом на оптужници, Радоичића терети и за омогућавање…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings?dogadjaj=2" />
+  <summary type="text">Датум: 2024-09-11. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-kosovo-proceedings/edc8fc02</id>
+  <title>Стање предмета: Тројица присутних оптужених осуђена првостепено у Приштини; Радоичић није доступан суду, а Виши суд у Београду расписао је потерницу 17. новембра 2026.; коначн…</title>
+  <updated>2026-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-kosovo-proceedings" />
+  <summary type="text">Датум: 2026-09-24.</summary>
+ </entry>
+</feed>

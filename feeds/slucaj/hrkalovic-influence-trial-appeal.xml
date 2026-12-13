@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/hrkalovic-influence-trial-appeal.xml</id>
+ <title>Досије: Дијана Хркаловић: трговина утицајем и поступање у полицијским истрагама</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/hrkalovic-influence-trial-appeal.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/3cd223e3</id>
+  <title>Нов догађај у предмету: Према Јужним вестима, Виши суд у Београду саопштио је почетком новембра 2026. да је тадашњи председник Вучић помиловао Дијану Хркаловић и још неколико лица; од…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/18620131</id>
+  <title>Нов догађај у предмету: Специјално одељење Вишег суда у Београду првостепено је осудило Хркаловић за трговину утицајем на годину и четири месеца затвора, наводе Нова и ЦИНС; пресуда н…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=0" />
+  <summary type="text">Датум: 2025-01-22. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/27d6cc99</id>
+  <title>Нов догађај у предмету: Настављено је поновљено суђење и извођени су доказни материјали.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=3" />
+  <summary type="text">Датум: 2026-05-13. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/08031f16</id>
+  <title>Нов догађај у предмету: Апелациони суд је укинуо пресуду и наложио поновно суђење.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/c258c6ca</id>
+  <title>Нов догађај у предмету: Тужилаштво и одбрана предложили су Апелационом суду да укине првостепену пресуду.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj=1" />
+  <summary type="text">Датум: 2025-10-14. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hrkalovic-influence-trial-appeal/6fe036ec</id>
+  <title>Стање предмета: Према Вишем суду (Јужне вести, новембар 2026), Хркаловић је помилована; датум и последице по поступак нису објављени</title>
+  <updated>2026-05-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hrkalovic-influence-trial-appeal" />
+  <summary type="text">Датум: 2026-05-13.</summary>
+ </entry>
+</feed>

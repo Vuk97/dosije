@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/radenko-kecojevic.xml</id>
+ <title>Досије: Раденко Кецојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/radenko-kecojevic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/radenko-kecojevic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/radenko-kecojevic/f320b83f</id>
+  <title>Нов извор: Друмској мафији 15 година робије мање због застарелости</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/drumskoj-mafiji-15-godina-robije-manje-zbog-zastarelosti/3h7rh9b" />
+  <summary type="text">Датум: 2012-07-04. Извор: Блиц, пренос Танјуга и података са сајта Апелационог суда.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/radenko-kecojevic/1e44e853</id>
+  <title>Догађај у повезаном предмету: „Друмска мафија“: злоупотребе при наплати путарине: Апелациони суд је правоснажно осудио 41 окривљеног на укупно 116 година и два месеца; Јоветићу је казна смањена на 66, а Кецојевићу на 52 месеца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/drumska-mafija-toll-fraud?dogadjaj=2" />
+  <summary type="text">Датум: 2011-11-18. Извор: Блиц, пренос Танјуга и података са сајта Апелационог суда.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/radenko-kecojevic/e617c5d5</id>
+  <title>Нов извор: Ухапшен по потерници Интерпола</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/vesti/vesti?nav_id=413362" />
+  <summary type="text">Датум: 2010-02-23. Извор: Б92, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/radenko-kecojevic/86fa062e</id>
+  <title>Догађај у повезаном предмету: „Друмска мафија“: злоупотребе при наплати путарине: Специјални суд је осудио 41 особу на укупно 131 годину и 10 месеци затвора; за Јоветића је изрекао шест година, а за Кецојевића пет година и два месеца.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/drumska-mafija-toll-fraud?dogadjaj=1" />
+  <summary type="text">Датум: 2009-11-11. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/radenko-kecojevic/892676aa</id>
+  <title>Догађај у повезаном предмету: „Друмска мафија“: злоупотребе при наплати путарине: Период злоупотреба наплате путарине наведен у пресуди: дупле картице и рачуни нису евидентирани у систему предузећа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/drumska-mafija-toll-fraud?dogadjaj=0" />
+  <summary type="text">Датум: 2004-07-01. Извор: Радио Слободна Европа.</summary>
+ </entry>
+</feed>

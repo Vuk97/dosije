@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/jovina-gimnazija-director-court-orders.xml</id>
+ <title>Досије: Јовина гимназија: хапшење и разрешење директора због неизвршења судских одлука</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/jovina-gimnazija-director-court-orders.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/9544ba48</id>
+  <title>Нов догађај у предмету: Министар је за Курир изјавио да је разрешење засновано на налазима градске инспекције и уз претходну сагласност покрајинског секретара.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-21. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/f6a5672b</id>
+  <title>Нов догађај у предмету: Министарство просвете саопштило је да је пресуда Основног суда у Новом Саду (седиште у Бачкој Паланци) од 30. октобра 2026. у предмету директора правоснажна и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/be2ed588</id>
+  <title>Нов догађај у предмету: Покрајински секретаријат за образовање именовао је нову вршитељку дужности директора, наводи Машина.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/0c451401</id>
+  <title>Нов догађај у предмету: Министар просвете потписао је решење о разрешењу директора на основу налаза инспекције, према НС Репортеру који преноси Време; Машина 18. новембра пише да је д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/57aae936</id>
+  <title>Нов догађај у предмету: Директор је ухапшен; ОЈТ у Бачкој Паланци тражило је притвор због сумње на четири кривична дела неизвршења судске одлуке, а суд је одредио забрану приласка шко…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/jovina-gimnazija-director-court-orders/62bb348d</id>
+  <title>Стање предмета: Кривични поступак због неизвршења судских одлука у току; директор разрешен у новембру 2026.</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovina-gimnazija-director-court-orders" />
+  <summary type="text">Датум: 2026-11-21.</summary>
+ </entry>
+</feed>

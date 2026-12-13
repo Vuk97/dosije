@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/ivanka-popovic.xml</id>
+ <title>Досије: Иванка Поповић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ivanka-popovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ivanka-popovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivanka-popovic/b01ca40d</id>
+  <title>Нов извор: Izbor novog rektora Beogradskog univerziteta uz pritiske i propuste</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-04-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivanka-popovic/16a3d828</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: BIRN је забележио спор о предлагању кандидата за новог ректора и наводе о процедуралним проблемима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=2" />
+  <summary type="text">Датум: 2021-03. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivanka-popovic/8b4f5aed</id>
+  <title>Функција или улога: ДРИ је поднела кривичну пријаву против Поповић у вези са налазима о пословању Универзитета.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-02. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivanka-popovic/56272433</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: ДРИ је поднела кривичну пријаву против тадашње ректорке Иванке Поповић, известио је BIRN.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=1" />
+  <summary type="text">Датум: 2021-02. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivanka-popovic/c414da2f</id>
+  <title>Догађај у повезаном предмету: Универзитет у Београду: ревизорски налази и спор о процедури избора ректора: Ревизијски извештај је, према BIRN-у, утврдио исплате плата без правног основа и неправилности у набавкама.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-university-financial-audit-and-rector-election?dogadjaj=0" />
+  <summary type="text">Датум: 2020-12. Извор: BIRN Srbija.</summary>
+ </entry>
+</feed>

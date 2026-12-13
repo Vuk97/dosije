@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/expo-2027-company.xml</id>
+ <title>Досије: ЕКСПО 2027 д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/expo-2027-company.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/expo-2027-company" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/95e4ce78</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Према Форбс Србија, Путеви Србије су навели да им је налог за путоказе ка ЕКСПО-у издат 30. јануара 2026, без тендера, а њихов део посла вреди 23,8 ми…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=6" />
+  <summary type="text">Датум: 2026-01-30. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/168d48f2</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи посебан уговор о пројектовању и изградњи модуларних објеката у зонама Б и Е. Однос према децембарском уговору није утврђен.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=8" />
+  <summary type="text">Датум: 2026-05-19. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/9b93914e</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи закључак Владе да се наведени радови јавног инвеститора воде као један пројекат.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=7" />
+  <summary type="text">Датум: 2026-03-26. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/975c8349</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи потписан уговор о пројектовању и изградњи у зонама Б и Е.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=5" />
+  <summary type="text">Датум: 2025-12-08. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/cf6e07f6</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Извештај Владе бележи споразум о управљању имовином између Републичке дирекције за имовину и организатора ЕКСПО-а.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=4" />
+  <summary type="text">Датум: 2025-11-13. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/af74ae31</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: ДРИ наводи додатни аванс од 44,9 милиона евра на терет резерве уговора за зону А. Ревизија га разликује од неплаћених радова по изменама уговора.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=3" />
+  <summary type="text">Датум: 2024-12-23. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/4e9edb27</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: ДРИ наводи да је решењем од 11. јуна 2024. распоређено плаћање почетног аванса од 25 одсто по уговору за зону А.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=2" />
+  <summary type="text">Датум: 2024-06-11. Извор: Државна ревизорска институција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/85a8591e</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Република Србија и Power Construction Corporation of China потписали су уговор о изградњи ЕКСПО објеката у зони А. ДРИ наводи уговорену вредност од 79…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=1" />
+  <summary type="text">Датум: 2024-03-27. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/e937a786</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Форбс Србија је објавио податке о 115 поступака и 200 понуда до претходне недеље, уз по једну понуду у неким вредним поступцима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=10" />
+  <summary type="text">Датум: 2026-08-11. Извор: Forbes Srbija / N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/2df74f78</id>
+  <title>Нов извор: Interesovanje firmi za EXPO nabavke: Gde ima konkurencije, a gde je ponuđač jedan</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-interesovanje-firmi-za-expo-nabavke-gde-ima-konkurencije-a-gde-je-ponudjac-jedan/" />
+  <summary type="text">Датум: 2026-08-11. Извор: Forbes Srbija / N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/511ca12f</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: ЦИНС је објавио базу са више од 200 потврђених фирми повезаних са изградњом ЕКСПО-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=9" />
+  <summary type="text">Датум: 2026-06-22. Извор: CINS.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/4eecb301</id>
+  <title>Нов извор: Baza podataka: U čije ruke ide novac za EXPO</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/baza-podataka-u-cije-ruke-ide-novac-za-expo/" />
+  <summary type="text">Датум: 2026-06-22. Извор: CINS.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/fd949927</id>
+  <title>Нов извор: Uredba o pravilima postupka nabavke za EXPO BELGRADE 2027, nezvanično prečišćen tekst</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mfin.gov.rs/sr/propisi-1/uredba-o-pravilima-postupka-nabavke-dobara-usluga-ili-radova-potrebnih-za-realizaciju-meunarodne-specijalizovane-izlobe-expo-belgrade-2027-slubeni-glasnik-rs-br-82024-1" />
+  <summary type="text">Датум: 2024-02-06. Извор: Ministry of Finance of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/5629d859</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Министарство финансија објавило је посебну уредбу о набавкама за ЕКСПО; обједињени текст наводи и измену из 2026. године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=0" />
+  <summary type="text">Датум: 2024-02-06. Извор: Ministry of Finance of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/expo-2027-company/ebb978b7</id>
+  <title>Чланак у архиви: CINS Info kviz #125 - 15.5.2026.</title>
+  <updated>2026-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-125-15-5-2026/" />
+  <summary type="text">Датум: 2026-05-14. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/miskovic-tax-evasion.xml</id>
+ <title>Досије: Порески поступак против Мирослава и Марка Мишковића</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/miskovic-tax-evasion.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/miskovic-tax-evasion" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/miskovic-tax-evasion/a208d7a5</id>
+  <title>Нов догађај у предмету: Апелациони суд је преиначио одлуку из 2019. и правоснажно ослободио Мирослава и Марка Мишковића; тужилаштво није имало право жалбе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/miskovic-tax-evasion?dogadjaj=1" />
+  <summary type="text">Датум: 2022-02-23. Извор: Radio-televizija Vojvodine / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/miskovic-tax-evasion/c72ac261</id>
+  <title>Нов догађај у предмету: У поновљеном поступку првостепени суд је изрекао казне затвора за пореску оптужбу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/miskovic-tax-evasion?dogadjaj=0" />
+  <summary type="text">Датум: 2019-03-08. Извор: Radio-televizija Vojvodine / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/miskovic-tax-evasion/2fcbee83</id>
+  <title>Стање предмета: Правоснажно ослобођени</title>
+  <updated>2022-02-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/miskovic-tax-evasion" />
+  <summary type="text">Датум: 2022-02-23.</summary>
+ </entry>
+</feed>

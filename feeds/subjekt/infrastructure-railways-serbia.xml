@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/infrastructure-railways-serbia.xml</id>
+ <title>Досије: Инфраструктура железнице Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/infrastructure-railways-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/infrastructure-railways-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/dfbdb3cd</id>
+  <title>Догађај у повезаном предмету: Кинеско финансирање и конзорцијум за пругу Београд-Будимпешта: Према Радару, Инфраструктура железнице Србије интерним телеграмом најавила је испитивање челичне конструкције Хајдиновог моста на модернизованој д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-budapest-railway-chinese-financing?dogadjaj=3" />
+  <summary type="text">Датум: 2026-05-18. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/658773b0</id>
+  <title>Догађај у повезаном предмету: Кинеско финансирање и конзорцијум за пругу Београд-Будимпешта: Према Новој, пруга чији је завршетак био најављен за 2018. и даље повезује брзим возовима само Београд и Нови Сад; Вучић је рекао да очекује да Ма…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-budapest-railway-chinese-financing?dogadjaj=2" />
+  <summary type="text">Датум: 2024-10-29. Извор: Нова.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/fbc66544</id>
+  <title>Догађај у повезаном предмету: Кинеско финансирање и конзорцијум за пругу Београд-Будимпешта: Према N1, министарка Зорана Михајловић рекла је да се о модернизацији пруге преговара годину и по дана, да се припрема комерцијални уговор и да он…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-budapest-railway-chinese-financing?dogadjaj=0" />
+  <summary type="text">Датум: 2016-09-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/83542053</id>
+  <title>Чланак у архиви: Na današnji dan, 20. novembar: Preminuo patrijarh Irinej, Momirović i Tanasković podneli ostavke nakon pada nadstrešnice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/na-danasnji-dan-20-novembar-preminuo-patrijarh-irinej-momirovic-i-tanaskovic-podneli-ostavke-nakon-pada-nadstresnice/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/4638d5a7</id>
+  <title>Чланак у архиви: ODBAČENA BEOGRADSKA OPTUŽNICA ZA NADSTREŠNICU: Apelacioni sud doneo konačnu odluku</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/hronika/sudjenja/1673177/pala-nadstresnica-urusila-nadstresnica-pad-nadstresnice-zeleznicka-stanica-novi-sad-najnovije-vesti-optuznica-apelacioni-sud" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/d37ed605</id>
+  <title>Чланак у архиви: VIDEO: Jovo Bakić nervirao naprednjake, Čupić predsednik Skupštine</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/461840/video-jovo-bakic-nervirao-naprednjake-cupic-predsednik-skupstine" />
+  <summary type="text">Датум: 2026-11-19. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/79b14d72</id>
+  <title>Чланак у архиви: Gde su dokazi da su opasni nedostaci na pruzi od Beograda do Subotice otklonjeni</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/otvoreno-pismo-infrastrukturi-zeleznice/" />
+  <summary type="text">Датум: 2026-11-18. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/f3b62a37</id>
+  <title>Чланак у архиви: Nova direktorka Železnica Srbije imenovana dva dana pre izbora: Na čelu kompanije specijalista kriminalista</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nova-direktorka-zeleznica-srbije-imenovana-dva-dana-pre-izbora-na-celu-kompanije-specijalista-kriminalista/" />
+  <summary type="text">Датум: 2026-11-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/8afa96af</id>
+  <title>Чланак у архиви: Druga godišnjica pada nadstrešnice: 'Tragedija nije reč koja adekvatno opisuje ono što se dogodilo u Novom Sadu'</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-novi-sad-godisnjica-pad-nadstresnica-zeleznicka-stanica/33887470.html" />
+  <summary type="text">Датум: 2026-11-01. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/6521a263</id>
+  <title>Чланак у архиви: Druga godišnjica, a suđenja su i dalje daleko: Forbes Srbija rekonstruiše šta se dešavalo u prvih sedam dana od pada nadstrešnice</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/druga-godisnjica-a-sudjenja-su-i-dalje-daleko-forbes-srbija-rekonstruise-sta-se-desavalo-u-prvih-sedam-dana-od-pada-nadstresnice/" />
+  <summary type="text">Датум: 2026-11-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/85a17fc9</id>
+  <title>Чланак у архиви: Počelo suđenje KRIK-u po trećoj tužbi Jelene Tanasković: tužila lično bivšu novinarku - KRIK</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/pocelo-sudenje-krik-u-po-trecoj-tuzbi-jelene-tanaskovic-tuzila-licno-bivsu-novinarku/" />
+  <summary type="text">Датум: 2026-10-28. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/65b58620</id>
+  <title>Чланак у архиви: Treća tužba Jelene Tanasković protiv KRIK-a | BIRN</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/treca-tuzba-jelene-tanaskovic-protiv-krika/" />
+  <summary type="text">Датум: 2026-10-28. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/10570af7</id>
+  <title>Чланак у архиви: Nepotrebna, preplaćena i građena na nezakonitim osnovama</title>
+  <updated>2026-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/brana-svrackovo-reportaza-rzav/" />
+  <summary type="text">Датум: 2026-10-25. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/a87af11d</id>
+  <title>Нов извор: Construction of Belgrade-Budapest railway begins</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/119315/construction-of-belgrade-budapest-railway-begins.php" />
+  <summary type="text">Датум: 2016-11-05. Извор: Government of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/5d31f7f7</id>
+  <title>Догађај у повезаном предмету: Кинеско финансирање и конзорцијум за пругу Београд-Будимпешта: Потписани су комерцијални уговор за прву деоницу и меморандум о финансирању целог пројекта у Србији.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-budapest-railway-chinese-financing?dogadjaj=1" />
+  <summary type="text">Датум: 2016-11-05. Извор: Government of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/a04e3672</id>
+  <title>Чланак у архиви: Posle tragedije Kinezima isplaćeno najmanje 70 miliona evra</title>
+  <updated>2026-10-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/posle-tragedije-kinezima-isplaceno-najmanje-70-miliona-evra/" />
+  <summary type="text">Датум: 2026-10-23. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/0de5d9b8</id>
+  <title>Чланак у архиви: Vučić je upravljao svim većim projektima</title>
+  <updated>2026-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/vladan-kuzmanovic-intervju-studentska-lista/" />
+  <summary type="text">Датум: 2026-10-17. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/5c042476</id>
+  <title>Чланак у архиви: Radove je urgencijom ubrzavala i Adrijana Mesarović</title>
+  <updated>2026-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/radove-ubrzavala-i-adrijana-mesarovic/" />
+  <summary type="text">Датум: 2026-10-15. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/44407377</id>
+  <title>Чланак у архиви: Pet godina nakon početka radova, ponovo kreću vozovi na pruzi Niš – Leskovac</title>
+  <updated>2026-10-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pet-godina-nakon-pocetka-radova-ponovo-krecu-vozovi-na-pruzi-nis-leskovac/" />
+  <summary type="text">Датум: 2026-10-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/6cb15b20</id>
+  <title>Чланак у архиви: Padu nadstrešnice doprineo i sistemski fušeraj</title>
+  <updated>2026-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/pad-nadstresnice-sistemski-fuseraj/" />
+  <summary type="text">Датум: 2026-10-05. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/b4a68832</id>
+  <title>Чланак у архиви: Građevinska firma Starting gradiće stambeni kompleks na mestu kasarne Jakub Kuburović?</title>
+  <updated>2026-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/gradjevinska-firma-starting-gradice-stambeni-kompleks-na-mestu-kasarne-jakub-kuburovic/" />
+  <summary type="text">Датум: 2026-09-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/502c3ce3</id>
+  <title>Чланак у архиви: Pruga godinama bez voznog reda, a sada se hitno sanira kod Žitorađe</title>
+  <updated>2026-08-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/pruga-godinama-bez-voznog-reda-a-sada-se-hitno-sanira-kod-zitoradje/" />
+  <summary type="text">Датум: 2026-08-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/ef8c920c</id>
+  <title>Чланак у архиви: Vozovi i mostovi opasni po život</title>
+  <updated>2026-07-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/hajdinov-most-infrastruktura-zeleznice-srbije/" />
+  <summary type="text">Датум: 2026-07-19. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/dba4f7d2</id>
+  <title>Чланак у архиви: „Srbijavoz“ obustavio saobraćaj svih vozova</title>
+  <updated>2026-05-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/srbijavoz-obustavio-saobracaj-svih-vozova/" />
+  <summary type="text">Датум: 2026-05-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/8d4e51ff</id>
+  <title>Чланак у архиви: Umesto moderne i brze pruge od Niša do Beograda, za sada samo novi zvanični sajt</title>
+  <updated>2026-05-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/umesto-moderne-i-brze-pruge-od-nisa-do-beograda-za-sada-samo-novi-zvanicni-sajt/" />
+  <summary type="text">Датум: 2026-05-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/bdaa17cf</id>
+  <title>Чланак у архиви: OTKRIVAMO Privatnik suvlasnik pruge usred Beograda: Država pokrenula eksproprijaciju kod Hajdinovog mosta</title>
+  <updated>2026-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/otkrivamo-privatnik-suvlasnik-pruge-usred-beograda-drzava-pokrenula-eksproprijaciju-kod-hajdinovog-mosta/" />
+  <summary type="text">Датум: 2026-03-02. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/94071112</id>
+  <title>Чланак у архиви: Nadzor u Srbiji: Kamere za prepoznavanje lica, glasa i tablica | BIRN</title>
+  <updated>2026-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nadzorni-sistemi-u-srbiji-prepoznavanje-lica-glasa-i-tablica/" />
+  <summary type="text">Датум: 2026-02-24. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/a5c8247c</id>
+  <title>Чланак у архиви: Niš godinu dana čeka sanaciju nebezbednih objekata – spisak postoji, odgovornost ne</title>
+  <updated>2026-01-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nis-godinu-dana-ceka-sanaciju-nebezbednih-objekata-spisak-postoji-odgovornost-ne/" />
+  <summary type="text">Датум: 2026-01-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/044e1ced</id>
+  <title>Чланак у архиви: Formirana radna grupa za projekat pruge od Beograda do Niša, u njoj preko 50 članova</title>
+  <updated>2026-01-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/formirana-radna-grupa-za-projekat-pruge-od-beograda-do-nisa-u-njoj-preko-50-clanova/" />
+  <summary type="text">Датум: 2026-01-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/f7411f41</id>
+  <title>Чланак у архиви: Kreće provera Hajdinovog mosta i promena izgleda: Ima li korozije u nosećim kablovima i sličnosti s Novim Sadom</title>
+  <updated>2025-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/krece-provera-hajdinovog-mosta-i-promena-izgleda-ima-li-korozije-u-nosecim-kablovima-i-slicnosti-s-novim-sadom/" />
+  <summary type="text">Датум: 2025-12-13. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/015822ac</id>
+  <title>Чланак у архиви: Tender za sanaciju stanica u Novom Sadu, Bačkoj Topoli i Subotici: Čekaju li nas veštačenje i arbitraža</title>
+  <updated>2025-12-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/tender-za-sanaciju-stanica-u-novom-sadu-backoj-topoli-i-subotici-cekaju-li-nas-vestacenje-i-arbitraza/" />
+  <summary type="text">Датум: 2025-12-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/2a4eac11</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Kvazi liberalizacija na Bajatovićev način: Da li je osnivanje Gas infrastrukture u skladu sa propisima i šta Rusi imaju sa tim</title>
+  <updated>2025-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-kvazi-liberalizacija-na-bajatovicev-nacin-da-li-je-osnivanje-gas-infrastrukture-u-skladu-sa-propisima-i-sta-rusi-imaju-sa-tim/" />
+  <summary type="text">Датум: 2025-12-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/9822492b</id>
+  <title>Чланак у архиви: Železnička stanica u Nišu i dalje čeka bolje dane, a firme za projektovanje i nadzor izabrane pre tri godine</title>
+  <updated>2025-11-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zeleznicka-stanica-u-nisu-i-dalje-ceka-bolje-dane-a-firme-za-projektovanje-i-nadzor-izabrane-pre-tri-godine/" />
+  <summary type="text">Датум: 2025-11-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/3ead910e</id>
+  <title>Чланак у архиви: Ko se sve uselio u Prokop: Popunjavanje prostora uveliko u toku</title>
+  <updated>2025-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ko-se-sve-uselio-u-prokop-popunjavanje-prostora-uveliko-u-toku/" />
+  <summary type="text">Датум: 2025-11-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/a0e94882</id>
+  <title>Чланак у архиви: Problemi u Malči sa vodom – meštani sumnjaju da je došlo do oštećenja prilikom izgradnje obilaznice</title>
+  <updated>2025-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/problemi-u-malci-sa-vodom-mestani-sumnjaju-da-je-doslo-do-ostecenja-prilikom-izgradnje-obilaznice/" />
+  <summary type="text">Датум: 2025-11-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/73593739</id>
+  <title>Чланак у архиви: Fekalije, pacovi i poplavljena dvorišta – kako žive Nišlije na 3 kilometra od centra grada</title>
+  <updated>2025-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/fekalije-pacovi-i-poplavljena-dvorista-kako-zive-nislije-na-3-kilometra-od-centra-grada/" />
+  <summary type="text">Датум: 2025-10-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/4e9bfc0e</id>
+  <title>Чланак у архиви: CINS Info kviz #98 – Specijal 1.11. – 31.10.2025.</title>
+  <updated>2025-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-98-specijal-1-11-31-10-2025/" />
+  <summary type="text">Датум: 2025-10-30. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/67fd2c31</id>
+  <title>Чланак у архиви: Niško javno preduzeće za nadzor angažuje firmu koja je projektovala radove na Železničkoj stanici u Novom Sadu</title>
+  <updated>2025-09-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/nisko-javno-preduzece-za-nadzor-angazuje-firmu-koja-je-projektovala-radove-na-zeleznickoj-stanici-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-09-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/29db047c</id>
+  <title>Чланак у архиви: Kasni završetak rekonstrukcije nadvožnjaka na ulazu u niško naselje Deveti maj</title>
+  <updated>2025-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/kasni-zavrsetak-rekonstrukcije-nadvoznjaka-na-ulazu-u-nisko-naselje-deveti-maj/" />
+  <summary type="text">Датум: 2025-08-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/448355b6</id>
+  <title>Чланак у архиви: Infrastruktura železnice seli deo zaposlenih iz Nemanjine: U odgovoru za Forbes zahvaljuju zbog brige za njihovu bezbednost</title>
+  <updated>2025-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/infrastruktura-zeleznice-seli-deo-zaposlenih-iz-nemanjine-u-odgovoru-za-forbes-zahvaljuju-zbog-brige-za-njihovu-bezbednost/" />
+  <summary type="text">Датум: 2025-08-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/3d0a42e7</id>
+  <title>Чланак у архиви: Menadžment Telekoma i Dunav osiguranja tvrdi za Forbes Srbija da će sedeti na oštećenim gredama na Prokopu</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/menadzment-telekoma-i-dunav-osiguranja-tvrdi-za-forbes-srbija-da-ce-sedeti-na-ostecenim-gredama-na-prokopu/" />
+  <summary type="text">Датум: 2025-07-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/52cafc6f</id>
+  <title>Чланак у архиви: Koliko je ploča na Prokopu mogla da ponese: Beogradčvor pre 11 godina dao brojku koja nije velika</title>
+  <updated>2025-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/koliko-je-ploca-na-prokopu-mogla-da-ponese-beogradcvor-pre-11-godina-dao-brojku-koja-nije-velika/" />
+  <summary type="text">Датум: 2025-07-22. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/e1cdf096</id>
+  <title>Чланак у архиви: Pruga nebezbedna, a Vučić insistira da se otvori za saobraćaj</title>
+  <updated>2025-06-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/brza-pruga-novi-sad-subotica-bezbednost/" />
+  <summary type="text">Датум: 2025-06-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/fea66f6e</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Šta se desilo APR-u: Dobit istopljena, država im prebacuje novac iz rezerve zbog EXPO 2027</title>
+  <updated>2025-06-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-sta-se-desilo-apr-u-dobit-istopljena-drzava-im-prebacuje-novac-iz-rezerve-zbog-expo-2027/" />
+  <summary type="text">Датум: 2025-06-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/6e6f6367</id>
+  <title>Чланак у архиви: Koliko je iznosio profit Kineza na rekonstrukciji pruge do Mađarske?</title>
+  <updated>2025-05-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/koliko-je-iznosio-profit-kineza-na-rekonstrukciji-pruge-do-madjarske/" />
+  <summary type="text">Датум: 2025-05-22. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/f42dbd50</id>
+  <title>Чланак у архиви: Anketna komisija: Ugovor s Kinezima za rekonstrukciju pruge nema veću snagu od srpskih zakona</title>
+  <updated>2025-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-ugovor-s-kinezima-za-rekonstrukciju-pruge-nema-vecu-snagu-od-srpskih-zakona/" />
+  <summary type="text">Датум: 2025-05-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/e452a1af</id>
+  <title>Чланак у архиви: Lošije poslovanje velikih državnih preduzeća u 2024: Kako su se istopili profiti</title>
+  <updated>2025-05-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/losije-poslovanje-velikih-drzavnih-preduzeca-u-2024-kako-su-se-istopili-profiti/" />
+  <summary type="text">Датум: 2025-05-04. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/f3cc0ca8</id>
+  <title>Чланак у архиви: Infrastruktura železnice Srbije završila godinu s gubitkom od 4,6 milijardi: Koliko su vredeli radovi na mađarsko-srpskoj pruzi</title>
+  <updated>2025-04-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/infrastruktura-zeleznice-srbije-zavrsila-godinu-s-gubitkom-od-46-milijardi-koliko-su-vredeli-radovi-na-madarsko-srpskoj-pruzi/" />
+  <summary type="text">Датум: 2025-04-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/ff876300</id>
+  <title>Чланак у архиви: Anketna komisija: Građevinska inspekcija znala da se na stanici izvode radovi i morala je da izađe na teren, a da je izašla…</title>
+  <updated>2025-04-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-gradjevinska-inspekcija-znala-da-se-na-stanici-izvode-radovi-i-morala-je-da-izadje-na-teren-a-da-je-izasla/" />
+  <summary type="text">Датум: 2025-04-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/infrastructure-railways-serbia/f5658d05</id>
+  <title>Чланак у архиви: Anketna komisija: Postupak u Beogradu za pad nadstrešnice pokrenut u cilju kontaminiranja postupka u Novom Sadu</title>
+  <updated>2025-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-postupak-u-beogradu-za-pad-nadstresnice-pokrenut-u-cilju-kontaminiranja-postupka-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-04-02. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

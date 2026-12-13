@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/zlatibor-loncar.xml</id>
+ <title>Досије: Златибор Лончар</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/zlatibor-loncar.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/zlatibor-loncar" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/297a8ce7</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Према РСЕ, Министарство одбране је у априлу 2015. објавило извештаје обе комисије: као основни узрок наведен је људски фактор при управљању летелицом у сложени…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=2" />
+  <summary type="text">Датум: 2015-04. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/f8a2b1d4</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Тужилаштво је одлучило да нема основа за кривични поступак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=3" />
+  <summary type="text">Датум: 2016-06-30. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/a078cbec</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Двојица генерала санкционисана су у засебном дисциплинском поступку.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=4" />
+  <summary type="text">Датум: 2016-06-30. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/282e3107</id>
+  <title>Нов извор: Tužilaštvo: Nema krivične odgovornosti za pad helikoptera</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a172980-Nece-biti-pokrenut-krivicni-postupak-za-pad-helikoptera/" />
+  <summary type="text">Датум: 2016-06-30. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/c4d573d9</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Министарство одбране саопштило је да је комисија завршила рад и да ће извештај предати јавном тужиоцу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=1" />
+  <summary type="text">Датум: 2015-03-18. Извор: Ministarstvo odbrane Republike Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/2994689c</id>
+  <title>Нов извор: Saopštenje o izveštaju komisije za udes helikoptera</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mod.gov.rs/cir/7988/saopstenje-7988" />
+  <summary type="text">Датум: 2015-03-18. Извор: Ministarstvo odbrane Republike Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zlatibor-loncar/9ee22143</id>
+  <title>Догађај у повезаном предмету: Пад војног хеликоптера Ми-17: Срушио се војни хеликоптер Ми-17; погинуло је седам људи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/military-helicopter-2015?dogadjaj=0" />
+  <summary type="text">Датум: 2015-03-13. Извор: N1.</summary>
+ </entry>
+</feed>

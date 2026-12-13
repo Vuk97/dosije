@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/milorad-grcic.xml</id>
+ <title>Досије: Милорад Грчић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milorad-grcic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milorad-grcic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/891c281d</id>
+  <title>Функција или улога: КРИК је објавио да истрага није окончана и да оптужница није подигнута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/6df8d398</id>
+  <title>Нов извор: Још нема оптужнице против Грчића због малверзација у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/4ce88cdc</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: КРИК је навео да је истрага прешла у надлежност ТОК-а, да чека финансијско вештачење и да оптужница није подигнута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=1" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/ebd5cff2</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: ВЈТ је саопштило да је покренуло истрагу против 15 лица због сумњи у злоупотребу набавки ЕПС-а током 2018-2021.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/7b064fd1</id>
+  <title>Функција или улога: Ухапшен је поводом сумње на злоупотребе јавних набавки у ЕПС-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://beograd.vjt.rs/aktuelnosti/saopstenje-893/?language=sr_lat" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/57457b21</id>
+  <title>Нов извор: Саопштење о хапшењима поводом јавних набавки у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://beograd.vjt.rs/aktuelnosti/saopstenje-893/?language=sr_lat" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/30797cb5</id>
+  <title>Функција или улога: БИРН наводи да је као в. д. директора потписао одлуке о додели четири уговора ИнтелСеку.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум: 2019-20. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/37bfde50</id>
+  <title>Нов извор: Прислушни центри унутар ЕПС-а са опремом тајних служби</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум није наведен. Извор: BIRN.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/mladjan-dinkic.xml</id>
+ <title>Досије: Млађан Динкић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mladjan-dinkic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mladjan-dinkic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/8a7b1c4c</id>
+  <title>Нов извор: NACIONALNA ŠTEDIONICA</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/nacionalnastedionica" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/8d5c3e2a</id>
+  <title>Нов извор: Obustavljena istraga protiv Mlađana Dinkića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/2574730/.html?print=true" />
+  <summary type="text">Датум: 2016-12-26. Извор: РТС, пренос саопштења тужилаштва.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/457ac3b3</id>
+  <title>Догађај у повезаном предмету: Национална штедионица: уступљени послови и коришћење имовине ЗОП-а: Тужилаштво је обуставило истрагу против Динкића; тужилаштво је навело да нису испуњени сви елементи кривичног дела.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/national-savings-zop?dogadjaj=2" />
+  <summary type="text">Датум: 2016-12-26. Извор: РТС, пренос саопштења тужилаштва.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/236f6cc3</id>
+  <title>Нов извор: Експозе мандатара за састав Владе Републике Србије Мирка Цветковића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/tekst/149349/ekspoze-mandatara-za-sastav-vlade-republike-srbije-mirka-cvetkovica.php" />
+  <summary type="text">Датум: 2008-07-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/0798388e</id>
+  <title>Функција или улога: Предлог састава кабинета Мирка Цветковића именује Динкића за потпредседника Владе и министра економије и регионалног развоја, уз ознаку Г17 плус.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/tekst/149349/ekspoze-mandatara-za-sastav-vlade-republike-srbije-mirka-cvetkovica.php" />
+  <summary type="text">Датум: 2008-07-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/f34a2db8</id>
+  <title>Функција или улога: Изабран је за министра финансија у влади Војислава Коштунице; у званичној објави је наведен као кадар Г17 плус.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-03/03/343996.html" />
+  <summary type="text">Датум: 2004-03-03. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/58b9fca9</id>
+  <title>Нов извор: Izabrana nova Vlada Republike Srbije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-03/03/343996.html" />
+  <summary type="text">Датум: 2004-03-03. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/aad37eeb</id>
+  <title>Догађај у повезаном предмету: Национална штедионица: уступљени послови и коришћење имовине ЗОП-а: Штедионица је добила посао сервисирања дела старе девизне штедње и користила простор ЗОП-а према прегледу ЦИНС-а.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/national-savings-zop?dogadjaj=1" />
+  <summary type="text">Датум: 2002. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/7e3a70d8</id>
+  <title>Догађај у повезаном предмету: Национална штедионица: уступљени послови и коришћење имовине ЗОП-а: Национална штедионица је основана и добила дозволу за рад.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/national-savings-zop?dogadjaj=0" />
+  <summary type="text">Датум: 2001-12-25. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/fb842c4b</id>
+  <title>Функција или улога: Биографија архиве Владе наводи да је био гувернер Народне банке Југославије, односно Србије. (до 2003)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php?id=1079" />
+  <summary type="text">Датум: 2000. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladjan-dinkic/879b4275</id>
+  <title>Нов извор: Ministri - Mlađan Dinkić</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php?id=1079" />
+  <summary type="text">Датум није наведен. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+</feed>

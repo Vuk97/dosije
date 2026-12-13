@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/veterinarski-zavod-zemun.xml</id>
+ <title>Досије: Ветеринарски завод Земун а.д.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/veterinarski-zavod-zemun.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/veterinarski-zavod-zemun" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/f983db14</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Према ЦИНС-у, Привредни суд у Београду крајем августа 2016. донео је решење о покретању стечаја над Ветеринарским заводом Земун.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=4" />
+  <summary type="text">Датум: 2016-08. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/ebc8dd73</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Према ЦИНС-у, Ђурић је поново ухапшен, овог пута због сумње да је Ветеринарски завод без права набавио субвенционисано ђубриво Азотаре и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=3" />
+  <summary type="text">Датум: 2014-07-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/138bed2a</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Према ЦИНС-у, Ђурић је у јануару 2014. био у притвору због сумње на злоупотребу положаја у приватизацији Ветеринарског завода Земун, а п…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=2" />
+  <summary type="text">Датум: 2014-01. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/7a60192e</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Према ЦИНС-у, против Драгана Ђурића у децембру 2013. поднета је кривична пријава због сумње на злоупотребу положаја у приватизацији Вете…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=1" />
+  <summary type="text">Датум: 2013-12. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/8053247b</id>
+  <title>Нов извор: VETERINARSKI ZAVOD</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/veterinarskizavod" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/f75fdebb</id>
+  <title>Нов извор: Dragan Đurić osuđen na godinu dana kućnog zatvora</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/sr/clanak/381639/dragan-duric-osuden-na-godinu-dana-kucnog-zatvora" />
+  <summary type="text">Датум: 2017-05-29. Извор: Политика, пренос изјаве суда агенцији Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/ac95528b</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Суд је прихватио споразум о признању кривице и досудио накнаду штете.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=6" />
+  <summary type="text">Датум: 2017-05-23. Извор: Политика, пренос изјаве суда агенцији Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/040af947</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Тужилаштво је подигло оптужницу против Ђурића због злоупотребе положаја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=5" />
+  <summary type="text">Датум: 2017-04-11. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/83f55e3b</id>
+  <title>Функција или улога: Потписан уговор о продаји Завода конзорцијуму Зекстра-Банком.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/veterinarskizavod" />
+  <summary type="text">Датум: 2005-02-04. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/veterinarski-zavod-zemun/759b4708</id>
+  <title>Догађај у повезаном предмету: Ветеринарски завод: приватизација, инвестиционе обавезе и накнада штете: Потписан уговор о продаји Завода конзорцијуму Зекстра-Банком.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/veterinarski-zavod-privatization?dogadjaj=0" />
+  <summary type="text">Датум: 2005-02-04. Извор: ЦИНС.</summary>
+ </entry>
+</feed>

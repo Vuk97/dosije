@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/kopernikus-technology.xml</id>
+ <title>Досије: Коперникус технолоџи д.о.о. Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/kopernikus-technology.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/kopernikus-technology" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/65962cf1</id>
+  <title>Нов извор: Telekom kupio Kopernikus za 195 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/telekom-kupio-kopernikus-za-195-miliona-evra/" />
+  <summary type="text">Датум: 2018-11-06. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/cb05d1bf</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: куповина Kopernikus Technology: Раскрикавање је известило да пратећи документи показују цене удела од укупно 195 милиона евра; навело је да главни купопродајни уговор није јавно доступан.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-kopernikus-acquisition-2018?dogadjaj=1" />
+  <summary type="text">Датум: 2018-11-01. Извор: Raskrikavanje.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/bceb6883</id>
+  <title>Функција или улога: Потписан је уговор о купопродаји удела којим је Kopernikus Technology пренет Телекому Србија, према Телекомовом поднеску и извештавању заснованом на документим…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2018/12/2018-606-Decision-on-approving-concentration-in-summary-procedure-22okt2018.pdf" />
+  <summary type="text">Датум: 2018-11-01. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/f7606d35</id>
+  <title>Догађај у повезаном предмету: Телеком Србија: куповина Kopernikus Technology: Комисија за заштиту конкуренције одобрила је да Телеком Србија куповином удела стекне контролу над Kopernikus Technology.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/telekom-kopernikus-acquisition-2018?dogadjaj=0" />
+  <summary type="text">Датум: 2018-10-22. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/7b6c9c01</id>
+  <title>Нов извор: Decision on approving concentration in summary procedure, 6/0-02-606/2018-12</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2018/12/2018-606-Decision-on-approving-concentration-in-summary-procedure-22okt2018.pdf" />
+  <summary type="text">Датум: 2018-10-22. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-technology/db1a09f1</id>
+  <title>Нов извор: Решење бр. 6/0-02-294/2017-15, Kopernikus Systems d.o.o. Beograd - Hotelsko ugostiteljsko i turističko preduzeće Prag a.d. Beograd</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2017/08/2017-294-KOPERNIKUS-SYSTEMS-HOTEL-PRAG.pdf" />
+  <summary type="text">Датум није наведен. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/putevi-srbije.xml</id>
+ <title>Досије: Јавно предузеће „Путеви Србије“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/putevi-srbije.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/putevi-srbije" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/57e2c3a2</id>
+  <title>Нов извор: Contract Award Notice: Heavy Maintenance (Upgrading) of the State Road IB 22, Section Raška (K. Mitrovica) - Novi Pazar (Banja)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.putevi-srbije.rs/images/pdf/nabavke/2022-07-15-IB22-RNP-CAN-eng.pdf" />
+  <summary type="text">Датум: 2022-07-15. Извор: Јавно предузеће „Путеви Србије“.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/360c6d00</id>
+  <title>Догађај у повезаном предмету: Државни пут ИБ-22: уговор за деоницу Рашка - Нови Пазар: ЈП Путеви Србије објавило је да је Нови Пазар-Пут изабран за уговор RRSP/RRW-IB22RNP/2021-06, понуђене цене 1.559.555.722,42 динара без ПДВ-а и трајања…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ib22-raska-novi-pazar-contract-2022?dogadjaj=0" />
+  <summary type="text">Датум: 2022-07-15. Извор: Јавно предузеће „Путеви Србије“.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/5588b553</id>
+  <title>Догађај у повезаном предмету: Обилазница око Новог Пазара: додела уговора после једне понуде: Уговор је додељен по понуди од 212,78 милиона динара без ПДВ-а; рок је био 120 дана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-pazar-bypass-procurement-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2021-10-25. Извор: Toplički centar za demokratiju i ljudska prava.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/67825999</id>
+  <title>Нов извор: Како против корупције? Актуелни проблеми и питања из рада репресивних антикорупцијских органа</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.transparentnost.org.rs/images/dokumenti_uz_vesti/Aktuelni_problemi_i_pitanja_iz_rada_represivnih_antikorupcijskih_organa_u_kontekstu_EU_integracija_decembar_2014.pdf" />
+  <summary type="text">Датум: 2014-12. Извор: Транспарентност Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/f320b83f</id>
+  <title>Нов извор: Друмској мафији 15 година робије мање због застарелости</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/drumskoj-mafiji-15-godina-robije-manje-zbog-zastarelosti/3h7rh9b" />
+  <summary type="text">Датум: 2012-07-04. Извор: Блиц, пренос Танјуга и података са сајта Апелационог суда.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/e617c5d5</id>
+  <title>Нов извор: Ухапшен по потерници Интерпола</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/vesti/vesti?nav_id=413362" />
+  <summary type="text">Датум: 2010-02-23. Извор: Б92, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/putevi-srbije/ee5af60e</id>
+  <title>Нов извор: Studija slučaja: Obilaznica oko Novog Pazara</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://media.cpes.org.rs/2021/11/39.-Obilaznica-oko-Novog-Pazara-.pdf" />
+  <summary type="text">Датум није наведен. Извор: Toplički centar za demokratiju i ljudska prava.</summary>
+ </entry>
+</feed>

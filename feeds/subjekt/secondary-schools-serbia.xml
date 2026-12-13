@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/secondary-schools-serbia.xml</id>
+ <title>Досије: Установе средњег образовања у Србији</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/secondary-schools-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/secondary-schools-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/secondary-schools-serbia/5b43777c</id>
+  <title>Догађај у повезаном предмету: Набавке у установама средњег образовања: налази ДРИ: ДРИ је представила налазе о непокренутим набавкама, слабом планирању и неправилностима у поступцима и реализацији уговора.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/secondary-school-procurement-audit?dogadjaj=1" />
+  <summary type="text">Датум: 2024-02-19. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/secondary-schools-serbia/152ba7e9</id>
+  <title>Нов извор: Predstavljen Objedinjeni izveštaj o reviziji pravilnosti i svrsishodnosti poslovanja „Pravilnost i efikasnost postupka javnih nabavki u ustanovama srednjeg obr…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/aktuelnost/predstavljen-objedinjeni-izvestaj-o-reviziji-pravilnosti-i-svrsisxodnosti-poslovanja-pravilnost-i-efikasnost-postupka-javnix-nabavki-u-ustanovama-srednjeg-obrazovanja" />
+  <summary type="text">Датум: 2024-02-19. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/secondary-schools-serbia/887d42bf</id>
+  <title>Функција или улога: ДРИ је спровела комбиновану ревизију набавки код девет домова ученика и 15 локалних самоуправа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dri.rs/aktuelnost/predstavljen-objedinjeni-izvestaj-o-reviziji-pravilnosti-i-svrsisxodnosti-poslovanja-pravilnost-i-efikasnost-postupka-javnix-nabavki-u-ustanovama-srednjeg-obrazovanja" />
+  <summary type="text">Датум: 2022. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/secondary-schools-serbia/673da504</id>
+  <title>Догађај у повезаном предмету: Набавке у установама средњег образовања: налази ДРИ: ДРИ је спровела комбиновану ревизију девет домова ученика и 15 локалних самоуправа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/secondary-school-procurement-audit?dogadjaj=0" />
+  <summary type="text">Датум: 2022. Извор: Државна ревизорска институција Србије.</summary>
+ </entry>
+</feed>

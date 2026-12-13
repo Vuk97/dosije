@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/company-technoglobal-systems-doo.xml</id>
+ <title>Досије: Техноглобал системс д.о.о. Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/company-technoglobal-systems-doo.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/company-technoglobal-systems-doo" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-technoglobal-systems-doo/a806c5cf</id>
+  <title>Догађај у повезаном предмету: Тешић: мрежа компанија и санкције: Према Forbes Србији (24. јул 2024), Велика Британија је Тешићу од децембра 2022. изрекла замрзавање имовине и забрану путовања у оквиру глобалних антикорупцијс…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tesic-mreza?dogadjaj=1" />
+  <summary type="text">Датум: 2022-12. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-technoglobal-systems-doo/ba30d7a3</id>
+  <title>Догађај у повезаном предмету: Тешић: мрежа компанија и санкције: Трезор САД је 2019. објавио одлуке о компанијама које доводи у везу са Слободаном Тешићем. Документ се позива и на санкционе одлуке из 2017. Наводи о власништв…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tesic-mreza?dogadjaj=0" />
+  <summary type="text">Датум: 2019-12-09. Извор: Министарство финансија САД.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-technoglobal-systems-doo/055cd0c8</id>
+  <title>Нов извор: Министарство финансија САД уводи санкције корупционашким мрежама и мрежама материјалне подршке</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://home.treasury.gov/news/press-releases/sm849" />
+  <summary type="text">Датум: 2019-12-09. Извор: Министарство финансија САД.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-technoglobal-systems-doo/baef8336</id>
+  <title>Нов извор: Izveštaj o javnim nabavkama za II kvartal 2016. (Obrazac A)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mod.gov.rs/multimedia/dodaci/izvestaj_o_jn_za_2_kvartal_2016_1728471479.pdf" />
+  <summary type="text">Датум није наведен. Извор: Министарство одбране Републике Србије.</summary>
+ </entry>
+</feed>

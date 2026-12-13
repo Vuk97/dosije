@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-papic.xml</id>
+ <title>Досије: Александар Папић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-papic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-papic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-papic/6df8d398</id>
+  <title>Нов извор: Још нема оптужнице против Грчића због малверзација у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-papic/4ce88cdc</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: КРИК је навео да је истрага прешла у надлежност ТОК-а, да чека финансијско вештачење и да оптужница није подигнута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=1" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-papic/147fe296</id>
+  <title>Функција или улога: КРИК је известио да је истрага и даље у току, без подигнуте оптужнице.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-papic/ebd5cff2</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: ВЈТ је саопштило да је покренуло истрагу против 15 лица због сумњи у злоупотребу набавки ЕПС-а током 2018-2021.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+</feed>

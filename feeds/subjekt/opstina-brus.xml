@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/opstina-brus.xml</id>
+ <title>Досије: Општина Брус</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/opstina-brus.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/opstina-brus" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-brus/f78dae6c</id>
+  <title>Нов извор: Milutin Jeličić Jutka osuđen na tri meseca zatvora, Marija Lukić: Zadovoljna sam</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4014328/milutin-jelicic-jutka-osudjen-na-tri-meseca-zatvora-marija-lukic-zadovoljna-sam.html" />
+  <summary type="text">Датум: 2020-07-10. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-brus/eaae25bd</id>
+  <title>Догађај у повезаном предмету: Брус: првостепена пресуда Милутину Јеличићу: Суд је првостепено осудио Јеличића на три месеца и ослободио га по другој тачки.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/brus-jelicic-lukic-proceeding?dogadjaj=0" />
+  <summary type="text">Датум: 2020-07-10. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/opstina-brus/2839d264</id>
+  <title>Чланак у архиви: Divlja gradnja na vrhu Kopaonika | BIRN</title>
+  <updated>2017-11-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/divlja-gradnja-kafana-na-vrhu-srbije" />
+  <summary type="text">Датум: 2017-11-30. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

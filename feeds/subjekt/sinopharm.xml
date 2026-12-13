@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/sinopharm.xml</id>
+ <title>Досије: Синофарм</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/sinopharm.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/sinopharm" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/d3742884</id>
+  <title>Нов извор: Secret Contract: How Serbia Bought Medical Equipment During the Pandemic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/4f023cea</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: CINS је објавио уговор вредан више од 64 милиона евра и анализу поверљиве набавке.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/c7dfdf7b</id>
+  <title>Догађај у повезаном предмету: Поверљиви уговор за медицинску опрему током пандемије: РФЗО је обуставио две јавне набавке за заштитну опрему, према CINS-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/covid-secret-medical-equipment-contract?dogadjaj=0" />
+  <summary type="text">Датум: 2020-03-16. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/87d9809a</id>
+  <title>Функција или улога: РФЗО је закључио уговор са Синофармом вредан више од 64 милиона евра.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2020. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/903efe34</id>
+  <title>Чланак у архиви: Apsurd u slučaju Apoteka Beograd: Grad zasuo ustanovu tužbama i gura je u još veće probleme</title>
+  <updated>2026-01-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/apsurd-u-slucaju-apoteka-beograd-grad-zasuo-ustanovu-tuzbama-i-gura-je-u-jos-vece-probleme/" />
+  <summary type="text">Датум: 2026-01-13. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/sinopharm/06b6f359</id>
+  <title>Чланак у архиви: Secret Contract: How Serbia Bought Medical Equipment During the Pandemic</title>
+  <updated>2023-02-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2023-02-20. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

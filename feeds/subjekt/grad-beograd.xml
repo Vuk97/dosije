@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/grad-beograd.xml</id>
+ <title>Досије: Град Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/grad-beograd.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/grad-beograd" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b49124b9</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, неколико компанија из састава турског Кенткарта поднело је у априлу 2024. захтев за арбитражу против Србије пред Међународни…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=5" />
+  <summary type="text">Датум: 2024-04. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/fa5030b5</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, градоначелник Шапић донео је 2023. одлуку о једностраном раскиду уговора, уз образложење да се наплата карата враћа под упра…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=4" />
+  <summary type="text">Датум: 2023. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ab5a093b</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, иако су представници СНС-а у опозицији најављивали раскид уговора, 2021. потписан је нови уговор на 13 година.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=3" />
+  <summary type="text">Датум: 2021. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/295143ae</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: ЦИНС и БИРН су објавили да Апекс по уговору добија 8,53 одсто прихода од карата, да му је систем поверен на десет година и да је у првој години п…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=2" />
+  <summary type="text">Датум: 2013-05-23. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d21a7604</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, систем БусПлус почео је да ради 2011, а уговор о наплати карата закључен је на десет година.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=1" />
+  <summary type="text">Датум: 2011. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ff7ce12a</id>
+  <title>Чланак у архиви: Novi aneksi ugovora o javnom prevozu u korist Strele</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/cls-i-sindikat-gsp-novi-aneksi-ugovora-o-javnom-prevozu-u-korist-strele-pola-milijarde-evra-za-prevoznike/" />
+  <summary type="text">Датум: 2026-11-21. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/c48c3d72</id>
+  <title>Чланак у архиви: U ponedeljak Skupština grada o rebalansu budžeta i inicijativi za razrešenje Šapića</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4436900-u-ponedeljak-skupstina-grada-o-rebalansu-budzeta-i-inicijativi-za-razresenje-sapica" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b83be9cb</id>
+  <title>Чланак у архиви: CLS i Sindikat GSP-a: Novi aneksi ugovora o javnom prevozu u korist Strele</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/cls-i-sindikat-gsp-a-novi-aneksi-ugovora-o-javnom-prevozu-u-korist-strele/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/96e043f4</id>
+  <title>Чланак у архиви: Desetkovani crveno-beli protiv ovosezonskog kriptonita: Samo Radnik "otkinuo" bod Beograđanima - Sportinjo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/sport/crvena-zvezda/1171924/fk-crvena-zvezda-radnik-uzivo-lajv" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/4e16b696</id>
+  <title>Чланак у архиви: Počeo 32. Festival autorskog filma: Rumunski reditelj se obratio publici "Znajte da svi pratimo šta se događa kod vas"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/zabava/kultura/10168503/otvoren-32-festival-autorskog-filma-u-beogradu" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/4cdaa4c5</id>
+  <title>Чланак у архиви: "Probudio sam se u očerupanoj, izgladneloj i godinama trovanoj zemlji" Snažne poruke obeležile otvaranje 32. Festivala autorskog filma</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/zabava/kultura/10168542/snazne-poruke-na-32-festivalu-autorskog-filma" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/1886bf38</id>
+  <title>Чланак у архиви: FAF: Konačno festival koji je napunio salu - Vreme</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/faf-konacno-festival-koji-je-napunio-salu/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ef41a6ec</id>
+  <title>Чланак у архиви: "Pametan grad", tajni ugovor i 21 milion evra: DS tvrdi da je Beograd preplatio projekat digitalizacije</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/grad-beograd-demokratska-stranka-ugovor/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/e4ac2876</id>
+  <title>Чланак у архиви: Više od 4.000 trkača na 7. Sava osiguranje Beogradskom polumaratonu: Bibić napada rekord na 10 kilometara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/sport/ostali-sportovi/vise-od-4000-trkaca-na-7-sava-osiguranje-beogradskom-polumaratonu-bibic-napada-rekord-na-10-km" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d491ce1c</id>
+  <title>Чланак у архиви: Ludnica i pobeda Partizana posle produžetka: Karlik Džons u poslednjim sekundama bacio Alimpijevića na kolena! - Sportinjo</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/sport/partizan/1171787/partizan-besiktas-evroliga-produzetak-rezultat" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d1f78aa6</id>
+  <title>Чланак у архиви: „Маракана” у блату</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804426/pogledi/marakana-u-blatu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d0596455</id>
+  <title>Чланак у архиви: Počeo 32. Festival autorskog filma</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/pop-i-kultura/film-tv/4436972-poceo-32-festival-autorskog-filma" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/bb5e34fa</id>
+  <title>Чланак у архиви: DRI: Godinama ukazujemo na probleme u naplati prihoda lokalnih samouprava, uključujući Beograd</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/dri-godinama-ukazujemo-na-probleme-u-naplati-prihoda-lokalnih-samouprava-ukljucujuci-beograd/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b22aad73</id>
+  <title>Чланак у архиви: Šta Šešelj zna o ubistvu Ivanovića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/sta-seselj-zna-o-ubistvu-ivanovica-trajkovic-objavila-prijavu-iz-2022/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/93e7bdfb</id>
+  <title>Чланак у архиви: Šešelj saslušan u svojstvu građanina zbog izjave da bi Rada Trajković mogla da bude ubijena</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/seselj-saslusan-u-svojstvu-gradjanina-zbog-izjave-da-bi-rada-trajkovic-mogla-da-bude-ubijena/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/7d4f51bb</id>
+  <title>Чланак у архиви: PARTIZANOVA DRAMA SA SREĆNIM KRAJEM! Karlik proradio kad treba i slomio Bešiktaš (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/sport/kosarka/1673209/partizan-besiktas-13-kolo-evroliga-lajv-prenos-uzivo-prenos" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/78f6f68d</id>
+  <title>Чланак у архиви: Otvoren Festival autorskog filma: Uručena nagrada "Rising Voices", prikazani filmovi "Snevanje" i "Fjord"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/kultura/otvoren-festival-autorskog-filma-urucena-nagrada-rising-voices-prikazani-filmovi-snevanje-i-fjord/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/77890c6f</id>
+  <title>Чланак у архиви: Šešelj saslušan zbog prijave Rade Trajković</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784519/vojislav-seselj-saslusanje-rada-trajkovic" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/62af117a</id>
+  <title>Чланак у архиви: Rada Trajković objavila prijavu protiv Šešelja iz 2022. godine: Tražila da tužilaštvo ispita njegova saznanja o ubistvu Olivera Ivanovića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/rada-trajkovic-objavila-prijavu-protiv-seselja-iz-2022-godine/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/4febf6bc</id>
+  <title>Чланак у архиви: Отворен 32. Фестивал ауторског филма</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804725/otvoren-32-festival-autorskog-filma" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/4fd7f977</id>
+  <title>Чланак у архиви: Skupština grada Beograda u ponedeljak o rebalansu budžeta i inicijativi za razrešenje Šapića</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/skupstina-grada-beograda-u-ponedeljak-o-rebalansu-budzeta-i-inicijativi-za-razresenje-sapica" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/2f0df2c9</id>
+  <title>Чланак у архиви: Više od 4.000 trkača na Beogradskom polumaratonu, Bibić napada rekord na 10 kilometara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/sport/ostali-sportovi/1673080/vise-4-000-trkaca-beogradskom-polumaratonu-bibic-napada-rekord-10-kilometara" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/2ca527da</id>
+  <title>Чланак у архиви: Više od 4.000 ljudi kod Beogradske arene u nedelju u 10 časova, istorijski polumaraton</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/sport/atletika/4436689-vise-od-4000-ljudi-kod-beogradske-arene-u-nedelju-u-10-casova-istorijski-beogradski-polumaraton" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/eb082f1d</id>
+  <title>Чланак у архиви: Upozorenje na jak vetar, neophodan oprez</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/upozorenje-na-jak-vetar-neophodan-oprez/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/aeacd317</id>
+  <title>Чланак у архиви: Nikolina Sinđelić i Stevan Zdravković ispitani u slučaju protiv Marka Krička</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/ispitana-dva-svedoka-u-slucaju-protiv-marka-kricka/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/515b398f</id>
+  <title>Чланак у архиви: Jovanović (CLS): U ponedeljak treći rebalans budžeta Beograda, Republika finansijski pridržava prestonicu</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/jovanovic-cls-u-ponedeljak-treci-rebalans-budzeta-beograda-republika-finansijski-pridrzava-prestonicu/" />
+  <summary type="text">Датум: 2026-11-19. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/3b8ec7d6</id>
+  <title>Чланак у архиви: Grad Beograd izdvaja 3,8 milijardi za novogodišnje vaučere</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/grad-beograd-novogodisnji-vauceri-subvencije-poljoprivrednici/" />
+  <summary type="text">Датум: 2026-11-17. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/1a0de059</id>
+  <title>Чланак у архиви: Određen pritvor Kričku, osumnjičenom za zlostavljanje i mučenje u garaži Vlade Srbije</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/odreden-pritvor-kricku-osumnjicenom-za-zlostavljanje-i-mucenje-u-garazi-vlade-srbije" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/f8d386f7</id>
+  <title>Чланак у архиви: Nova.rs: Račun Alta banke blokirao Grad Beograd na dan kada je banka ugašena</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nova-rs-racun-alta-banke-blokirao-grad-beograd-na-dan-kada-je-banka-ugasena/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/cdb3fd04</id>
+  <title>Чланак у архиви: Nova: Grad Beograd duguje Beogradskim elektranama više od 45 miliona evra</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nova-grad-beograd-duguje-beogradskim-elektranama-vise-od-45-miliona-evra/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/02306204</id>
+  <title>Чланак у архиви: Miliću počelo suđenje za neprijavljivanje ubistva, negirao krivicu - KRIK</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/milicu-pocelo-sudjenje-za-neprijavljivanje-ubistva-negirao-krivicu/" />
+  <summary type="text">Датум: 2026-11-09. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b4b8994a</id>
+  <title>Чланак у архиви: Mogu li BIA i MUP da izbrišu tragove zloupotreba</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-mup-nestala-dokumentacija-odgovornost/" />
+  <summary type="text">Датум: 2026-11-07. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/3b8f4aca</id>
+  <title>Чланак у архиви: Novih 63 miliona evra za stare povlašćene partnere</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kome-je-ekspo-poverio-poslove-obezbedenja/" />
+  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/eccf845e</id>
+  <title>Чланак у архиви: REM zabranio Informerovu emisiju na sedam dana - Raskrikavanje</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/rem-zabranio-informerovu-emisiju-na-sedam-dana/" />
+  <summary type="text">Датум: 2026-11-04. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/fc94eb06</id>
+  <title>Чланак у архиви: Udruženja traže oduzimanje dozvole Informeru: Godine manipulacija, oko dve hiljade sudskih sporova i finansiranja javnim novcem - Raskrikavanje</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/udruzenja-traze-oduzimanje-dozvole-informeru-godine-manipulacija-oko-dve-hiljade-sudskih-sporova-i-finansiranja-javnim-novcem/" />
+  <summary type="text">Датум: 2026-10-27. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/495bca94</id>
+  <title>Нов извор: Влада поништила решење за спалионицу отпада Винча: Министарство одобрило студију уз нетачно утврђено чињенично стање</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/vlada-ponistila-resenje-za-spalionicu-otpada-vinca-ministarstvo-odobrilo-studiju-uz-netacno-utvrdeno-cinjenicno-stanje" />
+  <summary type="text">Датум: 2019-01-21. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/7b38b5ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Влада је поништила решење Министарства о обиму студије и вратила предмет на поновно одлучивање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=1" />
+  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/9a7fc8ed</id>
+  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Потписан је уговор о јавноприватном партнерству за развој постројења у Винчи.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=0" />
+  <summary type="text">Датум: 2017-09. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/73a5a19c</id>
+  <title>Нов извор: До БусПлуса кроз рупе у систему</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
+  <summary type="text">Датум: 2012-07-13. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d963a490</id>
+  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Град је потписао уговор са конзорцијумом који је предводио Апекс након конкурса са једном исправном понудом.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=0" />
+  <summary type="text">Датум: 2010-09. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ff7db31f</id>
+  <title>Нов извор: Синиша Мали</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/67114/sinisa-mali.php" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/cfb2dcf8</id>
+  <title>Чланак у архиви: Radnici Apoteke Beograd pitaju gde je novac koji im je Vučić obećao za kupovinu lekova</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnici-apoteke-beograd-pitaju-gde-je-novac-koji-im-je-vucic-obecao-za-kupovinu-lekova/" />
+  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b4a9f1df</id>
+  <title>Чланак у архиви: Jovanjica: Na sudu prikazane poruke iz aplikacije „Razgovor“ | BIRN</title>
+  <updated>2026-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-poruke-aplikacija-razgovor/" />
+  <summary type="text">Датум: 2026-06-11. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/31381a32</id>
+  <title>Чланак у архиви: SEO U BMW I PRAVIO HAOS OD GRANICE! Bahati Bosanac probio dve granične rampe i bežao do Surčina!</title>
+  <updated>2025-08-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/689350/bih-srbija-surcin-bmw-policija-hapsenje" />
+  <summary type="text">Датум: 2025-08-31. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/231dffa6</id>
+  <title>Чланак у архиви: Slučaj Informer: Gaženje novinarskih standarda koje građani godinama plaćaju</title>
+  <updated>2022-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/slucaj-informer-gazenje-novinarskih-standarda-koje-gradani-godinama-placaju/" />
+  <summary type="text">Датум: 2022-09-29. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

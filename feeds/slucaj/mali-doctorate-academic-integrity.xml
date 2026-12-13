@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/mali-doctorate-academic-integrity.xml</id>
+ <title>Досије: Докторска дисертација Синише Малог: жалбе и академска оцена</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/mali-doctorate-academic-integrity.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/07bb5649</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Одбор за професионалну етику одбацио је жалбу ректорке Иванке Поповић и Синише Малог на одлуку Већа ФОН-а из октобра 2019. ЦИНС је навео да тиме…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=5" />
+  <summary type="text">Датум: 2021-07-09. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/701ce0ea</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у и КРИК-у, Сенат Универзитета у Београду једногласно је поништио докторску дисертацију Синише Малог.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=4" />
+  <summary type="text">Датум: 2019-12. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/d192d459</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Одбор за професионалну етику Универзитета утврдио је неакадемско понашање, јер су у делу дисертације дословно преузимани туђи текстови без навође…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=3" />
+  <summary type="text">Датум: 2019-11-21. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/67fb3de0</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Одбор за професионалну етику Универзитета оценио је мишљење стручне комисије ФОН-а као непотпуно и противречно, поништио одлуку Већа и вратио пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=1" />
+  <summary type="text">Датум: 2019-07-15. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/2f63d613</id>
+  <title>Нов догађај у предмету: CINS је известио о четири жалбе Универзитету и тврдњи подносилаца да је трећина рада плагирана.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=2" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/0e0bb23e</id>
+  <title>Нов догађај у предмету: Стручна комисија ФОН-а оценила је да није било неакадемског понашања, а Наставно-научно веће се сложило.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity?dogadjaj=0" />
+  <summary type="text">Датум: 2019-04. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/mali-doctorate-academic-integrity/280b62fa</id>
+  <title>Стање предмета: Сенат је у децембру 2019. поништио дисертацију, према ЦИНС-у и КРИК-у; ЦИНС је 2021. навео да поступак по жалбама није окончан</title>
+  <updated>2019-08-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/mali-doctorate-academic-integrity" />
+  <summary type="text">Датум: 2019-08-13.</summary>
+ </entry>
+</feed>

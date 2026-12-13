@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/ivana-markovic.xml</id>
+ <title>Досије: Ивана Марковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ivana-markovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ivana-markovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivana-markovic/629d4401</id>
+  <title>Догађај у повезаном предмету: Гурање и увреде новинарке Иване Марковић на скупу у Нишу: Према Јужним вестима, новинарка и сниматељ Нове С нападнути су 17. маја током скупа у центру Ниша; полицајац их је удаљио, а до објаве текста нису били…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/harassment-ivana-markovic-nis-rally?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05-17. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivana-markovic/a04a8b26</id>
+  <title>Нов извор: Новинари осећају да не могу да рачунају на подршку полиције и заштиту правног система</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nuns.rs/novinari-osecaju-da-ne-mogu-da-racunaju-na-podrsku-policije-i-zastitu-pravnog-sistema/" />
+  <summary type="text">Датум: 2025-05-23. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivana-markovic/bbc1581b</id>
+  <title>Догађај у повезаном предмету: Гурање и увреде новинарке Иване Марковић на скупу у Нишу: Новинарка је описала гурање и увреде.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/harassment-ivana-markovic-nis-rally?dogadjaj=0" />
+  <summary type="text">Датум: 2025-05. Извор: Независно удружење новинара Србије, пренето из АНЕМ-а.</summary>
+ </entry>
+</feed>

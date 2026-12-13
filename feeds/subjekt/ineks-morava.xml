@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/ineks-morava.xml</id>
+ <title>Досије: „Инеск-Морава“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ineks-morava.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ineks-morava" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ineks-morava/fb83e26e</id>
+  <title>Догађај у повезаном предмету: Крушевац: поништавање тендера за угаљ и ризик за грејање: CINS је објавио налаз о поништеним тендерима и ризику за грејање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-toplana-coal-procurement?dogadjaj=1" />
+  <summary type="text">Датум: 2013-02-28. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ineks-morava/b6f0562c</id>
+  <title>Нов извор: Problematične nabavke i krediti ugrozili kruševačku Toplanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/problematicne-nabavke-i-krediti-ugrozili-krusevacku-toplanu/" />
+  <summary type="text">Датум: 2013-02-28. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ineks-morava/7950829b</id>
+  <title>Догађај у повезаном предмету: Крушевац: поништавање тендера за угаљ и ризик за грејање: Почиње период у ком је „Инеск-Морава“ била главни добављач угља Топлани.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krusevac-toplana-coal-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2009. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

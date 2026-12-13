@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/intellsec.xml</id>
+ <title>Досије: IntellSec</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/intellsec.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/intellsec" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/intellsec/6df8d398</id>
+  <title>Нов извор: Још нема оптужнице против Грчића због малверзација у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/intellsec/4ce88cdc</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: КРИК је навео да је истрага прешла у надлежност ТОК-а, да чека финансијско вештачење и да оптужница није подигнута.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=1" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/intellsec/ebd5cff2</id>
+  <title>Догађај у повезаном предмету: Истрага о јавним набавкама ЕПС-а: ВЈТ је саопштило да је покренуло истрагу против 15 лица због сумњи у злоупотребу набавки ЕПС-а током 2018-2021.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-procurement-grcic?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-12. Извор: Више јавно тужилаштво у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/intellsec/37bfde50</id>
+  <title>Нов извор: Прислушни центри унутар ЕПС-а са опремом тајних служби</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум није наведен. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/intellsec/94071112</id>
+  <title>Чланак у архиви: Nadzor u Srbiji: Kamere za prepoznavanje lica, glasa i tablica | BIRN</title>
+  <updated>2026-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nadzorni-sistemi-u-srbiji-prepoznavanje-lica-glasa-i-tablica/" />
+  <summary type="text">Датум: 2026-02-24. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

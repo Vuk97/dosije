@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbia-zijin-mining.xml</id>
+ <title>Досије: „Serbia Zijin Mining“ д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbia-zijin-mining.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbia-zijin-mining" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-zijin-mining/c247ac2e</id>
+  <title>Нов извор: Hapšenje u „Ziđinu” u Boru, dva radnika primala mito za informacije o nabavkama</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5563326/.html?print=true" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-zijin-mining/15176252</id>
+  <title>Догађај у повезаном предмету: Serbia Zijin Mining: сумња на мито у набавци: Полиција је ухапсила осумњичене по налогу Посебног одељења ВЈТ у Нишу; компанија је навела да сарађује и спроводи интерну проверу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-mining-procurement-bribery?dogadjaj=0" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+</feed>

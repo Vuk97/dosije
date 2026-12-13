@@ -245,5 +245,7 @@
     });
   }
 
-  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load, sourceSelection };
+  // Rows already in memory, for the global search; never starts a download.
+  function loaded() { return state.rows && state.index ? { rows: state.rows, sources: state.index.sources } : null; }
+  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load, loaded, sourceSelection };
 })();

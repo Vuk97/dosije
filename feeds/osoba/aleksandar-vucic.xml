@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vucic.xml</id>
+ <title>Досије: Александар Вучић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vucic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-vucic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/f194da5b</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Рок у ком Влада Србије, према Времену, треба Европском суду да достави изјашњење о представци.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=5" />
+  <summary type="text">Датум: 2027-01-15. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/bf70083b</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Рок у ком Влада, према Машини, треба Европском суду да достави изјашњење о представкама.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=4" />
+  <summary type="text">Датум: 2027-01-14. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/1818d888</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина је констатовала да је Николи Селаковићу (култура) и Адријани Месаровић (привреда) мандат у Влади престао даном потврђивања…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/9a197fb9</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Инсајдеру, Србија још није имала нову Владу; ако она не буде формирана пре 20. децембра, законског рока за буџет за 2027, држава од 1. ј…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/5c8753ea</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, шест организација цивилног друштва затражило је од Врховног јавног тужилаштва хитну одлуку о н…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/807b1ff7</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Алу, Чупић је у емисији „Утисак недеље” рекао да ће председнички избори бити одржани 27. децембра и да Студентска листа има кандидата чи…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-11-22. Извор: Ало.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/3281184f</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Б92, Студентска листа објавила је водич о формирању Владе: мандатара предлаже Чупић као вршилац дужности председника Републике, а од кон…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-11-22. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/9afec633</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, Европски суд за људска права доставио је Влади Србије представку 35 учесника протеста и затраж…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-20. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/33cc5915</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према Машини, Чупић је изјавио да ће председничке изборе расписати у наредних неколико дана, јер законски рок истиче 27. новембра.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-20. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/cab044a4</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, Александар Чупић са Студентске листе изабран је за председника Скупштине са 140 гласова. Према Машини, тиме је од Ане Брна…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/965fd9e5</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према НС Репортеру, Народна скупштина је 19. новембра 2026. за председника изабрала Александра Чупића, кандидата Студентске листе: за њега је гласа…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/6508fecd</id>
+  <title>Догађај у повезаном предмету: Уређивачки спор, регулаторно упозорење и јавна подршка Пинка Влади: Према мониторингу BIRODI-ја који преноси Машина, после избора 2026. ТВ Пинк је знатно променио тон извештавања о Вучићу, али је Студентску ли…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-political-support-and-election-coverage?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-19. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/82adf27b</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1, Скупштина новог сазива конституисана је потврђивањем посланичких мандата; председник Скупштине тог дана још није изабран.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/6d7d53a1</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према N1, Народна скупштина новог сазива конституисана је 17. новембра 2026. потврђивањем посланичких мандата; формиране су посланичке групе, а пре…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/5d9e28c0</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према Радару, синдикат Заставе оружја поздравља најаве ревизије уговора, али се радници плаше нове забране извоза оружја и муни…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=6" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/9eb542d7</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: РСЕ је објавио анализу извештаја Југоимпорта СДПР за 2025: приходи већи од 300 милиона евра и 57 извозних уговора са 22 земље;…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/4928d8d7</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према РСЕ, Југоимпорт СДПР међу кључним купцима наводи Кипар, Азербејџан и Израел, без детаља о пословима; Студентска листа нај…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/3af4e40c</id>
+  <title>Нов извор: Vučić će biti šef opozicione poslaničke grupe: Možda će se zvati Srbija protiv terora</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/vucic-ce-biti-sef-opozicione-poslanicke-grupe-mozda-ce-se-zvati-srbija-protiv-terora/" />
+  <summary type="text">Датум: 2026-11-15. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/bc951ced</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према N1 БиХ, Александар Вучић је у гостовању на ТВ Пинк рекао да је изабран за шефа посланичке групе своје листе у новом сазиву и да ће ту ду…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-14. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a479e2a1</id>
+  <title>Функција или улога: Према N1 БиХ, рекао је да је изабран за шефа посланичке групе листе „Александар Вучић – Уједињена Србија” у новом сазиву Скупштине.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/vucic-ce-biti-sef-opozicione-poslanicke-grupe-mozda-ce-se-zvati-srbija-protiv-terora/" />
+  <summary type="text">Датум: 2026-11-14. Извор: N1 БиХ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a383e72d</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према Времену, комисија Врховног јавног тужилаштва у извештају је утврдила пропусте ВЈТ-а у Београду у овом п…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/aaee414f</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: НС Репортер је 6. новембра 2026. пренео да је РИК донео решења о додели мандата: „Студентска листа – Студенти побеђују” добила је 140, „Александар…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-06. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/563b49f1</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према НС Репортеру, РИК је доделио мандате: Студентској листи 140, листи „Александар Вучић – Уједињена Србија” 103, а мањинским листама укупно…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-06. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a86f8f2b</id>
+  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према НС Репортеру, РИК је 5. новембра 2026. усвојио коначне резултате ванредних парламентарних избора од 25. октобра, укључујући поновљено гласање…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/0095114b</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, Европски суд за људска права покренуо је поступак по двема представкама повређених студената…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a3533d77</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Према РСЕ, Студентска листа је на ванредним парламентарним изборима убедљиво победила СНС, па ће после 14 година власти напредњака њени послан…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-25. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/878b76fb</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, која преноси БИРН, Вучић је помиловао правоснажно осуђеног за смрт двојице радника у Лучанима…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=2" />
+  <summary type="text">Датум: 2026-09-27. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/2a4117ce</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према N1 и Времену, Више јавно тужилаштво у Београду предмет је окончало службеном белешком, иако је, према т…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=1" />
+  <summary type="text">Датум: 2026-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/2662bfa9</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према БИРН-у, на суђењу су приказане поруке из апликације „Разговор“; суд је одложио доказе о Тошићу јер БИА више од шест месеци није одговорила на захтев да с…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=13" />
+  <summary type="text">Датум: 2026-06-11. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/fe3ff8b5</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према БИРН-у, радови на пијаци у Београду на води изводе се без грађевинске дозволе; захтев поднет 17. марта Министарство грађевинарства је одбацило збо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=4" />
+  <summary type="text">Датум: 2026-04-15. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/5ab2103b</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према РСЕ, извоз наоружања из Србије поново је покренут у фебруару 2026.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=3" />
+  <summary type="text">Датум: 2026-02. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/8c57d04e</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Према Форбс Србија, у Службеном гласнику од 5. децембра 2025. објављена је новембарска пресуда Европског суда за људска права по представци предузећа Искра доо…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/02d03121</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Према Форбс Србија, у Службеном гласнику објављена је пресуда Европског суда за људска права из новембра 2025. којом је Србија обавезана да предузећу Ис…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=3" />
+  <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/9fd2c7dd</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Нова.рс, председник Вучић је помиловао четворицу активиста СНС-а оптужених за напад у Новом Саду и на…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=1" />
+  <summary type="text">Датум: 2025-07. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/175d9ebd</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према РСЕ, Србија је крајем јуна 2025, по упутствима тадашњег председника Вучића, увела мораторијум на извоз наоружања и муници…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=2" />
+  <summary type="text">Датум: 2025-06. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/0b7a4345</id>
+  <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Према N1, током великог протеста у Београду учесници су пријавили тегобе које повезују са звучним уређајем, а…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=0" />
+  <summary type="text">Датум: 2025-03-15. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/e934319e</id>
+  <title>Догађај у повезаном предмету: Помиловања председника Вучића: нападачи на студенте, случај Лучани и представке пред Европским судом: Према Машини, у Новом Саду су нападнути студенти палицама, а међу оптуженима су била четворица активиста СН…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucic-pardons-student-attacks-echr?dogadjaj=0" />
+  <summary type="text">Датум: 2025-01-28. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/6e21318d</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према РСЕ, руска Спољна обавештајна служба навела је 2025. Југоимпорт СДПР међу српским фирмама које су наводно испоручивале му…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=1" />
+  <summary type="text">Датум: 2025. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/d027c5f1</id>
+  <title>Догађај у повезаном предмету: Извоз оружја: мораторијум 2025, Израел међу купцима и пословање Југоимпорта СДПР: Према РСЕ, од октобра 2023, када је почео сукоб у Гази, убрзане су испоруке муниције из Србије Израелу, док су у Србију стизали…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izvoz-oruzja-moratorijum-2025-izrael?dogadjaj=0" />
+  <summary type="text">Датум: 2023-10. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a68b06c5</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према Нова.рс, судско веће је у предмету Јовањица 1 по други пут издвојило из списа бројне доказе, међу њима и око 660 килограма канабиса.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=9" />
+  <summary type="text">Датум: 2023-09. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/079b3d3a</id>
+  <title>Догађај у повезаном предмету: Јовањица: Према КРИК-у, одређен је притвор од месец дана припадницима полиције и БИА осумњиченим за сарадњу са Колувијином групом, а за припадником ВОА се трагало.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=3" />
+  <summary type="text">Датум: 2020-07-03. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/b53a41a6</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: РИК је одлуком 02 бр. 013-1759/26 одредио бирачка места у иностранству за председничке изборе, укључујући Беч. Одлука се не бави октобарским притужбама.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-06. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/e250a3e8</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Чупић је као председник Скупштине потписао одлуку о расписивању избора за председника Републике; Министарство државне управе обавестило је бир…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/b4fb3aff</id>
+  <title>Догађај у повезаном предмету: Беч: регистрација бирача и политичко условљавање: Министарство је објавило да бирачи у иностранству могу да се пријаве за председничке изборе 27. децембра до поноћи 5. децембра. Амбасада у Бечу тражи поновне п…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-26. Извор: Министарство државне управе и локалне самоуправе.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/938af290</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Скупштина је усвојила измену закона којом се утврђује јавни интерес за експропријацију ради пројекта Београд на води. Предлог за експропријацију подноси…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=7" />
+  <summary type="text">Датум: 2026-08-31. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/b47644e9</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство је решењем 003147312 2026 утврдило да за описану реконструкцију Старог железничког моста за пешачко-бициклистичку намену није потребна проц…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=6" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/4ddabeaa</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство заштите животне средине одлучило је да за реконструкцију обалоутврде десне обале Саве, коју је тражио Београд на води д.о.о., није потребна…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=5" />
+  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/08ad8b23</id>
+  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Одлука конзорцијума од 20. новембра 2017, коју је објавио ЦИНС, одобрава поклањање простора СНС-у и предвиђа каснији уговор о поклону. Одлука не показује да ј…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=6" />
+  <summary type="text">Датум: 2017-11-20. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/7df9a5e7</id>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: РГЗ је одговорио Заштитнику грађана да је решење о парцели 450 КО Савски венац послато 1. јуна, без повратнице. Завод наводи да у својој провери није нашао неп…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=2" />
+  <summary type="text">Датум: 2017-06-14. Извор: Републички геодетски завод.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/37df2a94</id>
+  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Заштитник грађана објавио је налаз о пропустима при брисању два објекта у Савамали из катастарске евиденције и упутио препоруке Републичком геодетском з…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=2" />
+  <summary type="text">Датум: 2017-05-18. Извор: Заштитник грађана.</summary>
+ </entry>
+</feed>

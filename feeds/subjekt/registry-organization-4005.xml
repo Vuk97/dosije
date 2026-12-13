@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4005.xml</id>
+ <title>Досије: Виши суд у Новом Саду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4005.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4005" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/4d59dcbc</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Времену, Савет факултета разрешио је Дрида дужности декана са 15 гласова за и једним против и изабрао вршиоца дужности…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3735e7b8</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Инсајдеру, Наставно-научно веће факултета једногласно је, са 23 гласа, усвојило предлог за разрешење декана и упутило…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/7233bc23</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Инсајдеру и Времену, Виши суд у Новом Саду одредио је обојици притвор до 30 дана, због бојазни од утицаја на сведоке и…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-18. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/5d72e02d</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према НС Репортеру, декан Дрид и бивши декан приведени су по налогу ВЈТ-а у Новом Саду, које их сумњичи за злоупотребу служб…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-16. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/f8768c16</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према НС Репортеру, седница Наставно-научног већа ДИФ-а о поверењу декану Дриду, заказана за 29. октобар, одложена је.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-29. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/fbe5f865</id>
+  <title>Чланак у архиви: Sudbina Patrika Drida na DIF-u biće odlučena u ponedeljak: Odluka je jednoglasna</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437050-sudbina-patrika-drida-na-dif-u-bice-odlucena-u-ponedeljak-odluka-je-jednoglasna" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/cde6503d</id>
+  <title>Чланак у архиви: Nastavno-naučno veće novosadskog DIF jednoglasno predložilo razrešenje Patrika Drida</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17064048/nastavno-naucno-vece-novosadskog-dif-jednoglasno-predlozilo-razresenje-patrika-drida.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/6cf1dd9a</id>
+  <title>Чланак у архиви: Nastavno-naučno veće novosadskog DIF-a jednoglasno predložilo razrešenje Patrika Drida</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436865-nastavno-naucno-vece-novosadskog-dif-a-jednoglasno-predlozilo-razresenje-patrika-drida" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/61b7231b</id>
+  <title>Чланак у архиви: Profesori novosadskog DIF-a jednoglasno podržali predlog za razrešenje Patrika Drida</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/profesori-novosadskog-dif-a-jednoglasno-podrzali-predlog-za-razresenje-patrika-drida" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3fc5968f</id>
+  <title>Чланак у архиви: Почео поступак за разрешење декана ДИФ-а Патрика Дрида</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804749/poceo-postupak-za-razresenje-dekana-dif-a-patrika-drida" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/1858c3a4</id>
+  <title>Чланак у архиви: Patrik Drid jednoglasno razrešen dužnosti dekana</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/drustvo/hitna-sednica-zbog-patrika-drida-jednoglasno-razresen-duznosti-dekana-ostao-bez-funkcije-dok-je-u-pritvoru-2026-11-20" />
+  <summary type="text">Датум: 2026-11-20. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/107910ef</id>
+  <title>Чланак у архиви: Posle hapšenja: Predlog za razrešenje Patrika Drida</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/jednoglasna-odluka-predlog-za-razresenje-patrika-drida/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/bd5b2e81</id>
+  <title>Чланак у архиви: Patrik Drid ide u pritvor na 30 dana</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-ide-u-pritvor-na-30-dana-2/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/2432d5fd</id>
+  <title>Чланак у архиви: Ukinuta poternica za novosadskim aktivistima u egzilu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ukinuta-poternica-za-novosadskim-aktivistima-u-egzilu/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/d4f77b38</id>
+  <title>Чланак у архиви: Vučić pomilovao Dijanu Hrkalović i novosadske batinaše - KRIK</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-pomilovao-dijanu-hrkalovic-i-novosadske-batinase/" />
+  <summary type="text">Датум: 2026-11-02. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/50654235</id>
+  <title>Чланак у архиви: Među Vučićevim pomilovanjima Dijana Hrkalović i vozač koji je udario studentkinju</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-pomilovanja-vucic/33889031.html" />
+  <summary type="text">Датум: 2026-11-02. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/86365e22</id>
+  <title>Чланак у архиви: Šurlanova posla</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/nebojsa-surlan-i-njegova-posla/" />
+  <summary type="text">Датум: 2026-11-01. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/f078b804</id>
+  <title>Нов извор: Имовина и функције: Tatjana Pakledinac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37880-tatjana-pakledinac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/d7134a5a</id>
+  <title>Нов извор: Имовина и функције: Tatjana Šunjka</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31505-tatjana-sunjka" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/8c03c995</id>
+  <title>Нов извор: Имовина и функције: Nikola Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35496-nikola-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/8ba77686</id>
+  <title>Нов извор: Имовина и функције: Vladimir Pecovski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52447-vladimir-pecovski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/87489bd4</id>
+  <title>Нов извор: Имовина и функције: Milica Janča</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52786-milica-janca" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/7d488c16</id>
+  <title>Нов извор: Имовина и функције: Miladin Vojvodić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52788-miladin-vojvodic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/5c214967</id>
+  <title>Нов извор: Имовина и функције: Anđelka Gazivoda</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37917-andjelka-gazivoda" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/5b2147d4</id>
+  <title>Нов извор: Имовина и функције: Siniša Nadrljanski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37916-sinisa-nadrljanski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/51213816</id>
+  <title>Нов извор: Имовина и функције: Bojan Božović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37918-bojan-bozovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/407e749d</id>
+  <title>Нов извор: Имовина и функције: Marko Prentović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39144-marko-prentovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3f8b3efd</id>
+  <title>Нов извор: Имовина и функције: Milan Knežević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39135-milan-knezevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3d8b3bd7</id>
+  <title>Нов извор: Имовина и функције: Jelena Grubor</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39137-jelena-grubor" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3c7e6e51</id>
+  <title>Нов извор: Имовина и функције: Tamara Bašić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39140-tamara-basic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/3a7e6b2b</id>
+  <title>Нов извор: Имовина и функције: Jelena Pavlović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39142-jelena-pavlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/398b358b</id>
+  <title>Нов извор: Имовина и функције: Branka Majer</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39133-branka-majer" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/1a00d788</id>
+  <title>Нов извор: Имовина и функције: Anita Budimir</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35486-anita-budimir" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/fd7b6d3c</id>
+  <title>Нов извор: Имовина и функције: Nataša Dačić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/554-natasa-dacic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/e6e49e60</id>
+  <title>Нов извор: Имовина и функције: Branka Stanković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22169-branka-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/e60bb3f1</id>
+  <title>Нов извор: Имовина и функције: Tatjana Kušlić Prdić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18448-tatjana-kuslic-prdic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/d9241336</id>
+  <title>Нов извор: Имовина и функције: Nataša Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3452-natasa-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/d18618f7</id>
+  <title>Нов извор: Имовина и функције: Ksenija Rončević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/829-ksenija-roncevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/c28ffcfb</id>
+  <title>Нов извор: Имовина и функције: Nataša Vojnović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7998-natasa-vojnovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/c05d41ec</id>
+  <title>Нов извор: Имовина и функције: Slobodanka Gutović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6435-slobodanka-gutovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/c00e932d</id>
+  <title>Нов извор: Имовина и функције: Tatjana Đurašković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7813-tatjana-djuraskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/be8ff6af</id>
+  <title>Нов извор: Имовина и функције: Mirjana Marković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7994-mirjana-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/ba8ff063</id>
+  <title>Нов извор: Имовина и функције: Ljubinka Kekić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7990-ljubinka-kekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/a65eadc5</id>
+  <title>Нов извор: Имовина и функције: Duška Simić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5095-duska-simic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/a4421633</id>
+  <title>Нов извор: Имовина и функције: Jasmina Alargić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4533-jasmina-alargic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/9eba05d8</id>
+  <title>Нов извор: Имовина и функције: Tatjana Naumov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6659-tatjana-naumov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/6b7772cf</id>
+  <title>Нов извор: Имовина и функције: Biljana Delić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4689-biljana-delic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/508d0aee</id>
+  <title>Нов извор: Имовина и функције: Jelena Vranješević Tovilović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7984-jelena-vranjesevic-tovilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/4e7dfd3e</id>
+  <title>Нов извор: Имовина и функције: Vidoje Mitrić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7966-vidoje-mitric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4005/332f8989</id>
+  <title>Нов извор: Имовина и функције: Miroljub Novićević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6564-miroljub-novicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

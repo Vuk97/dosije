@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1863.xml</id>
+ <title>Досије: Универзитет у Новом Саду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1863.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1863" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/0e9856c2</id>
+  <title>Догађај у повезаном предмету: Универзитет у Новом Саду: неуспели покушаји разрешења ректора Дејана Мадића: Према N1, на седници Сената 13 од 20 присутних чланова гласало је за разрешење, четворо против; за утврђивање предлога потребно је 1…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/26e95587</id>
+  <title>Догађај у повезаном предмету: Универзитет у Новом Саду: неуспели покушаји разрешења ректора Дејана Мадића: Према N1, академска мрежа Слободан универзитет Нови Сад дала је ректору рок од 72 сата да поднесе оставку и најавила поступак разреш…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=2" />
+  <summary type="text">Датум: 2026-10-26. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/58adb2c5</id>
+  <title>Догађај у повезаном предмету: Универзитет у Новом Саду: неуспели покушаји разрешења ректора Дејана Мадића: Према Машини, Сенат није утврдио предлог за разрешење ректора: седам чланова гласало је за, 11 против, један је био уздржан.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=1" />
+  <summary type="text">Датум: 2025-11-20. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/632eda9e</id>
+  <title>Догађај у повезаном предмету: Универзитет у Новом Саду: неуспели покушаји разрешења ректора Дејана Мадића: Према N1, запослени на Универзитету у Новом Саду тражили су оставку ректора Мадића на почетку блокада факултета.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-university-rector-dismissal-votes?dogadjaj=0" />
+  <summary type="text">Датум: 2024-12. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/d86534b1</id>
+  <title>Нов извор: Имовина и функције: Sabolč Halaši</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39904-sabolc-halasi" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/ae22aa5c</id>
+  <title>Нов извор: Имовина и функције: Ivica Đalović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035164-ivica-djalovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/ab41d0f0</id>
+  <title>Нов извор: Имовина и функције: Tihomir Vejnović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43937-tihomir-vejnovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/88c379e6</id>
+  <title>Нов извор: Имовина и функције: Čaba Čorba</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018343-caba-corba" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/76008b12</id>
+  <title>Нов извор: Имовина и функције: Veselin Bojat</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36881-veselin-bojat" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/0dac0907</id>
+  <title>Нов извор: Имовина и функције: Gordana Radović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54334-gordana-radovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/b7bdbb14</id>
+  <title>Нов извор: Имовина и функције: Vladimir Čolović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12401-vladimir-colovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1863/4dcfb456</id>
+  <title>Нов извор: Имовина и функције: Dejan Madić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22905-dejan-madic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/postanska-stedionica-liquidity-bond-buyback-2026.xml</id>
+ <title>Досије: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/postanska-stedionica-liquidity-bond-buyback-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/postanska-stedionica-liquidity-bond-buyback-2026/dc82f594</id>
+  <title>Нов догађај у предмету: Према НИН-у и Вечерњим новостима, банка је осудила нове позиве на подизање новца и затражила од надлежних органа да испитају такве објаве.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-22. Извор: НИН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/postanska-stedionica-liquidity-bond-buyback-2026/86639c4a</id>
+  <title>Нов догађај у предмету: Према НС Репортеру, на првој аукцији превременог откупа држава је од банке откупила обвезнице номиналне вредности 15 милијарди динара; понуде су премашиле план…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-20. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/postanska-stedionica-liquidity-bond-buyback-2026/e509930e</id>
+  <title>Нов догађај у предмету: Према НС Репортеру, министар Синиша Мали најавио је превремени откуп државних обвезница ради ликвидности Поштанске штедионице, после извештаја НБС и банке.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/postanska-stedionica-liquidity-bond-buyback-2026/dafee8e5</id>
+  <title>Стање предмета: Откуп обвезница у току; прва аукција 20. новембра 2026. Није познато да ли је покренута истрага по позиву банке.</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/postanska-stedionica-liquidity-bond-buyback-2026" />
+  <summary type="text">Датум: 2026-11-22.</summary>
+ </entry>
+</feed>

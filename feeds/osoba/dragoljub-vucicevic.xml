@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dragoljub-vucicevic.xml</id>
+ <title>Досије: Драгољуб Вучићевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragoljub-vucicevic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragoljub-vucicevic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragoljub-vucicevic/454367c3</id>
+  <title>Нов извор: Pravosnažna presuda u slučaju "Galenika 1" - Ognjanoviću smanjena kazna za šest meseci</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/hronika/4711862/.html?print=true" />
+  <summary type="text">Датум: 2022-02-21. Извор: РТС, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragoljub-vucicevic/16e0297b</id>
+  <title>Догађај у повезаном предмету: Галеника 1: послови и набавке на штету државне фармацеутске компаније: Апелациони суд је правоснажно осудио Огњеновића и Вучићевића и одбио оптужбу за прање новца против Павловића.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/galenika1-procurement?dogadjaj=1" />
+  <summary type="text">Датум: 2022-02-21. Извор: РТС, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragoljub-vucicevic/59ad28ec</id>
+  <title>Догађај у повезаном предмету: Галеника 1: послови и набавке на штету државне фармацеутске компаније: Првостепени суд изрекао је осуђујућу пресуду; Апелациони суд је потом изменио казне.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/galenika1-procurement?dogadjaj=0" />
+  <summary type="text">Датум: 2021-01-22. Извор: РТС, пренос Танјуга.</summary>
+ </entry>
+</feed>

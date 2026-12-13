@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/arkshore-international.xml</id>
+ <title>Досије: Arkshore International Ltd</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/arkshore-international.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/arkshore-international" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/arkshore-international/76dd7e14</id>
+  <title>Догађај у повезаном предмету: Непријављено власништво над офшор фирмом током мандата у ЕМС-у: Два тужилаштва су саопштила да нису добила документацију и нису покренула поступак.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-undeclared-arkshore-ems?dogadjaj=1" />
+  <summary type="text">Датум: 2021-10-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/arkshore-international/10c59ac8</id>
+  <title>Нов извор: Tužilaštva slepa za ofšor firme Petrovića i Tončeva</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/bez-istrage-tuzilastava-zbog-otkrica-iz-pandorinih-papira/" />
+  <summary type="text">Датум: 2021-10-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/arkshore-international/38a924d7</id>
+  <title>Нов извор: „Barka“ predsednikovog kuma: Petrović sakrio ofšor firmu i račun u Švajcarskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/barka-predsednikovog-kuma-petrovic-sakrio-ofsor-firmu-i-racun-u-svajcarskoj/" />
+  <summary type="text">Датум: 2021-10-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/arkshore-international/919da231</id>
+  <title>Нов извор: Prelazak iz javnog u privatni posao bez uspešne kontrole</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prelazak-iz-javnog-u-privatni-posao-bez-uspesne-kontrole/" />
+  <summary type="text">Датум: 2018-07-30. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/arkshore-international/2bfc821f</id>
+  <title>Догађај у повезаном предмету: Непријављено власништво над офшор фирмом током мандата у ЕМС-у: Постао власник фирме током функције у ЕМС-у.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-undeclared-arkshore-ems?dogadjaj=0" />
+  <summary type="text">Датум: 2016. Извор: KRIK.</summary>
+ </entry>
+</feed>

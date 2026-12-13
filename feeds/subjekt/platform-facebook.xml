@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/platform-facebook.xml</id>
+ <title>Досије: Фејсбук</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/platform-facebook.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/platform-facebook" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/33862f0b</id>
+  <title>Догађај у повезаном предмету: СНС и координисане онлајн кампање: Прелиминарни налази међународне посматрачке мисије наводе координисану неаутентичну активност у коментарима која је на Фејсбуку и Иксу појачавала поруке владај…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/onlajn-kampanje?dogadjaj=3" />
+  <summary type="text">Датум: 2026-10-26. Извор: ОЕБС/ОДИХР.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/9cfb0259</id>
+  <title>Нов извор: Мета: извештај о претњама за четврти квартал 2022.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://about.fb.com/news/2023/02/metas-adversarial-threat-report-q4-2022/" />
+  <summary type="text">Датум: 2023-02-23. Извор: Мета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/54299a66</id>
+  <title>Догађај у повезаном предмету: Meta уклонила координисану неаутентичну мрежу у Србији.: Meta је објавила извештај о уклањању мреже пореклом из Србије и атрибуцији њених веза са запосленима СНС-а и државним службеницима.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/meta-serbia-cib-takedown-2022-2023?dogadjaj=0" />
+  <summary type="text">Датум: 2023-02-23. Извор: Мета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/7abbd540</id>
+  <title>Догађај у повезаном предмету: СНС и координисане онлајн кампање: Мета наводи да је уклонила координисану неаутентичну мрежу у Србији повезану са запосленима СНС-а, познатим као њен Интернет тим, и запосленима у државним служ…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/onlajn-kampanje?dogadjaj=2" />
+  <summary type="text">Датум: 2022. Извор: Мета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/cda2e8a9</id>
+  <title>Нов извор: Castle: Kako srpska vlast manipuliše razumom, a građani za to još i plaćaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/castle-kako-srpska-vlast-manipulise-razumom-a-gradani-za-to-jos-i-placaju/" />
+  <summary type="text">Датум: 2020-06-18. Извор: Balkan Investigative Reporting Network (BIRN).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/5555889a</id>
+  <title>Нов извор: Касл: како је коришћена апликација за координацију онлајн активности</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dev.balkaninsight.com/2020/06/18/the-castle-how-serbias-rulers-manipulate-minds-and-the-people-pay/bi/serbia" />
+  <summary type="text">Датум: 2020-06-18. Извор: Балканска истраживачка мрежа (БИРН), Balkan Insight.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/c8df7b9a</id>
+  <title>Догађај у повезаном предмету: СНС и координисане онлајн кампање: ЦИНС је објавио анализу кода ВотР2 и навео да је апликацију користио интернет тим СНС-а за масовно гласање плусевима и минусевима на коментаре на сајтовима Кур…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/onlajn-kampanje?dogadjaj=1" />
+  <summary type="text">Датум: 2019-09-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/2e70d05e</id>
+  <title>Нов извор: Активисти СНС-а имали приступ Куриру и Еспресу преко ВотР2</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sns-botovi-imali-pristup-kuriru-i-espresu/" />
+  <summary type="text">Датум: 2019-09-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/f3e19a02</id>
+  <title>Догађај у повезаном предмету: Castle: BIRN-ово праћење координисаних активности интернет тима.: BIRN је током неколико месеци пратио приступ апликацији Castle и известио о координисаним активностима корисника широм Србије.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-castle-network-2019-2020?dogadjaj=0" />
+  <summary type="text">Датум: 2019. Извор: Balkan Investigative Reporting Network (BIRN).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-facebook/d2970f0d</id>
+  <title>Догађај у повезаном предмету: СНС и координисане онлајн кампање: БИРН наводи да је током више месеци 2019. посматрао како се стотине корисника пријављују у апликацију Касл и објављују садржаје у корист СНС-а и против њених п…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/onlajn-kampanje?dogadjaj=0" />
+  <summary type="text">Датум: 2019. Извор: Балканска истраживачка мрежа (БИРН), Balkan Insight.</summary>
+ </entry>
+</feed>

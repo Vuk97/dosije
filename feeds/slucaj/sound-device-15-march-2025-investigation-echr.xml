@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/sound-device-15-march-2025-investigation-echr.xml</id>
+ <title>Досије: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/sound-device-15-march-2025-investigation-echr.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/f194da5b</id>
+  <title>Нов догађај у предмету: Рок у ком Влада Србије, према Времену, треба Европском суду да достави изјашњење о представци.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=5" />
+  <summary type="text">Датум: 2027-01-15. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/5c8753ea</id>
+  <title>Нов догађај у предмету: Према Времену, шест организација цивилног друштва затражило је од Врховног јавног тужилаштва хитну одлуку о наставку гоњења и предложило да предмет преузме ТОК.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/9afec633</id>
+  <title>Нов догађај у предмету: Према Времену, Европски суд за људска права доставио је Влади Србије представку 35 учесника протеста и затражио чињенице и писана запажања до 15. јануара 2027.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-20. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/a383e72d</id>
+  <title>Нов догађај у предмету: Према Времену, комисија Врховног јавног тужилаштва у извештају је утврдила пропусте ВЈТ-а у Београду у овом предмету и предложила испитивање одговорности посту…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-10. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/2a4117ce</id>
+  <title>Нов догађај у предмету: Према N1 и Времену, Више јавно тужилаштво у Београду предмет је окончало службеном белешком, иако је, према тим изворима, саслушано више од 150 сведока; оштеће…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=1" />
+  <summary type="text">Датум: 2026-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/0b7a4345</id>
+  <title>Нов догађај у предмету: Према N1, током великог протеста у Београду учесници су пријавили тегобе које повезују са звучним уређајем, а тадашњи председник Вучић исте вечери је такве опт…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr?dogadjaj=0" />
+  <summary type="text">Датум: 2025-03-15. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/sound-device-15-march-2025-investigation-echr/9535fe8f</id>
+  <title>Стање предмета: Поступак пред Европским судом за људска права; Влада треба да се изјасни до 15. јануара 2027. Одлука о наставку домаће истраге није објављена.</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sound-device-15-march-2025-investigation-echr" />
+  <summary type="text">Датум: 2026-11-23.</summary>
+ </entry>
+</feed>

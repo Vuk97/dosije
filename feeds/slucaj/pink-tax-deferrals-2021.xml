@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/pink-tax-deferrals-2021.xml</id>
+ <title>Досије: Репрограми пореског дуга фирми Жељка Митровића</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/pink-tax-deferrals-2021.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/7bfe77d1</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, Пинку је одложено плаћање дуга од 389,1 милиона динара на 60 рата; Пореска управа годинама није достављала уговоре, па критеријуми нису познати.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=3" />
+  <summary type="text">Датум: 2016-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/56c8a8c3</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, плаћање новог дуга ТВ Пинк од 197,5 милиона динара одложено је на 12 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=2" />
+  <summary type="text">Датум: 2014-10. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/91e75bf3</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, нови споразум омогућио је Пинку да 705,01 милиона динара пореског дуга плати у 15 рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=1" />
+  <summary type="text">Датум: 2013-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/a3b5d905</id>
+  <title>Нов догађај у предмету: Према ЦИНС-у, ТВ Пинк је са Пореском управом потписала споразум да дуг од 231,2 милиона динара плати у шест рата.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=0" />
+  <summary type="text">Датум: 2012-03. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/8f1d787e</id>
+  <title>Нов догађај у предмету: ЦИНС је објавио да су фирмама одложени порески дугови у укупном износу од око 35,6 милиона динара.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=5" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/a2785cfc</id>
+  <title>Нов догађај у предмету: Према записницима и уговорима које је прегледао ЦИНС, две фирме су дуг требало да отплаћују у 24 једнаке месечне рате.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021?dogadjaj=4" />
+  <summary type="text">Датум: 2021-02. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/pink-tax-deferrals-2021/ef37a7c0</id>
+  <title>Стање предмета: Документовани репрограми према извештају ЦИНС-а; услови и стање отплате делом нису откривени</title>
+  <updated>2021-05-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/pink-tax-deferrals-2021" />
+  <summary type="text">Датум: 2021-05-20.</summary>
+ </entry>
+</feed>

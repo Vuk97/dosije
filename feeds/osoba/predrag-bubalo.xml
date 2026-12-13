@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/predrag-bubalo.xml</id>
+ <title>Досије: Предраг Бубало</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/predrag-bubalo.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/predrag-bubalo" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/f178b19a</id>
+  <title>Догађај у повезаном предмету: Предмет продаје државних акција Луке Београд: РТС је известио да је Апелациони суд потврдио друго ослобађање.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/luka-beograd-share-sale?dogadjaj=2" />
+  <summary type="text">Датум: 2021-10-26. Извор: Radio Television of Serbia (RTS) / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/89c7dc73</id>
+  <title>Нов извор: Бубало правоснажно ослобођен оптужби око приватизације Луке Београд</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://rts.rs/vesti/hronika/4565245/bubalo-luka-beograd-oslobodjen-apelacioni-sud.html" />
+  <summary type="text">Датум: 2021-10-26. Извор: Radio Television of Serbia (RTS) / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/dd50abaf</id>
+  <title>Нов извор: Dosije „Luka Beograd”: Od prve tužbe do oslobađajuće presude</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/dosije-luka-beograd-od-prve-tuzbe-do-oslobadjajuce-presude/" />
+  <summary type="text">Датум: 2020-01-20. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/d1b0c9be</id>
+  <title>Нов извор: Luka Beograd: Bubalo ponovo oslobođen</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/luka-beograd-bubalo-ponovo-osloboden/" />
+  <summary type="text">Датум: 2020-01-10. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/a797a80b</id>
+  <title>Догађај у повезаном предмету: Предмет продаје државних акција Луке Београд: После поновљеног суђења, првостепени суд је поново ослободио Бубала и још седам особа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/luka-beograd-share-sale?dogadjaj=1" />
+  <summary type="text">Датум: 2020-01-10. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/predrag-bubalo/9858e39d</id>
+  <title>Догађај у повезаном предмету: Предмет продаје државних акција Луке Београд: Ворлдфин је купио државне акције Луке Београд; тужилаштво је касније тврдило да су продате испод тржишне цене.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/luka-beograd-share-sale?dogadjaj=0" />
+  <summary type="text">Датум: 2005. Извор: BIRN Serbia.</summary>
+ </entry>
+</feed>

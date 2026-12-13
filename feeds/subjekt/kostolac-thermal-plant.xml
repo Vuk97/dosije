@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/kostolac-thermal-plant.xml</id>
+ <title>Досије: Термоелектрана „Костолац Б“</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/kostolac-thermal-plant.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/kostolac-thermal-plant" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/d36a4ef2</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: TOK је затражио рок за дораду оптужнице.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=4" />
+  <summary type="text">Датум: 2025-12-15. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/2bfb9359</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Врховни суд је одредио надлежност Специјалног суда.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=3" />
+  <summary type="text">Датум: 2025-11-06. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/e8b1f15f</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Комесар је отворио проверу околности премештаја.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=2" />
+  <summary type="text">Датум: 2023-03-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/47b0aa90</id>
+  <title>Нов извор: Šta se zna o slučaju EPS zbog kog su navodno smenjene tužiteljke u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/tuzilastvo-korupcija-srbija-elektroprivreda/32290502.html" />
+  <summary type="text">Датум: 2023-02-27. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/c4c84dfd</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Полиција је објавила хапшење шест особа због сумње на малверзације око наводно неизграђене пруге; уследиле су јавне тврдње и деманти о промени тужитељки…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=1" />
+  <summary type="text">Датум: 2023-02-22. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/d938f2e6</id>
+  <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Савовић је премештена после хапшења; она и тужилаштво различито су описали повод и процедуру.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-kostolac-industrial-railway?dogadjaj=0" />
+  <summary type="text">Датум: 2023-02. Извор: Радио-телевизија Србије (РТС).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/4e0a5d5c</id>
+  <title>Нов извор: Vrhovni sud utvrdio koje tužilaštvo je nadležno za slučaj zloupotreba u EPS-u, da li će uskoro biti optužnice?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/eps-nadleznima-dostavio-dokaze-o-poslovima-gradnje-pruge-kod-kostolca-u-kojima-je-ostecen-pre-pet-i-po-godina-sudenja-jos-nema" />
+  <summary type="text">Датум није наведен. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/5fb7279e</id>
+  <title>Чланак у архиви: Pravo građana na zdravu životnu sredinu je pravo garantovano Ustavom Srbije</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/studentska-lista-ima-plan-za-zivotnu-sredinu/" />
+  <summary type="text">Датум: 2026-10-22. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/e164dc72</id>
+  <title>Чланак у архиви: OTKRIVAMO Deo novog bloka termoelektrane Kostolac B radi bez upotrebne dozvole: Odbijeni četvrti put</title>
+  <updated>2025-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-deo-novog-bloka-termoelektrane-kostolac-b-radi-bez-upotrebne-dozvole-odbijeni-cetvrti-put/" />
+  <summary type="text">Датум: 2025-07-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/110bb92a</id>
+  <title>Чланак у архиви: Dok građani udišu loš vazduh, rešenja za zagađenje ne daju rezultate</title>
+  <updated>2020-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/dok-gradjani-udisu-los-vazduh-resenja-za-zagadjenje-ne-daju-rezultate/" />
+  <summary type="text">Датум: 2020-10-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kostolac-thermal-plant/c665a563</id>
+  <title>Чланак у архиви: Termoelektrana ne može imati pozitivne efekte na životnu sredinu</title>
+  <updated>2016-07-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/termoelektrana-ne-moze-imati-pozitivne-efekte-na-zivotnu-sredinu/" />
+  <summary type="text">Датум: 2016-07-26. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>
