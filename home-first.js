@@ -9,119 +9,111 @@
   let appPromise;
   let searchRequested = false;
 
-  const profileDescriptors = [
-    {id:'goran-vesic', option:'profile-relations', marker:'dosije-profile-relations-sha256', asset:'goran-vesic-relations.json'},
-    {id:'milos-vucevic', option:'profile-relations-vucevic', marker:'dosije-profile-relations-vucevic-sha256', asset:'milos-vucevic-relations.json'},
-  ];
-  const isProfile = id => location.hash.split('?')[0] === '#/osoba/' + id;
-  const profileOptIn = () => globalThis.crypto?.subtle && profileDescriptors.find(({id,option}) =>
-    isProfile(id) && new URLSearchParams(location.search).get(option) === '1');
-  async function routeSlice(profile, pin) {
-    try {
-      const response = await fetch(profile.asset, {mode:'same-origin', redirect:'error'});
-      if (!response.ok) return null;
-      const bytes = await response.arrayBuffer();
-      const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-      if (hash !== pin) return null;
-      const part = JSON.parse(new TextDecoder().decode(bytes));
-      if (part.schema!==1 || part.profile!==profile.id || !/^[a-f0-9]{64}$/.test(part.revision) || !/^[a-f0-9]{64}$/.test(part.fullSha256) ||
-          !Array.isArray(part.relations) || !part.relations.every(r=>r && (r.from===part.profile || r.to===part.profile))) return null;
-      return part;
-    } catch { return null; }
-  }
-  const caseDescriptor = new Map([
-    ['jovanjica', {key:'caseBootstrap', marker:'dosije-case-bootstrap'}],
-    ['expo-procurement-disclosure', {key:'caseBootstrapExpo', marker:'dosije-case-bootstrap-expo'}],
-    ['krusik', {key:'caseBootstrapKrusik', marker:'dosije-case-bootstrap-krusik'}],
-  ]);
-  const caseHash = id => '#/slucaj/' + id;
-  const caseEnabled = id => document.querySelector('meta[name="'+caseDescriptor.get(id).marker+'"][content="1"]');
-  const caseEntry = () => [...caseDescriptor.keys()].find(id => location.hash === caseHash(id));
-  const bootSchema = 'dosije.case-bootstrap.v1';
   const hex = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
-  async function initialCaseSnapshot(caseId) {
-    if (location.hash !== caseHash(caseId) || !caseEnabled(caseId)) return null;
+  const entryRoute = () => location.hash.match(/^#\/((?:slucaj|subjekt|osoba)\/[a-zA-Z0-9][a-zA-Z0-9._~-]*)$/)?.[1];
+  const hasWorkbench = () => localStorage.getItem('dosije.workspace.v1');
+  const count = value => Number.isSafeInteger(value) && value >= 0;
+  const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+  const immutable = path => typeof path === 'string' && /^route-slices\/([a-f0-9]{64})\.json(?:\.gz)?$/.exec(path);
+  async function json(url) {
+    const response = await fetch(url,{cache:'no-store',mode:'same-origin',redirect:'error'});
+    if (!response.ok) throw new Error(url + ' unavailable');
+    return response.json();
+  }
+  const routeByteCap = 25000000;
+  async function readCapped(stream, cap=routeByteCap) {
+    if (!stream?.getReader) throw new Error('route body not readable');
+    const reader = stream.getReader();
+    const chunks = [];
+    let size = 0;
     try {
-      if (localStorage.getItem('dosije.workspace.v1') || !globalThis.crypto?.subtle) return null;
-      const getVersion = async () => {
-        const response = await fetch('data-version.json', {cache:'no-store'});
-        if (!response.ok) throw new Error('case bootstrap version unavailable');
-        return response.json();
-      };
-      const key = caseDescriptor.get(caseId).key;
-      const v = await getVersion(), seal = v[key];
-      if (seal?.schema !== bootSchema || seal.caseId !== caseId ||
-          ![seal.sha256,v.revision,v.coreSha256,v.relationsSha256].every(hex)) return null;
-      const response = await fetch('case-bootstrap/' + seal.sha256 + '.json');
-      if (!response.ok) return null;
-      const raw = await response.arrayBuffer();
-      if (raw.byteLength > 25000000) return null;
-      const actual = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', raw)), b => b.toString(16).padStart(2,'0')).join('');
-      if (actual !== seal.sha256) return null;
-      const slice = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));
-      const latest = await getVersion();
-      if (location.hash !== caseHash(caseId) || localStorage.getItem('dosije.workspace.v1') ||
-          ['revision','coreSha256','relationsSha256'].some(k => latest[k] !== v[k] || slice[k] !== v[k]) ||
-          latest[key]?.schema !== bootSchema || latest[key]?.caseId !== seal.caseId ||
-          latest[key]?.sha256 !== seal.sha256 || slice.schema !== bootSchema || slice.caseId !== seal.caseId ||
-          slice.data?.meta?.revision !== v.revision || !Number.isSafeInteger(slice.people) || slice.people < 0 ||
-          !['cases','entities','sources','relations'].every(k => Array.isArray(slice.data[k])) || slice.data.relations.length ||
-          slice.data.cases.filter(c => c?.id === slice.caseId).length !== 1) return null;
-      return slice;
+      while (true) {
+        const {done,value} = await reader.read();
+        if (done) break;
+        if (!(value instanceof Uint8Array) || size + value.byteLength > cap) {
+          reader.cancel().catch(()=>{});
+          throw new Error('route body too large');
+        }
+        size += value.byteLength;
+        chunks.push(value);
+      }
+    } finally {reader.releaseLock();}
+    const bytes = new Uint8Array(size);
+    let offset = 0;
+    for (const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.byteLength;}
+    return bytes;
+  }
+  async function immutableJSON(path,digest) {
+    const response = await fetch(path,{mode:'same-origin',redirect:'error'});
+    if (!response.ok) throw new Error(path + ' unavailable');
+    const raw = await readCapped(response.body);
+    const actual = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)), b=>b.toString(16).padStart(2,'0')).join('');
+    if (actual !== digest) throw new Error(path + ' digest mismatch');
+    const decoded=path.endsWith('.gz') ? await readCapped(
+      new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))) : raw;
+    return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(decoded));
+  }
+  async function initialRouteSnapshot(route) {
+    try {
+      if (hasWorkbench() || !globalThis.crypto?.subtle) return null;
+      const [version,index] = await Promise.all([json('data-version.json'),json('route-slices/index.json')]);
+      const path = object(index?.entries) && Object.hasOwn(index.entries,route) ? index.entries[route] : null;
+      const routeMatch = immutable(path), sharedMatch = immutable(index?.shared);
+      if (!routeMatch || !sharedMatch || route !== entryRoute() || index.revision !== version.revision ||
+          ![version.revision,version.coreSha256,version.relationsSha256].every(hex)) return null;
+      const [slice,shared] = await Promise.all([immutableJSON(path,routeMatch[1]),immutableJSON(index.shared,sharedMatch[1])]);
+      const latest = await json('data-version.json');
+      if (route !== entryRoute() || hasWorkbench() || slice?.route !== route ||
+          ['revision','coreSha256','relationsSha256'].some(k=>latest[k] !== version[k]) ||
+          slice.revision !== latest.revision || shared?.revision !== latest.revision ||
+          ![shared.caseCount,shared.people].every(count) ||
+          (Object.hasOwn(slice,'people') && !count(slice.people)) ||
+          !object(slice.core) || !object(shared.core) ||
+          !['cases','entities','sources'].every(k=>Array.isArray(slice.core[k])) ||
+          ['cases','entities','sources','relations'].some(k=>Object.hasOwn(shared.core,k)) ||
+          Object.keys(slice.core).some(k=>Object.hasOwn(shared.core,k)) ||
+          !Array.isArray(slice.relations)) return null;
+      const data = {...shared.core,...slice.core,relations:slice.relations};
+      if (data.meta?.revision !== latest.revision) return null;
+      const [family,id] = route.split('/');
+      const rows = family === 'slucaj' ? data.cases : data.entities;
+      if (rows.filter(row=>row?.id === id).length !== 1) return null;
+      return {data,stamp:Object.freeze({route,revision:latest.revision,coreSha256:latest.coreSha256,
+        relationsSha256:latest.relationsSha256, people:slice.people??shared.people, caseCount:shared.caseCount,
+        registryFooter:slice.registryFooter??shared.registryFooter})};
     } catch { return null; }
   }
-  function loadScript(inert, expectedSha) {
-    return new Promise((resolve, reject) => {
+
+  async function loadScopedOrFull(load) {
+    const route = entryRoute();
+    if (route) {
+      const snapshot = await initialRouteSnapshot(route);
+      if (snapshot && route === entryRoute()) {
+        window.DOSIJE_DATA = snapshot.data;
+        window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
+        return load(true);
+      }
+    }
+    return load(false);
+  }
+
+  function loadApp() {
+    if (appPromise) return appPromise;
+    // Dynamic classic scripts default to async. Setting async=false before insertion
+    // preserves dependency order while letting browsers fetch the files in parallel.
+    const assets = [...scripts.content.querySelectorAll('script[src]')];
+    const load = scoped => Promise.all(assets.filter(inert=>!scoped || !/^(data-core|data-relations)\.js$/.test(inert.getAttribute('src'))).map(inert => new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.async = false;
-      if(expectedSha)script.integrity='sha256-'+btoa(expectedSha.match(/../g).map(h=>String.fromCharCode(parseInt(h,16))).join(''));
       script.src = inert.getAttribute('src');
       script.onload = resolve;
       script.onerror = () => {
         if (/^(data-core|data-relations|app)\.js$/.test(inert.getAttribute('src'))) reject(new Error(script.src));
-        else resolve();
+        else resolve(); // Keep original behavior for optional views whose assets are absent.
       };
       document.head.appendChild(script);
-    });
-  }
-  async function loadScopedOrFull() {
-    const assets = [...scripts.content.querySelectorAll('script[src]')];
-    const entry = caseEntry();
-    const caseEligible = entry && caseEnabled(entry);
-    if (caseEligible) {
-      const snapshot = await initialCaseSnapshot(entry);
-      if (snapshot) {
-        window.DOSIJE_DATA = snapshot.data;
-        window.DOSIJE_EXACT_CASE = {caseId:snapshot.caseId, people:snapshot.people, registryFooter:snapshot.registryFooter};
-        return Promise.all(assets.filter(el => !/^(data-core|data-relations)\.js$/.test(el.getAttribute('src'))).map(asset=>loadScript(asset)));
-      }
-      return Promise.all(assets.map(asset=>loadScript(asset)));
-    }
-    const profile=profileOptIn();
-    const pin=profile && document.querySelector('meta[name="'+profile.marker+'"]')?.content;
-    if (!hex(pin)) return Promise.all(assets.map(asset=>loadScript(asset)));
-    const core = assets.find(el=>el.getAttribute('src')==='data-core.js');
-    const relations = assets.find(el=>el.getAttribute('src')==='data-relations.js');
-    if (!core || !relations) return Promise.all(assets.map(asset=>loadScript(asset)));
-    const part = await routeSlice(profile,pin);
-    const isSlicedPerson = () => isProfile(profile.id);
-    const registryFooter=hex(part?.registryFooter?.coreSha256)?part.registryFooter:null;
-    try{await loadScript(core,registryFooter?.coreSha256);}
-    catch{
-      if(!registryFooter)throw new Error('core unavailable');
-      return Promise.all(assets.map(asset=>loadScript(asset)));
-    }
-    const D=window.DOSIJE_DATA;
-    if (part && isSlicedPerson() && D?.meta?.revision===part.revision) {
-      D.relations=part.relations;
-      window.DOSIJE_RELATION_SLICE=Object.freeze({profile:profile.id,isSlicedPerson,fullSha256:part.fullSha256,revision:part.revision,registryFooter});
-      return Promise.all(assets.filter(el=>el!==core&&el!==relations).map(asset=>loadScript(asset)));
-    }
-    return Promise.all(assets.filter(el=>el!==core).map(asset=>loadScript(asset)));
-  }
-  function loadApp() {
-    if (appPromise) return appPromise;
-    appPromise = loadScopedOrFull().then(() => {
+    })));
+    appPromise = loadScopedOrFull(load).then(() => {
       if (searchRequested && isHome()) {
         const opener = container.querySelector('.world-search[data-action="search"]')
           || container.querySelector('button[data-action="search"]');

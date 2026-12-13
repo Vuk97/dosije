@@ -14,59 +14,14 @@
     if(atlasModelCache.revision!==D.meta.revision)atlasModelCache={revision:D.meta.revision,model:TERR.compute(D)};
     return atlasModelCache.model;
   }
-  let profileSlice=window.DOSIJE_RELATION_SLICE||null;
-  if(profileSlice)delete window.DOSIJE_RELATION_SLICE;
-  let profileRelationsRequest=null;
-  let profileRegistryFooter=null;
-  let profileRegistryFooterRejected=false;
-  async function ensureFullProfileRelations(){
-    if(!profileSlice)return true;
-    if(!profileRelationsRequest){
-      const stamp=profileSlice;
-      profileRelationsRequest=(async()=>{
-        try{
-          const response=await fetch('data-relations.js',{mode:'same-origin',redirect:'error'});
-          if(!response.ok)return false;
-          const bytes=await response.arrayBuffer();
-          const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-          if(digest!==stamp.fullSha256 || D.meta.revision!==stamp.revision)return false;
-          const raw=new TextDecoder().decode(bytes),prefix='window.DOSIJE_DATA.relations = ';
-          if(!raw.startsWith(prefix))return false;
-          const rows=JSON.parse(raw.slice(prefix.length).trim().replace(/;$/,''));
-          if(!Array.isArray(rows))return false;
-          D.relations=rows;
-          actorMetricsIndex=null;
-          atlasModelCache={revision:null,model:null};
-          registryAssetIndexCache={revision:null,index:null};
-          profileSlice=null;profileRegistryFooter=null;
-          return true;
-        }catch{return false;}
-      })().finally(()=>{profileRelationsRequest=null;});
-    }
-    return profileRelationsRequest;
-  }
-  let profileRouteStatus=0;
-  function renderWithCompleteProfileRelations(scroll){
-    const serial=++profileRouteStatus;
-    app.replaceChildren();
-    const status=document.createElement('p');status.setAttribute('role','status');
-    status.textContent='Учитавају се потпуни односи…';app.append(status);
-    void ensureFullProfileRelations().then(ok=>{
-      if(serial!==profileRouteStatus)return;
-      if(ok){render(scroll);maybeRefreshWholeRegistry();return;}
-      status.textContent='Потпуни односи нису потврђени. Освежите страницу и покушајте поново.';
-    });
-  }
-  let exactCase = window.DOSIJE_EXACT_CASE || null;
+  let routeSlice = window.DOSIJE_ROUTE_SLICE || null;
   let refreshFlight = null;
-  let caseHydration = null;
+  let sliceHydration = null;
   async function performVisibleRefresh(force){
     if(!force&&(document.hidden||document.querySelector('dialog[open]')))return false;
     try{
       const versionResponse=await fetch('data-version.json',{cache:'no-store'});if(!versionResponse.ok)return false;
       const version=await versionResponse.json();if(!version.revision||(!force&&version.revision===D.meta.revision)||!version.coreSha256||!version.relationsSha256)return;
-      if(profileSlice&&!force&&(document.hidden||document.querySelector('dialog[open]')))return false;
-      if(profileSlice&&!await ensureFullProfileRelations())return false;
       const [coreResponse,relationsResponse]=await Promise.all([fetch('data-core.js'),fetch('data-relations.js')]);
       if(!coreResponse.ok||!relationsResponse.ok)return;
       const [coreRaw,relationsRaw]=await Promise.all([coreResponse.text(),relationsResponse.text()]);
@@ -86,12 +41,12 @@
       const nextE=new Map(next.entities.map(e=>[e.id,e])),nextC=new Map(),nextS=new Map(next.sources.map(s=>[s.id,s]));
       next.cases.forEach(c=>{nextC.set(c.id,c);nextE.set(c.id,{id:c.id,type:'case',name:c.title,role:c.status.label,bio:c.summary,sourceIds:c.sourceIds,timeline:c.events});});
       if(!force&&(document.hidden||document.querySelector('dialog[open]')))return false;
-      Object.assign(D,next);actorMetricsIndex=null;E.clear();C.clear();S.clear();
+      Object.assign(D,next);actorMetricsIndex=null;atlasModelCache={revision:null,model:null};registryAssetIndexCache={revision:null,index:null};E.clear();C.clear();S.clear();
       for(const [id,record] of nextE)E.set(id,record);for(const [id,record] of nextC)C.set(id,record);for(const [id,record] of nextS)S.set(id,record);
       for(const record of registryEnrichments.values())installRegistryGraph(record);
       if(wholeRegistryPayload)installWholeRegistryGraph(wholeRegistryPayload);
-      exactCase=null;
-      delete window.DOSIJE_EXACT_CASE;
+      routeSlice=null;
+      delete window.DOSIJE_ROUTE_SLICE;
       if(!force)render(false);
       return true;
     }catch{return false;}
@@ -101,20 +56,20 @@
     refreshFlight=performVisibleRefresh(force).finally(()=>{refreshFlight=null;});
     return refreshFlight;
   }
-  function hydrateCase(){
-    if(!exactCase)return Promise.resolve(true);
-    if(!caseHydration)caseHydration=refreshVisibleData(true).finally(()=>{caseHydration=null;});
-    return caseHydration;
+  function hydrateRouteSlice(){
+    if(!routeSlice)return Promise.resolve(true);
+    if(!sliceHydration)sliceHydration=refreshVisibleData(true).finally(()=>{sliceHydration=null;});
+    return sliceHydration;
   }
-  function caseSliceRoute(){
-    if(!exactCase)return false;
-    const base='#/slucaj/'+exactCase.caseId;
-    return location.hash===base || location.hash.startsWith(base)&&/^\?dogadjaj=(?:0|[1-9][0-9]*)$/.test(location.hash.slice(base.length));
+  function activeSliceRoute(){
+    if(!routeSlice)return false;
+    const base='#/'+routeSlice.route;
+    return location.hash===base || routeSlice.route.startsWith('slucaj/')&&location.hash.startsWith(base)&&/^\?dogadjaj=(?:0|[1-9][0-9]*)$/.test(location.hash.slice(base.length));
   }
-  function caseIntentStatus(anchor,message){
+  function sliceIntentStatus(anchor,message){
     const next=anchor.nextElementSibling;
-    const node=next?.matches('[data-case-intent-status]')?next:document.createElement('span');
-    if(!node.isConnected){node.dataset.caseIntentStatus='';node.setAttribute('role','status');anchor.after(node);}
+    const node=next?.matches('[data-slice-intent-status]')?next:document.createElement('span');
+    if(!node.isConnected){node.dataset.sliceIntentStatus='';node.setAttribute('role','status');anchor.after(node);}
     node.textContent=message;
     return node;
   }
@@ -358,7 +313,7 @@
     scheduleNavigation();
   const nav = [['','ПОЧЕТНА'],['ljudi','ЉУДИ'],['subjekti','ОРГАНИЗАЦИЈЕ'],['slucajevi','ПРЕДМЕТИ'],['trag','ИСТРАЖИ'],['mediji','МЕДИЈИ'],['arhiva','АРХИВА']];
   const more = [['novac','Новац'],['imovina','Имовина'],['opstine','Општине'],['mreza','Мрежа веза'],['hronologija','Хронологија'],['signali','Питања'],['tragovi','Предлози веза'],['istrazivanje','Истраживање'],['izvori','Извори'],['nalazi','Сумње и налази'],['optuzeni','Јавна одговорност'],['registar','Регистар'],['revizija','Ревизија'],['radni-sto','Мој радни сто'],['doprinesi','Допринеси']];
-    return `<header class="global-shell"><div class="global-top"><a class="global-brand" href="#/" aria-label="Досије, насловна">досије<b>.</b></a><div class="global-actions"><button type="button" class="global-search" data-action="search" aria-label="Претражи базу">${icon('search',17)}<span>Претрага</span></button><a class="global-workspace" href="#/radni-sto">Радни сто <span>${workspace.saved.length}</span></a><button type="button" class="global-script" data-action="script" aria-label="Промени писмо">${workspace.script==='lat'?'ЋИР':'LAT'}</button></div></div><nav class="global-navigation" aria-label="Главна навигација"><div class="global-links">${[...nav,...more].map(([path,label])=>`<a class="${section===path?'active':''}" ${section===path?'aria-current="page"':''} href="#/${path}">${label}</a>`).join('')}<button type="button" data-action="add">Додај извор</button><a href="#/metodologija">О пројекту</a><a href="https://github.com/Vuk97/dosije" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/Vuk97/dosije/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Како допринети ↗</a></div><details class="global-more"><summary>ЈОШ <span aria-hidden="true">▾</span></summary><div class="global-more-menu"></div></details></nav></header><main id="main" class="wrap" tabindex="-1">${content}</main><footer class="wrap"><div class="site-footer"><div class="footer-top"><a class="footer-brand" href="#/">досије<span>.</span></a><p>Јавност има право да зна.</p><div class="footer-links"><a href="#/radni-sto">Мој радни сто <span class="inline-count">${workspace.saved.length}</span></a><a href="#/metodologija">Методологија</a><a href="#/zasluge">Фотографије</a><a href="#/pravno">Правна напомена и приватност</a><a href="https://github.com/Vuk97/dosije" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/Vuk97/dosije/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Како допринети</a></div></div><div class="footer-bottom"><span data-registry-footer>${editionFooter(exactCase?.registryFooterPeople??exactCase?.people??profileRegistryFooter?.people??D.entities.filter(e=>e.type==='person').length)}</span><span>Датум извора одређује шта знамо. Непознат исход остаје непознат.</span></div></div></footer>`;
+    return `<header class="global-shell"><div class="global-top"><a class="global-brand" href="#/" aria-label="Досије, насловна">досије<b>.</b></a><div class="global-actions"><button type="button" class="global-search" data-action="search" aria-label="Претражи базу">${icon('search',17)}<span>Претрага</span></button><a class="global-workspace" href="#/radni-sto">Радни сто <span>${workspace.saved.length}</span></a><button type="button" class="global-script" data-action="script" aria-label="Промени писмо">${workspace.script==='lat'?'ЋИР':'LAT'}</button></div></div><nav class="global-navigation" aria-label="Главна навигација"><div class="global-links">${[...nav,...more].map(([path,label])=>`<a class="${section===path?'active':''}" ${section===path?'aria-current="page"':''} href="#/${path}">${label}</a>`).join('')}<button type="button" data-action="add">Додај извор</button><a href="#/metodologija">О пројекту</a><a href="https://github.com/Vuk97/dosije" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/Vuk97/dosije/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Како допринети ↗</a></div><details class="global-more"><summary>ЈОШ <span aria-hidden="true">▾</span></summary><div class="global-more-menu"></div></details></nav></header><main id="main" class="wrap" tabindex="-1">${content}</main><footer class="wrap"><div class="site-footer"><div class="footer-top"><a class="footer-brand" href="#/">досије<span>.</span></a><p>Јавност има право да зна.</p><div class="footer-links"><a href="#/radni-sto">Мој радни сто <span class="inline-count">${workspace.saved.length}</span></a><a href="#/metodologija">Методологија</a><a href="#/zasluge">Фотографије</a><a href="#/pravno">Правна напомена и приватност</a><a href="https://github.com/Vuk97/dosije" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/Vuk97/dosije/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Како допринети</a></div></div><div class="footer-bottom"><span data-registry-footer>${editionFooter(routeSlice?.people??D.entities.filter(e=>e.type==='person').length)}</span><span>Датум извора одређује шта знамо. Непознат исход остаје непознат.</span></div></div></footer>`;
   }
   function legacyHome() {
     const focus = ['novi-sad','24-stana','onlajn-kampanje'].map(id=>C.get(id));
@@ -369,7 +324,7 @@
     return `<svg width="100%" height="100%" viewBox="0 0 360 245" aria-hidden="true"><path d="M180 120 73 58M180 120 280 57M73 58 70 189M280 57 288 190" fill="none" stroke="#aaa99a" stroke-width="1"/>${positions.map(([x,y,id],i)=>{const e=E.get(id);return `<defs><clipPath id="mini-${i}"><circle cx="${x}" cy="${y}" r="${i===0?27:21}"/></clipPath></defs>${e.image?`<image href="${e.image}" x="${x-30}" y="${y-30}" width="60" height="70" style="filter:grayscale(1)" preserveAspectRatio="xMidYMid meet"/>`:`<rect x="${x-17}" y="${y-17}" width="34" height="34" fill="#636755"/>`}<text x="${x}" y="${y+42}" text-anchor="middle" style="font:9px var(--sans);fill:var(--muted)">${esc(e.name)}</text>`}).join('')}</svg>`;
   }
   function editionFooter(people){
-    return `Пилот издање · ${people} особа · ${D.cases.length} случајева · Избор извора је делимичан.`;
+    return `Пилот издање · ${people} особа · ${routeSlice?.caseCount??D.cases.length} случајева · Избор извора је делимичан.`;
   }
   function refreshRegistryHomeCoverage(){
     if(!document.getElementById('registry-home-coverage'))return;
@@ -1462,7 +1417,7 @@
       const credit=D.credits.find(c=>c.id===e.creditId);
       const registry=e.registryRecord;
       const summary=e.registrySummary;
-      const boardLabel=e.id===profileSlice?.profile?profileRegistryFooter?.boardLabel:null;
+      const boardLabel=routeSlice?.route.endsWith('/'+e.id)?D.registryGraph?.roleCategories?.find(x=>x.id==='board')?.label:null;
       const registryLink=registry?`<section class="profile-registry"><h3>Повезано са јавним регистром</h3>${summary?`<p data-profile-registry-label>${esc(personRegistryLabel(e,boardLabel))}</p>`:''}<a href="#/registar-imovine/${esc(registry.kind)}/${esc(registry.id)}">Отвори запис регистра и историју пријава</a><p>Функција у институцији, страначко чланство и власништво су различити односи. Непозната припадност није допуњена претпоставком.</p></section>`:'';
       const card=gameCardHTML(e);
       const tabs=[['relations','Преглед и везе'],...(card?[['map','Мапа и време']]:[]),['dossier','Досије'],['assets','Имовина'],['context','Шири контекст'],['sources','Извори']];
@@ -1557,66 +1512,17 @@
     wholeRegistryLoading=loadWholeRegistry().finally(()=>{wholeRegistryLoading=null;wholeRegistryExplicit=false;});
     return wholeRegistryLoading;
   }
-  async function acceptRegistryFooter(path,response){
-    const current=exactCase, summary=current?.registryFooter;
-    if (wholeRegistryExplicit||!['krusik','expo-procurement-disclosure','jovanjica'].includes(current?.caseId)||!caseSliceRoute()||
-        summary?.path!==path||!Number.isSafeInteger(summary.people)||summary.people<0||
-        !/^[a-f0-9]{64}$/.test(summary.manifestSha256)||!/^[a-f0-9]{64}$/.test(summary.revision)||
-        !globalThis.crypto?.subtle) return false;
-    try {
-      const bytes=await response.clone().arrayBuffer();
-      if(bytes.byteLength>65536)return false;
-      const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-      if(digest!==summary.manifestSha256||JSON.parse(new TextDecoder().decode(bytes)).revision!==summary.revision||
-          exactCase!==current||!caseSliceRoute()||wholeRegistryExplicit)return false;
-      current.registryFooterPeople=summary.people;
-      const span=document.querySelector('[data-registry-footer]');
-      if(span){span.textContent=editionFooter(summary.people);localize(span);}
-      return true;
-    } catch { return false; }
-  }
-  async function acceptProfileRegistryFooter(path,response){
-    const current=profileSlice, summary=current?.registryFooter;
-    if(wholeRegistryExplicit||!current?.isSlicedPerson()||D.meta.revision!==current.revision||
-        summary?.path!==path||!Number.isSafeInteger(summary.people)||summary.people<0||
-        !/^[a-f0-9]{64}$/.test(summary.manifestSha256)||!/^[a-f0-9]{64}$/.test(summary.revision))return false;
-    try{
-      const bytes=await response.clone().arrayBuffer();
-      if(bytes.byteLength>65536)return false;
-      const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-      if(hash!==summary.manifestSha256||profileSlice!==current||!current.isSlicedPerson()||
-          wholeRegistryExplicit||document.hidden||document.querySelector('dialog[open]'))return false;
-      const manifest=JSON.parse(new TextDecoder().decode(bytes));
-      const board=manifest.roleCategories?.filter(x=>x?.id==='board');
-      if(manifest.revision!==summary.revision||board?.length!==1||typeof board[0].label!=='string'||!board[0].label)return false;
-      profileRegistryFooter={people:summary.people,boardLabel:board[0].label};
-      const footer=document.querySelector('[data-registry-footer]');
-      if(footer){footer.textContent=editionFooter(summary.people);localize(footer);}
-      const node=document.querySelector('[data-profile-registry-label]'),actor=E.get(current.profile);
-      if(node&&actor?.registrySummary){node.textContent=personRegistryLabel(actor,board[0].label);localize(node);}
-      return true;
-    }catch{return false;}
-  }
   async function loadWholeRegistry(){
-    if(profileSlice&&(!profileSlice.registryFooter||wholeRegistryExplicit)&&
-        (!wholeRegistryExplicit||!await ensureFullProfileRelations()))return;
-    try{if(!organizationTaxonomyPayload){try{const taxonomyResponse=await fetch(organizationDataUrl('organization-dimensions.json'));if(taxonomyResponse.ok)organizationTaxonomyPayload=prepareOrganizationTaxonomy(await taxonomyResponse.json());}catch{}}const registryFetchOptions=exactCase?.registryFooter||profileSlice?.registryFooter?{cache:'no-store'}:undefined;let response=await fetch(organizationDataUrl('asset-register-graph.json'),registryFetchOptions);if(!response.ok&&response.status!==304&&!registryDataDir){registryDataDir='shared-data/';response=await fetch(organizationDataUrl('asset-register-graph.json'),registryFetchOptions);}if(response.status===304||!response.ok){if(profileSlice?.registryFooter)profileRegistryFooterRejected=true;return;}if(await acceptRegistryFooter(registryDataDir+'asset-register-graph.json',response)||await acceptProfileRegistryFooter(registryDataDir+'asset-register-graph.json',response))return;if(profileSlice&&(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]'))||!await ensureFullProfileRelations()))return;const manifest=await response.json(),version=Array.isArray(manifest.parts)?JSON.stringify([manifest.revision,manifest.roleCategories,manifest.counts,manifest.parts]):manifest.revision;if(version&&version===wholeRegistryVersion)return;const graph=await expandRegistryGraph(manifest);if(!['entities','relations','sources','roleCategories'].every(k=>Array.isArray(graph[k])))return;if(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]')))return;if(exactCase&&!await hydrateCase())return;if(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]')))return;wholeRegistryPayload=graph;wholeRegistryVersion=version;installWholeRegistryGraph(graph,organizationTaxonomyPayload);if(!document.querySelector('dialog[open]')){const active=document.activeElement?.id,results=document.getElementById('directory-results'),route=location.hash.split('/')[1];if(results&&['directory-search','directory-related-query'].includes(active)&&['ljudi','subjekti'].includes(route)){results.innerHTML=route==='ljudi'?peopleResults():entityResults();localize(results);}else render(false);}else wholeRegistryRenderPending=true;}
+    if(routeSlice&&(!wholeRegistryExplicit||!await hydrateRouteSlice()))return;
+    try{if(!organizationTaxonomyPayload){try{const taxonomyResponse=await fetch(organizationDataUrl('organization-dimensions.json'));if(taxonomyResponse.ok)organizationTaxonomyPayload=prepareOrganizationTaxonomy(await taxonomyResponse.json());}catch{}}let response=await fetch(organizationDataUrl('asset-register-graph.json'));if(!response.ok&&response.status!==304&&!registryDataDir){registryDataDir='shared-data/';response=await fetch(organizationDataUrl('asset-register-graph.json'));}if(response.status===304||!response.ok)return;const manifest=await response.json(),version=Array.isArray(manifest.parts)?JSON.stringify([manifest.revision,manifest.roleCategories,manifest.counts,manifest.parts]):manifest.revision;if(version&&version===wholeRegistryVersion)return;const graph=await expandRegistryGraph(manifest);if(!['entities','relations','sources','roleCategories'].every(k=>Array.isArray(graph[k])))return;if(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]')))return;wholeRegistryPayload=graph;wholeRegistryVersion=version;installWholeRegistryGraph(graph,organizationTaxonomyPayload);if(!document.querySelector('dialog[open]')){const active=document.activeElement?.id,results=document.getElementById('directory-results'),route=location.hash.split('/')[1];if(results&&['directory-search','directory-related-query'].includes(active)&&['ljudi','subjekti'].includes(route)){results.innerHTML=route==='ljudi'?peopleResults():entityResults();localize(results);}else render(false);}else wholeRegistryRenderPending=true;}
     catch{}
   }
   // Search snapshots the data already loaded. A registry route or the
   // explicit search expansion can hydrate it; merely opening search cannot.
   const registryLightRoutes=new Set(['','signali','metodologija','arhiva']);
   let wholeRegistryRenderPending=false;
-  let profileRegistryPollSeen=false;
-  function maybeRefreshWholeRegistry(periodic=false){
-    if(periodic&&profileSlice&&(!profileSlice.registryFooter||profileRegistryFooterRejected)){
-      if(document.hidden||document.querySelector('dialog[open]'))return;
-      // The ordinary registry still qualifies on its next visible poll. The
-      // graph version poll itself does not need to fetch unchanged relations.
-      if(!profileRegistryPollSeen){profileRegistryPollSeen=true;return;}
-      if(!profileRelationsRequest)void ensureFullProfileRelations().then(ok=>{if(ok)maybeRefreshWholeRegistry();});
-      return;
-    }
+  function maybeRefreshWholeRegistry(){
+    if(routeSlice)return;
     const route=location.hash.replace(/^#\/?/,'').split(/[/?]/)[0];
     if(!registryLightRoutes.has(route))refreshWholeRegistry();
   }
@@ -4740,18 +4646,18 @@
     localize(status);
   }
   let explicitSearchRegistryLoad=null;
-  let pendingCaseSearch=false;
+  let pendingSliceSearch=false;
   function searchModal(launcher){
-    if(exactCase){
-      if(pendingCaseSearch)return;
-      pendingCaseSearch=true;
+    if(routeSlice){
+      if(pendingSliceSearch)return;
+      pendingSliceSearch=true;
       const at=location.hash,anchor=launcher||document.activeElement;
-      const status=caseIntentStatus(anchor,'Учитавање претраге…');
-      hydrateCase().then(ok=>{
+      const status=sliceIntentStatus(anchor,'Учитавање претраге…');
+      hydrateRouteSlice().then(ok=>{
         if(at!==location.hash){status.remove();return;}
         if(ok){status.remove();searchModal(launcher);}
         else status.textContent='Учитавање претраге није успело. Покушајте поново.';
-      }).finally(()=>{pendingCaseSearch=false;});
+      }).finally(()=>{pendingSliceSearch=false;});
       return;
     }
     const opener=launcher||document.activeElement;const snapshot=createFindSnapshot(D),exact=createFindNumberResolver(D);const dialog=modal(`<div class="search-box">${icon('search',22)}<input id="global-search" type="search" aria-describedby="global-search-status" placeholder="Име, компанија, случај или кључна реч..." aria-label="Претрага имена, описа и метаподатака извора" autocomplete="off"><button data-action="close" aria-label="Затвори">${icon('close',18)}</button></div><h2 id="modal-title" class="sr-only">Претрага базе</h2><p id="global-search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="search-results" id="search-results">${searchResults('',snapshot)}</div><div class="search-foot">Ћирилица и латиница · Имена, описи и метаподаци извора, не пуни текстови или OCR. ${window.DOSIJE_FIND_DOCUMENT_NUMBER?.help||''} ${wholeRegistryPayload?'':'<button type="button" id="global-search-expand">Укључи цео регистар функција (велико преузимање)</button> · '} ${wholeRegistryPayload?'':'<span id="global-search-registry-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span>'} <a id="global-reviewed-search-link" href="#/izvori?reviewed=visual">Претражи јавне сажетке и ограничења прегледаних извора</a> · Esc за затварање</div>`,'search-dialog');const input=document.getElementById('global-search');findSession={dialog,input,snapshot,opener,exact,exactStatus:null};const expand=dialog.querySelector('#global-search-expand');expand?.addEventListener('click',expandGlobalSearch);updateGlobalSearchStatus();input.focus();if(expand&&explicitSearchRegistryLoad)updateGlobalSearchRegistry(findSession,expand,explicitSearchRegistryLoad);}
@@ -5029,17 +4935,15 @@
     const buttons=[...app.querySelectorAll('button[data-scene-event][aria-pressed="true"]')].filter(b=>b.dataset.sceneEvent===String(intent.eventIndex));
     if(buttons.length===1)buttons[0].focus();
   }
-  let pendingCaseRoute=false;
+  let pendingSliceRoute=false;
   function render(scroll=true) {
-    if(profileSlice&&!profileSlice.isSlicedPerson()){renderWithCompleteProfileRelations(scroll);return;}
-    profileRouteStatus++;
-    if(exactCase&&!caseSliceRoute()){
-      if(!pendingCaseRoute){
-        pendingCaseRoute=true;
-        hydrateCase().then(ok=>{
-          pendingCaseRoute=false;
-          if(ok||caseSliceRoute())render(scroll);
-          else app.innerHTML=shell('<p role="status">Учитавање није успело.</p><button type="button" data-action="retry-case-route">Покушајте поново</button>','');
+    if(routeSlice&&!activeSliceRoute()){
+      if(!pendingSliceRoute){
+        pendingSliceRoute=true;
+        hydrateRouteSlice().then(ok=>{
+          pendingSliceRoute=false;
+          if(ok||activeSliceRoute())render(scroll);
+          else app.innerHTML=shell('<p role="status">Учитавање није успело.</p><button type="button" data-action="retry-slice-route">Покушајте поново</button>','');
         });
       }
       return;
@@ -5115,15 +5019,15 @@
     document.title=tr(title)+' | '+tr('Досије');if(scroll)window.scrollTo(0,0);focusReviewedSearchResults();focusSourceEventReference();if(route==='mediji'&&id)window.DOSIJE_MEDIA_PUBLISHER_VIEW?.restoreMonthReturn?.(app);window.DOSSIER_INVESTIGATION_PAGE?.decorateDetails(app,D,location.hash);
   }
   document.addEventListener('click',event=>{
-    if(!exactCase)return;
+    if(!routeSlice)return;
     const action=event.target.closest('[data-action]');
-    const summary=event.target.closest('details[data-case-details] > summary');
-    if(action?.dataset.action==='retry-case-route'){event.preventDefault();event.stopImmediatePropagation();render();return;}
+    const summary=event.target.closest('details[data-case-details] > summary, details[data-profile-details] > summary');
+    if(action?.dataset.action==='retry-slice-route'){event.preventDefault();event.stopImmediatePropagation();render();return;}
     if(!summary&&(!action||['search','script'].includes(action.dataset.action)))return;
     event.preventDefault();event.stopImmediatePropagation();
     const anchor=summary||action, at=location.hash;
-    const status=caseIntentStatus(anchor,'Учитавање…');
-    hydrateCase().then(ok=>{
+    const status=sliceIntentStatus(anchor,'Учитавање…');
+    hydrateRouteSlice().then(ok=>{
       if(ok&&at===location.hash&&anchor.isConnected){status.remove();anchor.click();}
       else if(!ok&&at===location.hash)status.textContent='Учитавање није успело. Покушајте поново.';
     });
