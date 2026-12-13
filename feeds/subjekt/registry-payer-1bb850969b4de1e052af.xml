@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-1bb850969b4de1e052af.xml</id>
+ <title>Досије: Институт за јавно здравље Крагујевац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-1bb850969b4de1e052af.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-1bb850969b4de1e052af" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/f473f48e</id>
+  <title>Чланак у архиви: KRAGUJEVAC: Izvorska voda ni sa jedne od ukupno 11 javnih česama nije ispravna za upotrebu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/srbija/10169275/neispravna-voda-na-javnim-cesmama-u-kragujevcu" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/6ad687d6</id>
+  <title>Чланак у архиви: Kragujevac u problemu! Porazni rezultati analize vode sa 11 javnih česmi, evo šta je bilo</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/srbija/1172582/kragujevac-javne-cesme-analiza" />
+  <summary type="text">Датум: 2026-11-23. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/ee440305</id>
+  <title>Нов извор: Имовина и функције: Dragan Vasiljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42991-dragan-vasiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/aea1aba1</id>
+  <title>Нов извор: Имовина и функције: Gordana Radić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043049-gordana-radic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/a1928ca0</id>
+  <title>Нов извор: Имовина и функције: Olgica Mihaljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043020-olgica-mihaljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/9733a87c</id>
+  <title>Нов извор: Имовина и функције: Jelica Đorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043121-jelica-djorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/9542afe0</id>
+  <title>Нов извор: Имовина и функције: Gordana Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043187-gordana-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/91f344b2</id>
+  <title>Нов извор: Имовина и функције: Jelena Obradović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42723-jelena-obradovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/2a9a2010</id>
+  <title>Нов извор: Имовина и функције: Nevenka Ilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043019-nevenka-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/146d99f4</id>
+  <title>Нов извор: Имовина и функције: Nebojša Ranković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5016365-nebojsa-rankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/d86c11b8</id>
+  <title>Нов извор: Имовина и функције: Mladen Filipović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26389-mladen-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1bb850969b4de1e052af/2149b369</id>
+  <title>Нов извор: Имовина и функције: Dragoljub Đokić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1565-dragoljub-djokic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

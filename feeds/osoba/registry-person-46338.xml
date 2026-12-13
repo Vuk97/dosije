@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-46338.xml</id>
+ <title>Досије: Марко Вуковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-46338.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-46338" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46338/a681a5c2</id>
+  <title>Функција или улога: В.Д. Директора / ЈП за подземну експлоатацију угља Ресавица. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46338-marko-vukovic" />
+  <summary type="text">Датум: 2017-05-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46338/47b83536</id>
+  <title>Нов извор: Имовина и функције: Marko Vuković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46338-marko-vukovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46338/ebb978b7</id>
+  <title>Чланак у архиви: CINS Info kviz #125 - 15.5.2026.</title>
+  <updated>2026-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-125-15-5-2026/" />
+  <summary type="text">Датум: 2026-05-14. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46338/52f9b5ee</id>
+  <title>Чланак у архиви: Ima li rešenja za javno preduzeće čije direktore redovno privode: Subvencije tri puta veće od prihoda, račun blokiran već osmu godinu</title>
+  <updated>2024-06-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ima-li-resenja-za-javno-preduzece-cije-direktore-redovno-privode-subvencije-tri-puta-vece-od-prihoda-racun-blokiran-vec-osmu-godinu/" />
+  <summary type="text">Датум: 2024-06-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46338/98f0ba3b</id>
+  <title>Чланак у архиви: Tužilaštvo podiglo optužnicu: Rudnik Soko u trenutku nesreće radio bez dozvole</title>
+  <updated>2023-08-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/tuzilastvo-podiglo-optuznicu-rudnik-soko-u-trenutku-nesrece-radio-bez-dozvole/" />
+  <summary type="text">Датум: 2023-08-14. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

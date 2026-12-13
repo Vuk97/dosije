@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5022801.xml</id>
+ <title>Досије: Милош Симовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5022801.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5022801" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022801/1a86fcd4</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Краљево. Именовао: Градоначелник.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022801-milos-simovic" />
+  <summary type="text">Датум: 2024-02-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022801/794a4ba0</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Краљево. Именовао: Градоначелник.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022801-milos-simovic" />
+  <summary type="text">Датум: 2023-01-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022801/49a7225a</id>
+  <title>Нов извор: Имовина и функције: Miloš Simović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022801-milos-simovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022801/762aa76e</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2015.</title>
+  <updated>2015-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-i-korupcijom-u-2015/" />
+  <summary type="text">Датум: 2015-12-31. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

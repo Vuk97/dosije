@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-aee2e05816487dac9678.xml</id>
+ <title>Досије: Музеј жртава геноцида</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-aee2e05816487dac9678.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-aee2e05816487dac9678" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-aee2e05816487dac9678/4d9ce08d</id>
+  <title>Чланак у архиви: Dom kulture „Gračanica“ organizuje radionice o Jasenovcu u Šilovu i Lapljem Selu 23. i 24. novembra</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/drustvo/dom-kulture-gracanica-organizuje-radionice-o-jasenovcu-u-silovu-i-lapljem-selu-23-i" />
+  <summary type="text">Датум: 2026-11-22. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-aee2e05816487dac9678/1f9e5aa6</id>
+  <title>Чланак у архиви: Radionice istorije o Jasenovcu naredne sedmice u Šilovu i Lapljem Selu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/drustvo/radionice-istorije-o-jasenovcu-naredne-sedmice-u-silovu-i-lapljem-selu-20-11-2026" />
+  <summary type="text">Датум: 2026-11-20. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-aee2e05816487dac9678/d44d957b</id>
+  <title>Нов извор: Имовина и функције: Veljko Đurić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006130-veljko-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-aee2e05816487dac9678/298b6281</id>
+  <title>Нов извор: Имовина и функције: Nenad Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34600-nenad-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

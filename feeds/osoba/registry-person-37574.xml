@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-37574.xml</id>
+ <title>Досије: Патрик Дрид</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-37574.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-37574" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/771f97fc</id>
+  <title>Функција или улога: Према Времену и Инсајдеру, Савет Факултета спорта и физичког васпитања у Новом Саду на седници 23. новембра разрешио га је функције декана; за в. д. декана иза…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-dif-dekan/" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/61b305eb</id>
+  <title>Нов извор: Патрик Дрид дефинитивно више није декан ДИФ-а</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-dif-dekan/" />
+  <summary type="text">Датум: 2026-11-23. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/d0d1b4d9</id>
+  <title>Нов извор: Усвојен предлог за разрешење декана новосадског ДИФ-а Патрика Дрида</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/usvojen-predlog-za-razresenje-dekana-novosadskog-dif-a-patrika-drida-konacna-odluka-pred-savetom-fakulteta-u-ponedeljak" />
+  <summary type="text">Датум: 2026-11-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/b552119c</id>
+  <title>Функција или улога: Према Инсајдеру, Наставно-научно веће Факултета спорта и физичког васпитања у Новом Саду једногласно је предложило његово разрешење са функције декана.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/usvojen-predlog-za-razresenje-dekana-novosadskog-dif-a-patrika-drida-konacna-odluka-pred-savetom-fakulteta-u-ponedeljak" />
+  <summary type="text">Датум: 2026-11-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/45737e21</id>
+  <title>Чланак у архиви: Patrik Drid definitivno više nije dekan DIF-a</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/patrik-drid-dif-dekan/" />
+  <summary type="text">Датум: 2026-11-23. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/1e5ef7a5</id>
+  <title>Чланак у архиви: "Neshvatanje rektora da nema podršku svog univerziteta": Dejan Madić ostaje na čelu UNS-a uprkos pokušaju smene</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/neshvatanje-rektora-da-nema-podrsku-svog-univerziteta-dejan-madic-ostaje-na-celu-uns-a-uprkos-pokusaju-smene/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/b1d76d26</id>
+  <title>Чланак у архиви: PATRIKU DRIDU ODREĐEN PRITVOR DO 30 DANA: Sud strahuje od uticaja na svedoke i ponavljanja dela</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/patriku-dridu-odredjen-pritvor-do-30-dana-sud-strahuje-od-uticaja-na-svedoke-i-ponavljanja-dela/" />
+  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/ac50d274</id>
+  <title>Чланак у архиви: SLUČAJ NA NOVOSADSKOM DIF-U: Tužilaštvo traži pritvor za Patrika Drida i Nebojšu Maksimovića</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/slucaj-na-novosadskom-dif-u-tuzilastvo-trazi-pritvor-za-patrika-drida-i-nebojsu-maksimovica/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/c3e61107</id>
+  <title>Чланак у архиви: OSIM DRIDA UHAPŠEN I BIVŠI DEKAN DIF-a: Osumnjičeni za zloupotrebu položaja, šteta 19,5 miliona dinara</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/osim-drida-uhapsen-i-bivsi-dekan-dif-a-osumnjiceni-za-zloupotrebu-polozaja-steta-195-miliona-dinara/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/9c927a96</id>
+  <title>Чланак у архиви: POSLE TROČASOVNE SEDNICE U NOVOM SADU: Privedeni dekan Patrik Drid nije smenjen, studenti čekali odluku ispred fakulteta</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/posle-trocasovne-sednice-u-novom-sadu-privedeni-dekan-patrik-drid-nije-smenjen-studenti-cekali-odluku-ispred-fakulteta/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/970c3533</id>
+  <title>Чланак у архиви: NOVO POGLAVLJE SPORA NA NOVOSADSKOM DIF-U: Mediji objavili da je Patrik Drid priveden</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novo-poglavlje-spora-na-novosadskom-dif-u-mediji-objavili-da-je-patrik-drid-priveden/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/f3d8c51a</id>
+  <title>Чланак у архиви: NOVI SAD: Odluka o poverenju dekanu DIF-a pred članovima veća, studenti pozvali građane na okupljanje</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novi-sad-odluka-o-poverenju-dekanu-dif-a-pred-clanovima-veca-studenti-pozvali-gradjane-na-okupljanje/" />
+  <summary type="text">Датум: 2026-11-15. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/a152a27d</id>
+  <title>Чланак у архиви: DRID ODBIO OSTAVKU POD PRITISKOM: „Fakultet nije politički plen, o dekanu se odlučuje po proceduri“</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/drid-odbio-ostavku-pod-pritiskom-fakultet-nije-politicki-plen-o-dekanu-se-odlucuje-po-proceduri/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/19832932</id>
+  <title>Чланак у архиви: NOVI SAD: Odloženo glasanje o poverenju dekanu DIF-a Patriku Dridu</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/novi-sad-odlozeno-glasanje-o-poverenju-dekanu-dif-a-patriku-dridu/" />
+  <summary type="text">Датум: 2026-10-29. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/a13d35ea</id>
+  <title>Функција или улога: Члан Савета / Висока техничка школа струковних студија Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37574-patrik-drid" />
+  <summary type="text">Датум: 2024-09-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/8733a093</id>
+  <title>Функција или улога: Члан управног одбора / Научни институт за прехрамбене технологије Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37574-patrik-drid" />
+  <summary type="text">Датум: 2023-06-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/ee5826af</id>
+  <title>Функција или улога: Члан Савета / Висока пословна школа струковних студија Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37574-patrik-drid" />
+  <summary type="text">Датум: 2015-06-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/fc71e5a0</id>
+  <title>Нов извор: Имовина и функције: Patrik Drid</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37574-patrik-drid" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/c91b5f13</id>
+  <title>Чланак у архиви: Vučić nezadovoljan učinkom policije u Novom Sadu</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/vucic-nezadovoljan-ucinkom-policije-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-04-30. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/0a45bc7a</id>
+  <title>Чланак у архиви: Bivši policajac iz Niša o napadu policije na novosadskom DIF-u: Akademski prostor nije mesto za palice</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bivsi-policajac-iz-nisa-o-napadu-policije-na-novosadskom-dif-u-akademski-prostor-nije-mesto-za-palice/" />
+  <summary type="text">Датум: 2025-04-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/d9bce1e2</id>
+  <title>Чланак у архиви: Niš u znak podrške Novom Sadu: Krvave šake i poruke protiv nasilja nad studentima</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nis-u-znak-podrske-novom-sadu-krvave-sake-i-poruke-protiv-nasilja-nad-studentima/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-37574/3156f9a7</id>
+  <title>Чланак у архиви: Niški studenti večeras organizuju hitan skup podrške novosadskim studentima</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niski-studenti-veceras-organizuju-hitan-skup-podrske-novosadskim-studentima/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

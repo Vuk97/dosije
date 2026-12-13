@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a2a34579bd3f6c048986.xml</id>
+ <title>Досије: Информативни центар</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a2a34579bd3f6c048986.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-a2a34579bd3f6c048986" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/06063197</id>
+  <title>Чланак у архиви: Čija slika i čiji ton</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/razno/cija-slika-i-ciji-ton/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/026d2b52</id>
+  <title>Чланак у архиви: Širili propagandu, dobijali milione: Šta će biti s lokalnim medijskim mrežama posle smene Vučića? - Raskrikavanje</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/sirili-propagandu-dobijali-milione-sta-ce-biti-s-lokalnim-medijskim-mrezama-posle-smene-vucica/" />
+  <summary type="text">Датум: 2026-11-09. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/9b5c7981</id>
+  <title>Чланак у архиви: NOVI SISTEM NA FRUŠKOJ GORI: Elektronsko evidentiranje vozila i naplata od sledeće nedelje</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novi-sistem-na-fruskoj-gori-elektronsko-evidentiranje-vozila-i-naplata-od-sledece-nedelje/" />
+  <summary type="text">Датум: 2026-11-01. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/dc169d99</id>
+  <title>Чланак у архиви: AUTOPUT KA SUBOTICI: Saobraćaj kod petlje Feketić prebačen na voznu traku</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/autoput-ka-subotici-saobracaj-kod-petlje-feketic-prebacen-na-voznu-traku/" />
+  <summary type="text">Датум: 2026-10-28. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/958f5630</id>
+  <title>Нов извор: Имовина и функције: Kornelia Namestovski Mirić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4352-kornelia-namestovski-miric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/b2b8ed76</id>
+  <title>Чланак у архиви: Od betonskih prepraka veće su samo one u glavama</title>
+  <updated>2021-09-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/od-betonskih-prepraka-samo-su-vece-one-u-glavama/" />
+  <summary type="text">Датум: 2021-09-19. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a2a34579bd3f6c048986/8cd4cff4</id>
+  <title>Чланак у архиви: Radio Temerin primer bezakonja</title>
+  <updated>2017-01-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/radio-temerin-primer-bezakonja/" />
+  <summary type="text">Датум: 2017-01-13. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040375.xml</id>
+ <title>Досије: Данка Нешовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040375.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5040375" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040375/0c67246b</id>
+  <title>Чланак у архиви: Direktor Pete beogradske gimnazije Ognjen Mrvaljević podneo ostavku</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/beograd/direktor-pete-beogradske-gimnazije-ognjen-mrvaljevic-podneo-ostavku" />
+  <summary type="text">Датум: 2026-11-23. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040375/eefc51a4</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство просвете. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040375-danka-nesovic" />
+  <summary type="text">Датум: 2026-02-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040375/4f453d60</id>
+  <title>Нов извор: Имовина и функције: Danka Nešović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040375-danka-nesovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040375/ff2038c3</id>
+  <title>Чланак у архиви: Nastavnici idu ka Čačku, pretnje umanjenjem plate, brinu al’ ne obeshrabruju</title>
+  <updated>2025-03-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavnici-idu-ka-cacku-pretnje-umanjenjem-plate-brinu-al-ne-obeshrabruju/" />
+  <summary type="text">Датум: 2025-03-05. Извор: nova-rs.</summary>
+ </entry>
+</feed>

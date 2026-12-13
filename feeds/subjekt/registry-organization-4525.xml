@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4525.xml</id>
+ <title>Досије: Општина Тутин</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4525.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4525" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/933a7e75</id>
+  <title>Чланак у архиви: Sve je srušeno DO TEMELJA: Ministarka tzv. Kosova se pohvalila rušenjem na Gazivodama</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436617-sve-je-sruseno-do-temelja-ministarka-tzv-kosova-se-pohvalila-rusenjem-na-gazivodama" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/96af5bb8</id>
+  <title>Нов извор: Имовина и функције: Refadija Ademović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009219-refadija-ademovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/90af5246</id>
+  <title>Нов извор: Имовина и функције: Esad Holić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009213-esad-holic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/8b7e9e64</id>
+  <title>Нов извор: Имовина и функције: Nihad Gusinac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009318-nihad-gusinac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/80a79849</id>
+  <title>Нов извор: Имовина и функције: Melvin Sadiković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037903-melvin-sadikovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/387bf50f</id>
+  <title>Нов извор: Имовина и функције: Selma Kučević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58037-selma-kucevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/0e74df41</id>
+  <title>Нов извор: Имовина и функције: Adis Ljajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009353-adis-ljajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4525/0c86253c</id>
+  <title>Нов извор: Имовина и функције: Muamer Mavrić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009329-muamer-mavric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

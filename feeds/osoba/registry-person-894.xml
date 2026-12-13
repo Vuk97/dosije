@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-894.xml</id>
+ <title>Досије: Славица Сунтурлић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-894.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-894" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-894/9c86d4b8</id>
+  <title>Функција или улога: Члан управног одбора / Градски центар за социјални рад у Београду. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/894-slavica-sunturlic" />
+  <summary type="text">Датум: 2022-12-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-894/467a0533</id>
+  <title>Нов извор: Имовина и функције: Slavica Sunturlić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/894-slavica-sunturlic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-894/51bba9ae</id>
+  <title>Чланак у архиви: BG izbori: Kandidati koalicije oko SNS i SPS već kršili zakon</title>
+  <updated>2018-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bg-izbori-kandidati-koalicije-oko-sns-i-sps-vec-krsili-zakon/" />
+  <summary type="text">Датум: 2018-02-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

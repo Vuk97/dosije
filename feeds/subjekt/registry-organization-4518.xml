@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4518.xml</id>
+ <title>Досије: Град Суботица</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4518.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4518" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/b6ef2035</id>
+  <title>Нов извор: Имовина и функције: Valerija Nagel Lami</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57755-valerija-nagel-lami" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/b5ef1ea2</id>
+  <title>Нов извор: Имовина и функције: Maja Toskić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57754-maja-toskic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/b0ef16c3</id>
+  <title>Нов извор: Имовина и функције: Erika Tot Salaji</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57753-erika-tot-salaji" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/a32aaa9a</id>
+  <title>Нов извор: Имовина и функције: Nataša Aleksić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41447-natasa-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/87e7eccc</id>
+  <title>Нов извор: Имовина и функције: Robert Toth</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35424-robert-toth" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/7184bc0a</id>
+  <title>Нов извор: Имовина и функције: Agota Balint</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37855-agota-balint" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/7063fcbb</id>
+  <title>Нов извор: Имовина и функције: Hajnalka Matin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009614-hajnalka-matin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/1b653e36</id>
+  <title>Нов извор: Имовина и функције: Čila Goli</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38362-cila-goli" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/12254929</id>
+  <title>Нов извор: Имовина и функције: Srđan Samardžić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41460-srdjan-samardzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/118b8577</id>
+  <title>Нов извор: Имовина и функције: Žužana Magoši</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5001571-zuzana-magosi" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/108b83e4</id>
+  <title>Нов извор: Имовина и функције: Vesna Bosančić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5001570-vesna-bosancic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/dd241982</id>
+  <title>Нов извор: Имовина и функције: Imre Kern</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3456-imre-kern" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/c2cc2d23</id>
+  <title>Нов извор: Имовина и функције: Marko Marić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22414-marko-maric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/920096cc</id>
+  <title>Нов извор: Имовина и функције: Ilija Maravić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25308-ilija-maravic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/3cda7b4c</id>
+  <title>Нов извор: Имовина и функције: Đenđi Seleši</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/958-djendji-selesi" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/2b5a384b</id>
+  <title>Нов извор: Имовина и функције: Marija Ušumović Davčik</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2687-marija-usumovic-davcik" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/2272415e</id>
+  <title>Нов извор: Имовина и функције: Đula Ladocki</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3742-djula-ladocki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/0f05d8c1</id>
+  <title>Нов извор: Имовина и функције: Miloš Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25329-milos-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4518/8eea9e6e</id>
+  <title>Чланак у архиви: "Sa strašnog mesta u mirnu Srbiju"</title>
+  <updated>2014-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/info/vesti/index?yyyy=2014&amp;mm=11&amp;dd=02&amp;nav_category=12&amp;nav_id=919036" />
+  <summary type="text">Датум: 2014-11-02. Извор: b92.</summary>
+ </entry>
+</feed>

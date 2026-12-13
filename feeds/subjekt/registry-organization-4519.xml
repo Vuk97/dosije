@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4519.xml</id>
+ <title>Досије: Општина Сурдулица</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4519.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4519" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/bd9dd533</id>
+  <title>Чланак у архиви: VJT u Nišu proverava da li su u Surdulici glasovi kupovani za robu vrednu 5.000 dinara</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/vjt-u-nisu-proverava-da-li-su-u-surdulici-glasovi-kupovani-za-robu-vrednu-5000-dinara/t65ytmz" />
+  <summary type="text">Датум: 2026-11-19. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/26a8434b</id>
+  <title>Чланак у архиви: Niško tužilaštvo naložilo istragu o prijavi kupovine glasova u naseljima u Surdulici</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/nisko-tuzilastvo-nalozilo-istragu-o-prijavi-kupovine-glasova-u-naseljima-u-surdulici/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/26d6754c</id>
+  <title>Нов извор: Имовина и функције: Miloš Radoičić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45980-milos-radoicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/fd9de9c1</id>
+  <title>Нов извор: Имовина и функције: Nebojša Arsić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/16107-nebojsa-arsic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/e7c92aa5</id>
+  <title>Нов извор: Имовина и функције: Biljana Mihajlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18314-biljana-mihajlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/e0c91fa0</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Popović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18313-aleksandra-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/dda48790</id>
+  <title>Нов извор: Имовина и функције: Dragan Micić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/13631-dragan-micic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4519/c5fd6506</id>
+  <title>Чланак у архиви: Kroz račun za struju plaćaćemo političare i sumnjive investitore | BIRN</title>
+  <updated>2014-11-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kroz-racun-za-struju-placacemo-politicare-i-sumnjive-investitore/" />
+  <summary type="text">Датум: 2014-11-28. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9610.xml</id>
+ <title>Досије: Покрајински секретаријат за образовање, прописе, управу и националне мањине - националне заједнице</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9610.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9610" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/58714fb6</id>
+  <title>Чланак у архиви: Gimnazija "Jovan Jovanović Zmaj" dobila novu v. d. direktorku, vodi je Katarina Kovačević</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129845/promena-na-celu-gimnazije-jovan-jovanovic-zmaj-imenovana-nova-direktorka" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/5566a52e</id>
+  <title>Чланак у архиви: Pokrajinski sekretarijat: Katarina Kovačević v.d direktora Gimnazije "Jovan Jovanović Zmaj" u Novom Sadu</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/pokrajinski-sekretarijat-katarina-kovacevic-vd-direktora-gimnazije-jovan-jovanovic-zmaj-u-novom-sadu" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/fcf48e6f</id>
+  <title>Нов извор: Имовина и функције: Danko Panić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46027-danko-panic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/f6bd8db2</id>
+  <title>Нов извор: Имовина и функције: Milinka Hrćan</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41836-milinka-hrcan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/f34cdeab</id>
+  <title>Нов извор: Имовина и функције: Slađana Bursać</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5016625-sladjana-bursac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/b1da2ff9</id>
+  <title>Нов извор: Имовина и функције: Tatjana Veljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49468-tatjana-veljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/9f4722d7</id>
+  <title>Нов извор: Имовина и функције: Milica Vučićević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55867-milica-vucicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/8052a343</id>
+  <title>Нов извор: Имовина и функције: Danijela Kostić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36932-danijela-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/588e0f8d</id>
+  <title>Нов извор: Имовина и функције: Robert Otot</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40650-robert-otot" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/48eda77a</id>
+  <title>Нов извор: Имовина и функције: Livia Korponai</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38090-livia-korponai" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/1754ab87</id>
+  <title>Нов извор: Имовина и функције: Slađana Jovetić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40577-sladjana-jovetic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/173ded73</id>
+  <title>Нов извор: Имовина и функције: Žužana Macko</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003388-zuzana-macko" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/1554a861</id>
+  <title>Нов извор: Имовина и функције: Žolt Sakalaš</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40571-zolt-sakalas" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9610/d399f176</id>
+  <title>Нов извор: Имовина и функције: Tijana Pavlov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2356-tijana-pavlov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

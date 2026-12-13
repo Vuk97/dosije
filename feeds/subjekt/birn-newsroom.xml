@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/birn-newsroom.xml</id>
+ <title>Досије: БИРН Србија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/birn-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/birn-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/1c2e48de</id>
+  <title>Нов извор: Jovanjica: „Vojne službe i BIA mogu da stopiraju medije i istragu“ – šta je pisalo u tajnoj grupi</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/jovanjica-koluvija-policija-bia-tajna-grupa/" />
+  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/ad31d41f</id>
+  <title>Нов извор: Asomakum: Svedoci se posle 11 godina ne sećaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-svedoci-ne-secaju-sudjenje/" />
+  <summary type="text">Датум: 2026-09-09. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/db40c348</id>
+  <title>Нов извор: Suđenje inspektorima: Još uvek bez završnih reči</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nastavak-sudjenja-inspektorima-u-slucaju-nargila/" />
+  <summary type="text">Датум: 2026-04-29. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/73124cb3</id>
+  <title>Нов извор: Kako je Šarić uređivao medije iz pritvorske ćelije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/saric-uredjivao-medije-iz-pritvorske-celije/" />
+  <summary type="text">Датум: 2023-01-23. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/b01ca40d</id>
+  <title>Нов извор: Izbor novog rektora Beogradskog univerziteta uz pritiske i propuste</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izbor-novog-rektora-beogradskog-univerziteta-uz-pritiske-i-propuste/" />
+  <summary type="text">Датум: 2021-04-23. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/cda2e8a9</id>
+  <title>Нов извор: Castle: Kako srpska vlast manipuliše razumom, a građani za to još i plaćaju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/castle-kako-srpska-vlast-manipulise-razumom-a-gradani-za-to-jos-i-placaju/" />
+  <summary type="text">Датум: 2020-06-18. Извор: Balkan Investigative Reporting Network (BIRN).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/dd50abaf</id>
+  <title>Нов извор: Dosije „Luka Beograd”: Od prve tužbe do oslobađajuće presude</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/dosije-luka-beograd-od-prve-tuzbe-do-oslobadjajuce-presude/" />
+  <summary type="text">Датум: 2020-01-20. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/5b1394f2</id>
+  <title>Нов извор: Бранко Стефановић: Правни саветник ГИМ-а у Саудијској Арабији</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/branko-stefanovic-pravni-savetnik-gim-a-u-saudijskoj-arabiji" />
+  <summary type="text">Датум: 2019-12-02. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/333d5dd6</id>
+  <title>Нов извор: Zvonko Veselinović uz Andreja Vučića u predizbornoj kampanji SNS-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/andrej-vucic-i-zvonko-veselinovic-zajedno-u-predizbornoj-kampanji/" />
+  <summary type="text">Датум: 2019-04-16. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/b178655c</id>
+  <title>Нов извор: Sve o Asomakumu i falsifikovanoj ličnoj karti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sve-o-asomakumu-i-falsifikovanoj-licnoj-karti/" />
+  <summary type="text">Датум: 2019-01-18. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/919da231</id>
+  <title>Нов извор: Prelazak iz javnog u privatni posao bez uspešne kontrole</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prelazak-iz-javnog-u-privatni-posao-bez-uspesne-kontrole/" />
+  <summary type="text">Датум: 2018-07-30. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/d1e4e831</id>
+  <title>Нов извор: Partijske igre: SNS i prijava za pranje novca</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/partijske-igre-sns-i-prijava-za-pranje-novca/" />
+  <summary type="text">Датум: 2017-10-17. Извор: Balkan Investigative Reporting Network (BIRN).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/f1578e78</id>
+  <title>Нов извор: Bratislav Gašić u sukobu interesa</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/bratislav-gasic-u-sukobu-interesa/" />
+  <summary type="text">Датум: 2015-09-28. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/f5698bd0</id>
+  <title>Нов извор: Država bez kontrole imovine u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/drzava-bez-kontrole-imovine-u-savamali/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/ce0c0696</id>
+  <title>Нов извор: Komisija za zaštitu konkurencije da preispita prodaju Kurira</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/komisija-za-zastitu-konkurencije-da-preispita-prodaju-kurira/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/9ea7540a</id>
+  <title>Нов извор: Slučaj „Kolubara”: „Prekovremenim radom” izvlačili novac</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/slucaj-kolubara-prekovremenim-radom-izvlacili-novac/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/8744e510</id>
+  <title>Нов извор: Respiratori: Kozmetičari, trgovci oružjem i tužbe za prevaru</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/respiratori-kozmeticari-trgovci-oruzjem-i-tuzbe-za-prevaru/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Srbija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/53f6a1f8</id>
+  <title>Нов извор: Suđenje Jovičiću kreće ispočetka</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/sudjenje-jovicicu-krece-ispocetka/" />
+  <summary type="text">Датум није наведен. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/4f136552</id>
+  <title>Нов извор: Gašić iz budžeta plaćao firme svoje porodice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/gasic-iz-budzeta-placao-firme-svoje-porodice/" />
+  <summary type="text">Датум није наведен. Извор: Балканска истраживачка мрежа Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/37bfde50</id>
+  <title>Нов извор: Прислушни центри унутар ЕПС-а са опремом тајних служби</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/prislusni-centri-unutar-eps-a-nabavili-opremu-kakvu-koriste-tajne-sluzbe/" />
+  <summary type="text">Датум није наведен. Извор: BIRN.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/birn-newsroom/092cba58</id>
+  <title>Нов извор: Saša Drecun – uloga tužioca pod lupom u slučaju Jovanjica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/tuzilac-sasa-drecun-i-jovanjica/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Srbija.</summary>
+ </entry>
+</feed>

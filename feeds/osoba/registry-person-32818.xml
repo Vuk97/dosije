@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-32818.xml</id>
+ <title>Досије: Марко Црноглавац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-32818.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-32818" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32818/280e7760</id>
+  <title>Функција или улога: Помоћник Председника / Општина Блаце. Именовао: Председник општине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32818-marko-crnoglavac" />
+  <summary type="text">Датум: 2024-10-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32818/d654d218</id>
+  <title>Нов извор: Имовина и функције: Marko Crnoglavac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32818-marko-crnoglavac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32818/16cac5c1</id>
+  <title>Чланак у архиви: SPS traži smenu direktora SC Blace iz SNS-a zbog pretnji pomoćniku predsednika Opštine</title>
+  <updated>2025-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/sps-trazi-smenu-direktora-sc-blace-iz-sns-a-zbog-pretnji-pomocniku-predsednika-opstine/" />
+  <summary type="text">Датум: 2025-01-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32818/8dc90471</id>
+  <title>Чланак у архиви: Direktor Sportskog centra pretio koalicionom partneru: “Ubiću te kad te nađem”, sukob zbog turnira mesnih zajednica</title>
+  <updated>2025-01-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/direktor-sportskog-centra-pretio-koalicionom-partneru-ubicu-te-kad-te-nadjem-sukob-zbog-turnira-mesnih-zajednica/" />
+  <summary type="text">Датум: 2025-01-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

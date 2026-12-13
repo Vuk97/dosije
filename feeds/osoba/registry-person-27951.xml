@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-27951.xml</id>
+ <title>Досије: Митар Вучуревић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-27951.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-27951" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27951/8fb5c834</id>
+  <title>Функција или улога: Одборник / Скупштина општине Житиште. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27951-mitar-vucurevic" />
+  <summary type="text">Датум: 2024-07-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27951/5786a32c</id>
+  <title>Функција или улога: Председник / Општина Житиште. Именовао: Скупштина општине Житиште.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27951-mitar-vucurevic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27951/d97a6826</id>
+  <title>Нов извор: Имовина и функције: Mitar Vučurević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27951-mitar-vucurevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27951/8bfdfc33</id>
+  <title>Чланак у архиви: Sukob interesa u Žitištu: Odborniku SNS-a 3,7 miliona za prevoz đaka</title>
+  <updated>2021-04-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sukob-interesa-u-zitistu-odborniku-sns-a-37-miliona-za-prevoz-djaka/" />
+  <summary type="text">Датум: 2021-04-13. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

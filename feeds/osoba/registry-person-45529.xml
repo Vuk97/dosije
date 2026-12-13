@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-45529.xml</id>
+ <title>Досије: Игор Вучић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-45529.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-45529" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/8ee8f25c</id>
+  <title>Функција или улога: Члан школског одбора / Економска школа Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45529-igor-vucic" />
+  <summary type="text">Датум: 2024-02-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/185907fd</id>
+  <title>Нов извор: Имовина и функције: Igor Vučić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45529-igor-vucic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/24efb1f8</id>
+  <title>Чланак у архиви: Još jedan Nišlija u prokupačkom Vodovodu, ugovor o delu od 696.000 dinara za godinu dana</title>
+  <updated>2025-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jos-jedan-nislija-u-prokupackom-vodovodu-ugovor-o-delu-od-696-000-dinara-za-godinu-dana/" />
+  <summary type="text">Датум: 2025-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/37549a27</id>
+  <title>Чланак у архиви: Nišlija Igor Vučić podneo ostavku na funkciju v. d. direktora Vodovoda</title>
+  <updated>2025-10-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nislija-igor-vucic-podneo-ostavku-na-funkciju-v-d-direktora-vodovoda/" />
+  <summary type="text">Датум: 2025-10-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/b49ad2e1</id>
+  <title>Чланак у архиви: Prokupački Vodovod kupuje kartice i telefone, ne zna se za koga je najskuplji paket</title>
+  <updated>2025-06-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/prokupacki-vodovod-kupuje-kartice-i-telefone-direktor-sebi-namenio-najskuplji-paket-o-trosku-gradjana/" />
+  <summary type="text">Датум: 2025-06-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-45529/94b5d8ea</id>
+  <title>Чланак у архиви: 109 evra po stranici – toliko košta Studija o već poznatim problemima u prokupačkom Vodovodu</title>
+  <updated>2025-02-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/109-evra-po-stranici-toliko-kosta-studija-o-vec-poznatim-problemima-u-prokupackom-vodovodu/" />
+  <summary type="text">Датум: 2025-02-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

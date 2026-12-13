@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5002561.xml</id>
+ <title>Досије: Канцеларија за јавне набавке</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5002561.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5002561" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/d7db9913</id>
+  <title>Чланак у архиви: Za uigrane kombinacije nebo je granica</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/ekspo-oprema-skaj-solusn-zadrzava/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/3a68beea</id>
+  <title>Чланак у архиви: Srbija kroz međudržavne sporazume i leks specijalise nastavila da zaobilazi Zakon o javnim nabavkama</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/srbija-kroz-medjudrzavne-sporazume-i-leks-specijalise-nastavila-da-zaobilazi-zakon-o-javnim-nabavkama/" />
+  <summary type="text">Датум: 2026-11-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/9e33b84c</id>
+  <title>Чланак у архиви: TS: Posebna pravila za EXPO nabavke značajno umanjila nivo konkurencije</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/ts-posebna-pravila-za-expo-nabavke-znacajno-umanjila-nivo-konkurencije/" />
+  <summary type="text">Датум: 2026-11-04. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/50bd2708</id>
+  <title>Чланак у архиви: U skoro 9 od 10 slučajeva javnih nabavki za EXPO postojala samo jedna ponuda</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/transparentnost-srbija-u-skoro-9-od-10-slucajeva-javnih-nabavki-za-expo-postojala-samo-jedna-ponuda/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/e6eabb51</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Krivokapić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013530-aleksandra-krivokapic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/91b5ed53</id>
+  <title>Нов извор: Имовина и функције: Dragana Marić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004011-dragana-maric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/8412640e</id>
+  <title>Нов извор: Имовина и функције: Sandra Damčević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31619-sandra-damcevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5002561/357edf2f</id>
+  <title>Нов извор: Имовина и функције: Ivana Đenić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32547-ivana-djenic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

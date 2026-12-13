@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2365.xml</id>
+ <title>Досије: Томислав Жигманов</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2365.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2365" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2365/3bd6b25d</id>
+  <title>Функција или улога: Потпредседник Владе / Покрајинска Влада АП Војводине. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2365-tomislav-zigmanov" />
+  <summary type="text">Датум: 2025-06-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2365/1f031fd8</id>
+  <title>Функција или улога: Министар / Министарство за људска и мањинска права и друштвени дијалог. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2365-tomislav-zigmanov" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2365/964febea</id>
+  <title>Функција или улога: Министар / Министарство за људска и мањинска права и друштвени дијалог. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2365-tomislav-zigmanov" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2365/e2a0c4d8</id>
+  <title>Нов извор: Имовина и функције: Tomislav Žigmanov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2365-tomislav-zigmanov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2365/7f06835a</id>
+  <title>Чланак у архиви: Novi talas proterivanja stranaca iz Srbije</title>
+  <updated>2025-04-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/novi-talas-proterivanja-stranaca-iz-srbije/" />
+  <summary type="text">Датум: 2025-04-10. Извор: nova-rs.</summary>
+ </entry>
+</feed>

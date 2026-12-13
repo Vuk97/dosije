@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-36075.xml</id>
+ <title>Досије: Александра Ковач</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-36075.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-36075" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36075/d7f58c91</id>
+  <title>Чланак у архиви: Skupština Beograda: Novo glasanje za razrešenje Šapića</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/skupstina-beograda-novo-glasanje-za-razresenje-sapica/" />
+  <summary type="text">Датум: 2026-11-22. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36075/d07ef34b</id>
+  <title>Функција или улога: Амбасадор РС / Министарство спољних послова. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36075-aleksandra-kovac" />
+  <summary type="text">Датум: 2021-04-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36075/e8cb6041</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Kovač</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36075-aleksandra-kovac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

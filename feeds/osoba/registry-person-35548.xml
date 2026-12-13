@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-35548.xml</id>
+ <title>Досије: Лазар Динић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-35548.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-35548" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35548/a484e63b</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Палилула, Ниш. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35548-lazar-dinic" />
+  <summary type="text">Датум: 2024-07-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35548/1bb82334</id>
+  <title>Функција или улога: Заменик Председника / Градска општина Палилула Ниш. Именовао: Скупштина градске општине Палилула, Ниш.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35548-lazar-dinic" />
+  <summary type="text">Датум: 2020-09-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35548/fe7ac931</id>
+  <title>Нов извор: Имовина и функције: Lazar Dinić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35548-lazar-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35548/c75ab348</id>
+  <title>Чланак у архиви: Promene u savetima niških fakulteta – većnik razrešen na lični zahtev</title>
+  <updated>2025-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/promene-u-savetima-niskih-fakulteta-vecnik-razresen-na-licni-zahtev/" />
+  <summary type="text">Датум: 2025-06-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35548/2963315d</id>
+  <title>Чланак у архиви: Medijska priprema da studenti sada postanu teroristi?</title>
+  <updated>2025-04-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/medijska-priprema-da-studenti-sada-postanu-teroristi/" />
+  <summary type="text">Датум: 2025-04-09. Извор: nova-rs.</summary>
+ </entry>
+</feed>

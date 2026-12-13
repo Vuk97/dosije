@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/france.xml</id>
+ <title>Досије: Француска Република</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/france.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/france" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/france/8fef016e</id>
+  <title>Нов извор: Contract to purchase 12 Rafale aircraft signed</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.mod.gov.rs/eng/21545/potpisan-ugovor-o-nabavci-12-aviona-rafal21545" />
+  <summary type="text">Датум: 2024-08-29. Извор: Ministry of Defence of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/france/6c4ad158</id>
+  <title>Нов извор: Serbia acquires 12 Rafale fighters</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2024/08/PR_Dassault-Aviation_Serbia-V4.pdf" />
+  <summary type="text">Датум: 2024-08-29. Извор: Dassault Aviation.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/france/e5870cd6</id>
+  <title>Чланак у архиви: Suzbiti kriminal moćnih</title>
+  <updated>2020-03-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://lmd.nedeljnik.rs/2020/03/suzbiti-kriminal-mocnih.html" />
+  <summary type="text">Датум: 2020-03-01. Извор: nedeljnik.</summary>
+ </entry>
+</feed>

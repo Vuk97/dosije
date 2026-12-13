@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5781.xml</id>
+ <title>Досије: Сузана Цакић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5781.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5781" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5781/e6bb72ca</id>
+  <title>Функција или улога: Судија / Виши суд у Крушевцу. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5781-suzana-cakic" />
+  <summary type="text">Датум: 2021-01-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5781/ecc2fab1</id>
+  <title>Нов извор: Имовина и функције: Suzana Cakić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5781-suzana-cakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5781/f43b9bbb</id>
+  <title>Чланак у архиви: Volarević razrešen dužnosti člana Saveta Univerziteta u Nišu</title>
+  <updated>2026-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/volarevic-razresen-clana-saveta-univerziteta-u-nisu/" />
+  <summary type="text">Датум: 2026-03-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5781/f340149d</id>
+  <title>Чланак у архиви: Savet Univerziteta protiv predloga Vlade da se „cepanjem“ niškog Filozofskog osnuje Fakultet za srpske studije</title>
+  <updated>2025-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/savet-univerziteta-protiv-predloga-vlade-da-se-cepanjem-niskog-filozofskog-osnuje-fakultet-za-srpske-studije/" />
+  <summary type="text">Датум: 2025-10-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

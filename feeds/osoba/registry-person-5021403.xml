@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5021403.xml</id>
+ <title>Досије: Џенан Паламар</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5021403.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5021403" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5021403/ca719e68</id>
+  <title>Функција или улога: Директор / Културни центар Нови Пазар. Именовао: Скупштина града Новог Пазара.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021403-dzenan-palamar" />
+  <summary type="text">Датум: 2024-11-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5021403/28dc60b8</id>
+  <title>Функција или улога: В.Д. Директора / Културни центар Нови Пазар. Именовао: Скупштина града Новог Пазара.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021403-dzenan-palamar" />
+  <summary type="text">Датум: 2022-11-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5021403/d2a7444f</id>
+  <title>Нов извор: Имовина и функције: Dženan Palamar</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021403-dzenan-palamar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5021403/2dd9a30e</id>
+  <title>Чланак у архиви: Na manjinskoj listi Rasima Ljajića 12 južnjaka, Vranjanci najzastupljeniji</title>
+  <updated>2026-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-manjinskoj-listi-rasima-ljajica-12-juznjaka-vranjanci-najzastupljeniji/" />
+  <summary type="text">Датум: 2026-09-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

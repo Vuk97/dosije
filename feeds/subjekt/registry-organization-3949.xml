@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3949.xml</id>
+ <title>Досије: Управа за заједничке послове републичких органа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3949.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3949" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/79edcf11</id>
+  <title>Чланак у архиви: Nikolina Sinđelić saslušana u istrazi protiv Krička</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/nikolina-sindjelic-saslusavana-kao-svedok-duze-od-pet-sati-garaza/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/fbcf5389</id>
+  <title>Чланак у архиви: Postizborna hapšenja u Srbiji, otvaranje fioka i novi slučajevi</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-hapsenja-posle-izbora/33893970.html" />
+  <summary type="text">Датум: 2026-11-09. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/ff2e1739</id>
+  <title>Нов извор: Имовина и функције: Milić Simović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024190-milic-simovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/9cde9f02</id>
+  <title>Нов извор: Имовина и функције: Ana Pantelić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002076-ana-pantelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/9a04a5a1</id>
+  <title>Нов извор: Имовина и функције: Igor Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031084-igor-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/99d5f98d</id>
+  <title>Нов извор: Имовина и функције: Milan Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040732-milan-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/8ef61615</id>
+  <title>Нов извор: Имовина и функције: Dejan Zakić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006297-dejan-zakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/8483a1df</id>
+  <title>Нов извор: Имовина и функције: Milan Krstić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003995-milan-krstic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/6e84b751</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Savović (Magerudis)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37850-aleksandra-savovic-magerudis" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/6997e1a9</id>
+  <title>Нов извор: Имовина и функције: Olivera Durlević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51267-olivera-durlevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/02d52ec3</id>
+  <title>Нов извор: Имовина и функције: Vladan Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014339-vladan-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3949/d689eb44</id>
+  <title>Чланак у архиви: Javne nabavke: Ulepšavanje Vučićeve vile | BIRN</title>
+  <updated>2019-07-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/javne-nabavke-ulepsavanje-vuciceve-vile/" />
+  <summary type="text">Датум: 2019-07-03. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9547.xml</id>
+ <title>Досије: Основно јавно тужилаштво у Петровцу на Млави</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9547.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9547" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9547/b48204b7</id>
+  <title>Чланак у архиви: Tužilaštvo u Kraljevu odbacilo krivičnu prijavu o mitu za glasanje za SNS</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/tuzilastvo-u-kraljevu-odbacilo-krivicnu-prijavu-o-mitu-za-glasanje-za-sns/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9547/e7995b5c</id>
+  <title>Нов извор: Имовина и функције: Slobodan Dinić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39280-slobodan-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9547/9bd2e416</id>
+  <title>Нов извор: Имовина и функције: Marko Dinić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029686-marko-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9547/62e698d8</id>
+  <title>Нов извор: Имовина и функције: Vladanka Pantić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54182-vladanka-pantic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9547/3a2e42c3</id>
+  <title>Нов извор: Имовина и функције: Marko Stjepović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52040-marko-stjepovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

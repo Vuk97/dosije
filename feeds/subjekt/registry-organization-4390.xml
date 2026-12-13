@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4390.xml</id>
+ <title>Досије: Градска Општина Земун</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-10T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4390.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4390" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/8dc6a7b3</id>
+  <title>Чланак у архиви: Odbijen zahtev za izdavanje građevinske dozvole na mestu nekadašnjeg hotela „Jugoslavija”</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/odbijen-zahtev-za-izdavanje-gradevinske-dozvole-na-mestu-nekadasnjeg-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-10. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/b0d7a442</id>
+  <title>Чланак у архиви: Busije: Kako živi jedno od poslednjih uporišta SNS-a u Beogradu</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/u-ratu-mi-je-mladost-prosla/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/d793393a</id>
+  <title>Нов извор: Имовина и функције: Sava Mišković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003747-sava-miskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/86b4467f</id>
+  <title>Нов извор: Имовина и функције: Zoran Borjan</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45291-zoran-borjan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/13459ab1</id>
+  <title>Нов извор: Имовина и функције: Predrag Jevremović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40513-predrag-jevremovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/e3356c15</id>
+  <title>Нов извор: Имовина и функције: Snežana Vukotić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3422-snezana-vukotic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/e0eb95e9</id>
+  <title>Нов извор: Имовина и функције: Žarko Dronjak</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/13104-zarko-dronjak" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/c24fa522</id>
+  <title>Нов извор: Имовина и функције: Slaviša Topalović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3113-slavisa-topalovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/7fe09933</id>
+  <title>Нов извор: Имовина и функције: Andrijana Kukolj</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17713-andrijana-kukolj" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/759b2469</id>
+  <title>Нов извор: Имовина и функције: Žika Krstić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23288-zika-krstic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/3ae5040a</id>
+  <title>Нов извор: Имовина и функције: Gavrilo Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27418-gavrilo-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/184039f6</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Grdinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21430-aleksandar-grdinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/04d6dd36</id>
+  <title>Нов извор: Имовина и функције: Vladimir Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17754-vladimir-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4390/bec5ec3a</id>
+  <title>Чланак у архиви: Lido spremno za leto: Most postavljen, plaža uređena, evo kada počinje kupališna sezona na "zemunskom moru"</title>
+  <updated>2025-06-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Beograd/a2089357/kada-se-otvara-kupalisna-sezona-na-plazi-lido.html" />
+  <summary type="text">Датум: 2025-06-29. Извор: mondo.</summary>
+ </entry>
+</feed>

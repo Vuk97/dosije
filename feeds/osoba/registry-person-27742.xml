@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-27742.xml</id>
+ <title>Досије: Кристина Милошевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-27742.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-27742" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27742/9d75825c</id>
+  <title>Нов извор: Имовина и функције: Kristina Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27742-kristina-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27742/a2bd52b7</id>
+  <title>Чланак у архиви: Obilazni put oko Gornjeg Milanovca postao saobraćajna crna tačka</title>
+  <updated>2025-03-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/obilazni-put-oko-gornjeg-milanovca-postao-saobracajna-crna-tacka/" />
+  <summary type="text">Датум: 2025-03-28. Извор: nova-rs.</summary>
+ </entry>
+</feed>

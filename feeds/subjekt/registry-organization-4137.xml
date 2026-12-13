@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4137.xml</id>
+ <title>Досије: Више јавно тужилаштво у Прокупљу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4137.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4137" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/4a96f482</id>
+  <title>Чланак у архиви: Nadležni istražuju preteću poruku koja je stigla na mejl adresu Gimnazije u Prokuplju</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/nadlezni-istrazuju-pretecu-poruku-koja-je-stigla-na-mejl-adresu-gimnazije-u-prokuplju/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/f1e869e4</id>
+  <title>Нов извор: Имовина и функције: Vera Milutinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3335-vera-milutinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/8382fbf3</id>
+  <title>Нов извор: Имовина и функције: Mikica Milenković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/568-mikica-milenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/8380bd5c</id>
+  <title>Нов извор: Имовина и функције: Dragiša Obradović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/572-dragisa-obradovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/28661a96</id>
+  <title>Нов извор: Имовина и функције: Bojana Mitić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/725-bojana-mitic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4137/aa63c809</id>
+  <title>Чланак у архиви: Muškarac namerno izazvao požar dok je unuk u kući: Užas u Žitorađi, eksplodirala plinska boca</title>
+  <updated>2025-05-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Crna-hronika/a2072700/pozar-u-zitoradji-muskarac-namerno-otvorio-plinsku-bocu.html" />
+  <summary type="text">Датум: 2025-05-16. Извор: mondo.</summary>
+ </entry>
+</feed>

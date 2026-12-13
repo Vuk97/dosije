@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-56c226f8483e8aacac7e.xml</id>
+ <title>Досије: Здравствени центар Врање</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-56c226f8483e8aacac7e.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-56c226f8483e8aacac7e" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/93248604</id>
+  <title>Нов извор: Имовина и функције: Slobodan Stamenković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1935-slobodan-stamenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/5596ec85</id>
+  <title>Нов извор: Имовина и функције: Miroslava Mladenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2326-miroslava-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/363b425c</id>
+  <title>Нов извор: Имовина и функције: Dobrivoje Stošić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20156-dobrivoje-stosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/e8b8cd53</id>
+  <title>Чланак у архиви: Na vozača vranjske Hitne pomoći naleteo kamion, dete iz saniteta preuzela doktorka i odvezla u UKC Niš</title>
+  <updated>2026-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/na-vozaca-vranjske-hitne-pomoci-naleteo-kamion-dete-iz-saniteta-preuzela-doktorka-i-odvezla-u-ukc-nis/" />
+  <summary type="text">Датум: 2026-07-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/127159f5</id>
+  <title>Чланак у архиви: Incident u Zdravstvenom centru Vranje – zaposleni uznemiravao osoblje</title>
+  <updated>2025-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/incident-u-zdravstvenom-centru-vranje-zaposleni-uznemiravao-osoblje/" />
+  <summary type="text">Датум: 2025-10-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-56c226f8483e8aacac7e/ffde7262</id>
+  <title>Чланак у архиви: Praznično radno vreme zdravstvenih ustanova, besplatan parking u gradovima na jugu Srbije</title>
+  <updated>2025-04-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/praznicno-radno-vreme-zdravstvenih-ustanova-besplatan-parking-u-gradovima-na-jugu-srbije/" />
+  <summary type="text">Датум: 2025-04-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3730.xml</id>
+ <title>Досије: Агенција за безбедност саобраћаја</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3730.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3730" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/d4558e5c</id>
+  <title>Чланак у архиви: ABS apeluje na vozače da ne voze pod dejstvom alkohola</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784520/abs-apel-vozacima-alkohol-i-slave" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/42d021b0</id>
+  <title>Чланак у архиви: Važno upozorenje vozačima za sutra: Držite se ovih 5 ključnih stavki</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17064227/vazno-upozorenje-vozacima-za-sutra-drzite-se-ovih-5-kljucnih-stavki.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/ee04794f</id>
+  <title>Чланак у архиви: Svetski dan sećanja na žrtve saobraćajnih nezgoda i sistemska odgovornost</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/svetski-dan-secanja-na-zrtve-saobracajnih-nezgoda-i-sistemska-odgovornost/" />
+  <summary type="text">Датум: 2026-11-15. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/ae963b15</id>
+  <title>Чланак у архиви: Agencija za bezbednost saobraćaja kreće u veliku akciju na putevima</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/agencija-za-bezbednost-saobracaja-krece-u-veliku-akciju-na-putevima/s5l4530" />
+  <summary type="text">Датум: 2026-11-06. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/bae45081</id>
+  <title>Нов извор: Имовина и функције: Lazar Živković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022192-lazar-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/aa6206c5</id>
+  <title>Нов извор: Имовина и функције: Nebojša Pantelić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013130-nebojsa-pantelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/84c76798</id>
+  <title>Нов извор: Имовина и функције: Nemanja Đukić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41874-nemanja-djukic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/6ec34989</id>
+  <title>Нов извор: Имовина и функције: Branko Stamatović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58372-branko-stamatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/59f22c1f</id>
+  <title>Нов извор: Имовина и функције: Dragan Vulić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013561-dragan-vulic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/0cb0a6f1</id>
+  <title>Нов извор: Имовина и функције: Vukašin Vlahović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041054-vukasin-vlahovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/0bb0a55e</id>
+  <title>Нов извор: Имовина и функције: Lazo Purić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041055-lazo-puric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/bf9fcccb</id>
+  <title>Нов извор: Имовина и функције: Lazar Vujić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6368-lazar-vujic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/346887ab</id>
+  <title>Нов извор: Имовина и функције: Bojan Vukenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5057-bojan-vukenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3730/2944c216</id>
+  <title>Чланак у архиви: Ovih pet opština u Srbiji su najbezbednije u saobraćaju, u tri niko nije poginuo pet godina</title>
+  <updated>2025-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/421582/ovih-pet-opstina-u-srbiji-su-najbezbednije-u-saobracaju-u-tri-niko-nije-poginuo-pet-godina" />
+  <summary type="text">Датум: 2025-09-21. Извор: 021-newsroom.</summary>
+ </entry>
+</feed>

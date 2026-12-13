@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3337.xml</id>
+ <title>Досије: Музеј града Београда</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3337.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3337" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/40a5972e</id>
+  <title>Чланак у архиви: Napisan grafit na izlogu Oktobarskog salona - Vreme</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/napisan-grafit-na-izlogu-oktobarskog-salona/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/c531b8cc</id>
+  <title>Нов извор: Имовина и функције: Ivan Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021222-ivan-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/ae7e3615</id>
+  <title>Нов извор: Имовина и функције: Jelena Medaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52334-jelena-medakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/90ad1537</id>
+  <title>Чланак у архиви: Nagrađeni izuzetni uspesi učenika Matematičke gimnazije - Nova Ekonomija</title>
+  <updated>2025-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/big-specijali/csr-club/nagradjeni-izuzetni-uspesi-ucenika-matematicke-gimnazije" />
+  <summary type="text">Датум: 2025-10-15. Извор: nova-ekonomija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/a00c82fe</id>
+  <title>Чланак у архиви: Jubilarni Dan ranog detinjstva u Muzeju afričke umetnosti - Nova Ekonomija</title>
+  <updated>2025-08-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/big-specijali/csr-club/jubilarni-dan-ranog-detinjstva-u-muzeju-africke-umetnosti" />
+  <summary type="text">Датум: 2025-08-05. Извор: nova-ekonomija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/d67fa120</id>
+  <title>Чланак у архиви: Председнику КК Црвена звезда од СНС више од 140 милиона евра за годину дана - Без Цензуре</title>
+  <updated>2025-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/c/vesti/sport/predsedniku-kk-crvena-zvezda-od-sns-vise-od-140-miliona-evra-za-godinu-dana" />
+  <summary type="text">Датум: 2025-04-15. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/82a37b49</id>
+  <title>Чланак у архиви: Kompanija dm donirala preko 46 miliona dinara zajednici u 2024. godini - Nova Ekonomija</title>
+  <updated>2024-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/big-specijali/csr-club/kompanija-dm-donirala-preko-46-miliona-dinara-zajednici-u-2024-godini" />
+  <summary type="text">Датум: 2024-12-26. Извор: nova-ekonomija.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/256203dd</id>
+  <title>Чланак у архиви: Monodramom “Na kafi kod kneginje Ljubice” otvorena sezona na letnjoj sceni “Nenad Ciganović” u Pozorišnom muzeju</title>
+  <updated>2024-06-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/kultura/monodramom-na-kafi-kod-kneginje-ljubice-otvorena-sezona-na-letnjoj-sceni-nenad-ciganovic-u-pozorisnom-muzeju-6678" />
+  <summary type="text">Датум: 2024-06-07. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/2551abf4</id>
+  <title>Чланак у архиви: „Одмор башибозука“ Паје Јовановића од 5. марта у Конаку кнегиње Љубице</title>
+  <updated>2024-03-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/kultura/vesti/5380579/odmor-basibozuka-paja-jovanovic-konak-kneginje-ljubice.html" />
+  <summary type="text">Датум: 2024-03-04. Извор: rts-public-service.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3337/0b6abd2c</id>
+  <title>Чланак у архиви: Prikupljeno 2.190.000 dinara za unapređenje mentalnog zdravlja dece i mladih - Nova Ekonomija</title>
+  <updated>2022-09-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/big-specijali/csr-club/prikupljeno-2-190-000-dinara-za-unapredjenje-mentalnog-zdravlja-dece-i-mladih" />
+  <summary type="text">Датум: 2022-09-26. Извор: nova-ekonomija.</summary>
+ </entry>
+</feed>

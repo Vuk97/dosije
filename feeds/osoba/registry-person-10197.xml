@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-10197.xml</id>
+ <title>Досије: Дејан Чокић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-10197.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-10197" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10197/1f521ea6</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Свети Сава", Младеновац. Именовао: Министарство просвете, науке и технолошког развоја.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10197-dejan-cokic" />
+  <summary type="text">Датум: 2011-04-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10197/f30e7476</id>
+  <title>Нов извор: Имовина и функције: Dejan Čokić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10197-dejan-cokic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10197/8a0798c8</id>
+  <title>Чланак у архиви: Irresponsible Officials Still Get the Biggest Number of Lightest Penalties</title>
+  <updated>2018-12-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/irresponsible-officials-still-get-the-biggest-number-of-lightest-penalties/" />
+  <summary type="text">Датум: 2018-12-06. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10197/6e40d0fe</id>
+  <title>Чланак у архиви: Belgrade elections: Lists of opposition parties feature 13 candidates who violated law</title>
+  <updated>2018-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/belgrade-elections-lists-of-opposition-parties-feature-13-candidates-who-violated-law/" />
+  <summary type="text">Датум: 2018-02-25. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10197/efdba572</id>
+  <title>Чланак у архиви: Indestructible public officials: Agency seeks solutions, institutions do not react</title>
+  <updated>2016-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/indestructible-public-officials-agency-seeks-solutions-institutions-do-not-react/" />
+  <summary type="text">Датум: 2016-08-01. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

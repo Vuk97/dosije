@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/belgrade-waterfront-capital.xml</id>
+ <title>Досије: Белгрејд Вотерфронт Капитал Инвестмент ЛЛЦ</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/belgrade-waterfront-capital.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/belgrade-waterfront-capital" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/belgrade-waterfront-capital/90c9b011</id>
+  <title>Нов извор: Gradonačelnik Beograda: Država ima koristi ako Beograd na vodi preuzme bez naknade upravljanje zgradom Pošta, hotelom Bristol</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/gradonacelnik-beograda-drzava-ima-koristi-ako-beograd-na-vodi-preuzme-bez-naknade-upravljanje-zgradom-posta-hotelom-bristol" />
+  <summary type="text">Датум: 2016-11-10. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/belgrade-waterfront-capital/f5698bd0</id>
+  <title>Нов извор: Država bez kontrole imovine u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/drzava-bez-kontrole-imovine-u-savamali/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Serbia.</summary>
+ </entry>
+</feed>

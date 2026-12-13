@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-6696.xml</id>
+ <title>Досије: Марко Бастаћ</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-6696.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-6696" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6696/c205dd29</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Стари Град Београд. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6696-marko-bastac" />
+  <summary type="text">Датум: 2024-07-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6696/1db04069</id>
+  <title>Нов извор: Имовина и функције: Marko Bastać</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6696-marko-bastac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6696/113ffbe8</id>
+  <title>Чланак у архиви: Lazović: Ljudi koji su glasali za Bastaća nisu glasali da vlast SNS-a ostane na Starom gradu</title>
+  <updated>2024-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/lazovic-ljudi-koji-su-glasali-za-bastaca-nisu-glasali-da-vlast-sns-a-ostane-na-starom-gradu/" />
+  <summary type="text">Датум: 2024-06-11. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6696/4c6391dc</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2019.</title>
+  <updated>2020-01-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadjaji-u-vezi-sa-kriminalom-i-korupcijom-u-2019/" />
+  <summary type="text">Датум: 2020-01-05. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6696/6e40d0fe</id>
+  <title>Чланак у архиви: Belgrade elections: Lists of opposition parties feature 13 candidates who violated law</title>
+  <updated>2018-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/belgrade-elections-lists-of-opposition-parties-feature-13-candidates-who-violated-law/" />
+  <summary type="text">Датум: 2018-02-25. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

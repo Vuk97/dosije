@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-3191378b193d8289bac6.xml</id>
+ <title>Досије: Аеродром Никола Тесла Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-3191378b193d8289bac6.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-3191378b193d8289bac6" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/d9e96808</id>
+  <title>Чланак у архиви: Granična policija o Radoičiću i putovanju Vulina, Popovića i Bajatovića za Moskvu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/granicna-policija-o-radoicicu-i-putovanju-vulina-popovica-i-bajatovica-za-moskvu" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/cdf97409</id>
+  <title>Чланак у архиви: MUP Srbije: Granična policija prilikom Vulinovog leta za Moskvu radila u skladu sa zakonom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mup-srbije-granicna-policija-prilikom-vulinovog-leta-za-moskvu-radila-u-skladu-sa-zakonom/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/c2d2d7bd</id>
+  <title>Чланак у архиви: UGP: Postupamo u skladu sa zakonom, mediji da se uzdrže od spekulacija</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/politika/17063844/ugp-postupamo-u-skladu-sa-zakonom-mediji-da-se-uzdrze-od-spekulacija.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/c2a44a6f</id>
+  <title>Чланак у архиви: Oglasila se Granična policija o Vulinovom letu i Radoičiću: Sve urađeno po zakonu, načelnik tražio kompletnu proveru</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/oglasila-se-granicna-policija-o-vulinovom-letu-i-radoicicu-sve-uradeno-po-zakonu-nacelnik-trazio-kompletnu-proveru" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/6da6fc46</id>
+  <title>Чланак у архиви: MUP se oglasio o Vulinu i Radoičiću: Nemaju pravnih smetnji za slobodan prelazak granice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436739-mup-se-oglasio-o-vulinu-i-radoicicu-nemaju-pravnih-smetnji-za-slobodan-prelazak-granice" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/44cc4c60</id>
+  <title>Чланак у архиви: Kako je Vulin napustio Srbiju? Oglasila se granična policija: "Lica sa zabranom ili aktivnom potragom ne mogu zakonito preći granicu"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673190/kako-vulin-izasao-srbije-oglasila-granicna-policija-lica-zabranom-ili-aktivnom-potragom-mogu-zakonito-preci-granicu" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/3c844812</id>
+  <title>Чланак у архиви: УГП: Поступамо у складу са законом, нека се медији уздрже од спекулација</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804629/ugp-postupamo-u-skladu-sa-zakonom-neka-se-mediji-uzdrze-od-spekulacija" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/3a975bea</id>
+  <title>Чланак у архиви: Granična policija o Vulinu i Radoičiću: Izdali hitno saopštenje</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784556/milan-radoicic-aleksandar-vulin-policija" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/ff3e5e73</id>
+  <title>Нов извор: Имовина и функције: Ivan Saveljić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33526-ivan-saveljic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-3191378b193d8289bac6/df3d32c6</id>
+  <title>Нов извор: Имовина и функције: Slobodan Pajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34331-slobodan-pajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

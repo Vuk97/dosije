@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5670.xml</id>
+ <title>Досије: Управа за јавни дуг</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5670.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5670" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/f99481bf</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica prodala državne obveznice za 15 milijardi dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130062/bps-prodala-deo-drzavnih-obveznica-na-1-aukciji-prevremenog-otkupa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/f80d6ef8</id>
+  <title>Чланак у архиви: Privredni sud u Beogradu pokrenuo postupak likvidacije nad Alta lizingom</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462069/privredni-sud-u-beogradu-pokrenuo-postupak-likvidacije-nad-alta-lizingom" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/dcd09b70</id>
+  <title>Чланак у архиви: Banka Poštanska štedionica: Isplaćeno 42,71 odsto osiguranih depozita Alta banke u stečaju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462059/banka-postanska-stedionica-isplaceno-4271-odsto-osiguranih-depozita-alta-banke-u-stecaju" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/c67ef868</id>
+  <title>Чланак у архиви: Поштанска штедионица продала држави обвезнице за 15 милијарди динара</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804877/postanska-stedionica-prodala-drzavi-obveznice-za-15-milijardi-dinara" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/bdf179b7</id>
+  <title>Чланак у архиви: Država počela prevremeni otkup obveznica: Poštanska štedionica najavila jačanje likvidnosti</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/drzava-pocela-prevremeni-otkup-obveznica-postanska-stedionica-najavila-jacanje-likvidnosti" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/26f26c4a</id>
+  <title>Чланак у архиви: NBS: Agencija Fič potvrdila pozitivne izglede da Srbija dobije investicioni kreditni rejting</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/462111/nbs-agencija-fic-potvrdila-pozitivne-izglede-da-srbija-dobije-investicioni-kreditni-rejting" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/e6f4d3af</id>
+  <title>Чланак у архиви: Srbija otkupila državne obveznice za 15 milijardi dinara: Otkup i u cilju jačanja likvidnosti Poštanske štedionice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/srbija-otkupila-drzavne-obveznice-za-15-milijardi-dinara-otkup-i-u-cilju-jacanja-likvidnosti-postanske-stedionice" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/acffa5e1</id>
+  <title>Чланак у архиви: Srbija prevremeno otkupila državne obveznice za 15 milijardi: Cilj jačanje likvidnosti Poštanske štedionice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/srbija-prevremeno-otkupila-drzavne-obveznice-za-15-milijardi-cilj-jacanje-likvidnosti-postanske-stedionice" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/844fb49f</id>
+  <title>Чланак у архиви: Srbija danas otkupila obveznice vrednosti 15 milijardi dinara radi jačanja likvidnosti Banke Poštanska štedionica</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130010/republika-srbija-otkupila-dvanaestogodisnje-drzavne-obveznice-u-iznosu-od-15-milijardi" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/35c76e09</id>
+  <title>Чланак у архиви: Република Србија откупила дванаестогодишње државне обвезнице у износу од 15 милијарди динара</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804626/republika-srbija-otkupila-dvanaestogodisnje-drzavne-obveznice-u-iznosu-od-15-milijardi-dinara" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/62e35c89</id>
+  <title>Чланак у архиви: Uprava za javni dug objavila kalendar aukcija otkupa državnih obveznica pre roka dospeća za četvrti kvartal 2026. godine</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/uprava-za-javni-dug-objavila-kalendar-aukcija-otkupa-drzavnih-obveznica-pre-roka-dospeca-za-cetvrti-kvartal-2026-godine" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/f9005c15</id>
+  <title>Чланак у архиви: Vlada podiže likvidnost Poštanske štedionice otkupom državnih obveznica</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/vlada-podize-likvidnost-postanske-stedionice-otkupom-drzavnih-obveznica/" />
+  <summary type="text">Датум: 2026-11-17. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/0938eacf</id>
+  <title>Чланак у архиви: Vlada Srbije podiže likvidnost Poštanske štedionice otkupom državnih obveznica</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/vlada-srbije-podize-likvidnost-postanske-stedionice-otkupom-drzavnih-obveznica" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5670/30a6c3e6</id>
+  <title>Нов извор: Имовина и функције: Ivana Magdić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24051-ivana-magdic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

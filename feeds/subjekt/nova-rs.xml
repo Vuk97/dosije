@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/nova-rs.xml</id>
+ <title>Досије: Нова</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/nova-rs.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/nova-rs" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nova-rs/fa130892</id>
+  <title>Нов извор: "Niko neće praviti probleme, ni policija": Ko su braća Panić, oslobođeni za prostituciju, iako su oštećene tvrdile da stoje iza cele organizacije i da imaju za…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/hronika/niko-nece-praviti-probleme-ni-policija-ko-su-braca-panic-oslobodjeni-za-prostituciju-iako-su-ostecene-tvrdile-da-stoje-iza-cele-organizacije-i-da-imaju-zastitu/" />
+  <summary type="text">Датум: 2026-04-05. Извор: Nova.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nova-rs/13ca3992</id>
+  <title>Нов извор: Bolnice širom Srbije kupovale opremu od biznismena koji je zbog mita uhapšen u Hrvatskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/drustvo/bolnice-kupovale-opremu-od-biznismena-uhapsenog-u-hrvatskoj/" />
+  <summary type="text">Датум: 2024-11-19. Извор: Nova.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nova-rs/abca50b8</id>
+  <title>Нов извор: Raskrinkani botovi: Kolika je cena internet podrške vlasti?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/raskrinkani-botovi-kolika-je-cena-internet-podrske-vlasti/" />
+  <summary type="text">Датум: 2023-07-12. Извор: Nova.rs / TV Nova.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nova-rs/1e2d0357</id>
+  <title>Нов извор: Otkrivamo detalje službene beleške o "prisluškivanju Vučića"</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/politika/otkrivamo-detalje-sluzbene-beleske-o-prisluskivanju-vucica/" />
+  <summary type="text">Датум: 2021-03-11. Извор: Nova.rs.</summary>
+ </entry>
+</feed>

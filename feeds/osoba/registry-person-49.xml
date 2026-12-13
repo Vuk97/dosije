@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-49.xml</id>
+ <title>Досије: Зоран Пашалић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-49.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-49" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/5502d654</id>
+  <title>Функција или улога: Заштитник грађана / Заштитник грађана. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49-zoran-pasalic" />
+  <summary type="text">Датум: 2023-04-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/474ce161</id>
+  <title>Нов извор: Имовина и функције: Zoran Pašalić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49-zoran-pasalic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/96b48d93</id>
+  <title>Чланак у архиви: Istinomer i CINS Info kviz #148 - 23.10.2026.</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-148-23-10-2026/" />
+  <summary type="text">Датум: 2026-10-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/f48a17ca</id>
+  <title>Чланак у архиви: CINS Info kviz #126 - 22.5.2026.</title>
+  <updated>2026-05-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-126-22-5-2026/" />
+  <summary type="text">Датум: 2026-05-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/9c7f7725</id>
+  <title>Чланак у архиви: Uprava: Transrodna osoba nijednom nije prijavila seksualno zlostavljanje u niškom zatvoru, jeste jednom u Kragujevcu</title>
+  <updated>2026-02-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/uprava-transrodna-osoba-nijednom-nije-prijavila-seksualno-zlostavljanje-u-niskom-zatvoru-jeste-jednom-u-kragujevcu/" />
+  <summary type="text">Датум: 2026-02-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/54ab05a4</id>
+  <title>Чланак у архиви: Institucionalna kontrola zatvora u Nišu i Kragujevcu zbog navoda o zlostavljanju transrodne osobe</title>
+  <updated>2026-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/institucionalna-kontrola-zatvora-u-nisu-i-kragujevcu-zbog-navoda-o-zlostavljanju-transrodne-osobe/" />
+  <summary type="text">Датум: 2026-02-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/a49b902b</id>
+  <title>Чланак у архиви: Katastar: Netačne i paušalne izjave Zaštitnika građana u Nišu</title>
+  <updated>2024-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/katastar-netacne-i-pausalne-izjave-zastitnika-gradjana-u-nisu/" />
+  <summary type="text">Датум: 2024-11-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/2b052223</id>
+  <title>Чланак у архиви: Zaštitnik građana u četvrtak u Nišu prima pritužbe građana</title>
+  <updated>2024-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zastitnik-gradjana-u-cetvrtak-u-nisu-prima-prituzbe-gradjana/" />
+  <summary type="text">Датум: 2024-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/2b13deb7</id>
+  <title>Чланак у архиви: Mobing, nošenje pištolja, dolazak na posao u alkoholisanom stanju i bahato ponašanje: Nove optužbe na račun Zaštitnika građana:</title>
+  <updated>2024-05-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/mobing-nosenje-pistolja-dolazak-na-posao-u-alkoholisanom-stanju-i-bahato-ponasanje-nove-optuzbe-na-racun-zastitnika-gradjana/" />
+  <summary type="text">Датум: 2024-05-31. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/802467a4</id>
+  <title>Чланак у архиви: Timovi Zaštitnika građana posmatrali proteste, ali nisu pisali službene beleške</title>
+  <updated>2020-08-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/timovi-zastitnika-gradjana-posmatrali-proteste-ali-nisu-pisali-sluzbene-beleske/" />
+  <summary type="text">Датум: 2020-08-14. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

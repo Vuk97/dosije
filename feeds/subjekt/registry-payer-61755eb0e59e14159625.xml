@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-61755eb0e59e14159625.xml</id>
+ <title>Досије: Факултет техничких наука у Чачку</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-61755eb0e59e14159625.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-61755eb0e59e14159625" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-61755eb0e59e14159625/96d35d97</id>
+  <title>Нов извор: Имовина и функције: Miloš Papić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031749-milos-papic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-61755eb0e59e14159625/9fa84825</id>
+  <title>Нов извор: Имовина и функције: Jeroslav Živanić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5947-jeroslav-zivanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-61755eb0e59e14159625/5da25a76</id>
+  <title>Нов извор: Имовина и функције: Miloljub Albijanić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1058-miloljub-albijanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-61755eb0e59e14159625/2556e8b9</id>
+  <title>Нов извор: Имовина и функције: Milan Plazinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24199-milan-plazinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-61755eb0e59e14159625/906362f4</id>
+  <title>Чланак у архиви: Studenti, srednjoškolci i građani zapadne Srbije poručili: „Zapad u Čačak, zajedno za promene“</title>
+  <updated>2025-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/studenti-srednjoskolci-i-gradjani-zapadne-srbije-porucili-zapad-u-cacak-zajedno-za-promene/" />
+  <summary type="text">Датум: 2025-04-07. Извор: nova-rs.</summary>
+ </entry>
+</feed>

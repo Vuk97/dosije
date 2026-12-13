@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-31345.xml</id>
+ <title>Досије: Борко Милосављевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-31345.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-31345" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31345/2c305317</id>
+  <title>Функција или улога: Председник Скупштине / Регионална агенција за развој и европске интеграције д.о.о. Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31345-borko-milosavljevic" />
+  <summary type="text">Датум: 2023-02-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31345/1c37faac</id>
+  <title>Нов извор: Имовина и функције: Borko Milosavljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31345-borko-milosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31345/2dc0e3d4</id>
+  <title>Чланак у архиви: Predstavnici 30 ruskih kompanija u Beogradu</title>
+  <updated>2016-10-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a198958-Predstavnici-30-ruskih-kompanija-u-Beogradu/" />
+  <summary type="text">Датум: 2016-10-04. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

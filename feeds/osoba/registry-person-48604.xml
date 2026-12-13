@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-48604.xml</id>
+ <title>Досије: Марко Гашић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-48604.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-48604" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/943cc995</id>
+  <title>Чланак у архиви: NOVOSADSKI SUD DONEO ODLUKE: Jednom osumnjičenom pritvor, ostalima zabrana kontakta sa svedocima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novosadski-sud-doneo-odluke-jednom-osumnjicenom-pritvor-ostalima-zabrana-kontakta-sa-svedocima/" />
+  <summary type="text">Датум: 2026-11-11. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/6c00424e</id>
+  <title>Чланак у архиви: UHAPŠEN PREDSEDNIK OPŠTINE INĐIJA: Šest osoba osumnjičeno za nameštanje tendera i pranje novca</title>
+  <updated>2026-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/uhapsen-predsednik-opstine-indjija-sest-osoba-osumnjiceno-za-namestanje-tendera-i-pranje-novca/" />
+  <summary type="text">Датум: 2026-11-08. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/9cc1d022</id>
+  <title>Функција или улога: Председник / Општина Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48604-marko-gasic" />
+  <summary type="text">Датум: 2024-07-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/a8cc6cc6</id>
+  <title>Функција или улога: Директор / ЈП "Инђија пут" Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48604-marko-gasic" />
+  <summary type="text">Датум: 2021-08-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/e76b1721</id>
+  <title>Функција или улога: В.Д. Директора / ЈП "Инђија пут" Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48604-marko-gasic" />
+  <summary type="text">Датум: 2020-08-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/75c8b0f4</id>
+  <title>Нов извор: Имовина и функције: Marko Gašić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48604-marko-gasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

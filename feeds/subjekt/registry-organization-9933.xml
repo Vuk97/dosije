@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9933.xml</id>
+ <title>Досије: Комисија за контролу државне помоћи</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9933.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9933" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/812e72f1</id>
+  <title>Чланак у архиви: НАЛЕД предлаже нова правила за доделу државне помоћи у енергетици и обавезну процену ефеката</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804683/naled-predlaze-nova-pravila-za-dodelu-drzavne-pomoci-u-energetici-i-obaveznu-procenu-efekata" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/6e7e7e32</id>
+  <title>Чланак у архиви: Od rudne rente do javnih ugovora: Šta program Studentske liste predviđa za rudarstvo u Srbiji</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129774/studentska-lista-o-rudarstvu-drugacija-rudna-renta-i-javni-ugovori" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/eb7b3c92</id>
+  <title>Нов извор: Имовина и функције: Marko Vidaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57332-marko-vidakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/ea7b3aff</id>
+  <title>Нов извор: Имовина и функције: Vladimir Antonijević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57331-vladimir-antonijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/e67b34b3</id>
+  <title>Нов извор: Имовина и функције: Dragan Đurđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57335-dragan-djurdjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/9e567fa8</id>
+  <title>Нов извор: Имовина и функције: Jasmina Trifunović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57536-jasmina-trifunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/6815fd5d</id>
+  <title>Нов извор: Имовина и функције: Luka Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035387-luka-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/6615fa37</id>
+  <title>Нов извор: Имовина и функције: Gorana Kukrika Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035385-gorana-kukrika-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/0f15a040</id>
+  <title>Нов извор: Имовина и функције: Dragica Jorgović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006247-dragica-jorgovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9933/100a4dec</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Blagojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6800-ljiljana-blagojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

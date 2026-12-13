@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-bf13f6fd0005ebbb3c58.xml</id>
+ <title>Досије: Национални савет албанске националне мањине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-bf13f6fd0005ebbb3c58.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-bf13f6fd0005ebbb3c58" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-bf13f6fd0005ebbb3c58/ab03987f</id>
+  <title>Чланак у архиви: PONAVLJAJU SE IZBORI NA PET BIRAČKIH MESTA: U nedelju novo glasanje za nacionalne savete, tri mesta su u Subotici</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/ponavljaju-se-izbori-na-pet-birackih-mesta-u-nedelju-novo-glasanje-za-nacionalne-savete-tri-mesta-su-u-subotici/" />
+  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-bf13f6fd0005ebbb3c58/5c530fac</id>
+  <title>Нов извор: Имовина и функције: Šćiprim Musliu</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58245-sciprim-musliu" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

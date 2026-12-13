@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-82b4d09849c0c4b4ee09.xml</id>
+ <title>Досије: Економско трговинска школа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-82b4d09849c0c4b4ee09.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-82b4d09849c0c4b4ee09" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-82b4d09849c0c4b4ee09/964072dc</id>
+  <title>Нов извор: Имовина и функције: Alisa Duraković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043190-alisa-durakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-82b4d09849c0c4b4ee09/94071112</id>
+  <title>Чланак у архиви: Nadzor u Srbiji: Kamere za prepoznavanje lica, glasa i tablica | BIRN</title>
+  <updated>2026-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nadzorni-sistemi-u-srbiji-prepoznavanje-lica-glasa-i-tablica/" />
+  <summary type="text">Датум: 2026-02-24. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-82b4d09849c0c4b4ee09/f61af7a8</id>
+  <title>Чланак у архиви: Zgrada Ekonosmke škole u Novom Pazaru puca, đaci i dalje idu u školu</title>
+  <updated>2025-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zgrada-ekonosmke-skole-u-novom-pazaru-puca-djaci-i-dalje-idu-u-skolu/" />
+  <summary type="text">Датум: 2025-02-13. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-82b4d09849c0c4b4ee09/fcf1cfa2</id>
+  <title>Чланак у архиви: Idete li u Kragujevac?</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/idete-li-u-kragujevac/" />
+  <summary type="text">Датум: 2025-02-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-82b4d09849c0c4b4ee09/61df3326</id>
+  <title>Чланак у архиви: Agencija godinama gledala kroz prste Siniši Malom</title>
+  <updated>2017-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-godinama-gledala-kroz-prste-sinisi-malom/" />
+  <summary type="text">Датум: 2017-11-13. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

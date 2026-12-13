@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/vojislav-kostunica.xml</id>
+ <title>Досије: Војислав Коштуница</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/vojislav-kostunica.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/vojislav-kostunica" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/d4ebad49</id>
+  <title>Нов извор: Cvetković preuzeo dužnost premijera</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/90340/cvetkovic-preuzeo-duznost-premijera.php" />
+  <summary type="text">Датум: 2008-07-08. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/68f270f0</id>
+  <title>Функција или улога: Народна скупштина изабрала га је за председника Владе 3. марта 2004; предао је дужност наследнику 8. јула 2008. (до 2008-07-08)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-03/03/343996.html" />
+  <summary type="text">Датум: 2004-03-03. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/58b9fca9</id>
+  <title>Нов извор: Izabrana nova Vlada Republike Srbije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-03/03/343996.html" />
+  <summary type="text">Датум: 2004-03-03. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/664baa9b</id>
+  <title>Функција или улога: Изабран је за председника Савезне Републике Југославије и на тој функцији је био до фебруара 2003, према биографији архиве Владе. (до 2003-02)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php/1413.print.html" />
+  <summary type="text">Датум: 2000-09-24. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/ce04e849</id>
+  <title>Функција или улога: Биографија архиве Владе га наводи као оснивача ДСС и председника странке од 1992; крај периода у овом извору није наведен.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php/1413.print.html" />
+  <summary type="text">Датум: 1992. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vojislav-kostunica/59a526d3</id>
+  <title>Нов извор: Dr Vojislav Koštunica - predsednik Vlade</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php/1413.print.html" />
+  <summary type="text">Датум није наведен. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+</feed>

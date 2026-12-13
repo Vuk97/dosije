@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23.xml</id>
+ <title>Досије: Зоран Алимпић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/3a8f3f19</id>
+  <title>Чланак у архиви: "Nova" piše: U kojim gradovima je najizvesniji pad lokalnih vlasti</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/drustvo/nova-pise-u-kojim-gradovima-je-najizvesniji-pad-lokalnih-vlasti/" />
+  <summary type="text">Датум: 2026-11-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/704c830c</id>
+  <title>Чланак у архиви: Alimpić: Lokalna vlast najviše utiče na naše živote - nju drži stari režim, borba može još da potraje</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zoran-alimpic-lokalna-vlast-najvise-utice-na-nase-zivote-nju-drzi-stari-rezim/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/f98f2bc6</id>
+  <title>Чланак у архиви: N1 Studio live: Šapić na dnevnom redu</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/najave-emisija/n1-studio-live-sapic-na-dnevnom-redu/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/5dc7eed1</id>
+  <title>Функција или улога: Члан изборне комисије / Скупштина града Београда - Градска изборна комисија. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23-zoran-alimpic" />
+  <summary type="text">Датум: 2024-12-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/1688cc5b</id>
+  <title>Функција или улога: Заменик члана / Скупштина града Београда - Градска изборна комисија. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23-zoran-alimpic" />
+  <summary type="text">Датум: 2023-02-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/3d3dc719</id>
+  <title>Нов извор: Имовина и функције: Zoran Alimpić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23-zoran-alimpic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23/bd9371f2</id>
+  <title>Чланак у архиви: Stojiljković: Opozicija ne sme da pristane na izbore 2. juna ako se ne ispune uslovi</title>
+  <updated>2024-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/stojiljkovic-opozicija-ne-sme-da-pristane-na-izbore-2-juna-ako-se-ne-ispune-uslovi/" />
+  <summary type="text">Датум: 2024-04-02. Извор: nova-rs.</summary>
+ </entry>
+</feed>

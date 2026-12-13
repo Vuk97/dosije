@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/list-8-authenticna-desnica.xml</id>
+ <title>Досије: Аутентична десница – др Милош Јовановић</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-02T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/list-8-authenticna-desnica.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/list-8-authenticna-desnica" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/7e641c05</id>
+  <title>Чланак у архиви: SLEDEĆI KORAK JE KONSTITUISANJE SKUPŠTINE: RIK ima 96 časova za ukupan izveštaj o izborima</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/sledeci-korak-je-konstituisanje-skupstine-rik-ima-96-casova-za-ukupan-izvestaj-o-izborima/" />
+  <summary type="text">Датум: 2026-11-02. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/c5e9542a</id>
+  <title>Чланак у архиви: Čistilište gordih</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/sps-opozicija-posle-izbora-cistiliste-gordih/" />
+  <summary type="text">Датум: 2026-10-30. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/827faa2d</id>
+  <title>Чланак у архиви: Najveća izlaznost (71,50%) u Srbiji je bila 1990. godine i 2000. godine (71,55%)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/najveca-izlaznost-7150-u-srbiji-je-bila-1990-godine-i-2000-godine-7155/" />
+  <summary type="text">Датум: 2026-10-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/6855a9d9</id>
+  <title>Нов извор: 50. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/3383eb2b</id>
+  <title>Нов извор: 24. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/682481/24-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-18. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/fafc6463</id>
+  <title>Чланак у архиви: Izborne liste pod lupom: Ko stoji iza njih | BIRN</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izborne-liste-pod-lupom-ko-stoji-iza-njih/" />
+  <summary type="text">Датум: 2026-10-21. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/1d3356d4</id>
+  <title>Чланак у архиви: Jovanović u Nišu: ”Referendumsko pitanje je da li ćemo kao nacija ustati”</title>
+  <updated>2026-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/jovanovic-u-nisu-referendumsko-pitanje-je-da-li-cemo-kao-nacija-ustati/" />
+  <summary type="text">Датум: 2026-10-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/db5ee5ad</id>
+  <title>Чланак у архиви: Nova oblast između države i opština – predlog „Autentične desnice“ za decentralizaciju Srbije</title>
+  <updated>2026-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/nova-oblast-izmedju-drzave-i-opstina-predlog-autenticne-desnice-za-decentralizaciju-srbije/" />
+  <summary type="text">Датум: 2026-10-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-8-authenticna-desnica/8a80cad9</id>
+  <title>Чланак у архиви: Na listi „Autentična desnica“ 31 južnjak – Nišlijka Slađana Miletić četvrta</title>
+  <updated>2026-09-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-autenticna-desnica-31-juznjak-nislijka-sladjana-miletic-cetvrta/" />
+  <summary type="text">Датум: 2026-09-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

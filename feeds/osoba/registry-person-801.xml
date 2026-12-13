@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-801.xml</id>
+ <title>Досије: Милорад Вељовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-801.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-801" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-801/b2b0db74</id>
+  <title>Функција или улога: Саветник Председника / Генерални секретаријат Председника Републике. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/801-milorad-veljovic" />
+  <summary type="text">Датум: 2022-06-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-801/558b65f1</id>
+  <title>Нов извор: Имовина и функције: Milorad Veljović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/801-milorad-veljovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-801/c7ab1a34</id>
+  <title>Чланак у архиви: Određen pritvor pripadnicima MUP-a i BIA-e u slučaju „Jovanjica“</title>
+  <updated>2020-07-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odredjen-pritvor-pripadnicima-mup-a-i-bia-e-uhapsenim-u-slucaju-jovanjica/" />
+  <summary type="text">Датум: 2020-07-03. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-801/762aa76e</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2015.</title>
+  <updated>2015-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-i-korupcijom-u-2015/" />
+  <summary type="text">Датум: 2015-12-31. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-39168.xml</id>
+ <title>Досије: Драган Сентић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-39168.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-39168" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-39168/91613c96</id>
+  <title>Функција или улога: Председник / Градска општина Врањска Бања. Именовао: Скупштина градске општине Врањска Бања.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39168-dragan-sentic" />
+  <summary type="text">Датум: 2024-02-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-39168/01c5ea95</id>
+  <title>Функција или улога: Председник привременог органа / Градска општина Врањска Бања. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39168-dragan-sentic" />
+  <summary type="text">Датум: 2023-10-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-39168/cb7c2937</id>
+  <title>Функција или улога: Председник / Градска општина Врањска Бања. Именовао: Скупштина градске општине Врањска Бања.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39168-dragan-sentic" />
+  <summary type="text">Датум: 2020-08-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-39168/b083a21b</id>
+  <title>Нов извор: Имовина и функције: Dragan Sentić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39168-dragan-sentic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-39168/a7dc29ed</id>
+  <title>Чланак у архиви: Raspušten SNS u Vranju, razlog nije saopšten</title>
+  <updated>2025-07-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/raspusten-sns-u-vranju-razlog-nije-saopsten/" />
+  <summary type="text">Датум: 2025-07-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

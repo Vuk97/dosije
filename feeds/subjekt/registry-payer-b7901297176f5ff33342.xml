@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b7901297176f5ff33342.xml</id>
+ <title>Досије: Републичка дирекција за робне резерве</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b7901297176f5ff33342.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-b7901297176f5ff33342" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b7901297176f5ff33342/e3e87801</id>
+  <title>Нов извор: Имовина и функције: Zorica Anđelković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013523-zorica-andjelkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b7901297176f5ff33342/72afb8ef</id>
+  <title>Нов извор: Имовина и функције: Goran Tasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1826-goran-tasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b7901297176f5ff33342/45e20bfc</id>
+  <title>Нов извор: Имовина и функције: Milivoje Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23474-milivoje-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b7901297176f5ff33342/09672805</id>
+  <title>Чланак у архиви: Naprednjaci skupljaju kapilarne glasove i u privatnim firmama</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/skupljaju-glasove-i-u-privatnim-firmama/" />
+  <summary type="text">Датум: 2026-10-22. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b7901297176f5ff33342/2d8fbe3d</id>
+  <title>Чланак у архиви: Milenijum tim, Konkord Vest, Nukleus… Ko danas predstavlja nekada slavnu domaću građevinsku industriju</title>
+  <updated>2026-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/milenijum-tim-konkord-vest-nukleus-ko-danas-predstavlja-nekada-slavnu-domacu-gradjevinsku-industriju/" />
+  <summary type="text">Датум: 2026-07-10. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

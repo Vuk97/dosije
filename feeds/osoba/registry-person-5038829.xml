@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5038829.xml</id>
+ <title>Досије: Ивица Величковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5038829.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5038829" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/9489fd16</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Градски водовод, Прокупље. Именовао: Скупштина града Прокупља.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5038829-ivica-velickovic" />
+  <summary type="text">Датум: 2025-10-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/ef5106e1</id>
+  <title>Нов извор: Имовина и функције: Ivica Veličković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5038829-ivica-velickovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/57980fd0</id>
+  <title>Чланак у архиви: Novi v. d. direktora Vodovoda u Prokuplju zvanično upisan tek 5. marta, izabran još krajem januara</title>
+  <updated>2026-03-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-v-d-direktor-vodovoda-u-prokuplju-zvanicno-upisan-tek-5-marta-izabran-jos-krajem-januara/" />
+  <summary type="text">Датум: 2026-03-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/cfecdef1</id>
+  <title>Чланак у архиви: Izabran novi, jubilarni 20. v. d. direktor Vodovoda od dolaska SNS vlasti u Prokuplju</title>
+  <updated>2026-01-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabran-novi-jubilarni-20-v-d-direktor-vodovoda-od-dolaska-sns-vlasti-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/888cc222</id>
+  <title>Чланак у архиви: Direktor prokupačkog Vodovoda podneo ostavku, u petak imenovanje novog</title>
+  <updated>2026-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/direktor-prokupackog-vodovoda-podneo-ostavku-u-petak-imenovanje-novog/" />
+  <summary type="text">Датум: 2026-01-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/d247299a</id>
+  <title>Чланак у архиви: Posle manje od tri meseca na funkciji, prokupačka vlast planira smenu direktora Vodovoda</title>
+  <updated>2026-01-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/posle-manje-od-tri-meseca-na-funkciji-prokupacka-vlast-planira-smenu-direktora-vodovoda/" />
+  <summary type="text">Датум: 2026-01-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/8619213e</id>
+  <title>Чланак у архиви: Vozilo koje je koristio bivši direktor Vodovoda u Prokuplju za 10 meseci prešlo preko 30.000 kilometara</title>
+  <updated>2025-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/vozilo-koje-je-koristio-bivsi-direktor-vodovoda-u-prokuplju-za-10-meseci-preslo-preko-30-000-kilometara/" />
+  <summary type="text">Датум: 2025-10-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/02fa4792</id>
+  <title>Чланак у архиви: Održan zbor radnika „Gradskog vodovoda“ u Prokuplju – novi direktor obećao da neće biti otpuštanja</title>
+  <updated>2025-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odrzan-zbor-radnika-gradskog-vodovoda-u-prokuplju-novi-direktor-obecao-da-nece-biti-otpustanja/" />
+  <summary type="text">Датум: 2025-10-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/5f2a453e</id>
+  <title>Чланак у архиви: Radnici prokupačkog Vodovoda traže odgovore – sutra zbor sa novim direktorom</title>
+  <updated>2025-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/radnici-prokupackog-vodovoda-traze-odgovore-sutra-zbor-sa-novim-direktorom/" />
+  <summary type="text">Датум: 2025-10-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5038829/2ae9ae3e</id>
+  <title>Чланак у архиви: Novi direktor, stari maniri – prokupački Vodovod direktoru iz Niša ustupa službeni automobil</title>
+  <updated>2025-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-direktor-stari-maniri-prokupacki-vodovod-direktoru-iz-nisa-ustupa-sluzbeni-automobil/" />
+  <summary type="text">Датум: 2025-10-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

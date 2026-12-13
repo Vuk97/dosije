@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/g17-plus.xml</id>
+ <title>Досије: Г17 плус</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/g17-plus.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/g17-plus" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/efa6af13</id>
+  <title>Чланак у архиви: Šta je zajedničko Aleksandru Čupiću i Predragu Markoviću</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784532/aleksandar-cupic-predrag-markovic-skupstina" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/5baeb6d8</id>
+  <title>Чланак у архиви: Tri i po decenije promena na čelu parlamenta Srbije</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/od-unkovica-do-brnabic-tri-i-po-decenije-promena-na-celu-parlamenta-srbije/" />
+  <summary type="text">Датум: 2026-11-17. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/c65dfbc4</id>
+  <title>Чланак у архиви: Minus u državnoj kasi tri puta veći nego prošlog oktobra</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/srbija-ce-2027-docekati-bez-budzeta/" />
+  <summary type="text">Датум: 2026-11-16. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/236f6cc3</id>
+  <title>Нов извор: Експозе мандатара за састав Владе Републике Србије Мирка Цветковића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/tekst/149349/ekspoze-mandatara-za-sastav-vlade-republike-srbije-mirka-cvetkovica.php" />
+  <summary type="text">Датум: 2008-07-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/58b9fca9</id>
+  <title>Нов извор: Izabrana nova Vlada Republike Srbije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/vesti/2004-03/03/343996.html" />
+  <summary type="text">Датум: 2004-03-03. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/879b4275</id>
+  <title>Нов извор: Ministri - Mlađan Dinkić</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.arhiva.srbija.gov.rs/cms/view.php?id=1079" />
+  <summary type="text">Датум није наведен. Извор: Архива Владе Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/636ad134</id>
+  <title>Чланак у архиви: Suđenje Vučiću u Nišu počinje 4. jula</title>
+  <updated>2025-05-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sudjenje-vucicu-u-nisu-pocinje-4-jula/" />
+  <summary type="text">Датум: 2025-05-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/a6846180</id>
+  <title>Чланак у архиви: Bane Jovanović tužio Aleksandra Vučića</title>
+  <updated>2025-03-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/bane-jovanovic-tuzio-aleksandra-vucica/" />
+  <summary type="text">Датум: 2025-03-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/66529add</id>
+  <title>Чланак у архиви: Ružica Đorđević podnela ostavku na mesto načelnice niške Uprave za imovinu</title>
+  <updated>2024-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ruzica-djordjevic-podnela-ostavku-na-mesto-nacelnice-niske-uprave-za-imovinu/" />
+  <summary type="text">Датум: 2024-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/3d74ea13</id>
+  <title>Чланак у архиви: Doveli ste Rio Tinto? Čestitke! Sramite se! - Istinomer</title>
+  <updated>2024-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/doveli-ste-rio-tinto-cestitke-sramite-se/" />
+  <summary type="text">Датум: 2024-07-23. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/g17-plus/eceabbbe</id>
+  <title>Чланак у архиви: Kako sam zavoleo SSP - Istinomer</title>
+  <updated>2011-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/kako-sam-zavoleo-ssp/" />
+  <summary type="text">Датум: 2011-06-22. Извор: istinomer-newsroom.</summary>
+ </entry>
+</feed>

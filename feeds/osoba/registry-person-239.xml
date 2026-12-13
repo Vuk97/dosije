@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-239.xml</id>
+ <title>Досије: Тања Мишчевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-239.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-239" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-239/1d6a7ac6</id>
+  <title>Функција или улога: Министар / Министарство за европске интеграције. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/239-tanja-miscevic" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-239/a2b6f8c0</id>
+  <title>Функција или улога: Министар / Министарство за европске интеграције. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/239-tanja-miscevic" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-239/88407760</id>
+  <title>Нов извор: Имовина и функције: Tanja Miščević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/239-tanja-miscevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-239/5e456eee</id>
+  <title>Чланак у архиви: Urgentno ispred Urgentnog, Vučić morao na sporedni ulaz</title>
+  <updated>2025-03-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/urgentno-ispred-urgentnog-vucic-morao-na-sporedni-ulaz/" />
+  <summary type="text">Датум: 2025-03-17. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-239/1b69d613</id>
+  <title>Чланак у архиви: Za novac iz EU plana rasta Srbija mora da ispuni sedam zahteva</title>
+  <updated>2024-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/za-novac-iz-eu-plana-rasta-srbija-mora-da-ispuni-sedam-zahteva/" />
+  <summary type="text">Датум: 2024-10-22. Извор: nova-rs.</summary>
+ </entry>
+</feed>

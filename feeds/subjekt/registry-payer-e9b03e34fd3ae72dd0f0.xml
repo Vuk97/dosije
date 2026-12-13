@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e9b03e34fd3ae72dd0f0.xml</id>
+ <title>Досије: Министарство за Косово и Метохију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e9b03e34fd3ae72dd0f0.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e9b03e34fd3ae72dd0f0" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/d49c31a0</id>
+  <title>Нов извор: Имовина и функције: Slađana Radović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2347-sladjana-radovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/b7c5f605</id>
+  <title>Нов извор: Имовина и функције: Kruna Kaličanin</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1262-kruna-kalicanin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/b4bbc5c5</id>
+  <title>Нов извор: Имовина и функције: Dragan Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2520-dragan-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/66a4a738</id>
+  <title>Нов извор: Имовина и функције: Branislav Ristić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1045-branislav-ristic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/41cb4c71</id>
+  <title>Нов извор: Имовина и функције: Vesna Koković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1280-vesna-kokovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e9b03e34fd3ae72dd0f0/f9f48214</id>
+  <title>Чланак у архиви: Miloš Jovanović: Imovina, zarada, biografija | KRIK</title>
+  <updated>2018-02-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=52&amp;ime=Milos_Jovanovic" />
+  <summary type="text">Датум: 2018-02-28. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

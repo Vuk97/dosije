@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-8754ceb516ab67056f7b.xml</id>
+ <title>Досије: Дирекција за националне референтне лабораторије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-8754ceb516ab67056f7b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-8754ceb516ab67056f7b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-8754ceb516ab67056f7b/da781048</id>
+  <title>Нов извор: Имовина и функције: Danijela Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036363-danijela-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-8754ceb516ab67056f7b/dd8f73d8</id>
+  <title>Нов извор: Имовина и функције: Uroš Ungurović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2310-uros-ungurovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-8754ceb516ab67056f7b/94339221</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Prodanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1990-aleksandar-prodanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-8754ceb516ab67056f7b/cd400372</id>
+  <title>Чланак у архиви: DRI: Uprava za veterinu mesecima nije pratila bezbednost hrane, ne znaju ni gde je 17.000 pasoša za kućne ljubimce</title>
+  <updated>2024-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/dri-uprava-za-veterinu-mesecima-nije-pratila-bezbednost-hrane-ne-znaju-gde-je-17-000-pasosa-za-kucne-ljubimce/" />
+  <summary type="text">Датум: 2024-12-21. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

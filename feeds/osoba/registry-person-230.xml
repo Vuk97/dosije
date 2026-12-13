@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-230.xml</id>
+ <title>Досије: Бранислав Недимовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-230.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-230" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-230/01318c5d</id>
+  <title>Функција или улога: Градоначелник / Град Сремска Митровица. Именовао: Скупштина града Сремска Митровица.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/230-branislav-nedimovic" />
+  <summary type="text">Датум: 2024-08-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-230/9dc94523</id>
+  <title>Функција или улога: Одборник / Скупштина града Сремска Митровица. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/230-branislav-nedimovic" />
+  <summary type="text">Датум: 2024-07-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-230/9140858b</id>
+  <title>Нов извор: Имовина и функције: Branislav Nedimović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/230-branislav-nedimovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-230/e56e7ff2</id>
+  <title>Чланак у архиви: Serbian Officials in Kosovo Do Not Report Property and Income According to Serbian Law</title>
+  <updated>2020-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/serbian-officials-in-kosovo-do-not-report-property-and-income-according-to-serbian-law/" />
+  <summary type="text">Датум: 2020-05-27. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-230/8a0798c8</id>
+  <title>Чланак у архиви: Irresponsible Officials Still Get the Biggest Number of Lightest Penalties</title>
+  <updated>2018-12-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/irresponsible-officials-still-get-the-biggest-number-of-lightest-penalties/" />
+  <summary type="text">Датум: 2018-12-06. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

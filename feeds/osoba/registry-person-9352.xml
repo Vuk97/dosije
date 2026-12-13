@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-9352.xml</id>
+ <title>Досије: Никола Никодијевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-9352.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-9352" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/c223da6f</id>
+  <title>Чланак у архиви: "Nijedan poljoprivrednik neće biti oštećen, ali dozvolite da proverimo još jednom": Šta je sa subvencijama u Beogradu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/nijedan-poljoprivrednik-nece-biti-ostecen-ali-dozvolite-da-proverimo-jos-jednom-sta-je-sa-subvencijama-u-beogradu/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/96ec8a15</id>
+  <title>Чланак у архиви: ALEKSANDAR ŠAPIĆ OSTAJE GRADONAČELNIK BEOGRADA! Posle žestoke sednice u Skupštini grada predlog NIJE USVOJEN</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170006/sednica-skupstine-beograda-rebalans-budzeta-i-razresenje-gradonacelnika" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/29cabca1</id>
+  <title>Чланак у архиви: Podele među beogradskim taksistima oko raspodele 6.410 dozvola: Jedno udruženje protestuje, pet podržava nove izmene, rasprava i u Skupštini</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/spor-oko-6410-taksi-dozvola-u-beogradu-sta-traze-taksisti-koji-protestuju/fb5kkwg" />
+  <summary type="text">Датум: 2026-11-23. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/0b7a8f24</id>
+  <title>Чланак у архиви: Stojmenović: SPS i SNS bi išli sa Šapićem na optuženičku klupu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/zlf-smena-sapica-beograd/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/41e65ac4</id>
+  <title>Функција или улога: Члан привременог органа / Град Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9352-nikola-nikodijevic" />
+  <summary type="text">Датум: 2024-03-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/1c739ede</id>
+  <title>Функција или улога: Члан привременог органа / Град Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9352-nikola-nikodijevic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/eacdccb1</id>
+  <title>Нов извор: Имовина и функције: Nikola Nikodijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9352-nikola-nikodijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/1cc321d0</id>
+  <title>Чланак у архиви: Kuda vodi koncesija za Apoteku Beograd: Privatizacija i monopolizacija koje se tako ne zovu</title>
+  <updated>2025-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/kuda-vodi-koncesija-za-apoteku-beograd-privatizacija-i-monopolizacija-koje-se-tako-ne-zovu/" />
+  <summary type="text">Датум: 2025-12-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9352/04938d69</id>
+  <title>Чланак у архиви: PKB traži privatizacionog savetnika</title>
+  <updated>2015-01-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a27933-PKB-trazi-privatizacionog-savetnika/" />
+  <summary type="text">Датум: 2015-01-16. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

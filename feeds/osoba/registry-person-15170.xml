@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-15170.xml</id>
+ <title>Досије: Љубиша Филиповић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-15170.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-15170" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15170/c35388f0</id>
+  <title>Функција или улога: Начелник / Општина Житорађа. Именовао: Општинско веће.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15170-ljubisa-filipovic" />
+  <summary type="text">Датум: 2026-01-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15170/84fea018</id>
+  <title>Нов извор: Имовина и функције: Ljubiša Filipović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15170-ljubisa-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15170/e2ea773a</id>
+  <title>Чланак у архиви: Opština Žitorađa za kafanske usluge funkcionera izdvaja 1,6 miliona dinara – u Prokuplju i Nišu</title>
+  <updated>2026-02-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/opstina-zitoradja-za-kafanske-usluge-funkcionera-izdvaja-16-miliona-dinara-u-prokuplju-i-nisu/" />
+  <summary type="text">Датум: 2026-02-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

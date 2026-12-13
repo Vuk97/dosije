@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/stranka-slobode-i-pravde.xml</id>
+ <title>Досије: Странка слободе и правде (ССП)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/stranka-slobode-i-pravde.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/stranka-slobode-i-pravde" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/95943392</id>
+  <title>Чланак у архиви: Kuku i lele! Šta napriča blokader Voštinić: Ljudi manje trube u saobraćaju zbog pobede Studentske liste (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171971/predrag-vostinic-insajder-gostovanje-saobracaj" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/df7d580e</id>
+  <title>Чланак у архиви: Objavljen konkurs za direktora PIO fonda umesto Ognjanovića</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/objavljen-konkurs-za-direktora-pio-fonda-umesto-ognjanovica/" />
+  <summary type="text">Датум: 2026-11-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/6855a9d9</id>
+  <title>Нов извор: 50. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/b91e3657</id>
+  <title>Нов извор: Мариника Тепић, председница посланичке групе</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0-%D1%81%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0/%D1%81%D0%B0%D1%81%D1%82%D0%B0%D0%B2/%D0%BF%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B5-%D0%B3%D1%80%D1%83%D0%BF%D0%B5-/%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%BD%D0%B8%D1%86%D0%B8-%D0%BF%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B8%D1%85-%D0%B3%D1%80%D1%83%D0%BF%D0%B0/%D0%BC%D0%B0%D1%80%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0-%D1%82%D0%B5%D0%BF%D0%B8%D1%9B.4700.html" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/c5a3f1f4</id>
+  <title>Чланак у архиви: Na izbornoj listi Liberalno zelene stranke trećina kandidata južnjaci</title>
+  <updated>2026-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-izbornoj-listi-liberalno-zelene-stranke-trecina-kandidata-juznjaci/" />
+  <summary type="text">Датум: 2026-10-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/3297670e</id>
+  <title>Чланак у архиви: Devet kandidata sa juga Srbije na izbornoj listi koalicije „Evropska Srbija“</title>
+  <updated>2026-09-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/devet-kandidata-sa-juga-srbije-na-izbornoj-listi-koalicije-evropska-srbija/" />
+  <summary type="text">Датум: 2026-09-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/09b152f7</id>
+  <title>Чланак у архиви: Niška opozicija: Grad posle pljuska poplavljen zbog urbanističkog haosa i loše kanalizacije</title>
+  <updated>2026-07-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niska-opozicija-grad-posle-pljuska-poplavljen-zbog-urbanistickog-haosa-i-lose-kanalizacije/" />
+  <summary type="text">Датум: 2026-07-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/2b404edd</id>
+  <title>Чланак у архиви: Đilas (SSP): Režim je politički mrtav, film je završen i trenutno se emituje odjavna špica</title>
+  <updated>2026-01-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/politika/ilas-ssp-rezim-je-politicki-mrtav-film-je-zavrsen-i-trenutno-se-emituje-odjavna-spica-15524" />
+  <summary type="text">Датум: 2026-01-12. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/4429acb3</id>
+  <title>Чланак у архиви: SSP Niš traži povlačenje odluke o poskupljenju vode i nezavisnu kontrolu rada Vodovoda</title>
+  <updated>2025-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ssp-nis-trazi-povlacenje-odluke-o-poskupljenju-vode-i-nezavisnu-kontrolu-rada-vodovoda/" />
+  <summary type="text">Датум: 2025-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/7bd28777</id>
+  <title>Чланак у архиви: Studenti Poljoprivrednog negiraju navode MUP-a: To nije nalog nijedne naše koleginice</title>
+  <updated>2025-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/423943/studenti-poljoprivrednog-negiraju-navode-mup-a-to-nije-nalog-nijedne-nase-koleginice" />
+  <summary type="text">Датум: 2025-10-15. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/37a4632e</id>
+  <title>Чланак у архиви: Mitrović (SSP): Vučić priprema javnost za čistku svih nepodobnih u državnom sistemu</title>
+  <updated>2025-07-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://beta.rs/content/228707-mitrovic-ssp-vucic-priprema-javnost-za-cistku-svih-nepodobnih-u-drzavnom-sistemu" />
+  <summary type="text">Датум: 2025-07-29. Извор: beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/568864b1</id>
+  <title>Чланак у архиви: Kalčević: SNS uložila više novca u kupovinu glasova nego što je za 4 godine investirano u Zaječar</title>
+  <updated>2025-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://beta.rs/content/225370-kalcevic-sns-ulozila-vise-novca-u-kupovinu-glasova-nego-sto-je-za-4-godine-investirano-u-zajecar" />
+  <summary type="text">Датум: 2025-05-27. Извор: beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/2858a961</id>
+  <title>Чланак у архиви: Skupština, institucija koje više nema - Bez Cenzure</title>
+  <updated>2024-11-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/kolumne/skupstina-institucija-koje-vise-nema" />
+  <summary type="text">Датум: 2024-11-29. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/b00985d1</id>
+  <title>Чланак у архиви: Živković: Bor je primer kako će biti u dolini Jadra</title>
+  <updated>2024-08-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zivkovic-bor-je-primer-kako-ce-biti-u-dolini-jadra/" />
+  <summary type="text">Датум: 2024-08-09. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/4a32c03b</id>
+  <title>Чланак у архиви: Opozicija: Tužilaštvo da ispita Miloša Vučevića - Autonomija</title>
+  <updated>2023-10-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/opozicija-tuzilastvo-da-ispita-milosa-vucevica/" />
+  <summary type="text">Датум: 2023-10-18. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/16653c83</id>
+  <title>Чланак у архиви: Pokušali da na mostu okače transparent „Vučić je diktator“, policija ih sprečila - Autonomija</title>
+  <updated>2021-07-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/pokusali-da-na-mostu-okace-transparent-vucic-je-diktator-policija-ih-sprecila/" />
+  <summary type="text">Датум: 2021-07-12. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/stranka-slobode-i-pravde/05b60494</id>
+  <title>Чланак у архиви: Opozicija traži reakciju vlasti na deportaciju Dojčinovića iz UAE</title>
+  <updated>2019-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/opozicija-trazi-reakciju-vlasti-na-deportaciju-dojcinovica-iz-uae/" />
+  <summary type="text">Датум: 2019-12-18. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

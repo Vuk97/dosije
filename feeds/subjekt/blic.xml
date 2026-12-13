@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/blic.xml</id>
+ <title>Досије: Блиц</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/blic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/blic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/blic/c84315fd</id>
+  <title>Нов извор: Novi dokazi na suđenju klanu Belivuka: Prikazan plavi rokovnik</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/novi-dokazi-na-sudjenju-klanu-belivuka-prikazan-plavi-rokovnik-evo-sta-krije/cjybhdm" />
+  <summary type="text">Датум: 2026-10-05. Извор: Blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/blic/dfecd67b</id>
+  <title>Нов извор: Government revokes spatial plan for Jadar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/183853/government-revokes-spatial-plan-for-jadar.php" />
+  <summary type="text">Датум: 2022-01-20. Извор: Government of the Republic of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/blic/4635e4db</id>
+  <title>Нов извор: DOSIJE C MARKET Kako je propala jedna od najvećih istraga sporne privatizacije</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/ekonomija/dosije-c-market-kako-je-propala-jedna-od-najvecih-istraga-sporne-privatizacije/vbl0l9z" />
+  <summary type="text">Датум: 2016-09-02. Извор: Блиц.</summary>
+ </entry>
+</feed>

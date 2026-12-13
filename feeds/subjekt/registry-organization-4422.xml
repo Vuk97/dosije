@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4422.xml</id>
+ <title>Досије: Општина Горњи Милановац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4422.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4422" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/d0c04ab0</id>
+  <title>Чланак у архиви: Alarm za meštane Moravičkog okruga: Struja nestaje u nedelju i ponedeljak, imamo spisak naselja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437091-alarm-za-mestane-moravickog-okruga-struja-nestaje-u-nedelju-i-ponedeljak-imamo-spisak-naselja" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/612df5d7</id>
+  <title>Чланак у архиви: Elektrodistribucija najavila isključenja struje: Ova mesta u Srbiji ostaju bez napajanja i do 9 časova</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/elektrodistribucija-najavila-iskljucenja-struje-ova-mesta-u-srbiji-ostaju-bez-napajanja-i-do-17-casova" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/d54e5a1c</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Marušić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50201-aleksandar-marusic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/96cd49de</id>
+  <title>Нов извор: Имовина и функције: Zoran Drinjaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025501-zoran-drinjakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/5030e1e8</id>
+  <title>Нов извор: Имовина и функције: Nebojša Lazović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42440-nebojsa-lazovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/4a5597c9</id>
+  <title>Нов извор: Имовина и функције: Miloš Lazarević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57625-milos-lazarevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/f2e01616</id>
+  <title>Нов извор: Имовина и функције: Jovica Carević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4181-jovica-carevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/d88b4ca3</id>
+  <title>Нов извор: Имовина и функције: Dušan Dražović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4902-dusan-drazovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/d3194bb7</id>
+  <title>Нов извор: Имовина и функције: Jadranka Dostanić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27808-jadranka-dostanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/c516f716</id>
+  <title>Нов извор: Имовина и функције: Dejan Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27810-dejan-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/c316f3f0</id>
+  <title>Нов извор: Имовина и функције: Zoran Radovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27812-zoran-radovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4422/b5a3de1a</id>
+  <title>Чланак у архиви: Režimu je prošao rok trajanja - Vreme</title>
+  <updated>2026-09-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/rezimu-je-prosao-rok-trajanja/" />
+  <summary type="text">Датум: 2026-09-30. Извор: vreme-magazine.</summary>
+ </entry>
+</feed>

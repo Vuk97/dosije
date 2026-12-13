@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-26474.xml</id>
+ <title>Досије: Ненад Хафнер</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-26474.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-26474" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26474/2ecd9a69</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Горица. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26474-nenad-hafner" />
+  <summary type="text">Датум: 2024-12-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26474/aeca6c5c</id>
+  <title>Функција или улога: Члан школског одбора / Музичка школа Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26474-nenad-hafner" />
+  <summary type="text">Датум: 2024-02-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26474/8f0e0bcb</id>
+  <title>Функција или улога: Члан школског одбора / Економска школа Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26474-nenad-hafner" />
+  <summary type="text">Датум: 2013-10-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26474/8a7f5251</id>
+  <title>Нов извор: Имовина и функције: Nenad Hafner</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26474-nenad-hafner" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26474/3397a287</id>
+  <title>Чланак у архиви: Širi se Novo groblje u Nišu, a planira lokacija za još jedno</title>
+  <updated>2026-02-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/siri-se-novo-groblje-u-nisu-a-planira-lokacija-za-jos-jedno/" />
+  <summary type="text">Датум: 2026-02-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

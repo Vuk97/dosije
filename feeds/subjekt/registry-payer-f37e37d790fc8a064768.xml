@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f37e37d790fc8a064768.xml</id>
+ <title>Досије: Факултет уметности у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f37e37d790fc8a064768.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-f37e37d790fc8a064768" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/136c9573</id>
+  <title>Чланак у архиви: Nagrađivani profesor emeritus beogradskog Univerziteta umetnosti Branimir Karanović izlaže u Nišu</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/kultura/nagradjivani-profesor-emeritus-beogradskog-univerziteta-umetnosti-branimir-karanovic-izlaze-u-nisu/" />
+  <summary type="text">Датум: 2026-11-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/c82855b5</id>
+  <title>Нов извор: Имовина и функције: Miljan Bjeletić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37025-miljan-bjeletic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/bce275a6</id>
+  <title>Нов извор: Имовина и функције: Dragoslav Aćimović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5128-dragoslav-acimovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/ae6338e1</id>
+  <title>Нов извор: Имовина и функције: Suzana Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26636-suzana-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/018a7e12</id>
+  <title>Нов извор: Имовина и функције: Marko Milenković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/534-marko-milenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/03978ad1</id>
+  <title>Чланак у архиви: Niški studenti: Nismo „vetirali“ Bojanu Maljević i nećemo nasesti na maliciozne pokušaje unošenja razdora</title>
+  <updated>2026-07-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/niski-studenti-nismo-vetirali-bojanu-maljevic-i-necemo-nasesti-na-maliciozne-pokusaje-unosenja-razdora/" />
+  <summary type="text">Датум: 2026-07-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/bf5c1474</id>
+  <title>Чланак у архиви: Jubilarna izložba „Niški salon: 12/2“ u Oficirskom domu</title>
+  <updated>2025-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jubilarna-izlozba-niski-salon-12-2-u-oficirskom-domu/" />
+  <summary type="text">Датум: 2025-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/2307f553</id>
+  <title>Чланак у архиви: Nacrtani kukasti krst i meta na muralu Zoranu Đinđiću u Nišu</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nacrtani-kukasti-krst-i-meta-na-muralu-zoranu-djindjicu-u-nisu/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/db2690dd</id>
+  <title>Чланак у архиви: Ne zna se ko je uništio mural Zoranu Đinđiću u Nišu, crvene mrlje možda ostanu simbolično</title>
+  <updated>2025-04-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ne-zna-se-ko-je-unistio-mural-zoranu-djindjicu-u-nisu-crvene-mrlje-mozda-ostanu-simbolicno/" />
+  <summary type="text">Датум: 2025-04-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/67178bc0</id>
+  <title>Чланак у архиви: Uništen mural Zoranu Đinđiću u Nišu</title>
+  <updated>2025-03-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/unisten-mural-zoranu-djindjicu-u-nisu/" />
+  <summary type="text">Датум: 2025-03-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/caed7719</id>
+  <title>Чланак у архиви: Studenti ušli u zgradu Univerziteta u Nišu zbog otkazivanja izložbe na Fakultetu umetnosti</title>
+  <updated>2025-01-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-usli-u-zgradu-univerziteta-u-nisu-zbog-otkazivanja-izlozbe-na-fakultetu-umetnosti/" />
+  <summary type="text">Датум: 2025-01-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f37e37d790fc8a064768/1113fece</id>
+  <title>Чланак у архиви: Nišlija osmislio startap koji pomaže muzičarima: Veštačka inteligencija umesto pratećeg orkestra</title>
+  <updated>2024-06-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/inovacije/nislija-osmislio-startap-koji-pomaze-muzicarima-vestacka-inteligencija-umesto-prateceg-orkestra/" />
+  <summary type="text">Датум: 2024-06-16. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

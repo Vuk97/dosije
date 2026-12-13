@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e70c8718e6d3c5086cdf.xml</id>
+ <title>Досије: Општа болница Лесковац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e70c8718e6d3c5086cdf.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e70c8718e6d3c5086cdf" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/d795d722</id>
+  <title>Чланак у архиви: Nesreća na gradilištu u Leskovcu: Muškarac (50) preminuo nakon pada sa visine</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/nesreca-na-gradilistu-u-leskovcu-muskarac-50-preminuo-nakon-pada-sa-visine" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/ce2b1d9c</id>
+  <title>Чланак у архиви: Poginuo radnik na gradilištu u Leskovcu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436876-poginuo-radnik-na-gradilistu-u-leskovcu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/22af345b</id>
+  <title>Чланак у архиви: Tragedija na gradilištu u Leskovcu: Muškarac (50) pao sa visine, lekari nisu uspeli da mu spasu život</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/hronika/tragedija-na-gradilistu-u-leskovcu-muskarac-50-pao-sa-visine-lekari-nisu-uspeli-da-mu-spasu-zivot-2026-11-20" />
+  <summary type="text">Датум: 2026-11-20. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/e8844a91</id>
+  <title>Нов извор: Имовина и функције: Saša Momčilović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34842-sasa-momcilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/c4f1e6ad</id>
+  <title>Нов извор: Имовина и функције: Jasmina Ranđelović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34730-jasmina-randjelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/37a8df56</id>
+  <title>Нов извор: Имовина и функције: Ana Janković Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005420-ana-jankovic-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/b6a83a2f</id>
+  <title>Нов извор: Имовина и функције: Ninoslav Girić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22542-ninoslav-giric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/5a66def5</id>
+  <title>Нов извор: Имовина и функције: Dragan Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/30921-dragan-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/20b04522</id>
+  <title>Нов извор: Имовина и функције: Novica Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6693-novica-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/e8b8cd53</id>
+  <title>Чланак у архиви: Na vozača vranjske Hitne pomoći naleteo kamion, dete iz saniteta preuzela doktorka i odvezla u UKC Niš</title>
+  <updated>2026-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/na-vozaca-vranjske-hitne-pomoci-naleteo-kamion-dete-iz-saniteta-preuzela-doktorka-i-odvezla-u-ukc-nis/" />
+  <summary type="text">Датум: 2026-07-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/231fe71a</id>
+  <title>Чланак у архиви: Otvoren novi Urgentni centar u Leskovcu sa savremenom angio salom</title>
+  <updated>2026-03-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/otvoren-novi-urgentni-centar-u-leskovcu-sa-savremenom-angio-salom/" />
+  <summary type="text">Датум: 2026-03-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/94071112</id>
+  <title>Чланак у архиви: Nadzor u Srbiji: Kamere za prepoznavanje lica, glasa i tablica | BIRN</title>
+  <updated>2026-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nadzorni-sistemi-u-srbiji-prepoznavanje-lica-glasa-i-tablica/" />
+  <summary type="text">Датум: 2026-02-24. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e70c8718e6d3c5086cdf/0ecd27cc</id>
+  <title>Чланак у архиви: Sedmogodišnjak preminuo na putu ka niškom Kliničkom, ministarstvo naložilo kontrolu Dečijeg dispanzera u Leskovcu</title>
+  <updated>2025-03-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sedmogodisnjak-preminuo-na-putu-ka-niskom-klinickom-ministarstvo-nalozilo-kontrolu-decijeg-dispanzera-u-leskovcu/" />
+  <summary type="text">Датум: 2025-03-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

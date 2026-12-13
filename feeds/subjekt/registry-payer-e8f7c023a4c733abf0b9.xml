@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e8f7c023a4c733abf0b9.xml</id>
+ <title>Досије: Агенција за страна улагања и промоцију извоза</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e8f7c023a4c733abf0b9.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e8f7c023a4c733abf0b9" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/fe9ee2b7</id>
+  <title>Нов извор: Имовина и функције: Nikola Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33683-nikola-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/cb285a6e</id>
+  <title>Нов извор: Имовина и функције: Nenad Bjelogrlić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37028-nenad-bjelogrlic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/9b451277</id>
+  <title>Нов извор: Имовина и функције: Božidar Laganin</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/252-bozidar-laganin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/6897de6b</id>
+  <title>Нов извор: Имовина и функције: Bojan Janković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1017-bojan-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/6797dcd8</id>
+  <title>Нов извор: Имовина и функције: Vesna Perić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1016-vesna-peric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e8f7c023a4c733abf0b9/762aa76e</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2015.</title>
+  <updated>2015-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-i-korupcijom-u-2015/" />
+  <summary type="text">Датум: 2015-12-31. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

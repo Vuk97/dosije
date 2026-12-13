@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-1021.xml</id>
+ <title>Досије: Александар Цинцар-Попоски</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-1021.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-1021" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/ee53ade8</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Јавно осветљење. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1021-aleksandar-cincar-poposki" />
+  <summary type="text">Датум: 2025-10-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/11cb7973</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Јавно осветљење. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1021-aleksandar-cincar-poposki" />
+  <summary type="text">Датум: 2024-09-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/5ceb6f42</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Јавно осветљење. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1021-aleksandar-cincar-poposki" />
+  <summary type="text">Датум: 2022-09-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/66959cae</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Cincar-Poposki</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1021-aleksandar-cincar-poposki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/2f5c243e</id>
+  <title>Чланак у архиви: Krivična prijava protiv Malog zbog novogodišnje rasvete</title>
+  <updated>2017-11-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krivicna-prijava-protiv-malog-zbog-novogodisnje-rasvete/" />
+  <summary type="text">Датум: 2017-11-28. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1021/950a59a4</id>
+  <title>Чланак у архиви: Krivična prijava protiv Siniše Malog zbog novogodišnje rasvete</title>
+  <updated>2017-02-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krivicna-prijava-protiv-sinise-malog-zbog-novogodisnje-rasvete/" />
+  <summary type="text">Датум: 2017-02-21. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

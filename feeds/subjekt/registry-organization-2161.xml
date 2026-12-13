@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2161.xml</id>
+ <title>Досије: Клинички центар "Ниш"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2161.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2161" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/d795d722</id>
+  <title>Чланак у архиви: Nesreća na gradilištu u Leskovcu: Muškarac (50) preminuo nakon pada sa visine</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/nesreca-na-gradilistu-u-leskovcu-muskarac-50-preminuo-nakon-pada-sa-visine" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/ce2b1d9c</id>
+  <title>Чланак у архиви: Poginuo radnik na gradilištu u Leskovcu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4436876-poginuo-radnik-na-gradilistu-u-leskovcu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/22af345b</id>
+  <title>Чланак у архиви: Tragedija na gradilištu u Leskovcu: Muškarac (50) pao sa visine, lekari nisu uspeli da mu spasu život</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/hronika/tragedija-na-gradilistu-u-leskovcu-muskarac-50-pao-sa-visine-lekari-nisu-uspeli-da-mu-spasu-zivot-2026-11-20" />
+  <summary type="text">Датум: 2026-11-20. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/fe3c1fc3</id>
+  <title>Чланак у архиви: Nesreća na trafostanici kod Vranja: Povređena trojica radnika, jedan zbrinut u Kliničkom centru u Nišu</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/nesreca-na-trafostanici-kod-vranja-povredena-trojica-radnika-jedan-transportovan-u-nis" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/82e427c0</id>
+  <title>Нов извор: Имовина и функције: Vladan Ćosić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32159-vladan-cosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2161/777ef3a2</id>
+  <title>Нов извор: Имовина и функције: Zoran Radovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2842-zoran-radovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

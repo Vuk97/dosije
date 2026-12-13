@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-12e679fea3c4cd90907a.xml</id>
+ <title>Досије: Средња стручна школа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-12e679fea3c4cd90907a.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-12e679fea3c4cd90907a" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/6e653380</id>
+  <title>Чланак у архиви: KIKINDSKI GIMNAZIJALCI SE PONOVO SELE: Osnovci iz OŠ „Jovan Popović“ vratili se u učionice</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/srbija/vesti/1673850/kikindski-gimnazijalci-ponovo-sele-osnovci-jovan-popovic-vratili-ucionice" />
+  <summary type="text">Датум: 2026-11-24. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/b72dc35c</id>
+  <title>Чланак у архиви: Kikindski osnovci u klupama od ponedeljka: 302 đaka bila na onlajn nastavi kad je otpao malter sa plafona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436988-kikindski-osnovci-u-klupama-od-ponedeljka-302-djaka-bila-na-onlajn-nastavi-kad-je-otpao-malter-sa-plafona" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/de6072c3</id>
+  <title>Чланак у архиви: Šta se dešava u Hrvatskoj? "Parlamentarna opozicija nema veze sa Štrajkom mladih, ali ga podržava"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17063689/sta-se-desava-u-hrvatskoj-parlamentarna-opozicija-nema-veze-sa-strajkom-mladih-ali-ga-podrzava.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/90de6742</id>
+  <title>Нов извор: Имовина и функције: Ivan Ardalić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5020520-ivan-ardalic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/3aa3eda4</id>
+  <title>Нов извор: Имовина и функције: Miroslav Macura</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56423-miroslav-macura" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/ab1a3e3b</id>
+  <title>Чланак у архиви: "Postoji li hrvatska matematika i bošnjačka fizika? Zašto djecu od šest godina šaljemo u različite učionice?</title>
+  <updated>2026-08-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/obrazovanje/postoji-li-hrvatska-matematika-i-bosnjacka-fizika-zasto-djecu-od-sest-godina-saljemo-u-razlicite-ucionice/" />
+  <summary type="text">Датум: 2026-08-22. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/3a1325f7</id>
+  <title>Чланак у архиви: Grupa nastavnika Osnovne škole u Svrljigu stupila u štrajk</title>
+  <updated>2025-02-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/grupa-nastavnika-osnovne-skole-u-svrljigu-stupila-u-strajk/" />
+  <summary type="text">Датум: 2025-02-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-12e679fea3c4cd90907a/4ba6c206</id>
+  <title>Чланак у архиви: Državna matura kuca na vrata: Zakazana nova proba, ali jedna stvar brine svakog roditelja u Srbiji - Obrazovanje</title>
+  <updated>2021-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/drzavna-matura-kuca-na-vrata-zakazana-nova-proba-ali-jedna-stvar-brine-svakog-roditelja-u-srbiji/" />
+  <summary type="text">Датум: 2021-11-17. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+</feed>

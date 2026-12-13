@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-48850.xml</id>
+ <title>Досије: Славиша Ивковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-48850.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-48850" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48850/e60c1b8e</id>
+  <title>Функција или улога: Члан привременог органа / Општина Гаџин Хан. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48850-slavisa-ivkovic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48850/12a60fff</id>
+  <title>Нов извор: Имовина и функције: Slaviša Ivković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48850-slavisa-ivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48850/4520b4de</id>
+  <title>Чланак у архиви: Smanjen broj stanovnika, pa je smanjen i broj odbornika u Gadžinom Hanu</title>
+  <updated>2025-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smanjen-broj-stanovnika-pa-je-smanjen-i-broj-odbornika-u-gadzinom-hanu/" />
+  <summary type="text">Датум: 2025-10-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

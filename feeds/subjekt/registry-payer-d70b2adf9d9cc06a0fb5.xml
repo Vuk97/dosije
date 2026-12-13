@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d70b2adf9d9cc06a0fb5.xml</id>
+ <title>Досије: Општина Пирот</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d70b2adf9d9cc06a0fb5.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-d70b2adf9d9cc06a0fb5" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/d87a1598</id>
+  <title>Нов извор: Имовина и функције: Bogoljub Tošić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15567-bogoljub-tosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/d77a1405</id>
+  <title>Нов извор: Имовина и функције: Dejan Živković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15568-dejan-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/7aa55d70</id>
+  <title>Нов извор: Имовина и функције: Dimitrije Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24358-dimitrije-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/75f831e2</id>
+  <title>Нов извор: Имовина и функције: Goran Stamenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2239-goran-stamenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/5571a1db</id>
+  <title>Нов извор: Имовина и функције: Sreten Savov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1314-sreten-savov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/4a891609</id>
+  <title>Нов извор: Имовина и функције: Dragana Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/834-dragana-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/38710601</id>
+  <title>Нов извор: Имовина и функције: Miodrag Jocić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20898-miodrag-jocic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/3771046e</id>
+  <title>Нов извор: Имовина и функције: Boban Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20899-boban-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/3370fe22</id>
+  <title>Нов извор: Имовина и функције: Branislav Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20895-branislav-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/3270fc8f</id>
+  <title>Нов извор: Имовина и функције: Milan Popović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20896-milan-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/3170fafc</id>
+  <title>Нов извор: Имовина и функције: Biljana Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20897-biljana-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/1a595589</id>
+  <title>Нов извор: Имовина и функције: Jovan Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26672-jovan-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d70b2adf9d9cc06a0fb5/51c3ed4a</id>
+  <title>Чланак у архиви: POŽAR NA SUVOJ PLANINI ŠIRI SE KA NIŠU: U gašenju angažovan i ruski „Iljušin“</title>
+  <updated>2026-09-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/pozar-na-suvoj-planini-siri-se-ka-nisu-u-gasenju-angazovan-i-ruski-iljusin/" />
+  <summary type="text">Датум: 2026-09-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6599.xml</id>
+ <title>Досије: ЈКП Јавно осветљење</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6599.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6599" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/800d0dc2</id>
+  <title>Чланак у архиви: Reakcija JKP "Javno osvetljenje" na prilog N1: Oboreni stub u vlasništvu EDS</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/reakcija-jkp-javno-osvetljenje-na-prilog-n1-oboreni-stub-u-vlasnistvu-eds/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/f438886a</id>
+  <title>Нов извор: Имовина и функције: Miodrag Grdinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22800-miodrag-grdinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/ee0d00a3</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Arsenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7550-aleksandar-arsenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/e426631e</id>
+  <title>Нов извор: Имовина и функције: Duško Tarbuk</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3449-dusko-tarbuk" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/66959cae</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Cincar-Poposki</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1021-aleksandar-cincar-poposki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6599/b2383355</id>
+  <title>Чланак у архиви: Još dva miliona evra za „Kip lajt“ - Raskrikavanje</title>
+  <updated>2018-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/jos-dva-miliona-evra-za-kip-lajt/" />
+  <summary type="text">Датум: 2018-09-21. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+</feed>

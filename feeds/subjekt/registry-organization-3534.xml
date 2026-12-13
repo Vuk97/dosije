@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3534.xml</id>
+ <title>Досије: Београдска Арена</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3534.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3534" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/d4e6ab2d</id>
+  <title>Чланак у архиви: Izmena saobraćaja u Beogradu danas i sutra zbog polumaratona: Najveće promene ka Novom Beogradu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/beograd/4437141-izmena-saobracaja-u-beogradu-danas-i-sutra-zbog-polumaratona-najvece-promene-ka-novom-beogradu" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/95adb08a</id>
+  <title>Чланак у архиви: Ekspo 2027 na Beogradskom polumaratonu: Univerzalna snaga sporta i muzike</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/ekspo-2027-na-polumaratonu-muzika-kreativnost-i-podrska-trkacima/rgryen6" />
+  <summary type="text">Датум: 2026-11-21. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/904115e1</id>
+  <title>Чланак у архиви: BEOGRAD SE SPREMA ZA VELIKE BLOKADE SAOBRAĆAJA! Prve obustave već danas, pogledajte koje ulice se zatvaraju i koje linije GSP-a menjaju trase</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/beograd/beograd-se-sprema-za-velike-blokade-saobracaja-ove-ulice-se-zatvaraju-brojne-linije-gsp-nece-voziti-redovno-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/902fb7d1</id>
+  <title>Чланак у архиви: Експо доноси радионице и забавни програм на Београдски полумаратон</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804900/ekspo-donosi-radionice-i-zabavni-program-na-beogradski-polumaraton" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/75b6ae44</id>
+  <title>Чланак у архиви: Izmene u saobraćaju u Beogradu zbog polumaratona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/beograd/784702/polumaraton-izmene-saobracaj" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/5dc0101d</id>
+  <title>Чланак у архиви: Beogradski polumaraton menja saobraćaj: Zatvaraju se ulice, brojne linije menjaju trase</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/beograd/beogradski-polumaraton-menja-saobracaj-zatvaraju-se-ulice-brojne-linije-menjaju-trase" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/468a4729</id>
+  <title>Чланак у архиви: Више улица у Београду затворено због полумаратона, бројне линије мењају трасу</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804861/vise-ulica-u-beogradu-zatvoreno-zbog-polumaratona-brojne-linije-menjaju-trasu" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/4323d7f1</id>
+  <title>Чланак у архиви: Beogradski polumaraton: Velike izmene saobraćaja i javnog prevoza u nedelju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130048/beogradski-polumaraton-2026-zatvaraju-se-ulice-menjaju-se-trase-gradskih-linija" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/1cf0adee</id>
+  <title>Чланак у архиви: Velike izmene u saobraćaju! Evo kako će funkcionisati javni prevoz zbog Beogradskog polumaratona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/vesti/1171928/javni-prevoz-izmene-polumaraton-beograd" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/105eb264</id>
+  <title>Чланак у архиви: Karlik Džons i Olimpijakos, šta je istina? "Pogledam u telefon i..."</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/sport/sport/784633/karlik-dzons-kk-partizan-kk-olimpijakos" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/03f04e24</id>
+  <title>Чланак у архиви: Karlika Grci selili u Pirej, a on uživao u novom GTA - Sportinjo</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/sport/partizan/1171833/karlik-dzons-kk-partizan-evroliga-transfer" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/e4ac2876</id>
+  <title>Чланак у архиви: Više od 4.000 trkača na 7. Sava osiguranje Beogradskom polumaratonu: Bibić napada rekord na 10 kilometara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/sport/ostali-sportovi/vise-od-4000-trkaca-na-7-sava-osiguranje-beogradskom-polumaratonu-bibic-napada-rekord-na-10-km" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/8890c61d</id>
+  <title>Чланак у архиви: Naša pevačica izgubila stan: Zbog neplaćene rate morala je da se seli</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vip/estrada/17062615/nasa-pevacica-izgubila-stan-zbog-neplacene-rate-umesala-se-banka.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/5d6fb354</id>
+  <title>Чланак у архиви: Sutra se saobraćaj obrće "naglavačke": Vreme je za Beogradski polumaraton!</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/beograd/4436820-sutra-se-saobracaj-obrce-naglavacke-vreme-je-za-beogradski-polumaraton" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/2f0df2c9</id>
+  <title>Чланак у архиви: Više od 4.000 trkača na Beogradskom polumaratonu, Bibić napada rekord na 10 kilometara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/sport/ostali-sportovi/1673080/vise-4-000-trkaca-beogradskom-polumaratonu-bibic-napada-rekord-10-kilometara" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/2ca527da</id>
+  <title>Чланак у архиви: Više od 4.000 ljudi kod Beogradske arene u nedelju u 10 časova, istorijski polumaraton</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/sport/atletika/4436689-vise-od-4000-ljudi-kod-beogradske-arene-u-nedelju-u-10-casova-istorijski-beogradski-polumaraton" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/ae35b7c9</id>
+  <title>Чланак у архиви: Spektakl u Areni: 20.000 fanova slavilo s Pitbullom – OVO je rekao sa bine</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/slobodno-vreme/spektakl-u-areni-20000-fanova-slavilo-s-pitbullom-ovo-je-rekao-sa-bine/e7nsvwt" />
+  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/026a8953</id>
+  <title>Чланак у архиви: Novinarska udruženja osudila pretnje Brankici Stanković, tužilaštvo naložilo policiji da identifikuje odgovorne</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/novinarska-udruzenja-osudila-pretnje-brankici-stankovic-tuzilastvo-nalozilo-policiji-da-identifikuje-odgovorne/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/ed8139d1</id>
+  <title>Нов извор: Имовина и функције: Olivera Dragićević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4643-olivera-dragicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/caccc561</id>
+  <title>Нов извор: Имовина и функције: Olivera Lazović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5194-olivera-lazovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/9e20c56a</id>
+  <title>Нов извор: Имовина и функције: Ljubomir Pavasović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9708-ljubomir-pavasovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/9320b419</id>
+  <title>Нов извор: Имовина и функције: Vladimir Marković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9705-vladimir-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/092c0947</id>
+  <title>Чланак у архиви: Prepušteni sebi i milostinji</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/romi-u-srbiji-prepusteni-sebi-i-milostinji/" />
+  <summary type="text">Датум: 2026-10-16. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/d4132ffc</id>
+  <title>Чланак у архиви: Sve krvavije, kako se bliži „dan D“</title>
+  <updated>2026-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/porast-nasilja-uoci-izbora/" />
+  <summary type="text">Датум: 2026-10-09. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/9d7bd500</id>
+  <title>Чланак у архиви: Mesec dana do rok spektakla: Deep Purple stiže u Beogradsku arenu 10. oktobra</title>
+  <updated>2026-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/kultura/aktuelno-iz-kulture/242071/deep-purple-stize-u-beogradsku-arenu/vest" />
+  <summary type="text">Датум: 2026-09-10. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/25583014</id>
+  <title>Чланак у архиви: Nina Badrić na korak do rasprodate Arene: Nestaju i poslednje ulaznice za pop koncert godine</title>
+  <updated>2025-04-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/ostavi-komentar/118089" />
+  <summary type="text">Датум: 2025-04-04. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3534/e9ff2a43</id>
+  <title>Чланак у архиви: Informer otkrio da u čokoladnoj bananici nema banane - Raskrikavanje</title>
+  <updated>2017-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/informer-otkrio-da-u-cokoladnoj-bananici-nema-banane/" />
+  <summary type="text">Датум: 2017-12-12. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+</feed>

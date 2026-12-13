@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004417.xml</id>
+ <title>Досије: Небојша Обркнежев</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004417.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5004417" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/21a0e30d</id>
+  <title>Чланак у архиви: NOVA OPOZICIJA, STARE METODE: SNS obećavao da će biti izvor stabilnosti, pa najavio DEMONSTRACIJE ISPRED RTS, prišli bez poziva stolu Aleksandra Čupića...</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10167176/sns-i-opstrukcija-nova-opozicija-stare-metode" />
+  <summary type="text">Датум: 2026-11-20. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/fd9c5c59</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство за људска и мањинска права и друштвени дијалог. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2025-06-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/1e1190f2</id>
+  <title>Функција или улога: в.д. помоћника покрајинског секретара / Покрајински секретаријат за енергетику и минералне сировине. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2025-03-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/55c20aec</id>
+  <title>Функција или улога: в.д. помоћника покрајинског секретара / Покрајински секретаријат за енергетику и минералне сировине. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2024-12-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/ab1537d5</id>
+  <title>Функција или улога: в.д. помоћника покрајинског секретара / Покрајински секретаријат за енергетику, грађевинарство и саобраћај. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2024-09-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/d3718f7d</id>
+  <title>Функција или улога: в.д. помоћника покрајинског секретара / Покрајински секретаријат за енергетику, грађевинарство и саобраћај. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2024-06-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/c40f64f3</id>
+  <title>Функција или улога: Члан Већа / Општина Сечањ. Именовао: Скупштина општине Сечањ.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум: 2022-05-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004417/cb511c19</id>
+  <title>Нов извор: Имовина и функције: Nebojša Obrknežev</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004417-nebojsa-obrknezev" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

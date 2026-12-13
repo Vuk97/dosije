@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24338.xml</id>
+ <title>Досије: Драгомир Петронијевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24338.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24338" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24338/4ff9f803</id>
+  <title>Функција или улога: Члан Скупштине / Научно технолошки парк Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24338-dragomir-petronijevic" />
+  <summary type="text">Датум: 2020-01-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24338/7eb46e46</id>
+  <title>Нов извор: Имовина и функције: Dragomir Petronijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24338-dragomir-petronijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24338/8e262102</id>
+  <title>Чланак у архиви: Koluvijin „Savet za bezbednost“: Kako su iz MUP-a, BIA-e i VOA-e štitili plantažu marihuane</title>
+  <updated>2021-01-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluvijin-savet-za-bezbednost-kako-su-iz-mup-a-bia-e-i-voa-e-stitili-plantazu-marihuane/" />
+  <summary type="text">Датум: 2021-01-26. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

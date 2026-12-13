@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-298.xml</id>
+ <title>Досије: Ненад Баковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-298.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-298" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-298/319c93f3</id>
+  <title>Чланак у архиви: N1 Studio live: Na redu odbori</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/najave-emisija/n1-studio-live-na-redu-odbori/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-298/f91bc6c2</id>
+  <title>Функција или улога: Судија / Основни суд у Крагујевцу. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/298-nenad-bakovic" />
+  <summary type="text">Датум: 2010-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-298/8d4f89c9</id>
+  <title>Нов извор: Имовина и функције: Nenad Baković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/298-nenad-bakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

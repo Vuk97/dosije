@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/ent-china-civil-engineering-construction-cor.xml</id>
+ <title>Досије: China Civil Engineering Construction Corporation</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ent-china-civil-engineering-construction-cor.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ent-china-civil-engineering-construction-cor" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-china-civil-engineering-construction-cor/57e2c3a2</id>
+  <title>Нов извор: Contract Award Notice: Heavy Maintenance (Upgrading) of the State Road IB 22, Section Raška (K. Mitrovica) - Novi Pazar (Banja)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.putevi-srbije.rs/images/pdf/nabavke/2022-07-15-IB22-RNP-CAN-eng.pdf" />
+  <summary type="text">Датум: 2022-07-15. Извор: Јавно предузеће „Путеви Србије“.</summary>
+ </entry>
+</feed>

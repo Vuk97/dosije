@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-57041.xml</id>
+ <title>Досије: Борис Ђинђић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-57041.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-57041" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/928b9a3d</id>
+  <title>Функција или улога: Члан управног одбора / Институт за примену нуклеарне енергије "Инеп". Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум: 2025-06-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/c4a3565c</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум: 2024-08-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/5f82a7d6</id>
+  <title>Функција или улога: Члан Савета / Универзитет у Нишу. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум: 2023-07-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/8a39968d</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/6f9a62f3</id>
+  <title>Функција или улога: Члан Савета / Филозофски факултет у Нишу. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум: 2019-12-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/d41213c9</id>
+  <title>Нов извор: Имовина и функције: Boris Đinđić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57041/29b862dd</id>
+  <title>Чланак у архиви: Odbornik SNS-a iz Niša u odboru Instituta za primenu nuklearne energije</title>
+  <updated>2025-06-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odbornik-sns-a-iz-nisa-u-odboru-instituta-za-primenu-nuklearne-energije/" />
+  <summary type="text">Датум: 2025-06-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -3,19 +3,12 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/company-asomakum.xml</id>
  <title>Досије: Асомакум</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-18T00:00:00Z</updated>
+ <updated>2026-10-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/company-asomakum.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/company-asomakum" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/1dd8136d</id>
-  <title>Чланак у архиви: Asomakum: Falsifikovanim rešenjima vraćani PIB-ovi firmama | BIRN</title>
-  <updated>2026-11-18T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/asomakum-falsifikovana-resenja-vracanje-pib-fantomskim-firmama/" />
-  <summary type="text">Датум: 2026-11-18. Извор: birn-newsroom.</summary>
- </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/ad31d41f</id>
   <title>Нов извор: Asomakum: Svedoci se posle 11 godina ne sećaju</title>
@@ -92,26 +85,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/andrej-vucic-asomakum-identity-and-fictitious-firms?dogadjaj=0" />
   <summary type="text">Датум: 2010-03. Извор: BIRN.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/2f6dfb8b</id>
-  <title>Чланак у архиви: Ponovo odloženo ročište u slučaju Asomakum | BIRN</title>
-  <updated>2025-01-31T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/asomakum-ponovo-odlozeno-rociste/" />
-  <summary type="text">Датум: 2025-01-31. Извор: birn-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/c1f6b3ba</id>
-  <title>Чланак у архиви: Slučaj Asomakum: Ponovo odloženo pripremno ročište | BIRN</title>
-  <updated>2024-03-29T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/asomakum-pripremno-rociste-odlozeno-cetvrti-put/" />
-  <summary type="text">Датум: 2024-03-29. Извор: birn-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/company-asomakum/24b0ff98</id>
-  <title>Чланак у архиви: Asomakum: Ponovo odloženo suđenje | BIRN</title>
-  <updated>2021-10-06T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/asomakum-ponovo-odlozeno-sudenje/" />
-  <summary type="text">Датум: 2021-10-06. Извор: birn-newsroom.</summary>
  </entry>
 </feed>

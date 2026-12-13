@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-97.xml</id>
+ <title>Досије: Мирко Цветковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-97.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-97" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-97/5ea9097f</id>
+  <title>Функција или улога: Члан управног одбора / Фонд за развој Републике Србије. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/97-mirko-cvetkovic" />
+  <summary type="text">Датум: 2011-03-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-97/c158da62</id>
+  <title>Нов извор: Имовина и функције: Mirko Cvetković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/97-mirko-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-97/b1c541cf</id>
+  <title>Чланак у архиви: Krkobabić o planu za selo: Zemljište i 10.000 evra po osobi</title>
+  <updated>2017-07-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a287483-Krkobabic-plan-povratka-mladih-na-selo/" />
+  <summary type="text">Датум: 2017-07-31. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2196.xml</id>
+ <title>Досије: Завод за судску медицину</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2196.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2196" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2196/bfab298f</id>
+  <title>Чланак у архиви: Periš kremiran nedelju dana nakon smrti: Da li to znači da su uništeni dokazi?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/jugosfera/4437154-peris-kremiran-nedelju-dana-nakon-smrti-da-li-to-znaci-da-su-unisteni-dokazi" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2196/92719829</id>
+  <title>Чланак у архиви: VIKNUO JE "ŠTA TI JE, BRE?!" I OPSOVAO GA, PA POČEO DA DOZIVA SUPRUGU! Začuo se rafal i Miloš je pao mrtav: Darko ga ubio iz osvete zbog zapaljenog mercedesa</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/crna-hronika/10168349/darko-mitic-ubio-milosa-radojkovica-pre-tacno-sedam-godina" />
+  <summary type="text">Датум: 2026-11-20. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2196/f055a4af</id>
+  <title>Чланак у архиви: Policajac poginuo u saobraćajnoj nesreći na putu Bijeljina-Zvornik</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/region/policajac-poginuo-u-saobracajnoj-nesreci-na-putu-bijeljina-zvornik/" />
+  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2196/67c94e31</id>
+  <title>Нов извор: Имовина и функције: Goran Ilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43277-goran-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

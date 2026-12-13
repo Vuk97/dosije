@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-31599.xml</id>
+ <title>Досије: Светлана Милијић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-31599.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-31599" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/92bef0e7</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31599-svetlana-milijic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/5706dcde</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31599-svetlana-milijic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/ffa9350c</id>
+  <title>Функција или улога: Директор / Републички фонд за здравствено осигурање, филијала Ниш. Именовао: Републички фонд за здравствено осигурање Директор Филијале за Нишавски округ са се…</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31599-svetlana-milijic" />
+  <summary type="text">Датум: 2013-11-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/46fca15b</id>
+  <title>Нов извор: Имовина и функције: Svetlana Milijić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31599-svetlana-milijic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/ad678b8c</id>
+  <title>Чланак у архиви: Ko su bili najaktivniji poslanici sa juga, a ko je jedva progovorio – opozicioni poslanici prednjače u govorima</title>
+  <updated>2026-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ko-su-bili-najaktivniji-poslanici-sa-juga-a-ko-je-jedva-progovorio-opozicioni-poslanici-prednjace-u-govorima/" />
+  <summary type="text">Датум: 2026-10-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/767be0b3</id>
+  <title>Чланак у архиви: Na listi SNS-a 28 južnjaka – najbolje rangirani doktor Goran Stanojević i odbornik Uroš Radulović</title>
+  <updated>2026-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-sns-a-28-juznjaka-najbolje-rangirani-doktor-goran-stanojevic-i-odbornik-uros-radulovic/" />
+  <summary type="text">Датум: 2026-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31599/4bfef425</id>
+  <title>Чланак у архиви: Slobodan Petrović najaktivniji poslanik sa juga, Laketić oćutao 2025. godinu</title>
+  <updated>2026-01-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/slobodan-petrovic-najaktivniji-poslanik-sa-juga-laketic-ocutao-2025-godinu/" />
+  <summary type="text">Датум: 2026-01-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

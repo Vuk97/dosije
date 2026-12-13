@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-33779.xml</id>
+ <title>Досије: Ђуро Јованић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-33779.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-33779" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/fb4b4107</id>
+  <title>Нов извор: Директор ВБА Ђуро Јованић пензионисан на лични захтев</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/direktor-vba-djuro-jovanic-penzionisan-na-licni-zahtev-ana-brnabic-imenovala-njegovog-naslednika/" />
+  <summary type="text">Датум: 2026-11-17. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/e967522c</id>
+  <title>Нов извор: Пензионисан шеф ВБА</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/penzionisan-sef-vba-naslednik-duro-jovanic/" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/45a363e8</id>
+  <title>Функција или улога: Према НС Репортеру, који преноси Радар, в. д. председника Републике прихватила је у понедељак 16. новембра његов захтев за пензионисање и именовала новог дирек…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/direktor-vba-djuro-jovanic-penzionisan-na-licni-zahtev-ana-brnabic-imenovala-njegovog-naslednika/" />
+  <summary type="text">Датум: 2026-11-16. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/ef8ce4c3</id>
+  <title>Функција или улога: Директор / Министарство одбране - Војнобезбедносна агенција. Именовао: Председник Републике Србије. (до 2026-11-16)</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33779-djuro-jovanic" />
+  <summary type="text">Датум: 2018-10-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/2378f24c</id>
+  <title>Чланак у архиви: DIREKTOR VBA ĐURO JOVANIĆ PENZIONISAN NA LIČNI ZAHTEV: Ana Brnabić imenovala njegovog naslednika</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/direktor-vba-djuro-jovanic-penzionisan-na-licni-zahtev-ana-brnabic-imenovala-njegovog-naslednika/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/e6584a9d</id>
+  <title>Нов извор: Имовина и функције: Đuro Jovanić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33779-djuro-jovanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-33779/0ea009d4</id>
+  <title>Чланак у архиви: „Na mene još jedino nisu pucali“: Novica Antić ekskluzivno za TV Nova o pozadini svog hapšenja</title>
+  <updated>2024-02-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/na-mene-jos-jedino-nisu-pucali-novica-antic-ekskluzivno-za-tv-nova-o-pozadini-svog-hapsenja/" />
+  <summary type="text">Датум: 2024-02-29. Извор: nova-rs.</summary>
+ </entry>
+</feed>

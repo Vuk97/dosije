@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4367.xml</id>
+ <title>Досије: Општина Алексинац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4367.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4367" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/2190bf32</id>
+  <title>Чланак у архиви: MATIJA I DALJE GLADAN ZNANJA: Posle šest republičkih takmičenja, učenik iz Žitkovca kod Niša priželjkuje nove uspehe</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/srbija/vesti/1672444/matija-dalje-gladan-znanja-posle-sest-republickih-takmicenja-ucenik-zitkovca-kod-nisa-prizeljkuje-nove-uspehe" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/b9348741</id>
+  <title>Чланак у архиви: Zukorlić: Nadam se dobroj saradnji sa Studentskom listom, kupovine glasova nije bilo</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/zukorlic-nadam-se-dobroj-saradnji-sa-studentskom-listom-kupovine-glasova-nije-bilo" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/f3d61adb</id>
+  <title>Нов извор: Имовина и функције: Miloš Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45794-milos-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/f1f05290</id>
+  <title>Нов извор: Имовина и функције: Emilijan Milosavljeić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34034-emilijan-milosavljeic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/b5f28b14</id>
+  <title>Нов извор: Имовина и функције: Jovan Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036802-jovan-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/7ff70beb</id>
+  <title>Нов извор: Имовина и функције: Bojan Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005153-bojan-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/616934a1</id>
+  <title>Нов извор: Имовина и функције: Dalibor Radičević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32893-dalibor-radicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/410b4748</id>
+  <title>Нов извор: Имовина и функције: Radul Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44244-radul-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/28ebd7bd</id>
+  <title>Нов извор: Имовина и функције: Marijana Radivojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55173-marijana-radivojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4367/bad80324</id>
+  <title>Нов извор: Имовина и функције: Dejan Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23122-dejan-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

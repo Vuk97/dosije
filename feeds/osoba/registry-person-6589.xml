@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-6589.xml</id>
+ <title>Досије: Саша Нешовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-6589.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-6589" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6589/2987491e</id>
+  <title>Функција или улога: Заменик основног јавног тужиоца / Основно јавно тужилаштво у Ужицу. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6589-sasa-nesovic" />
+  <summary type="text">Датум: 2010-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6589/b216b990</id>
+  <title>Нов извор: Имовина и функције: Saša Nešović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6589-sasa-nesovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6589/8153fa06</id>
+  <title>Чланак у архиви: Government Error Cost These People Their Home. No One Has Been Held Accountable Yet.</title>
+  <updated>2022-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/government-error-cost-these-people-their-home-no-one-has-been-held-accountable-yet/" />
+  <summary type="text">Датум: 2022-07-28. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

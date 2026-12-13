@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-9157.xml</id>
+ <title>Досије: Ненад Вујић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-9157.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-9157" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9157/d61a92d0</id>
+  <title>Функција или улога: Привремено је преузео овлашћења министра културе до избора новог министра.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/sastav/177/sastav-vlade.php" />
+  <summary type="text">Датум: 2026-11-25. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9157/c7490b92</id>
+  <title>Нов извор: Састав Владе</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/sastav/177/sastav-vlade.php" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9157/0fd7f249</id>
+  <title>Функција или улога: Министар / Министарство правде. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9157-nenad-vujic" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9157/137590f8</id>
+  <title>Нов извор: Имовина и функције: Nenad Vujić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9157-nenad-vujic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

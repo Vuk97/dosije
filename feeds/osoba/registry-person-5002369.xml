@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002369.xml</id>
+ <title>Досије: Ђорђе Микетић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002369.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5002369" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002369/2de631fe</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002369-djordje-miketic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002369/53308842</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Стари Град Београд. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002369-djordje-miketic" />
+  <summary type="text">Датум: 2020-08-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002369/15c8f4f7</id>
+  <title>Нов извор: Имовина и функције: Đorđe Miketić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002369-djordje-miketic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002369/cec2f9c2</id>
+  <title>Чланак у архиви: Noć i dan napeto, kordoni na Starom savskom mostu u Beogradu</title>
+  <updated>2024-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/noc-i-dan-napeto-kordoni-na-starom-savskom-mostu-u-beogradu/" />
+  <summary type="text">Датум: 2024-11-20. Извор: nova-rs.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-956134de54eaeb351f90.xml</id>
+ <title>Досије: Специјална болница за психијатријске болести "Горња Топоница"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-05T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-956134de54eaeb351f90.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-956134de54eaeb351f90" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/92d2f47d</id>
+  <title>Чланак у архиви: Bez v. d. direktora u zdravstvu nakon formiranja Vlade – u Nišu većina direktora u tom statusu, neki i više od deceniju</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bez-v-d-direktora-u-zdravstvu-nakon-formiranja-vlade-u-nisu-vecina-direktora-u-tom-statusu-neki-i-vise-od-deceniju/" />
+  <summary type="text">Датум: 2026-11-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/b80bbe4a</id>
+  <title>Нов извор: Имовина и функције: Mara Krstić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32401-mara-krstic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/62df5166</id>
+  <title>Нов извор: Имовина и функције: Ljubica Mrdaković Todorović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22141-ljubica-mrdakovic-todorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/1fb36355</id>
+  <title>Чланак у архиви: Muzički nastupi i razgovori sa lekarima iz „Gornje Toponice“ u Niškom simfonijskom povodom Dana mentalnog zdravlja</title>
+  <updated>2026-09-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/muzicki-nastupi-i-razgovori-sa-lekarima-iz-gornje-toponice-u-niskom-simfonijskom-povodom-dana-mentalnog-zdravlja/" />
+  <summary type="text">Датум: 2026-09-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/c0254dc0</id>
+  <title>Чланак у архиви: Maturanti IV-6 „Bore Stanković“ umesto poklona razrednoj novac donirali bolnici u Gornjoj Toponici</title>
+  <updated>2026-06-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/maturanti-iv-6-bore-stankovic-umesto-poklona-razrednoj-novac-donirali-bolnici-u-gornjoj-toponici/" />
+  <summary type="text">Датум: 2026-06-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/0019d74e</id>
+  <title>Чланак у архиви: Uhapšena blagajnica specijalne psihijatrijske bolnice „Gornja Toponica“</title>
+  <updated>2026-01-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/uhapsena-blagajnica-specijalne-psihijatrijske-bolnice-gornja-toponica/" />
+  <summary type="text">Датум: 2026-01-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/708bf800</id>
+  <title>Чланак у архиви: Slučaj „sanitet sa drvenom građom“ – ministar uz uvrede Miliću tvrdi da je vozilo privatno, ali se ne zna čije je</title>
+  <updated>2025-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/slucaj-sanitet-sa-drvenom-gradjom-ministar-uz-uvrede-milicu-tvrdi-da-je-vozilo-privatno-ali-se-ne-zna-cije-je/" />
+  <summary type="text">Датум: 2025-09-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/1e117777</id>
+  <title>Чланак у архиви: Muzika kao terapija: Niški muzičar Najda nastupio u specijalnoj bolnici u Gornjoj Toponici</title>
+  <updated>2025-07-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/muzika-kao-terapija-niski-muzicar-najda-nastupio-u-specijalnoj-bolnici-u-gornjoj-toponici/" />
+  <summary type="text">Датум: 2025-07-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-956134de54eaeb351f90/e45c4168</id>
+  <title>Чланак у архиви: Niš dobio Savet za prevenciju zavisnosti, prvi na spisku članova elektrotehničar iz Srpske radikalne stranke</title>
+  <updated>2024-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nis-dobio-savet-za-prevenciju-zavisnosti-prvi-na-spisku-clanova-elektrotehnicar-iz-srpske-radikalne-stranke/" />
+  <summary type="text">Датум: 2024-12-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

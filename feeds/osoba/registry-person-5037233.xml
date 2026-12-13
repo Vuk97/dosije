@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5037233.xml</id>
+ <title>Досије: Драгиша Бојовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5037233.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5037233" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037233/be9867d6</id>
+  <title>Функција или улога: Председник управног одбора / Институт за књижевност и уметност. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037233-dragisa-bojovic" />
+  <summary type="text">Датум: 2025-07-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037233/be6029c6</id>
+  <title>Функција или улога: Члан управног одбора / Народна библиотека Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037233-dragisa-bojovic" />
+  <summary type="text">Датум: 2025-07-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037233/378110df</id>
+  <title>Нов извор: Имовина и функције: Dragiša Bojović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037233-dragisa-bojovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037233/c2b01837</id>
+  <title>Чланак у архиви: Prelasci i sporne saglasnosti – Fakultet srpskih studija dobio pojačanja, ne još i dozvolu, ministar „nagoveštava pomake“</title>
+  <updated>2026-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/prelasci-i-sporne-saglasnosti-fakultet-srpskih-studija-dobio-pojacanja-ne-jos-i-dozvolu-ministar-nagovestava-pomake/" />
+  <summary type="text">Датум: 2026-10-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037233/2447308f</id>
+  <title>Чланак у архиви: Niške profesorke podržale studente, pa izbačene iz „Niša i Vizantije“: Nadležni ćute, profesori ih brane</title>
+  <updated>2025-01-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niske-profesorke-podrzale-studente-pa-izbacene-iz-nisa-i-vizantije-nadlezni-cute-profesori-ih-brane/" />
+  <summary type="text">Датум: 2025-01-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

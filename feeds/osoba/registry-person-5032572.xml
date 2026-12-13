@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5032572.xml</id>
+ <title>Досије: Младен Паповић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5032572.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5032572" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032572/aa55da5b</id>
+  <title>Функција или улога: В.Д. Директора / ЈГСП Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032572-mladen-papovic" />
+  <summary type="text">Датум: 2024-09-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032572/2ac247bc</id>
+  <title>Нов извор: Имовина и функције: Mladen Papović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032572-mladen-papovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032572/34fddb19</id>
+  <title>Чланак у архиви: CINS Info kviz #51 - 29.11.2024.</title>
+  <updated>2024-11-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-51-29-11-2024/" />
+  <summary type="text">Датум: 2024-11-29. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032572/bb388c23</id>
+  <title>Чланак у архиви: Pola tone kokaina u Pločama niko nije pokupio, trag odveo do generala HVO-a, ‘Pink Panthera‘, moćnog direktora…</title>
+  <updated>2024-11-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/crna-hronika/pola-tone-kokaina-u-plocama-niko-nije-pokupio-trag-odveo-do-generala-hvo-a-pink-panthera-mocnog-direktora/" />
+  <summary type="text">Датум: 2024-11-28. Извор: n1-bih.</summary>
+ </entry>
+</feed>

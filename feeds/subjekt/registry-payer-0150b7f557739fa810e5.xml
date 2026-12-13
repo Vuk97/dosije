@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-0150b7f557739fa810e5.xml</id>
+ <title>Досије: Општина Косовска Каменица</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-0150b7f557739fa810e5.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-0150b7f557739fa810e5" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/cfc2244a</id>
+  <title>Нов извор: Имовина и функције: Ivan Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/691-ivan-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/ca34ff67</id>
+  <title>Нов извор: Имовина и функције: Slobodan Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18118-slobodan-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/5a30b888</id>
+  <title>Нов извор: Имовина и функције: Vojislav Nojić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7304-vojislav-nojic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/52fbb703</id>
+  <title>Нов извор: Имовина и функције: Milan Ristić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6298-milan-ristic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/073739b2</id>
+  <title>Нов извор: Имовина и функције: Boban Jevtić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2198-boban-jevtic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0150b7f557739fa810e5/b6a42104</id>
+  <title>Чланак у архиви: Na Dačićevoj listi 49 južnjaka – Novica Tončev najbolje rangiran</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-dacicevoj-listi-49-juznjaka-novica-toncev-najbolje-rangiran/" />
+  <summary type="text">Датум: 2026-09-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

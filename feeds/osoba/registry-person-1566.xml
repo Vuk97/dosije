@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-1566.xml</id>
+ <title>Досије: Дејан Манић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-1566.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-1566" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1566/b428ac30</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1566-dejan-manic" />
+  <summary type="text">Датум: 2023-04-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1566/1e49aeb0</id>
+  <title>Нов извор: Имовина и функције: Dejan Manić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1566-dejan-manic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1566/b6a42104</id>
+  <title>Чланак у архиви: Na Dačićevoj listi 49 južnjaka – Novica Tončev najbolje rangiran</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-dacicevoj-listi-49-juznjaka-novica-toncev-najbolje-rangiran/" />
+  <summary type="text">Датум: 2026-09-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

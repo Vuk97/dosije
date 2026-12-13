@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d45c45781063b25a0259.xml</id>
+ <title>Досије: Институт економских наука</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-03T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d45c45781063b25a0259.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-d45c45781063b25a0259" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d45c45781063b25a0259/bffa34c5</id>
+  <title>Чланак у архиви: SRPSKI IZVOZ PORASTAO DEVET ODSTO: Uvoz sporiji, spoljnotrgovinski deficit smanjen</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/srpski-izvoz-porastao-devet-odsto-uvoz-sporiji-spoljnotrgovinski-deficit-smanjen/" />
+  <summary type="text">Датум: 2026-11-03. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d45c45781063b25a0259/bae45081</id>
+  <title>Нов извор: Имовина и функције: Lazar Živković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022192-lazar-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d45c45781063b25a0259/ad39a9bd</id>
+  <title>Нов извор: Имовина и функције: Božo Drašković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24159-bozo-draskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d45c45781063b25a0259/74b1faac</id>
+  <title>Нов извор: Имовина и функције: Petar Đukić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1812-petar-djukic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-43090.xml</id>
+ <title>Досије: Јасмина Бобић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-43090.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-43090" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43090/e13aa7b9</id>
+  <title>Функција или улога: Директор / ЈКП Водоканал Сомбор. Именовао: Скупштина града Сомбора.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43090-jasmina-bobic" />
+  <summary type="text">Датум: 2021-11-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43090/3ed1f193</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Водоканал Сомбор. Именовао: Скупштина града Сомбора.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43090-jasmina-bobic" />
+  <summary type="text">Датум: 2017-01-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43090/a9deef40</id>
+  <title>Нов извор: Имовина и функције: Jasmina Bobić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43090-jasmina-bobic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43090/ca0ec740</id>
+  <title>Чланак у архиви: Drinking Water in Elementary Schools: A Risk to Children’s Health That Is Not Being Resolved</title>
+  <updated>2021-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/drinking-water-in-elementary-schools-a-risk-to-childrens-health-that-is-not-being-resolved/" />
+  <summary type="text">Датум: 2021-04-28. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

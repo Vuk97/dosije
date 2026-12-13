@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5017020.xml</id>
+ <title>Досије: Душан Андрејевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5017020.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5017020" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5017020/bb96c16b</id>
+  <title>Функција или улога: В.Д. Директора / Завод за заштиту споменика културе Ниш. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5017020-dusan-andrejevic" />
+  <summary type="text">Датум: 2022-04-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5017020/d3232e4f</id>
+  <title>Нов извор: Имовина и функције: Dušan Andrejević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5017020-dusan-andrejevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5017020/15248a13</id>
+  <title>Чланак у архиви: Dinići pre 90 godina zaveštali kuću i parcelu Gimnaziji, a sada je režim u Vranju preuzima – zebnja da ne ode investitorima</title>
+  <updated>2026-04-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dinici-pre-90-godina-zavestali-kucu-i-parcelu-gimnaziji-a-sada-je-rezim-u-vranju-preuzima-zebnja-da-ne-ode-investitorima/" />
+  <summary type="text">Датум: 2026-04-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

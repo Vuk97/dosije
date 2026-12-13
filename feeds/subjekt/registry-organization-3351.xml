@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3351.xml</id>
+ <title>Досије: Музеј афричке уметности</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3351.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3351" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/c66df862</id>
+  <title>Чланак у архиви: Izbor urednika: Bekim Fehmiu, 100 omiljenih, afričke maske, kocke šećera…</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/izbor-urednika-preporuke-36-2/" />
+  <summary type="text">Датум: 2026-11-19. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/e9143ba0</id>
+  <title>Нов извор: Имовина и функције: Marija Aleksić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35345-marija-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/25545508</id>
+  <title>Нов извор: Имовина и функције: Milica Naumov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021051-milica-naumov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/223a42b5</id>
+  <title>Нов извор: Имовина и функције: Marijana Đurić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31333-marijana-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/14b0913a</id>
+  <title>Нов извор: Имовина и функције: Dunja Hadžić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54351-dunja-hadzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/485a8f8d</id>
+  <title>Нов извор: Имовина и функције: Vera Pavlović Lončarski</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27279-vera-pavlovic-loncarski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3351/a00c82fe</id>
+  <title>Чланак у архиви: Jubilarni Dan ranog detinjstva u Muzeju afričke umetnosti - Nova Ekonomija</title>
+  <updated>2025-08-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/big-specijali/csr-club/jubilarni-dan-ranog-detinjstva-u-muzeju-africke-umetnosti" />
+  <summary type="text">Датум: 2025-08-05. Извор: nova-ekonomija.</summary>
+ </entry>
+</feed>

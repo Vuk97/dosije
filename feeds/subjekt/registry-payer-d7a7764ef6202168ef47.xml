@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d7a7764ef6202168ef47.xml</id>
+ <title>Досије: Канцеларија за европске интеграције</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d7a7764ef6202168ef47.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-d7a7764ef6202168ef47" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/d40c77c1</id>
+  <title>Нов извор: Имовина и функције: Vladimir Međak</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4799-vladimir-medjak" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/c7fea53e</id>
+  <title>Нов извор: Имовина и функције: Ognjen Mirić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9564-ognjen-miric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/9879b6e5</id>
+  <title>Нов извор: Имовина и функције: Srđan Majstorović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3776-srdjan-majstorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/8f1e6f36</id>
+  <title>Нов извор: Имовина и функције: Milan Pajević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9731-milan-pajevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/37c1112c</id>
+  <title>Нов извор: Имовина и функције: Jelena Ćirković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2509-jelena-cirkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/0a222f6f</id>
+  <title>Нов извор: Имовина и функције: Ana Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4010-ana-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d7a7764ef6202168ef47/e453a273</id>
+  <title>Чланак у архиви: Ugovor sa Etihadom: otkrivanje tajne ministarskog sefa</title>
+  <updated>2014-08-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/ugovor-sa-etihadom-otkrivanje-tajne-ministarskog-sefa/" />
+  <summary type="text">Датум: 2014-08-07. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

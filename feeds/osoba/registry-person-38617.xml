@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-38617.xml</id>
+ <title>Досије: Ранко Шекуларац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-38617.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-38617" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/5f7b3b97</id>
+  <title>Функција или улога: Председник надзорног одбора / "Аеродроми Србије" д.о.о. Ниш. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38617-ranko-sekularac" />
+  <summary type="text">Датум: 2026-01-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/2cb99790</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство грађевинарства, саобраћаја и инфраструктуре. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38617-ranko-sekularac" />
+  <summary type="text">Датум: 2023-11-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/3fa562e9</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство грађевинарства, саобраћаја и инфраструктуре. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38617-ranko-sekularac" />
+  <summary type="text">Датум: 2023-08-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/51915381</id>
+  <title>Нов извор: Имовина и функције: Ranko Šekularac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38617-ranko-sekularac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/f0749ccd</id>
+  <title>Чланак у архиви: Beograd na vodi: Pijaca i dalje bez građevinske dozvole | BIRN</title>
+  <updated>2026-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/inspekcija-krije-papire-o-pijaci-beograda-na-vodi/" />
+  <summary type="text">Датум: 2026-04-15. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38617/228eb6ad</id>
+  <title>Чланак у архиви: Kinezi izabrani da modernizuju „Konstantin Veliki“ – Vlada formirala Radnu grupu za niški aerodrom</title>
+  <updated>2025-10-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/kinezi-izabrani-da-modernizuju-konstantin-veliki-vlada-formirala-radnu-grupu-za-niski-aerodrom/" />
+  <summary type="text">Датум: 2025-10-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

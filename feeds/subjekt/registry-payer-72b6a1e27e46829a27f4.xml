@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-72b6a1e27e46829a27f4.xml</id>
+ <title>Досије: Фармацеутски факултет у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-72b6a1e27e46829a27f4.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-72b6a1e27e46829a27f4" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/392d7a42</id>
+  <title>Чланак у архиви: KO JE ALEKSANDRA ŠTIMAC? Supruga bivšeg reprezentativca ušla u Skupštinu, uspešnu karijeru gradila daleko od očiju javnosti, a NJENA VISINA ĆE VAS ŠOKIRATI!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/sport/kosarka/10168808/ko-je-aleksandra-stimac-supruga-vladimira-stimca" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/c9167d28</id>
+  <title>Нов извор: Имовина и функције: Anđelija Malenović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025114-andjelija-malenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/88b507bf</id>
+  <title>Нов извор: Имовина и функције: Slađana Šobajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53887-sladjana-sobajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/457c4b80</id>
+  <title>Нов извор: Имовина и функције: Zorana Andrić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55534-zorana-andric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/2b87e9a8</id>
+  <title>Нов извор: Имовина и функције: Zorica Vujić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38382-zorica-vujic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/8de0ca8d</id>
+  <title>Нов извор: Имовина и функције: Slavica Spasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6010-slavica-spasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-72b6a1e27e46829a27f4/6cd06918</id>
+  <title>Нов извор: Имовина и функције: Nada Majkić Singh</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12395-nada-majkic-singh" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4668.xml</id>
+ <title>Досије: ЈКП Београдске електране</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4668.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4668" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/ac62cbfd</id>
+  <title>Чланак у архиви: Kvar na toplovodu ostavio delove centra Beograda bez grejanja: Evo koje ulice su pogođene</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129804/deo-centra-beograda-bez-grejanja-zbog-kvara-na-toplovodu-ekipe-na-terenu" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/37e78b14</id>
+  <title>Чланак у архиви: Kazne za odbijanje ovog zahteva su 150.000 dinara: U ovom slučaju morate da pustite majstore u stan</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/kazne-za-odbijanje-ovog-zahteva-su-150000-dinara-u-ovom-slucaju-morate-da-pustite/b2ftv3g" />
+  <summary type="text">Датум: 2026-11-15. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/1b62c6bd</id>
+  <title>Чланак у архиви: Ministarstvo reklo „ne“ zbog više od 30 propusta: Ovo su primedbe na zahtev za građevinsku dozvolu investitora kod hotela Jugoslavija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/ministarstvo-reklo-ne-zbog-vise-od-30-propusta-ovo-su-primedbe-na-zahtev-za-gradjevinsku-dozvolu-investitora-kod-hotela-jugoslavija/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/2b325f50</id>
+  <title>Чланак у архиви: Jovanović (CLS): Beogradske elektrane u dugovima od 14 milijardi dinara</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/jovanovic-cls-beogradske-elektrane-u-dugovima-od-14-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/4b23d64e</id>
+  <title>Нов извор: Имовина и функције: Goran Vujačić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24778-goran-vujacic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/3703d129</id>
+  <title>Нов извор: Имовина и функције: Vanja Vukić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9507-vanja-vukic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

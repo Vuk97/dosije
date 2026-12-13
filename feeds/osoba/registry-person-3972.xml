@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-3972.xml</id>
+ <title>Досије: Предраг Милачић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-3972.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-3972" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/864cc107</id>
+  <title>Функција или улога: Члан Већа / Град Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3972-predrag-milacic" />
+  <summary type="text">Датум: 2024-12-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/2aa510c3</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП "Градска топлана" Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3972-predrag-milacic" />
+  <summary type="text">Датум: 2021-10-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/3227418b</id>
+  <title>Нов извор: Имовина и функције: Predrag Milačić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3972-predrag-milacic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/85e7d569</id>
+  <title>Чланак у архиви: Stevan Veselinović podneo ostavku u niškom Gradskom veću</title>
+  <updated>2025-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/stevan-veselinovic-podneo-ostavku-u-niskom-gradskom-vecu/" />
+  <summary type="text">Датум: 2025-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/35e01e64</id>
+  <title>Чланак у архиви: Druga rata radnicima propalih firmi u Nišu do juna, a prave se i novi spiskovi za drugu fazu pomoći</title>
+  <updated>2025-04-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/druga-rata-radnicima-propalih-firmi-u-nisu-do-juna-a-prave-se-i-novi-spiskovi-za-drugu-fazu-pomoci/" />
+  <summary type="text">Датум: 2025-04-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/87b4a7bc</id>
+  <title>Чланак у архиви: Grad Niš formirao Lokalni savet za zapošljavanje</title>
+  <updated>2025-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/grad-nis-formirao-lokalni-savet-za-zaposljavanje/" />
+  <summary type="text">Датум: 2025-03-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/70b95b42</id>
+  <title>Чланак у архиви: Profesor fizičkog i bibliotekarka i zvanično na čelu niških ustanova kulture – opozicija kaže degradacija struke</title>
+  <updated>2024-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/profesor-fizickog-i-bibliotekarka-i-zvanicno-na-celu-niskih-ustanova-kulture-opozicija-kaze-degradacija-struke/" />
+  <summary type="text">Датум: 2024-12-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3972/09173c63</id>
+  <title>Чланак у архиви: Novi gradski većnici u Nišu Predrag Milačić i Dobrivoje Ljujić</title>
+  <updated>2024-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-gradski-vecnici-u-nisu-predrag-milacic-i-dobrivoje-ljujic/" />
+  <summary type="text">Датум: 2024-12-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4462.xml</id>
+ <title>Досије: Општина Лучани</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4462.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4462" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/d0c04ab0</id>
+  <title>Чланак у архиви: Alarm za meštane Moravičkog okruga: Struja nestaje u nedelju i ponedeljak, imamo spisak naselja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437091-alarm-za-mestane-moravickog-okruga-struja-nestaje-u-nedelju-i-ponedeljak-imamo-spisak-naselja" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/612df5d7</id>
+  <title>Чланак у архиви: Elektrodistribucija najavila isključenja struje: Ova mesta u Srbiji ostaju bez napajanja i do 9 časova</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/elektrodistribucija-najavila-iskljucenja-struje-ova-mesta-u-srbiji-ostaju-bez-napajanja-i-do-17-casova" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/64858802</id>
+  <title>Чланак у архиви: Poslednja poruka Aleksandra Vučića: „Čuvajte mi Informer!“</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/kolumna/dragoljub-petrovic/poslednja-poruka-aleksandra-vucica-cuvajte-mi-informer/" />
+  <summary type="text">Датум: 2026-10-29. Извор: danas-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/b97e6656</id>
+  <title>Нов извор: Имовина и функције: Bosiljka Radičević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013900-bosiljka-radicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/ad319182</id>
+  <title>Нов извор: Имовина и функције: Srđan Gagović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018268-srdjan-gagovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/9ae858c6</id>
+  <title>Нов извор: Имовина и функције: Milija Milenković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5015120-milija-milenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/8e76a9c5</id>
+  <title>Нов извор: Имовина и функције: Domka Mitrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5010719-domka-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/8ae5b771</id>
+  <title>Нов извор: Имовина и функције: Katarina Kovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006521-katarina-kovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/4d36de28</id>
+  <title>Нов извор: Имовина и функције: Milivoje Dolović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35110-milivoje-dolovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/654123ad</id>
+  <title>Нов извор: Имовина и функције: Ratko Joković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15388-ratko-jokovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/36cfb792</id>
+  <title>Нов извор: Имовина и функције: Lazarević Dragana</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/28460-lazarevic-dragana" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4462/884f9c4f</id>
+  <title>Чланак у архиви: Proleteo kroz znak STOP, pa se zakucao u "BMW": Dve osobe povređene na obilaznici oko Guče - Naslovi.net</title>
+  <updated>2026-09-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://naslovi.net/2026-09-02/nova/proleteo-kroz-znak-stop-pa-se-zakucao-u-bmw-dve-osobe-povredjene-na-obilaznici-oko-guce/42304231" />
+  <summary type="text">Датум: 2026-09-02. Извор: naslovi-news-aggregator.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-15539.xml</id>
+ <title>Досије: Горан Ђаковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-15539.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-15539" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15539/e2a96d87</id>
+  <title>Функција или улога: Државни секретар / Министарство унутрашње и спољне трговине. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15539-goran-djakovic" />
+  <summary type="text">Датум: 2025-04-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15539/aa49beef</id>
+  <title>Функција или улога: Државни секретар / Министарство унутрашње и спољне трговине. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15539-goran-djakovic" />
+  <summary type="text">Датум: 2024-07-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15539/4a6dfd1b</id>
+  <title>Нов извор: Имовина и функције: Goran Đaković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15539-goran-djakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15539/cb7f3fbf</id>
+  <title>Чланак у архиви: Zakon o zemljištu na brzinu i bez javne rasprave</title>
+  <updated>2017-08-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a292857-Zakon-o-zemljistu-na-brzinu-i-bez-javne-rasprave/" />
+  <summary type="text">Датум: 2017-08-23. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/insajder-newsroom.xml</id>
+ <title>Досије: Инсајдер</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/insajder-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/insajder-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/a9af359f</id>
+  <title>Нов извор: Инфраструктура железнице Србије се коначно огласила о Прокопу, тврде да је безбедан и „демантују“ уговор</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/infrastruktura-zeleznice-srbije-se-konacno-oglasila-o-prokopu-tvrde-da-je-bezbedan-i-demantuju-ugovor" />
+  <summary type="text">Датум: 2026-04-14. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/62e9a04d</id>
+  <title>Нов извор: Отворен ауто-пут, затворена питања: Како је Моравски коридор поскупео са 745 милиона на 2,15 милијарди евра</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/otvoren-autoput-zatvorena-pitanja-kako-je-moravski-koridor-poskupeo-sa-745-milliona-na-215-milijardi-evra-video" />
+  <summary type="text">Датум: 2025-12-24. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/9fee005e</id>
+  <title>Нов извор: Свечано отварање путева: Како је инжењер Коридора повређен на путу отвореном без употребне дозволе?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/svecano-otvaranje-puteva-kako-je-inzenjer-koridora-povreden-na-putu-otvorenom-bez-upotrebne-dozvole" />
+  <summary type="text">Датум: 2025-06-19. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/914187a1</id>
+  <title>Нов извор: Обустављен тендер за изградњу Тиршове 2</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/obustavljen-tender-za-izgradnju-tirsove-2" />
+  <summary type="text">Датум: 2024-03-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/495bca94</id>
+  <title>Нов извор: Влада поништила решење за спалионицу отпада Винча: Министарство одобрило студију уз нетачно утврђено чињенично стање</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/vlada-ponistila-resenje-za-spalionicu-otpada-vinca-ministarstvo-odobrilo-studiju-uz-netacno-utvrdeno-cinjenicno-stanje" />
+  <summary type="text">Датум: 2019-01-21. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/c4cec392</id>
+  <title>Нов извор: Уговор о концесији београдског аеродрома, упркос обећањима, није објављен до краја године</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/emisije/tema/ugovor-o-koncesiji-beogradskog-aerodroma-uprkos-obecanjima-nije-objavljen-do-kraja-godine" />
+  <summary type="text">Датум: 2019-01-04. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/90c9b011</id>
+  <title>Нов извор: Gradonačelnik Beograda: Država ima koristi ako Beograd na vodi preuzme bez naknade upravljanje zgradom Pošta, hotelom Bristol</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.insajder.net/vesti/gradonacelnik-beograda-drzava-ima-koristi-ako-beograd-na-vodi-preuzme-bez-naknade-upravljanje-zgradom-posta-hotelom-bristol" />
+  <summary type="text">Датум: 2016-11-10. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/5a7eafa9</id>
+  <title>Нов извор: Адвокат Владимир Гајић: верујем да оптужница неће бити подигнута</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/vesti/advokat-vladimir-gajic-verujem-da-optuznica-nece-biti-podignuta-video" />
+  <summary type="text">Датум није наведен. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/insajder-newsroom/4e0a5d5c</id>
+  <title>Нов извор: Vrhovni sud utvrdio koje tužilaštvo je nadležno za slučaj zloupotreba u EPS-u, da li će uskoro biti optužnice?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/eps-nadleznima-dostavio-dokaze-o-poslovima-gradnje-pruge-kod-kostolca-u-kojima-je-ostecen-pre-pet-i-po-godina-sudenja-jos-nema" />
+  <summary type="text">Датум није наведен. Извор: Insajder.</summary>
+ </entry>
+</feed>

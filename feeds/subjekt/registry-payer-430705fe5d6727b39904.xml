@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-430705fe5d6727b39904.xml</id>
+ <title>Досије: Клиника за грудну хирургију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-430705fe5d6727b39904.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-430705fe5d6727b39904" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-430705fe5d6727b39904/4ca76687</id>
+  <title>Нов извор: Имовина и функције: Marko Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6337-marko-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-430705fe5d6727b39904/7abcc5af</id>
+  <title>Чланак у архиви: Sedam novih ordinacija na staroj hirurgiji u niškom Kliničkom, kažu da će sada biti manje gužve</title>
+  <updated>2026-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sedam-novih-ordinacija-na-staroj-hirurgiji-u-niskom-klinickom-kazu-da-ce-sada-biti-manje-guzve/" />
+  <summary type="text">Датум: 2026-08-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-430705fe5d6727b39904/5fa8d0d6</id>
+  <title>Чланак у архиви: CINS Info kviz #121 - 17.4.2026.</title>
+  <updated>2026-04-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-121-17-4-2026/" />
+  <summary type="text">Датум: 2026-04-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

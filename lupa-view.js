@@ -8,6 +8,7 @@
   const PAGE = 30;
   const LEVELS = ['висока', 'средња', 'ниска'];
   const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const tragova = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'траг' : (a >= 2 && a <= 4 && !(b >= 12 && b <= 14) ? 'трага' : 'трагова'); };
   const safeHref = (value) => (/^https:\/\/[^\s"'<>]+$/.test(String(value || '')) ? String(value) : '');
   const srDate = (iso) => {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
@@ -100,7 +101,7 @@
         <label>Тражи у траговима <input type="search" name="q" value="${esc(state.q)}" placeholder="реч из трага"></label><button type="submit">Тражи</button>
         ${active.length ? `<span class="lupa-active">${esc(active.join(' · '))} <a href="${esc(link(ctx.base, { alat: tool.id }, {}))}">поништи</a></span>` : ''}
       </form>
-      <p class="lupa-count" role="status">${esc(chosen.length)} ${chosen.length === 1 ? 'траг' : 'трагова'}${tool.omitted ? `. Још ${esc(tool.omitted)} слабијих није у овом издању.` : '.'}</p>
+      <p class="lupa-count" role="status">${esc(chosen.length)} ${tragova(chosen.length)}${tool.omitted ? `. Још ${esc(tool.omitted)} слабијих није у овом издању.` : '.'}</p>
       <div class="lupa-findings">${shown.map((f) => finding(data, tool, f, ctx, state, Boolean(state.trag))).join('') || '<p class="lupa-muted">Нема трагова за овај избор.</p>'}</div>
       ${more}
     </section>`;
@@ -114,7 +115,7 @@
     if (!tool && state.trag) tool = data.tools.find((t) => t.findings.some((f) => f.id === state.trag));
     tool = tool || data.tools[0];
     state.alat = tool.id;
-    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} трагова</span></a>`).join('');
+    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}</span></a>`).join('');
     return `<section class="lupa">
       <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
       <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>

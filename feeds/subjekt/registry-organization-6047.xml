@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6047.xml</id>
+ <title>Досије: Градска управа града Београда</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6047.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6047" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/606325d4</id>
+  <title>Чланак у архиви: Direktorka OŠ „20. oktobar“ Gordana Radojević: Nisam otpuštala nastavnike, niti sam primila mito - Vreme</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/mozaik/direktorka-os-20-oktobar-demantij-otpustanje-nastavnika-grodana-radojevic/" />
+  <summary type="text">Датум: 2026-11-12. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/1fc8ad24</id>
+  <title>Чланак у архиви: Grad Beograd poništio pet javnih poziva za subvencije u poljoprivredi</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/grad-beograd-ponistio-pet-javnih-poziva-za-subvencije-u-poljoprivredi/" />
+  <summary type="text">Датум: 2026-10-29. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/f42a45f8</id>
+  <title>Нов извор: Имовина и функције: Petar Jordanov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36191-petar-jordanov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/90daf4bd</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Čamagić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38561-aleksandra-camagic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/3aa87557</id>
+  <title>Нов извор: Имовина и функције: Vlada Cvijović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025748-vlada-cvijovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/223a42b5</id>
+  <title>Нов извор: Имовина и функције: Marijana Đurić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31333-marijana-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/1f37ff65</id>
+  <title>Нов извор: Имовина и функције: Danilo Đaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31346-danilo-djakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/c9e3f611</id>
+  <title>Нов извор: Имовина и функције: Sonja Kućubić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12565-sonja-kucubic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/c3f21aac</id>
+  <title>Нов извор: Имовина и функције: Marija Vračar</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23922-marija-vracar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6047/16358bd7</id>
+  <title>Нов извор: Имовина и функције: Ivana Vilotijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23343-ivana-vilotijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

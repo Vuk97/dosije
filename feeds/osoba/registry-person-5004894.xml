@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004894.xml</id>
+ <title>Досије: Никола Милинчић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004894.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5004894" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004894/5dd5c65d</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП Блаце. Именовао: Скупштина општине Блаце.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004894-nikola-milincic" />
+  <summary type="text">Датум: 2024-03-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004894/194fa17b</id>
+  <title>Функција или улога: Заменик Председника / Општина Блаце. Именовао: Скупштина општине Блаце.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004894-nikola-milincic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004894/2e0b836c</id>
+  <title>Нов извор: Имовина и функције: Nikola Milinčić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004894-nikola-milincic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004894/f6ded7c4</id>
+  <title>Чланак у архиви: Voda u Blacu i dalje neispravna za piće</title>
+  <updated>2024-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/voda-u-blacu-i-dalje-neispravna-za-pice/" />
+  <summary type="text">Датум: 2024-11-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

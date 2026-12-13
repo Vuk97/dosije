@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3409.xml</id>
+ <title>Досије: Атеље 212</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3409.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3409" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/244e6a5e</id>
+  <title>Чланак у архиви: Disciplinovanje vlasti</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/atelje-212-nametnuti-upravnik-ristic/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/9ee868ee</id>
+  <title>Чланак у архиви: Selaković, jedini srpski ministar ikada protiv koga su svi za koje je zadužen</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/selakovic-jedini-ministar-u-istoriji-srbije-protiv-koga-su-svi-za-koje-je-zaduzen/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/b6e00a04</id>
+  <title>Чланак у архиви: Atelje 212: Stoto izvođenje predstave „Кonstelacije“</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/atelje-212-stoto-izvodjenje-predstave-кonstelacije/" />
+  <summary type="text">Датум: 2026-11-12. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/23a32638</id>
+  <title>Чланак у архиви: “Atelje 212” ima 70 godina, i jednu rođendansku želju - Vreme</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/atelje-212-ima-70-godina-i-jednu-rodjendansku-zelju/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/fdf0039f</id>
+  <title>Нов извор: Имовина и функције: Gordana Goncić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39533-gordana-goncic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/703cd42c</id>
+  <title>Нов извор: Имовина и функције: Ljubiša Ristić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5010491-ljubisa-ristic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/cced8aad</id>
+  <title>Нов извор: Имовина и функције: Milan Lučić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11708-milan-lucic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/5496eaf2</id>
+  <title>Нов извор: Имовина и функције: Novica Antić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2327-novica-antic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3409/02c46973</id>
+  <title>Чланак у архиви: Popusti za članove Kluba čitalaca Danasa - Klub čitalaca Danasa</title>
+  <updated>2023-04-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://klub.danas.rs/popusti-za-clanove-kluba-citalaca-danasa/" />
+  <summary type="text">Датум: 2023-04-24. Извор: danas-newspaper.</summary>
+ </entry>
+</feed>

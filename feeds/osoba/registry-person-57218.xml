@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-57218.xml</id>
+ <title>Досије: Никола Недељковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-57218.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-57218" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57218/21dd5ddb</id>
+  <title>Функција или улога: Амбасадор РС / Министарство спољних послова. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57218-nikola-nedeljkovic" />
+  <summary type="text">Датум: 2024-02-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57218/695a40f9</id>
+  <title>Функција или улога: Члан Савета / Факултет безбедности у Београду. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57218-nikola-nedeljkovic" />
+  <summary type="text">Датум: 2019-03-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57218/0aedc97d</id>
+  <title>Нов извор: Имовина и функције: Nikola Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57218-nikola-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57218/d57789a2</id>
+  <title>Чланак у архиви: Vreme je za uspeh: Kada preduzetnik oseti da je trenutak za otvaranje druge radnje</title>
+  <updated>2024-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/vreme-je-za-uspeh-kada-preduzetnik-oseti-da-je-trenutak-za-otvaranje-druge-radnje/" />
+  <summary type="text">Датум: 2024-06-22. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

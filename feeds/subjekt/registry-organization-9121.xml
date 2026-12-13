@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9121.xml</id>
+ <title>Досије: Завод за Јавно здравље Зрењанин</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9121.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9121" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/a11fe232</id>
+  <title>Нов извор: Имовина и функције: Svetlana Popov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024414-svetlana-popov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/9e1fdd79</id>
+  <title>Нов извор: Имовина и функције: Jelena Medić Simovljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024411-jelena-medic-simovljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/9d1fdbe6</id>
+  <title>Нов извор: Имовина и функције: Valeria Molnar</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024410-valeria-molnar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/2fb4db98</id>
+  <title>Нов извор: Имовина и функције: Jelena Stefanović Babić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50069-jelena-stefanovic-babic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/b3334591</id>
+  <title>Нов извор: Имовина и функције: Predrag Rudan</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3901-predrag-rudan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/5f32fefe</id>
+  <title>Нов извор: Имовина и функције: Dušan Drašković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7315-dusan-draskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/5f2247a1</id>
+  <title>Чланак у архиви: Reakcija Zavoda za javno zdravlje Zrenjanin</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/reakcija-zavoda-za-javno-zdravlje-zrenjanin/" />
+  <summary type="text">Датум: 2026-10-22. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9121/396a7364</id>
+  <title>Чланак у архиви: Laž koja truje</title>
+  <updated>2026-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/zrenjanin-voda-stetne-materije-reri/" />
+  <summary type="text">Датум: 2026-10-13. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22972.xml</id>
+ <title>Досије: Драгана Стојановић Крстић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22972.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22972" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/5ebcda98</id>
+  <title>Функција или улога: В.д. начелника управе / Град Ниш - Градска управа за локални економски развој и инвестиције. Именовао: Градско веће.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22972-dragana-stojanovic-krstic" />
+  <summary type="text">Датум: 2025-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/dec849d4</id>
+  <title>Нов извор: Имовина и функције: Dragana Stojanović Krstić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22972-dragana-stojanovic-krstic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/034abd13</id>
+  <title>Чланак у архиви: Najavljeno 80 miliona za nišku privredu – nacrt na uvid do početka marta</title>
+  <updated>2026-02-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/najavljeno-80-miliona-za-nisku-privredu-nacrt-na-uvid-do-pocetka-marta/" />
+  <summary type="text">Датум: 2026-02-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/87b4a7bc</id>
+  <title>Чланак у архиви: Grad Niš formirao Lokalni savet za zapošljavanje</title>
+  <updated>2025-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/grad-nis-formirao-lokalni-savet-za-zaposljavanje/" />
+  <summary type="text">Датум: 2025-03-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/661daa21</id>
+  <title>Чланак у архиви: Bivša direktorka KLER-a nova pomoćnica gradonačelnika Niša</title>
+  <updated>2025-01-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bivsa-direktorka-kler-a-nova-pomocnica-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2025-01-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22972/06f25e0d</id>
+  <title>Чланак у архиви: Poznata imena načelnika gradskih uprava u Nišu, svi će biti u v. d. statusu</title>
+  <updated>2024-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/poznata-imena-nacelnika-gradskih-uprava-u-nisu-svi-ce-biti-u-v-d-statusu/" />
+  <summary type="text">Датум: 2024-12-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

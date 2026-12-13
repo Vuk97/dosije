@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fb5f3ff5ab4170ed6ede.xml</id>
+ <title>Досије: Завод за јавно здравље Лесковац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fb5f3ff5ab4170ed6ede.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-fb5f3ff5ab4170ed6ede" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/83a5373c</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45236-aleksandra-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/9a414f22</id>
+  <title>Нов извор: Имовина и функције: Ivana Mitić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2626-ivana-mitic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/5f8124f0</id>
+  <title>Чланак у архиви: Bitka za Vlasinu podnela krivične prijave i optužila Opštinu Vlasotince i ZZJZ Leskovac za obmanjivanje građana</title>
+  <updated>2026-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bitka-za-vlasinu-podnela-krivicne-prijave-i-optuzila-opstinu-vlasotince-i-zzjz-leskovac-za-obmanjivanje-gradjana/" />
+  <summary type="text">Датум: 2026-08-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/743cddef</id>
+  <title>Чланак у архиви: Reka Vlasina ponovo bezbedna za kupanje – nove analize pokazale „izvrstan“ kvalitet vode, tvrde iz Opštine</title>
+  <updated>2026-07-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/reka-vlasina-ponovo-bezbedna-za-kupanje-nove-analize-pokazale-izvrstan-kvalitet-vode-tvrde-iz-opstine/" />
+  <summary type="text">Датум: 2026-07-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/b38b52b7</id>
+  <title>Чланак у архиви: Voda u reci Vlasini nije za kupanje, analize pokazale povećano prisustvo bakterija</title>
+  <updated>2026-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/voda-u-vlasini-nije-za-kupanje-analize-pokazale-povecano-prisustvo-bakterija/" />
+  <summary type="text">Датум: 2026-07-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fb5f3ff5ab4170ed6ede/0a454c97</id>
+  <title>Чланак у архиви: Gradonačelnik Leskovca o ekološkom akcidentu: Nadam se da nema štete</title>
+  <updated>2026-01-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradonacelnik-leskovca-o-ekoloskom-akcidentu-nadam-se-da-nema-stete/" />
+  <summary type="text">Датум: 2026-01-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

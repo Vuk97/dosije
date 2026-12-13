@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003908.xml</id>
+ <title>Досије: Урош Трифуновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003908.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5003908" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/bdea0800</id>
+  <title>Функција или улога: Скупштина општине Инђија утврдила је да му функција директора ЈП „Инђија пут” након оставке престаје закључно са 25. новембром 2026. Дан подношења оставке није…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.indjija.rs/upload/2026/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8%20%D0%BB%D0%B8%D1%81%D1%82/Sluzbeni%20list%2024%20-%202026.pdf#page=1" />
+  <summary type="text">Датум: 2026-11-25. Извор: Скупштина општине Инђија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/6c070e45</id>
+  <title>Нов извор: Решење о престанку функције директора ЈП „Инђија пут”, 020-256/2026-I</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.indjija.rs/upload/2026/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8%20%D0%BB%D0%B8%D1%81%D1%82/Sluzbeni%20list%2024%20-%202026.pdf#page=1" />
+  <summary type="text">Датум није наведен. Извор: Скупштина општине Инђија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/4bfefae2</id>
+  <title>Функција или улога: Директор / ЈП "Инђија пут" Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003908-uros-trifunovic" />
+  <summary type="text">Датум: 2025-07-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/61ed4420</id>
+  <title>Функција или улога: В.Д. Директора / ЈП "Инђија пут" Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003908-uros-trifunovic" />
+  <summary type="text">Датум: 2024-07-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/75423a1c</id>
+  <title>Функција или улога: В.Д. Директора / Туристичка организација општине Инђија. Именовао: Скупштина општине Инђија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003908-uros-trifunovic" />
+  <summary type="text">Датум: 2023-09-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003908/0d9a3fd9</id>
+  <title>Нов извор: Имовина и функције: Uroš Trifunović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003908-uros-trifunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

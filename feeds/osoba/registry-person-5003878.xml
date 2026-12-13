@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003878.xml</id>
+ <title>Досије: Верица Јечменица</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003878.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5003878" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/8a08b401</id>
+  <title>Функција или улога: в.д. заменика директора / Директорат цивилног ваздухопловства Републике Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003878-verica-jecmenica" />
+  <summary type="text">Датум: 2026-03-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/ae976c00</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство грађевинарства, саобраћаја и инфраструктуре. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003878-verica-jecmenica" />
+  <summary type="text">Датум: 2023-12-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/1accef37</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство грађевинарства, саобраћаја и инфраструктуре. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003878-verica-jecmenica" />
+  <summary type="text">Датум: 2023-09-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/ace5f5ce</id>
+  <title>Функција или улога: Члан Скупштине / Контрола летења Србије и Црне Горе СМАТСА доо. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003878-verica-jecmenica" />
+  <summary type="text">Датум: 2021-09-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/a0f62a11</id>
+  <title>Нов извор: Имовина и функције: Verica Ječmenica</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003878-verica-jecmenica" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003878/228eb6ad</id>
+  <title>Чланак у архиви: Kinezi izabrani da modernizuju „Konstantin Veliki“ – Vlada formirala Radnu grupu za niški aerodrom</title>
+  <updated>2025-10-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/kinezi-izabrani-da-modernizuju-konstantin-veliki-vlada-formirala-radnu-grupu-za-niski-aerodrom/" />
+  <summary type="text">Датум: 2025-10-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

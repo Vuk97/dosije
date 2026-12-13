@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2488.xml</id>
+ <title>Досије: Мирослав Родић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2488.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2488" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2488/b22cb50c</id>
+  <title>Чланак у архиви: SPOMEN-ZBIRKA PAVLA BELJANSKOG: Otvaranje izložbe “UVID” u 19 sati</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/spomen-zbirka-pavla-beljanskog-otvaranje-izlozbe-uvid-u-19-sati/" />
+  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2488/228bc232</id>
+  <title>Функција или улога: Посланик / Скупштина АП Војводине. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2488-miroslav-rodic" />
+  <summary type="text">Датум: 2024-02-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2488/e253bd60</id>
+  <title>Функција или улога: Посланик / Скупштина АП Војводине. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2488-miroslav-rodic" />
+  <summary type="text">Датум: 2020-07-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2488/66dd5cd7</id>
+  <title>Функција или улога: Заменик Председника Скупштине Општине / Општина Бачка Паланка. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2488-miroslav-rodic" />
+  <summary type="text">Датум: 2008-09-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2488/4a15748c</id>
+  <title>Нов извор: Имовина и функције: Miroslav Rodić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2488-miroslav-rodic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

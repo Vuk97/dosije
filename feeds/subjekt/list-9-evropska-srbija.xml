@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/list-9-evropska-srbija.xml</id>
+ <title>Досије: Европска Србија – Мариника Тепић – Здравко Понош</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-30T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/list-9-evropska-srbija.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/list-9-evropska-srbija" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-9-evropska-srbija/c5e9542a</id>
+  <title>Чланак у архиви: Čistilište gordih</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/sps-opozicija-posle-izbora-cistiliste-gordih/" />
+  <summary type="text">Датум: 2026-10-30. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-9-evropska-srbija/827faa2d</id>
+  <title>Чланак у архиви: Najveća izlaznost (71,50%) u Srbiji je bila 1990. godine i 2000. godine (71,55%)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/najveca-izlaznost-7150-u-srbiji-je-bila-1990-godine-i-2000-godine-7155/" />
+  <summary type="text">Датум: 2026-10-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-9-evropska-srbija/6855a9d9</id>
+  <title>Нов извор: 50. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-9-evropska-srbija/fafc6463</id>
+  <title>Чланак у архиви: Izborne liste pod lupom: Ko stoji iza njih | BIRN</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izborne-liste-pod-lupom-ko-stoji-iza-njih/" />
+  <summary type="text">Датум: 2026-10-21. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-9-evropska-srbija/3297670e</id>
+  <title>Чланак у архиви: Devet kandidata sa juga Srbije na izbornoj listi koalicije „Evropska Srbija“</title>
+  <updated>2026-09-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/devet-kandidata-sa-juga-srbije-na-izbornoj-listi-koalicije-evropska-srbija/" />
+  <summary type="text">Датум: 2026-09-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

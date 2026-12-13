@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-4200.xml</id>
+ <title>Досије: Сафет Павловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-4200.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-4200" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4200/3f150f59</id>
+  <title>Функција или улога: Председник / Општина Жагубица. Именовао: Скупштина општине Жагубица.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4200-safet-pavlovic" />
+  <summary type="text">Датум: 2024-01-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4200/f0340fd7</id>
+  <title>Функција или улога: Председник / Општина Жагубица. Именовао: Скупштина општине Жагубица.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4200-safet-pavlovic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4200/a6f083f0</id>
+  <title>Нов извор: Имовина и функције: Safet Pavlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4200-safet-pavlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4200/8b89b7fd</id>
+  <title>Чланак у архиви: Odbor za zaštitu životne sredine u Žagubici: Sada se nisu tukli, već su žene bile ljute na Ćutu</title>
+  <updated>2023-04-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/odbor-za-zastitu-zivotne-sredine-u-zagubici-sada-se-nisu-tukli-vec-su-zene-bile-ljute-na-cutu/" />
+  <summary type="text">Датум: 2023-04-26. Извор: nova-rs.</summary>
+ </entry>
+</feed>

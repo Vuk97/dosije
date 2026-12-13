@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-11059.xml</id>
+ <title>Досије: Братислав Вучковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-11059.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-11059" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/630ef81f</id>
+  <title>Функција или улога: Председник / Градска општина Палилула Ниш. Именовао: Скупштина градске општине Палилула, Ниш.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11059-bratislav-vuckovic" />
+  <summary type="text">Датум: 2024-07-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/3299d43a</id>
+  <title>Функција или улога: Председник / Градска општина Палилула Ниш. Именовао: Скупштина градске општине Палилула, Ниш.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11059-bratislav-vuckovic" />
+  <summary type="text">Датум: 2020-09-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/d1ab061a</id>
+  <title>Нов извор: Имовина и функције: Bratislav Vučković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11059-bratislav-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/ed8fe546</id>
+  <title>Чланак у архиви: „Pošta Srbije“ opet otvara ispostavu u Pasi Poljani zbog reakcije građana, traže rešenje i za onu u naselju Nikola Tesla</title>
+  <updated>2026-08-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/posta-srbije-opet-otvara-ispostavu-u-pasi-poljani-zbog-reakcije-gradjana-traze-resenje-i-za-onu-u-naselju-nikola-tesla/" />
+  <summary type="text">Датум: 2026-08-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/18eb1366</id>
+  <title>Чланак у архиви: Gorička ulica u Nišu bez asfalta i u fekalnim vodama – gradonačelnik najavio rešenje još pre godinu i po dana</title>
+  <updated>2026-07-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/goricka-ulica-u-nisu-bez-asfalta-i-u-fekalnim-vodama-gradonacelnik-najavio-resenje-jos-pre-godinu-i-po-dana/" />
+  <summary type="text">Датум: 2026-07-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/d20a659d</id>
+  <title>Чланак у архиви: Niška Palilula nastavlja praksu posipanja puteva grebanim asfaltom – sada daje privatnim firmama 60.000 evra</title>
+  <updated>2026-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niska-palilula-nastavlja-praksu-posipanja-puteva-grebanim-asfaltom-sada-daje-privatnim-firmama-60-000-evra/" />
+  <summary type="text">Датум: 2026-07-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/36a8bb5d</id>
+  <title>Чланак у архиви: Udruženje „Nišlije da se pitaju“ zahteva da se milion dinara vrati u budžet Opštine Palilula</title>
+  <updated>2026-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/udruzenje-nislije-da-se-pitaju-zahteva-da-se-milion-dinara-vrati-u-budzet-opstine-palilula/" />
+  <summary type="text">Датум: 2026-06-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/244a8169</id>
+  <title>Чланак у архиви: Građani Niša peticijom traže poboljšanje bezbednosti u Dimitrija Tucovića nakon nezgode u kojoj je povređeno dete</title>
+  <updated>2026-04-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradjani-nisa-peticijom-traze-poboljsanje-bezbednosti-u-dimitrija-tucovica-nakon-nezgode-u-kojoj-je-povredjeno-dete/" />
+  <summary type="text">Датум: 2026-04-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/bd78e0a7</id>
+  <title>Чланак у архиви: „Jeftinije bi bilo da se kupamo viskijem“: Na 3 kilometra od centra Niša bez asfalta i kanalizacije, a sa ogromnim računima za vodu</title>
+  <updated>2026-02-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jeftinije-bi-bilo-da-se-kupamo-viskijem-na-3-kilometra-od-centra-nisa-bez-asfalta-i-kanalizacije-a-sa-ogromnim-racunima-za-vodu/" />
+  <summary type="text">Датум: 2026-02-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/944f7136</id>
+  <title>Чланак у архиви: Počasni građanin Palilule Zoran Tuta Živković, a Opštine Crveni Krst ministar Darko Glišić</title>
+  <updated>2025-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pocasni-gradjanin-palilule-zoran-tuta-zivkovic-a-opstine-crveni-krst-ministar-darko-glisic/" />
+  <summary type="text">Датум: 2025-12-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/73593739</id>
+  <title>Чланак у архиви: Fekalije, pacovi i poplavljena dvorišta – kako žive Nišlije na 3 kilometra od centra grada</title>
+  <updated>2025-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/fekalije-pacovi-i-poplavljena-dvorista-kako-zive-nislije-na-3-kilometra-od-centra-grada/" />
+  <summary type="text">Датум: 2025-10-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/d998bb78</id>
+  <title>Чланак у архиви: Palilulsko veče uz koncerte, igre i stare zanate</title>
+  <updated>2025-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/palilulskom-vecu-uz-koncerte-igre-i-stare-zanate/" />
+  <summary type="text">Датум: 2025-06-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/bb92065f</id>
+  <title>Чланак у архиви: Niz problema u nedavno rekonstruisanoj Čarnojevićevoj ulici u Nišu</title>
+  <updated>2025-03-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niz-problema-u-nedavno-rekonstruisanoj-carnojevicevoj-ulici-u-nisu/" />
+  <summary type="text">Датум: 2025-03-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11059/45ba4609</id>
+  <title>Чланак у архиви: Bilja Krstić počasna građanka Palilule</title>
+  <updated>2024-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bilja-krstic-pocasna-gradjanka-palilule/" />
+  <summary type="text">Датум: 2024-12-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

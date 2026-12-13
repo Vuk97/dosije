@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-49586.xml</id>
+ <title>Досије: Милисав Филиповић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-49586.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-49586" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/f5bd5619</id>
+  <title>Чланак у архиви: Podržala Studentsku listu, pa postala "izdajica u selo": U Semču pobeda studenata nije donela mir svima</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/podrzala-studentsku-listu-pa-postala-izdajica-sela-semcu-izbori2026/" />
+  <summary type="text">Датум: 2026-11-22. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/32c13457</id>
+  <title>Функција или улога: Председник / Општина Гаџин Хан. Именовао: Скупштина општине Гаџин Хан.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49586-milisav-filipovic" />
+  <summary type="text">Датум: 2024-02-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/136c1800</id>
+  <title>Функција или улога: Председник привременог органа / Општина Гаџин Хан. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49586-milisav-filipovic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/4fdc1b34</id>
+  <title>Функција или улога: Председник / Општина Гаџин Хан. Именовао: Скупштина општине Гаџин Хан.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49586-milisav-filipovic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/4c01410e</id>
+  <title>Нов извор: Имовина и функције: Milisav Filipović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49586-milisav-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/fec560ab</id>
+  <title>Чланак у архиви: Zaplanjci traže otkazivanje državne manifestacije Dana srpskog jedinstva u Gadžinom Hanu</title>
+  <updated>2025-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zaplanjci-traze-otkazivanje-drzavne-manifestacije-dana-srpskog-jedinstva-u-gadzinom-hanu/" />
+  <summary type="text">Датум: 2025-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/e91d822e</id>
+  <title>Чланак у архиви: Državna manifestacija Dana srpskog jedinstva, slobode i zastave u Gadžinom Hanu</title>
+  <updated>2025-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/drzavna-manifestacija-dana-srpskog-jedinstva-slobode-i-zastave-u-gadzinom-hanu/" />
+  <summary type="text">Датум: 2025-09-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/6da5d65d</id>
+  <title>Чланак у архиви: Vanredno u 34 sela kod Gadžinog hana zbog vode: Evo kako se snalaze meštani na 36 u plusu</title>
+  <updated>2025-06-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/vanredno-u-34-sela-kod-gadzinog-hana-zbog-vode-evo-kako-se-snalaze-mestani-na-36-u-plusu/" />
+  <summary type="text">Датум: 2025-06-26. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49586/bb2656e8</id>
+  <title>Чланак у архиви: Gašenje Zaplanja – sve manje autobuskih polazaka i zaboravljena sela, iz Opštine kažu da traže rešenje</title>
+  <updated>2025-06-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gasenje-zaplanja-sve-manje-autobuskih-polazaka-i-zaboravljena-sela-iz-opstine-kazu-da-traze-resenje/" />
+  <summary type="text">Датум: 2025-06-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

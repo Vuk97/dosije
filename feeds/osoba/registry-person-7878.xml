@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7878.xml</id>
+ <title>Досије: Татјана Сретеновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7878.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7878" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7878/a7cbbdff</id>
+  <title>Функција или улога: Судија / Виши суд у Београду. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7878-tatjana-sretenovic" />
+  <summary type="text">Датум: 2010-01-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7878/3909417a</id>
+  <title>Нов извор: Имовина и функције: Tatjana Sretenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7878-tatjana-sretenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7878/ebf032cf</id>
+  <title>Чланак у архиви: Kosmajac: „Zahvaljujem se sudu što mi je dozvolio da dokažem istinu“</title>
+  <updated>2018-04-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kosmajac-zahvaljujem-se-sudu-sto-mi-je-dozvolio-da-dokazem-istinu/" />
+  <summary type="text">Датум: 2018-04-03. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7878/19f4ea7e</id>
+  <title>Чланак у архиви: Kosmajac izneo odbranu: Sve sam pošteno platio</title>
+  <updated>2017-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kosmajac-izneo-odbranu-sve-sam-posteno-platio/" />
+  <summary type="text">Датум: 2017-04-07. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/rtv-public-service.xml</id>
+ <title>Досије: Радио-телевизија Војводине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/rtv-public-service.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/rtv-public-service" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/c177a4f9</id>
+  <title>Нов извор: Nastavljena sednica za odlučivanje o žalbama na presudu Šariću i ostalima</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/hronika/nastavljena-sednica-za-odlucivanje-o-zalbama-na-presudu-saricu-i-ostalima_1752954.html" />
+  <summary type="text">Датум: 2026-10-20. Извор: Radio-televizija Vojvodine, Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/5a3fe098</id>
+  <title>Нов извор: Љајић више није председник СДПС, на челу странке Југ Радивојевић</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/politika/%C2%A0ljajic-vise-nije-predsednik-sdps-na-celu-stranke-jug-radivojevic_1733359.html" />
+  <summary type="text">Датум: 2026-08-02. Извор: Радио-телевизија Војводине, пренето од Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/028dd2ac</id>
+  <title>Нов извор: Четворица бивших радника ДБ-а правоснажно ослобођена за Ћурувијино убиство</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/hronika/cetvorica-bivsih-radnika-db-a-pravosnazno-oslobodjena-za-curuvijino-ubistvo;-fondacija-sokirani-smo-presudom_1513983.html" />
+  <summary type="text">Датум: 2024-02-02. Извор: Радио-телевизија Војводине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/bc074df2</id>
+  <title>Нов извор: Miškovići pravosnažno oslobođeni, Đurašković osuđen</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_lat/hronika/miskovici-pravosnazno-oslobodjeni-djuraskovic-osudjen_1317021.html" />
+  <summary type="text">Датум: 2022-02-23. Извор: Radio-televizija Vojvodine / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/f37bc9c1</id>
+  <title>Нов извор: Sinu Željka Mitrovića se ponavlja suđenje za saobraćajku</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_lat/hronika/sinu-zeljka-mitrovica-se-ponavlja-sudjenje-za-saobracajku_1085012.html" />
+  <summary type="text">Датум: 2020-01-16. Извор: Радио-телевизија Војводине, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/43cef6d3</id>
+  <title>Нов извор: Načelnik Milenković: Nije pronađena bilo kakva veza porodice Vučić sa Jovanjicom</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://rtv.rs/sr_lat/hronika/nacelnik-milenkovic-nije-pronadjena-bilo-kakva-veza-porodice-vucic-sa-jovanjicom_1083053.html" />
+  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/be5d085a</id>
+  <title>Нов извор: Горан Кнежевић правоснажно ослобођен кривице</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/hronika/goran-knezevic-pravosnazno-oslobodjen-krivice_445450.html" />
+  <summary type="text">Датум: 2013-12-13. Извор: Радио-телевизија Војводине, пренос Фонета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rtv-public-service/15312ea8</id>
+  <title>Нов извор: Sednica Vrhovnog suda po žalbama Ulemeka i Jovanovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_lat/hronika/sednica-vrhovnog-suda-po-zalbama-ulemeka-i-jovanovica_145641.html" />
+  <summary type="text">Датум: 2009-09-03. Извор: Радио-телевизија Војводине, пренос Бете.</summary>
+ </entry>
+</feed>

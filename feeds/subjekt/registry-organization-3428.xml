@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3428.xml</id>
+ <title>Досије: Југословенска кинотека</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3428.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3428" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/c66df862</id>
+  <title>Чланак у архиви: Izbor urednika: Bekim Fehmiu, 100 omiljenih, afričke maske, kocke šećera…</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/izbor-urednika-preporuke-36-2/" />
+  <summary type="text">Датум: 2026-11-19. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/e1a58f57</id>
+  <title>Чланак у архиви: U Jugoslovenskoj kinoteci danas se otvara legat Bekima Fehmiua uz dve izložbe posvećene njegovom životu i karijeri</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/u-jugoslovenskoj-kinoteci-danas-se-otvara-legat-bekima-fehmiua-uz-dve-izlozbe-posvecene-njegovom-zivotu-i-karijeri" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/e9d222e9</id>
+  <title>Нов извор: Имовина и функције: Jakov Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037132-jakov-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/be312ae5</id>
+  <title>Нов извор: Имовина и функције: Ksenija Zelenović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006929-ksenija-zelenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/81bf13c6</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Erdeljanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49641-aleksandar-erdeljanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/5af33fa6</id>
+  <title>Нов извор: Имовина и функције: Sonja Đurović Vukadinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007286-sonja-djurovic-vukadinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/578e3b27</id>
+  <title>Нов извор: Имовина и функције: Jelena Kulić Gajević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029915-jelena-kulic-gajevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/57715540</id>
+  <title>Нов извор: Имовина и функције: Miroslav Mogorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31446-miroslav-mogorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/0700893d</id>
+  <title>Нов извор: Имовина и функције: Jugoslav Pantelić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4175-jugoslav-pantelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/f37e77ca</id>
+  <title>Чланак у архиви: Повратак великих филмских звезда – почиње Кански филмски фестивал и врви од холивудских премијера</title>
+  <updated>2024-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://rts.rs/magazin/film-i-tv/5440128/.html?print=true" />
+  <summary type="text">Датум: 2024-05-14. Извор: rts-public-service.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3428/36d8a4c3</id>
+  <title>Чланак у архиви: Predstavljen program 17. Međunarodnog festivala dokumentarnog filma Beldocs - Vitraž</title>
+  <updated>2024-04-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vitraz.net/beldocs2024/" />
+  <summary type="text">Датум: 2024-04-10. Извор: vitraz-magazine.</summary>
+ </entry>
+</feed>

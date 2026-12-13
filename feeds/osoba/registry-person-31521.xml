@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-31521.xml</id>
+ <title>Досије: Жарко Мићин</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-31521.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-31521" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/80fa8b32</id>
+  <title>Чланак у архиви: Hrvati pokrenuli peticiju za otkazivanje koncerta Jakova Jozinovića u Splitu, RAZLOG SKANDALOZAN</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/zabava/hrvati-pokrenuli-peticiju-za-otkazivanje-koncerta-jakova-jozinovica-u-splitu/n0c0486" />
+  <summary type="text">Датум: 2026-11-22. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/17f7ff8e</id>
+  <title>Чланак у архиви: HITNA SEDNICA ZA VANREDNE SITUACIJE: Sve gradske službe u pripravnosti zbog najavljenih orkanskih udara vetra</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/hitna-sednica-za-vanredne-situacije-sve-gradske-sluzbe-u-pripravnosti-zbog-najavljenih-orkanskih-udara-vetra/" />
+  <summary type="text">Датум: 2026-11-19. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/f1be0471</id>
+  <title>Чланак у архиви: SLAVA GRADA NOVOG SADA: Svečano obeležena u Gradskoj kući</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/slava-grada-novog-sada-svecano-obelezena-u-gradskoj-kuci/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/bb08a53a</id>
+  <title>Чланак у архиви: ĐURĐIC JE SLAVA NOVOG SADA: Kako je grad prethodnih godina obeležavao svoj praznik i šta se zna o ovogodišnjem programu</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/djurdjic-je-slava-novog-sada-kako-je-grad-prethodnih-godina-obelezavao-svoj-praznik-i-sta-se-zna-o-ovogodisnjem-programu/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/29627da4</id>
+  <title>Чланак у архиви: KOVILJ: Oko 500 učenika više od mesec dana bez nastave u školskim klupama, Mićin najavio rešenje naredne nedelje</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/kovilj-oko-500-ucenika-vise-od-mesec-dana-bez-nastave-u-skolskim-klupama-micin-najavio-resenje-naredne-nedelje/" />
+  <summary type="text">Датум: 2026-11-12. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/d40138fd</id>
+  <title>Чланак у архиви: POMOĆ OD 20.000 DINARA ZA PENZIONERE: Mićin pozvao Novosađane koji nisu dobili novac da mu se lično obrate</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/pomoc-od-20-000-dinara-za-penzionere-micin-pozvao-novosadjane-koji-nisu-dobili-novac-da-mu-se-licno-obrate/" />
+  <summary type="text">Датум: 2026-11-11. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/25c865aa</id>
+  <title>Чланак у архиви: INFORMATIKA: Kasniće sa isplatama stambenim zajednicama, sva dugovanja biće izmirena do kraja godine</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/informatika-kasnice-sa-isplatama-stambenim-zajednicama-sva-dugovanja-bice-izmirena-do-kraja-godine/" />
+  <summary type="text">Датум: 2026-11-10. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/c91c30e9</id>
+  <title>Чланак у архиви: MIĆIN DEMANTUJE TVRDNJE BRAVA: Šest milijardi dinara nije zarobljeno u Alta banci, deo novca javnih preduzeća jeste</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/micin-demantuje-tvrdnje-brava-sest-milijardi-dinara-nije-zarobljeno-u-alta-banci-deo-novca-javnih-preduzeca-jeste/" />
+  <summary type="text">Датум: 2026-11-03. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/7a5f3e66</id>
+  <title>Чланак у архиви: GRADONAČELNIK: : Osudio zahtev za pritvor Radivoja Stojkovića i ukazao na revanšizam</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/gradonacelnik-osudio-zahtev-za-pritvor-radivoja-stojkovica-i-ukazao-na-revansizam/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/b5ab10b2</id>
+  <title>Чланак у архиви: NOVI SAD: Otvorena prva međunarodna naučna konferencija ISCEEE 2026</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/novi-sad-otvorena-prva-medjunarodna-naucna-konferencija-isceee-2026/" />
+  <summary type="text">Датум: 2026-10-29. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/655ebe1a</id>
+  <title>Функција или улога: Градоначелник / Град Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31521-zarko-micin" />
+  <summary type="text">Датум: 2025-02-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/7d9d61b4</id>
+  <title>Функција или улога: Одборник / Скупштина града Новог Сада. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31521-zarko-micin" />
+  <summary type="text">Датум: 2024-08-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/befd97cc</id>
+  <title>Функција или улога: Председник управног одбора / Југоимпорт-СДПР ЈП Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31521-zarko-micin" />
+  <summary type="text">Датум: 2023-09-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/bf17a1c0</id>
+  <title>Нов извор: Имовина и функције: Žarko Mićin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31521-zarko-micin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-31521/97bc6a5a</id>
+  <title>Чланак у архиви: Novi gradonačelnik izabran iza kordona žandarmerije: Kakvoj demokratiji smo to danas svedočili u Novom Sadu?</title>
+  <updated>2025-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/novi-gradonacelnik-izabran-iza-kordona-zandarmerije-kakvoj-demokratiji-smo-to-danas-svedocili-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-02-24. Извор: nova-rs.</summary>
+ </entry>
+</feed>

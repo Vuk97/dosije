@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004768.xml</id>
+ <title>Досије: Невена Јовановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5004768.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5004768" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004768/41e3d409</id>
+  <title>Чланак у архиви: Jovanović na sastanku ministara grupe „Prijatelji Zapadnog Balkana“</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/drzavna-sekretarka-u-msp-srbije-na-sastanku-ministara-grupe-prijatelji-zapadnog" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004768/64ffbdd1</id>
+  <title>Функција или улога: Државни секретар / Министарство спољних послова. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004768-nevena-jovanovic" />
+  <summary type="text">Датум: 2025-07-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004768/4e5f6e3f</id>
+  <title>Функција или улога: Амбасадор РС / Министарство спољних послова. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004768-nevena-jovanovic" />
+  <summary type="text">Датум: 2021-04-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5004768/114b167a</id>
+  <title>Нов извор: Имовина и функције: Nevena Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004768-nevena-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

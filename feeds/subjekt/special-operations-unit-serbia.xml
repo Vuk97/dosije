@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/special-operations-unit-serbia.xml</id>
+ <title>Досије: Јединица за специјалне операције (ЈСО)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/special-operations-unit-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/special-operations-unit-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/105dfd95</id>
+  <title>Нов извор: Maksimalne kazne za Đinđićeve ubice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/321231/.html?print=true" />
+  <summary type="text">Датум: 2009-11-24. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/5e2d36bc</id>
+  <title>Нов извор: Vrhovni sud potvrdio presudu za ubistvo Đinđića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/36021/vrhovni-sud-potvrdio-presudu-za-ubistvo-djindjica.html" />
+  <summary type="text">Датум: 2008-12-29. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/3139f097</id>
+  <title>Нов извор: Assassins of prime minister Zoran Djindjic get maximum sentence</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/34291" />
+  <summary type="text">Датум: 2007-05-23. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/05d3060b</id>
+  <title>Чланак у архиви: Ubistvo Ćuruvije nekažnjeno, presuda pod lupom</title>
+  <updated>2024-02-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/ubistvo-curuvije-nekaznjeno-presuda-pod-lupom/" />
+  <summary type="text">Датум: 2024-02-14. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/4c6391dc</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2019.</title>
+  <updated>2020-01-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadjaji-u-vezi-sa-kriminalom-i-korupcijom-u-2019/" />
+  <summary type="text">Датум: 2020-01-05. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/0d52b94f</id>
+  <title>Чланак у архиви: Bracanović o strahu od likvidacije i narko seansi kod Spasojevića</title>
+  <updated>2014-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bracanovic-o-strahu-od-likvidacije-i-narko-seansi-kod-spasojevica/" />
+  <summary type="text">Датум: 2014-04-07. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-operations-unit-serbia/bc5dbd8f</id>
+  <title>Чланак у архиви: Uhapšen osumnjičeni izvršilac ubistva Ive Pukanića</title>
+  <updated>2009-06-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/uhapsen-osumnjiceni-izvrsilac-ubistva-ive-pukanica/" />
+  <summary type="text">Датум: 2009-06-01. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

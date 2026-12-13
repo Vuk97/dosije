@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4408.xml</id>
+ <title>Досије: Општина Бујановац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4408.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4408" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/0fe68db3</id>
+  <title>Чланак у архиви: Sutra ponovljeni izbori za nacionalne savete manjina na pet biračkih mesta u Subotici i Bujanovcu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/462080/sutra-ponovljeni-izbori-za-nacionalne-savete-manjina-na-pet-birackih-mesta-u-subotici-i-bujanovcu" />
+  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/722d39ee</id>
+  <title>Чланак у архиви: RIK: Na pet biračkih mesta , 22. novembra, ponavlja se glasanje za tri saveta nacionalnih manjina</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/rik-na-pet-birackih-mesta-22-novembra-ponavlja-se-glasanje-za-tri-saveta-nacionalnih-manjina" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/af97e7f0</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031933-aleksandar-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/5c530fac</id>
+  <title>Нов извор: Имовина и функције: Šćiprim Musliu</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58245-sciprim-musliu" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/394dff31</id>
+  <title>Нов извор: Имовина и функције: Arber Pajaziti</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018588-arber-pajaziti" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/b2446ad4</id>
+  <title>Нов извор: Имовина и функције: Zoran Antić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4529-zoran-antic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/77813239</id>
+  <title>Нов извор: Имовина и функције: Faruš Isljami</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2854-farus-isljami" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/4c295288</id>
+  <title>Нов извор: Имовина и функције: Blagoje Tabaš</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27593-blagoje-tabas" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4408/009d687e</id>
+  <title>Нов извор: Имовина и функције: Nagip Arifi</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3566-nagip-arifi" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

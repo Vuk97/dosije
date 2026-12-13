@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-40247.xml</id>
+ <title>Досије: Татјана Мацура</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-40247.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-40247" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/f7195233</id>
+  <title>Функција или улога: Министар без портфеља / Влада Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40247-tatjana-macura" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/19bb4794</id>
+  <title>Функција или улога: Министар без портфеља / Влада Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40247-tatjana-macura" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/604f4933</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40247-tatjana-macura" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/05129a0d</id>
+  <title>Нов извор: Имовина и функције: Tatjana Macura</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40247-tatjana-macura" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/a54faa63</id>
+  <title>Чланак у архиви: Macura: „OsnaŽene“ ne veruju u volju nadležnih da osvetnička pornografija postane krivično delo</title>
+  <updated>2024-06-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/macura-osnazene-ne-veruju-u-volju-nadleznih-da-osvetnicka-pornografija-postane-krivicno-delo/" />
+  <summary type="text">Датум: 2024-06-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40247/f0ce7501</id>
+  <title>Чланак у архиви: VIDEO Macura zgrožena zbog patrijarhovih reči: „Svaka od nas, da li smo doktorke ili političarke, bićemo za njega bednice“</title>
+  <updated>2023-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/video-macura-zgrozena-zbog-patrijarhovih-reci-svaka-od-nas-da-li-smo-doktorke-ili-politicarke-bicemo-za-njega-bednice/" />
+  <summary type="text">Датум: 2023-05-14. Извор: nova-rs.</summary>
+ </entry>
+</feed>

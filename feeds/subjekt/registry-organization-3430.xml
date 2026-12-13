@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3430.xml</id>
+ <title>Досије: Београдска филхармонија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3430.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3430" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/d1c55a9a</id>
+  <title>Чланак у архиви: Beogradska filharmonija mora da otkaže koncert Lang Langa - Vreme</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/beogradska-filharmonija-mora-da-otkaze-koncert-lang-langa/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/d03d68a2</id>
+  <title>Чланак у архиви: Koncert sa Lang Langom se neće održati u decembru</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/zabava/muzika/koncert-sa-lang-langom-se-nece-odrzati-u-decembru" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/8a522b01</id>
+  <title>Чланак у архиви: Dnevnik Aleksandra Čupića o tami koja bledi i zori koja rudi</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/kolumne/draza-petrovic/dnevnik-aleksandra-cupica-o-tami-koja-bledi-i-zori-koja-rudi/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/7ae0a441</id>
+  <title>Чланак у архиви: Koncert sa Lang Langom se neće održati u decembru: Objašnjeno i zašto</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/pop-i-kultura/muzika/4436726-koncert-sa-lang-langom-se-nece-odrzati-u-decembru-objasnjeno-i-zasto" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/69a00b5d</id>
+  <title>Чланак у архиви: Fransis: "Simfonijske igre" su najruskija melodija na najameričkijem instrumentu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/pop-i-kultura/muzika/4436631-fransis-simfonijske-igre-su-najruskija-melodija-na-najamerickijem-instrumentu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/36d57d01</id>
+  <title>Чланак у архиви: EXPO se povukao, odložen koncert Beogradske filharmonije sa Lang Langom</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/kultura/expo-se-povukao-odlozen-koncert-beogradske-filharmonije-sa-lang-langom/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/03e583de</id>
+  <title>Чланак у архиви: Музички портрет ухваћен у времену</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804434/muzicki-portret-uhvacen-u-vremenu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/9ee868ee</id>
+  <title>Чланак у архиви: Selaković, jedini srpski ministar ikada protiv koga su svi za koje je zadužen</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/selakovic-jedini-ministar-u-istoriji-srbije-protiv-koga-su-svi-za-koje-je-zaduzen/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/dbade730</id>
+  <title>Нов извор: Имовина и функције: Dragana Mitrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41074-dragana-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/c3667e3c</id>
+  <title>Нов извор: Имовина и функције: Suzana Vasiljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34441-suzana-vasiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/ba7472f0</id>
+  <title>Нов извор: Имовина и функције: Jovan Kolundžija</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58069-jovan-kolundzija" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/e9d5e766</id>
+  <title>Нов извор: Имовина и функције: Bojan Suđić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19244-bojan-sudjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/76b1fdd2</id>
+  <title>Нов извор: Имовина и функције: Olivera Vučković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1810-olivera-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3430/aecb79e4</id>
+  <title>Чланак у архиви: Концерт Београдске филхармоније и најбољег харфисте света – спој невероватних извођачких енергија и сензибилитета</title>
+  <updated>2025-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/kultura/vesti/5827727/koncert-beogradska-filharmonija-harfista-gzavije-de-mestr.html" />
+  <summary type="text">Датум: 2025-11-15. Извор: rts-public-service.</summary>
+ </entry>
+</feed>

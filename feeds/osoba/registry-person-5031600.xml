@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5031600.xml</id>
+ <title>Досије: Благоје Пауновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5031600.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5031600" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031600/1c0662a4</id>
+  <title>Функција или улога: Председник / Фискални савет Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031600-blagoje-paunovic" />
+  <summary type="text">Датум: 2024-07-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031600/7460cbf3</id>
+  <title>Нов извор: Имовина и функције: Blagoje Paunović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031600-blagoje-paunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031600/2f3f9153</id>
+  <title>Чланак у архиви: Petrović: Poreske olakšice za mala i srednja preduzeća da budu prioritet (VIDEO)</title>
+  <updated>2025-03-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/petrovic-poreske-olaksice-za-mala-i-srednja-preduzeca-da-budu-prioritet-video/" />
+  <summary type="text">Датум: 2025-03-05. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031600/9c3f6da4</id>
+  <title>Чланак у архиви: Javne investicije sve manje utiču na ekonomiju: Najzdraviji način potrošnje pretvara se u suprotnost</title>
+  <updated>2024-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/javne-investicije-sve-manje-uticu-na-ekonomiju-najzdraviji-nacin-potrosnje-pretvara-se-u-suprotnost/" />
+  <summary type="text">Датум: 2024-08-26. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031600/7d88a8be</id>
+  <title>Чланак у архиви: EKSKLUZIVNO Blagoje Paunović, novi predsednik Fiskalnog saveta: Najosetljiviji deo javnih finansija su najavljena kapitalna ulaganja</title>
+  <updated>2024-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/lideri/ekskluzivno-blagoje-paunovic-novi-predsednik-fiskalnog-saveta-najosetljiviji-deo-javnih-finansija-su-najavljena-kapitalna-ulaganja/" />
+  <summary type="text">Датум: 2024-08-06. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

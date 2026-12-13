@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2989.xml</id>
+ <title>Досије: Комисија за заштиту конкуренције</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2989.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2989" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/d7db9913</id>
+  <title>Чланак у архиви: Za uigrane kombinacije nebo je granica</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/ekspo-oprema-skaj-solusn-zadrzava/" />
+  <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/cc7cde9b</id>
+  <title>Чланак у архиви: "Pauzirano" rješenje antimonopolske komisije o prodaji N1 Srbija i drugih medija ANN - postupak se ponovo pokreće</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/pauzirano-rjesenje-antimonopolske-komisije-o-prodaji-n1-i-drugih-medija-ann-postupak-se-ponovo-pokrece/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/2cc039bf</id>
+  <title>Чланак у архиви: Komisija za zaštitu konkurencije ponavlja postupak o preuzimanju Adria Newsa</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/komisija-za-zastitu-konkurencije-ponavlja-postupak-o-preuzimanju-adria-newsa-odlozeno-izvrsenje-odluke-o-odobrenju-koncentracije/" />
+  <summary type="text">Датум: 2026-11-20. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/2ace4222</id>
+  <title>Чланак у архиви: "Pauzirano" rešenje antimonopolske komisije o prodaji N1 i drugih medija ANN - postupak se ponovo pokreće</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/pauzirano-resenje-antimonopolske-komisije-o-prodaji-n1-i-drugih-medija-ann-postupak-se-ponovo-pokrece/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/2266d982</id>
+  <title>Чланак у архиви: Komisija za zaštitu konkurencije ponavlja postupak odobravanja prodaje firme Adria News</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/komisija-za-zastitu-konkurencije-ponavlja-postupak-odobravanja-prodaje-firme-adria-news/" />
+  <summary type="text">Датум: 2026-11-20. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/4079a3fe</id>
+  <title>Чланак у архиви: Putniković o NIS-u: Nova dozvola OFAC-a daje nadu da će biti produženje licence</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129849/prodaja-ruskog-udela-u-nis-u-ulazi-u-novu-fazu-otvara-se-mogucnost-produzenja-licence" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/304deff1</id>
+  <title>Чланак у архиви: Rusija još ne pristaje da proda NIS Mađarima: Šta koči dogovor sa MOL-om?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129826/prodaja-ruskog-udela-u-nis-u-mol-u-jos-nije-izvesna" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/935884df</id>
+  <title>Чланак у архиви: OFAC izdao licencu za prodaju NIS-ovih firmi u Bugarskoj i Rumuniji: Kako se ovaj potez uklapa u širu sliku sankcija i pregovora s MOL-om?</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/ekonomija/ofac-izdao-licencu-za-prodaju-nis-ovih-firmi-u-bugarskoj-i-rumuniji-kako-se-ovaj-potez-uklapa-u-siru-sliku-sankcija-i-pregovora-s-mol-om" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/8eeb73e8</id>
+  <title>Чланак у архиви: Dva poznata biznismena razdvojili udele u kompanijama: Dugogodišnji partneri, Andrej i Bojan, prepakuju biznis</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/dva-poznata-biznismena-razdvojili-udele-u-kompanijama-dugogodisnji-partneri-andrej-i-bojan-prepakuju-biznis/" />
+  <summary type="text">Датум: 2026-11-14. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/9e23197a</id>
+  <title>Чланак у архиви: Upitna sudbina Macurinih trgovinskih lanaca</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/trgovinski-lanac-u-rukama-ugasene-banke/" />
+  <summary type="text">Датум: 2026-11-09. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/3b8f4aca</id>
+  <title>Чланак у архиви: Novih 63 miliona evra za stare povlašćene partnere</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kome-je-ekspo-poverio-poslove-obezbedenja/" />
+  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/f4561db0</id>
+  <title>Нов извор: Имовина и функције: Siniša Milošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56038-sinisa-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/94148f1e</id>
+  <title>Нов извор: Имовина и функције: Veran Zečar</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033546-veran-zecar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/74a8ace3</id>
+  <title>Нов извор: Имовина и функције: Nebojša Perić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31829-nebojsa-peric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/25675c36</id>
+  <title>Нов извор: Имовина и функције: Čedomir Radojčić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41537-cedomir-radojcic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/0356354d</id>
+  <title>Нов извор: Имовина и функције: Miroslava Đošić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56037-miroslava-djosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/16b692ab</id>
+  <title>Чланак у архиви: KOMENTAR Svanuo je dan posle... i za ekonomiju Srbije</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/komentar-svanuo-je-dan-posle-i-za-ekonomiju-srbije/" />
+  <summary type="text">Датум: 2026-10-26. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/8d7ace34</id>
+  <title>Нов извор: Имовина и функције: Danijela Bokan</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9179-danijela-bokan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/b224934b</id>
+  <title>Чланак у архиви: Ništa od ugovora između MOL-a i Gasproma: Kako se Mali zbunio i ko se seća Dinkićevih 1.000 evra</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/nista-od-ugovora-izmedju-mol-a-i-gasproma-kako-se-mali-zbunio-i-ko-se-seca-dinkicevih-1-000-evra/" />
+  <summary type="text">Датум: 2026-10-22. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/5ed6ea4c</id>
+  <title>Чланак у архиви: Cena tihog povlačenja iz komšiluka</title>
+  <updated>2026-10-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/prodaja-delova-nis-gasprom-mol/" />
+  <summary type="text">Датум: 2026-10-18. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/3622ee42</id>
+  <title>Чланак у архиви: Блиске везе Телекома и Федерике Могерини - Без Цензуре</title>
+  <updated>2025-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/c/vesti/politika/bliske-veze-telekoma-i-federike-mogerini" />
+  <summary type="text">Датум: 2025-12-12. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/b5a3f9c2</id>
+  <title>Чланак у архиви: SBB se prodaje grupi koju većinski kontroliše vlada Ujedinjenih Arapskih Emirata - Raskrikavanje</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/sbb-se-prodaje-grupi-koju-vecinski-kontrolise-vlada-ujedinjenih-arapskih-emirata/" />
+  <summary type="text">Датум: 2025-02-12. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/d18caac2</id>
+  <title>Чланак у архиви: Istraživanje ruda u Srbiji u rukama svega desetak kompanija | BIRN</title>
+  <updated>2022-06-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ko-su-glavni-igraci-u-biznisu-istrazivanja-ruda-u-srbiji/" />
+  <summary type="text">Датум: 2022-06-14. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2989/d18a8c46</id>
+  <title>Чланак у архиви: Podela oko strategije za Tanjug: gašenje ili novi javni servis</title>
+  <updated>2019-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/podela-oko-strategije-za-tanjug-gasenje-ili-novi-javni-servis/" />
+  <summary type="text">Датум: 2019-02-26. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

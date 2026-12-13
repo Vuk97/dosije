@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a5fdc155a3d0b21c8aa8.xml</id>
+ <title>Досије: Пореска управа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a5fdc155a3d0b21c8aa8.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-a5fdc155a3d0b21c8aa8" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/ec6db1a8</id>
+  <title>Чланак у архиви: Oglasilo se Treće osnovno tužilaštvo povodom prijave protiv Šapića: Poslata zamolnica u Italiju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/politika/287399/oglasilo-se-trece-osnovno-tuzilastvo-povodom-prijave-protiv-sapica-poslata-zamolnica-u-italiju/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/d7b46ad5</id>
+  <title>Чланак у архиви: Šapićeva imovina pod lupom Tužilaštva: Proveravaju nekretninu u Trstu, bankovne račune i ugovore u Beogradu</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sapiceva-imovina-pod-lupom-tuzilastva-proveravaju-nekretninu-u-trstu-bankovne-racune-i-ugovore-u-beogradu/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/c26a0f59</id>
+  <title>Чланак у архиви: SVINJSKO MESO IZ UVOZA: Kilogram plaćen 2,57 evra, stručnjak upozorava na problem</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673624/svinjsko-meso-uvoza-kilogram-placen-2-57-evra-strucnjak-upozorava-problem" />
+  <summary type="text">Датум: 2026-11-22. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/ebe35541</id>
+  <title>Чланак у архиви: Propisi protiv budućnosti: Trgovci i dalje treba da pored izdavanja digitalnog računa štampaju i fiskalni</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/na-kasi-nema-promena-trgovci-i-dalje-treba-da-pored-izdavanja-digitalnog-racuna-stampaju-fiskalni/" />
+  <summary type="text">Датум: 2026-11-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/31601835</id>
+  <title>Чланак у архиви: Važno obaveštenje Poreske uprave za klijente Alta banke: Evo šta treba da urade sa pazarom i porezima</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17064693/vazno-obavestenje-poreske-uprave-za-klijente-alta-banke-evo-sta-treba-da-urade-sa-pazarom-i-porezima.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/297dc8bd</id>
+  <title>Чланак у архиви: Imate firmu ili radnju, a poslovali ste preko Alta banke?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/biznis/vesti/784684/poreska-uprava-alta-banka-novi-racun" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/d2a429ac</id>
+  <title>Чланак у архиви: Milioni ukradeni pre ubistva? Telo jedne od najbogatijih Beograđanki pronađeno u podrumu vile u Ulici kralja Milana! Iz sefova ispadali dijamanti, policija neo…</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/beograd/milioni-ukradeni-pre-ubistva-telo-jedne-od-najbogatijih-beogradanki-pronadeno-u-podrumu-vile-u-ulici-kralja-milana-iz-sefova-ispadali-dijamanti-policija-neobicnom-metodom-pokusala-da-otkrije-ko-je-ubica-2026-11-20" />
+  <summary type="text">Датум: 2026-11-20. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/d1084a8a</id>
+  <title>Чланак у архиви: Važno obaveštenje Poreske uprave za klijente Alta banke: Kako da izmire poreske obaveze nakon stečaja</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/vazno-obavestenje-poreske-uprave-za-klijente-alta-banke-kako-da-izmire-poreske-obaveze-nakon-stecaja" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/bac3d6ed</id>
+  <title>Чланак у архиви: Kineskoj kompaniji CCECC blokirani računi u Srbiji</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kineski-ccecc-blokada-poreska/33902710.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/60811f63</id>
+  <title>Чланак у архиви: Пореска управа објавила обавештење за обвезнике који су у Алта банци имали рачуне</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804707/poreska-uprava-objavila-obavestenje-za-obveznike-koji-su-u-alta-banci-imali-racune" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/3ead5d5a</id>
+  <title>Чланак у архиви: Poreska uprava objavila obaveštenje za obveznike koji su u Alta banci imali račune</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/poreska-uprava-objavila-obavestenje-za-obveznike-koji-su-u-alta-banci-imali-racune" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/11046a8f</id>
+  <title>Чланак у архиви: Poreska uprava blokirala račune kineske kompanije CCECC, koja je radila rekonstrukciju Železničke stanice u Novom Sadu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/poreska-uprava-blokirala-racune-kineske-kompanije-ccecc-koja-je-radila-rekonstrukciju-zeleznicke-stanice-u-novom-sadu/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/0bcba26d</id>
+  <title>Чланак у архиви: Važna vest iz Poreske uprave za sve koji su imali račune u Alta banci</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/biznis/vesti/784591/poreska-uprava-alta-banka-pazari-uplata" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/b38e3b98</id>
+  <title>Чланак у архиви: Narodna banka Srbije blokirala račune kompaniji zaduženoj za rekonstrukciju Železničke stanice u Novom Sadu</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vreme-narodna-banka-srbije-blokirala-racune-kompaniji-zaduzenoj-za-rekonstrukciju-zeleznicke-stanice-u-novom-sadu/" />
+  <summary type="text">Датум: 2026-11-19. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/dbe53e91</id>
+  <title>Чланак у архиви: Šta je progresivno oporezivanje: Da li će se menjati plate</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/studentska-lista-progresivno-oporezivanje-plate-imovina/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/9473f546</id>
+  <title>Чланак у архиви: PAUŠALCI DOBIJAJU NOVU MOGUĆNOST: Od 2027. mogu da pređu na isplatu lične zarade</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/pausalci-dobijaju-novu-mogucnost-od-2027-mogu-da-predju-na-isplatu-licne-zarade/" />
+  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/7bc5cee2</id>
+  <title>Чланак у архиви: „Vreme“ saznaje: NBS blokirala račune kineskoj firmi koja je radila rekonstrukciju nadstrešnice</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/vreme-saznaje-nbs-blokirala-racune-kineskoj-firmi-koja-je-rekonstruisala-nadstresnicu/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/1dd8136d</id>
+  <title>Чланак у архиви: Asomakum: Falsifikovanim rešenjima vraćani PIB-ovi firmama | BIRN</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/asomakum-falsifikovana-resenja-vracanje-pib-fantomskim-firmama/" />
+  <summary type="text">Датум: 2026-11-18. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/f04820e3</id>
+  <title>Чланак у архиви: Za jedan dan u Zdravstvenom centru Prokuplje „za stalno“ primljeno 59 radnika, među njima i gradski funkcioneri</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/za-jedan-dan-u-zdravstvenom-centru-prokuplje-za-stalno-primljeno-59-radnika-medju-njima-i-gradski-funkcioneri/" />
+  <summary type="text">Датум: 2026-11-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/a2466187</id>
+  <title>Чланак у архиви: Studenti objavili ekonomski plan: Mnogo toga će menjati</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/studenti-ekonomski-plan-privreda-porezi-plate-dinar/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/391f3e73</id>
+  <title>Чланак у архиви: Država tolerisala Pinku dug od skoro dva miliona evra</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/zeljko-mitrovic-pink-dug-porez/" />
+  <summary type="text">Датум: 2026-11-14. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/3f2aaed0</id>
+  <title>Чланак у архиви: Fiktivnim fakturama državu oštetili za milione evra</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/fiktivnim-fakturama-drzavu-ostetili-za-milione/" />
+  <summary type="text">Датум: 2026-11-13. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/c9e284e1</id>
+  <title>Чланак у архиви: Zaostavština Majkla Džeksona sada vredi dve milijarde dolara: Ćerka tvrdi da ne može da dođe do tog novca</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/zaostavstina-majkla-dzeksona-sada-vredi-dve-milijarde-dolara-cerka-tvrdi-da-ne-moze-da-dodje-do-tog-novca/" />
+  <summary type="text">Датум: 2026-11-12. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/82a786ab</id>
+  <title>Чланак у архиви: Novi Radar: BIA se raspada pred našim očima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/novi-radar-bia-prelevic-adzic-poreska-alta/" />
+  <summary type="text">Датум: 2026-11-11. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/81f2bdce</id>
+  <title>Чланак у архиви: Spašavanje Idea marketa: Dobavljači preuzimaju nadzor nad kompanijom, pokrenuta prva izvršenja za naplatu dugovanja</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/spasavanje-idea-marketa-dobavljaci-preuzimaju-nadzor-nad-kompanijom-pokrenuta-prva-izvrsenja-za-naplatu-dugovanja/" />
+  <summary type="text">Датум: 2026-11-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/3b8f4aca</id>
+  <title>Чланак у архиви: Novih 63 miliona evra za stare povlašćene partnere</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kome-je-ekspo-poverio-poslove-obezbedenja/" />
+  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/b73c3771</id>
+  <title>Чланак у архиви: Šta posle Alte: Ruski državljani bez pristupa novcu i pred preprekom otvaranja novih računa</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/sta-posle-alte-ruski-drzavljani-bez-pristupa-novcu-i-pred-preprekom-otvaranja-novih-racuna/" />
+  <summary type="text">Датум: 2026-11-03. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/1e68b0fe</id>
+  <title>Чланак у архиви: EXPO, Beograd na vodi i brza pruga: Šta će biti sa projektima bivše vlasti?</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-projekti-istraga-nadstresnica-expo/33888848.html" />
+  <summary type="text">Датум: 2026-11-03. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/b2a2b3b9</id>
+  <title>Чланак у архиви: Stipendije od 300 KM za 1.065 studenata u RS: Ovo su uslovi</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/obrazovanje/stipendije-od-300-km-za-1065-studenata-u-rs-prijave-do-16-novembra-i-uslovi/" />
+  <summary type="text">Датум: 2026-11-01. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/8845f4de</id>
+  <title>Чланак у архиви: Da li će Vučić završiti na sudu?</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/aleksandar-vucic-sudjenje-izbori-korupcija-srbija/33887638.html" />
+  <summary type="text">Датум: 2026-11-01. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/854018c9</id>
+  <title>Чланак у архиви: PORESKE OBAVEZE: Frilenseri i pomorci danas dobijaju poslednju priliku da prijave prihode i plate porez</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/poreske-obaveze-frilenseri-i-pomorci-danas-dobijaju-poslednju-priliku-da-prijave-prihode-i-plate-porez/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/fa2d0d73</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Miljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33593-aleksandar-miljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/bed2ad0a</id>
+  <title>Нов извор: Имовина и функције: Zoran Luković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35619-zoran-lukovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/641413e7</id>
+  <title>Нов извор: Имовина и функције: Marko Marinković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34202-marko-marinkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/609520a9</id>
+  <title>Нов извор: Имовина и функције: Spomenka Simonić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41095-spomenka-simonic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/568e0c67</id>
+  <title>Нов извор: Имовина и функције: Ivan Ivanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40652-ivan-ivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/1f768da3</id>
+  <title>Нов извор: Имовина и функције: Ivan Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38314-ivan-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/19ecb677</id>
+  <title>Нов извор: Имовина и функције: Biljana Ćeranić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5020585-biljana-ceranic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/bee203b7</id>
+  <title>Нов извор: Имовина и функције: Snežana Blašković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/968-snezana-blaskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/9a529843</id>
+  <title>Нов извор: Имовина и функције: Dragan Živanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2654-dragan-zivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/86d113b2</id>
+  <title>Нов извор: Имовина и функције: Vesna Aleksić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2756-vesna-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/3a03d5e2</id>
+  <title>Нов извор: Имовина и функције: Bojana Perišić Petovar</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9502-bojana-perisic-petovar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/2321ef13</id>
+  <title>Нов извор: Имовина и функције: Ivan Simič</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23606-ivan-simic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/127350ce</id>
+  <title>Нов извор: Имовина и функције: Zoran Vasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9146-zoran-vasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/0c73475c</id>
+  <title>Нов извор: Имовина и функције: Slavica Arsić Jovičić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9148-slavica-arsic-jovicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/049bcbec</id>
+  <title>Нов извор: Имовина и функције: Rada Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/583-rada-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/02eb7a91</id>
+  <title>Нов извор: Имовина и функције: Milivoje Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5495-milivoje-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/d142554a</id>
+  <title>Чланак у архиви: Preduzetnik u Srbiji: Stvara skoro trećinu nove vrednosti, a uzima tek svaki deseti dinar prometa</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/mali-biznis/preduzetnik-u-srbiji-stvara-skoro-trecinu-nove-vrednosti-a-uzima-tek-svaki-deseti-dinar-prometa/" />
+  <summary type="text">Датум: 2026-10-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/0c9292fa</id>
+  <title>Чланак у архиви: Počelo suđenje aktuelnom predsedniku Opštine Žitorađa, tužilaštvo traži šest godina zatvora</title>
+  <updated>2026-10-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/pocelo-sudjenje-aktuelnom-predsedniku-opstine-zitoradja-tuzilastvo-trazi-sest-godina-zatvora/" />
+  <summary type="text">Датум: 2026-10-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a5fdc155a3d0b21c8aa8/0b39839d</id>
+  <title>Чланак у архиви: Kupuje nekretnine po Srbiji i Crnoj Gori, dobija velike apanaže iz susedstva</title>
+  <updated>2026-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kako-vladimir-mandic-gomila-imovinu/" />
+  <summary type="text">Датум: 2026-10-17. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

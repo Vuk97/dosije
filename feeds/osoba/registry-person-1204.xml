@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-1204.xml</id>
+ <title>Досије: Предраг Милановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-1204.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-1204" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1204/ec15aceb</id>
+  <title>Функција или улога: Председник / Општина Свилајнац. Именовао: Скупштина општине Свилајнац.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1204-predrag-milanovic" />
+  <summary type="text">Датум: 2024-08-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1204/9804ca44</id>
+  <title>Функција или улога: Председник / Општина Свилајнац. Именовао: Скупштина општине Свилајнац.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1204-predrag-milanovic" />
+  <summary type="text">Датум: 2020-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1204/35b7b1d5</id>
+  <title>Нов извор: Имовина и функције: Predrag Milanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1204-predrag-milanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1204/40a6b0dd</id>
+  <title>Чланак у архиви: Svilajnac našao rešenje za prezadužene državne apoteke</title>
+  <updated>2017-01-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a223884-Svilajnac-nasao-resenje-za-prezaduzene-drzavne-apoteke/" />
+  <summary type="text">Датум: 2017-01-26. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1204/c5f310de</id>
+  <title>Чланак у архиви: Milanović: Manje prihoda opštinama – problem za investicije</title>
+  <updated>2015-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a120952-Milanovic-Manje-prihoda-opstinama-problem-za-investicije/" />
+  <summary type="text">Датум: 2015-12-24. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-54837.xml</id>
+ <title>Досије: Лука Гашевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-54837.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-54837" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/7982b717</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54837-luka-gasevic" />
+  <summary type="text">Датум: 2024-08-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/ef85cc50</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54837-luka-gasevic" />
+  <summary type="text">Датум: 2024-08-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/17e1fc03</id>
+  <title>Функција или улога: В.Д. Директора / Дом за децу и омладину "Душко Радовић" Ниш. Именовао: Министарство за рад, запошљавање, борачка и социјална питања.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54837-luka-gasevic" />
+  <summary type="text">Датум: 2019-09-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/ac416d23</id>
+  <title>Нов извор: Имовина и функције: Luka Gašević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54837-luka-gasevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/4d17e8a0</id>
+  <title>Чланак у архиви: Gradonačelnik Niša i njegov zamenik potrošili više od 6.000 evra na gorivo za službene “škode” za 7 meseci</title>
+  <updated>2026-08-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradonacelnik-nisa-i-njegov-zamenik-potrosili-vise-od-6-000-evra-na-gorivo-za-sluzbene-skode-za-7-meseci/" />
+  <summary type="text">Датум: 2026-08-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/d593a14f</id>
+  <title>Чланак у архиви: Niš bez pedagoških asistenata, pa u nekim školama lični pratioci udaljavani sa nastave</title>
+  <updated>2026-02-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nis-bez-pedagoskih-asistenata-pa-u-nekim-skolama-licni-pratioci-udaljavani-sa-nastave/" />
+  <summary type="text">Датум: 2026-02-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/1df2111a</id>
+  <title>Чланак у архиви: Majka kaže da joj je u Gradskoj kući u Nišu zaprećeno da ćuti o statusu roditelj-negovatelj, inače neće dobiti pomoć</title>
+  <updated>2025-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/majka-kaze-da-joj-je-u-gradskoj-kuci-u-nisu-zapreceno-da-cuti-o-statusu-roditelj-negovatelj-inace-nece-dobiti-pomoc/" />
+  <summary type="text">Датум: 2025-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/33a808e6</id>
+  <title>Чланак у архиви: Naprednjaci najavili šetnju u Nišu u znak podrške Srbima na KiM</title>
+  <updated>2025-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/naprednjaci-najavili-setnju-u-nisu-u-znak-podrske-srbima-na-kim/" />
+  <summary type="text">Датум: 2025-10-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/6711d3b7</id>
+  <title>Чланак у архиви: „Koga štitite, mi vas plaćamo“ – kako je bilo ispred niške Skupštine u bliskom susretu građana i policije</title>
+  <updated>2025-03-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/koga-stitite-mi-vas-placamo-kako-je-bilo-ispred-niske-skupstine-u-bliskom-susretu-gradjana-i-policije/" />
+  <summary type="text">Датум: 2025-03-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/6e1fe047</id>
+  <title>Чланак у архиви: Gradonačelnik Niša o smeni većnice za kulturu: “Odlučuje se u Skupštini, ne bukom na ulici”</title>
+  <updated>2025-02-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradonacelnik-nisa-o-smeni-vecnice-za-kulturu-odlucuje-se-u-skupstini-ne-bukom-na-ulici/" />
+  <summary type="text">Датум: 2025-02-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54837/761590b8</id>
+  <title>Чланак у архиви: Niške profesorke vraćene u „Niš i Vizantiju“, a isključena većnica za kulturu</title>
+  <updated>2025-02-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niske-profesorke-vracene-u-nis-i-vizantiju-a-iskljucena-vecnica-za-kulturu/" />
+  <summary type="text">Датум: 2025-02-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

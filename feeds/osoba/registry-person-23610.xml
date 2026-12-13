@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23610.xml</id>
+ <title>Досије: Ненад Доловац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23610.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23610" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23610/adaad08a</id>
+  <title>Функција или улога: В.Д. Директора / Министарство пољопривреде, шумарства и водопривреде - Дирекција за националне референтне лабораторије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23610-nenad-dolovac" />
+  <summary type="text">Датум: 2018-03-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23610/231fb07c</id>
+  <title>Нов извор: Имовина и функције: Nenad Dolovac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23610-nenad-dolovac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23610/e8e679fa</id>
+  <title>Чланак у архиви: Dati milioni, Nacionalne laboratorije za hranu još nema</title>
+  <updated>2017-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a232022-Nacionalna-referentna-laboratorija-za-hranu/" />
+  <summary type="text">Датум: 2017-03-02. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

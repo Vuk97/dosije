@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fea0ab3818353b03e195.xml</id>
+ <title>Досије: Основна школа "Доситеј Обрадовић"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fea0ab3818353b03e195.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-fea0ab3818353b03e195" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fea0ab3818353b03e195/64ea7532</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Manić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043552-aleksandra-manic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fea0ab3818353b03e195/257dd03d</id>
+  <title>Нов извор: Имовина и функције: Mirjana Tagliavia</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043801-mirjana-tagliavia" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fea0ab3818353b03e195/1e975167</id>
+  <title>Чланак у архиви: Većini niških škola nedostaje zelenila, pokazala Studija zelene infrastrukture</title>
+  <updated>2026-06-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/vecini-niskih-skola-nedostaje-zelenila-pokazala-studija-zelene-infrastrukture/" />
+  <summary type="text">Датум: 2026-06-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fea0ab3818353b03e195/2ca23fd2</id>
+  <title>Чланак у архиви: Praznični dani u Nišu – koncerti, klizalište, novogodišnji bazar i dečiji program</title>
+  <updated>2025-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/praznicni-dani-u-nisu-koncerti-klizaliste-novogodisnji-bazar-i-deciji-program/" />
+  <summary type="text">Датум: 2025-12-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fea0ab3818353b03e195/04b6a48d</id>
+  <title>Чланак у архиви: Konačno raspisan tender za sanaciju trulih greda i plafona u niškim gimnazijama „Sremac“ i „Bora“</title>
+  <updated>2025-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/konacno-raspisan-tender-za-sanaciju-trulih-greda-i-plafona-u-niskim-gimnazijama-sremac-i-bora/" />
+  <summary type="text">Датум: 2025-11-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

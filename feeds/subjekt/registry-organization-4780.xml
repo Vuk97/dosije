@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4780.xml</id>
+ <title>Досије: ЈКП Водовод Ужице</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4780.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4780" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4780/f97cffe9</id>
+  <title>Нов извор: Имовина и функције: Duško Ljujić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35575-dusko-ljujic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4780/b1309141</id>
+  <title>Нов извор: Имовина и функције: Miroslav Đokić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43989-miroslav-djokic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4780/764a1e63</id>
+  <title>Нов извор: Имовина и функције: Nikola Maksimović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56088-nikola-maksimovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4780/1cd084e9</id>
+  <title>Нов извор: Имовина и функције: Žarko Vasiljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5034605-zarko-vasiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4780/13889cfc</id>
+  <title>Чланак у архиви: Havarija u ovom srpskom gradu! Pukao magistralni cevovod - veliki deo građana ostao bez vode</title>
+  <updated>2025-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.espreso.co.rs/vesti/drustvo/1569013/veliki-deo-gradjana-uzica-bez-vode-jer-je-pukao-magistralni-cevovod" />
+  <summary type="text">Датум: 2025-11-11. Извор: espreso.</summary>
+ </entry>
+</feed>

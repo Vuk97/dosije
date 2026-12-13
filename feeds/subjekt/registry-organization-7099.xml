@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-7099.xml</id>
+ <title>Досије: Шабачко позориште</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-15T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-7099.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-7099" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/9ee868ee</id>
+  <title>Чланак у архиви: Selaković, jedini srpski ministar ikada protiv koga su svi za koje je zadužen</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/selakovic-jedini-ministar-u-istoriji-srbije-protiv-koga-su-svi-za-koje-je-zaduzen/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/f1a69b45</id>
+  <title>Чланак у архиви: Bogavac: Solidarnost kao ključ oživljavanja Šabačkog pozorišta</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/bogavac-solidarnost-kao-kljuc-ozivljavanja-sabackog-pozorista/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/d7437f0a</id>
+  <title>Чланак у архиви: Ovo nije predstava – ovo je štrajk</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ovo-nije-predstava-ovo-je-strajk-skup-podrske-zaposlenima-u-sabackom-pozoristu-u-czkd-u/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/ab39fb56</id>
+  <title>Чланак у архиви: Postizborni blog - 5.11.</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/postizborni-blog-5-11/" />
+  <summary type="text">Датум: 2026-11-05. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/4add7f15</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Delić (Radosavljević)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029030-aleksandra-delic-radosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/207a265a</id>
+  <title>Нов извор: Имовина и функције: Marijana Isaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53105-marijana-isakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-7099/07d374f7</id>
+  <title>Нов извор: Имовина и функције: Vladimir Vasilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009540-vladimir-vasilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

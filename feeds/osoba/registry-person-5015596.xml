@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5015596.xml</id>
+ <title>Досије: Милан Стојић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5015596.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5015596" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/ee55702d</id>
+  <title>Функција или улога: Према решењу Скупштине општине Трстеник, претходни мандат директора ЈКСП „Комстан” истекао је 1. децембра 2026.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://trstenik.rs/wp-content/uploads/2026/12/SL_BR_14_2026.pdf#page=263" />
+  <summary type="text">Датум: 2026-12-01. Извор: Скупштина општине Трстеник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/716a59f6</id>
+  <title>Функција или улога: Скупштина општине Трстеник поново га је именовала за директора ЈКСП „Комстан”, са почетком мандата 2. децембра 2026. Датум стварног преузимања посла није утврђ…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://trstenik.rs/wp-content/uploads/2026/12/SL_BR_14_2026.pdf#page=264" />
+  <summary type="text">Датум: 2026-11-27. Извор: Скупштина општине Трстеник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/4b2a5c31</id>
+  <title>Нов извор: Решење о престанку мандата директора ЈКСП „Комстан”, Службени лист 14/2026, штампана стр. 262</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://trstenik.rs/wp-content/uploads/2026/12/SL_BR_14_2026.pdf#page=263" />
+  <summary type="text">Датум није наведен. Извор: Скупштина општине Трстеник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/1503dea3</id>
+  <title>Нов извор: Решење о именовању директора ЈКСП „Комстан”, Службени лист 14/2026, штампане стр. 263–264</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://trstenik.rs/wp-content/uploads/2026/12/SL_BR_14_2026.pdf#page=264" />
+  <summary type="text">Датум није наведен. Извор: Скупштина општине Трстеник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/6eeeeedf</id>
+  <title>Функција или улога: Директор / ЈКСП "Комстан" Трстеник. Именовао: Скупштина општине Трстеник.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5015596-milan-stojic" />
+  <summary type="text">Датум: 2022-12-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5015596/eb865bcf</id>
+  <title>Нов извор: Имовина и функције: Milan Stojić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5015596-milan-stojic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

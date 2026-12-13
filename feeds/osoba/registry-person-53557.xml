@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-53557.xml</id>
+ <title>Досије: Маја Черемиџић Шаиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-06T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-53557.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-53557" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/48616f6b</id>
+  <title>Чланак у архиви: UČENICI IZ ZUBINOG POTOKA: U poseti vršnjacima – druženje kroz projekat „Srcem za mladi osmeh”</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/ucenici-iz-zubinog-potoka-u-poseti-vrsnjacima-druzenje-kroz-projekat-srcem-za-mladi-osmeh/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/7fe466db</id>
+  <title>Функција или улога: в.д. члана Скупштине / Државна Лутрија Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53557-maja-ceremidzic-sainovic" />
+  <summary type="text">Датум: 2025-03-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/a29ac0fc</id>
+  <title>Функција или улога: Члан Већа / Град Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53557-maja-ceremidzic-sainovic" />
+  <summary type="text">Датум: 2025-02-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/5b492510</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Нови Сад. Именовао: Градоначелник.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53557-maja-ceremidzic-sainovic" />
+  <summary type="text">Датум: 2024-09-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/c6387404</id>
+  <title>Функција или улога: Члан Скупштине / Државна Лутрија Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53557-maja-ceremidzic-sainovic" />
+  <summary type="text">Датум: 2019-04-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53557/41b8b185</id>
+  <title>Нов извор: Имовина и функције: Maja Čeremidžić Šainović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53557-maja-ceremidzic-sainovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

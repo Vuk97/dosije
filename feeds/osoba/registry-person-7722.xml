@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7722.xml</id>
+ <title>Досије: Страхиња Секулић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7722.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7722" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7722/479eaa4c</id>
+  <title>Функција или улога: В.Д. Директора / Агенција за реституцију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7722-strahinja-sekulic" />
+  <summary type="text">Датум: 2023-11-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7722/7dbefff7</id>
+  <title>Функција или улога: Директор / Агенција за реституцију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7722-strahinja-sekulic" />
+  <summary type="text">Датум: 2018-11-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7722/acea9534</id>
+  <title>Нов извор: Имовина и функције: Strahinja Sekulić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7722-strahinja-sekulic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7722/cbfb5890</id>
+  <title>Чланак у архиви: Rasplet za NIS mora da usledi brzo: Kako bi izgledala nacionalizacija ove kompanije</title>
+  <updated>2025-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/rasplet-za-nis-mora-da-usledi-brzo-kako-bi-izgledala-nacionalizacija-ove-kompanije/" />
+  <summary type="text">Датум: 2025-11-18. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-08cc6c4b8132c37783a5.xml</id>
+ <title>Досије: Министарство грађевинарства и урбанизма</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-08cc6c4b8132c37783a5.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-08cc6c4b8132c37783a5" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/f6b135a8</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Milutinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22693-ljiljana-milutinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/f5d6e0e9</id>
+  <title>Нов извор: Имовина и функције: Valentina Arambašić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6050-valentina-arambasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/eb9fdb36</id>
+  <title>Нов извор: Имовина и функције: Zorica Čolović Subotić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22624-zorica-colovic-subotic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/b6aa78c6</id>
+  <title>Нов извор: Имовина и функције: Biljana Matić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22578-biljana-matic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/90c58e49</id>
+  <title>Нов извор: Имовина и функције: Milan Miljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3871-milan-miljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-08cc6c4b8132c37783a5/9a2a9a98</id>
+  <title>Чланак у архиви: Ćerka i savetnik Velimira Ilića dobijali novac od firme njegovog kuma</title>
+  <updated>2014-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cerka-i-savetnik-velimira-ilica-dobijali-novac-od-firme-njegovog-kuma/" />
+  <summary type="text">Датум: 2014-09-13. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

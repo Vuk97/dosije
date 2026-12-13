@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/goran-karadzic-rtv.xml</id>
+ <title>Досије: Горан Караџић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/goran-karadzic-rtv.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/goran-karadzic-rtv" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-karadzic-rtv/c29181c2</id>
+  <title>Нов извор: Промена на челу РТВ: Горан Караџић поднео оставку</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/promena-na-celu-rtv-goran-karadzic-podneo-ostavku-na-mesto-generalnog-direktora/" />
+  <summary type="text">Датум: 2026-10-30. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-karadzic-rtv/77bab94d</id>
+  <title>Функција или улога: Према НС Репортеру, поднео је оставку на функцију генералног директора РТВ-а; разлози и наследник нису саопштени.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/promena-na-celu-rtv-goran-karadzic-podneo-ostavku-na-mesto-generalnog-direktora/" />
+  <summary type="text">Датум: 2026-10-30. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-karadzic-rtv/17634a4b</id>
+  <title>Функција или улога: Према НС Репортеру, Управни одбор РТВ-а изабрао га је за генералног директора, после вршења дужности в. д. од 5. септембра 2023.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/promena-na-celu-rtv-goran-karadzic-podneo-ostavku-na-mesto-generalnog-direktora/" />
+  <summary type="text">Датум: 2023-10-20. Извор: НС Репортер.</summary>
+ </entry>
+</feed>

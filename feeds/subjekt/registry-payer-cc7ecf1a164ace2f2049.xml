@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-cc7ecf1a164ace2f2049.xml</id>
+ <title>Досије: Министарство природних ресурса, рударства и просторног планирања</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-cc7ecf1a164ace2f2049.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-cc7ecf1a164ace2f2049" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/fe77ae80</id>
+  <title>Нов извор: Имовина и функције: Zoran Teodorović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9162-zoran-teodorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/f09fe315</id>
+  <title>Нов извор: Имовина и функције: Srđan Belij</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22621-srdjan-belij" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/ed9fde5c</id>
+  <title>Нов извор: Имовина и функције: Tomislav Šubaranović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22622-tomislav-subaranovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/577e9d24</id>
+  <title>Нов извор: Имовина и функције: Radislav Momirov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/877-radislav-momirov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/55395ee9</id>
+  <title>Нов извор: Имовина и функције: Dragoljub Laković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22751-dragoljub-lakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/1e459493</id>
+  <title>Нов извор: Имовина и функције: Goran Tomić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24104-goran-tomic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-cc7ecf1a164ace2f2049/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-8507.xml</id>
+ <title>Досије: Канцеларија за Косово и Метохију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-8507.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-8507" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/939e3baf</id>
+  <title>Чланак у архиви: Курти опет руши српске викендице на Газиводама</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804788/kurti-opet-rusi-srpske-vikendice-na-gazivodama" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/a479e7ac</id>
+  <title>Чланак у архиви: Kancelarija za KiM: Neophodna reakcija EU i OEBS-a zbog rušenja objekata Srba na Gazivodama</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129974/kancelarija-za-kim-obavesticemo-medunarodne-predstavnike-o-rusenju-srpske-imovine" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/390c00ce</id>
+  <title>Чланак у архиви: Kancelarija za KiM se oglasila povodom rušenja na jezeru Gazivode!</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436640-kancelarija-za-kim-se-oglasila-povodom-rusenja-na-jezeru-gazivode" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/2d28815f</id>
+  <title>Чланак у архиви: Kancelarija za KiM o rušenju na Gazivodama: Obavestićemo sve međunarodne predstavnike</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kancelarija-za-kim-o-rusenju-na-gazivodama-obavesticemo-sve-medjunarodne-predstavnike/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/148ea25d</id>
+  <title>Чланак у архиви: KANCELARIJA ZA KiM O NOVOM RUŠENJU SRPSKE IMOVINE NA GAZIVODAMA: Obavestićemo međunarodnu javnost uz zahtev za konkretnu akciju</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673084/kacelarija-kosovo-metohiju-gazivode-rusenje-imovina-srbi-najnovije-vesti" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/dd0dbe07</id>
+  <title>Чланак у архиви: Albanija kupuje dva sistema HIMARS, uz odobrenje SAD</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/svet/albanija-kupuje-himars-americki-kredit-americko-oruzje/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/f15028a4</id>
+  <title>Нов извор: Имовина и функције: Miloš Terzić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/58252-milos-terzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/ea12302f</id>
+  <title>Нов извор: Имовина и функције: Jelena Stojković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5001665-jelena-stojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/d5c8860f</id>
+  <title>Нов извор: Имовина и функције: Veselin Kočanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002938-veselin-kocanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/c5bdfe7f</id>
+  <title>Нов извор: Имовина и функције: Borislav Tajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53573-borislav-tajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/bd0268bb</id>
+  <title>Нов извор: Имовина и функције: Milena Parlić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022154-milena-parlic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/9a522ae5</id>
+  <title>Нов извор: Имовина и функције: Milica Dakić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32211-milica-dakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/90f6193b</id>
+  <title>Нов извор: Имовина и функције: Igor Popović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006299-igor-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/8466cceb</id>
+  <title>Нов извор: Имовина и функције: Bojana Anđelković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036564-bojana-andjelkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/824ef5ab</id>
+  <title>Нов извор: Имовина и функције: Svetlana Miladinov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002251-svetlana-miladinov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/272b591d</id>
+  <title>Нов извор: Имовина и функције: Dušica Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52288-dusica-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/04658156</id>
+  <title>Нов извор: Имовина и функције: Petar Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041640-petar-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/2c23bbb2</id>
+  <title>Нов извор: Имовина и функције: Petar Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22299-petar-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/8d34592a</id>
+  <title>Чланак у архиви: Đurić: Priština zbog jednostranih poteza sve izolovanija u međunarodnoj zajednici - Kosovo Online</title>
+  <updated>2026-07-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/djuric-pristina-zbog-jednostranih-poteza-sve-izolovanija-u-medjunarodnoj-zajednici" />
+  <summary type="text">Датум: 2026-07-29. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/bf45e703</id>
+  <title>Чланак у архиви: Petković: Danas sa predstavnicima Kvinte o hapšenju Popovića, nema dijaloga dok je u zatvoru - Kosovo Online</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/petkovic-23-7-2025" />
+  <summary type="text">Датум: 2025-07-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/7e4a53ae</id>
+  <title>Чланак у архиви: Kancelarija za KiM: Kurti sprovodi svoju fašističku politiku pred očima međunarodne zajednice - Kosovo Online</title>
+  <updated>2025-06-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/kancelarija-za-kim-zlatanovic-je-nova-zrtva-odmazde-i-politicki-motivisanih" />
+  <summary type="text">Датум: 2025-06-15. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/238d4ee7</id>
+  <title>Чланак у архиви: Petković: Pogoršanje bezbednosne situacije direktna posledica okupacije koju sprovodi Kurti - Kosovo Online</title>
+  <updated>2024-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/petkovic-pogorsanje-bezbednosne-situacije-na-severu-kim-je-direktna-posledica" />
+  <summary type="text">Датум: 2024-05-07. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/f50ad7d0</id>
+  <title>Чланак у архиви: Kancelarija za KiM: Još jedan u nizu incidenata koji ukazuju na težak položaj Srba na KiM - Kosovo Online</title>
+  <updated>2022-05-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/kancelarija-za-kim-jos-jedan-u-nizu-incidenata-koji-ukazuju-na-tezak-polozaj-srba-na" />
+  <summary type="text">Датум: 2022-05-08. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/c08a2c5b</id>
+  <title>Чланак у архиви: Đurić: Hoti ponovo plasira lažne vesti, uzajamno priznanje nikada nije bilo niti će biti na agendi - Kosovo Online</title>
+  <updated>2020-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/djuric-hoti-ponovo-plasira-lazne-vesti-uzajamno-priznanje-nikada-nije-bilo-niti-ce" />
+  <summary type="text">Датум: 2020-08-26. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/056b8b01</id>
+  <title>Чланак у архиви: FAKAT Nova autobuska stanica do kraja leta 2019. - Istinomer Podcast</title>
+  <updated>2019-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://podcast.istinomer.rs/fakat/fakat-nova-autobuska-stanica-do-kraja-leta-2019/" />
+  <summary type="text">Датум: 2019-11-21. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/43b01077</id>
+  <title>Чланак у архиви: Завршен призренски фестивал средњовековне музике</title>
+  <updated>2018-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/muzika/3239636/kraj-prizrenskog-festivala-srednjovekovne-muzike.html" />
+  <summary type="text">Датум: 2018-08-26. Извор: rts-public-service.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8507/ada6bf7a</id>
+  <title>Чланак у архиви: Đurić: Platfroma o KiM za nekoliko nedelja</title>
+  <updated>2012-10-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Srbija/a263580/Djuric-Platfroma-o-KiM-za-nekoliko-nedelja.html" />
+  <summary type="text">Датум: 2012-10-11. Извор: mondo.</summary>
+ </entry>
+</feed>

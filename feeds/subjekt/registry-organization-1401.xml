@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1401.xml</id>
+ <title>Досије: Прва крагујевачка гимназија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1401.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1401" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1401/b04c098b</id>
+  <title>Нов извор: Имовина и функције: Miloš Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36482-milos-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1401/2c017f9c</id>
+  <title>Чланак у архиви: Srebro za učenika niške ETŠ „Mija Stanimirović“ na takmičenju u robotici u Južnoj Koreji</title>
+  <updated>2026-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/srebro-za-ucenika-niske-ets-mija-stanimirovic-na-takmicenju-u-robotici-u-juznoj-koreji/" />
+  <summary type="text">Датум: 2026-10-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1401/46dce3e5</id>
+  <title>Чланак у архиви: Bronza za nišku gimnazijalku na Evropskoj olimpijadi informatike za devojke</title>
+  <updated>2025-07-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bronza-za-nisku-gimnazijalku-na-evropskoj-olimpijadi-informatike-za-devojke/" />
+  <summary type="text">Датум: 2025-07-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1401/780227dc</id>
+  <title>Чланак у архиви: Udružena prosveta Srbije, roditelji i studenti – okrenuli leđa ministarstvu</title>
+  <updated>2025-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/udruzena-prosveta-srbije-roditelji-i-studenti-okrenuli-ledja-ministarstvu/" />
+  <summary type="text">Датум: 2025-03-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1401/540a245b</id>
+  <title>Чланак у архиви: Muzej „21. oktobar“ u Kragujevcu: Poslednje poruke streljanih sada mogu i da se čuju</title>
+  <updated>2024-06-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/muzej-21-oktobar-u-kragujevcu-poslednje-poruke-streljanih-sada-mogu-i-da-se-cuju/" />
+  <summary type="text">Датум: 2024-06-07. Извор: nova-rs.</summary>
+ </entry>
+</feed>

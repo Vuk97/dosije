@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23585.xml</id>
+ <title>Досије: Александар Миликић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23585.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23585" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23585/c5a22c0d</id>
+  <title>Функција или улога: Градоначелник / Град Бор. Именовао: Скупштина Града Бора.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23585-aleksandar-milikic" />
+  <summary type="text">Датум: 2022-05-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23585/da6f9493</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Milikić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23585-aleksandar-milikic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23585/1a2c9436</id>
+  <title>Чланак у архиви: People Brought to SNS Rally by Vehicles of State Institutions</title>
+  <updated>2023-06-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/people-brought-to-sns-rally-by-vehicles-of-state-institutions/" />
+  <summary type="text">Датум: 2023-06-01. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23585/7aa4b32c</id>
+  <title>Чланак у архиви: Chinese investor in Court for Pollution in Bor</title>
+  <updated>2020-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/chinese-investor-in-court-for-pollution-in-bor/" />
+  <summary type="text">Датум: 2020-02-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

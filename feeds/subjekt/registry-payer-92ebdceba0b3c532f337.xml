@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-92ebdceba0b3c532f337.xml</id>
+ <title>Досије: Градска управа Суботица</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-92ebdceba0b3c532f337.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-92ebdceba0b3c532f337" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/e443e45d</id>
+  <title>Нов извор: Имовина и функције: Dajana Radević (Josipović)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50246-dajana-radevic-josipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/bbfc9684</id>
+  <title>Нов извор: Имовина и функције: Gabriela Fuleki</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5020067-gabriela-fuleki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/866a7019</id>
+  <title>Нов извор: Имовина и функције: Jasmina Stevanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37528-jasmina-stevanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/66d520f7</id>
+  <title>Нов извор: Имовина и функције: Grgur Stipić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36037-grgur-stipic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/59f33e13</id>
+  <title>Нов извор: Имовина и функције: Melinda Nađ Kišereš</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007285-melinda-nadj-kiseres" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/222b7432</id>
+  <title>Нов извор: Имовина и функције: Šime Ostrogonac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10489-sime-ostrogonac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-92ebdceba0b3c532f337/a0ff2a52</id>
+  <title>Чланак у архиви: CINS u Subotici: Panel o odlaganju životinjskih ostataka</title>
+  <updated>2017-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-u-subotici-panel-o-odlaganju-zivotinjskih-ostataka/" />
+  <summary type="text">Датум: 2017-09-21. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

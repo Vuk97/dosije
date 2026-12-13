@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-14685.xml</id>
+ <title>Досије: Момчило Антанасковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-14685.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-14685" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14685/05e1f258</id>
+  <title>Функција или улога: Одборник / Скупштина општине Алексинац. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14685-momcilo-antanaskovic" />
+  <summary type="text">Датум: 2024-07-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14685/9035af1c</id>
+  <title>Нов извор: Имовина и функције: Momčilo Antanasković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14685-momcilo-antanaskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14685/fb7597af</id>
+  <title>Чланак у архиви: Opozicija u Aleksincu sama zakazala Skupštinu, traži podršku za poljoprivrednike</title>
+  <updated>2026-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opozicija-u-aleksincu-sama-zakazala-skupstinu-trazi-podrsku-za-poljoprivrednike/" />
+  <summary type="text">Датум: 2026-03-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

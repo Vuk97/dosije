@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3737.xml</id>
+ <title>Досије: Повереник за информације од јавног значаја и заштиту података о личности</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-09T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3737.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3737" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/0956c0c3</id>
+  <title>Чланак у архиви: Ako se ne utvrdi odgovornost za nedela, biće teško pročistiti BIA</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ako-se-ne-utvrdi-odgovornost-za-dosadasnja-nedela-bice-tesko-procistiti-bia/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/e8fb67b7</id>
+  <title>Чланак у архиви: Sumnje na uništavanje dokumenata u srpskim institucijama na Kosovu: Ko je nadležan da reaguje?</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srpske-institucije-dokumenti-unistavanje/33887517.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/e6854dc5</id>
+  <title>Чланак у архиви: 'Nešto neobično se noću dešava': Sumnje povodom iznošenja džakova iz institucija u Srbiji</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/unistavanje-dokumentacije-drzavni-organi-izbori/33886712.html" />
+  <summary type="text">Датум: 2026-10-29. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/9dceb06b</id>
+  <title>Чланак у архиви: Lični podaci na tržištu</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/licni-podaci-na-trzistu/" />
+  <summary type="text">Датум: 2026-10-28. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/3163dae6</id>
+  <title>Нов извор: Имовина и функције: Sanja Unković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004179-sanja-unkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/306bf121</id>
+  <title>Нов извор: Имовина и функције: Snežana Žikić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8508-snezana-zikic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/28391c3a</id>
+  <title>Нов извор: Имовина и функције: Milan Marinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7023-milan-marinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/c0998f18</id>
+  <title>Чланак у архиви: Dokumenta iz slučaja Mitilineos nisu strogo poverljiva | BIRN</title>
+  <updated>2018-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/dokumenta-iz-slucaja-mitilineos-nisu-strogo-poverljiva/" />
+  <summary type="text">Датум: 2018-11-19. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/84ab9eff</id>
+  <title>Чланак у архиви: Poverenik: Stanje u Srbiji zabrinjavajuće, ozbiljne povrede prava javnosti da zna</title>
+  <updated>2017-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/poverenik-stanje-u-srbiji-zabrinjavajuce-ozbiljne-povrede-prava-javnosti-da-zna/" />
+  <summary type="text">Датум: 2017-04-02. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/498d4e43</id>
+  <title>Чланак у архиви: Šabić: Građani, nemate obavezu da primite aktivistu stranke - Autonomija</title>
+  <updated>2016-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/sabic-gradani-nemate-obavezu-da-primite-aktivistu-stranke/" />
+  <summary type="text">Датум: 2016-02-24. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3737/d3f60710</id>
+  <title>Чланак у архиви: Šezdeseti monitoring izveštaj ANEMA</title>
+  <updated>2015-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/dokumenti/sezdeseti-monitoring-izvestaj-anema/" />
+  <summary type="text">Датум: 2015-07-30. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

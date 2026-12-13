@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5033583.xml</id>
+ <title>Досије: Тања Мићић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5033583.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5033583" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5033583/96ec8a15</id>
+  <title>Чланак у архиви: ALEKSANDAR ŠAPIĆ OSTAJE GRADONAČELNIK BEOGRADA! Posle žestoke sednice u Skupštini grada predlog NIJE USVOJEN</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170006/sednica-skupstine-beograda-rebalans-budzeta-i-razresenje-gradonacelnika" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5033583/5676634a</id>
+  <title>Функција или улога: В.Д. Директора / Библиотека "Политика" Крупањ. Именовао: Скупштина општине Крупањ.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033583-tanja-micic" />
+  <summary type="text">Датум: 2026-03-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5033583/f646a680</id>
+  <title>Функција или улога: Члан надзорног одбора / Туристичка организација општине Крупањ. Именовао: Скупштина општине Крупањ.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033583-tanja-micic" />
+  <summary type="text">Датум: 2024-12-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5033583/111e4e41</id>
+  <title>Нов извор: Имовина и функције: Tanja Mićić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033583-tanja-micic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

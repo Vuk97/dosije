@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-88266b781c8967cfdea4.xml</id>
+ <title>Досије: ОШ "Вук Караџић"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-88266b781c8967cfdea4.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-88266b781c8967cfdea4" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/7218054c</id>
+  <title>Чланак у архиви: SRPSKO NARODNO POZORIŠTE: Predstava „Gospa Nola“ u 19.30 sati</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/srpsko-narodno-pozoriste-predstava-gospa-nola-u-19-30-sati-4/" />
+  <summary type="text">Датум: 2026-11-13. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/27602ad8</id>
+  <title>Чланак у архиви: SRPSKO NARODNO POZORIŠTE: Predstava „Gospa Nola“ u 19.30 sati</title>
+  <updated>2026-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/srpsko-narodno-pozoriste-predstava-gospa-nola-u-19-30-sati-3/" />
+  <summary type="text">Датум: 2026-10-31. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/176c2135</id>
+  <title>Нов извор: Имовина и функције: Marina Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20340-marina-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/24d95d70</id>
+  <title>Чланак у архиви: Đaci niških škola „Sveti Sava“, „Vožd“ i „Mika“ najuspešniji na maloj maturi</title>
+  <updated>2026-07-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/djaci-niskih-skola-sveti-sava-vozd-i-mika-najuspesniji-na-maloj-maturi/" />
+  <summary type="text">Датум: 2026-07-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/2d688124</id>
+  <title>Чланак у архиви: Učenici iz Niša, Vladičinog Hana i Vranja deo „zlatnog odeljenja“ Srbije</title>
+  <updated>2025-12-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ucenici-iz-nisa-vladicinog-hana-i-vranja-deo-zlatnog-odeljenja-srbije/" />
+  <summary type="text">Датум: 2025-12-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/884508ff</id>
+  <title>Чланак у архиви: OŠ „VUK KARADŽIĆ” – NOVI SAD - Obrazovanje</title>
+  <updated>2021-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/osnovna-skola/os-vuk-karadzic-novi-sad/" />
+  <summary type="text">Датум: 2021-07-23. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-88266b781c8967cfdea4/b40173ad</id>
+  <title>Чланак у архиви: CINS panel: Nema opravdanja za lošu higijenu u školama</title>
+  <updated>2021-05-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-panel-nema-opravdanja-za-losu-higijenu-u-skolama/" />
+  <summary type="text">Датум: 2021-05-05. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

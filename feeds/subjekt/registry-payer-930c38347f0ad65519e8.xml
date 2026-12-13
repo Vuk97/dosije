@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-930c38347f0ad65519e8.xml</id>
+ <title>Досије: Фонд за капитална улагања</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-930c38347f0ad65519e8.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-930c38347f0ad65519e8" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/e811fb76</id>
+  <title>Нов извор: Имовина и функције: Edit Banči</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35350-edit-banci" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/fd110b4d</id>
+  <title>Нов извор: Имовина и функције: Dragan Donevski</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2292-dragan-donevski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/344e04a4</id>
+  <title>Нов извор: Имовина и функције: Mirjana Vojinović Miloradov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7195-mirjana-vojinovic-miloradov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/1e344b72</id>
+  <title>Нов извор: Имовина и функције: Goran Radojev</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24176-goran-radojev" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/2774cc28</id>
+  <title>Чланак у архиви: Umesto moderne sportske hale dobili ruinu od 1,3 miliona evra</title>
+  <updated>2017-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/umesto-moderne-sportske-hale-dobili-ruinu-od-13-miliona-evra/" />
+  <summary type="text">Датум: 2017-05-25. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/68feeaf3</id>
+  <title>Чланак у архиви: Topla voda nosi banju i posao - Istinomer</title>
+  <updated>2012-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/topla-voda-nosi-banju-i-posao/" />
+  <summary type="text">Датум: 2012-11-17. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-930c38347f0ad65519e8/1d5a0952</id>
+  <title>Чланак у архиви: Koliko treba godina za 12 kilometara puta? - Istinomer</title>
+  <updated>2012-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/koliko-treba-godina-za-12-kilometara-puta/" />
+  <summary type="text">Датум: 2012-10-22. Извор: istinomer-newsroom.</summary>
+ </entry>
+</feed>

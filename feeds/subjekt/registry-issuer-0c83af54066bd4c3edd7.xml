@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-0c83af54066bd4c3edd7.xml</id>
+ <title>Досије: Хотел Москва</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-0c83af54066bd4c3edd7.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-0c83af54066bd4c3edd7" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/d74d73a5</id>
+  <title>Чланак у архиви: Skandal usred emisije! Pevačica napustila studio i zapenila: "Mnogo si glupa voditeljka"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vip/estrada/17063052/pevacica-napustila-studio-mnogo-si-glupa-voditeljka.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/47d68484</id>
+  <title>Нов извор: Имовина и функције: Biljana Cvetković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5157-biljana-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/d7af331b</id>
+  <title>Чланак у архиви: Mamac za izbore u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/ruski-ribar-moskva-beograd-banjaluka/" />
+  <summary type="text">Датум: 2026-10-24. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/7657447c</id>
+  <title>Чланак у архиви: CINS Info kviz #132 - 3.7.2026.</title>
+  <updated>2026-07-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-132-3-7-2026/" />
+  <summary type="text">Датум: 2026-07-02. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/24b25332</id>
+  <title>Чланак у архиви: Na današnji dan 16. januar</title>
+  <updated>2025-01-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://beta.rs/content/218048-na-danasnji-dan-16-januar" />
+  <summary type="text">Датум: 2025-01-16. Извор: beta.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/f213620a</id>
+  <title>Чланак у архиви: Slučaj ministarkine biografije: Gde je diplomirala Milica Đurđević Stamenkovski - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2024-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/slucaj-ministarkine-biografije-gde-je-diplomirala-milica-djurdjevic-stamenkovski/" />
+  <summary type="text">Датум: 2024-08-06. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-0c83af54066bd4c3edd7/ef148ac6</id>
+  <title>Чланак у архиви: Ukrupnjavanje desnice i pre izborne trke: Pogledajte kako je izgledalo „Veliko nacionalno okupljanje“</title>
+  <updated>2023-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/ukrupnjavanje-desnice-i-pre-izborne-trke-pogledajte-kako-je-izgledalo-veliko-nacionalno-okupljanje/" />
+  <summary type="text">Датум: 2023-10-05. Извор: nova-rs.</summary>
+ </entry>
+</feed>

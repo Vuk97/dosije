@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fd230fd9cf6e2c68a145.xml</id>
+ <title>Досије: ЈКП Житорађа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fd230fd9cf6e2c68a145.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-fd230fd9cf6e2c68a145" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/f9cf45cc</id>
+  <title>Нов извор: Имовина и функције: Stefan Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55905-stefan-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/93c8a0c8</id>
+  <title>Нов извор: Имовина и функције: Radisav Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53802-radisav-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/1fa24f54</id>
+  <title>Нов извор: Имовина и функције: Jovana Škiljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52463-jovana-skiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/0ace5019</id>
+  <title>Нов извор: Имовина и функције: Saša Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/13399-sasa-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/6160dee2</id>
+  <title>Чланак у архиви: Sanira se škola u Pejkovcu kod Žitorađe, radove vredne 1,72 miliona izvodi JKP Žitorađa</title>
+  <updated>2026-08-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sanira-se-skola-u-pejkovcu-kod-zitoradje-radove-vredne-172-miliona-izvodi-jkp-zitoradja/" />
+  <summary type="text">Датум: 2026-08-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd230fd9cf6e2c68a145/50a6adc9</id>
+  <title>Чланак у архиви: Opozicija podržala studente i kritikovala vlast u Žitorađi, naprednjaci i socijalisti odgovorili napuštanjem sednice</title>
+  <updated>2025-02-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opozicija-podrzala-studente-i-kritikovala-vlast-u-zitoradji-naprednjaci-i-socijalisti-odgovorili-napustanjem-sednice/" />
+  <summary type="text">Датум: 2025-02-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

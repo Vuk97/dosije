@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-4855.xml</id>
+ <title>Досије: Олгица Милошевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-4855.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-4855" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4855/6702a167</id>
+  <title>Функција или улога: Судија / Апелациони суд у Новом Саду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4855-olgica-milosevic" />
+  <summary type="text">Датум: 2020-01-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4855/bf24f8ba</id>
+  <title>Функција или улога: Судија / Основни суд у Новом Саду. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4855-olgica-milosevic" />
+  <summary type="text">Датум: 2010-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4855/6d3b677c</id>
+  <title>Нов извор: Имовина и функције: Olgica Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4855-olgica-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4855/b534e4d2</id>
+  <title>Чланак у архиви: Kako je tužilaštvo Vulinu oprostilo „tetku iz Kanade“</title>
+  <updated>2017-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kako-je-tuzilastvo-vulinu-oprostilo-tetku-iz-kanade/" />
+  <summary type="text">Датум: 2017-10-19. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

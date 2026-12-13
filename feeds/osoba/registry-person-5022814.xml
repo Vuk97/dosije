@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5022814.xml</id>
+ <title>Досије: Огњен Допуђ</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5022814.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5022814" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022814/73f6ceda</id>
+  <title>Функција или улога: Директор / Фонд Европски послови – АП Војводина. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022814-ognjen-dopudj" />
+  <summary type="text">Датум: 2023-01-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022814/c0a40c18</id>
+  <title>Нов извор: Имовина и функције: Ognjen Dopuđ</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022814-ognjen-dopudj" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5022814/62071b0e</id>
+  <title>Чланак у архиви: Ognjen Dopuđ potvrdio da je predvodio „ljude u crnom“</title>
+  <updated>2024-09-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/ognjen-dopudj-potvrdio-da-je-predvodio-ljude-u-crnom/" />
+  <summary type="text">Датум: 2024-09-27. Извор: nova-rs.</summary>
+ </entry>
+</feed>

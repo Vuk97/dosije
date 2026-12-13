@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23730.xml</id>
+ <title>Досије: Зоран Божовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23730.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23730" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23730/862bc5ca</id>
+  <title>Функција или улога: Судија / Виши суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23730-zoran-bozovic" />
+  <summary type="text">Датум: 2019-05-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23730/c4887cb1</id>
+  <title>Нов извор: Имовина и функције: Zoran Božović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23730-zoran-bozovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23730/dd026fcd</id>
+  <title>Чланак у архиви: Odložene završne reči u slučaju „Potočari“</title>
+  <updated>2021-12-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odlozene-zavrsne-reci-u-slucaju-potocari/" />
+  <summary type="text">Датум: 2021-12-03. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23730/539db166</id>
+  <title>Чланак у архиви: Kazna ispod zakonskog minimuma za policajku blisku kavačkom klanu</title>
+  <updated>2021-01-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kazna-ispod-zakonskog-minimuma-za-policajku-blisku-kavackom-klanu/" />
+  <summary type="text">Датум: 2021-01-15. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f2667714b55edcae862d.xml</id>
+ <title>Досије: Студентски центар Ниш</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f2667714b55edcae862d.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-f2667714b55edcae862d" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/62d94ff9</id>
+  <title>Нов извор: Имовина и функције: Slobodan Ranđelović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49370-slobodan-randjelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/5da9c466</id>
+  <title>Нов извор: Имовина и функције: Rade Rajković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40343-rade-rajkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/8e8a60a7</id>
+  <title>Чланак у архиви: Usluge, telefoni, neograničeni minuti i 1,25 miliona dinara – niški Studentski centar traži mobilnog operatera</title>
+  <updated>2025-07-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/usluge-telefoni-neograniceni-minuti-i-125-miliona-dinara-niski-studentski-centar-trazi-mobilnog-operatera/" />
+  <summary type="text">Датум: 2025-07-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/09173c63</id>
+  <title>Чланак у архиви: Novi gradski većnici u Nišu Predrag Milačić i Dobrivoje Ljujić</title>
+  <updated>2024-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-gradski-vecnici-u-nisu-predrag-milacic-i-dobrivoje-ljujic/" />
+  <summary type="text">Датум: 2024-12-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/37e4ab8f</id>
+  <title>Чланак у архиви: Niška gradska većnica Milica Paulus dala ostavku</title>
+  <updated>2024-11-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niska-gradska-vecnica-milica-paulus-dala-ostavku/" />
+  <summary type="text">Датум: 2024-11-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f2667714b55edcae862d/af01e3b6</id>
+  <title>Чланак у архиви: Za prevoz hrane Studentski centar u Nišu traži vozilo od 34.000 evra</title>
+  <updated>2024-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/za-prevoz-hrane-studentski-centar-u-nisu-trazi-vozilo-od-34-000-evra/" />
+  <summary type="text">Датум: 2024-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

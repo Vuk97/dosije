@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-19558.xml</id>
+ <title>Досије: Славољуб Веселиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-19558.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-19558" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19558/070852b7</id>
+  <title>Функција или улога: В.Д. Директора / Студентски културни центар, Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19558-slavoljub-veselinovic" />
+  <summary type="text">Датум: 2017-05-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19558/3b999932</id>
+  <title>Нов извор: Имовина и функције: Slavoljub Veselinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19558-slavoljub-veselinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19558/873880f9</id>
+  <title>Чланак у архиви: Studenti ne odustaju: Prošlo je osam mesec od početka pobune, a nije prošao dan da im vlast i njeni mediji nisu pretili, blatili, vređali i ponižavali</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/studenti-ne-odustaju-proslo-je-osam-mesec-od-pocetka-pobune-a-nije-prosao-dan-da-im-vlast-i-njeni-mediji-nisu-pretili-blatili-vredjali-i-ponizavali/" />
+  <summary type="text">Датум: 2025-07-23. Извор: nova-rs.</summary>
+ </entry>
+</feed>

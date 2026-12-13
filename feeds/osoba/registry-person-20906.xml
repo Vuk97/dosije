@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-20906.xml</id>
+ <title>Досије: Милош Цолић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-20906.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-20906" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-20906/e86839fc</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20906-milos-colic" />
+  <summary type="text">Датум: 2024-02-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-20906/294c343e</id>
+  <title>Функција или улога: Члан привременог органа / Град Пирот. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20906-milos-colic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-20906/62526629</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20906-milos-colic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-20906/9f198f85</id>
+  <title>Нов извор: Имовина и функције: Miloš Colić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20906-milos-colic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-20906/81959fec</id>
+  <title>Чланак у архиви: Pirot sve bliži da dobije akva-park, traže se izvođači za postavljanje tobogana</title>
+  <updated>2026-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pirot-sve-blizi-da-dobije-akva-park-traze-se-izvodjaci-za-postavljanje-tobogana/" />
+  <summary type="text">Датум: 2026-04-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

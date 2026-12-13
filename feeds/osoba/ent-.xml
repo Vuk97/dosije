@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/ent-.xml</id>
+ <title>Досије: Арсеније Катанић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ent-.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ent-" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/400bd540</id>
+  <title>Нов извор: Донете одлуке</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.bg.ap.sud.rs/tekst/433/donete-odluke.php" />
+  <summary type="text">Датум: 2026-10-23. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/51e2fd1e</id>
+  <title>Нов извор: Донете одлуке: Саша Драгин и др.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://bg.ap.sud.rs/tekst/433/donete-odluke.php" />
+  <summary type="text">Датум: 2026-05-06. Извор: Апелациони суд у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/fe02bbad</id>
+  <title>Нов извор: Pricey Private School Tuition for Serbian Official’s Children Was Paid Through Offshore Companies</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/investigation/pricey-private-school-tuition-for-serbian-officials-children-was-paid-through-offshore-companies" />
+  <summary type="text">Датум: 2025-05-06. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/b862bfc5</id>
+  <title>Нов извор: Nova dokumenta sa Devičanskih Ostrva: Mali je definitivno bio vlasnik 24 stana</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/nova-dokumenta-sa-devicanskih-ostrva-mali-je-definitivno-bio-vlasnik-24-stana/" />
+  <summary type="text">Датум: 2021-10-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/c1a51e20</id>
+  <title>Нов извор: Решење број 6/0-02-850/2019-9 о одобрењу концентрације INKOP DOO ĆUPRIJA и Novi Pazar-put d.o.o.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2020/03/18-12-2019-850-INKOP-%C4%86uprija-Novi-pazar-Put.pdf" />
+  <summary type="text">Датум: 2019-12-18. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/c9c66f9c</id>
+  <title>Нов извор: Sudska praksa</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vrh.sud.rs/sr-lat/sudska-praksa" />
+  <summary type="text">Датум није наведен. Извор: Врховни суд Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/902b6075</id>
+  <title>Нов извор: Кзз ОК 14/2024 одбачени захтеви</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vrh.sud.rs/sr/%D0%BA%D0%B7%D0%B7-%D0%BE%D0%BA-142024-%D0%BE%D0%B4%D0%B1%D0%B0%D1%87%D0%B5%D0%BD%D0%B8-%D0%B7%D0%B0%D1%85%D1%82%D0%B5%D0%B2%D0%B8" />
+  <summary type="text">Датум није наведен. Извор: Врховни суд.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/4e0a5d5c</id>
+  <title>Нов извор: Vrhovni sud utvrdio koje tužilaštvo je nadležno za slučaj zloupotreba u EPS-u, da li će uskoro biti optužnice?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/teme/eps-nadleznima-dostavio-dokaze-o-poslovima-gradnje-pruge-kod-kostolca-u-kojima-je-ostecen-pre-pet-i-po-godina-sudenja-jos-nema" />
+  <summary type="text">Датум није наведен. Извор: Insajder.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ent-/39766efd</id>
+  <title>Нов извор: Кзз ОК 14/2024</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vrh.sud.rs/sr/vks-search-download-file/79531" />
+  <summary type="text">Датум није наведен. Извор: Врховни суд.</summary>
+ </entry>
+</feed>

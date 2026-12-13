@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-4622991f9077c37eebf8.xml</id>
+ <title>Досије: Факултет за примењену екологију Футура</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-4622991f9077c37eebf8.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-4622991f9077c37eebf8" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-4622991f9077c37eebf8/7f1be387</id>
+  <title>Нов извор: Имовина и функције: Jordan Aleksić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35393-jordan-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-4622991f9077c37eebf8/7fe09b97</id>
+  <title>Чланак у архиви: „Protiv zid“ – Vlasina se ne vidi od novog bedema, građani traže obustavu radova, a iz „Srbijavoda“ kažu to je stručna procena</title>
+  <updated>2026-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/protiv-zid-vlasina-se-ne-vidi-od-novog-bedema-gradjani-traze-obustavu-radova-a-iz-srbijavoda-kazu-to-je-strucna-procena/" />
+  <summary type="text">Датум: 2026-02-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

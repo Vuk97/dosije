@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7691.xml</id>
+ <title>Досије: Даница Маринковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7691.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7691" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7691/ac833463</id>
+  <title>Функција или улога: Члан Већа / Агенција за спречавање корупције. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7691-danica-marinkovic" />
+  <summary type="text">Датум: 2021-03-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7691/8c66bd95</id>
+  <title>Нов извор: Имовина и функције: Danica Marinković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7691-danica-marinkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7691/3a56a547</id>
+  <title>Чланак у архиви: Agencija za borbu protiv korupcije izabrala novog direktora</title>
+  <updated>2018-01-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-za-borbu-protiv-korupcije-izabrala-novog-direktora/" />
+  <summary type="text">Датум: 2018-01-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-29453.xml</id>
+ <title>Досије: Ђурађ Јакшић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-06T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-29453.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-29453" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/48616f6b</id>
+  <title>Чланак у архиви: UČENICI IZ ZUBINOG POTOKA: U poseti vršnjacima – druženje kroz projekat „Srcem za mladi osmeh”</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/ucenici-iz-zubinog-potoka-u-poseti-vrsnjacima-druzenje-kroz-projekat-srcem-za-mladi-osmeh/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/4ea594dc</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум: 2025-02-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/9b502215</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум: 2024-08-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/f71c60d6</id>
+  <title>Функција или улога: Одборник / Скупштина града Новог Сада. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум: 2024-08-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/b11dc62a</id>
+  <title>Функција или улога: Одборник / Скупштина града Новог Сада. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/a91c4570</id>
+  <title>Функција или улога: Посланик / Скупштина АП Војводине. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум: 2020-07-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-29453/ce77faa1</id>
+  <title>Нов извор: Имовина и функције: Đurađ Jakšić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29453-djuradj-jaksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

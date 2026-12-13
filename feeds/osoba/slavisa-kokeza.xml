@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/slavisa-kokeza.xml</id>
+ <title>Досије: Славиша Кокеза</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/slavisa-kokeza.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/slavisa-kokeza" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/slavisa-kokeza/b215ed95</id>
+  <title>Нов извор: Kokeza na „skaju” angažovao kriminalce da napadnu Nemanju Vidića: „Ako ne odustane od saveza, ide na groblje”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kokeza-na-skaju-angazovao-kriminalce-da-napadnu-nemanju-vidica-ako-ne-odustane-od-saveza-ide-na-groblje/" />
+  <summary type="text">Датум: 2026-06-30. Извор: KRIK.</summary>
+ </entry>
+</feed>

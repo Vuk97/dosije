@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e7c86cdc5a8473b82380.xml</id>
+ <title>Досије: Голд Гондола Златибор</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e7c86cdc5a8473b82380.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e7c86cdc5a8473b82380" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e7c86cdc5a8473b82380/cd43a1d3</id>
+  <title>Нов извор: Имовина и функције: Bojana Božanić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5619-bojana-bozanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e7c86cdc5a8473b82380/853aa0a3</id>
+  <title>Чланак у архиви: Novi rekordi na Zlatiboru: Gold gondola prevezla više od 50.000 putnika!</title>
+  <updated>2024-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/vesti/937634/gold-gondola-turisti-zlatibor" />
+  <summary type="text">Датум: 2024-08-26. Извор: informer-online.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/n1-bih.xml</id>
+ <title>Досије: Н1 Босна и Херцеговина</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/n1-bih.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/n1-bih" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/n1-bih/3980752d</id>
+  <title>Нов извор: Studentima zabranjen skup, Dodik podržao Vučića: Izborna borba iz Srbije stigla i u RS</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/studentima-zabranjen-skup-dodik-podrzao-vucica-izborna-borba-iz-srbije-stigla-i-u-rs/" />
+  <summary type="text">Датум: 2026-10-13. Извор: N1 Bosnia and Herzegovina.</summary>
+ </entry>
+</feed>

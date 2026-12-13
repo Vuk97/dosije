@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/list-4-rasim-ljajic-ljudski.xml</id>
+ <title>Досије: Расим Љајић – Људски (СДП – ЦДП)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/list-4-rasim-ljajic-ljudski.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/list-4-rasim-ljajic-ljudski" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/64d6a6f5</id>
+  <title>Чланак у архиви: Drugi dan konstitutivne sednice, na dnevnom redu, između ostalog, izbor predsednika i potpredsednika Narodne skupštine</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/drugi-dan-konstitutivne-sednice-na-dnevnom-redu-izmedu-ostalog-izbor-predsednika-i-potpredsednika-narodne-skupstine" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/24713f27</id>
+  <title>Чланак у архиви: Konsultacije u Skupštini pred konstituisanje novog saziva</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/konsultacije-skupstina-srbije-novi-saziv-partije-poslanici/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/b2cfc57a</id>
+  <title>Чланак у архиви: Šta donosi sloboda</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/pad-aleksandra-vucica-sta-donosi-sloboda/" />
+  <summary type="text">Датум: 2026-10-29. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/6855a9d9</id>
+  <title>Нов извор: 50. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/718695/50-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-10-08. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/867ac9d7</id>
+  <title>Нов извор: 20. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/680975/20-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-15. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/list-4-rasim-ljajic-ljudski/fafc6463</id>
+  <title>Чланак у архиви: Izborne liste pod lupom: Ko stoji iza njih | BIRN</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izborne-liste-pod-lupom-ko-stoji-iza-njih/" />
+  <summary type="text">Датум: 2026-10-21. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/mp-1073.xml</id>
+ <title>Досије: Бакарец Небојша</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mp-1073.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mp-1073" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/3b339498</id>
+  <title>Нов извор: Прва седница Народне скупштине Републике Србије у Петнаестом сазиву</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Prva_sednica_Narodne_skupstine_Republike_Srbije_u_Petnaestom_sazivu.54099.941.html" />
+  <summary type="text">Датум: 2026-11-17. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/08df9045</id>
+  <title>Функција или улога: Потврђен посланички мандат у 15. сазиву Народне скупштине.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Prva_sednica_Narodne_skupstine_Republike_Srbije_u_Petnaestom_sazivu.54099.941.html" />
+  <summary type="text">Датум: 2026-11-17. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/25273bf5</id>
+  <title>Нов извор: Решење РИК о додели посланичких мандата, 013-1428/26, стр. 10</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/822/554/Re%C5%A1enje%20o%20dodeli%20mandata%20narodnih%20poslanika%20Narodne%20skup%C5%A1tine.pdf#page=10" />
+  <summary type="text">Датум није наведен. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/96ec8a15</id>
+  <title>Чланак у архиви: ALEKSANDAR ŠAPIĆ OSTAJE GRADONAČELNIK BEOGRADA! Posle žestoke sednice u Skupštini grada predlog NIJE USVOJEN</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170006/sednica-skupstine-beograda-rebalans-budzeta-i-razresenje-gradonacelnika" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/e5f144d7</id>
+  <title>Чланак у архиви: Spremite bensedin! Vukadinović priznao ono što njihove pristalice ne žele da čuju! (VIDEO)</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171845/djordje-vukadinovic-nova-vlast-studnetska-lista" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/a6bef852</id>
+  <title>Чланак у архиви: Miloš Vučević za Informer TV: Došla je revolucionarna vlast koja je poništila demokratiju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171861/milos-vucevic-informer-gostovanje" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/53c6fa0c</id>
+  <title>Чланак у архиви: OŠTRA DEBATA UŽIVO U PROGRAMU! Dragović: "Čupić brani plenume, državu nam vode NVO" Todorović: "To su teorije zavere, SL ne krši Ustav Srbije"</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10168755/ostra-debata-u-skupstini-dragovic-i-todorovic-o-kontroli-plenuma" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/341e3262</id>
+  <title>Чланак у архиви: Ove reči Srbija mora dobro upamtiti! Vučić upozorava novu vlast: Onog sekunda kad nestane strah, nastaće žestok otpor!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171881/aleksandar-vucic-studentska-lista-upozorenje" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/1034ea39</id>
+  <title>Чланак у архиви: Vučić o radu skupštinskih odbora: Čekamo ponudu Studentske liste, videćemo da li ćemo učestvovati</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171893/aleksandar-vucic-odbori-skupstina" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/ee766edc</id>
+  <title>Чланак у архиви: "ĆAO VLADO, JE L' ME SE SEĆAŠ" Hit scena iz Narodne skupštine (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673129/cao-vlado--secas-hit-scena-narodne-skupstine-video" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/e97b6f38</id>
+  <title>Чланак у архиви: "On je agent stranog uticaja, nemački čovek": Branko Pavlović o Jovu Bakiću - Znam to iz prve ruke! (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171792/branko-pavlovic-jovo-bakic-nemacki-agent" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/b81754f3</id>
+  <title>Чланак у архиви: Nebojša Bakarec: Jezivo - Studentska lista kaže da SNS i Vučić nemaju pravo na govor, poslanike, vodu i kiseonik!</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/kolumne/1171751/nebojsa-bakarec-teror-skupstina-studentska-lista" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/b104a3a8</id>
+  <title>Чланак у архиви: Pet momenata koji su obeležili sednicu Skupštine: Vučić brutalnim argumentima ućutkao "Studentsku listu" pred celom Srbijom! (FOTO/VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171790/sednica-skupstine-srbije-detaljno-vucic" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/58193614</id>
+  <title>Чланак у архиви: "Kako se onda ovo zove?!" Minja Miletić postavila pitanje od milion dolara i raskrinkala dvostruke aršine nove vlasti (VIDEO)</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/politika/vesti/1171791/minja-miletic-gordana-comic-nova-vlast" />
+  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/defcc79e</id>
+  <title>Чланак у архиви: Golgota Dragana J. Vučićevića</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/informer-i-dalje-na-kablu/" />
+  <summary type="text">Датум: 2026-11-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/a833802b</id>
+  <title>Функција или улога: Одборник / Скупштина града Београда. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9348-nebojsa-bakarec" />
+  <summary type="text">Датум: 2024-06-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/6a570182</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9348-nebojsa-bakarec" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/9ed82b31</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9348-nebojsa-bakarec" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/eacb8e1a</id>
+  <title>Нов извор: Имовина и функције: Nebojša Bakarec</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9348-nebojsa-bakarec" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/89f37b04</id>
+  <title>Нов извор: Narodna skupština Republike Srbije | Aktuelni saziv</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/sastav/narodni-poslanici/aktuelni-saziv.00.890.html" />
+  <summary type="text">Датум није наведен. Извор: Narodna skupština Republike Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/1c362dcd</id>
+  <title>Нов извор: Narodna skupština Republike Srbije | Poslaničke grupe</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/narodna-skupstina-/sastav/poslanicke-grupe/poslanicke-grupe.165.5006.html" />
+  <summary type="text">Датум није наведен. Извор: Narodna skupština Republike Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/66a66297</id>
+  <title>Чланак у архиви: Naturščici sa malih ekrana</title>
+  <updated>2026-10-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/televizija-sve-trpi-naturscici-mali-ekran/" />
+  <summary type="text">Датум: 2026-10-12. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/a7c1028a</id>
+  <title>Чланак у архиви: Vlast gura pouzdane igrače, usvojena lista kandidata za Savet REM</title>
+  <updated>2024-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/vlast-gura-pouzdane-igrace-usvojena-lista-kandidata-za-savet-rem/" />
+  <summary type="text">Датум: 2024-12-20. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1073/20345fd2</id>
+  <title>Чланак у архиви: Opet cirkus u Skupštini: Vlast nastavlja da optužuje Novu i N1 da izazivaju građanski rat</title>
+  <updated>2023-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/opet-cirkus-u-skupstini-vlast-nastavlja-da-optuzuje-novu-i-n1-da-izazivaju-gradjanski-rat/" />
+  <summary type="text">Датум: 2023-06-02. Извор: nova-rs.</summary>
+ </entry>
+</feed>

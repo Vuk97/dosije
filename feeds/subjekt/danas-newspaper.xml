@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/danas-newspaper.xml</id>
+ <title>Досије: Данас</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/danas-newspaper.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/danas-newspaper" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/danas-newspaper/78273781</id>
+  <title>Нов извор: Brnabić: Vučić nije Oskar, a KRIK je ispostava stranih službi</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/vesti/drustvo/brnabic-vucic-oskar-krik/" />
+  <summary type="text">Датум: 2024-03-07. Извор: Danas.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/danas-newspaper/17f6b8f0</id>
+  <title>Нов извор: Procurila imena iz „Vučićeve internet brigade“ koja truju Srbiju: Kako regionalni mediji pišu o spisku SNS botova?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/svet/region/procurila-imena-iz-vuciceve-internet-brigade-koja-truju-srbiju-kako-regionalni-mediji-pisu-o-spisku-sns-botova/" />
+  <summary type="text">Датум: 2023-07-11. Извор: Danas.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/danas-newspaper/89151166</id>
+  <title>Нов извор: Vučić: Ja sam doneo odluku o rušenju u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/vesti/politika/vucic-ja-sam-doneo-odluku-o-rusenju-u-savamali/" />
+  <summary type="text">Датум: 2023-04-24. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/danas-newspaper/4e7e0968</id>
+  <title>Нов извор: Vršački vinogradi i dalje u fiokama tužilaštva</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/vesti/ekonomija/vrsacki-vinogradi-i-dalje-u-fiokama-tuzilastva/" />
+  <summary type="text">Датум: 2021-03-26. Извор: Danas.</summary>
+ </entry>
+</feed>

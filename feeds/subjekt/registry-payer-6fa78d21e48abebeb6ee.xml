@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-6fa78d21e48abebeb6ee.xml</id>
+ <title>Досије: Медицински факултет у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-6fa78d21e48abebeb6ee.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-6fa78d21e48abebeb6ee" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/4771b463</id>
+  <title>Чланак у архиви: Tri doktorke stigle u vrh Narodne skupštine: Žene koje će voditi sednice srpskog parlamenta</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://politika.telegraf.rs/4437221-tri-doktorke-stigle-u-vrh-narodne-skupstine-ovo-su-zene-koje-ce-voditi-sednice-srpskog-parlamenta" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/b66ea5e9</id>
+  <title>Чланак у архиви: Profesorka iz Niša Lidija Dimitrijević izabrana za potpredsednicu Skupštine Srbije</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/profesorka-iz-nisa-lidija-dimitrijevic-izabrana-za-potpredsednicu-skupstine-srbije/" />
+  <summary type="text">Датум: 2026-11-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/5a1b3c8a</id>
+  <title>Чланак у архиви: „Smena i provera imovine“: Slobodni univerzitet u Nišu traži od članova Rektorata dokaze da su bili uz Filozofski</title>
+  <updated>2026-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smena-i-provera-imovine-slobodni-univerzitet-u-nisu-trazi-od-clanova-rektorata-dokaze-da-su-bili-uz-filozofski/" />
+  <summary type="text">Датум: 2026-10-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/e995191c</id>
+  <title>Нов извор: Имовина и функције: Kosta Todorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53781-kosta-todorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/e443f87c</id>
+  <title>Нов извор: Имовина и функције: Branislav Tiodorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32788-branislav-tiodorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/d41213c9</id>
+  <title>Нов извор: Имовина и функције: Boris Đinđić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/cdc81ffc</id>
+  <title>Нов извор: Имовина и функције: Vladmila Bojanić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002658-vladmila-bojanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/b6972add</id>
+  <title>Нов извор: Имовина и функције: Goran Stanojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043009-goran-stanojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/6c19f92f</id>
+  <title>Нов извор: Имовина и функције: Vladislav Volarević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037602-vladislav-volarevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/67c94e31</id>
+  <title>Нов извор: Имовина и функције: Goran Ilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43277-goran-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/6682c733</id>
+  <title>Нов извор: Имовина и функције: Dejan Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041144-dejan-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/468cc502</id>
+  <title>Нов извор: Имовина и функције: Dobrila Stanković Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38670-dobrila-stankovic-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/3e590950</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Mitić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39950-aleksandar-mitic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/295f5120</id>
+  <title>Нов извор: Имовина и функције: Tomislav Kostić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004195-tomislav-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/27bb6544</id>
+  <title>Нов извор: Имовина и функције: Miodrag Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38834-miodrag-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/0cbd5c7a</id>
+  <title>Нов извор: Имовина и функције: Ljubomir Dinić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43580-ljubomir-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/e8948dce</id>
+  <title>Нов извор: Имовина и функције: Predrag Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24617-predrag-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/cae99920</id>
+  <title>Нов извор: Имовина и функције: Stevan Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23449-stevan-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/c85960f3</id>
+  <title>Нов извор: Имовина и функције: Radovan Karadžić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11944-radovan-karadzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/c09b7dfa</id>
+  <title>Нов извор: Имовина и функције: Zoran Perišić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22516-zoran-perisic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/b4947d4a</id>
+  <title>Нов извор: Имовина и функције: Marina Deljanin Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29175-marina-deljanin-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/acb73bff</id>
+  <title>Нов извор: Имовина и функције: Zoran Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2544-zoran-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/a0687a5c</id>
+  <title>Нов извор: Имовина и функције: Slobodan Antić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3788-slobodan-antic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/7f14ea87</id>
+  <title>Нов извор: Имовина и функције: Dušan Milisavljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1170-dusan-milisavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/777ef3a2</id>
+  <title>Нов извор: Имовина и функције: Zoran Radovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2842-zoran-radovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/73fb24a6</id>
+  <title>Нов извор: Имовина и функције: Srbobran Trenkić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4156-srbobran-trenkic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/4d2c26e3</id>
+  <title>Нов извор: Имовина и функције: Žarko Ranković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7367-zarko-rankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/3fbedf2d</id>
+  <title>Нов извор: Имовина и функције: Jovan Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2515-jovan-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/3c3dc586</id>
+  <title>Нов извор: Имовина и функције: Srđan Pešić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22-srdjan-pesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/373aaed7</id>
+  <title>Нов извор: Имовина и функције: Dušica Pavlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4564-dusica-pavlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/a88ecbd3</id>
+  <title>Чланак у архиви: „Ne damo Arsena“ – niški studenti organizuju skup podrške optuženom kolegi sutra ispred Suda</title>
+  <updated>2026-03-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ne-damo-arsena-niski-studenti-organizuju-skup-podrske-optuzenom-kolegi-sutra-ispred-suda/" />
+  <summary type="text">Датум: 2026-03-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/3f8af4ac</id>
+  <title>Чланак у архиви: Nakon smene Milića, na čelo Kardiohirurgije dolazi Saša Živić</title>
+  <updated>2026-03-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nakon-smene-milica-na-celo-kardiohirurgije-dolazi-sasa-zivic/" />
+  <summary type="text">Датум: 2026-03-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/d9d1ac9e</id>
+  <title>Чланак у архиви: Lekarka opšte prakse nova načelnica Ginekologije u niškom Domu zdravlja: Zaposleni negoduju, Uprava ćuti</title>
+  <updated>2026-02-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/lekarka-opste-prakse-nova-nacelnica-ginekologije-u-niskom-domu-zdravlja-zaposleni-negoduju-uprava-cuti/" />
+  <summary type="text">Датум: 2026-02-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/2b0db625</id>
+  <title>Чланак у архиви: Prva „Univerzijada“ uskoro u Nišu, prijave u toku</title>
+  <updated>2026-01-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prva-univerzijada-uskoro-u-nisu-prijave-u-toku/" />
+  <summary type="text">Датум: 2026-01-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/4b3e1583</id>
+  <title>Чланак у архиви: Perišiću ponovo produžen status v. d. direktora Univerzitetskog kliničkog centra Niš</title>
+  <updated>2025-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/perisicu-ponovo-produzen-v-d-status-direktora-univerzitetskog-klinickog-centra-nis/" />
+  <summary type="text">Датум: 2025-12-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/0055854e</id>
+  <title>Чланак у архиви: Studenti iz Niša ponovo privedeni u Beogradu, zakazan protest ispred PU Niš</title>
+  <updated>2025-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-iz-nisa-ponovo-privedeni-u-beogradu-zakazan-protest-ispred-pu-nis/" />
+  <summary type="text">Датум: 2025-11-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/f9e09f9b</id>
+  <title>Чланак у архиви: Policija zadržala niške studente na ulazu u Beograd, jedna od njih privođena</title>
+  <updated>2025-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/policija-zadrzala-niske-studente-na-ulazu-u-beograd-jedna-od-njih-privedena/" />
+  <summary type="text">Датум: 2025-11-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/d58cd0bd</id>
+  <title>Чланак у архиви: Medicinski fakultet u Nišu oprema prostorije novim nameštajem od iverice</title>
+  <updated>2025-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/medicinski-fakultet-u-nisu-oprema-prostorije-novim-namestajem-od-iverice/" />
+  <summary type="text">Датум: 2025-10-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/635b6d6c</id>
+  <title>Чланак у архиви: Niški Medicinski fakultet izabrao kafanu za milion i po</title>
+  <updated>2025-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niski-medicinski-fakultet-izabrao-kafanu-za-milion-i-po/" />
+  <summary type="text">Датум: 2025-09-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/e377bca6</id>
+  <title>Чланак у архиви: Niškom Medicinskom fakultetu potrebne nove klime za 2,5 miliona dinara</title>
+  <updated>2025-09-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niskom-medicinskom-fakultetu-potrebne-nove-klime-za-25-miliona-dinara/" />
+  <summary type="text">Датум: 2025-09-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/dafc3f76</id>
+  <title>Чланак у архиви: Na niškim fakultetima više od 1.700 slobodnih mesta za drugi upisni rok, najviše na Elektronskom</title>
+  <updated>2025-08-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/na-niskim-fakultetima-vise-od-1-700-slobodnih-mesta-za-drugi-upisni-rok-najvise-na-elektronskom/" />
+  <summary type="text">Датум: 2025-08-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/8bde78ea</id>
+  <title>Чланак у архиви: Niški Medicinski fakultet traži restoran za reprezentaciju, cena nepoznata</title>
+  <updated>2025-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niski-medicinski-fakultet-trazi-restoran-za-reprezentaciju-cena-nepoznata/" />
+  <summary type="text">Датум: 2025-07-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/0489650a</id>
+  <title>Чланак у архиви: Počeo upis studenata u Nišu: Psihologija i Medicina najtraženiji smerovi</title>
+  <updated>2025-07-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/poceo-upis-studenata-u-nisu-psihologija-i-medicina-najtrazeniji-smerovi/" />
+  <summary type="text">Датум: 2025-07-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/c6ea30fb</id>
+  <title>Чланак у архиви: Bivši dekan PMF-a novi prorektor Univerziteta u Nišu</title>
+  <updated>2025-06-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bivsi-dekan-pmf-a-novi-prorektor-univerziteta-u-nisu/" />
+  <summary type="text">Датум: 2025-06-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/b8d3b5f5</id>
+  <title>Чланак у архиви: Za i protiv online nastave</title>
+  <updated>2025-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/za-i-protiv-online-nastave/" />
+  <summary type="text">Датум: 2025-06-11. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/9d0c68c6</id>
+  <title>Чланак у архиви: Studenti niškog Medicinskog prekinuli blokadu fakulteta – „poštujemo većinu, menjamo strategiju borbe“</title>
+  <updated>2025-06-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-niskog-medicinskog-prekinuli-blokadu-fakulteta-postujemo-vecinu-menjamo-strategiju-borbe/" />
+  <summary type="text">Датум: 2025-06-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/3c825fa7</id>
+  <title>Чланак у архиви: Studenti maratonci stigli u Brisel, nastavljaju se protestI i blokade</title>
+  <updated>2025-05-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/studenti-maratonci-stigli-u-brisel-nastavljaju-se-protesti-i-blokade/" />
+  <summary type="text">Датум: 2025-05-13. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/5713fb66</id>
+  <title>Чланак у архиви: Slobodni univerzitet: Privid nastave na Medicinskom fakultetu urušava poverenje u profesiju</title>
+  <updated>2025-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/slobodni-univerzitet-privid-nastave-na-medicinskom-fakultetu-urusava-poverenje-u-profesiju/" />
+  <summary type="text">Датум: 2025-05-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/263d970e</id>
+  <title>Чланак у архиви: Protest na niškom Medicinskom fakultetu u ponedeljak, studenti brinu da će dekan pozvati policiju</title>
+  <updated>2025-05-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/protest-na-niskom-medicinskom-fakultetu-u-ponedeljak-ujutru/" />
+  <summary type="text">Датум: 2025-05-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6fa78d21e48abebeb6ee/87c6b3b7</id>
+  <title>Чланак у архиви: Inicijativu za smenu dekana niškog Medicinskog fakulteta potpisalo više od 350 profesora</title>
+  <updated>2025-05-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/inicijativu-za-smenu-dekana-niskog-medicinskog-fakulteta-potpisalo-vise-od-350-profesora/" />
+  <summary type="text">Датум: 2025-05-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c50b857df86537e78b73.xml</id>
+ <title>Досије: Пољопривредна стручна служба</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c50b857df86537e78b73.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-c50b857df86537e78b73" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/b528bcae</id>
+  <title>Чланак у архиви: VREME PRAVI HAOS POLJOPRIVREDNICIMA Pala dugo čekana kiša u Sremu, ali setva još nije gotova! Stručnjaci otkrili šta sad preti usevima!</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/drustvo/10169873/kako-novembarske-kise-i-toplota-uticu-na-setvu-psenice" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/cf8d5fe6</id>
+  <title>Нов извор: Имовина и функције: Miloš Pelić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025057-milos-pelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/7c9bed88</id>
+  <title>Нов извор: Имовина и функције: Boban Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31891-boban-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/efd20b4e</id>
+  <title>Нов извор: Имовина и функције: Zoran Beljić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17260-zoran-beljic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/87dd17a6</id>
+  <title>Нов извор: Имовина и функције: Olga Bjelić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31093-olga-bjelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c50b857df86537e78b73/a7599908</id>
+  <title>Чланак у архиви: Zašto je rezidba voća važna?</title>
+  <updated>2024-02-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zasto-je-rezidba-voca-vazna/" />
+  <summary type="text">Датум: 2024-02-22. Извор: nova-rs.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c802fcb933a4028d520d.xml</id>
+ <title>Досије: Војна гимназија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-14T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c802fcb933a4028d520d.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-c802fcb933a4028d520d" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c802fcb933a4028d520d/d86ca279</id>
+  <title>Чланак у архиви: Nišlija Lazar Petrović razrešen funkcije državnog sekretara</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nislija-lazar-petrovic-razresen-funkcije-drzavnog-sekretara/" />
+  <summary type="text">Датум: 2026-11-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c802fcb933a4028d520d/f4746efe</id>
+  <title>Нов извор: Имовина и функције: Svetlana Stanojević Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38410-svetlana-stanojevic-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c802fcb933a4028d520d/8f084f14</id>
+  <title>Чланак у архиви: Otvoren drugi upisni rok za vojne škole</title>
+  <updated>2026-05-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/otvoren-drugi-upisni-rok-za-vojne-skole-40194" />
+  <summary type="text">Датум: 2026-05-06. Извор: glas-zajecara.</summary>
+ </entry>
+</feed>

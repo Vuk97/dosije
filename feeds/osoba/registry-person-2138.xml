@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2138.xml</id>
+ <title>Досије: Ивица Којић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2138.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2138" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2138/cf79f198</id>
+  <title>Функција или улога: Шеф Кабинета Председника Републике / Генерални секретаријат Председника Републике. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2138-ivica-kojic" />
+  <summary type="text">Датум: 2022-06-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2138/fb1f21e8</id>
+  <title>Нов извор: Имовина и функције: Ivica Kojić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2138-ivica-kojic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2138/952ca1d7</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2016.</title>
+  <updated>2017-01-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-korupcijom-u-2016/" />
+  <summary type="text">Датум: 2017-01-05. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

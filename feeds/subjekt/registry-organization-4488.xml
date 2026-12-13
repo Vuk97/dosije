@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4488.xml</id>
+ <title>Досије: Град Панчево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4488.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4488" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/2e578eb6</id>
+  <title>Чланак у архиви: Kulturni radnici u Pančevu traže ostavke direktora: Godinama se guši umetnička scena</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/kultura/kulturni-radnici-u-pancevu-traze-ostavke-direktora-godinama-se-gusi-umetnicka-scena/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/a3dfde49</id>
+  <title>Чланак у архиви: Ko se i zbog čega „otima“ za Azotaru i da li je već pronađen partner za gradnju data centra: Dug neplaćen, a vlasnik samo delimično promenjen</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ko-se-i-zbog-cega-otima-za-azotaru-i-da-li-je-vec-pronaden-partner-za-gradnju-data-centra-dug-neplacen-a-vlasnik-samo-delimicno-promenjen/" />
+  <summary type="text">Датум: 2026-11-18. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/5eda36a7</id>
+  <title>Чланак у архиви: Traži se ostavka svih direktora ustanova kulture Pančeva - Vreme</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/trazi-se-ostavka-svih-direktora-ustanova-kulture-panceva/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/dd29711a</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Stevanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42491-aleksandar-stevanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/dc296f87</id>
+  <title>Нов извор: Имовина и функције: Tatjana Božić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42492-tatjana-bozic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/bbca0361</id>
+  <title>Нов извор: Имовина и функције: Dragana Kuprešanin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55638-dragana-kupresanin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/9d5e7fae</id>
+  <title>Нов извор: Имовина и функције: Katarina Banjai</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39444-katarina-banjai" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/9339e21a</id>
+  <title>Нов извор: Имовина и функције: Milenko Čučković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42172-milenko-cuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/91779c02</id>
+  <title>Нов извор: Имовина и функције: Marija Jević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47690-marija-jevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/31be5690</id>
+  <title>Нов извор: Имовина и функције: Vladislava Maksimović (Čolić)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42585-vladislava-maksimovic-colic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/2d59c8de</id>
+  <title>Нов извор: Имовина и функције: Darko Ješić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42613-darko-jesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/2ccc289e</id>
+  <title>Нов извор: Имовина и функције: Maja Vitman Granić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32368-maja-vitman-granic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/1b44b4ff</id>
+  <title>Нов извор: Имовина и функције: Predrag Stojadinov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030654-predrag-stojadinov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4488/11a3cfd5</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Đurić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48845-aleksandra-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

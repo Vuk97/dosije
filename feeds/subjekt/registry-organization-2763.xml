@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2763.xml</id>
+ <title>Досије: Републички фонд за пензијско и инвалидско осигурање</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2763.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2763" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/d65ff497</id>
+  <title>Чланак у архиви: FOND PIO OBJAVIO DVA DATUMA: Radni staž u dve države i mogućnost dobijanja pomoći</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673338/fond-pio-objavio-dva-datuma-radni-staz-dve-drzave-mogucnost-dobijanja-pomoci" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/10697460</id>
+  <title>Чланак у архиви: Sa koliko godina najranije može da se ode u penziju u Srbiji? Ovo su uslovi za muškarce i žene, a prevremeni odlazak trajno smanjuje primanja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/drustvo/sa-koliko-godina-se-najranije-ide-u-penziju-u-srbiji-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/97620a50</id>
+  <title>Чланак у архиви: ПИО Фонд: Међународни дани разговора са БиХ 1. децембра у Новом Саду, а 2. децембра у Бeограду</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804729/pio-fond-medunarodni-dani-razgovora-sa-bih-1-decembra-u-novom-sadu-a-2-decembra-u-beogradu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/b25ccb15</id>
+  <title>Чланак у архиви: PIO Fond doneo odluku! Od decembra se isplaćuje 92.112 dinara: Evo na koga se odnosi nova naknada</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/od-decembra-naknada-pogrebnih-troskova-iznosi-92112-dinara-nova-odluka-pio-fonda/v0bcdpj" />
+  <summary type="text">Датум: 2026-11-14. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/7b9c3130</id>
+  <title>Чланак у архиви: Primate penziju od 25.000 dinara? Evo tačno u dinar koliko vam stiže od decembra nakon povišice</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/moj-novcanik/kolika-ce-vam-biti-penzija-od-decembra-ako-sada-primate-25000-dinara/ksxfwkx" />
+  <summary type="text">Датум: 2026-11-14. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/d77686ea</id>
+  <title>Чланак у архиви: Fond PIO: Od 1. januara novi uslovi za odlazak žena u starosnu penziju</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/fond-pio-od-1-januara-novi-uslovi-za-odlazak-zena-u-starosnu-penziju/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/55d0a1f4</id>
+  <title>Чланак у архиви: Bogata država ne tako bogatih građana</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/bogata-drzava-ne-tako-bogatih-gradjana/" />
+  <summary type="text">Датум: 2026-11-02. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/9b10a2c3</id>
+  <title>Чланак у архиви: Fond PIO u Srbiji: Seckanje materijala uobičajena praksa</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-pio-seckanje-materijala/33887294.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/f722904e</id>
+  <title>Нов извор: Имовина и функције: Tomislav Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004618-tomislav-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/e23f7616</id>
+  <title>Нов извор: Имовина и функције: Marko Kojić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34304-marko-kojic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/dccc1e1f</id>
+  <title>Нов извор: Имовина и функције: Dragiša Golubović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5039312-dragisa-golubovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/99cd0147</id>
+  <title>Нов извор: Имовина и функције: Milan Nenadić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5019057-milan-nenadic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/906b8c96</id>
+  <title>Нов извор: Имовина и функције: Vuk Vujanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51037-vuk-vujanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/4b0da6ec</id>
+  <title>Нов извор: Имовина и функције: Vesna Kovačević Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/37996-vesna-kovacevic-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/ea938dd3</id>
+  <title>Нов извор: Имовина и функције: Ljubisav Orbović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23273-ljubisav-orbovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/49cd6f73</id>
+  <title>Нов извор: Имовина и функције: Danilo Vujičić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22915-danilo-vujicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/0779c624</id>
+  <title>Нов извор: Имовина и функције: Slavko Imrić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2822-slavko-imric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/1d58dd36</id>
+  <title>Чланак у архиви: Fond PIO upozorava penzionere na pokušaje prevare o kupovini određenih proizvoda</title>
+  <updated>2026-10-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/fond-pio-upozorava-penzionere-na-pokusaje-prevare-o-kupovini-odredjenih-proizvoda/" />
+  <summary type="text">Датум: 2026-10-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2763/2c661d11</id>
+  <title>Чланак у архиви: Vjerica Radeta: Imovina, zarada, biografija | KRIK</title>
+  <updated>2018-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=65&amp;ime=Vjerica__Radeta" />
+  <summary type="text">Датум: 2018-05-07. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

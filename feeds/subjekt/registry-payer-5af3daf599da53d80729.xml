@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-5af3daf599da53d80729.xml</id>
+ <title>Досије: Алексиначка гимназија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-5af3daf599da53d80729.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-5af3daf599da53d80729" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/2190bf32</id>
+  <title>Чланак у архиви: MATIJA I DALJE GLADAN ZNANJA: Posle šest republičkih takmičenja, učenik iz Žitkovca kod Niša priželjkuje nove uspehe</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/srbija/vesti/1672444/matija-dalje-gladan-znanja-posle-sest-republickih-takmicenja-ucenik-zitkovca-kod-nisa-prizeljkuje-nove-uspehe" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/79bce8fa</id>
+  <title>Нов извор: Имовина и функције: Radmila Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20576-radmila-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/0fd36062</id>
+  <title>Нов извор: Имовина и функције: Vera Manojlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31053-vera-manojlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/f153ad8d</id>
+  <title>Чланак у архиви: Aleksinačka gimnazija dobija odeljenje za scensku i audio-vizuelnu umetnost – prijave u toku</title>
+  <updated>2026-04-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/aleksinacka-gimnazija-dobija-odeljenje-za-scensku-i-audio-vizuelnu-umetnost-prijave-u-toku/" />
+  <summary type="text">Датум: 2026-04-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/a7178fd2</id>
+  <title>Чланак у архиви: Aleksinačka gimnazija, „Neimar“, braća blizanci iz Vranja i učenik iz Niša među dobitnicima „Svetosavske nagrade“</title>
+  <updated>2026-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/aleksinacka-gimnazija-neimar-braca-blizanci-iz-vranja-i-ucenik-iz-nisa-medju-dobitnicima-svetosavske-nagrade/" />
+  <summary type="text">Датум: 2026-01-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/2d688124</id>
+  <title>Чланак у архиви: Učenici iz Niša, Vladičinog Hana i Vranja deo „zlatnog odeljenja“ Srbije</title>
+  <updated>2025-12-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ucenici-iz-nisa-vladicinog-hana-i-vranja-deo-zlatnog-odeljenja-srbije/" />
+  <summary type="text">Датум: 2025-12-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-5af3daf599da53d80729/cf880a5c</id>
+  <title>Чланак у архиви: Prosvetna inspekcija se „rastrčala“ po niškim školama, gimnazije nastavljaju sa obustavom</title>
+  <updated>2025-01-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prosvetna-inspekcija-se-rastrcala-po-niskim-skolama-tri-gimnazije-nastavljaju-sa-obustavom/" />
+  <summary type="text">Датум: 2025-01-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-231.xml</id>
+ <title>Досије: Славица Ђукић Дејановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-231.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-231" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/b8a28e26</id>
+  <title>Функција или улога: Министар / Министарство просвете. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/231-slavica-djukic-dejanovic" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/796e702d</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/231-slavica-djukic-dejanovic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/d993c12a</id>
+  <title>Функција или улога: Министар / Министарство просвете. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/231-slavica-djukic-dejanovic" />
+  <summary type="text">Датум: 2023-07-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/904083f8</id>
+  <title>Нов извор: Имовина и функције: Slavica Đukić Dejanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/231-slavica-djukic-dejanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/780227dc</id>
+  <title>Чланак у архиви: Udružena prosveta Srbije, roditelji i studenti – okrenuli leđa ministarstvu</title>
+  <updated>2025-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/udruzena-prosveta-srbije-roditelji-i-studenti-okrenuli-ledja-ministarstvu/" />
+  <summary type="text">Датум: 2025-03-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/8e52f2c9</id>
+  <title>Чланак у архиви: Nastavnici niških gimnazija: Ministarstvo prosvete diskriminiše prosvetare – jednakost ili idemo na sud</title>
+  <updated>2025-01-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nastavnici-niskih-gimnazija-ministarstvo-prosvete-diskriminise-prosvetare-jednakost-ili-idemo-na-sud/" />
+  <summary type="text">Датум: 2025-01-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/9678fa4b</id>
+  <title>Чланак у архиви: U većini beogradskih gimnazija nema nastave do daljeg – Milana Gajović</title>
+  <updated>2025-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/u-vecini-beogradskih-gimnazija-nema-nastave-do-daljeg-milana-gajovic/" />
+  <summary type="text">Датум: 2025-01-28. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/ebf93cf3</id>
+  <title>Чланак у архиви: Niški studenti dočekali ministraku prosvete. Blokade se nastavljaju</title>
+  <updated>2024-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/niski-studenti-docekali-ministraku-prosvete-blokade-se-nastavljaju/" />
+  <summary type="text">Датум: 2024-12-19. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/084f9c16</id>
+  <title>Чланак у архиви: CINS Info kviz #54 - 20.12.2024.</title>
+  <updated>2024-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-54-20-12-2024/" />
+  <summary type="text">Датум: 2024-12-19. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/d7110cda</id>
+  <title>Чланак у архиви: Ministarka prosvete ipak sutra dolazi u Niš, ali na javnu raspravu o nacrtima zakona</title>
+  <updated>2024-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ministarka-prosvete-ipak-sutra-dolazi-u-nis-ali-na-javnu-raspravu-o-nacrtima-zakona/" />
+  <summary type="text">Датум: 2024-12-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/bb1d031e</id>
+  <title>Чланак у архиви: Nezavisni sindikat prosvetnih radnika Srbije danas na jedan sat obustavlja rad: Da li će ih Ministarstvo prosvete kažnjavati?</title>
+  <updated>2024-12-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nezaviski-sindikat-prosvetnih-radnika-srbije-danas-na-jedan-sta-obustavlja-rad-da-li-ce-ih-ministarstvo-prosvete-kaznjavati/" />
+  <summary type="text">Датум: 2024-12-06. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/54385aea</id>
+  <title>Чланак у архиви: CINS Info kviz #43 - 04.10.2024.</title>
+  <updated>2024-10-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-43-04-10-2024/" />
+  <summary type="text">Датум: 2024-10-03. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/8d29757b</id>
+  <title>Чланак у архиви: MN@: Mreže bruje o jajima i pink torti</title>
+  <updated>2024-09-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/mn-mreze-bruje-o-jajima-i-pink-torti/" />
+  <summary type="text">Датум: 2024-09-20. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/c0de2e10</id>
+  <title>Чланак у архиви: CINS Info kviz #16 - 15.3.2024.</title>
+  <updated>2024-03-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-16-15-3-2024/" />
+  <summary type="text">Датум: 2024-03-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/308a129c</id>
+  <title>Чланак у архиви: Verbalno nasilje u Skupštini Srbije: Ko kome šta poručuje preko društvenih mreža i ko je veći nasilnik?</title>
+  <updated>2023-06-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/verbalno-nasilje-u-skupstini-srbije-ko-kome-sta-porucuje-preko-drustvenih-mreza-i-ko-je-veci-nasilnik/" />
+  <summary type="text">Датум: 2023-06-14. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/9d427c37</id>
+  <title>Чланак у архиви: Agencija za borbu protiv korupcije vodila postupak protiv petine poslanika Narodne skupštine</title>
+  <updated>2016-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-za-borbu-protiv-korupcije-vodila-postupak-protiv-petine-poslanika-narodne-skupstine/" />
+  <summary type="text">Датум: 2016-06-22. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4819.xml</id>
+ <title>Досије: Колубара</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4819.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4819" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/b2633f2d</id>
+  <title>Нов извор: Имовина и функције: Miodrag Marković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26632-miodrag-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/c1427f20</id>
+  <title>Чланак у архиви: ZLF o preimenovanju dela ulice Dimitrija Tucovića u Nišu – neophodno da se građani uključe u donošenje takvih odluka</title>
+  <updated>2025-08-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zlf-o-preimenovanju-dela-ulice-dimitrija-tucovica-u-nisu-neophodno-da-se-gradjani-ukljuce-u-donosenje-takvih-odluka/" />
+  <summary type="text">Датум: 2025-08-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/772fb3ca</id>
+  <title>Чланак у архиви: Protest za Dan rudara u Lazarevcu</title>
+  <updated>2025-08-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/protest-za-dan-rudara-u-lazarevcu/" />
+  <summary type="text">Датум: 2025-08-05. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/4381b4ea</id>
+  <title>Чланак у архиви: Manje reke na jugu presušile, pritoke Južne Morave blizu biološkog minuma – ugrožene ribe i biljni svet</title>
+  <updated>2025-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/manje-reke-na-jugu-presusile-pritoke-juzne-morave-blizu-bioloskog-minuma-ugrozene-ribe-i-biljni-svet/" />
+  <summary type="text">Датум: 2025-08-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/0a0c93f0</id>
+  <title>Чланак у архиви: Otpušteni radnik EPS-a: Potvrda o mom otkazu nije doneta iz Ministarstva, već sa samog vrha</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/otpusteni-radnik-eps-a-potvrda-o-mom-otkazu-nije-doneta-iz-ministarstva-vec-sa-samog-vrha/" />
+  <summary type="text">Датум: 2025-07-23. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/c80ac4b8</id>
+  <title>Чланак у архиви: Forbes Magazin: Građevinska kompanija Jadran dobila posao u Kuvajtu (VIDEO)</title>
+  <updated>2025-05-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/forbes-magazin-gradjevinska-kompanija-jadran-dobila-posao-u-kuvajtu-video/" />
+  <summary type="text">Датум: 2025-05-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/6d27f76e</id>
+  <title>Чланак у архиви: Meštani blokirali deponiju – grad Valjevo proglasio vanrednu situaciju</title>
+  <updated>2025-03-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/mestani-blokirali-deponiju-grad-valjevo-proglasio-vanrednu-situaciju/" />
+  <summary type="text">Датум: 2025-03-26. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/ccfea1d8</id>
+  <title>Чланак у архиви: CINS Info kviz #62 - 21.2.2025.</title>
+  <updated>2025-02-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-62-21-2-2025/" />
+  <summary type="text">Датум: 2025-02-21. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/e8e087bd</id>
+  <title>Чланак у архиви: Valjevski pokret otpora protiv Eurolitijuma: Napustite grad do 1. novembra!</title>
+  <updated>2024-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/valjevski-pokret-otpora-protiv-eurolitijuma-napustite-grad-do-1-novembra/" />
+  <summary type="text">Датум: 2024-10-30. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/37b1d4f6</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Ko je izvođač sve skupljih radova na graničnom prelazu Horgoš</title>
+  <updated>2024-06-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ko-je-izvodjac-sve-skupljih-radova-na-granicnom-prelazu-horgos/" />
+  <summary type="text">Датум: 2024-06-13. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/5e74b722</id>
+  <title>Чланак у архиви: Nature Under Attack: Experts Forced to Approve Construction of Environmentally Destructive Dam</title>
+  <updated>2023-08-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/nature-under-attack-experts-forced-to-approve-construction-of-environmentally-destructive-dam/" />
+  <summary type="text">Датум: 2023-08-08. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/cfea73b9</id>
+  <title>Чланак у архиви: Ministarstvo poljoprivrede zabranilo korišćenje poljoprivrednog zemljišta firmi Euro Litijum Balkan</title>
+  <updated>2022-09-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/ministarstvo-poljoprivrede-zabranilo-koriscenje-poljoprivrednog-zemljista-firmi-euro-litijum-balkan/" />
+  <summary type="text">Датум: 2022-09-28. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/a22d8444</id>
+  <title>Чланак у архиви: EPS: Irresponsible to detriment of citizens</title>
+  <updated>2018-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/eps-irresponsible-to-detriment-of-citizens/" />
+  <summary type="text">Датум: 2018-04-28. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/14acc78c</id>
+  <title>Чланак у архиви: EPS negira tvrdnje MMF-a o lošem stanju u tom preduzeću</title>
+  <updated>2017-10-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a332915-EPS-negira-tvrdnje-MMF-a-o-losem-stanju-u-javnim-preduzecima/" />
+  <summary type="text">Датум: 2017-10-05. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/dac0f1d3</id>
+  <title>Чланак у архиви: Putniković: Turski tok zasad neće biti od koristi Srbiji</title>
+  <updated>2017-05-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a247454-Putnikovic-Turski-tok-zasad-nece-biti-od-koristi-Srbiji/" />
+  <summary type="text">Датум: 2017-05-08. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/73cd8802</id>
+  <title>Чланак у архиви: Od zime do zime isto pitanje – kako se ugrejati i uštedeti</title>
+  <updated>2016-10-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a200648-Cene-grejanja-na-struju-drva-i-daljinsko/" />
+  <summary type="text">Датум: 2016-10-11. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/741e719b</id>
+  <title>Чланак у архиви: Odakle je 40 miliona evra rashoda više u EPS-u?</title>
+  <updated>2016-09-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a191369-Odakle-je-40-miliona-evra-rashoda-vise-u-EPS-u/" />
+  <summary type="text">Датум: 2016-09-07. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/b8cba974</id>
+  <title>Чланак у архиви: Serbia promisses clean, while investing into dirty energy</title>
+  <updated>2016-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/serbia-promisses-clean-while-investing-into-dirty-energy/" />
+  <summary type="text">Датум: 2016-07-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/2ab206ea</id>
+  <title>Чланак у архиви: Zvuk "glodara" ponovo odzvanja kopom Tamnava</title>
+  <updated>2014-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a23167-Zvuk-andquotglodaraandquot-ponovo-odzvanja-kopom-Tamnava/" />
+  <summary type="text">Датум: 2014-12-26. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/530b4f4a</id>
+  <title>Чланак у архиви: Država ne zna kako je poplavljen Obrenovac</title>
+  <updated>2014-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzava-ne-zna-kako-je-poplavljen-obrenovac/" />
+  <summary type="text">Датум: 2014-11-03. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/11db5498</id>
+  <title>Чланак у архиви: Država ostavila Veliko Polje vodenoj stihiji</title>
+  <updated>2014-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzava-ostavila-veliko-polje-vodenoj-stihiji/" />
+  <summary type="text">Датум: 2014-10-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4819/f318026c</id>
+  <title>Чланак у архиви: CINS dobio nagradu za istraživačko novinarstvo</title>
+  <updated>2011-05-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-dobio-nagradu-za-istrazivacko-novinarstvo/" />
+  <summary type="text">Датум: 2011-05-05. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

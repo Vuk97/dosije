@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-1707.xml</id>
+ <title>Досије: Бранкица Јанковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-1707.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-1707" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/2f109bd6</id>
+  <title>Функција или улога: Повереник / Повереник за заштиту равноправности. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1707-brankica-jankovic" />
+  <summary type="text">Датум: 2020-11-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/89bad84b</id>
+  <title>Нов извор: Имовина и функције: Brankica Janković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1707-brankica-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/94071112</id>
+  <title>Чланак у архиви: Nadzor u Srbiji: Kamere za prepoznavanje lica, glasa i tablica | BIRN</title>
+  <updated>2026-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/nadzorni-sistemi-u-srbiji-prepoznavanje-lica-glasa-i-tablica/" />
+  <summary type="text">Датум: 2026-02-24. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/8c0fabe7</id>
+  <title>Чланак у архиви: Otkazi zbog podrške protestima | BIRN</title>
+  <updated>2025-12-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/otkazi-zbog-podrske-protestima/" />
+  <summary type="text">Датум: 2025-12-29. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/f918f6a3</id>
+  <title>Чланак у архиви: Kad iskustvo postane teret: Žene starije od 45 godina nevidljive na tržištu rada u Srbiji</title>
+  <updated>2025-12-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/kad-iskustvo-postane-teret-zene-starije-od-45-godina-nevidljive-na-trzistu-rada-u-srbiji/" />
+  <summary type="text">Датум: 2025-12-02. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/e439da45</id>
+  <title>Чланак у архиви: O ravnopravnosti polova i izazovima žena u inženjerstvu na konferenciji u Nišu</title>
+  <updated>2024-11-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/o-ravnopravnosti-polova-i-izazovima-zena-u-inzenjerstvu-na-konferenciji-u-nisu/" />
+  <summary type="text">Датум: 2024-11-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/0eee5aa7</id>
+  <title>Чланак у архиви: Ulošci i tamponi: Osnovna potreba ili luksuz u Srbiji?</title>
+  <updated>2023-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/ulosci-i-tamponi-osnovna-potreba-ili-luksuz-u-srbiji/" />
+  <summary type="text">Датум: 2023-10-02. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1707/f0ce7501</id>
+  <title>Чланак у архиви: VIDEO Macura zgrožena zbog patrijarhovih reči: „Svaka od nas, da li smo doktorke ili političarke, bićemo za njega bednice“</title>
+  <updated>2023-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/video-macura-zgrozena-zbog-patrijarhovih-reci-svaka-od-nas-da-li-smo-doktorke-ili-politicarke-bicemo-za-njega-bednice/" />
+  <summary type="text">Датум: 2023-05-14. Извор: nova-rs.</summary>
+ </entry>
+</feed>

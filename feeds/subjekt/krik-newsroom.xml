@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/krik-newsroom.xml</id>
+ <title>Досије: КРИК</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/krik-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/krik-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/ad0f6de8</id>
+  <title>Нов извор: U Austriji podnete prijave nakon otkrića KRIK-a o manipulacijama u vezi sa izborima</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/u-austriji-podnete-prijave-nakon-otkrica-krik-a-o-manipulacijama-u-vezi-sa-izborima/" />
+  <summary type="text">Датум: 2026-10-23. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/fe40c65e</id>
+  <title>Нов извор: Profil u bazi imovine političara: Чедомир Јањић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=77&amp;ime=Cedomir-Janjic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/f3387b95</id>
+  <title>Нов извор: Profil u bazi imovine političara: Ненад Чанак</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=41&amp;ime=Nenad-Canak" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/e6f1d059</id>
+  <title>Нов извор: Profil u bazi imovine političara: Никола Селаковић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=101&amp;ime=Nikola-Selakovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/de39b75f</id>
+  <title>Нов извор: Profil u bazi imovine političara: Бранислав Недимовић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=16&amp;ime=Branislav-Nedimovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/d91ff318</id>
+  <title>Нов извор: Profil u bazi imovine političara: Новица Тончев</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=110&amp;ime=Novica-Toncev" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/ae7582a4</id>
+  <title>Нов извор: Profil u bazi imovine političara: Александар Мартиновић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=82&amp;ime=Aleksandar-Martinovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/a9a13449</id>
+  <title>Нов извор: Profil u bazi imovine političara: Горан Цветановић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=68&amp;ime=Goran-Cvetanovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/84e0a8b8</id>
+  <title>Нов извор: Profil u bazi imovine političara: Братислав Гашић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=112&amp;ime=Bratislav-Gasic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/547d8480</id>
+  <title>Нов извор: Profil u bazi imovine političara: Немања Старовић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=95&amp;ime=Nemanja-Starovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/4be98a68</id>
+  <title>Нов извор: Profil u bazi imovine političara: Маја Гојковић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=114&amp;ime=Maja-Gojkovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/4a67a3e1</id>
+  <title>Нов извор: Profil u bazi imovine političara: Јелена Жарић Ковачевић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=99&amp;ime=Jelena-Zaric_Kovacevic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/48109dc7</id>
+  <title>Нов извор: Baza imovine političara (podnožje: © 2022 Sva prava zadržana)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/43aad129</id>
+  <title>Нов извор: Profil u bazi imovine političara: Милан Кркобабић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=85&amp;ime=Milan-Krkobabic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/375388f8</id>
+  <title>Нов извор: Profil u bazi imovine političara: Ирена Вујовић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=80&amp;ime=Irena-Vujovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/13e7c84c</id>
+  <title>Нов извор: Profil u bazi imovine političara: Адријана Месаровић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=83&amp;ime=Adrijana-Mesarovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/0478b56a</id>
+  <title>Нов извор: Profil u bazi imovine političara: Славица Ђукић Дејановић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=108&amp;ime=Slavica-Djukic_Dejanovic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/013c5ff2</id>
+  <title>Нов извор: Profil u bazi imovine političara: Александар Шапић</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=113&amp;ime=Aleksandar-Sapic" />
+  <summary type="text">Датум није наведен. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/b12a85b3</id>
+  <title>Нов извор: Hronologija slučaja „tetka iz Kanade“</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/hronologija-slucaja-tetka-iz-kanade/" />
+  <summary type="text">Датум: 2018-05-10. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/937d47d6</id>
+  <title>Нов извор: Uprava: Zatamnjena transakcija nije u vezi s Vulinom</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/uprava-zatamnjena-transakcija-nije-u-vezi-s-vulinom/" />
+  <summary type="text">Датум: 2018-01-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/78f2b3ce</id>
+  <title>Нов извор: Vulin: Rekao sam šta sam imao o tetki iz Kanade</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vulin-rekao-sam-sta-sam-imao-o-tetki-iz-kanade/" />
+  <summary type="text">Датум: 2017-10-15. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/d383a35d</id>
+  <title>Нов извор: „Tetka iz Kanade“ platila Vulinu stan</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tetka-iz-kanade-platila-vulinu-stan/" />
+  <summary type="text">Датум: 2017-09-18. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/e8d08aa2</id>
+  <title>Нов извор: Tajni snimci dokazuju manipulacije u vezi sa prijavljivanjem za glasanje u Beču</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tajni-snimci-dokazuju-manipulacije-u-vezi-sa-prijavljivanjem-za-glasanje-u-becu/" />
+  <summary type="text">Датум: 2026-10-21. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/d2bbc485</id>
+  <title>Нов извор: Суђење „Јовањица“: „Предраг Колувија је штићена индиректна личност обе службе“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/sudjenje-jovanjica-predrag-koluvija-je-sticena-indirektna-licnost-obe-sluzbe/" />
+  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/6df8d398</id>
+  <title>Нов извор: Још нема оптужнице против Грчића због малверзација у ЕПС-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/jos-nema-optuznice-protiv-grcica-zbog-malverzacija-u-eps-u/" />
+  <summary type="text">Датум: 2026-07-08. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/b215ed95</id>
+  <title>Нов извор: Kokeza na „skaju” angažovao kriminalce da napadnu Nemanju Vidića: „Ako ne odustane od saveza, ide na groblje”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kokeza-na-skaju-angazovao-kriminalce-da-napadnu-nemanju-vidica-ako-ne-odustane-od-saveza-ide-na-groblje/" />
+  <summary type="text">Датум: 2026-06-30. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/9417c4e6</id>
+  <title>Нов извор: Presuda Šariću ni posle godinu dana nije stigla u Apelacioni sud</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/presuda-saricu-ni-posle-godinu-dana-nije-stigla-u-apelacioni-sud/" />
+  <summary type="text">Датум: 2026-04-08. Извор: KRIK, reporting confirmations from the Appeals Court and Higher Court in Belgrade.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/b800a628</id>
+  <title>Нов извор: Određen pritvor napadaču na policajca ispred kuće inspektora Mitića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odredjen-pritvor-napadacu-na-policajca-ispred-kuce-inspektora-mitica/" />
+  <summary type="text">Датум: 2025-04-30. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/a50d76fe</id>
+  <title>Нов извор: Šariću šest godina zatvora za pokušaj diskreditacije svedoka saradnika</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/saricu-sest-godina-zatvora-za-pokusaj-diskreditacije-svedoka-saradnika/" />
+  <summary type="text">Датум: 2025-04-14. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/bdb153a2</id>
+  <title>Нов извор: Skaj poruke: Borba u novosadskom SNS-u oko novca i naklonosti Andreja Vučića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/skaj-poruke-borba-u-novosadskom-sns-u-oko-novca-i-naklonosti-andreja-vucica/" />
+  <summary type="text">Датум: 2025-01-31. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/0f842800</id>
+  <title>Нов извор: Догађаји из области криминала и корупције који су обележили 2024.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/dogadjaji-iz-oblasti-kriminala-i-korupcije-koji-su-obelezili-2024/" />
+  <summary type="text">Датум: 2025-01-08. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/6e51e49c</id>
+  <title>Нов извор: Vučić: Nisam potpuno siguran da sam ja Oskar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-nisam-potpuno-siguran-da-sam-ja-oskar/" />
+  <summary type="text">Датум: 2024-03-23. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/9c159d68</id>
+  <title>Нов извор: Policajcu osuđenom u slučaju Savamala počelo suđenje za nelegalnu gradnju: Vrh MUP-a predložen za svedoke</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policajcu-osudjenom-u-slucaju-savamala-pocelo-sudjenje-za-nelegalnu-gradnju-vrh-mup-a-predlozen-za-svedoke/" />
+  <summary type="text">Датум: 2022-06-28. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/5b0d5a62</id>
+  <title>Нов извор: Ninić: Tužilaštvo postaje servis za zaštitu predstavnika vlasti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ninic-tuzilastvo-postaje-servis-za-zastitu-predstavnika-vlasti/" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/b742ae14</id>
+  <title>Нов извор: Bez istrage o tome ko je prisluškivao Vučića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/bez-istrage-o-tome-ko-je-prisluskivao-vucica/" />
+  <summary type="text">Датум: 2022-04-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/60fe48a8</id>
+  <title>Нов извор: Više tužilaštvo neće proveravati tvrdnje policajca osuđenog u Savamali: Bez prisile priznao krivicu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vise-tuzilastvo-nece-proveravati-tvrdnje-policajca-osudjenog-u-savamali-bez-prisile-priznao-krivicu/" />
+  <summary type="text">Датум: 2022-03-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/e1bad0a6</id>
+  <title>Нов извор: Policajac osuđen u slučaju Savamala otkriva pozadinu događaja: Rekli su mi da prihvatim krivicu jer je pitanje života i smrti za vlast</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policajac-osudjen-u-slucaju-savamala-otkriva-pozadinu-dogadjaja-rekli-su-mi-da-prihvatim-krivicu-jer-je-pitanje-zivota-i-smrti-za-vlast/" />
+  <summary type="text">Датум: 2022-03-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/5fe0e584</id>
+  <title>Нов извор: Mišković pravosnažno oslobođen za utaju poreza</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/miskovic-pravosnazno-oslobodjen-za-utaju-poreza/" />
+  <summary type="text">Датум: 2022-02-23. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/10c59ac8</id>
+  <title>Нов извор: Tužilaštva slepa za ofšor firme Petrovića i Tončeva</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/bez-istrage-tuzilastava-zbog-otkrica-iz-pandorinih-papira/" />
+  <summary type="text">Датум: 2021-10-09. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/38a924d7</id>
+  <title>Нов извор: „Barka“ predsednikovog kuma: Petrović sakrio ofšor firmu i račun u Švajcarskoj</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/barka-predsednikovog-kuma-petrovic-sakrio-ofsor-firmu-i-racun-u-svajcarskoj/" />
+  <summary type="text">Датум: 2021-10-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/b862bfc5</id>
+  <title>Нов извор: Nova dokumenta sa Devičanskih Ostrva: Mali je definitivno bio vlasnik 24 stana</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/nova-dokumenta-sa-devicanskih-ostrva-mali-je-definitivno-bio-vlasnik-24-stana/" />
+  <summary type="text">Датум: 2021-10-03. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/d9b24a56</id>
+  <title>Нов извор: Belivukov iskaz: Vučić mi je tražio razne usluge</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/belivukov-iskaz-vucic-mi-je-trazio-razne-usluge/" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/1aeca829</id>
+  <title>Нов извор: Александар Обрадовић пуштен из притвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/aleksandar-obradovic-pusten-iz-pritvora/" />
+  <summary type="text">Датум: 2019-12-18. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/5118f7ca</id>
+  <title>Нов извор: Агенција: Нема сукоба интереса, Стефановић није запослен у „ГИМ“-у</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/agencija-nema-sukoba-interesa-stefanovic-nije-zaposlen-u-gim-u/" />
+  <summary type="text">Датум: 2019-12-09. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/c75c540a</id>
+  <title>Нов извор: Vlasnici Milenijum tima: Stan i auto za brata Siniše Malog</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koruptivne-veze-milenijum-tim-ustupio-audi-i-stan-bratu-sinise-malog/" />
+  <summary type="text">Датум: 2019-07-22. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/a0a06e18</id>
+  <title>Нов извор: Fotografije dokazuju poznanstvo Andreja Vučića i Zvonka Veselinovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/fotografije-dokazuju-poznanstvo-andreja-vucica-zvonka-veselinovica/" />
+  <summary type="text">Датум: 2019-04-15. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/966989b1</id>
+  <title>Нов извор: Potvrđena presuda Informeru zbog neistina o uredniku KRIK-a</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/potvrdena-presuda-informeru-zbog-neistina-o-uredniku-krik-a/" />
+  <summary type="text">Датум: 2019-03-11. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/krik-newsroom/7f8e99c7</id>
+  <title>Нов извор: Profil: Darko Bulatović</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/display/disp6/profil.php?disp_id=69" />
+  <summary type="text">Датум: 2018-06-10. Извор: КРИК.</summary>
+ </entry>
+</feed>

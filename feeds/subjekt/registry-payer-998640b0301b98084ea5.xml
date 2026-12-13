@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-998640b0301b98084ea5.xml</id>
+ <title>Досије: Општинска управа Сурдулица</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-998640b0301b98084ea5.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-998640b0301b98084ea5" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-998640b0301b98084ea5/0a9cc4b8</id>
+  <title>Нов извор: Имовина и функције: Jasmina Marković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36234-jasmina-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-998640b0301b98084ea5/64988412</id>
+  <title>Нов извор: Имовина и функције: Snežana Vrbanac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15965-snezana-vrbanac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-998640b0301b98084ea5/1b57c0c8</id>
+  <title>Чланак у архиви: Privatne firme preuzimaju uređivanje međublokovskih prostora u Nišu – cena 2,2 miliona evra</title>
+  <updated>2025-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/privatne-firme-preuzimaju-uredjivanje-medjublokovskih-prostora-u-nisu-cena-22-miliona-evra/" />
+  <summary type="text">Датум: 2025-08-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

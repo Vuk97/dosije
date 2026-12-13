@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5390.xml</id>
+ <title>Досије: ЈП Београдска тврђава</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5390.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5390" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5390/ef980f55</id>
+  <title>Нов извор: Имовина и функције: Miroslav Sarić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33652-miroslav-saric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5390/ea50cde1</id>
+  <title>Нов извор: Имовина и функције: Bojan Ševo</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32750-bojan-sevo" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5390/85b50306</id>
+  <title>Нов извор: Имовина и функције: Nemanja Šegrt</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53880-nemanja-segrt" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5390/7a348aaa</id>
+  <title>Чланак у архиви: Kalemegdanska kafana: Zida se uprkos zabrani | BIRN</title>
+  <updated>2019-03-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kalemegdanska-kafana-zida-se-uprkos-zabrani/" />
+  <summary type="text">Датум: 2019-03-15. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

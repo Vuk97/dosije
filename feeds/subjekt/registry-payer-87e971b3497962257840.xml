@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-87e971b3497962257840.xml</id>
+ <title>Досије: Дом културе Грачаница</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-87e971b3497962257840.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-87e971b3497962257840" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/aa26e818</id>
+  <title>Чланак у архиви: Sedam vekova Visokih Dečana u fokusu Svetosavskog bala u Beču</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/kultura/svetosavski-bal-u-becu-posvecen-obelezavanju-700-godina-od-pocetka-izgradnje" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/2fdbf43b</id>
+  <title>Чланак у архиви: Sedam vekova Visokih Dečana u fokusu 28. Svetosavskog bala u Beču</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/zivot/aktuelno/287320/sedam-vekova-visokih-decana-u-fokusu-28-svetosavskog-bala-u-becu/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/4d9ce08d</id>
+  <title>Чланак у архиви: Dom kulture „Gračanica“ organizuje radionice o Jasenovcu u Šilovu i Lapljem Selu 23. i 24. novembra</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/drustvo/dom-kulture-gracanica-organizuje-radionice-o-jasenovcu-u-silovu-i-lapljem-selu-23-i" />
+  <summary type="text">Датум: 2026-11-22. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/226a2f0c</id>
+  <title>Чланак у архиви: Predstavljanje umotvorina „Majkino Ne“ i „Poslovice moga kraja“ u Domu kulture „Gračanica“ u ponedeljak</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/kultura/predstavljanje-umotvorina-majkino-ne-i-poslovice-moga-kraja-u-doma-kulture-gracanica" />
+  <summary type="text">Датум: 2026-11-20. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/1f9e5aa6</id>
+  <title>Чланак у архиви: Radionice istorije o Jasenovcu naredne sedmice u Šilovu i Lapljem Selu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/drustvo/radionice-istorije-o-jasenovcu-naredne-sedmice-u-silovu-i-lapljem-selu-20-11-2026" />
+  <summary type="text">Датум: 2026-11-20. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87e971b3497962257840/522c2ec2</id>
+  <title>Нов извор: Имовина и функције: Živojin Rakočević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7360-zivojin-rakocevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

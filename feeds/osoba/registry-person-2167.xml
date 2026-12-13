@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2167.xml</id>
+ <title>Досије: Милко Штимац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2167.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2167" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2167/5f62617d</id>
+  <title>Функција или улога: Председник управног одбора / Библиотека града Београда. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2167-milko-stimac" />
+  <summary type="text">Датум: 2022-10-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2167/8a2b3bf8</id>
+  <title>Нов извор: Имовина и функције: Milko Štimac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2167-milko-stimac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2167/dc7cff13</id>
+  <title>Чланак у архиви: Godišnji promet na Beogradskoj berzi kao nedeljni u Ljubljani i Zagrebu: Ko je krivac za sunovrat</title>
+  <updated>2026-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/ulaganje/godisnji-promet-na-beogradskoj-berzi-kao-nedeljni-u-ljubljani-i-zagrebu-ko-je-krivac-za-sunovrat/" />
+  <summary type="text">Датум: 2026-01-19. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

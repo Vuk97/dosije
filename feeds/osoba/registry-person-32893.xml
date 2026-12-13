@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-32893.xml</id>
+ <title>Досије: Далибор Радичевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-32893.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-32893" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32893/f71543fd</id>
+  <title>Функција или улога: Председник / Општина Алексинац. Именовао: Скупштина општине Алексинац.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32893-dalibor-radicevic" />
+  <summary type="text">Датум: 2024-07-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32893/c8bbe5f9</id>
+  <title>Функција или улога: Председник / Општина Алексинац. Именовао: Скупштина општине Алексинац.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32893-dalibor-radicevic" />
+  <summary type="text">Датум: 2020-08-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32893/616934a1</id>
+  <title>Нов извор: Имовина и функције: Dalibor Radičević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32893-dalibor-radicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32893/a5c082e0</id>
+  <title>Чланак у архиви: Posle nedolaska vlasti na sednicu o problemima poljoprivrednika, iz Opštine Aleksinac poručuju: „Razumemo ih, otvoreni smo za razgovor“</title>
+  <updated>2026-03-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/posle-nedolaska-vlasti-na-sednicu-o-problemima-poljoprivrednika-iz-opstine-aleksinac-porucuju-razumemo-ih-otvoreni-smo-za-razgovor/" />
+  <summary type="text">Датум: 2026-03-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-32893/823d6a00</id>
+  <title>Чланак у архиви: Izgorele kuće u Tešici kod Aleksinca, požar zahvatio i prugu</title>
+  <updated>2025-07-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izgorele-kuce-u-tesici-kod-aleksinca-pozar-zahvatio-i-prugu/" />
+  <summary type="text">Датум: 2025-07-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

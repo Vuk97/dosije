@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-sapic.xml</id>
+ <title>Досије: Александар Шапић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-sapic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-sapic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/842aadca</id>
+  <title>Нов извор: Oglasilo se tužilaštvo: Traže tri godine zatvora za Aleksandra Šapića</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/politika/286693/aleksandar-sapic-optuzen-za-nanosenje-teskih-telesnih-povreda-tuzilastvo-trazi-najmanje-tri-godine-zatvora/vest" />
+  <summary type="text">Датум: 2026-11-20. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/6590061e</id>
+  <title>Нов извор: Treće osnovno javno tužilaštvo u Beogradu podnelo optužni predlog protiv gradonačelnika Šapića</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063949/trece-osnovno-javno-tuzilastvo-u-beogradu-podnelo-optuzni-predlog-protiv-gradonacelnika-sapica.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: Ало.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/4c104c86</id>
+  <title>Функција или улога: Према Алу и Б92, Треће основно јавно тужилаштво у Београду поднело је оптужни предлог против њега као градоначелника Београда; оптужни предлог није пресуда.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063949/trece-osnovno-javno-tuzilastvo-u-beogradu-podnelo-optuzni-predlog-protiv-gradonacelnika-sapica.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: Ало.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/02c4ec5a</id>
+  <title>Функција или улога: Градоначелник Београда; изабрала га је Скупштина града, према огледалу регистра функционера.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6136-aleksandar-sapic" />
+  <summary type="text">Датум: 2024-06-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/0ceceda2</id>
+  <title>Функција или улога: Председник привременог органа Града Београда, према другом упису у огледалу регистра функционера. (до 2024-06-21)</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6136-aleksandar-sapic" />
+  <summary type="text">Датум: 2024-03-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/3f834edc</id>
+  <title>Функција или улога: Председник привременог органа Града Београда; именовала га је Влада, према огледалу регистра функционера. (до 2024-03-08)</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6136-aleksandar-sapic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/8dc4075f</id>
+  <title>Функција или улога: Градоначелник Београда; изабрала га је Скупштина града, према огледалу регистра функционера. (до 2023-10-30)</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6136-aleksandar-sapic" />
+  <summary type="text">Датум: 2022-06-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-sapic/726e43ee</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Šapić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6136-aleksandar-sapic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

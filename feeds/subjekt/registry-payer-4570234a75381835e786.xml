@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4570234a75381835e786.xml</id>
+ <title>Досије: Олимпијски комитет Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4570234a75381835e786.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-4570234a75381835e786" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/f38b4d5c</id>
+  <title>Чланак у архиви: Stojan Vujko podneo neopozivu ostavku na funkciju potpredsednika OKS</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/sport/ostali-sportovi/stojan-vujko-podneo-neopozivu-ostavku-na-funkciju-potpredsednika-oks-2026-11-23" />
+  <summary type="text">Датум: 2026-11-23. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/833d717c</id>
+  <title>Чланак у архиви: OKS SE OGLASIO SAOPŠTENJEM: Odbacujemo neosnovane navode Tekvondo asocijacije Srbije</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/sport/ostali-sportovi/1673174/olimpijski-komitet-srbije-tekvondo-sapostenje-najnovije-vesti" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/7ac322b3</id>
+  <title>Чланак у архиви: OKS odgovorio Tekvondo savezu: "Povucite neistinite navode!"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/sport/olimpizam/vesti/286708/odgovor-olimpijskog-komiteta-srbije-upucen-tekvondo-asocijaciji-srbije/vest" />
+  <summary type="text">Датум: 2026-11-20. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/e8cb6041</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Kovač</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36075-aleksandra-kovac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/999a96ae</id>
+  <title>Нов извор: Имовина и функције: Dejan Bojović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5026661-dejan-bojovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/f1e62b4d</id>
+  <title>Нов извор: Имовина и функције: Zoran Kalinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3329-zoran-kalinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/2a2e3b44</id>
+  <title>Нов извор: Имовина и функције: Dušan Mitić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19615-dusan-mitic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/c1937fa7</id>
+  <title>Чланак у архиви: Nova medalja stiže u Niš – tekvondoistkinja osvojila bronzu na EJOF-u</title>
+  <updated>2025-07-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nova-medalja-stize-u-nis-tekvondoistkinja-osvojila-bronzu-na-ejof-u/" />
+  <summary type="text">Датум: 2025-07-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/7b969ffe</id>
+  <title>Чланак у архиви: Zoran Pavić: U Srbiji nije bitno ni ko će biti premijer, a kamoli predsednik Olimpijskog komiteta</title>
+  <updated>2025-02-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zoran-pavic-u-srbiji-nije-bitno-ni-ko-ce-biti-premijer-a-kamoli-predsednik-olimpijskog-komiteta/" />
+  <summary type="text">Датум: 2025-02-08. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/93f88c35</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Zašto donacije sportskim savezima idu preko Novaka Nedića, a ne Ministarstva sporta</title>
+  <updated>2024-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-zasto-donacije-sportskim-savezima-idu-preko-novaka-nedica-a-ne-ministarstva-sporta/" />
+  <summary type="text">Датум: 2024-10-31. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4570234a75381835e786/4769a247</id>
+  <title>Чланак у архиви: CINS Info kviz #34 - 02.08.2024. - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2024-08-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-34-02-08-2024/" />
+  <summary type="text">Датум: 2024-08-02. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

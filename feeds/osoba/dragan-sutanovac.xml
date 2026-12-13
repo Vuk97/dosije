@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-sutanovac.xml</id>
+ <title>Досије: Драган Шутановац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-sutanovac.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-sutanovac" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/7a0ad7db</id>
+  <title>Функција или улога: Влада га и даље наводи као министра одбране у вести о најављеној посети Чешкој.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/83897/sutanovac-to-visit-czech-republic.php" />
+  <summary type="text">Датум: 2012-02-20. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/05a9c1a7</id>
+  <title>Нов извор: Sutanovac to visit Czech Republic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/83897/sutanovac-to-visit-czech-republic.php" />
+  <summary type="text">Датум: 2012-02-20. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/b5ac8e84</id>
+  <title>Функција или улога: Експозе и састав кабинета за нову владу наводе Драгана Шутановца за министра одбране и ДС за странку уз његово име.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/tekst/149349/ekspoze-mandatara-za-sastav-vlade-republike-srbije-mirka-cvetkovica.php" />
+  <summary type="text">Датум: 2008-07-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/236f6cc3</id>
+  <title>Нов извор: Експозе мандатара за састав Владе Републике Србије Мирка Цветковића</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/tekst/149349/ekspoze-mandatara-za-sastav-vlade-republike-srbije-mirka-cvetkovica.php" />
+  <summary type="text">Датум: 2008-07-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/c1ce7e7d</id>
+  <title>Функција или улога: Као министар одбране потписао је меморандум о учешћу Србије у војној вежби „Дунавска стража”.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/68939/sutanovac-potpisao-memorandum-o-ucescu-srbije-u-vojnoj-vezbi-dunavska-straza.php" />
+  <summary type="text">Датум: 2007-06-14. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/75d0731a</id>
+  <title>Нов извор: Шутановац потписао Меморандум о учешћу Србије у војној вежби Дунавска стража</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/68939/sutanovac-potpisao-memorandum-o-ucescu-srbije-u-vojnoj-vezbi-dunavska-straza.php" />
+  <summary type="text">Датум: 2007-06-14. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sutanovac/818bbe0b</id>
+  <title>Нов извор: Коначни резултати избора за народне посланике 2007</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/poslanici/2007/izbori%20parlament%202007.pdf" />
+  <summary type="text">Датум: 2007-02-13. Извор: Републичка изборна комисија.</summary>
+ </entry>
+</feed>

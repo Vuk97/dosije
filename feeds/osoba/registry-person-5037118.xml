@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5037118.xml</id>
+ <title>Досије: Дарко Дејовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5037118.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5037118" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037118/73ccebf9</id>
+  <title>Нов извор: Имовина и функције: Darko Dejović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037118-darko-dejovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5037118/62116afb</id>
+  <title>Чланак у архиви: Još dve gradske uprave u Nišu dobile zamenike načelnika – profesora fizičkog i inženjera građevinarstva</title>
+  <updated>2025-07-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jos-dve-gradske-uprave-u-nisu-dobile-zamenike-nacelnika-profesora-fizickog-i-inzenjera-gradjevinarstva/" />
+  <summary type="text">Датум: 2025-07-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

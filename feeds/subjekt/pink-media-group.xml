@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/pink-media-group.xml</id>
+ <title>Досије: Пинк медија група</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/pink-media-group.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/pink-media-group" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/b3868c8e</id>
+  <title>Чланак у архиви: Zet Suzane Mančić dobio značajnu funkciju na "Pinku": Penzionisani general i komandant potpisao ugovor sa Željkom Mitrovićem</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vip/zadruga/zet-suzane-mancic-dobio-znacajnu-funkciju-na-pinku-penzionisani-general-i-komandant-potpisao-ugovor-sa-zeljkom-mitrovicem-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/391f3e73</id>
+  <title>Чланак у архиви: Država tolerisala Pinku dug od skoro dva miliona evra</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/zeljko-mitrovic-pink-dug-porez/" />
+  <summary type="text">Датум: 2026-11-14. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/4244fa84</id>
+  <title>Функција или улога: РЕМ је уписао националну дозволу ТВ Пинк, важећу до 2030. године, и навео Жељка Митровића као власника 100 одсто удела.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rem.rs/sr-lat/registar-pruzalaca-medijskih-usluga/1702" />
+  <summary type="text">Датум: 2022-08-05. Извор: Regulatorno telo za elektronske medije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/6b11154a</id>
+  <title>Нов извор: Ukinut pritvor sinu Željka Mitrovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/1409684/Ukinut%2Bpritvor%2Bsinu%2B%C5%BDeljka%2BMitrovi%C4%87a.html" />
+  <summary type="text">Датум: 2013-10-04. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/c718ca25</id>
+  <title>Нов извор: Rat TV Pinka i Blica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Prenosimo/1373944/Rat%2BTV%2B%22Pinka%22%2Bi%2B%22Blica%22.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/7d45c5e6</id>
+  <title>Функција или улога: Током спора са Блицом након судара, Пинк је емитовао увредљиве фотомонтаже и прилоге о уредницима листа; Радиодифузна агенција је већ била упутила опомену и ра…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Prenosimo/1373944/Rat%2BTV%2B%22Pinka%22%2Bi%2B%22Blica%22.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/66b2c3a8</id>
+  <title>Функција или улога: Извештај Политике објављен у августу бележи јунско писмо Жељка Митровића против Драгана Ђиласа и емитовање скупова СНС-а као знаке приближавања СНС-у пре судар…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Prenosimo/1373944/Rat%2BTV%2B%22Pinka%22%2Bi%2B%22Blica%22.html" />
+  <summary type="text">Датум: 2013-06. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/ad7302ed</id>
+  <title>Функција или улога: СНС је поднела притужбу медијском регулатору, тврдећи да Пинк даје предност Демократској странци у изборном извештавању. То је страначка тврдња забележена у из…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/info/izbori2012/vesti?dd=10&amp;mm=04&amp;nav_id=599220&amp;version=print&amp;yyyy=2012" />
+  <summary type="text">Датум: 2012-04-10. Извор: Б92, пренос Бете.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/6dfb8d3f</id>
+  <title>Нов извор: SNS se žalila RRA na TV Pink</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/o/info/izbori2012/vesti?dd=10&amp;mm=04&amp;nav_id=599220&amp;version=print&amp;yyyy=2012" />
+  <summary type="text">Датум: 2012-04-10. Извор: Б92, пренос Бете.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/3897d651</id>
+  <title>Нов извор: TV Pink, registar pružalaca medijskih usluga</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rem.rs/sr-lat/registar-pruzalaca-medijskih-usluga/1702" />
+  <summary type="text">Датум није наведен. Извор: Regulatorno telo za elektronske medije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/pink-media-group/1ab60eec</id>
+  <title>Чланак у архиви: MN@: Zagrljaj za Vesića od Karleuše i Pinka</title>
+  <updated>2024-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/mn-zagrljaj-za-vesica-od-karleuse-i-pinka/" />
+  <summary type="text">Датум: 2024-11-06. Извор: nova-rs.</summary>
+ </entry>
+</feed>

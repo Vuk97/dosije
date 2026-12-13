@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/predsednistvo.xml</id>
+ <title>Досије: Председништво Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/predsednistvo.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/predsednistvo" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/38f23894</id>
+  <title>Чланак у архиви: Delić: Neko mora da snosi odgovornost zbog smanjenog obuhvata vakcinacije u Srbiji</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/delic-odgovornost-zbog-smanjenog-broja-vakcinacije-u-srbiji/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/456d08b4</id>
+  <title>Чланак у архиви: Gde je nestao patrijarh Porfirije</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/da-li-je-novac-koji-je-vlada-uplatila-spc-zavrsio-u-moskvi-preko-alta-banke/" />
+  <summary type="text">Датум: 2026-11-04. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/320976f8</id>
+  <title>Чланак у архиви: Pet dana od pobede Studentske liste: Šta je promenjeno?</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-izbori-promene-vlast/33887447.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/c4bd570a</id>
+  <title>Нов извор: Odloženo suđenje klanu Belivuk-Miljković zbog sprečenosti člana sudskog veća</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/odlozeno-sudjenje-klanu-belivuk-miljkovic-zbog-sprecenosti-clana-sudskog-veca/" />
+  <summary type="text">Датум: 2026-09-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/6e51e49c</id>
+  <title>Нов извор: Vučić: Nisam potpuno siguran da sam ja Oskar</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/vucic-nisam-potpuno-siguran-da-sam-ja-oskar/" />
+  <summary type="text">Датум: 2024-03-23. Извор: KRIK, reporting Vučić's TV Prva statement.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/6cdfebc0</id>
+  <title>Нов извор: Tužilaštvo potvrdilo pisanje KRIK-a, ali tvrdi da im policija nije dostavila dokaze</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/tuzilastvo-potvrdilo-pisanje-krik-a-tvrdi-da-im-policija-nije-dostavila-dokaze/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK, reporting the Organized Crime Prosecutor's Office response.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/5b0d5a62</id>
+  <title>Нов извор: Ninić: Tužilaštvo postaje servis za zaštitu predstavnika vlasti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/ninic-tuzilastvo-postaje-servis-za-zastitu-predstavnika-vlasti/" />
+  <summary type="text">Датум: 2022-06-07. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/d9b24a56</id>
+  <title>Нов извор: Belivukov iskaz: Vučić mi je tražio razne usluge</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/belivukov-iskaz-vucic-mi-je-trazio-razne-usluge/" />
+  <summary type="text">Датум: 2021-07-22. Извор: КРИК.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/2d147694</id>
+  <title>Нов извор: На челу Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/lat/predsednik/na-celu-srbije" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/cfb2dcf8</id>
+  <title>Чланак у архиви: Radnici Apoteke Beograd pitaju gde je novac koji im je Vučić obećao za kupovinu lekova</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnici-apoteke-beograd-pitaju-gde-je-novac-koji-im-je-vucic-obecao-za-kupovinu-lekova/" />
+  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/9c5382fc</id>
+  <title>Чланак у архиви: Ćacilend, NIS i firma koja je pomagala SNS-u | BIRN</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/milionski-ugovor-firme-koja-je-pomagala-sns-u/" />
+  <summary type="text">Датум: 2026-10-19. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/25b1f028</id>
+  <title>Чланак у архиви: Predsedništvo krije koga je Vučić pomilovao - KRIK</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/predsednistvo-krije-koga-je-vucic-pomilovao/" />
+  <summary type="text">Датум: 2026-10-16. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/853a1ff8</id>
+  <title>Чланак у архиви: Ispovest: Kako SNS organizuje batinaše i kupuje glasove | BIRN</title>
+  <updated>2026-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ispovest-clana-sns-a-kako-se-organizuju-i-placaju-sns-batinasi-i-kupuju-glasovi/" />
+  <summary type="text">Датум: 2026-10-13. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/453e7cec</id>
+  <title>Чланак у архиви: Svenarodni sabor od narodnih para?</title>
+  <updated>2025-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/svenarodni-sabor-od-narodnih-para/" />
+  <summary type="text">Датум: 2025-04-15. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/82395582</id>
+  <title>Чланак у архиви: Štimac počeo protest ispred Predsedništva - Bez Cenzure</title>
+  <updated>2024-11-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/vesti/drustvo/stimac-poceo-protest-ispred-predsednistva-od-24-casa-sa-2-zahteva" />
+  <summary type="text">Датум: 2024-11-30. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/c3f16599</id>
+  <title>Чланак у архиви: CINS Info kviz #37 - 23.08.2024.</title>
+  <updated>2024-08-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-37-23-08-2024/" />
+  <summary type="text">Датум: 2024-08-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/5d76b45e</id>
+  <title>Чланак у архиви: „Lečenje kompleksa oca preko svog sina, prestanite da ga više zovete dete“: Petar Bošković o snimcima sina predsednika Srbije i sukobu navijača u Nemačkoj</title>
+  <updated>2024-06-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/lecenje-kompleksa-oca-preko-svog-sina-prestanita-da-ga-vise-zovete-dete-petar-boskovic-o-snimcima-sina-predsednika-srbije-i-sukobu-navijaca-u-nemackoj/" />
+  <summary type="text">Датум: 2024-06-18. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/efbddd98</id>
+  <title>Чланак у архиви: Borci protiv malih hidroelektrana: Vučić nije ispunio obećanja data u septembru</title>
+  <updated>2020-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/borci-protiv-malih-hidroelektrana-vucic-nije-ispunio-obecanja-data-u-septembru/" />
+  <summary type="text">Датум: 2020-01-27. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/predsednistvo/b49c7566</id>
+  <title>Чланак у архиви: Malinari razgovarali s ministrom, bez protesta u ponedeljak</title>
+  <updated>2017-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a285659-Malinari-razgovarali-s-ministrom-nece-biti-protesta/" />
+  <summary type="text">Датум: 2017-07-23. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

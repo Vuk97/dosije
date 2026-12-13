@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3b986ee0222d3dc40885.xml</id>
+ <title>Досије: Градско веће града Београда</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3b986ee0222d3dc40885.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-3b986ee0222d3dc40885" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/6995a167</id>
+  <title>Нов извор: Имовина и функције: Oliver Glišić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1026-oliver-glisic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/5e8e51b2</id>
+  <title>Чланак у архиви: Može li vlast pritiscima da ugasi bunt prosvetnih radnika?</title>
+  <updated>2025-04-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/moze-li-vlast-pritiscima-da-ugasi-bunt-prosvetnih-radnika/" />
+  <summary type="text">Датум: 2025-04-04. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/4cd6acdd</id>
+  <title>Чланак у архиви: Koluvija prvi put stigao na suđenje iz svog doma</title>
+  <updated>2021-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluvija-prvi-put-stigao-na-sudjenje-iz-svog-doma/" />
+  <summary type="text">Датум: 2021-09-29. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/34b4024c</id>
+  <title>Чланак у архиви: Koluvijini advokati nisu došli na sud, suđenje za „Jovanjicu“ odloženo</title>
+  <updated>2021-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluvijini-advokati-nisu-dosli-na-sud-sudjenje-za-jovanjicu-odlozeno/" />
+  <summary type="text">Датум: 2021-03-24. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/c7ab1a34</id>
+  <title>Чланак у архиви: Određen pritvor pripadnicima MUP-a i BIA-e u slučaju „Jovanjica“</title>
+  <updated>2020-07-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odredjen-pritvor-pripadnicima-mup-a-i-bia-e-uhapsenim-u-slucaju-jovanjica/" />
+  <summary type="text">Датум: 2020-07-03. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b986ee0222d3dc40885/c6471dc8</id>
+  <title>Чланак у архиви: Koluviji i njegovim saradnicima iz „Jovanjice“ produžen pritvor</title>
+  <updated>2020-04-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluviji-i-saradnicima-iz-jovanjice-produzen-pritvor/" />
+  <summary type="text">Датум: 2020-04-14. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

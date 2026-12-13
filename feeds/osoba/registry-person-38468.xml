@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-38468.xml</id>
+ <title>Досије: Бојана Симовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-38468.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-38468" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38468/b6075115</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38468-bojana-simovic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38468/cbb5a710</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Бранко Миљковић", Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38468-bojana-simovic" />
+  <summary type="text">Датум: 2013-10-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38468/6e686319</id>
+  <title>Нов извор: Имовина и функције: Bojana Simović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38468-bojana-simovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38468/5cc4d1af</id>
+  <title>Чланак у архиви: Novi-stari direktori na čelu Centra za socijalni rad i Apotekarske ustanove u Nišu</title>
+  <updated>2025-04-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-stari-direktori-na-celu-centra-za-socijalni-rad-i-apotekarske-ustanove-u-nisu/" />
+  <summary type="text">Датум: 2025-04-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

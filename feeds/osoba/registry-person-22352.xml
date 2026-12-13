@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22352.xml</id>
+ <title>Досије: Небојша Зеленовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22352.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22352" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/30ea519a</id>
+  <title>Функција или улога: Одборник / Скупштина града Шапца. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22352-nebojsa-zelenovic" />
+  <summary type="text">Датум: 2024-01-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/c00a9900</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22352-nebojsa-zelenovic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/1dc05414</id>
+  <title>Нов извор: Имовина и функције: Nebojša Zelenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22352-nebojsa-zelenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/187b8319</id>
+  <title>Чланак у архиви: Zašto opozicija traži ponavljanje izbora u Šapcu?</title>
+  <updated>2023-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zasto-opozicija-trazi-ponavljanje-izbora-u-sapcu/" />
+  <summary type="text">Датум: 2023-12-22. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/a632a831</id>
+  <title>Чланак у архиви: Novi opozicioni blok: Da li su oni rešenje koje Srbija čeka</title>
+  <updated>2020-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/novi-opozicioni-blok-da-li-su-oni-resenje-koje-srbija-ceka/" />
+  <summary type="text">Датум: 2020-11-16. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22352/3bfdb4ce</id>
+  <title>Чланак у архиви: Japanski Jazaki otvorio fabriku u Šapcu</title>
+  <updated>2017-09-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a330641-Japanski-Jazaki-otvorio-fabriku-u-Sapcu/" />
+  <summary type="text">Датум: 2017-09-26. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1806.xml</id>
+ <title>Досије: Висока техничка школа струковних студија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1806.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1806" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1806/96a099c9</id>
+  <title>Нов извор: Имовина и функције: Srđan Borjanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5023807-srdjan-borjanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1806/27bd953a</id>
+  <title>Нов извор: Имовина и функције: Kristijan Kadarjan</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004027-kristijan-kadarjan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1806/277b3963</id>
+  <title>Нов извор: Имовина и функције: Klementina Rice Majer</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032201-klementina-rice-majer" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1806/871a1c7b</id>
+  <title>Чланак у архиви: Uložene milijarde, a Palićko jezero i dalje prljavo</title>
+  <updated>2021-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/ulozene-milijarde-a-palicko-jezero-i-dalje-prljavo/" />
+  <summary type="text">Датум: 2021-09-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

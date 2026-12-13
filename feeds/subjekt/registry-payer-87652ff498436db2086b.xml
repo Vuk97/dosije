@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-87652ff498436db2086b.xml</id>
+ <title>Досије: Републичка радиодифузна агенција</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-09T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-87652ff498436db2086b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-87652ff498436db2086b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/d11da126</id>
+  <title>Чланак у архиви: Predavanje o radu REM-a u SANU</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/vise-od-dve-decenije-sporova-i-kontroverzi-predavanje-o-radu-rem-a-u-sanu/" />
+  <summary type="text">Датум: 2026-11-09. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/5e19c6af</id>
+  <title>Чланак у архиви: PROMENA NA ČELU RTV: Goran Karadžić podneo ostavku na mesto generalnog direktora</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/promena-na-celu-rtv-goran-karadzic-podneo-ostavku-na-mesto-generalnog-direktora/" />
+  <summary type="text">Датум: 2026-10-30. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/d69d08c3</id>
+  <title>Нов извор: Имовина и функције: Prvoslav Perić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1075-prvoslav-peric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/b1c3adfc</id>
+  <title>Нов извор: Имовина и функције: Nenad Cekić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1276-nenad-cekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/13b81d6a</id>
+  <title>Нов извор: Имовина и функције: Božidar Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9601-bozidar-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/10b818b1</id>
+  <title>Нов извор: Имовина и функције: Slobodan Veljković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9604-slobodan-veljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-87652ff498436db2086b/77368676</id>
+  <title>Чланак у архиви: Boris Labudović predsednik Upravnog odbora RTV - Autonomija</title>
+  <updated>2009-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/boris-labudovic-predsednik-upravnog-odbora-rtv/" />
+  <summary type="text">Датум: 2009-02-13. Извор: autonomija-newsroom.</summary>
+ </entry>
+</feed>

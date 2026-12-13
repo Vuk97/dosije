@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/istinomer-newsroom.xml</id>
+ <title>Досије: Истиномер</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/istinomer-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/istinomer-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/istinomer-newsroom/95588af0</id>
+  <title>Нов извор: Sinu Željka Mitrovića 12 meseci kućnog zatvora, otac nastradale i tužilaštvo najavljuju žalbu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vesti.istinomer.rs/vesti/2019/07/03/sinu-zeljka-mitrovica-12-meseci-kucnog-zatvora-otac-nastradale-i-tuzilastvo-najavljuju-zalbu/" />
+  <summary type="text">Датум: 2019-07-03. Извор: Истиномер, пренос извештаја Н1 и Раскрикавања.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/istinomer-newsroom/74a00632</id>
+  <title>Нов извор: Pink ima sva prava da me podržava</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/pink-ima-sva-prava-da-me-podrzava/" />
+  <summary type="text">Датум: 2016-02-08. Извор: Istinomer.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/istinomer-newsroom/139c09ac</id>
+  <title>Нов извор: Beli i crni medijski perjanici, automedijska i autonovinarska cenzura</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/beli-i-crni-medijski-perjanici-automedijska-i-autonovinarska-cenzura/" />
+  <summary type="text">Датум: 2015-05-28. Извор: Istinomer, analysis by BIRODI director Zoran Gavrilović.</summary>
+ </entry>
+</feed>

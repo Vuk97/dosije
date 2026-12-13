@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23227.xml</id>
+ <title>Досије: Владица Димитров</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23227.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23227" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/ded8ae41</id>
+  <title>Функција или улога: Председник / Општина Димитровград. Именовао: Скупштина општине Димитровград.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23227-vladica-dimitrov" />
+  <summary type="text">Датум: 2024-01-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/f3d7be6b</id>
+  <title>Функција или улога: Председник привременог органа / Општина Димитровград. Именовао: Скупштина општине Димитровград.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23227-vladica-dimitrov" />
+  <summary type="text">Датум: 2023-10-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/bced4def</id>
+  <title>Функција или улога: Председник / Општина Димитровград. Именовао: Скупштина општине Димитровград.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23227-vladica-dimitrov" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/7e8c280a</id>
+  <title>Нов извор: Имовина и функције: Vladica Dimitrov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23227-vladica-dimitrov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/ebb217f2</id>
+  <title>Чланак у архиви: U planu gradnja Data centra kod Dimitrovgrada, iz Opštine tvrde da neće biti ugrožena životna sredina</title>
+  <updated>2026-05-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-planu-gradnja-data-centra-kod-dimitrovgrada-iz-opstine-tvrde-da-nece-biti-ugrozena-zivotna-sredina/" />
+  <summary type="text">Датум: 2026-05-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23227/1a2c9436</id>
+  <title>Чланак у архиви: People Brought to SNS Rally by Vehicles of State Institutions</title>
+  <updated>2023-06-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/people-brought-to-sns-rally-by-vehicles-of-state-institutions/" />
+  <summary type="text">Датум: 2023-06-01. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

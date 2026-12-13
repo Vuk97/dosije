@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-27684.xml</id>
+ <title>Досије: Жељко Продановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-27684.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-27684" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27684/8a030855</id>
+  <title>Нов извор: Имовина и функције: Željko Prodanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27684-zeljko-prodanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27684/55bd9c7e</id>
+  <title>Чланак у архиви: Fight against Corruption: Spectacle on Camera, Silence in Courtrooms</title>
+  <updated>2016-06-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/fight-against-corruption-spectacle-on-camera-silence-in-courtrooms/" />
+  <summary type="text">Датум: 2016-06-02. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

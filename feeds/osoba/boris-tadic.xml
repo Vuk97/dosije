@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/boris-tadic.xml</id>
+ <title>Досије: Борис Тадић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/boris-tadic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/boris-tadic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/boris-tadic/378a445b</id>
+  <title>Функција или улога: Председник Републике Србије; поново је изабран 2008. године. (до 2012-04-05)</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум: 2004-07-11. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/boris-tadic/8164d0fa</id>
+  <title>Функција или улога: Председник Републике наводи његово чланство у Демократској странци од 1990, функцију потпредседника странке 2000-2004, председника 2004-2013 и одлазак почетком…</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум: 1990. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/boris-tadic/8ab5bc46</id>
+  <title>Нов извор: На челу Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+</feed>

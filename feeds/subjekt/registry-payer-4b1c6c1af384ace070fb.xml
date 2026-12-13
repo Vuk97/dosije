@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4b1c6c1af384ace070fb.xml</id>
+ <title>Досије: Прва нишка гимназија "Стеван Сремац" у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4b1c6c1af384ace070fb.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-4b1c6c1af384ace070fb" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4b1c6c1af384ace070fb/29e77617</id>
+  <title>Нов извор: Имовина и функције: Radmila Stoiljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043634-radmila-stoiljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4b1c6c1af384ace070fb/53ab2c02</id>
+  <title>Чланак у архиви: Podrška učenicima i profesorima niškog „Sremca“ – okupljanje u dvorištu škole i blokada ulice</title>
+  <updated>2025-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/podrska-ucenicima-i-profesorima-niskog-sremca-okupljanje-u-dvoristu-skole-i-blokada-ulice/" />
+  <summary type="text">Датум: 2025-09-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

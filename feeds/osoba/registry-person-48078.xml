@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-48078.xml</id>
+ <title>Досије: Тиосав Јанковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-48078.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-48078" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48078/e42a1291</id>
+  <title>Функција или улога: Према РСЕ и НС Репортеру, указом в. д. председника Републике одређен је да као заступник обавља дужност начелника Генералштаба до постављења новог начелника; д…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/general-mojsilovic-penzija-vojska-srbije/33899476.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48078/655b5f3c</id>
+  <title>Нов извор: Опроштај генерала Мојсиловића</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/oprostaj-generala-mojsilovica-ponosan-sam-na-rezultate-koje-smo-zajedno-ostvarili-sluzeci-otadzbini/" />
+  <summary type="text">Датум: 2026-11-16. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48078/3402f2a2</id>
+  <title>Нов извор: Пензионисан начелник Генералштаба Војске Србије</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/general-mojsilovic-penzija-vojska-srbije/33899476.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48078/058774fd</id>
+  <title>Нов извор: Имовина и функције: Tiosav Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48078-tiosav-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

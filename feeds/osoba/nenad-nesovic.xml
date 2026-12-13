@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/nenad-nesovic.xml</id>
+ <title>Досије: Ненад Нешовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/nenad-nesovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/nenad-nesovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nenad-nesovic/fb4b4107</id>
+  <title>Нов извор: Директор ВБА Ђуро Јованић пензионисан на лични захтев</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/direktor-vba-djuro-jovanic-penzionisan-na-licni-zahtev-ana-brnabic-imenovala-njegovog-naslednika/" />
+  <summary type="text">Датум: 2026-11-17. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nenad-nesovic/e967522c</id>
+  <title>Нов извор: Пензионисан шеф ВБА</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/penzionisan-sef-vba-naslednik-duro-jovanic/" />
+  <summary type="text">Датум: 2026-11-17. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/nenad-nesovic/3b4b24b3</id>
+  <title>Функција или улога: Према НС Репортеру, који преноси Радар, в. д. председника Републике именовала га је за директора ВБА на место Ђура Јованића.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/direktor-vba-djuro-jovanic-penzionisan-na-licni-zahtev-ana-brnabic-imenovala-njegovog-naslednika/" />
+  <summary type="text">Датум: 2026-11-16. Извор: НС Репортер.</summary>
+ </entry>
+</feed>

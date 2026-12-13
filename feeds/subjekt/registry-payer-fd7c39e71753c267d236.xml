@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fd7c39e71753c267d236.xml</id>
+ <title>Досије: Општа болница Нови Пазар</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-03T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-fd7c39e71753c267d236.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-fd7c39e71753c267d236" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/6ded7491</id>
+  <title>Чланак у архиви: BOLNICA U NOVOM PAZARU O TRAGEDIJI: Formirana komisija utvrđuje okolnosti pod kojima je preminulo novorođenčeta u 40. nedelji</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/bolnica-u-novom-pazaru-o-tragediji-formirana-komisija-utvrdjuje-okolnosti-pod-kojima-je-preminulo-novorodjenceta-u-40-nedelji/" />
+  <summary type="text">Датум: 2026-11-03. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/eb5f9c6b</id>
+  <title>Нов извор: Имовина и функције: Edin Numanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029289-edin-numanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/217690c9</id>
+  <title>Нов извор: Имовина и функције: Ervin Ćorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38316-ervin-corovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/d1634477</id>
+  <title>Нов извор: Имовина и функције: Milan Knežević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3190-milan-knezevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/134c8b24</id>
+  <title>Нов извор: Имовина и функције: Meho Mahmutović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/284-meho-mahmutovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-fd7c39e71753c267d236/da614510</id>
+  <title>Чланак у архиви: Novi Pazar dobija Kliničko bolnički centar, radovi u toku</title>
+  <updated>2024-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/novi-pazar-dobija-klinicko-bolnicki-centar-radovi-u-toku/" />
+  <summary type="text">Датум: 2024-05-07. Извор: nova-rs.</summary>
+ </entry>
+</feed>

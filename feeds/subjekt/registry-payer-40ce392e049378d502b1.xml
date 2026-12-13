@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-40ce392e049378d502b1.xml</id>
+ <title>Досије: ЈКП Хигијена Панчево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-40ce392e049378d502b1.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-40ce392e049378d502b1" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/1a9c58d9</id>
+  <title>Чланак у архиви: Grad Smederevo: Odvoz nagomilanog otpada počinje u sredu, potpisan ugovor sa firmom "FCC EKO"</title>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/grad-smederevo-odvoz-nagomilanog-otpada-pocinje-u-sredu-potpisan-ugovor-sa-firmom-fcc-eko/" />
+  <summary type="text">Датум: 2026-11-24. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/b3cc9ac0</id>
+  <title>Нов извор: Имовина и функције: Bogdan Savić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42527-bogdan-savic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/93e51bd0</id>
+  <title>Нов извор: Имовина и функције: Boban Đurđev</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036730-boban-djurdjev" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/8608d7c4</id>
+  <title>Нов извор: Имовина и функције: Nada Milanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40280-nada-milanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/34c099e0</id>
+  <title>Нов извор: Имовина и функције: Mišo Marković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42578-miso-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/b18d43ad</id>
+  <title>Нов извор: Имовина и функције: Jelena Novakov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4360-jelena-novakov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/2a519f6d</id>
+  <title>Нов извор: Имовина и функције: Vesna Paraušić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21488-vesna-parausic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/117433db</id>
+  <title>Нов извор: Имовина и функције: Nada Berkuljan</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10280-nada-berkuljan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-40ce392e049378d502b1/05222790</id>
+  <title>Нов извор: Имовина и функције: Dragan Katuca</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4015-dragan-katuca" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

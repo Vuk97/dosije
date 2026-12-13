@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b4be9a32c81ded2f5621.xml</id>
+ <title>Досије: Народни музеј у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b4be9a32c81ded2f5621.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-b4be9a32c81ded2f5621" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b4be9a32c81ded2f5621/c6a5f822</id>
+  <title>Нов извор: Имовина и функције: Bojana Borić-Brešković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14294-bojana-boric-breskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b4be9a32c81ded2f5621/3eeddd0d</id>
+  <title>Чланак у архиви: Južne vesti u Top 5 najboljih informativnih sajtova u Srbiji</title>
+  <updated>2026-02-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/juzne-vesti-medju-najboljim-informativnim-sajtovima-u-srbiji/" />
+  <summary type="text">Датум: 2026-02-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b4be9a32c81ded2f5621/ffcb4a7b</id>
+  <title>Чланак у архиви: Arheološko nalazište Pločnik dato na upravljanje prokupačkom Muzeju</title>
+  <updated>2026-02-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/arheolosko-nalaziste-plocnik-dato-na-upravljanje-prokupackom-muzeju/" />
+  <summary type="text">Датум: 2026-02-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

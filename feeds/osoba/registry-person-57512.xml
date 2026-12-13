@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-57512.xml</id>
+ <title>Досије: Славко Симић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-57512.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-57512" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/9f9e5c1b</id>
+  <title>Чланак у архиви: Simić: Mehanizacija ponovo u selu Dren, ko je utvrdio šta je javni interes koji opravdava eksproprijaciju?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/simic-mehanizacija-ponovo-u-selu-dren-ko-je-utvrdio-da-je-eksproprijacija-imovine" />
+  <summary type="text">Датум: 2026-11-19. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/1b15f446</id>
+  <title>Функција или улога: Члан Савета / Факултет за спорт и физичко васпитање – Лепосавић. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57512-slavko-simic" />
+  <summary type="text">Датум: 2019-11-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/1a5132ae</id>
+  <title>Нов извор: Имовина и функције: Slavko Simić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57512-slavko-simic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/fd910af8</id>
+  <title>Чланак у архиви: Agencija pokrenula postupak protiv Gorana Rakića i još dva srpska funkcionera sa Kosova</title>
+  <updated>2020-07-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-pokrenula-postupak-protiv-gorana-rakica-i-jos-dva-srpska-funkcionera-sa-kosova/" />
+  <summary type="text">Датум: 2020-07-27. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/b22d7168</id>
+  <title>Чланак у архиви: Agencija pokreće postupak protiv šest funkcionera zaposlenih na Kosovu</title>
+  <updated>2020-05-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-pokrece-postupak-protiv-sest-funkcionera-zaposlenih-na-kosovu/" />
+  <summary type="text">Датум: 2020-05-28. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57512/e56e7ff2</id>
+  <title>Чланак у архиви: Serbian Officials in Kosovo Do Not Report Property and Income According to Serbian Law</title>
+  <updated>2020-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/serbian-officials-in-kosovo-do-not-report-property-and-income-according-to-serbian-law/" />
+  <summary type="text">Датум: 2020-05-27. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

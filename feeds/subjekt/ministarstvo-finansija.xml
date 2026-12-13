@@ -269,13 +269,6 @@
   <summary type="text">Датум: 2026-11-18. Извор: rfe-newsroom.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/71528719</id>
-  <title>Чланак у архиви: MOL NAPREDUJE KA PREUZIMANJU NIS-A: Počele pripreme za regulatorna odobrenja i plaćanje kupoprodajne cene</title>
-  <updated>2026-11-18T00:00:00Z</updated>
-  <link rel="alternate" href="https://nsreporter.rs/2026/11/mol-napreduje-ka-preuzimanju-nis-a-pocele-pripreme-za-regulatorna-odobrenja-i-placanje-kupoprodajne-cene/" />
-  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/f1c9ec53</id>
   <title>Чланак у архиви: Insajder: OFAC dao dozvolu NIS-u da proda imovinu u Bugarskoj i Rumuniji</title>
   <updated>2026-11-17T00:00:00Z</updated>
@@ -295,13 +288,6 @@
   <updated>2026-11-17T00:00:00Z</updated>
   <link rel="alternate" href="https://nsreporter.rs/2026/11/drzava-preduzima-mere-zbog-postanske-stedionice-vlada-ce-ponuditi-prevremeni-otkup-drzavnih-obveznica/" />
   <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/98d1aff0</id>
-  <title>Чланак у архиви: Sindikati odbili povećanje minimalne plate u FBiH od 3,5 posto: "To je uvreda i podstrek radnicima da odlaze"</title>
-  <updated>2026-11-17T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/sindikati-odbili-povecanje-minimalne-plate-u-fbih-od-35-posto-to-je-uvreda-i-podstrek-radnicima-da-odlaze/" />
-  <summary type="text">Датум: 2026-11-17. Извор: n1-bih.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/935884df</id>
@@ -358,5 +344,19 @@
   <updated>2026-11-13T00:00:00Z</updated>
   <link rel="alternate" href="https://nsreporter.rs/2026/11/saopstenje-ministarstva-finansija-tvrdnje-o-oduzimanju-penzija-su-potpuna-izmisljotina-isplate-teku-redovno-iz-budzeta-i-fonda-pio/" />
   <summary type="text">Датум: 2026-11-13. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/a5200fd2</id>
+  <title>Чланак у архиви: SL: Ko podmeće lažne dokumente o oduzimanju penzija</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/dokument-pretnja-oduzimanje-penzija-zatvorske-kazne-studentska-lista/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministarstvo-finansija/e1d9f076</id>
+  <title>Чланак у архиви: Kraj kredita za mlade? Banke obustavljaju prijem zahteva, dalja sudbina programa nepoznata</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/kraj-kredita-za-mlade-banke-obustavljaju-prijem-zahteva-dalja-sudbina-programa-nepoznata/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
  </entry>
 </feed>

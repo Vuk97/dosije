@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4497.xml</id>
+ <title>Досије: Општина Пријепоље</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4497.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4497" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/aa5d0d62</id>
+  <title>Чланак у архиви: Potpuna obustava saobraćaja na važnom državnom putu u Srbiji: Evo koje deonice se zatvaraju i kuda vozači mogu da zaobiđu radove</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/drustvo/potpuna-obustava-saobracaja-na-vaznom-drzavnom-putu-u-srbiji-evo-koje-deonice-se-zatvaraju-i-kuda-vozaci-mogu-da-zaobidu-radove-2026-11-21" />
+  <summary type="text">Датум: 2026-11-21. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/8d52221e</id>
+  <title>Чланак у архиви: DEONICA PUTA PRIJEPOLJE-JABUKA: Od 24. do 27. novembra zatvorena za saobraćaj</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/srbija/vesti/1673411/prijepolje-jabuka-put" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/804c6b45</id>
+  <title>Чланак у архиви: Vozači, oprez: Od utorka potpuna obustava saobraćaja na putu Prijepolje-Jabuka</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/vozaci-oprez-od-utorka-potpuna-obustava-saobracaja-na-putu-prijepolje-jabuka" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/7910a727</id>
+  <title>Чланак у архиви: Potpuna obustava saobraćaja na ovoj deonici: Evo kojim putem mogu putnička vozila!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17065154/potpuna-obustava-saobracaja-na-ovoj-deonici-evo-kojim-putem-mogu-putnicka-vozila.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/5ea4e269</id>
+  <title>Чланак у архиви: Vozači, oprez: Deonica puta Jabuka - Prijepolje biće potpuno zatvorena narednih dana</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437193-vozaci-oprez-put-jabuka-prijepolje-bice-potpuno-zatvoren-narednih-dana" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/ff323d59</id>
+  <title>Нов извор: Имовина и функције: Stanko Kijanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42120-stanko-kijanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/f8e67b12</id>
+  <title>Нов извор: Имовина и функције: Branka Radulović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45425-branka-radulovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/f51de236</id>
+  <title>Нов извор: Имовина и функције: Enis Memišahović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47553-enis-memisahovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/eb192f09</id>
+  <title>Нов извор: Имовина и функције: Njegoš Janjušević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013606-njegos-janjusevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/d7521762</id>
+  <title>Нов извор: Имовина и функције: Miodrag Ćubić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006159-miodrag-cubic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/cf965aa4</id>
+  <title>Нов извор: Имовина и функције: Drago Popadić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47959-drago-popadic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/840fcfe8</id>
+  <title>Нов извор: Имовина и функције: Dino Bašović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5028812-dino-basovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/159dce4d</id>
+  <title>Нов извор: Имовина и функције: Muhamed Bašić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45266-muhamed-basic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/139dcb27</id>
+  <title>Нов извор: Имовина и функције: Sabira Hadžiavdić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45264-sabira-hadziavdic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/0a993fce</id>
+  <title>Нов извор: Имовина и функције: Samira Ćosović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45249-samira-cosovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/049b74f3</id>
+  <title>Нов извор: Имовина и функције: Elvin Banjica</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45277-elvin-banjica" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/be07908c</id>
+  <title>Нов извор: Имовина и функције: Mersid Mekić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15628-mersid-mekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/8ef0abf6</id>
+  <title>Нов извор: Имовина и функције: Zoran Despotović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26718-zoran-despotovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/6376ec4e</id>
+  <title>Чланак у архиви: Influenser u kampanji za diktatora</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/ima-li-sns-jos-neko-novo-lice-osim-vucica/" />
+  <summary type="text">Датум: 2026-10-16. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4497/b418b41b</id>
+  <title>Чланак у архиви: NUNS: Jun – ozbiljne pretnje novinarima i novinarkama i novi pritisci na medijske slobode</title>
+  <updated>2026-05-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/nuns-jun-ozbiljne-pretnje-novinarima-i-novinarkama-i-novi-pritisci-na-medijske-slobode-40834" />
+  <summary type="text">Датум: 2026-05-06. Извор: glas-zajecara.</summary>
+ </entry>
+</feed>

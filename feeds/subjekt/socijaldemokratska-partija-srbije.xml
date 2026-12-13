@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/socijaldemokratska-partija-srbije.xml</id>
+ <title>Досије: Социјалдемократска партија Србије (СДПС)</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/socijaldemokratska-partija-srbije.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/socijaldemokratska-partija-srbije" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/socijaldemokratska-partija-srbije/6865bf64</id>
+  <title>Чланак у архиви: Uz koga su sada manjinske stranke</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/manjinske-stranke-srbija-sns-vlast-studentska-lista/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/socijaldemokratska-partija-srbije/867ac9d7</id>
+  <title>Нов извор: 20. седница Републичке изборне комисије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/vest/680975/20-sednica-republicke-izborne-komisije.php" />
+  <summary type="text">Датум: 2026-09-15. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/socijaldemokratska-partija-srbije/5a3fe098</id>
+  <title>Нов извор: Љајић више није председник СДПС, на челу странке Југ Радивојевић</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/politika/%C2%A0ljajic-vise-nije-predsednik-sdps-na-celu-stranke-jug-radivojevic_1733359.html" />
+  <summary type="text">Датум: 2026-08-02. Извор: Радио-телевизија Војводине, пренето од Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/socijaldemokratska-partija-srbije/fafc6463</id>
+  <title>Чланак у архиви: Izborne liste pod lupom: Ko stoji iza njih | BIRN</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/izborne-liste-pod-lupom-ko-stoji-iza-njih/" />
+  <summary type="text">Датум: 2026-10-21. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

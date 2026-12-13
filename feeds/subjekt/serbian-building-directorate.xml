@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbian-building-directorate.xml</id>
+ <title>Досије: Грађевинска дирекција Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbian-building-directorate.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbian-building-directorate" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-building-directorate/5f35a905</id>
+  <title>Чланак у архиви: Obradović i Radonjić reagovali na odgovor direktora EXPO: Jerinić čas jeste, čas nije nadležan</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/obradovic-i-radonjic-reagovali-na-odgovor-direktora-expo-jerinic-cas-jeste-cas-nije-nadlezan/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-building-directorate/c6e90895</id>
+  <title>Чланак у архиви: Danilo Jerinić, direktor kompanije "EXPO 2027": "Obavljamo aktivnosti u okviru jasno definisanih nadležnosti, dokumentacija o javnim nabavkama dostupna svima"</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/danilo-jerinic-direktor-kompanije-expo-2027-obavljamo-aktivnosti-u-okviru-jasno/m8bmk58" />
+  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-building-directorate/86365e22</id>
+  <title>Чланак у архиви: Šurlanova posla</title>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/nebojsa-surlan-i-njegova-posla/" />
+  <summary type="text">Датум: 2026-11-01. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbian-building-directorate/4eecb301</id>
+  <title>Нов извор: Baza podataka: U čije ruke ide novac za EXPO</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/baza-podataka-u-cije-ruke-ide-novac-za-expo/" />
+  <summary type="text">Датум: 2026-06-22. Извор: CINS.</summary>
+ </entry>
+</feed>

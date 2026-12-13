@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-36411.xml</id>
+ <title>Досије: Владан Стојановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-36411.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-36411" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/7ec13cb9</id>
+  <title>Функција или улога: В.Д. Директора / ЈП "Градска стамбена агенција" Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36411-vladan-stojanovic" />
+  <summary type="text">Датум: 2021-10-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/1d355bd3</id>
+  <title>Нов извор: Имовина и функције: Vladan Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36411-vladan-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/03dfdd2e</id>
+  <title>Чланак у архиви: Odlazak Đorđevića, povratak Lovića – predloženi novi rukovodioci niške „Tržnice“ i Gradske stambene agencije</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odlazak-djordjevica-povratak-lovica-predlozeni-novi-rukovodioci-niske-trznice-i-gradske-stambene-agencije/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/29a459f5</id>
+  <title>Чланак у архиви: SSP: Zašto niška GSA nema svoje stručnjake nego angažuje firmu povezanu s tragedijom u Novom Sadu</title>
+  <updated>2025-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/ssp-zasto-niska-gsa-nema-svoje-strucnjake-nego-angazuje-firmu-povezanu-s-tragedijom-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-09-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/67fd2c31</id>
+  <title>Чланак у архиви: Niško javno preduzeće za nadzor angažuje firmu koja je projektovala radove na Železničkoj stanici u Novom Sadu</title>
+  <updated>2025-09-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/nisko-javno-preduzece-za-nadzor-angazuje-firmu-koja-je-projektovala-radove-na-zeleznickoj-stanici-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-09-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36411/6ee0e56a</id>
+  <title>Чланак у архиви: Niška Gradska stambena agencija diže kredit za izgradnju „socijalnih stanova“ na Ledenoj steni</title>
+  <updated>2025-04-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niska-gradska-stambena-agencija-dize-kredit-za-izgradnju-socijalnih-stanova-na-ledenoj-steni/" />
+  <summary type="text">Датум: 2025-04-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

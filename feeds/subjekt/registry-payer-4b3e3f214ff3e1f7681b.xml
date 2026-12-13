@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4b3e3f214ff3e1f7681b.xml</id>
+ <title>Досије: Градска управа града Крагујевца</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-05T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4b3e3f214ff3e1f7681b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-4b3e3f214ff3e1f7681b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4b3e3f214ff3e1f7681b/ce90da51</id>
+  <title>Чланак у архиви: Javna rasprava o budžetu grada Kragujevca za 2027. godinu do 12. novembra</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/politika/javna-rasprava-o-budzetu-grada-kragujevca-za-2027-godinu-do-12-novembra/mxhndcl" />
+  <summary type="text">Датум: 2026-11-05. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4b3e3f214ff3e1f7681b/d0d68df3</id>
+  <title>Нов извор: Имовина и функције: Zorica Đorić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006790-zorica-djoric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4b3e3f214ff3e1f7681b/62d3a232</id>
+  <title>Нов извор: Имовина и функције: Ivana Ćupić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006788-ivana-cupic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

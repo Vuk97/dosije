@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4828.xml</id>
+ <title>Досије: Ада Циганлија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-02T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4828.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4828" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4828/b40fd1d3</id>
+  <title>Чланак у архиви: Don Kihot sa Velikog ratnog ostrva</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/don-kihot-sa-velikog-ratnog-ostrva/" />
+  <summary type="text">Датум: 2026-11-02. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4828/ea27f7a3</id>
+  <title>Нов извор: Имовина и функције: Dejan Tadić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36187-dejan-tadic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4828/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

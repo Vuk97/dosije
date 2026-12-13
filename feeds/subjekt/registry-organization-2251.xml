@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2251.xml</id>
+ <title>Досије: Апотека "Београд"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-10T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2251.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2251" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/87869237</id>
+  <title>Чланак у архиви: Zaposleni u Apoteci Beograd traže da ih preuzme Republički fond za zdravstveno osiguranje</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/zaposleni-u-apoteci-beograd-traze-da-ih-preuzme-republicki-fond-za-zdravstveno-osiguranje/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/f8eaf840</id>
+  <title>Нов извор: Имовина и функције: Nedeljko Karakaš</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45409-nedeljko-karakas" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/b2bb9d7e</id>
+  <title>Нов извор: Имовина и функције: Dejan Dragutinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40927-dejan-dragutinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/22158aef</id>
+  <title>Нов извор: Имовина и функције: Vukašin Kuzmanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52219-vukasin-kuzmanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/ac15facb</id>
+  <title>Нов извор: Имовина и функције: Tatjana Mikić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23651-tatjana-mikic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/4ca76687</id>
+  <title>Нов извор: Имовина и функције: Marko Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6337-marko-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/06d91ef3</id>
+  <title>Нов извор: Имовина и функције: Nikola Prelević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/ebadb407</id>
+  <title>Чланак у архиви: Radnicima Apoteke Beograd ponovo se duguju plate: Posle isplate starih dugovanja, neisplaćene još dve zarade</title>
+  <updated>2026-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnicima-apoteke-beograd-ponovo-se-duguju-plate-posle-isplate-starih-dugovanja-neisplacene-jos-dve-zarade/" />
+  <summary type="text">Датум: 2026-10-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2251/cfb2dcf8</id>
+  <title>Чланак у архиви: Radnici Apoteke Beograd pitaju gde je novac koji im je Vučić obećao za kupovinu lekova</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnici-apoteke-beograd-pitaju-gde-je-novac-koji-im-je-vucic-obecao-za-kupovinu-lekova/" />
+  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

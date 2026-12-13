@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ee077727c8109666dda4.xml</id>
+ <title>Досије: Академија струковних студија Београд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ee077727c8109666dda4.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-ee077727c8109666dda4" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ee077727c8109666dda4/7b98100c</id>
+  <title>Нов извор: Имовина и функције: Dalibor Paspalj</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35583-dalibor-paspalj" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ee077727c8109666dda4/a4f34d6d</id>
+  <title>Нов извор: Имовина и функције: Renata Pindžo</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/416-renata-pindzo" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ee077727c8109666dda4/d5ef3475</id>
+  <title>Чланак у архиви: Akademija strukovnih studija Beograd - Obrazovanje</title>
+  <updated>2021-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/akademija/akademija-strukovnih-studija-beograd/" />
+  <summary type="text">Датум: 2021-07-30. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ee077727c8109666dda4/7efbe3b7</id>
+  <title>Чланак у архиви: Inspekcija Ministarstva prosvete ponovo u Ćupriji | BIRN</title>
+  <updated>2019-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/inspekcija-ministarstva-prosvete-ponovo-u-cupriji/" />
+  <summary type="text">Датум: 2019-02-25. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

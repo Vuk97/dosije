@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-4235.xml</id>
+ <title>Досије: Бојан Бован</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-4235.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-4235" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4235/a4bdc70d</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Нови Београд. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4235-bojan-bovan" />
+  <summary type="text">Датум: 2024-07-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4235/fee50dc9</id>
+  <title>Функција или улога: В.д. секретара / Градска управа града Београда - Секретаријат за саобраћај. Именовао: Привремени орган Града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4235-bojan-bovan" />
+  <summary type="text">Датум: 2024-06-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4235/3dd00ceb</id>
+  <title>Функција или улога: Председник / Градска Општина Нови Београд. Именовао: Скупштина градске општине Нови Београд.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4235-bojan-bovan" />
+  <summary type="text">Датум: 2022-07-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4235/3bf82a44</id>
+  <title>Нов извор: Имовина и функције: Bojan Bovan</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4235-bojan-bovan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4235/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

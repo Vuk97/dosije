@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d2bfa5e2ae6123d95a43.xml</id>
+ <title>Досије: Дом здравља Прокупље</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-d2bfa5e2ae6123d95a43.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-d2bfa5e2ae6123d95a43" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d2bfa5e2ae6123d95a43/c6c33fce</id>
+  <title>Нов извор: Имовина и функције: Mirjana Miladinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44448-mirjana-miladinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d2bfa5e2ae6123d95a43/50ba81f8</id>
+  <title>Нов извор: Имовина и функције: Nikola Hadži Lazić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46325-nikola-hadzi-lazic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d2bfa5e2ae6123d95a43/b6432868</id>
+  <title>Чланак у архиви: Petar Novković prvi doplivao do Časnog krsta na Toplici, plivalo 62 učesnika</title>
+  <updated>2026-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/petar-novkovic-prvi-doplivao-do-casnog-krsta-na-toplici-plivalo-62-ucesnika/" />
+  <summary type="text">Датум: 2026-01-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d2bfa5e2ae6123d95a43/be0ae854</id>
+  <title>Чланак у архиви: Besplatni preventivni pregledi svakog ponedeljka u Prokuplju</title>
+  <updated>2025-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/besplatni-preventivni-pregledi-svakog-ponedeljka-u-prokuplju/" />
+  <summary type="text">Датум: 2025-12-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-d2bfa5e2ae6123d95a43/67bbd183</id>
+  <title>Чланак у архиви: Besplatan skrining dojke u Prokuplju od 6. aprila</title>
+  <updated>2025-04-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/besplatan-skrining-dojke-u-prokuplju-od-6-aprila/" />
+  <summary type="text">Датум: 2025-04-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

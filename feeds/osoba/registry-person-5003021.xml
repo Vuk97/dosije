@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003021.xml</id>
+ <title>Досије: Јагода Лазаревић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5003021.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5003021" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/2fef2e51</id>
+  <title>Функција или улога: Члан управног одбора / Фонд за развој Републике Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003021-jagoda-lazarevic" />
+  <summary type="text">Датум: 2025-05-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/b57a222b</id>
+  <title>Функција или улога: Министар / Министарство унутрашње и спољне трговине. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003021-jagoda-lazarevic" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/ac143ddd</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство спољних послова. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003021-jagoda-lazarevic" />
+  <summary type="text">Датум: 2023-09-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/82e4403f</id>
+  <title>Нов извор: Имовина и функције: Jagoda Lazarević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003021-jagoda-lazarevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/ebb978b7</id>
+  <title>Чланак у архиви: CINS Info kviz #125 - 15.5.2026.</title>
+  <updated>2026-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-125-15-5-2026/" />
+  <summary type="text">Датум: 2026-05-14. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5003021/30f79bcf</id>
+  <title>Чланак у архиви: Može li Kosovo samostalno da nastupi na Ekspu 2027 i koji je gaf napravila ministarka Lazarević u Sava centru</title>
+  <updated>2026-03-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/moze-li-kosovo-samostalno-da-nastupi-na-ekspu-2027-i-koji-je-gaf-napravila-ministarka-lazarevic-u-sava-centru/" />
+  <summary type="text">Датум: 2026-03-13. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

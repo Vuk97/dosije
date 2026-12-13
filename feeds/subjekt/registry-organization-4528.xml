@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4528.xml</id>
+ <title>Досије: Општина Црна Трава</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4528.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4528" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/e39485ef</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Gligorijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24618-aleksandar-gligorijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/a6049821</id>
+  <title>Нов извор: Имовина и функције: Sveta Tošić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/485-sveta-tosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/a1cedbf2</id>
+  <title>Нов извор: Имовина и функције: Joca Mitić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14045-joca-mitic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/982d2f23</id>
+  <title>Нов извор: Имовина и функције: Zoran Stanković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14965-zoran-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/810d4adb</id>
+  <title>Нов извор: Имовина и функције: Goran Dimitrijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15870-goran-dimitrijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/72cbbb9c</id>
+  <title>Нов извор: Имовина и функције: Slavoljub Blagojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/327-slavoljub-blagojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/4424c8c2</id>
+  <title>Нов извор: Имовина и функције: Dejan Stamenković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27573-dejan-stamenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/2944c216</id>
+  <title>Чланак у архиви: Ovih pet opština u Srbiji su najbezbednije u saobraćaju, u tri niko nije poginuo pet godina</title>
+  <updated>2025-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/421582/ovih-pet-opstina-u-srbiji-su-najbezbednije-u-saobracaju-u-tri-niko-nije-poginuo-pet-godina" />
+  <summary type="text">Датум: 2025-09-21. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4528/a056ce75</id>
+  <title>Чланак у архиви: Obnovljivi izvori energije: Još tri miliona evra za MHE povezane sa Vučićevim kumom - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2022-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/obnovljivi-izvori-energije-jos-tri-miliona-evra-za-mhe-povezane-sa-vucicevim-kumom-2/" />
+  <summary type="text">Датум: 2022-03-02. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

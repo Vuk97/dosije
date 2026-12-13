@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a74b64517249763bc548.xml</id>
+ <title>Досије: Природњачки музеј</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-a74b64517249763bc548.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-a74b64517249763bc548" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/fd1e5407</id>
+  <title>Чланак у архиви: „Evropska Sahara“ kod Beograda: Požar je ljetos zahvatio više od trećine pješčare</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/evropska-sahara-kod-beograda-pozar-je-ljetos-zahvatio-vise-od-trecine-pjescare/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/8385a3ed</id>
+  <title>Чланак у архиви: Najposjećeniji muzeji svijeta: Kina vodi, Louvre evropski rekorder</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/magazin/putovanja/najposjeceniji-muzeji-svijeta-kina-vodi-louvre-evropski-rekorder/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/1c462d21</id>
+  <title>Чланак у архиви: Ništa od Prirodnjačkog muzeja na Ušću, sredstva otišla za kredite preduzećima u postupku privatizacije</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/nista-od-prirodnjackog-muzeja-na-uscu-sredstva-otisla-za-kredite-preduzecima-u-postupku-privatizacije/" />
+  <summary type="text">Датум: 2026-11-09. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/494a4d87</id>
+  <title>Нов извор: Имовина и функције: Slavko Spasić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51610-slavko-spasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/14eded8f</id>
+  <title>Нов извор: Имовина и функције: Snežana Pajović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/436-snezana-pajovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/afe5aeea</id>
+  <title>Чланак у архиви: Vlast ubrzala potrošnju u Surčinu: Koliko je do kraja septembra isplaćeno za Nacionalni stadion i EXPO</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/vlast-ubrzala-potrosnju-u-surcinu-koliko-je-do-kraja-septembra-isplaceno-za-nacionalni-stadion-i-expo/" />
+  <summary type="text">Датум: 2026-10-22. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-a74b64517249763bc548/14e4d4bf</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Vlada objavila spisak kapitalnih projekata za naredne tri godine: Šta je stradalo zbog EKSPO i Nacionalnog stadiona</title>
+  <updated>2024-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-vlada-objavila-spisak-kapitalnih-projekata-za-naredne-tri-godine-sta-je-stradalo-zbog-ekspo-i-nacionalnog-stadiona/" />
+  <summary type="text">Датум: 2024-11-07. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

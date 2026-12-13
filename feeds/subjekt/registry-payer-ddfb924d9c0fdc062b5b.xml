@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ddfb924d9c0fdc062b5b.xml</id>
+ <title>Досије: Дом здравља Мерошина</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ddfb924d9c0fdc062b5b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-ddfb924d9c0fdc062b5b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ddfb924d9c0fdc062b5b/d0039e6a</id>
+  <title>Чланак у архиви: Predsednik Skupštine Merošine dobio stalni posao u Domu zdravlja</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/predsednik-skupstine-merosine-dobio-stalni-posao-u-domu-zdravlja/" />
+  <summary type="text">Датум: 2026-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ddfb924d9c0fdc062b5b/dec70861</id>
+  <title>Нов извор: Имовина и функције: Nebojša Cvetković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54178-nebojsa-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ddfb924d9c0fdc062b5b/873f3816</id>
+  <title>Нов извор: Имовина и функције: Sanja Stajić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23308-sanja-stajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ddfb924d9c0fdc062b5b/c1080faf</id>
+  <title>Чланак у архиви: Bez uputa i zakazivanja u Domu zdravlja Merošina preventivni pregledi do kraja nedelje</title>
+  <updated>2026-10-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/bez-uputa-i-zakazivanja-u-domu-zdravlja-merosina-preventivni-pregledi-do-kraja-nedelje/" />
+  <summary type="text">Датум: 2026-10-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1853.xml</id>
+ <title>Досије: Универзитет у Крагујевцу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1853.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1853" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1853/d1634477</id>
+  <title>Нов извор: Имовина и функције: Milan Knežević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3190-milan-knezevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1853/c0d135b7</id>
+  <title>Чланак у архиви: Miletić: Skandalozan rečnik vlasti o novinarima</title>
+  <updated>2018-06-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/etika/miletic-skandalozan-recnik-vlasti-o-novinarima/" />
+  <summary type="text">Датум: 2018-06-15. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

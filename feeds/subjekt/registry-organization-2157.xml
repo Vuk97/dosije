@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2157.xml</id>
+ <title>Досије: КБЦ "Земун"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2157.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2157" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2157/d81b9f3f</id>
+  <title>Чланак у архиви: Više od 19.000.000 dinara za podršku zdravstvu: Fondacija Mozzart nastavlja sa donacijama širom Srbije</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/vise-od-19000000-dinara-za-podrsku-zdravstvu-fondacija-mozzart-nastavlja-sa/nxnt7c8" />
+  <summary type="text">Датум: 2026-11-12. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2157/df3565c9</id>
+  <title>Нов извор: Имовина и функције: Vladimir Garić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3426-vladimir-garic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2157/dd3562a3</id>
+  <title>Нов извор: Имовина и функције: Radovan Bogdanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3424-radovan-bogdanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2157/316c14ff</id>
+  <title>Нов извор: Имовина и функције: Dragoš Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7158-dragos-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2157/94dc45ba</id>
+  <title>Чланак у архиви: MALOLETNICI LOMILI KOSTI LICA MUŠKARCIMA NA NOVOM BEOGRADU! Scena užasa kasno u noć!</title>
+  <updated>2024-07-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Crna-hronika/a1952368/tinejdzeri-lomili-lice-muskarcima-na-novom-beogradu.html" />
+  <summary type="text">Датум: 2024-07-15. Извор: mondo.</summary>
+ </entry>
+</feed>

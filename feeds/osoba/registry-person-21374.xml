@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-21374.xml</id>
+ <title>Досије: Емилија Ћоћић Билић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-21374.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-21374" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21374/6c6a8aca</id>
+  <title>Чланак у архиви: Za tri ustanove kulture u Nišu predložene nove-stare direktorke, konkurs za direktore javnih preduzeća još na čekanju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/za-tri-ustanove-kulture-u-nisu-predlozene-nove-stare-direktorke-konkurs-za-direktore-javnih-preduzeca-jos-na-cekanju/" />
+  <summary type="text">Датум: 2026-11-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21374/3295f9c7</id>
+  <title>Функција или улога: Директор / Галерија савремене ликовне уметности Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21374-emilija-cocic-bilic" />
+  <summary type="text">Датум: 2022-09-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21374/1ffff8b3</id>
+  <title>Нов извор: Имовина и функције: Emilija Ćoćić Bilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21374-emilija-cocic-bilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21374/5656dd3b</id>
+  <title>Чланак у архиви: Izabrani članovi žirija za spomenike Tesli i Pupinu u Nišu, sledi javni konkurs</title>
+  <updated>2026-04-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabrani-clanovi-zirija-za-spomenike-tesli-i-pupinu-u-nisu-sledi-javni-konkurs/" />
+  <summary type="text">Датум: 2026-04-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

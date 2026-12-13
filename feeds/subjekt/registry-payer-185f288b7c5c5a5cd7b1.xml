@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-185f288b7c5c5a5cd7b1.xml</id>
+ <title>Досије: Београдска банкарска академија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-185f288b7c5c5a5cd7b1.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-185f288b7c5c5a5cd7b1" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/ce0134f4</id>
+  <title>Нов извор: Имовина и функције: Dragan Milinković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23984-dragan-milinkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/9f8380cb</id>
+  <title>Чланак у архиви: Grubišić otkriva da li se isplati prebacivati ušteđevinu iz evra u dolare</title>
+  <updated>2022-07-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://bizlife.rs/grubisic-ulaganje-u-evre-stednja-dolari-vrednost/" />
+  <summary type="text">Датум: 2022-07-15. Извор: bizlife.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/f65e55c9</id>
+  <title>Чланак у архиви: Univerzitet: Odluka o doktoratu Malog nakon žalbi</title>
+  <updated>2019-05-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/univerzitet-odluka-o-doktoratu-malog-nakon-zalbi/" />
+  <summary type="text">Датум: 2019-05-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/559630d7</id>
+  <title>Чланак у архиви: Rekordna vrednost dinara, da li će kurs ostati stabilan</title>
+  <updated>2017-08-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a291272-Rekordna-vrednost-dinara/" />
+  <summary type="text">Датум: 2017-08-16. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/25f6130e</id>
+  <title>Чланак у архиви: Srbija "na dva mala koraka" od investicionog rejtinga</title>
+  <updated>2017-03-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a236308-Srbija-na-dva-mala-koraka-od-investicionog-rejtinga/" />
+  <summary type="text">Датум: 2017-03-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/97c9b228</id>
+  <title>Чланак у архиви: Loši krediti na istorijskom minimumu</title>
+  <updated>2017-01-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a221876-Krediti-gradjana-porasli-za-12-odsto/" />
+  <summary type="text">Датум: 2017-01-17. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/71d62fcd</id>
+  <title>Чланак у архиви: Dugoročno uplaćivanje penzije može višestruko da se isplati</title>
+  <updated>2016-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a210243-Privatne-penzije-zarada/" />
+  <summary type="text">Датум: 2016-11-24. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/c8886e65</id>
+  <title>Чланак у архиви: Smanjena ciljana inflacija: Stabilne cene i povoljni krediti</title>
+  <updated>2016-11-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a205194-Smanjena-ciljana-inflacija-Stabilne-cene-i-povoljni-krediti/" />
+  <summary type="text">Датум: 2016-11-01. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/8ed851b3</id>
+  <title>Чланак у архиви: Privrednici ne uzimaju kredite</title>
+  <updated>2016-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a193383-Privrednici-ne-uzimaju-kredite/" />
+  <summary type="text">Датум: 2016-09-14. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/89570f39</id>
+  <title>Чланак у архиви: Život na kredit: Zaduženost građana Srbije i dalje raste</title>
+  <updated>2016-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a193431-Zivot-na-kredit-Zaduzenost-gradjana-Srbije-i-dalje-raste/" />
+  <summary type="text">Датум: 2016-09-14. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-185f288b7c5c5a5cd7b1/3bc11445</id>
+  <title>Чланак у архиви: Ko ne plati na mostu, platiće na ćupriji</title>
+  <updated>2015-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a118913-Uticaj-dolara-na-javni-dug-Srbije/" />
+  <summary type="text">Датум: 2015-12-17. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

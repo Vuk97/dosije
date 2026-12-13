@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-4284.xml</id>
+ <title>Досије: Златан Забуковец</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-4284.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-4284" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4284/6b4f6435</id>
+  <title>Функција или улога: Члан надзорног одбора / ЈКП Кучево. Именовао: Скупштина општине Кучево.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4284-zlatan-zabukovec" />
+  <summary type="text">Датум: 2020-09-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4284/bb042b24</id>
+  <title>Нов извор: Имовина и функције: Zlatan Zabukovec</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4284-zlatan-zabukovec" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4284/5233c7d3</id>
+  <title>Чланак у архиви: Centar za kulturu u Kučevu pod lupom inspekcije, budžet oštećen za 39 miliona dinara</title>
+  <updated>2022-12-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/centar-za-kulturu-u-kucevu-pod-lupom-inspekcije-budzet-ostecen-za-39-miliona-dinara/" />
+  <summary type="text">Датум: 2022-12-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-4284/90bbf5e9</id>
+  <title>Чланак у архиви: Mailman Working as a Gallery Guide: Progressive Party Councilors in Kučevo Received Funds from Cultural Center</title>
+  <updated>2022-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/mailman-working-as-a-gallery-guide-progressive-party-councilors-in-kucevo-received-funds-from-cultural-center/" />
+  <summary type="text">Датум: 2022-01-27. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

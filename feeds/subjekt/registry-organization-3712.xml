@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3712.xml</id>
+ <title>Досије: Републички геодетски завод</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3712.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3712" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/23f07d31</id>
+  <title>Чланак у архиви: Nove usluge MUP-a na eUpravi: Građani mogu onlajn da završe ova četiri postupka</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129739/nema-vise-cekanja-na-salterima-mup-uveo-cetiri-nove-elektronske-usluge" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/cb668ad4</id>
+  <title>Нов извор: Имовина и функције: Borko Drašković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34449-borko-draskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/9f88fb2d</id>
+  <title>Нов извор: Имовина и функције: Danka Garić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47624-danka-garic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/9d88f807</id>
+  <title>Нов извор: Имовина и функције: Jelena Matić Varenica</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/47626-jelena-matic-varenica" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/22261cbd</id>
+  <title>Нов извор: Имовина и функције: Anita Božinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54570-anita-bozinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/10a3ce42</id>
+  <title>Нов извор: Имовина и функције: Dejan Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48844-dejan-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/18344200</id>
+  <title>Нов извор: Имовина и функције: Miljana Kuzmanović Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24170-miljana-kuzmanovic-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/cb5034a0</id>
+  <title>Чланак у архиви: Postupak "Svoj na svome" ide sporo: Koliko je realno da se uknjiži 800.000 objekata do kraja godine?</title>
+  <updated>2026-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/450342/postupak-svoj-na-svome-ide-sporo-koliko-je-realno-da-se-uknjizi-800000-objekata-do-kraja-godine" />
+  <summary type="text">Датум: 2026-07-28. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/e36ea56e</id>
+  <title>Чланак у архиви: "Svoj na svome": RGZ počeo da objavljuje dnevnu statistiku obrade predmeta</title>
+  <updated>2026-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/450079/svoj-na-svome-rgz-poceo-da-objavljuje-dnevnu-statistiku-obrade-predmeta" />
+  <summary type="text">Датум: 2026-07-23. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3712/3835a048</id>
+  <title>Чланак у архиви: Dahlanov saradnik postao vlasnik luksuzne vile u Diplomatskoj koloniji | BIRN</title>
+  <updated>2020-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/dahlanov-saradnik-postao-vlasnik-luksuzne-vile-u-diplomatskoj-koloniji/" />
+  <summary type="text">Датум: 2020-09-29. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

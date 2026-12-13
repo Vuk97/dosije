@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22802.xml</id>
+ <title>Досије: Оливера Пајић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22802.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22802" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22802/d00523b9</id>
+  <title>Функција или улога: Судија / Виши суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22802-olivera-pajic" />
+  <summary type="text">Датум: 2012-10-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22802/f2388544</id>
+  <title>Нов извор: Имовина и функције: Olivera Pajić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22802-olivera-pajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22802/21c52630</id>
+  <title>Чланак у архиви: Odloženo odlučivanje o presudi kojom je brat bivšeg Vulinovog sekretara osuđen zbog droge</title>
+  <updated>2020-07-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odlozeno-odlucivanje-o-presudi-kojom-je-brat-bivseg-vulinovog-sekretara-osudjen-zbog-droge/" />
+  <summary type="text">Датум: 2020-07-06. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

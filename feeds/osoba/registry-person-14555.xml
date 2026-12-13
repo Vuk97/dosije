@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-14555.xml</id>
+ <title>Досије: Татјана Величковић Минчић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-14555.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-14555" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14555/6c6a8aca</id>
+  <title>Чланак у архиви: Za tri ustanove kulture u Nišu predložene nove-stare direktorke, konkurs za direktore javnih preduzeća još na čekanju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/za-tri-ustanove-kulture-u-nisu-predlozene-nove-stare-direktorke-konkurs-za-direktore-javnih-preduzeca-jos-na-cekanju/" />
+  <summary type="text">Датум: 2026-11-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14555/4706cdad</id>
+  <title>Функција или улога: Директор / Нишки симфонијски оркестар. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14555-tatjana-velickovic-mincic" />
+  <summary type="text">Датум: 2022-09-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14555/0cb13ba4</id>
+  <title>Нов извор: Имовина и функције: Tatjana Veličković Minčić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14555-tatjana-velickovic-mincic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

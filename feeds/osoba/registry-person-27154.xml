@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-27154.xml</id>
+ <title>Досије: Владимир Коцић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-27154.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-27154" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/593d8c1a</id>
+  <title>Функција или улога: Заменик Председника / Општина Власотинце. Именовао: Скупштина општине Власотинце.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27154-vladimir-kocic" />
+  <summary type="text">Датум: 2024-02-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/ce2fba4b</id>
+  <title>Функција или улога: Одборник / Скупштина општине Власотинце. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27154-vladimir-kocic" />
+  <summary type="text">Датум: 2024-01-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/ca5e3306</id>
+  <title>Функција или улога: Члан привременог органа / Општина Власотинце. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27154-vladimir-kocic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/88da56c5</id>
+  <title>Функција или улога: Заменик Председника / Општина Власотинце. Именовао: Скупштина општине Власотинце.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27154-vladimir-kocic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/86a66dcd</id>
+  <title>Нов извор: Имовина и функције: Vladimir Kocić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/27154-vladimir-kocic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/767be0b3</id>
+  <title>Чланак у архиви: Na listi SNS-a 28 južnjaka – najbolje rangirani doktor Goran Stanojević i odbornik Uroš Radulović</title>
+  <updated>2026-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-sns-a-28-juznjaka-najbolje-rangirani-doktor-goran-stanojevic-i-odbornik-uros-radulovic/" />
+  <summary type="text">Датум: 2026-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/d538a3df</id>
+  <title>Чланак у архиви: U Vlasotincu naredne godine voda i odvoz smeća poskupljuju za 10%</title>
+  <updated>2025-12-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-vlasotincu-naredne-godine-voda-i-odvoz-smeca-poskupljuju-za-10/" />
+  <summary type="text">Датум: 2025-12-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-27154/29f40854</id>
+  <title>Чланак у архиви: Vlasotinački odbornici uvećali sebi naknade, predlog o besplatnom vrtiću „na čekanju“</title>
+  <updated>2025-06-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/vlasotinacki-odbornici-uvecali-sebi-naknade-predlog-o-besplatnom-vrticu-na-cekanju/" />
+  <summary type="text">Датум: 2025-06-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5014625.xml</id>
+ <title>Досије: Перица Гавриловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5014625.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5014625" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014625/7e2cb61f</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Лесковац. Именовао: Градоначелник.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014625-perica-gavrilovic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014625/a7256e22</id>
+  <title>Функција или улога: Члан управног одбора / Дом ученика средњих школа Лесковац. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014625-perica-gavrilovic" />
+  <summary type="text">Датум: 2021-05-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014625/c9962455</id>
+  <title>Нов извор: Имовина и функције: Perica Gavrilović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014625-perica-gavrilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014625/9db0bfbe</id>
+  <title>Чланак у архиви: Još bez optužnice protiv bivšeg pomoćnika gradonačelnika Leskovca i 7 predsednika mesnih zajednica</title>
+  <updated>2024-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jos-bez-optuznice-protiv-bivseg-pomocnika-gradonacelnika-leskovca-i-7-predsednika-mesnih-zajednica/" />
+  <summary type="text">Датум: 2024-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

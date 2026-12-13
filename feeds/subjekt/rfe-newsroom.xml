@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/rfe-newsroom.xml</id>
+ <title>Досије: Радио Слободна Европа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/rfe-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/rfe-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/e6c0b6b0</id>
+  <title>Нов извор: Istraga protiv Radoičića zbog Banjske i dalje traje, navodi tužilaštvo u Beogradu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/milan-radojicic-banjska-kosovo-beograd-istraga-/33875091.html" />
+  <summary type="text">Датум: 2026-10-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/272466f3</id>
+  <title>Нов извор: Na Kosovu izricanje presude za Banjsku, u Srbiji nema ni optužnice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-srbija-presuda-banjska-optuznica/33740983.html" />
+  <summary type="text">Датум: 2026-04-24. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/97d05a97</id>
+  <title>Нов извор: Šta kosovska optužnica kaže o Banjskoj?</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-optuznica-banjska/33117893.html" />
+  <summary type="text">Датум: 2024-09-12. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/4dce6aea</id>
+  <title>Нов извор: Za nestala dva minuta snimka u slučaju 'Doljevac' niko neće odgovarati</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/amp/slucaj-doljevac-snimak/32799654.html" />
+  <summary type="text">Датум: 2024-01-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/b2be1e1d</id>
+  <title>Нов извор: Pet odgovora o smeni dvojice policajaca u Srbiji i slučaju 'Jovanjica'</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovanjica-srbija-slobodan-milenkovic-dusan-mitic/32570859.html" />
+  <summary type="text">Датум: 2023-08-31. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/af1b5a55</id>
+  <title>Нов извор: Pet odgovora o smeni dvojice policajaca u Srbiji i slučaju 'Jovanjica'</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/amp/jovanjica-srbija-slobodan-milenkovic-dusan-mitic/32570859.html" />
+  <summary type="text">Датум: 2023-08-31. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/47b0aa90</id>
+  <title>Нов извор: Šta se zna o slučaju EPS zbog kog su navodno smenjene tužiteljke u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/tuzilastvo-korupcija-srbija-elektroprivreda/32290502.html" />
+  <summary type="text">Датум: 2023-02-27. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/ca4f82f1</id>
+  <title>Нов извор: Pacijenti koji se leče marihuanom krive vlasti u Srbiji za diskriminaciju</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-marihuana-jovanjica/31512118.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/f5b38a60</id>
+  <title>Нов извор: Mali: Nema dokaza o 24 stana, imam samo jedan</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/mali-24-stana-demanti/31493527.html" />
+  <summary type="text">Датум: 2021-10-05. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/2cb2d1b1</id>
+  <title>Нов извор: Opozicionarka izjavila policiji Jagodine: Najmanje sedam svedoka u slučaju 'Palma'</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/marinika-tepi%C4%87-dragan-markovic-palma-jagodina/31223255.html" />
+  <summary type="text">Датум: 2021-04-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/725ff00a</id>
+  <title>Нов извор: Vučić: Država je rešila aferu Jovanjica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/31113859.html" />
+  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rfe-newsroom/2976a616</id>
+  <title>Нов извор: „Друмска мафија“ осуђена на 132 године затвора</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/amp/drumska_mafija/1875102.html" />
+  <summary type="text">Датум: 2009-11-11. Извор: Радио Слободна Европа.</summary>
+ </entry>
+</feed>

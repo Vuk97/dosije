@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-51266.xml</id>
+ <title>Досије: Златан Миљковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-51266.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-51266" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/63c947a9</id>
+  <title>Функција или улога: Начелник / Топлички управни округ. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51266-zlatan-miljkovic" />
+  <summary type="text">Датум: 2020-08-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/6897e016</id>
+  <title>Нов извор: Имовина и функције: Zlatan Miljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51266-zlatan-miljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/0ab59775</id>
+  <title>Чланак у архиви: Postavljen kamen temeljac za novu školu za decu sa smetnjama u razvoju u Prokuplju</title>
+  <updated>2026-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/postavljen-kamen-temeljac-za-novu-skolu-za-decu-sa-smetnjama-u-razvoju-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/0ac96a30</id>
+  <title>Чланак у архиви: Toplički okrug dobija novu školu za decu sa posebnim potrebama – kamen temeljac 20. januara u Prokuplju</title>
+  <updated>2026-01-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/toplicki-okrug-dobija-novu-skolu-za-decu-sa-posebnim-potrebama-kamen-temeljac-20-januara-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/996df396</id>
+  <title>Чланак у архиви: Početak gradnje nove škole u Prokuplju do kraja meseca – donacija vredna milion dolara</title>
+  <updated>2025-09-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/pocetak-gradnje-nove-skole-u-prokuplju-do-kraja-meseca-donacija-vredna-milion-dolara/" />
+  <summary type="text">Датум: 2025-09-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/7527b352</id>
+  <title>Чланак у архиви: Prvo zvanično obeležavanje Bitke na Pločniku uz državne i vojne počasti</title>
+  <updated>2025-08-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prvo-zvanicno-obelezavanje-bitke-na-plocniku-uz-drzavne-i-vojne-pocasti/" />
+  <summary type="text">Датум: 2025-08-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/2b6bc98e</id>
+  <title>Чланак у архиви: U Kondželju dodeljene Vidovdanske povelje – priznanja najboljima iz Toplice</title>
+  <updated>2025-06-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-kondzelju-dodeljene-vidovdanske-povelje-priznanja-najboljima-iz-toplice/" />
+  <summary type="text">Датум: 2025-06-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-51266/8a1b29b7</id>
+  <title>Чланак у архиви: Poznati dobitnici Svetosavske povelje i zahvalnice koje dodeljuje Toplički upravni okrug</title>
+  <updated>2025-01-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/poznati-dobitnici-svetosavske-povelje-i-zahvalnice-koje-dodeljuje-toplicki-upravni-okrug/" />
+  <summary type="text">Датум: 2025-01-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036266.xml</id>
+ <title>Досије: Борис Братина</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036266.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5036266" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036266/7b7923cd</id>
+  <title>Функција или улога: Министар / Министарство информисања и телекомуникација. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036266-boris-bratina" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036266/f0ea8f08</id>
+  <title>Нов извор: Имовина и функције: Boris Bratina</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036266-boris-bratina" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036266/5e89bec6</id>
+  <title>Чланак у архиви: Hakovanje Telekoma i bezbednost podataka: Resornoj inspekciji nedostaje trećina ljudi, automobil dele sa još dve inspekcije</title>
+  <updated>2026-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/hakovanje-telekoma-i-bezbednost-podataka-resornoj-inspekciji-nedostaje-trecina-ljudi-automobil-dele-sa-jos-dve-inspekcije/" />
+  <summary type="text">Датум: 2026-03-24. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

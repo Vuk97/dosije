@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036276.xml</id>
+ <title>Досије: Ђуро Мацут</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5036276.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5036276" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036276/eb6da607</id>
+  <title>Функција или улога: Председник Владе / Влада Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036276-djuro-macut" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036276/47d19941</id>
+  <title>Функција или улога: Члан управног одбора / Институт за вирусологију, вакцине и серуме "Торлак". Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036276-djuro-macut" />
+  <summary type="text">Датум: 2024-12-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036276/62ed8115</id>
+  <title>Нов извор: Имовина и функције: Đuro Macut</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036276-djuro-macut" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036276/d1f733ed</id>
+  <title>Чланак у архиви: OTKRIVAMO Institut Torlak bio u blokadi, Vlada intervenisala preko tekuće budžetske rezerve</title>
+  <updated>2025-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/otkrivamo-institut-torlak-bio-u-blokadi-vlada-intervenisala-preko-tekuce-budzetske-rezerve/" />
+  <summary type="text">Датум: 2025-09-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5036276/29b862dd</id>
+  <title>Чланак у архиви: Odbornik SNS-a iz Niša u odboru Instituta za primenu nuklearne energije</title>
+  <updated>2025-06-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odbornik-sns-a-iz-nisa-u-odboru-instituta-za-primenu-nuklearne-energije/" />
+  <summary type="text">Датум: 2025-06-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

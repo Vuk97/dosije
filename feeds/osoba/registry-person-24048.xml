@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24048.xml</id>
+ <title>Досије: Александра Наупарац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24048.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24048" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24048/666ddabc</id>
+  <title>Функција или улога: Члан Скупштине / "Електромрежа Србије" а.д. Београд. Именовао: Влада Републике Србије Представник Републике Србије у Скупштини Акционарског друштва "Електромре…</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24048-aleksandra-nauparac" />
+  <summary type="text">Датум: 2017-09-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24048/33a48a08</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Nauparac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24048-aleksandra-nauparac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24048/c8c44c17</id>
+  <title>Чланак у архиви: EMS posluje pozitivno, KOSTT problem – "koči politika"</title>
+  <updated>2016-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a193697-EMS-posluje-pozitivno-KOSTT-problem-koci-politika/" />
+  <summary type="text">Датум: 2016-09-15. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

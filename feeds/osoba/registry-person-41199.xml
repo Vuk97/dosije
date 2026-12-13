@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-41199.xml</id>
+ <title>Досије: Маријана Николић Милосављевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-41199.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-41199" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41199/3da45c40</id>
+  <title>Функција или улога: Судија / Апелациони суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41199-marijana-nikolic-milosavljevic" />
+  <summary type="text">Датум: 2025-12-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41199/32e68ede</id>
+  <title>Функција или улога: Судија / Виши суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41199-marijana-nikolic-milosavljevic" />
+  <summary type="text">Датум: 2020-12-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41199/780323ce</id>
+  <title>Нов извор: Имовина и функције: Marijana Nikolić Milosavljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41199-marijana-nikolic-milosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41199/0cc022d9</id>
+  <title>Чланак у архиви: Viši sud zaustavio štrajk advokata?</title>
+  <updated>2025-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/visi-sud-zaustavio-strajk-advokata/" />
+  <summary type="text">Датум: 2025-01-20. Извор: nova-rs.</summary>
+ </entry>
+</feed>

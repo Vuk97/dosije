@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3739.xml</id>
+ <title>Досије: Републички завод за статистику</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3739.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3739" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/6f8a2f83</id>
+  <title>Чланак у архиви: Inflacija u FBiH skočila na 6,1 posto: Najviše su poskupjeli prevoz i režije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/vijesti/ekonomija/inflacija-u-fbih-skocila-na-61-posto-najvise-su-poskupjeli-prevoz-i-rezije/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/6d32112c</id>
+  <title>Чланак у архиви: Испитати где завршава замрзнуто свињско месо</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804777/ispitati-gde-zavrsava-zamrznuto-svinjsko-meso" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/810735da</id>
+  <title>Чланак у архиви: NAŠOJ DECI TELEFON VEĆA OPSESIJA NEGO VRŠNJACIMA U EVROPI: Na Svetski dan deteta, stručnjaci ukazali na različite opasnosti</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/drustvo/vesti/1673130/drustvene-mreze-nasilje-internetu-instagram-seksualno-zlostavljanje-maloletnika-zlostavljanje-dece-votsap" />
+  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/ee5f872c</id>
+  <title>Чланак у архиви: Udruženje odgajivača Srbije upozorava na kolaps srpskog svinjarstva</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/udruzenje-odgajivaca-srbije-upozorava-na-kolaps-srpskog-svinjarstva/" />
+  <summary type="text">Датум: 2026-11-18. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/c7789e65</id>
+  <title>Чланак у архиви: Udruženje odgajivača: Svinjarstvo u Srbiji u lošem stanju, veliki broj farmi će biti zatvoren</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/udruzenje-odgajivaca-svinjarstvo-u-srbiji-u-losem-stanju-veliki-broj-farmi-ce-biti-zatvoren" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/3eaf7719</id>
+  <title>Чланак у архиви: Udruženje odgajivača upozorava da je srpsko svinjarstvo pred kolapsom</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/udruzenje-odgajivaca-upozorava-da-je-srpsko-svinjarstvo-pred-kolapsom/" />
+  <summary type="text">Датум: 2026-11-18. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/d6d47813</id>
+  <title>Чланак у архиви: U Srbiji u septembru 2026. izdata 2.961 građevinska dozvola, koliko i pre godinu dana</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/u-srbiji-u-septembru-2026-izdata-2-961-gradjevinska-dozvola-koliko-i-pre-godinu-dana/" />
+  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/da906ecb</id>
+  <title>Чланак у архиви: Menjaju se takse za automobile u Srbiji: Objavljen novi cenovnik, iznosi idu do 8.750 dinara -evo koliko se plaća po kubikaži</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/vesti/nove-takse-za-registraciju-vozila-u-srbiji-vlada-objavila-iznose-do-8750-dinara/c8velje" />
+  <summary type="text">Датум: 2026-11-15. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/af893b02</id>
+  <title>Чланак у архиви: Koliiko troše srpska domaćinstva mesečno? RZS objavio detaljnu računicu, evo na šta odlazi najviše novca</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/moj-novcanik/rzs-objavio-podatke-o-prihodima-i-potrosnji-domacinstava-u-srbiji-za-2025/jx0lr57" />
+  <summary type="text">Датум: 2026-11-14. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/842dd495</id>
+  <title>Чланак у архиви: RZS: Troškovi za zaštitu životne sredine u 2025. uvećani 0,5 odsto na 110,8 milijardi dinara</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/rzs-troskovi-za-zastitu-zivotne-sredine-u-2025-uvecani-05-odsto-na-1108-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-13. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/7ff47480</id>
+  <title>Чланак у архиви: Veliki rast vrednosti izvedenih građevinskih radova u trećem kvartalu</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/veliki-rast-vrednosti-izvedenih-gradjevinskih-radova-u-trecem-kvartalu/" />
+  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/bee12581</id>
+  <title>Чланак у архиви: Realni rast BDP-a u trećem kvartalu iznosio četiri odsto</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/realni-rast-bdp-a-u-trecem-kvartalu-iznosio-cetiri-odsto/" />
+  <summary type="text">Датум: 2026-11-02. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/8444368e</id>
+  <title>Чланак у архиви: Međugodišnji rast industrijske proizvodnje u Srbiji u septembru bio 3,2 odsto</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/medjugodisnji-rast-industrijske-proizvodnje-u-srbiji-u-septembru-bio-32-odsto/" />
+  <summary type="text">Датум: 2026-10-30. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/30b9b16f</id>
+  <title>Чланак у архиви: U Srbiji u septembru 14 odsto više turista nego pre godinu dana</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/u-srbiji-u-septembru-14-odsto-vise-turista-nego-pre-godinu-dana/" />
+  <summary type="text">Датум: 2026-10-30. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/30a22070</id>
+  <title>Чланак у архиви: Ukupna spoljnotrgovinska robna razmena Srbije za devet meseci ove godine porasla za 6, 7 % u odnosu na 2025.</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/ukupna-spoljnotrgovinska-robna-razmena-srbije-za-devet-meseci-ove-godine-porasla-za-6-7-u-odnosu-na-2025/" />
+  <summary type="text">Датум: 2026-10-30. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/ee5e6ee8</id>
+  <title>Нов извор: Имовина и функције: Vladimir Šutić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41669-vladimir-sutic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/caf76e1c</id>
+  <title>Нов извор: Имовина и функције: Snežana Lakčević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40024-snezana-lakcevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/c9f76c89</id>
+  <title>Нов извор: Имовина и функције: Mira Nikić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40023-mira-nikic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/8db80b7a</id>
+  <title>Нов извор: Имовина и функције: Vesna Pantelić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54386-vesna-pantelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/8218f9db</id>
+  <title>Нов извор: Имовина и функције: Dušan Gavrilović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41127-dusan-gavrilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/7f18f522</id>
+  <title>Нов извор: Имовина и функције: Olja Musić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41128-olja-music" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/27e0af78</id>
+  <title>Чланак у архиви: Prosečna zarada u Srbiji u avgustu bila 117.282 dinara, medijalna 93.325 dinara</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/prosecna-zarada-u-srbiji-u-avgustu-bila-117-282-dinara-medijalna-93-325-dinara/" />
+  <summary type="text">Датум: 2026-10-26. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/2df5d5a3</id>
+  <title>Нов извор: Имовина и функције: Miroslav Janković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4227-miroslav-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/ead44b3a</id>
+  <title>Чланак у архиви: Svaki kilometar – 25 miliona evra</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/pruga-nacionalni-stadion-cena-449-miliona/" />
+  <summary type="text">Датум: 2026-10-16. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/d22e07e9</id>
+  <title>Чланак у архиви: Koliko nas košta fasada „ekonomskog tigra“</title>
+  <updated>2026-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/koliko-nas-kosta-fasada-ekonomskog-tigra/" />
+  <summary type="text">Датум: 2026-10-13. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/42226088</id>
+  <title>Чланак у архиви: Ugostiteljske usluge u julu za 5,6 odsto skuplje nego u istom mesecu 2025. godine - Naslovi.net</title>
+  <updated>2026-08-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://naslovi.net/2026-08-11/biznis-finansije/ugostiteljske-usluge-u-julu-za-5-6-odsto-skuplje-nego-u-istom-mesecu-2025-godine/42206256" />
+  <summary type="text">Датум: 2026-08-11. Извор: naslovi-news-aggregator.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/147e3812</id>
+  <title>Чланак у архиви: Svoje probleme sa strujom Srbija rešava ogromnim uvozom iz Hrvatske i Bosne</title>
+  <updated>2026-07-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/449353/svoje-probleme-sa-strujom-srbija-resava-ogromnim-uvozom-iz-hrvatske-i-bosne" />
+  <summary type="text">Датум: 2026-07-16. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/95c7940d</id>
+  <title>Чланак у архиви: Najizloženiji siromaštvu stariji od 65 godina koji žive sami</title>
+  <updated>2025-06-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/413186/najizlozeniji-siromastvu-stariji-od-65-godina-koji-zive-sami" />
+  <summary type="text">Датум: 2025-06-20. Извор: 021-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/554bc21e</id>
+  <title>Чланак у архиви: Luj Viton dolazi, Srbi odlaze - Vitraž</title>
+  <updated>2024-04-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vitraz.net/luj-viton-dolazi-srbi-odlaze/" />
+  <summary type="text">Датум: 2024-04-13. Извор: vitraz-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3739/a2f7f051</id>
+  <title>Чланак у архиви: Broj umrlih od korone tri puta veći od zvanično potvrđenih | BIRN</title>
+  <updated>2021-10-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/broj-umrlih-od-korone-tri-puta-veci/" />
+  <summary type="text">Датум: 2021-10-12. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

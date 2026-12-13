@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24803.xml</id>
+ <title>Досије: Недељко Ковачевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24803.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24803" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24803/626c90b9</id>
+  <title>Функција или улога: в.д. помоћника покрајинског секретара / Покрајински секретаријат за регионални развој, међурегионалну сарадњу и локалну самоуправу. Именовао: Покрајинска Влада…</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24803-nedeljko-kovacevic" />
+  <summary type="text">Датум: 2022-05-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24803/4eda3735</id>
+  <title>Нов извор: Имовина и функције: Nedeljko Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24803-nedeljko-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24803/2774cc28</id>
+  <title>Чланак у архиви: Umesto moderne sportske hale dobili ruinu od 1,3 miliona evra</title>
+  <updated>2017-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/umesto-moderne-sportske-hale-dobili-ruinu-od-13-miliona-evra/" />
+  <summary type="text">Датум: 2017-05-25. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e1e284368931c5bb7522.xml</id>
+ <title>Досије: Министарство за инфраструктуру</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e1e284368931c5bb7522.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e1e284368931c5bb7522" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e1e284368931c5bb7522/df9f5585</id>
+  <title>Нов извор: Имовина и функције: Pavle Galić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1060-pavle-galic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e1e284368931c5bb7522/6faf605c</id>
+  <title>Нов извор: Имовина и функције: Radoslav Tomašević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3595-radoslav-tomasevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e1e284368931c5bb7522/41c120ea</id>
+  <title>Нов извор: Имовина и функције: Milka Marković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2503-milka-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e1e284368931c5bb7522/335d0d9b</id>
+  <title>Нов извор: Имовина и функције: Dragan Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7132-dragan-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e1e284368931c5bb7522/0c0c5b66</id>
+  <title>Чланак у архиви: ŠOK! TRI AVIONA OSTALA NA PISTI: Otkriveno šta je prethodne noći radio PILOT, 630 putnika van sebe</title>
+  <updated>2025-09-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/putovanja/vesti/689955/japan-pilot-alkohol-avioni-nisu-poleteli" />
+  <summary type="text">Датум: 2025-09-03. Извор: republika-newsroom.</summary>
+ </entry>
+</feed>

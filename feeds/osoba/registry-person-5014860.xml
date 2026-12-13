@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5014860.xml</id>
+ <title>Досије: Мирослав Томашевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5014860.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5014860" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014860/3581270d</id>
+  <title>Функција или улога: В.Д. Генералног Директора / ЈП ЕПС Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014860-miroslav-tomasevic" />
+  <summary type="text">Датум: 2022-03-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014860/ff7f15e0</id>
+  <title>Нов извор: Имовина и функције: Miroslav Tomašević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014860-miroslav-tomasevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5014860/b047cdcc</id>
+  <title>Чланак у архиви: OTKRIVAMO EPS nikako da izabere prvog čoveka, ali zato deli nove ugovore bugarskom konsultantu angažovanom za izbor direktora</title>
+  <updated>2024-05-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-eps-nikako-da-izabere-prvog-coveka-ali-zato-deli-nove-ugovore-bugarskom-konsultantu-angazovanom-za-izbor-direktora/" />
+  <summary type="text">Датум: 2024-05-10. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

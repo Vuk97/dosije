@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5662.xml</id>
+ <title>Досије: Агенција за енергетику</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5662.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5662" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/e649d074</id>
+  <title>Чланак у архиви: Аракчи: Иран ће учинити све како би пробио америчку блокаду</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804691/arakci-iran-ce-uciniti-sve-kako-bi-probio-americku-blokadu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/9b626a6a</id>
+  <title>Чланак у архиви: Račun za grejanje po potrošnji umesto po kvadraturi: Šta predlaže Studentska lista i koliko je to izvodljivo</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130006/energetski-plan-studentske-liste-eps-ostaje-drzavni-grejanje-prema-potrosnji" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/6cb73d61</id>
+  <title>Чланак у архиви: Iran najavio probijanje američke blokade: Teheran poručuje da neće odustati od izvoza nafte</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/svet/iran-najavio-probijanje-americke-blokade-teheran-porucuje-da-nece-odustati-od-izvoza-nafte" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/13648ce6</id>
+  <title>Чланак у архиви: Iran kreće u probijanje američke blokade! Teheran šalje oštru poruku Vašingtonu: "Ne možemo biti blo</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17064099/iran-krece-u-probijanje-americke-blokade-teheran-salje-ostru-poruku-vasingtonu-ne-mozemo-biti-blokirani.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/d2735596</id>
+  <title>Чланак у архиви: Međunarodna agencija za energetiku: Data centri će do 2030. emitovati 70 odsto više ugljen-dioksida</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/medunarodna-agencija-za-energetiku-data-centri-ce-do-2030-emitovati-70-odsto-vise-ugljen-dioksida" />
+  <summary type="text">Датум: 2026-11-19. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/9e42ee06</id>
+  <title>Чланак у архиви: Rat sa Iranom mogao bi da ubrza energetsku promenu kakvu svet do sada nije video</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/129814/potraznja-za-naftom-mogla-bi-da-opadne-zbog-energetske-krize" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/5b4e7ec7</id>
+  <title>Чланак у архиви: Tramp: SAD će za 10 meseci sustići Kinu u proizvodnji retkih zemnih metala</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/tramp-sad-ce-za-10-meseci-sustici-kinu-u-proizvodnji-retkih-zemnih-metala" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/86f3892d</id>
+  <title>Чланак у архиви: Cene nafte pale gotovo dva odsto: Brent ispod 94 dolara po barelu</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/cene-nafte-pale-gotovo-dva-odsto-brent-ispod-94-dolara-po-barelu" />
+  <summary type="text">Датум: 2026-11-16. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/9828457f</id>
+  <title>Чланак у архиви: Komšija pored tebe napravi dug - a tebi zavrnu gas</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/komsija-pored-tebe-napravi-dug-a-tebi-zavrnu-gas/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/8e3a0df9</id>
+  <title>Чланак у архиви: Turska bi da preko nje ide sva nafta sa Bliskog istoka ka Evropi: Novac, uticaj i sve što ide s tim</title>
+  <updated>2026-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/turska-bi-da-preko-nje-ide-sva-nafta-sa-bliskog-istoka-ka-evropi-novac-uticaj-i-sve-sto-ide-s-tim/" />
+  <summary type="text">Датум: 2026-10-30. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/a104de50</id>
+  <title>Нов извор: Имовина и функције: Nebojša Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32476-nebojsa-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/93148d8b</id>
+  <title>Нов извор: Имовина и функције: Milan Danilović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033545-milan-danilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/16e7d9ef</id>
+  <title>Нов извор: Имовина и функције: Ivana Spasić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5038751-ivana-spasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/d47ba19c</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Hadžibabić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9269-ljiljana-hadzibabic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/a3f7c908</id>
+  <title>Нов извор: Имовина и функције: Predrag Makar</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/477-predrag-makar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/95b8ca35</id>
+  <title>Нов извор: Имовина и функције: Goran Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3804-goran-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/727cad2c</id>
+  <title>Нов извор: Имовина и функције: Ljubo Maćić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2835-ljubo-macic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/6cf23bef</id>
+  <title>Нов извор: Имовина и функције: Dejan Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1196-dejan-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/0fa7dcf0</id>
+  <title>Нов извор: Имовина и функције: Dejana Kostić Stefanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23001-dejana-kostic-stefanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/9e7cfdd4</id>
+  <title>Чланак у архиви: Može li se skupštinska odluka ukinuti saopštenjem - nov čin u ponižavanju parlamenta - Istinomer</title>
+  <updated>2023-07-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/moze-li-se-skupstinska-odluka-ukinuti-saopstenjem-nov-cin-u-ponizavanju-parlamenta/" />
+  <summary type="text">Датум: 2023-07-22. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5662/c76938a6</id>
+  <title>Чланак у архиви: Goldman Saks: Situacija sa naftom u 2016. još gora - Nova Ekonomija</title>
+  <updated>2015-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://novaekonomija.rs/vesti-iz-sveta/goldman-saks-situacija-sa-naftom-u-2016-jos-gora" />
+  <summary type="text">Датум: 2015-11-23. Извор: nova-ekonomija.</summary>
+ </entry>
+</feed>

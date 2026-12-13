@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f959f9a13c1b5f84eea9.xml</id>
+ <title>Досије: Астрономска опсерваторија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f959f9a13c1b5f84eea9.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-f959f9a13c1b5f84eea9" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f959f9a13c1b5f84eea9/7d876b5d</id>
+  <title>Нов извор: Имовина и функције: Gojko Đurašević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39210-gojko-djurasevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f959f9a13c1b5f84eea9/fa9e5da5</id>
+  <title>Чланак у архиви: Spremite spisak želja: Večeras obavezno pogledajte u nebo</title>
+  <updated>2025-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/vesti/1060449/kisa-meteora-srbija" />
+  <summary type="text">Датум: 2025-10-22. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f959f9a13c1b5f84eea9/dd645bc8</id>
+  <title>Чланак у архиви: Niška gimnazijalka osvojila bronzu na olimpijadi iz astronomije i astrofizike u Indiji</title>
+  <updated>2025-08-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niska-gimnazijalka-osvojila-bronzu-na-olimpijadi-iz-astronomije-i-astrofizike-u-indiji/" />
+  <summary type="text">Датум: 2025-08-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

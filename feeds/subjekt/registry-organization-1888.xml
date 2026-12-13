@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1888.xml</id>
+ <title>Досије: Филозофски факултет у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1888.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1888" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1888/d41213c9</id>
+  <title>Нов извор: Имовина и функције: Boris Đinđić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57041-boris-djindjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1888/dbb93a91</id>
+  <title>Нов извор: Имовина и функције: Adriana Anastasov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22997-adriana-anastasov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1888/b9c36c3f</id>
+  <title>Чланак у архиви: Nedovoljno srpski za ukus naprednjaka</title>
+  <updated>2026-10-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/filozofski-fakultet-kazna-postovanje-zakona/" />
+  <summary type="text">Датум: 2026-10-18. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

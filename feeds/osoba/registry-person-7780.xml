@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7780.xml</id>
+ <title>Досије: Мирко Ракић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7780.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7780" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7780/69bf9df6</id>
+  <title>Функција или улога: Судија / Виши суд у Косовској Митровици. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7780-mirko-rakic" />
+  <summary type="text">Датум: 2010-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7780/12d19de0</id>
+  <title>Нов извор: Имовина и функције: Mirko Rakić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7780-mirko-rakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7780/6d2136bf</id>
+  <title>Чланак у архиви: Plenum OŠ „9. oktobar“ u Prokuplju izglasao dvodnevnu obustavu nastave</title>
+  <updated>2025-02-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/plenum-os-9-oktobar-u-prokuplju-izglasao-dvodnevnu-obustavu-nastave/" />
+  <summary type="text">Датум: 2025-02-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

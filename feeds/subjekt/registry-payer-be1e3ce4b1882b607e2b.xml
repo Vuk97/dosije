@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-be1e3ce4b1882b607e2b.xml</id>
+ <title>Досије: Удружење осигуравача Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-be1e3ce4b1882b607e2b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-be1e3ce4b1882b607e2b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-be1e3ce4b1882b607e2b/a9536733</id>
+  <title>Нов извор: Имовина и функције: Sanja Sarić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4586-sanja-saric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-be1e3ce4b1882b607e2b/3799c1fd</id>
+  <title>Чланак у архиви: Zašto Dunav prodaje imovinu: Zgradu u Novom Pazaru kupio Zvonko Veselinović, a u centru Beograda vršački Eurocons</title>
+  <updated>2025-03-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/zasto-dunav-prodaje-imovinu-zgradu-u-novom-pazaru-kupio-zvonko-veselinovic-a-u-centru-beograda-vrsacki-eurocons/" />
+  <summary type="text">Датум: 2025-03-27. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-be1e3ce4b1882b607e2b/3b916a39</id>
+  <title>Чланак у архиви: Zašto ne funkcioniše protivgradna zaštita u Srbiji?</title>
+  <updated>2024-06-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zasto-ne-funkcionise-protivgradna-zastita-u-srbiji/" />
+  <summary type="text">Датум: 2024-06-25. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-be1e3ce4b1882b607e2b/fcf64d38</id>
+  <title>Чланак у архиви: Većina osiguranih poljoprivrednika ne kupuje polisu zaštite od oluja</title>
+  <updated>2023-07-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://biznis.rs/biznis/agrobiznis/vecina-osiguranih-poljoprivrednika-ne-kupuje-polisu-zastite-od-oluja/" />
+  <summary type="text">Датум: 2023-07-24. Извор: biznis-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-be1e3ce4b1882b607e2b/a0175c09</id>
+  <title>Чланак у архиви: Evo koliko je poskupela registracija vozila</title>
+  <updated>2022-08-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/auto/evo-koliko-je-poskupela-registracija-vozila/" />
+  <summary type="text">Датум: 2022-08-03. Извор: nova-rs.</summary>
+ </entry>
+</feed>

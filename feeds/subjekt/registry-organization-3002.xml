@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3002.xml</id>
+ <title>Досије: Агенција за лиценцирање стечајних управника</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3002.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3002" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/e712cdfd</id>
+  <title>Чланак у архиви: Iz stečaja prodato 60 hektara njiva u okolini Beograda: Koja je veza kupca sa Ljubišom Buhom Čumetom</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/iz-stecaja-prodato-60-hektara-njiva-u-okolini-beograda-koja-je-veza-kupca-sa-ljubisom-buhom-cumetom/" />
+  <summary type="text">Датум: 2026-11-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/ecfd65ac</id>
+  <title>Чланак у архиви: Prva srpska fabrika šećera ponuđena na prodaju za početnih milijardu dinara</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/prva-srpska-fabrika-secera-ponudjena-na-prodaju-za-pocetnih-milijardu-dinara/" />
+  <summary type="text">Датум: 2026-10-28. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/b63fc67c</id>
+  <title>Нов извор: Имовина и функције: Rajko Tanasijević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33206-rajko-tanasijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/7b56fe1a</id>
+  <title>Нов извор: Имовина и функције: Nenad Karapandža</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41656-nenad-karapandza" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/6397e926</id>
+  <title>Нов извор: Имовина и функције: Igor Crnobarac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5000027-igor-crnobarac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/625ab41b</id>
+  <title>Нов извор: Имовина и функције: Adrijana Mesarović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48722-adrijana-mesarovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/615ab288</id>
+  <title>Нов извор: Имовина и функције: Miloš Jerinić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48723-milos-jerinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/45c2f33a</id>
+  <title>Нов извор: Имовина и функције: Ivan Tešić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/42565-ivan-tesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/33eac080</id>
+  <title>Нов извор: Имовина и функције: Dragiša Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36524-dragisa-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/2e7d82ff</id>
+  <title>Нов извор: Имовина и функције: Tijana Ljubisavljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032216-tijana-ljubisavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3002/017b7388</id>
+  <title>Нов извор: Имовина и функције: Vladimir Jelić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/558-vladimir-jelic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

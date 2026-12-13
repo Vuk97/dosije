@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-642.xml</id>
+ <title>Досије: Бранко Ковачевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-642.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-642" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-642/4685b023</id>
+  <title>Функција или улога: Члан Савета / Државни универзитет у Новом Пазару. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/642-branko-kovacevic" />
+  <summary type="text">Датум: 2016-12-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-642/0c9b35e2</id>
+  <title>Функција или улога: Председник надзорног одбора / ЈП Електропривреда Србије Београд. Именовао: Влада Републике Србије Надзорни одбор ЈП ЕПС - председник.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/642-branko-kovacevic" />
+  <summary type="text">Датум: 2014-11-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-642/44c9983e</id>
+  <title>Нов извор: Имовина и функције: Branko Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/642-branko-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-642/0d2597da</id>
+  <title>Чланак у архиви: Ako EPS naplati dugovanja, struja ne mora da poskupi</title>
+  <updated>2015-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a120694-Ako-EPS-naplati-dugovanja-struja-ne-mora-da-poskupi/" />
+  <summary type="text">Датум: 2015-12-24. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

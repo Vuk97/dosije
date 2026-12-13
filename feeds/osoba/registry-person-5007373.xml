@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5007373.xml</id>
+ <title>Досије: Младен Гилић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5007373.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5007373" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5007373/8b9a50a5</id>
+  <title>Функција или улога: Директор / Јавно предузеће за обављање комуналне делатности "Топлица" Куршумлија. Именовао: Скупштина општине Куршумлија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007373-mladen-gilic" />
+  <summary type="text">Датум: 2025-09-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5007373/ba6b7c5c</id>
+  <title>Функција или улога: Директор / Јавно предузеће за обављање комуналне делатности "Топлица" Куршумлија. Именовао: Скупштина општине Куршумлија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007373-mladen-gilic" />
+  <summary type="text">Датум: 2021-11-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5007373/c465b3e9</id>
+  <title>Нов извор: Имовина и функције: Mladen Gilić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007373-mladen-gilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5007373/82765b68</id>
+  <title>Чланак у архиви: Nova komunalna oprema u Kuršumliji – nabavljeno 40 kontejnera i reciklažni setovi za škole</title>
+  <updated>2026-03-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nova-komunalna-oprema-u-kursumliji-nabavljeno-40-kontejnera-i-reciklazni-setovi-za-skole/" />
+  <summary type="text">Датум: 2026-03-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

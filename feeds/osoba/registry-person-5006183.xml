@@ -1,0 +1,355 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5006183.xml</id>
+ <title>Досије: Мирослав Антовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5006183.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5006183" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/47732db4</id>
+  <title>Чланак у архиви: Propao i drugi tender za izgradnju azila kod Prokuplja – jedina ponuda bila skuplja za više od 1,2 miliona dinara</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/propao-i-drugi-tender-za-izgradnju-azila-kod-prokuplja-jedina-ponuda-bila-skuplja-za-vise-od-12-miliona-dinara/" />
+  <summary type="text">Датум: 2026-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/f7f13771</id>
+  <title>Чланак у архиви: Zbor građana Prokuplja pokreće dve inicijative – za „odbranu Savićevca“ i protiv zagađenja vazduha</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zbor-gradjana-prokuplja-pokrece-dve-inicijative-za-odbranu-savicevca-i-protiv-zagadjenja-vazduha/" />
+  <summary type="text">Датум: 2026-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/43693018</id>
+  <title>Чланак у архиви: Raspisan novi tender za izgradnju azila u okolini Prokuplja, procenjena vrednost ostaje 3,7 miliona dinara</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/raspisan-novi-tender-za-izgradnju-azila-u-novoj-bozurni-procenjena-vrednost-ostaje-37-miliona-dinara/" />
+  <summary type="text">Датум: 2026-10-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/de704c62</id>
+  <title>Функција или улога: Градоначелник / Град Прокупље. Именовао: Скупштина града Прокупља.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006183-miroslav-antovic" />
+  <summary type="text">Датум: 2024-02-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/1ff795d4</id>
+  <title>Функција или улога: Заменик Градоначелника / Град Прокупље. Именовао: Скупштина града Прокупља.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006183-miroslav-antovic" />
+  <summary type="text">Датум: 2021-09-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/55599981</id>
+  <title>Нов извор: Имовина и функције: Miroslav Antović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006183-miroslav-antovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/2de2db34</id>
+  <title>Чланак у архиви: Poništen tender za izgradnju azila za pse u Prokuplju zbog sumnje na falsifikat – lažno naveden jedan preduzetnik</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ponisten-tender-za-izgradnju-azila-za-pse-u-prokuplju-zbog-sumnje-na-falsifikat-lazno-naveden-jedan-preduzetnik/" />
+  <summary type="text">Датум: 2026-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/3695051b</id>
+  <title>Чланак у архиви: Pet radnika prokupačkog preduzeća u likvidaciji čeka deset plata, gradonačelnik najavljuje isplatu nakon rebalansa budžeta</title>
+  <updated>2026-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pet-radnika-prokupackog-preduzeca-u-likvidaciji-ceka-deset-plata-gradonacelnik-najavljuje-isplatu-nakon-rebalansa-budzeta/" />
+  <summary type="text">Датум: 2026-10-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/945b6304</id>
+  <title>Чланак у архиви: Izabran novi gradski većnik u Prokuplju na predlog socijalista</title>
+  <updated>2026-10-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabran-novi-gradski-vecnik-u-prokuplju-na-predlog-socijalista/" />
+  <summary type="text">Датум: 2026-10-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/cb9e94a4</id>
+  <title>Чланак у архиви: Potpisan ugovor o zakupu Savićevca, kompanija „Montavar Agrar“ preuzima objekat na 20 godina</title>
+  <updated>2026-10-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/potpisan-ugovor-o-zakupu-savicevca-kompanija-montavar-agrar-preuzima-objekat-na-20-godina/" />
+  <summary type="text">Датум: 2026-10-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/780bcc92</id>
+  <title>Чланак у архиви: Nakon Vučićeve „pretnje da više neće raditi“, Tončev „dobrovoljno“ o svom trošku sanira fasadu Gimnazije u Prokuplju</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nakon-vuciceve-pretnje-da-vise-nece-raditi-toncev-dobrovoljno-o-svom-trosku-sanira-fasadu-gimnazije-u-prokuplju/" />
+  <summary type="text">Датум: 2026-09-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/4acc7789</id>
+  <title>Чланак у архиви: U okolini Prokuplja gradi se azil za oko 200 pasa, prvi radovi 3,7 miliona dinara</title>
+  <updated>2026-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-okolini-prokuplja-gradi-se-azil-za-oko-200-pasa-prvi-radovi-37-miliona-dinara/" />
+  <summary type="text">Датум: 2026-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/1b6dc790</id>
+  <title>Чланак у архиви: Prokupačka vlast ne da smenu direktora, štrajk u „Gradskom vodovodu“ se nastavlja</title>
+  <updated>2026-08-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokupacka-vlast-ne-da-smenu-direktora-strajk-u-gradskom-vodovodu-se-nastavlja/" />
+  <summary type="text">Датум: 2026-08-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/4c782748</id>
+  <title>Чланак у архиви: Koncert, litija, humanitarna trka, izložbe i sportske manifestacije tokom obeležavanja slave Prokuplja</title>
+  <updated>2026-07-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/koncert-litija-humanitarna-trka-izlozbe-i-sportske-manifestacije-tokom-obelezavanja-slave-prokuplja/" />
+  <summary type="text">Датум: 2026-07-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/f8b0883d</id>
+  <title>Чланак у архиви: Otvaranje bazena u Prokuplju bez predstavnika vlasti, da li su najavljene krivične prijave uplašile funkcionere</title>
+  <updated>2026-07-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/otvaranje-bazena-u-prokuplju-bez-predstavnika-vlasti-da-li-su-najavljene-krivicne-prijave-uplasile-funkcionere/" />
+  <summary type="text">Датум: 2026-07-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/46d4ca5d</id>
+  <title>Чланак у архиви: Nagrađeni učenici iz Prokuplja, Grad za priznanja izdvojio 908.000 dinara</title>
+  <updated>2026-06-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nagradjeni-ucenici-iz-prokuplja-grad-za-priznanja-izdvojio-908-000-dinara/" />
+  <summary type="text">Датум: 2026-06-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/05c871f5</id>
+  <title>Чланак у архиви: Od sutra radi bazen u Prokuplju, opozicija najavljuje krivične prijave</title>
+  <updated>2026-06-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/od-sutra-radi-bazen-u-prokuplju-opozicija-najavljuje-krivicne-prijave/" />
+  <summary type="text">Датум: 2026-06-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/96208866</id>
+  <title>Чланак у архиви: Usvajanje budžeta za 2025. godinu i izmene u Vodovodu na predstojećoj sednici Skupštine Prokuplja</title>
+  <updated>2026-06-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/usvajanje-budzeta-za-2025-godinu-i-izmene-u-vodovodu-na-predstojecoj-sednici-skupstine-prokuplja/" />
+  <summary type="text">Датум: 2026-06-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/a3ce137a</id>
+  <title>Чланак у архиви: Građani i organizacije mogu da predlože dobitnike priznanja Svetog Prokopija</title>
+  <updated>2026-06-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradjani-i-organizacije-mogu-da-predloze-dobitnike-priznanja-svetog-prokopija/" />
+  <summary type="text">Датум: 2026-06-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/8279aac8</id>
+  <title>Чланак у архиви: Funkcionerske fotelje kao prečica do državnog posla, pomoćnik gradonačelnika Prokuplja prešao u stomatologe</title>
+  <updated>2026-06-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/funkcionerske-fotelje-kao-precica-do-drzavnog-posla-pomocnik-gradonacelnika-prokuplja-presao-u-stomatologe/" />
+  <summary type="text">Датум: 2026-06-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/30f9bca8</id>
+  <title>Чланак у архиви: Promenjen likvidacioni upravnik Sportskog centra u Prokuplju, odbornici opozicije napustili sednicu</title>
+  <updated>2026-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/promenjen-likvidacioni-upravnik-sportskog-centra-u-prokuplju-odbornici-opozicije-napustili-sednicu/" />
+  <summary type="text">Датум: 2026-05-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/aaed331a</id>
+  <title>Чланак у архиви: Krst visok skoro 14 metara biće podignut kod Pločnika u čast pobede srpske vojske</title>
+  <updated>2026-04-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/krst-visok-skoro-14-metara-bice-podignut-kod-plocnika-u-cast-pobede-srpske-vojske/" />
+  <summary type="text">Датум: 2026-04-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/101eb9fe</id>
+  <title>Чланак у архиви: Oprečna mišljenja o radu vlasti u Prokuplju, za jedne napredak, za druge „sramotan izveštaj“</title>
+  <updated>2026-04-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/oprecna-misljenja-o-radu-vlasti-u-prokuplju-za-jedne-napredak-za-druge-sramotan-izvestaj/" />
+  <summary type="text">Датум: 2026-04-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/eea39958</id>
+  <title>Чланак у архиви: Prokupčani posle dve godine imaju prilike da saznaju šta su radili gradonačelnik i većnici</title>
+  <updated>2026-04-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokupcani-posle-dve-godine-imaju-prilike-da-saznaju-sta-su-radili-gradonacelnik-i-vecnici/" />
+  <summary type="text">Датум: 2026-04-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/6464d5ed</id>
+  <title>Чланак у архиви: SSP: Nepravilnosti u rekonstrukciji Gimnazije u Prokuplju – skuplji radovi, sporan nadzor, otpala fasada</title>
+  <updated>2026-02-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ssp-nepravilnosti-u-rekonstrukciji-gimnazije-u-prokuplju-skuplji-radovi-sporan-nadzor-otpala-fasada/" />
+  <summary type="text">Датум: 2026-02-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/cfecdef1</id>
+  <title>Чланак у архиви: Izabran novi, jubilarni 20. v. d. direktor Vodovoda od dolaska SNS vlasti u Prokuplju</title>
+  <updated>2026-01-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabran-novi-jubilarni-20-v-d-direktor-vodovoda-od-dolaska-sns-vlasti-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/e3e2d045</id>
+  <title>Чланак у архиви: Dve socijalne kuće u Prokuplju – vrednost projekta 100.000 dolara, a završetak za 4 meseca</title>
+  <updated>2026-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dve-socijalne-kuce-u-prokuplju-vrednost-projekta-100-000-dolara-a-zavrsetak-za-4-meseca/" />
+  <summary type="text">Датум: 2026-01-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/888cc222</id>
+  <title>Чланак у архиви: Direktor prokupačkog Vodovoda podneo ostavku, u petak imenovanje novog</title>
+  <updated>2026-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/direktor-prokupackog-vodovoda-podneo-ostavku-u-petak-imenovanje-novog/" />
+  <summary type="text">Датум: 2026-01-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/0a15908e</id>
+  <title>Чланак у архиви: Radnici „Tončev gradnje“ saniraju zgradu Gimnazije u Prokuplju sa koje je otpao deo fasade</title>
+  <updated>2026-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/radnici-toncev-gradnje-saniraju-zgradu-gimnazije-u-prokuplju-sa-koje-je-otpao-deo-fasade/" />
+  <summary type="text">Датум: 2026-01-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/2bd368d9</id>
+  <title>Чланак у архиви: U Prokuplju se grade kuće za socijalno ugrožene porodice i decu iz hraniteljskih porodica</title>
+  <updated>2026-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-prokuplju-se-grade-kuce-za-socijalno-ugrozene-porodice-i-decu-iz-hraniteljskih-porodica/" />
+  <summary type="text">Датум: 2026-01-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/0ab59775</id>
+  <title>Чланак у архиви: Postavljen kamen temeljac za novu školu za decu sa smetnjama u razvoju u Prokuplju</title>
+  <updated>2026-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/postavljen-kamen-temeljac-za-novu-skolu-za-decu-sa-smetnjama-u-razvoju-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/7d9e54f2</id>
+  <title>Чланак у архиви: Skup podrške u Prokuplju: Zahtev da se otkrije ko je vređao dete ili da gradonačelnik podnese ostavku</title>
+  <updated>2026-01-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/skup-podrske-u-prokuplju-zahtev-da-se-otkrije-ko-je-vredjao-dete-ili-da-gradonacelnik-podnese-ostavku/" />
+  <summary type="text">Датум: 2026-01-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/33ea311b</id>
+  <title>Чланак у архиви: Skup podrške danas u Prokuplju zbog verbalnog napada na sedmogodišnje dete</title>
+  <updated>2026-01-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/skup-podrske-danas-u-prokuplju-zbog-verbalnog-napada-na-sedmogodisnje-dete/" />
+  <summary type="text">Датум: 2026-01-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/0ac96a30</id>
+  <title>Чланак у архиви: Toplički okrug dobija novu školu za decu sa posebnim potrebama – kamen temeljac 20. januara u Prokuplju</title>
+  <updated>2026-01-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/toplicki-okrug-dobija-novu-skolu-za-decu-sa-posebnim-potrebama-kamen-temeljac-20-januara-u-prokuplju/" />
+  <summary type="text">Датум: 2026-01-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/d247299a</id>
+  <title>Чланак у архиви: Posle manje od tri meseca na funkciji, prokupačka vlast planira smenu direktora Vodovoda</title>
+  <updated>2026-01-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/posle-manje-od-tri-meseca-na-funkciji-prokupacka-vlast-planira-smenu-direktora-vodovoda/" />
+  <summary type="text">Датум: 2026-01-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/2cdfc1f3</id>
+  <title>Чланак у архиви: Prokupčani od Sokobanje dobili besplatno klizalište na korišćenje do 18. januara</title>
+  <updated>2026-01-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokupcani-od-sokobanje-dobili-besplatno-klizaliste-na-koriscenje-do-18-januara/" />
+  <summary type="text">Датум: 2026-01-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/5061e6a0</id>
+  <title>Чланак у архиви: Sneg u januaru iznenadio komunalno preduzeće u Prokuplju, autobuska linija do Tovrljana jutros nije saobraćala</title>
+  <updated>2026-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sneg-u-januaru-iznenadio-komunalno-preduzece-u-prokuplju-autobuska-linija-do-tovrljana-jutros-nije-saobracala/" />
+  <summary type="text">Датум: 2026-01-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/d4f95e41</id>
+  <title>Чланак у архиви: Usvojen budžet Prokuplja – novac za administraciju, javna preduzeća i kapitalne projekte</title>
+  <updated>2025-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/usvojen-budzet-prokuplja-novac-za-administraciju-javna-preduzeca-i-kapitalne-projekte/" />
+  <summary type="text">Датум: 2025-12-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/4fdf65a4</id>
+  <title>Чланак у архиви: Umesto novogodišnjeg dočeka, mesec dana besplatnog klizanja u Prokuplju</title>
+  <updated>2025-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/umesto-novogodisnjeg-doceka-mesec-dana-besplatnog-klizanja-u-prokuplju/" />
+  <summary type="text">Датум: 2025-12-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/b9299c57</id>
+  <title>Чланак у архиви: Prokuplje deli 13.000 crepova domaćinstvima iz Žitnog Potoka čije su kuće oštećene u požarima</title>
+  <updated>2025-12-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokuplje-deli-13-000-crepova-domacinstvima-iz-zitnog-potoka-cije-su-kuce-ostecene-u-pozarima/" />
+  <summary type="text">Датум: 2025-12-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/e6a6e902</id>
+  <title>Чланак у архиви: SNS prevoz stolova i klupa po Prokuplju – službenom “dačijom”</title>
+  <updated>2025-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/sns-prevoz-stolova-i-klupa-po-prokuplju-sluzbenom-dacijom/" />
+  <summary type="text">Датум: 2025-11-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/7cac2eb3</id>
+  <title>Чланак у архиви: Tužbe prazne prokupački budžet – građani dobijaju hiljade, advokati milione dinara</title>
+  <updated>2025-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/tuzbe-prazne-prokupacki-budzet-gradjani-dobijaju-hiljade-advokati-milione-dinara/" />
+  <summary type="text">Датум: 2025-10-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/3b3b66bf</id>
+  <title>Чланак у архиви: Firma iz Užica dobila posao konsultovanja za puteve u Prokuplju</title>
+  <updated>2025-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/firma-iz-uzica-dobila-posao-konsultovanja-za-puteve-u-prokuplju/" />
+  <summary type="text">Датум: 2025-10-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/4fbc794e</id>
+  <title>Чланак у архиви: Obeležen Dan oslobođenja Prokuplja u Drugom svetskom ratu – sećanje na junake slobode</title>
+  <updated>2025-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/obelezen-dan-oslobodjenja-prokuplja-u-drugom-svetskom-ratu-secanje-na-junake-slobode/" />
+  <summary type="text">Датум: 2025-10-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/a570da6b</id>
+  <title>Чланак у архиви: Grad Prokuplje izdvaja 512.000 dinara za nagrade najboljim učenicima</title>
+  <updated>2025-07-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/grad-prokuplje-izdvaja-512-000-dinara-za-nagrade-najboljim-ucenicima/" />
+  <summary type="text">Датум: 2025-07-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/094808d5</id>
+  <title>Чланак у архиви: Prokupačka vlast usmerava sredstva od slave za pomoć porodicama pogođenim požarima</title>
+  <updated>2025-07-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokupacka-vlast-usmerava-sredstva-od-slave-za-pomoc-porodicama-pogodjenim-pozarima/" />
+  <summary type="text">Датум: 2025-07-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/0b9b13bf</id>
+  <title>Чланак у архиви: Novi zbor građana u Prokuplju zakazan za utorak – Gradska uprava još ne odgovara na zahtev za salu</title>
+  <updated>2025-04-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-zbor-gradjana-u-prokuplju-zakazan-za-utorak-gradska-uprava-jos-ne-odgovara-na-zahtev-za-salu/" />
+  <summary type="text">Датум: 2025-04-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/4df494f7</id>
+  <title>Чланак у архиви: Prva beba u Prokuplju rođena 1. januara, majci na poklon 100.000 dinara</title>
+  <updated>2025-01-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prva-beba-u-prokuplju-rodjena-1-januara-majci-na-poklon-100-000-dinara/" />
+  <summary type="text">Датум: 2025-01-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5006183/458da116</id>
+  <title>Чланак у архиви: Prokuplje odustalo od koncerta poznatih muzičara za doček „srpske“, novac ide za lečenje dece</title>
+  <updated>2025-01-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokuplje-odustalo-od-koncerta-poznatih-muzicara-za-docek-srpske-novac-ide-za-lecenje-dece/" />
+  <summary type="text">Датум: 2025-01-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

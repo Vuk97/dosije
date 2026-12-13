@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22299.xml</id>
+ <title>Досије: Петар Петковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22299.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22299" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/d3a6bca9</id>
+  <title>Чланак у архиви: Petković pisao međunarodnim predstavnicima: Zahtevajte povlačenje akata kojima bi Priština ozbiljno ugrozila prava Srba i SPC na KiM</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/petkovic-pisao-medjunarodnim-predstavnicima-zahtevajte-povlacenje-akata-kojima-bi" />
+  <summary type="text">Датум: 2026-11-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/4b745437</id>
+  <title>Чланак у архиви: Protiv Vučića, Dačića i Brnabić bit će podnesena krivična prijava zbog politike prema Kosovu: Na spisku još dva imena</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/regija/protiv-vucica-dacica-i-brnabic-bit-ce-podnesena-krivicna-prijava-zbog-politike-prema-kosovu-na-spisku-jos-dva-imena/" />
+  <summary type="text">Датум: 2026-11-15. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/78e3ae11</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22299-petar-petkovic" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/eb432806</id>
+  <title>Функција или улога: В.Д. Директора / Канцеларија за Косово и Метохију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22299-petar-petkovic" />
+  <summary type="text">Датум: 2020-10-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/2c23bbb2</id>
+  <title>Нов извор: Имовина и функције: Petar Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22299-petar-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/6dbfc1dd</id>
+  <title>Чланак у архиви: Nastavak jalovih razgovora Beograda i Prištine: Čemu dijalog uopšte više služi?</title>
+  <updated>2024-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavak-jalovih-razgovora-beograda-i-pristine-cemu-dijalog-uopste-vise-sluzi/" />
+  <summary type="text">Датум: 2024-10-24. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/db900a68</id>
+  <title>Чланак у архиви: Nastavak priče o obračunu na Kosovu: Novi snimci i nove teške optužbe</title>
+  <updated>2023-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavak-price-o-obracunu-na-kosovu-novi-snimci-i-nove-teske-optuzbe/" />
+  <summary type="text">Датум: 2023-10-02. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22299/f4311827</id>
+  <title>Чланак у архиви: Zatvorena sednica odbora za KiM: Šta se od javnosti krije?</title>
+  <updated>2023-04-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zatvorena-sednica-odbora-za-kim-sta-se-od-javnosti-krije/" />
+  <summary type="text">Датум: 2023-04-11. Извор: nova-rs.</summary>
+ </entry>
+</feed>

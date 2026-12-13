@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-9446.xml</id>
+ <title>Досије: Горан Пузовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-9446.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-9446" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/e91dc016</id>
+  <title>Нов извор: Одлази директор Србијавода: Горан Пузовић поднео неопозиву оставку</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/odlazi-direktor-srbijavoda-goran-puzovic-podneo-neopozivu-ostavku-zbog-pretnji-porodici/" />
+  <summary type="text">Датум: 2026-11-12. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/21b7f9fb</id>
+  <title>Функција или улога: Према НС Репортеру, поднео је неопозиву оставку на функцију директора „Србијавода”, наводећи претње члановима породице.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/odlazi-direktor-srbijavoda-goran-puzovic-podneo-neopozivu-ostavku-zbog-pretnji-porodici/" />
+  <summary type="text">Датум: 2026-11-12. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/c2966c32</id>
+  <title>Чланак у архиви: ODLAZI DIREKTOR SRBIJAVODA: Goran Puzović podneo neopozivu ostavku zbog pretnji porodici</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/odlazi-direktor-srbijavoda-goran-puzovic-podneo-neopozivu-ostavku-zbog-pretnji-porodici/" />
+  <summary type="text">Датум: 2026-11-12. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/7a4a3cc1</id>
+  <title>Функција или улога: Директор / Јавно водопривредно предузеће Србијаводе. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9446-goran-puzovic" />
+  <summary type="text">Датум: 2021-12-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/25ce8d35</id>
+  <title>Нов извор: Имовина и функције: Goran Puzović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9446-goran-puzovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/909e1507</id>
+  <title>Чланак у архиви: Počela izgradnja tri brane na Nišavi, radovi vredni blizu 150 miliona dinara</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pocela-izgradnja-tri-brane-na-nisavi-radovi-vredni-blizu-150-miliona-dinara/" />
+  <summary type="text">Датум: 2026-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/1b2531d9</id>
+  <title>Чланак у архиви: Brana i akumulacija „Selova“ – gradnja počela pre 39 godina, nadležni najavljuju završetak za 2030. godinu</title>
+  <updated>2025-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/brana-i-akumulacija-selova-gradnja-pocela-pre-39-godina-nadlezni-najavljuju-zavrsetak-za-2030-godinu/" />
+  <summary type="text">Датум: 2025-10-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9446/0cfe2740</id>
+  <title>Чланак у архиви: Ministar i direktor „Srbijavoda“ obećavaju moderan sistem vodosnabdevanja, a jug Srbije godinama žedan</title>
+  <updated>2025-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ministar-i-direktor-srbijavoda-obecavaju-moderan-sistem-vodosnabdevanja-a-jug-srbije-godinama-zedan/" />
+  <summary type="text">Датум: 2025-10-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

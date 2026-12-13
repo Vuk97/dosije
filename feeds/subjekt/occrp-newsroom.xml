@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/occrp-newsroom.xml</id>
+ <title>Досије: ОЦЦРП</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/occrp-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/occrp-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/occrp-newsroom/fe02bbad</id>
+  <title>Нов извор: Pricey Private School Tuition for Serbian Official’s Children Was Paid Through Offshore Companies</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/investigation/pricey-private-school-tuition-for-serbian-officials-children-was-paid-through-offshore-companies" />
+  <summary type="text">Датум: 2025-05-06. Извор: OCCRP.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/occrp-newsroom/84b75ddc</id>
+  <title>Нов извор: Belgrade Court Acquits Stanko Subotic of Cigarette Smuggling Charges in Final Ruling</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.occrp.org/en/news/belgrade-court-acquits-stanko-subotic-of-cigarette-smuggling-charges-in-final-ruling" />
+  <summary type="text">Датум није наведен. Извор: OCCRP.</summary>
+ </entry>
+</feed>

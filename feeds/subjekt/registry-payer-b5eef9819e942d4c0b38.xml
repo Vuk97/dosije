@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b5eef9819e942d4c0b38.xml</id>
+ <title>Досије: Министарство финансија и привреде</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b5eef9819e942d4c0b38.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-b5eef9819e942d4c0b38" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/ce56b042</id>
+  <title>Нов извор: Имовина и функције: Goran Petković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/88-goran-petkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/c7b0abf7</id>
+  <title>Нов извор: Имовина и функције: Nina Samardžić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24012-nina-samardzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/986381c0</id>
+  <title>Нов извор: Имовина и функције: Sanja Jevtović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18717-sanja-jevtovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/8af6cbad</id>
+  <title>Нов извор: Имовина и функције: Dragan Janjić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4131-dragan-janjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/3ba539f7</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Ljubić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22559-aleksandar-ljubic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/177358ad</id>
+  <title>Нов извор: Имовина и функције: Mirjana Nožić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9143-mirjana-nozic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/128f319d</id>
+  <title>Нов извор: Имовина и функције: Svetlana Stojković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5213-svetlana-stojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b5eef9819e942d4c0b38/9a2a9a98</id>
+  <title>Чланак у архиви: Ćerka i savetnik Velimira Ilića dobijali novac od firme njegovog kuma</title>
+  <updated>2014-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cerka-i-savetnik-velimira-ilica-dobijali-novac-od-firme-njegovog-kuma/" />
+  <summary type="text">Датум: 2014-09-13. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

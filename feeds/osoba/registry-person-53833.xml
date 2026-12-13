@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-53833.xml</id>
+ <title>Досије: Катарина Митровски</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-53833.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-53833" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/e1a12e61</id>
+  <title>Функција или улога: Локални омбудсман / Град Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53833-katarina-mitrovski" />
+  <summary type="text">Датум: 2025-11-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/535c5d24</id>
+  <title>Функција или улога: Локални омбудсман / Град Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53833-katarina-mitrovski" />
+  <summary type="text">Датум: 2021-06-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/90b38b36</id>
+  <title>Функција или улога: Заменик начелника / Град Ниш. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53833-katarina-mitrovski" />
+  <summary type="text">Датум: 2019-02-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/8cc6572c</id>
+  <title>Нов извор: Имовина и функције: Katarina Mitrovski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53833-katarina-mitrovski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/cc7dafef</id>
+  <title>Чланак у архиви: Računi za struju i komunalije, vrtići, javni prevoz – na šta se Nišlije žale lokalnom Ombudsmanu</title>
+  <updated>2026-06-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/racuni-za-struju-i-komunalije-vrtici-javni-prevoz-na-sta-se-nislije-zale-lokalnom-ombudsmanu/" />
+  <summary type="text">Датум: 2026-06-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/c357b22f</id>
+  <title>Чланак у архиви: Dve sednice niške Skupštine u četvrtak – javna sa 26 tačaka i tajna sa samo jednom tačkom</title>
+  <updated>2025-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/dve-sednice-niske-skupstine-u-cetvrtak-javna-sa-26-tacaka-i-tajna-sa-samo-jednom-tackom/" />
+  <summary type="text">Датум: 2025-11-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/32655e99</id>
+  <title>Чланак у архиви: Veliki broj pritužbi ombudsmanu u Nišu zbog buke i dima iz ugostiteljskih objekata</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/najvise-prituzbi-ombudsmanu-u-nisu-zbog-buke-i-neprijatnih-mirisa-iz-ugostiteljskih-objekata/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/e439da45</id>
+  <title>Чланак у архиви: O ravnopravnosti polova i izazovima žena u inženjerstvu na konferenciji u Nišu</title>
+  <updated>2024-11-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/o-ravnopravnosti-polova-i-izazovima-zena-u-inzenjerstvu-na-konferenciji-u-nisu/" />
+  <summary type="text">Датум: 2024-11-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53833/2b052223</id>
+  <title>Чланак у архиви: Zaštitnik građana u četvrtak u Nišu prima pritužbe građana</title>
+  <updated>2024-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zastitnik-gradjana-u-cetvrtak-u-nisu-prima-prituzbe-gradjana/" />
+  <summary type="text">Датум: 2024-11-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

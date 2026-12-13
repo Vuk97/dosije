@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-23568.xml</id>
+ <title>Досије: Марина Лукић-Цветић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-23568.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-23568" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23568/e1ede76c</id>
+  <title>Чланак у архиви: Kuća Cvetića čuva ukuse prošlosti: Od boze i čajanki do srednjovekovnih trpeza</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.euronews.rs/magazin/zivot/253350/kuca-cvetica-predavanja-o-ukusima-i-kulturnom-nasledu/vest" />
+  <summary type="text">Датум: 2026-11-23. Извор: euronews-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23568/9eb2ff54</id>
+  <title>Функција или улога: ВД Директора / Завод за проучавање културног развоја. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23568-marina-lukic-cvetic" />
+  <summary type="text">Датум: 2012-12-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-23568/6956ddca</id>
+  <title>Нов извор: Имовина и функције: Marina Lukić-Cvetić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23568-marina-lukic-cvetic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

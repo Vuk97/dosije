@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4486.xml</id>
+ <title>Досије: Општина Опово</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4486.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4486" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/ddc2f33a</id>
+  <title>Чланак у архиви: Društvo za zaštitu ptica: Megalomanska solarna elektrana u Banatu ugrožava prirodna staništa</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/drustvo-za-zastitu-ptica-megalomanska-solarna-elektrana-u-banatu-ugrozava-prirodna-stanista/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/721a0923</id>
+  <title>Чланак у архиви: Od ribnjaka do građevinskog zemljišta: Ptice Donjeg Potamišja ponovo ugrožava megalomanska solarna elektrana</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/zeleni-kutak/od-ribnjaka-do-gradjevinskog-zemljista-ptice-donjeg-potamisje-ponovo-ugrozava-megalomanska-solarna-elektrana/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/1bbc079c</id>
+  <title>Чланак у архиви: Društvo za zaštitu ptica traži odbacivanje plana za solarnu elektranu u Potamišju, ugroženo 185 vrsta ptica</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/drustvo-za-zastitu-ptica-trazi-odbacivanje-plana-za-solarnu-elektranu-u-potamisju-ugrozeno-185-vrsta-ptica/" />
+  <summary type="text">Датум: 2026-11-20. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/d708fe2c</id>
+  <title>Нов извор: Имовина и функције: Ankica Jožika</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38751-ankica-jozika" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/a1cae11f</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Veselinov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46654-aleksandar-veselinov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/776aafdb</id>
+  <title>Нов извор: Имовина и функције: Miloš Markov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38457-milos-markov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/04e02887</id>
+  <title>Нов извор: Имовина и функције: Anka Simin Damjanov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38509-anka-simin-damjanov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/29018830</id>
+  <title>Нов извор: Имовина и функције: Nebojša Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26895-nebojsa-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/284bb329</id>
+  <title>Нов извор: Имовина и функције: Goran Divljački</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7185-goran-divljacki" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/06dfe033</id>
+  <title>Нов извор: Имовина и функције: Dragan Ugrinov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24210-dragan-ugrinov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4486/1d5a0952</id>
+  <title>Чланак у архиви: Koliko treba godina za 12 kilometara puta? - Istinomer</title>
+  <updated>2012-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/koliko-treba-godina-za-12-kilometara-puta/" />
+  <summary type="text">Датум: 2012-10-22. Извор: istinomer-newsroom.</summary>
+ </entry>
+</feed>

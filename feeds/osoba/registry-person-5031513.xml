@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5031513.xml</id>
+ <title>Досије: Марко Алексовски</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5031513.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5031513" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031513/645b88c1</id>
+  <title>Функција или улога: Члан Већа / Градска општина Медијана. Именовао: Скупштина градске општине Медијана, Ниш.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031513-marko-aleksovski" />
+  <summary type="text">Датум: 2024-07-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031513/fb37b03a</id>
+  <title>Нов извор: Имовина и функције: Marko Aleksovski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5031513-marko-aleksovski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031513/8bbe90ac</id>
+  <title>Чланак у архиви: Budžet Opštine Medijana za 2026. godinu – 320 miliona dinara</title>
+  <updated>2025-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/budzet-opstine-medijana-za-2026-godinu-320-miliona-dinara/" />
+  <summary type="text">Датум: 2025-12-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5031513/92bde390</id>
+  <title>Чланак у архиви: Ostavka u Medijani: Načelnica kaže zbog mobinga, predsednik Opštine negira</title>
+  <updated>2025-11-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ostavka-u-medijani-nacelnica-kaze-zbog-mobinga-predsednik-opstine-negira/" />
+  <summary type="text">Датум: 2025-11-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

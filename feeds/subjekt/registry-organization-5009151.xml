@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5009151.xml</id>
+ <title>Досије: Топличка академија струковних студија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5009151.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5009151" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/66c94c9e</id>
+  <title>Нов извор: Имовина и функције: Dimitrije Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43276-dimitrije-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/4f5fdfd8</id>
+  <title>Нов извор: Имовина и функције: Marina Kostić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39961-marina-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/8301ed99</id>
+  <title>Чланак у архиви: Tokom dana u Prokuplju privremena obustava saobraćaja zbog „Nedelje mobilnosti“</title>
+  <updated>2026-09-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/tokom-dana-u-prokuplju-privremena-obustava-saobracaja-zbog-nedelje-mobilnosti/" />
+  <summary type="text">Датум: 2026-09-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/16b21503</id>
+  <title>Чланак у архиви: Stručno savetovanje o voćarstvu i ocenjivanje kvaliteta rakije na Topličkoj akademiji u Prokuplju</title>
+  <updated>2025-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/strucno-savetovanje-o-vocarstvu-i-ocenjivanje-kvaliteta-rakije-na-toplickoj-akademiji-u-prokuplju/" />
+  <summary type="text">Датум: 2025-11-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/bf0b0b79</id>
+  <title>Чланак у архиви: Funkcionerka SNS bi da „ruši visoko obrazovanje“, a u maju predavala na Topličkoj akademiji u Blacu za 20.000 dinara</title>
+  <updated>2025-10-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/funkcionerka-sns-bi-da-rusi-visoko-obrazovanje-a-u-maju-predavala-na-toplickoj-akademiji-u-blacu-za-20-000-dinara/" />
+  <summary type="text">Датум: 2025-10-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009151/f7548577</id>
+  <title>Чланак у архиви: Smena na čelu Zdravstvenog centra Prokuplje – profesorka iz Niša postavljena za v. d. direktora</title>
+  <updated>2025-08-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smena-na-celu-zdravstvenog-centra-prokuplje-profesorka-iz-nisa-postavljena-za-v-d-direktora/" />
+  <summary type="text">Датум: 2025-08-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

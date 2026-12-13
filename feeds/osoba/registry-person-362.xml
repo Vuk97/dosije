@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-362.xml</id>
+ <title>Досије: Владан Васић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-362.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-362" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/bb678b18</id>
+  <title>Функција или улога: Градоначелник / Град Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/362-vladan-vasic" />
+  <summary type="text">Датум: 2024-02-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/76a52e2e</id>
+  <title>Функција или улога: Председник привременог органа / Град Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/362-vladan-vasic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/0add3df9</id>
+  <title>Функција или улога: Градоначелник / Град Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/362-vladan-vasic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/07d5a087</id>
+  <title>Нов извор: Имовина и функције: Vladan Vasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/362-vladan-vasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/b660e70d</id>
+  <title>Чланак у архиви: Pirot ponovo dobija kasarnu – prva jedinica se useljava 2027. godine</title>
+  <updated>2026-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pirot-ponovo-dobija-kasarnu-prva-jedinica-se-useljava-2027-godine/" />
+  <summary type="text">Датум: 2026-10-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/0bac439e</id>
+  <title>Чланак у архиви: U naredne skoro dve godine planira se izgradnja nove zgrade Hitne pomoći u Pirotu i obnova Doma zdravlja u Babušnici</title>
+  <updated>2026-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-naredne-skoro-dve-godine-planira-se-izgradnja-nove-zgrade-hitne-pomoci-u-pirotu-i-obnova-doma-zdravlja-u-babusnici/" />
+  <summary type="text">Датум: 2026-06-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/8621dfc3</id>
+  <title>Чланак у архиви: Budžeti gradova i opština na jugu za 2026 – najveći u Nišu i Leskovcu, najniži u Crnoj Travi i Trgovištu</title>
+  <updated>2025-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/budzeti-gradova-i-opstina-na-jugu-za-2026-najveci-u-nisu-i-leskovcu-najnizi-u-crnoj-travi-i-trgovistu/" />
+  <summary type="text">Датум: 2025-12-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/cebce27a</id>
+  <title>Чланак у архиви: Pirot i niški Univerzitet možda dobiju fakultet po uzoru na FON – na potezu Vlada Srbije</title>
+  <updated>2025-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pirot-i-niski-univerzitet-mozda-dobiju-fakultet-po-uzoru-na-fon-na-potezu-vlada-srbije/" />
+  <summary type="text">Датум: 2025-10-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/c6f07f48</id>
+  <title>Чланак у архиви: U planu da bivša deponija u Pirotu postane solarna elektrana</title>
+  <updated>2025-10-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-planu-da-bivsa-deponija-u-pirotu-postane-solarna-elektrana/" />
+  <summary type="text">Датум: 2025-10-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/089c7e4f</id>
+  <title>Чланак у архиви: Piroćanci na Zboru proglasili Vučića “personom non grata”, traže i imena lokalnih funkcionera iz „Ćacilenda“</title>
+  <updated>2025-03-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pirocanci-na-zboru-proglasili-vucica-personom-non-grata-traze-i-imena-lokalnih-funkcionera-iz-cacilenda/" />
+  <summary type="text">Датум: 2025-03-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/66cf1717</id>
+  <title>Чланак у архиви: Pirot Administration Buys Luxury Car in 'Rigged' Tender</title>
+  <updated>2021-04-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/pirot-administration-buys-luxury-car-in-rigged-tender/" />
+  <summary type="text">Датум: 2021-04-20. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-362/d0807e9e</id>
+  <title>Чланак у архиви: Pista na autoputu na Koridoru 10 bila spremna za Vučića</title>
+  <updated>2017-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a318501-Otvaranje-autoputa-na-Koridoru-10/" />
+  <summary type="text">Датум: 2017-09-16. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

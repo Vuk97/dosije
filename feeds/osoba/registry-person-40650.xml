@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-40650.xml</id>
+ <title>Досије: Роберт Отот</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-17T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-40650.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-40650" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/c0e931d5</id>
+  <title>Чланак у архиви: JOVINA GIMNAZIJA DOBIJA NOVO RUKOVODSTVO: Vršilac dužnosti direktora biće imenovan u narednim danima</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/jovina-gimnazija-dobija-novo-rukovodstvo-vrsilac-duznosti-direktora-bice-imenovan-u-narednim-danima/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/b4a1e171</id>
+  <title>Чланак у архиви: POSLE SMENE STOJKOVIĆA NOVI ZAHTEV ZA JOVINU GIMNAZIJU: NSPRS traži da Maja Milutinović bude v.d. direktora</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/posle-smene-stojkovica-novi-zahtev-za-jovinu-gimnaziju-nsprs-trazi-da-maja-milutinovic-bude-v-d-direktora/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/b5d7992d</id>
+  <title>Чланак у архиви: SINDIKAT TRAŽI SMENU ROBERTA OTOTA: Pokrajinskom sekretaru za obrazovanje zameraju izostanak socijalnog dijaloga</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/sindikat-trazi-smenu-roberta-otota-pokrajinskom-sekretaru-za-obrazovanje-zameraju-izostanak-socijalnog-dijaloga/" />
+  <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/99b3d42e</id>
+  <title>Функција или улога: Потпредседник Владе / Покрајинска Влада АП Војводине. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40650-robert-otot" />
+  <summary type="text">Датум: 2024-05-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/091fef6a</id>
+  <title>Функција или улога: Покрајински секретар / Покрајински секретаријат за образовање, прописе, управу и националне мањине - националне заједнице. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40650-robert-otot" />
+  <summary type="text">Датум: 2024-05-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/ea8ad229</id>
+  <title>Функција или улога: Заменик Покрајинског секретара / Покрајински секретаријат за пољопривреду, водопривреду и шумарство. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40650-robert-otot" />
+  <summary type="text">Датум: 2020-11-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40650/588e0f8d</id>
+  <title>Нов извор: Имовина и функције: Robert Otot</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40650-robert-otot" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

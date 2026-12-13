@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-56732.xml</id>
+ <title>Досије: Саша Тасковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-56732.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-56732" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/f7b72d42</id>
+  <title>Функција или улога: В.Д. Директора / ЈП Дирекција за изградњу града Ниша. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56732-sasa-taskovic" />
+  <summary type="text">Датум: 2024-10-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/5d93503a</id>
+  <title>Функција или улога: Директор / ЈП Дирекција за изградњу и комуналне делатности општине Гаџин Хан. Именовао: Скупштина општине Гаџин Хан.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56732-sasa-taskovic" />
+  <summary type="text">Датум: 2020-11-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/c6004955</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Ћеле кула", Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56732-sasa-taskovic" />
+  <summary type="text">Датум: 2018-12-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/203e348b</id>
+  <title>Нов извор: Имовина и функције: Saša Tasković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/56732-sasa-taskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/dc0ef455</id>
+  <title>Чланак у архиви: Predsednik niške Skupštine predlaže da Bulevar Zorana Đinđića vrati stari naziv</title>
+  <updated>2025-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/predsednik-niske-skupstine-predlaze-da-bulevar-zorana-djindjica-vrati-stari-naziv/" />
+  <summary type="text">Датум: 2025-12-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/9f1dd0fa</id>
+  <title>Чланак у архиви: Zbog završnih radova na podvožnjaku na ulazu u 9. maj obustavljen saobraćaj u sredu i četvrtak</title>
+  <updated>2025-10-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zbog-zavrsnih-radova-na-podvoznjaku-na-ulazu-u-9-maj-obustavljen-saobracaj-u-sredu-i-cetvrtak/" />
+  <summary type="text">Датум: 2025-10-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/29db047c</id>
+  <title>Чланак у архиви: Kasni završetak rekonstrukcije nadvožnjaka na ulazu u niško naselje Deveti maj</title>
+  <updated>2025-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/kasni-zavrsetak-rekonstrukcije-nadvoznjaka-na-ulazu-u-nisko-naselje-deveti-maj/" />
+  <summary type="text">Датум: 2025-08-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/7a54ba6a</id>
+  <title>Чланак у архиви: Gde su dozvole i koliko sve košta – sporna rekonstrukcija „humanitarnog“ parkinga u Nišu</title>
+  <updated>2025-07-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gde-su-dozvole-i-koliko-sve-kosta-sporna-rekonstrukcija-humanitarnog-parkinga-u-nisu/" />
+  <summary type="text">Датум: 2025-07-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/0930b561</id>
+  <title>Чланак у архиви: Direkcija za izgradnju Niša priznaje „haos zbog raskopanih ulica“, od građana traži strpljenje</title>
+  <updated>2025-04-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/direkcija-za-izgradnju-nisa-priznaje-haos-zbog-raskopanih-ulica-od-gradjana-traze-strpljenje/" />
+  <summary type="text">Датум: 2025-04-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-56732/65b573af</id>
+  <title>Чланак у архиви: Popločava se ulica Đuke Dinić u Nišu – rok 60 dana, radove izvode „Međarci“</title>
+  <updated>2025-03-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/poplocava-se-ulica-djuke-dinic-u-nisu-rok-60-dana-radove-izvode-medjarci/" />
+  <summary type="text">Датум: 2025-03-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

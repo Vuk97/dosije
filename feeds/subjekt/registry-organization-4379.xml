@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4379.xml</id>
+ <title>Досије: Општина Бела Паланка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-17T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4379.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4379" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/f8384ce3</id>
+  <title>Чланак у архиви: Bela Palanka: Policija proverava navode iz prijave protiv predsednice Opštinske izborne komisije, saopštilo tužilaštvo</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/bela-palanka-policija-proverava-navode-iz-prijave-protiv-predsednice-opstinske-izborne-komisije-saopstilo-tuzilastvo" />
+  <summary type="text">Датум: 2026-11-17. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/f735f323</id>
+  <title>Нов извор: Имовина и функције: Miroslav Marinković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35201-miroslav-marinkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/c517ab32</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Pejčić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31527-aleksandar-pejcic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/a86f8779</id>
+  <title>Нов извор: Имовина и функције: Rade Mladenović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45091-rade-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/a57c4eb3</id>
+  <title>Нов извор: Имовина и функције: Marija Bošković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45040-marija-boskovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/89e7eff2</id>
+  <title>Нов извор: Имовина и функције: Dejan Vidanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35426-dejan-vidanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/9880505f</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Đorđević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4335-aleksandra-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/7c039cad</id>
+  <title>Нов извор: Имовина и функције: Dragan Đurić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1107-dragan-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/4d45f297</id>
+  <title>Нов извор: Имовина и функције: Dragan Živković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3154-dragan-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/4ad6893d</id>
+  <title>Нов извор: Имовина и функције: Goran Miljković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5154-goran-miljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/00777c88</id>
+  <title>Нов извор: Имовина и функције: Danijela Krstić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2813-danijela-krstic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/94f87b7f</id>
+  <title>Чланак у архиви: POŽARI U SRBIJI: Suva planina i dalje gori, vatra ponovo buknula u Deliblatskoj peščari</title>
+  <updated>2026-09-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/pozari-u-srbiji-suva-planina-i-dalje-gori-vatra-ponovo-buknula-u-deliblatskoj-pescari/" />
+  <summary type="text">Датум: 2026-09-07. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4379/51c3ed4a</id>
+  <title>Чланак у архиви: POŽAR NA SUVOJ PLANINI ŠIRI SE KA NIŠU: U gašenju angažovan i ruski „Iljušin“</title>
+  <updated>2026-09-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/pozar-na-suvoj-planini-siri-se-ka-nisu-u-gasenju-angazovan-i-ruski-iljusin/" />
+  <summary type="text">Датум: 2026-09-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+</feed>

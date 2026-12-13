@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-479035a539d85ec89c23.xml</id>
+ <title>Досије: Факултет ликовних уметности у Београду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-479035a539d85ec89c23.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-479035a539d85ec89c23" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/b839604f</id>
+  <title>Чланак у архиви: MALI LIKOVNI SALON: Izložba Ane Radulović „Nešto što bi imalo srce i krila” u 19 sati</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/mali-likovni-salon-izlozba-ane-radulovic-nesto-sto-bi-imalo-srce-i-krila-u-19-sati/" />
+  <summary type="text">Датум: 2026-11-23. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/136c9573</id>
+  <title>Чланак у архиви: Nagrađivani profesor emeritus beogradskog Univerziteta umetnosti Branimir Karanović izlaže u Nišu</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/kultura/nagradjivani-profesor-emeritus-beogradskog-univerziteta-umetnosti-branimir-karanovic-izlaze-u-nisu/" />
+  <summary type="text">Датум: 2026-11-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/abc2223a</id>
+  <title>Чланак у архиви: STVARALAŠTVO GALE ČAKI: Ušlo u istoriju savremene kineske umetnosti, njena dela predstavljena na prestižnom bijenalu</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/stvaralastvo-gala-caki-uslo-u-istoriju-savremene-kineske-umetnosti-njena-dela-predstavljena-na-prestiznom-bijenalu/" />
+  <summary type="text">Датум: 2026-11-10. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/e6ea7c87</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Mladenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29536-aleksandar-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/bdb25b15</id>
+  <title>Нов извор: Имовина и функције: Vesna Đukić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4445-vesna-djukic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/ad8fbf4c</id>
+  <title>Нов извор: Имовина и функције: Dimitrije Pecić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19596-dimitrije-pecic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/0c80b2b9</id>
+  <title>Нов извор: Имовина и функције: Milutin Dragojlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21220-milutin-dragojlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-479035a539d85ec89c23/bf5c1474</id>
+  <title>Чланак у архиви: Jubilarna izložba „Niški salon: 12/2“ u Oficirskom domu</title>
+  <updated>2025-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jubilarna-izlozba-niski-salon-12-2-u-oficirskom-domu/" />
+  <summary type="text">Датум: 2025-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

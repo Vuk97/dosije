@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5010686.xml</id>
+ <title>Досије: Весна Црноглавац</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5010686.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5010686" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5010686/0c4d6621</id>
+  <title>Функција или улога: Директор / Народни музеј Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5010686-vesna-crnoglavac" />
+  <summary type="text">Датум: 2022-09-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5010686/12cdff32</id>
+  <title>Нов извор: Имовина и функције: Vesna Crnoglavac</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5010686-vesna-crnoglavac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5010686/83029106</id>
+  <title>Чланак у архиви: 3D digitalna rekonstrukcija Konstantinove vile na izložbi o 90 godina istraživanja i zaštite nalazišta „Medijana“</title>
+  <updated>2026-08-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/muzej-sprema-izlozbu-o-90-godina-istrazivanja-i-zastite-nalazista-medijana/" />
+  <summary type="text">Датум: 2026-08-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

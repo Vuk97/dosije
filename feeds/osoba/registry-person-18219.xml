@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-18219.xml</id>
+ <title>Досије: Радосав Васиљевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-18219.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-18219" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-18219/a1b116e6</id>
+  <title>Функција или улога: Одборник / Скупштина општине Нова Варош. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18219-radosav-vasiljevic" />
+  <summary type="text">Датум: 2024-07-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-18219/76b2888f</id>
+  <title>Функција или улога: Председник / Општина Нова Варош. Именовао: Скупштина општине Нова Варош.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18219-radosav-vasiljevic" />
+  <summary type="text">Датум: 2020-08-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-18219/e098739d</id>
+  <title>Нов извор: Имовина и функције: Radosav Vasiljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18219-radosav-vasiljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-18219/e2f1e0c7</id>
+  <title>Чланак у архиви: Varnice zbog javne rasvete na Zlataru: Srbijašume i Nova Varoš zaratili oko parcela na Babića brdu</title>
+  <updated>2023-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/varnice-zbog-javne-rasvete-na-zlataru-srbijasume-i-nova-varos-zaratili-oko-parcela-na-babica-brdu/" />
+  <summary type="text">Датум: 2023-11-02. Извор: nova-rs.</summary>
+ </entry>
+</feed>

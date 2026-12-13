@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-9297.xml</id>
+ <title>Досије: Андреја Младеновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-9297.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-9297" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/5f30a9bd</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП "Београдски метро и воз" Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9297-andreja-mladenovic" />
+  <summary type="text">Датум: 2026-02-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/4b3f3e60</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП "Београдски метро и воз" Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9297-andreja-mladenovic" />
+  <summary type="text">Датум: 2024-02-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/b449fee1</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП "Београдски метро и воз" Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9297-andreja-mladenovic" />
+  <summary type="text">Датум: 2024-02-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/4e37f908</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП "Београдски метро и воз" Београд. Именовао: Привремени орган града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9297-andreja-mladenovic" />
+  <summary type="text">Датум: 2023-08-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/4a55f785</id>
+  <title>Нов извор: Имовина и функције: Andreja Mladenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9297-andreja-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9297/65ef6637</id>
+  <title>Чланак у архиви: OTKRIVAMO Projekat za prvu liniju metroa nije još prošao ni Revizionu komisiju: Na osnovu koje dozvole će da krenu radovi zna samo ministar</title>
+  <updated>2026-01-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-projekat-za-prvu-liniju-metroa-nije-jos-prosao-ni-revizionu-komisiju-na-osnovu-koje-dozvole-ce-da-krenu-radovi-zna-samo-ministar/" />
+  <summary type="text">Датум: 2026-01-12. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

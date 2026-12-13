@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-556abba60288475ae702.xml</id>
+ <title>Досије: Агенција за приватизацију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-556abba60288475ae702.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-556abba60288475ae702" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/c3f0205e</id>
+  <title>Нов извор: Имовина и функције: Stojanka Vučković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36500-stojanka-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/c3879be6</id>
+  <title>Нов извор: Имовина и функције: Ivana Miladinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35808-ivana-miladinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/9d951379</id>
+  <title>Нов извор: Имовина и функције: Sanja Karović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34644-sanja-karovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/85f9dc6d</id>
+  <title>Нов извор: Имовина и функције: Tamara Kovačević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34910-tamara-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/85849812</id>
+  <title>Нов извор: Имовина и функције: Ljubomir Šubara</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35509-ljubomir-subara" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/66a1c506</id>
+  <title>Нов извор: Имовина и функције: Marijana Radovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33693-marijana-radovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/08f7328a</id>
+  <title>Нов извор: Имовина и функције: Vesna Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34003-vesna-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/073c2c74</id>
+  <title>Нов извор: Имовина и функције: Branka Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33538-branka-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/f0e012f0</id>
+  <title>Нов извор: Имовина и функције: Milomir Cvetković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4183-milomir-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/e82111e5</id>
+  <title>Нов извор: Имовина и функције: Slaviša Lepojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26593-slavisa-lepojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/ce88aa0c</id>
+  <title>Нов извор: Имовина и функције: Zora Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21807-zora-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/b7dbb202</id>
+  <title>Нов извор: Имовина и функције: Ljubiša Sudimac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5177-ljubisa-sudimac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/b35a06da</id>
+  <title>Нов извор: Имовина и функције: Snežana Đurić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24183-snezana-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/a4330ba9</id>
+  <title>Нов извор: Имовина и функције: Nadica Mihailović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4553-nadica-mihailovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/8f9234fb</id>
+  <title>Нов извор: Имовина и функције: Biljana Blagojević Matović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5206-biljana-blagojevic-matovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/8216e3fb</id>
+  <title>Нов извор: Имовина и функције: Jelena Šarenac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7514-jelena-sarenac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/3ebc3d2e</id>
+  <title>Нов извор: Имовина и функције: Miodrag Milošević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1223-miodrag-milosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/3db5e2e7</id>
+  <title>Нов извор: Имовина и функције: Jovan Matanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24038-jovan-matanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/245de275</id>
+  <title>Нов извор: Имовина и функције: Milojko Pantić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26610-milojko-pantic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/0b3d51d0</id>
+  <title>Нов извор: Имовина и функције: Branko Zorić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5856-branko-zoric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/0710e195</id>
+  <title>Нов извор: Имовина и функције: Veselin Đorđević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4067-veselin-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/173c3d89</id>
+  <title>Чланак у архиви: Šta Lukoil ima u Srbiji: Sankcije će učiniti ono što nisu ni sud ni „sporna“ privatizacija</title>
+  <updated>2025-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/sta-lukoil-ima-u-srbiji-sankcije-ce-uciniti-ono-sto-nisu-ni-sud-ni-sporna-privatizacija/" />
+  <summary type="text">Датум: 2025-10-29. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/0daf8dc7</id>
+  <title>Чланак у архиви: Koje su aktuelne arbitražne tužbe investitora protiv Srbije: Bus plus i ostali slučajevi</title>
+  <updated>2025-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/koje-su-aktuelne-arbitrazne-tuzbe-investitora-protiv-srbije-bus-plus-i-ostali-slucajevi/" />
+  <summary type="text">Датум: 2025-02-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/db879b3d</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Zašto je nikad izgrađena okretnica autobusa na Dorćolu predmet međunarodne arbitraže</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-zasto-je-nikad-izgradjena-okretnica-autobusa-na-dorcolu-predmet-medjunarodne-arbitraze/" />
+  <summary type="text">Датум: 2025-02-12. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/d77fe91f</id>
+  <title>Чланак у архиви: EKSKLUZIVNO Tekst povodom pada nadstrešnice koji Inženjerska komora nije objavila u svom glasilu: Za sve je kriv zakon gravitacije…</title>
+  <updated>2024-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ekskluzivno-tekst-povodom-pada-nadstresnice-koji-inzenjerska-komora-nije-objavila-u-svom-glasilu-za-sve-je-kriv-zakon-gravitacije/" />
+  <summary type="text">Датум: 2024-12-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/a5e90b2f</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Pitali smo direktne učesnike i svedoke dolaska Fijata ima li kragujevačka fabrika šansu ukoliko ode Stelantis</title>
+  <updated>2024-12-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-pitali-smo-direktne-ucesnike-i-svedoke-dolaska-fijata-ima-li-kragujevacka-fabrika-sansu-ukoliko-ode-stelantis/" />
+  <summary type="text">Датум: 2024-12-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/b5463fa3</id>
+  <title>Чланак у архиви: Zašto je država, dan nakon objavljivanja, povukla poziv za privatizaciju JRB-a: Kome se smeši „treća sreća“</title>
+  <updated>2024-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/zasto-je-drzava-dan-nakon-objavljivanja-povukla-poziv-za-privatizaciju-jrb-a-kome-se-smesi-treca-sreca/" />
+  <summary type="text">Датум: 2024-08-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/4aff4234</id>
+  <title>Чланак у архиви: Janjić: Euleks nužan u razmeni podataka Beograda i Prištine u vezi sa ubistvom policajca - Kosovo Online</title>
+  <updated>2024-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/janjic-euleks-nuzan-u-razmeni-podataka-beograda-i-pristine-u-vezi-sa-ubistvom" />
+  <summary type="text">Датум: 2024-07-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/b4657e87</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Šta će se graditi na mestu na kojem decenijama stoji nezavršena javna garaža? Vaskrsava li biznis Verano grupe</title>
+  <updated>2024-07-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-sta-ce-se-graditi-na-mestu-na-kojem-decenijama-stoji-nezavrsena-javna-garaza-vaskrsava-li-biznis-verano-grupe/" />
+  <summary type="text">Датум: 2024-07-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/52f9b5ee</id>
+  <title>Чланак у архиви: Ima li rešenja za javno preduzeće čije direktore redovno privode: Subvencije tri puta veće od prihoda, račun blokiran već osmu godinu</title>
+  <updated>2024-06-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/ima-li-resenja-za-javno-preduzece-cije-direktore-redovno-privode-subvencije-tri-puta-vece-od-prihoda-racun-blokiran-vec-osmu-godinu/" />
+  <summary type="text">Датум: 2024-06-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/1a00e5a0</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Zbog čega firme za ketering na aerodromu neprestano menjaju vlasnike i njihove udele</title>
+  <updated>2024-04-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-zbog-cega-firme-za-ketering-na-aerodromu-neprestano-menjaju-vlasnike-i-njihove-udele/" />
+  <summary type="text">Датум: 2024-04-11. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/b4e888e9</id>
+  <title>Чланак у архиви: Priče o gigantima: Za Zmajeve kombajne znala je cela Afrika</title>
+  <updated>2024-01-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/price-o-gigantima-za-zmajeve-kombajne-znala-je-cela-afrika/" />
+  <summary type="text">Датум: 2024-01-14. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/57777a1c</id>
+  <title>Чланак у архиви: Doktorat Siniše Malog: Nova odluka ne stavlja tačku na proces</title>
+  <updated>2021-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/doktorat-sinise-malog-nova-odluka-ne-stavlja-tacku-na-proces/" />
+  <summary type="text">Датум: 2021-07-23. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/5578f66f</id>
+  <title>Чланак у архиви: Umesto presude za zloupotrebe u Jugoremediji – suđenje se nastavlja</title>
+  <updated>2019-06-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/umesto-presude-za-zloupotrebe-u-jugoremediji-sudjenje-se-nastavlja/" />
+  <summary type="text">Датум: 2019-06-12. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/9bb4ba0a</id>
+  <title>Чланак у архиви: Doktorat Siniše Malog: Profesori podržali žalbu, samo jedan sa FON-a</title>
+  <updated>2019-05-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/doktorat-sinise-malog-profesori-podrzali-zalbu-samo-jedan-sa-fon-a/" />
+  <summary type="text">Датум: 2019-05-21. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/f65e55c9</id>
+  <title>Чланак у архиви: Univerzitet: Odluka o doktoratu Malog nakon žalbi</title>
+  <updated>2019-05-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/univerzitet-odluka-o-doktoratu-malog-nakon-zalbi/" />
+  <summary type="text">Датум: 2019-05-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/520afdcd</id>
+  <title>Чланак у архиви: Urbane ruševine u Srbiji</title>
+  <updated>2019-02-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://lmd.nedeljnik.rs/2019/02/urbane-rusevine-u-srbiji.html" />
+  <summary type="text">Датум: 2019-02-01. Извор: nedeljnik.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/3b687cbe</id>
+  <title>Чланак у архиви: KRIK-u nagrada za istraživačko novinarstvo</title>
+  <updated>2016-05-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krik-u-nagrada-za-istrazivacko-novinarstvo/" />
+  <summary type="text">Датум: 2016-05-05. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/a9a2c5c6</id>
+  <title>Чланак у архиви: KRIK-ove priče o Malom u finalu „Nagrade za istraživačko novinarstvo“</title>
+  <updated>2016-04-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krik-ove-price-o-malom-u-finalu-nagrade-za-istrazivacko-novinarstvo/" />
+  <summary type="text">Датум: 2016-04-29. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/1f8599bc</id>
+  <title>Чланак у архиви: Kako smo razotkrili Sinišu Malog</title>
+  <updated>2016-01-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kako-smo-razotkrili-sinisu-malog/" />
+  <summary type="text">Датум: 2016-01-04. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/762aa76e</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2015.</title>
+  <updated>2015-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-i-korupcijom-u-2015/" />
+  <summary type="text">Датум: 2015-12-31. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/c9d028a9</id>
+  <title>Чланак у архиви: Sertić: Gasimo Agenciju za privatizaciju</title>
+  <updated>2015-12-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a115743-Agencija-za-privatizaciju-prestaje-da-postoji/" />
+  <summary type="text">Датум: 2015-12-07. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/da200fe8</id>
+  <title>Чланак у архиви: Ko će prvi do Telekoma Srbija?</title>
+  <updated>2015-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a107404-Prodaja-Telekoma-Srbija/" />
+  <summary type="text">Датум: 2015-11-08. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/ca13c42e</id>
+  <title>Чланак у архиви: Ministarstvo: Telekom ne može da bude prodat na berzi</title>
+  <updated>2015-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a100076-Telekom-ne-moze-da-bude-prodat-na-berzi/" />
+  <summary type="text">Датум: 2015-10-13. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/c097f648</id>
+  <title>Чланак у архиви: Odgovor KRIK-a Agenciji za privatizaciju</title>
+  <updated>2015-07-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odgovor-krik-a-agenciji-za-privatizaciju/" />
+  <summary type="text">Датум: 2015-07-31. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/340d39a4</id>
+  <title>Чланак у архиви: Suđenje Miškoviću: Branioci o optužnici</title>
+  <updated>2015-02-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sudjenje-miskovicu-branioci-o-optuznici/" />
+  <summary type="text">Датум: 2015-02-11. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/9a2a9a98</id>
+  <title>Чланак у архиви: Ćerka i savetnik Velimira Ilića dobijali novac od firme njegovog kuma</title>
+  <updated>2014-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cerka-i-savetnik-velimira-ilica-dobijali-novac-od-firme-njegovog-kuma/" />
+  <summary type="text">Датум: 2014-09-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/fa1a851b</id>
+  <title>Чланак у архиви: Država deceniju sarađuje sa višestruko optuživanim biznismenom - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2014-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzava-deceniju-saradjuje-sa-visestruko-optuzivanim-biznismenom/" />
+  <summary type="text">Датум: 2014-01-28. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-556abba60288475ae702/34c99dca</id>
+  <title>Чланак у архиви: Borba za nekretnine vredne milione - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2013-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/borba-za-nekretnine-vredne-milione/" />
+  <summary type="text">Датум: 2013-10-09. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

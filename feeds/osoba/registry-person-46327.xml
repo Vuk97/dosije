@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-46327.xml</id>
+ <title>Досије: Саша Анђелковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-46327.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-46327" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46327/d0039e6a</id>
+  <title>Чланак у архиви: Predsednik Skupštine Merošine dobio stalni posao u Domu zdravlja</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/predsednik-skupstine-merosine-dobio-stalni-posao-u-domu-zdravlja/" />
+  <summary type="text">Датум: 2026-11-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46327/f04820e3</id>
+  <title>Чланак у архиви: Za jedan dan u Zdravstvenom centru Prokuplje „za stalno“ primljeno 59 radnika, među njima i gradski funkcioneri</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/za-jedan-dan-u-zdravstvenom-centru-prokuplje-za-stalno-primljeno-59-radnika-medju-njima-i-gradski-funkcioneri/" />
+  <summary type="text">Датум: 2026-11-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46327/eb2a1c8d</id>
+  <title>Функција или улога: Заменик Градског правобраниоца / Градско правобранилаштво Града Прокупља. Именовао: Градско веће.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46327-sasa-andjelkovic" />
+  <summary type="text">Датум: 2022-05-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46327/52ba851e</id>
+  <title>Нов извор: Имовина и функције: Saša Anđelković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/46327-sasa-andjelkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-46327/8279aac8</id>
+  <title>Чланак у архиви: Funkcionerske fotelje kao prečica do državnog posla, pomoćnik gradonačelnika Prokuplja prešao u stomatologe</title>
+  <updated>2026-06-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/funkcionerske-fotelje-kao-precica-do-drzavnog-posla-pomocnik-gradonacelnika-prokuplja-presao-u-stomatologe/" />
+  <summary type="text">Датум: 2026-06-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

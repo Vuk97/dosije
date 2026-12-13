@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24044.xml</id>
+ <title>Досије: Јелена Матејић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24044.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24044" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24044/2e36f80d</id>
+  <title>Функција или улога: Директор / "Електромрежа Србије" а.д. Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24044-jelena-matejic" />
+  <summary type="text">Датум: 2017-12-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24044/469fa72d</id>
+  <title>Функција или улога: Председник Савета / Акционарски фонд Београд. Именовао: Влада Републике Србије Председник Савета Акционарског фонда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24044-jelena-matejic" />
+  <summary type="text">Датум: 2015-02-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24044/2fa483bc</id>
+  <title>Нов извор: Имовина и функције: Jelena Matejić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24044-jelena-matejic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24044/c8c44c17</id>
+  <title>Чланак у архиви: EMS posluje pozitivno, KOSTT problem – "koči politika"</title>
+  <updated>2016-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a193697-EMS-posluje-pozitivno-KOSTT-problem-koci-politika/" />
+  <summary type="text">Датум: 2016-09-15. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

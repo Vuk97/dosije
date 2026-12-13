@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-12691.xml</id>
+ <title>Досије: Игор Давидовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-12691.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-12691" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12691/971d009c</id>
+  <title>Функција или улога: Члан надзорног одбора / ЈКП Тржница Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12691-igor-davidovic" />
+  <summary type="text">Датум: 2022-05-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12691/00ae964f</id>
+  <title>Нов извор: Имовина и функције: Igor Davidović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12691-igor-davidovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12691/8d67ec73</id>
+  <title>Чланак у архиви: Novčane kazne bivšem direktoru, članovima Nadzornog odbora i „Tržnici“ zbog skrivanja 16 miliona duga</title>
+  <updated>2026-05-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novcane-kazne-bivsem-direktoru-clanovima-nadzornog-odbora-i-trznici-zbog-skrivanja-16-miliona-duga/" />
+  <summary type="text">Датум: 2026-05-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12691/aaeb0229</id>
+  <title>Чланак у архиви: SSP: Bivše rukovodstvo niške „Tržnice“ osuđeno zbog lažiranja završnog računa za 16 miliona dinara</title>
+  <updated>2026-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ssp-bivse-rukovodstvo-niske-trznice-osudjeno-zbog-laziranja-zavrsnog-racuna-za-16-miliona-dinara/" />
+  <summary type="text">Датум: 2026-05-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

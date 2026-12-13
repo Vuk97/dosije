@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22142.xml</id>
+ <title>Досије: Ђорђе Рошкић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22142.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22142" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22142/06b07bdb</id>
+  <title>Функција или улога: В.Д. Директора / ЈКП за производњу и дистрибуцију топлотне енергије "Мајданпек" Мајданпек. Именовао: Скупштина општине Мајданпек.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22142-djordje-roskic" />
+  <summary type="text">Датум: 2022-12-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22142/61df4fd3</id>
+  <title>Нов извор: Имовина и функције: Đorđe Roškić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22142-djordje-roskic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22142/825d0198</id>
+  <title>Чланак у архиви: Majdanpek: Two companies, tons of fuel oil, and millions of debt</title>
+  <updated>2018-04-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/majdanpek-two-companies-tons-of-fuel-oil-and-millions-of-debt/" />
+  <summary type="text">Датум: 2018-04-23. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

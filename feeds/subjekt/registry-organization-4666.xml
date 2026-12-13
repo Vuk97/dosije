@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4666.xml</id>
+ <title>Досије: ЈКП Београдски водовод и канализација</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4666.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4666" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/6908d02c</id>
+  <title>Чланак у архиви: Delovi Savskog venca u utorak bez vode od 8 do 15 sati</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/beograd/784728/savski-venac-iskljucenje-vode" />
+  <summary type="text">Датум: 2026-11-21. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/8629c9ec</id>
+  <title>Чланак у архиви: Isključenja vode i struje u Beogradu 20. novembra: Detaljan spisak ulica i opština</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/beograd/iskljucenja-vode-i-struje-u-beogradu-20-novembra-detaljan-spisak-ulica-i-opstina/9940psd" />
+  <summary type="text">Датум: 2026-11-20. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/1d979a06</id>
+  <title>Чланак у архиви: Bez vode danas od 9 do 15: Isključenje u delu Beograda</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129908/bez-vode-danas-od-9-do-15-iskljucenje-u-delu-beograda" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/cac1dd7f</id>
+  <title>Чланак у архиви: Beogradski vodovod: Hitna intervencija ekipa na odgušenju ulične kanalizacije</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/beogradski-vodovodulicna-kanali-hitna-intervencija-ekipa-na-odgusenju-ulicne-kanalizacije" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/b40fd1d3</id>
+  <title>Чланак у архиви: Don Kihot sa Velikog ratnog ostrva</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/don-kihot-sa-velikog-ratnog-ostrva/" />
+  <summary type="text">Датум: 2026-11-02. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/ca07e886</id>
+  <title>Нов извор: Имовина и функције: Radomir Vujadin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34252-radomir-vujadin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/d2456d6d</id>
+  <title>Нов извор: Имовина и функције: Boris Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/16-boris-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/b5dfb6f5</id>
+  <title>Нов извор: Имовина и функције: Cvijo Babić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/975-cvijo-babic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4666/994fb847</id>
+  <title>Нов извор: Имовина и функције: Slobodan Blagojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5552-slobodan-blagojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

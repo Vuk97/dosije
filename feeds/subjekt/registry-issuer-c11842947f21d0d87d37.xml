@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-c11842947f21d0d87d37.xml</id>
+ <title>Досије: Металс банка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-c11842947f21d0d87d37.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-c11842947f21d0d87d37" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/67935faa</id>
+  <title>Нов извор: Имовина и функције: Čedomir Živković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1036-cedomir-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/47d668ea</id>
+  <title>Нов извор: Имовина и функције: Jovica Zarkula</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/619-jovica-zarkula" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/017db21f</id>
+  <title>Нов извор: Имовина и функције: Dragijana Radonjić Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/546-dragijana-radonjic-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/bbed756f</id>
+  <title>Чланак у архиви: Štrbac: Saslušaćete 60 razgovora Ivice Dačića i razne Tadiće i Maloviće</title>
+  <updated>2015-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/strbac-saslusacete-60-razgovora-ivice-dacica-i-razne-tadice-i-malovice/" />
+  <summary type="text">Датум: 2015-02-04. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/cda6ee72</id>
+  <title>Чланак у архиви: Bogdan Rodić osumnjičen za malverzacije u privatizaciji</title>
+  <updated>2013-04-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bogdan-rodic-osumnjicen-za-malverzacije-u-privatizaciji/" />
+  <summary type="text">Датум: 2013-04-11. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-c11842947f21d0d87d37/aa784ff2</id>
+  <title>Чланак у архиви: Bivši ministar Goran Novaković i Bogdan Rodić privatizovali „Zmaj“ sa Zoranom Ćopićem i Antonom Stanajem. „Zmaj“ propao</title>
+  <updated>2012-02-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bivsi-ministar-goran-novakovic-i-bogdan-rodic-privatizovali-zmaj-sa-zoranom-copicem-i-antonom-stanajem-zmaj-propao/" />
+  <summary type="text">Датум: 2012-02-08. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

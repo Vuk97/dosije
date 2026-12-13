@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-1416.xml</id>
+ <title>Досије: Небојша Ранђеловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-1416.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-1416" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1416/dc57691a</id>
+  <title>Функција или улога: Државни секретар / Министарство просвете. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1416-nebojsa-randjelovic" />
+  <summary type="text">Датум: 2023-07-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1416/0c21351c</id>
+  <title>Нов извор: Имовина и функције: Nebojša Ranđelović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1416-nebojsa-randjelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1416/7ead6abf</id>
+  <title>Чланак у архиви: Vučić pomilovao dekanicu iz Niša, ona ne zna za šta</title>
+  <updated>2025-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/vucic-pomilovao-dekanicu-iz-nisa-ona-ne-zna-za-sta/" />
+  <summary type="text">Датум: 2025-01-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-1416/5e818dd7</id>
+  <title>Чланак у архиви: Čitaoce Južnih vesti najviše zanimale hronika, izbori i pare u 2024. godini</title>
+  <updated>2025-01-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/citaoce-juznih-vesti-najvise-zanimale-hronika-izbori-i-pare-u-2024-godini/" />
+  <summary type="text">Датум: 2025-01-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

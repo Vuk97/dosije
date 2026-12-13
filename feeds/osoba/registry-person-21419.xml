@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-21419.xml</id>
+ <title>Досије: Наташа Станковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-21419.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-21419" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21419/3bb472dc</id>
+  <title>Функција или улога: Председник управног одбора / Позориште лутака Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21419-natasa-stankovic" />
+  <summary type="text">Датум: 2025-09-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21419/83f3b00b</id>
+  <title>Функција или улога: Одборник / Скупштина Градске општине Пантелеј. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21419-natasa-stankovic" />
+  <summary type="text">Датум: 2024-07-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21419/ba70e6e4</id>
+  <title>Функција или улога: Председник / Градска општина Пантелеј. Именовао: Скупштина Градске општине Пантелеј.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21419-natasa-stankovic" />
+  <summary type="text">Датум: 2020-09-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21419/a53b07bf</id>
+  <title>Нов извор: Имовина и функције: Nataša Stanković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21419-natasa-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-21419/767be0b3</id>
+  <title>Чланак у архиви: Na listi SNS-a 28 južnjaka – najbolje rangirani doktor Goran Stanojević i odbornik Uroš Radulović</title>
+  <updated>2026-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-sns-a-28-juznjaka-najbolje-rangirani-doktor-goran-stanojevic-i-odbornik-uros-radulovic/" />
+  <summary type="text">Датум: 2026-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

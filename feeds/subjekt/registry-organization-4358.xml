@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4358.xml</id>
+ <title>Досије: Министарство за државну управу и локалну самоуправу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-14T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4358.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4358" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4358/b32dee97</id>
+  <title>Чланак у архиви: Odlazeća vlast masovno zapošljava partijske aktiviste</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/studentska-lista-partijsko-zaposljavanje-javni-sektor/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4358/32a52bcc</id>
+  <title>Нов извор: Имовина и функције: Natalija Pavlović Šiniković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22550-natalija-pavlovic-sinikovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4358/84ab9eff</id>
+  <title>Чланак у архиви: Poverenik: Stanje u Srbiji zabrinjavajuće, ozbiljne povrede prava javnosti da zna</title>
+  <updated>2017-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/poverenik-stanje-u-srbiji-zabrinjavajuce-ozbiljne-povrede-prava-javnosti-da-zna/" />
+  <summary type="text">Датум: 2017-04-02. Извор: cenzolovka.</summary>
+ </entry>
+</feed>

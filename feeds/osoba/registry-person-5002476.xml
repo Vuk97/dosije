@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002476.xml</id>
+ <title>Досије: Ивана Стојичић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002476.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5002476" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002476/4d2c5229</id>
+  <title>Функција или улога: Председник / Општина Бабушница. Именовао: Скупштина општине Бабушница.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002476-ivana-stojicic" />
+  <summary type="text">Датум: 2024-02-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002476/6edbe933</id>
+  <title>Функција или улога: Председник привременог органа / Општина Бабушница. Именовао: Скупштина општине Бабушница.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002476-ivana-stojicic" />
+  <summary type="text">Датум: 2023-10-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002476/d970e6bc</id>
+  <title>Функција или улога: Председник / Општина Бабушница. Именовао: Скупштина општине Бабушница.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002476-ivana-stojicic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002476/69a6b346</id>
+  <title>Нов извор: Имовина и функције: Ivana Stojičić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002476-ivana-stojicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002476/c0fa0acb</id>
+  <title>Чланак у архиви: Zloupotreba javnih resursa – poziv na skup SNS-a sa zvaničnih profila opština Babušnica i Bela Palanka</title>
+  <updated>2025-04-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zloupotreba-javnih-resursa-poziv-na-skup-sns-a-sa-zvanicnih-profila-opstina-babusnica-i-bela-palanka/" />
+  <summary type="text">Датум: 2025-04-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

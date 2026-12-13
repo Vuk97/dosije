@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2167.xml</id>
+ <title>Досије: Универзитетска дечја клиника</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-2167.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-2167" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/46258a02</id>
+  <title>Нов извор: Имовина и функције: Siniša Dučić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35185-sinisa-ducic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/cd60ff94</id>
+  <title>Нов извор: Имовина и функције: Dušan Šćepanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3186-dusan-scepanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/6bd8f2a3</id>
+  <title>Нов извор: Имовина и функције: Nebojša Žugić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19258-nebojsa-zugic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/52ba7be0</id>
+  <title>Чланак у архиви: KATASTROFA! Dete (10) trotinetom udarilo u automobil - hitno prevezeno u Tiršovu!</title>
+  <updated>2026-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/774870/trotinet-nesreca-beograd" />
+  <summary type="text">Датум: 2026-09-29. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/d67fa120</id>
+  <title>Чланак у архиви: Председнику КК Црвена звезда од СНС више од 140 милиона евра за годину дана - Без Цензуре</title>
+  <updated>2025-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/c/vesti/sport/predsedniku-kk-crvena-zvezda-od-sns-vise-od-140-miliona-evra-za-godinu-dana" />
+  <summary type="text">Датум: 2025-04-15. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-2167/4f157309</id>
+  <title>Чланак у архиви: Јубилеј Клинике у Тиршовој: Признање за бригу и љубав према најмлађима за генерације стручњака</title>
+  <updated>2024-10-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/Zdravlje/5553235/decja-klinika-tirsova-jubilej-vucic-vucevic-sto-godina-rada.html" />
+  <summary type="text">Датум: 2024-10-10. Извор: rts-public-service.</summary>
+ </entry>
+</feed>

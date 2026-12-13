@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-8506.xml</id>
+ <title>Досије: Министарство културе и информисања</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-8506.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-8506" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/d7062a8d</id>
+  <title>Нов извор: Имовина и функције: Dejan Masliković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33865-dejan-maslikovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/9dd086d4</id>
+  <title>Нов извор: Имовина и функције: Snežana Stopa Stajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002351-snezana-stopa-stajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/063b2d8c</id>
+  <title>Нов извор: Имовина и функције: Igor Jovičić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/217-igor-jovicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/36d8a4c3</id>
+  <title>Чланак у архиви: Predstavljen program 17. Međunarodnog festivala dokumentarnog filma Beldocs - Vitraž</title>
+  <updated>2024-04-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vitraz.net/beldocs2024/" />
+  <summary type="text">Датум: 2024-04-10. Извор: vitraz-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/d8bfac34</id>
+  <title>Чланак у архиви: U izbornoj godini Grad Niš daje više novca za medije, rekordna cifra gornjeg limita za projekte</title>
+  <updated>2022-03-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/u-izbornoj-godini-grad-nis-daje-vise-novca-za-medije-rekordna-cifra-gornjeg-limita-za-projekte/" />
+  <summary type="text">Датум: 2022-03-02. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/676d6ced</id>
+  <title>Чланак у архиви: Za Radoicu Milosavljevića i porodicu Bratislava Gašića milioni iz budžeta - Raskrikavanje</title>
+  <updated>2019-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/za-radoicu-milosavljevica-i-porodicu-bratislava-gasica-milioni-iz-budzeta/" />
+  <summary type="text">Датум: 2019-07-30. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/d18a8c46</id>
+  <title>Чланак у архиви: Podela oko strategije za Tanjug: gašenje ili novi javni servis</title>
+  <updated>2019-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/podela-oko-strategije-za-tanjug-gasenje-ili-novi-javni-servis/" />
+  <summary type="text">Датум: 2019-02-26. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/874bc34f</id>
+  <title>Чланак у архиви: Mladenovački rekordi u kršenju zakona: Za tri godine četiri neregularna konkursa</title>
+  <updated>2018-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/mladenovacki-rekordi-u-krsenju-zakona-za-tri-godine-cetiri-neregularna-konkursa/" />
+  <summary type="text">Датум: 2018-12-19. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/8738554b</id>
+  <title>Чланак у архиви: Brajović: Tračevima zataškavaju budžetske zloupotrebe</title>
+  <updated>2018-10-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/brajovic-tracevima-zataskavaju-budzetske-zloupotrebe/" />
+  <summary type="text">Датум: 2018-10-16. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/f0986822</id>
+  <title>Чланак у архиви: Gajović za RSE: Nisam ni bio član radne grupe za medije</title>
+  <updated>2018-04-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/gajovic-za-rse-nisam-ni-bio-clan-radne-grupe-za-medije-2/" />
+  <summary type="text">Датум: 2018-04-26. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/4d2a4da3</id>
+  <title>Чланак у архиви: Gajović: O mojoj smeni odlučuje Vlada Srbije</title>
+  <updated>2018-04-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/gajovic-o-mojoj-smeni-odlucuje-vlada-srbije/" />
+  <summary type="text">Датум: 2018-04-26. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/4c98ccb1</id>
+  <title>Чланак у архиви: Uz novu radnu grupu i novi državni sekretar</title>
+  <updated>2018-04-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/uz-novu-radnu-grupu-i-novi-drzavni-sekretar/" />
+  <summary type="text">Датум: 2018-04-24. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/843ce2d2</id>
+  <title>Чланак у архиви: Gajović odgovorio udruženjima: Nema diskriminacije</title>
+  <updated>2018-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/gajovic-odgovorio-udruzenjima-nema-diskriminacije/" />
+  <summary type="text">Датум: 2018-03-24. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/73e28d7f</id>
+  <title>Чланак у архиви: Ministar Vukosavljević: Nemam dovoljno informacija o dešavanjima u medijima, bio sam u Kini</title>
+  <updated>2017-09-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/ministar-vukosavljevic-nemam-dovoljno-informacija-o-desavanjima-u-medijima-bio-sam-u-kini/" />
+  <summary type="text">Датум: 2017-09-28. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/d7afeda0</id>
+  <title>Чланак у архиви: Posledice rada istraživačkih novinara - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2017-08-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/posledice-rada-istrazivackih-novinara/" />
+  <summary type="text">Датум: 2017-08-31. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/3d173fee</id>
+  <title>Чланак у архиви: Apel SEECULT-a: Poguban odnos države prema kulturnoj produkciji</title>
+  <updated>2017-06-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/apel-seecult-a-poguban-odnos-drzave-prema-kulturnoj-produkciji/" />
+  <summary type="text">Датум: 2017-06-19. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-8506/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

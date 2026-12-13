@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dusko-milenkovic-appellate-president.xml</id>
+ <title>Досије: Душко Миленковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dusko-milenkovic-appellate-president.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dusko-milenkovic-appellate-president" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dusko-milenkovic-appellate-president/439495eb</id>
+  <title>Нов извор: Policijska prijava: Nebojša Stefanović i Marko Parezanović pomagali Šarićevom klanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/policijska-prijava-nebojsa-stefanovic-i-marko-parezanovic-pomagali-saricevom-klanu/" />
+  <summary type="text">Датум: 2024-03-05. Извор: KRIK.</summary>
+ </entry>
+</feed>

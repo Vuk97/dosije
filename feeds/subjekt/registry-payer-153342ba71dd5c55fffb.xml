@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-153342ba71dd5c55fffb.xml</id>
+ <title>Досије: Кабинет председника Владе Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-153342ba71dd5c55fffb.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-153342ba71dd5c55fffb" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/28cefa1f</id>
+  <title>Нов извор: Имовина и функције: Vladimir Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52800-vladimir-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/1eb1ba26</id>
+  <title>Нов извор: Имовина и функције: Ana Langović Milićević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40963-ana-langovic-milicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/8b3e3d82</id>
+  <title>Нов извор: Имовина и функције: Marija Armenko</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/220-marija-armenko" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/846facaf</id>
+  <title>Нов извор: Имовина и функције: Dragan Đoković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24452-dragan-djokovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/81d10bd3</id>
+  <title>Нов извор: Имовина и функције: Bratislav ČEPERKOVIć</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2751-bratislav-ceperkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/1e784c7c</id>
+  <title>Нов извор: Имовина и функције: Dana Kostadinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25461-dana-kostadinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/0f8f2ce4</id>
+  <title>Нов извор: Имовина и функције: Branko Lazić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5210-branko-lazic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-153342ba71dd5c55fffb/e453a273</id>
+  <title>Чланак у архиви: Ugovor sa Etihadom: otkrivanje tajne ministarskog sefa</title>
+  <updated>2014-08-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/ugovor-sa-etihadom-otkrivanje-tajne-ministarskog-sefa/" />
+  <summary type="text">Датум: 2014-08-07. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

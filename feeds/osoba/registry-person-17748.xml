@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-17748.xml</id>
+ <title>Досије: Никола Прелевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-17748.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-17748" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/187f70b2</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2026-06-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/5fa248cf</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2025-12-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/f67c549d</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2025-06-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/b40e2f5f</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2024-12-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/211d4a15</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2024-06-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/455c05ee</id>
+  <title>Функција или улога: В.Д. Директора / Апотека "Београд". Именовао: Привремени орган града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум: 2023-12-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/06d91ef3</id>
+  <title>Нов извор: Имовина и функције: Nikola Prelević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17748-nikola-prelevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17748/903efe34</id>
+  <title>Чланак у архиви: Apsurd u slučaju Apoteka Beograd: Grad zasuo ustanovu tužbama i gura je u još veće probleme</title>
+  <updated>2026-01-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/apsurd-u-slucaju-apoteka-beograd-grad-zasuo-ustanovu-tuzbama-i-gura-je-u-jos-vece-probleme/" />
+  <summary type="text">Датум: 2026-01-13. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4138.xml</id>
+ <title>Досије: Више јавно тужилаштво у Смедереву</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4138.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4138" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/fc9a127c</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Kuzmanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6930-aleksandar-kuzmanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/7d854cb2</id>
+  <title>Нов извор: Имовина и функције: Branislav Lazović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5256-branislav-lazovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/70f4ec3d</id>
+  <title>Нов извор: Имовина и функције: Radoslav Vučković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21967-radoslav-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/5e4c15d8</id>
+  <title>Нов извор: Имовина и функције: Ivan Konatar</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8716-ivan-konatar" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/1ebd0def</id>
+  <title>Нов извор: Имовина и функције: Vesna Nikolić Mladenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6621-vesna-nikolic-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4138/c1e09339</id>
+  <title>Чланак у архиви: ZAVRŠEN GLAVNI PRETRES: Blažić urlao na advokata, devojka koju je OTEO nije bila sposobna da svedoči!</title>
+  <updated>2024-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/595845/uros-blazic-sudjenje-specijalni-sud" />
+  <summary type="text">Датум: 2024-10-28. Извор: republika-newsroom.</summary>
+ </entry>
+</feed>

@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/special-court-belgrade.xml</id>
  <title>Досије: Специјални суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-11-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/special-court-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/special-court-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/45d5f524</id>
+  <title>Чланак у архиви: GENERALŠTAB: Nastavljeno suđenje Selakoviću i ostalima, tužilaštvo izvodi pisane dokaze</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/generalstab-nastavljeno-sudjenje-selakovicu-i-ostalima-tuzilastvo-izvodi-pisane-dokaze/" />
+  <summary type="text">Датум: 2026-11-23. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/09eb54d0</id>
+  <title>Чланак у архиви: Ispred Specijalnog suda pred ročište za Generalštab okupljene pristalice i bivše i sadašnje vlasti: Aplauzi i negodovanje</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/ispred-specijalnog-suda-pred-rociste-za-generalstab-okupljene-i-pristalice-bivseg-rezima-i-gradjani-aplauzi-i-negodovanje/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/d6ee06e2</id>
   <title>Нов извор: Ekskluzivno: Nove Skaj prepiske - Andrej glavni, kume</title>
@@ -157,10 +171,52 @@
   <summary type="text">Датум није наведен. Извор: Апелациони суд у Београду.</summary>
  </entry>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/ba6371a0</id>
+  <title>Чланак у архиви: CINS Info kviz #109 - 23.1.2026.</title>
+  <updated>2026-01-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-109-23-1-2026/" />
+  <summary type="text">Датум: 2026-01-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/77cfb2a8</id>
+  <title>Чланак у архиви: Stimulativna presuda za Dijanu Hrkalović – Vuk Cvijić</title>
+  <updated>2025-01-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/stimulativna-presuda-za-dijanu-hrkalovic-vuk-cvijic/" />
+  <summary type="text">Датум: 2025-01-22. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/d49d9da2</id>
+  <title>Чланак у архиви: Koluvija: Tražili su da potpišem da sam radio za Andreja Vučića i Zvonka Veselinovića</title>
+  <updated>2020-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluvija-trazili-su-da-potpisem-da-sam-radio-za-andreja-vucica-i-zvonka-veselinovica/" />
+  <summary type="text">Датум: 2020-12-28. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/1f7350f2</id>
+  <title>Чланак у архиви: Ključni momenti slučaja Šarić</title>
+  <updated>2015-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-momenti-slucaja-saric/" />
+  <summary type="text">Датум: 2015-07-10. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/7a9cdcb7</id>
   <title>Чланак у архиви: Subotić oslobođen zbog novih dokaza i zastarelosti</title>
   <updated>2014-07-18T00:00:00Z</updated>
   <link rel="alternate" href="https://www.cins.rs/subotic-oslobodjen-zbog-novih-dokaza-i-zastarelosti/" />
   <summary type="text">Датум: 2014-07-18. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/aa416d8c</id>
+  <title>Чланак у архиви: Đurašković: Petrović tražio da šabački Interkop uđe u poslove sa putevima</title>
+  <updated>2014-01-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/djuraskovic-petrovic-trazio-da-sabacki-interkop-udje-u-poslove-sa-putevima/" />
+  <summary type="text">Датум: 2014-01-23. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/special-court-belgrade/2adfddba</id>
+  <title>Чланак у архиви: Uhapšen osumnjičeni u slučaju Pukanić</title>
+  <updated>2009-05-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/uhapsen-osumnjiceni-u-slucaju-pukanic/" />
+  <summary type="text">Датум: 2009-05-30. Извор: cins-newsroom.</summary>
  </entry>
 </feed>

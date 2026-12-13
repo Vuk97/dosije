@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-5015f67a232ad4209c7a.xml</id>
+ <title>Досије: Први мај</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-5015f67a232ad4209c7a.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-5015f67a232ad4209c7a" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/3e8861a1</id>
+  <title>Чланак у архиви: ISKLJUČENJE STRUJE U 10 OPŠTINA: Pogledajte detaljni spisak ulica</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/beograd/vesti/1673431/iskljucenje-struje-10-opstina-pogledajte-detaljni-spisak-ulica" />
+  <summary type="text">Датум: 2026-11-23. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/54b0d089</id>
+  <title>Чланак у архиви: Veliki deo Beograda danas ostaje bez struje: Isključenja traju i do osam sati, proverite da li je vaša ulica na spisku</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/beograd/veliki-deo-beograda-danas-ostaje-bez-struje-iskljucenja-traju-i-do-osam-sati-proverite-da-li-je-vasa-ulica-na-spisku-2026-11-18" />
+  <summary type="text">Датум: 2026-11-18. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/4956ab30</id>
+  <title>Чланак у архиви: Preko 1,4 miliona evra privatnim firmama za sanaciju igrališta i uređenje međublokovskih prostora u Nišu</title>
+  <updated>2026-10-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/preko-14-miliona-evra-privatnim-firmama-za-sanaciju-igralista-i-uredjenje-medjublokovskih-prostora-u-nisu/" />
+  <summary type="text">Датум: 2026-10-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/cb0500e9</id>
+  <title>Нов извор: Имовина и функције: Svetozar Aleksov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36695-svetozar-aleksov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/8b976348</id>
+  <title>Чланак у архиви: „Mozaik Pop-Up“ okuplja umetnike i male brendove u Nišu početkom novembra</title>
+  <updated>2026-10-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/mozaik-pop-up-okuplja-umetnike-i-male-brendove-u-nisu-pocetkom-novembra/" />
+  <summary type="text">Датум: 2026-10-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/9bf97432</id>
+  <title>Чланак у архиви: Grad Niš izdvaja skoro 11 miliona dinara za jarbole u osnovnim i srednjim školama, posao poveren niškoj firmi</title>
+  <updated>2026-08-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/grad-nis-izdvaja-skoro-11-miliona-dinara-za-jarbole-u-osnovnim-i-srednjim-skolama-posao-poveren-niskoj-firmi/" />
+  <summary type="text">Датум: 2026-08-19. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/8e184a7f</id>
+  <title>Чланак у архиви: Tačka na 7: Kako se, iza kulisa, igraju predizborne igre?</title>
+  <updated>2026-05-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/video/tacka-na-sedam/tacka-na-7-kako-se-iza-kulisa-igraju-predizborne-igre/" />
+  <summary type="text">Датум: 2026-05-03. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/5e5aa24c</id>
+  <title>Чланак у архиви: Dva stana pirotskog „Prvog maja“ na prodaji – početne cene od 800.000 do 2 miliona dinara</title>
+  <updated>2026-01-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/dva-stana-pirotskog-prvog-maja-na-prodaji-pocetne-cene-od-800-000-do-2-miliona-dinara/" />
+  <summary type="text">Датум: 2026-01-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/55483868</id>
+  <title>Чланак у архиви: Prodaju se skulpture, parcele i njive „Prvog maja“ iz Pirota</title>
+  <updated>2025-10-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/prodaju-se-skulpture-parcele-i-njive-prvog-maja-iz-pirota/" />
+  <summary type="text">Датум: 2025-10-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/3c055bd5</id>
+  <title>Чланак у архиви: Modni vremeplov: Nekad u Kluzu od glave do pete, a danas samo u sećanjima</title>
+  <updated>2025-09-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/modni-vremeplov-nekad-u-kluzu-od-glave-do-pete-a-danas-samo-u-secanjima/" />
+  <summary type="text">Датум: 2025-09-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/1e849db1</id>
+  <title>Чланак у архиви: U tri niške gimnazije i ove nedelje bez nastave, u nekim školama skraćeni časovi</title>
+  <updated>2025-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-tri-niske-gimnazije-i-ove-nedelje-bez-nastave-u-nekim-skolama-skraceni-casovi/" />
+  <summary type="text">Датум: 2025-01-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/0ee919e4</id>
+  <title>Чланак у архиви: Preduzetništvo i godišnji odmor: Može li se na moru bez mejla i laptopa</title>
+  <updated>2024-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/preduzetnistvo-i-godisnji-odmor-moze-li-se-na-moru-bez-mejla-i-laptopa/" />
+  <summary type="text">Датум: 2024-09-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/38368aef</id>
+  <title>Чланак у архиви: Na Zlatiboru za praznike sve rezervisano: Počinje nova opsada omiljene srpske planine</title>
+  <updated>2024-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/na-zlatiboru-za-praznike-sve-rezervisano-pocinje-nova-opsada-omiljene-srpske-planine/" />
+  <summary type="text">Датум: 2024-04-30. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/6ffe33e2</id>
+  <title>Чланак у архиви: Italijanska kompanija kupila AHA Mura Prvi maj iz Pirota</title>
+  <updated>2017-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a337943-Italijanska-kompanija-kupila-AHA-Mura-Prvi-maj-iz-Pirota/" />
+  <summary type="text">Датум: 2017-10-27. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/7e99703f</id>
+  <title>Чланак у архиви: Gosti N1 o subvencijama strancima: Zloupotreba koliko hoćeš</title>
+  <updated>2017-06-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a275935-Nikolic-i-Nenadic-o-subvencijama-stranih-investitora/" />
+  <summary type="text">Датум: 2017-06-14. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-5015f67a232ad4209c7a/52185e5c</id>
+  <title>Чланак у архиви: Nebojša Stefanović: Imovina, zarada, biografija | KRIK</title>
+  <updated>2016-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=30" />
+  <summary type="text">Датум: 2016-12-19. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

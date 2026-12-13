@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-14731.xml</id>
+ <title>Досије: Радован Кремић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-14731.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-14731" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14731/16740ffc</id>
+  <title>Функција или улога: В.д. секретара / Градска управа града Београда - Секретаријат за јавни превоз. Именовао: Градско веће града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14731-radovan-kremic" />
+  <summary type="text">Датум: 2023-05-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14731/2f91ac38</id>
+  <title>Нов извор: Имовина и функције: Radovan Kremić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/14731-radovan-kremic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-14731/2c8efd98</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Uzavrela atmosfera pred dodelu autobuskih linija: Hoće li sa ulica biti oterani poznati prevoznici</title>
+  <updated>2024-06-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-uzavrela-atmosfera-pred-dodelu-autobuskih-linija-hoce-li-sa-ulica-biti-oterani-poznati-prevoznici/" />
+  <summary type="text">Датум: 2024-06-26. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

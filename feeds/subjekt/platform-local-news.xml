@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/platform-local-news.xml</id>
+ <title>Досије: Локални информативни медији</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/platform-local-news.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/platform-local-news" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-local-news/9cfb0259</id>
+  <title>Нов извор: Мета: извештај о претњама за четврти квартал 2022.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://about.fb.com/news/2023/02/metas-adversarial-threat-report-q4-2022/" />
+  <summary type="text">Датум: 2023-02-23. Извор: Мета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-local-news/5555889a</id>
+  <title>Нов извор: Касл: како је коришћена апликација за координацију онлајн активности</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://dev.balkaninsight.com/2020/06/18/the-castle-how-serbias-rulers-manipulate-minds-and-the-people-pay/bi/serbia" />
+  <summary type="text">Датум: 2020-06-18. Извор: Балканска истраживачка мрежа (БИРН), Balkan Insight.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/platform-local-news/2e70d05e</id>
+  <title>Нов извор: Активисти СНС-а имали приступ Куриру и Еспресу преко ВотР2</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sns-botovi-imali-pristup-kuriru-i-espresu/" />
+  <summary type="text">Датум: 2019-09-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

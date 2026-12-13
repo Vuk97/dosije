@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5011654.xml</id>
+ <title>Досије: Путеви Србије д.о.о.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5011654.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5011654" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/a99a63ad</id>
+  <title>Чланак у архиви: Vozači, oprez! Na ovim putnim pravcima saobraćaj otežan zbog magle i odrona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4437045-vozaci-oprez-na-ovim-putnim-pravcima-saobracaj-otezan-zbog-magle-i-odrona" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/f9cc3be3</id>
+  <title>Чланак у архиви: Izveštaj DRI: Više od 1,5 milijardi dinara za subvencije, a električna vozila čine manje od 0,3 odsto voznog parka u Srbiji</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/drustvo/izvestaj-dri-vise-od-15-milijardi-dinara-za-subvencije-a-elektricna-vozila-cine-manje-od-03-odsto-voznog-parka-u-srbiji" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/dc3ca044</id>
+  <title>Чланак у архиви: DRI: Električna vozila čine 0,3 odsto voznog parka, a za subvencije utrošeno 1,5 milijardi dinara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/dri-elektricna-vozila-cine-03-odsto-voznog-parka-a-za-subvencije-utroseno-15-milijardi-dinara/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/20c09b45</id>
+  <title>Чланак у архиви: Upozorenje na maglu i odrone: Na jednoj deonici zabranjen saobraćaj za vozila teža od 3,5 tone</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/drustvo/upozorenje-na-maglu-i-odrone-na-jednoj-deonici-zabranjen-saobracaj-za-vozila-teza-od-35-tone" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/814609cc</id>
+  <title>Чланак у архиви: Obilne padavine očekuju se u više delova Srbije, Putevi Srbije uputili apel vozačima</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129704/rhmz-upozorava-na-obilne-padavine-putevi-srbije-apeluju-na-oprez" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/1383b8b0</id>
+  <title>Чланак у архиви: Obilna kiša u Beogradu: Više ulica poplavljeno, saobraćaj otežan (FOTO)</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/obilna-kisa-u-beogradu-vise-ulica-poplavljeno-saobracaj-otezan" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5011654/648f7ecb</id>
+  <title>Нов извор: Имовина и функције: Milan Mrdović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31483-milan-mrdovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

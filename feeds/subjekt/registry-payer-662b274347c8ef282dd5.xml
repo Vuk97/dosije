@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-662b274347c8ef282dd5.xml</id>
+ <title>Досије: Шабачка гимназија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-662b274347c8ef282dd5.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-662b274347c8ef282dd5" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-662b274347c8ef282dd5/207a265a</id>
+  <title>Нов извор: Имовина и функције: Marijana Isaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53105-marijana-isakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-662b274347c8ef282dd5/922206db</id>
+  <title>Чланак у архиви: Srebro i bronza za srpske gimnazijalce na AI olimpijadi – uspeh obeležen šajkačama i trobojkom</title>
+  <updated>2026-02-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/drustvo/5896616/zlato-gimnazijalci-olimpijada-vestacka-inteligencija-sajkace-trobojka.html" />
+  <summary type="text">Датум: 2026-02-27. Извор: rts-public-service.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-662b274347c8ef282dd5/af382246</id>
+  <title>Чланак у архиви: Zajednička borba, studenti posle Loznice produžili za Nedeljice</title>
+  <updated>2025-05-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zajednicka-borba-studenti-posle-loznice-produzili-za-nedeljice/" />
+  <summary type="text">Датум: 2025-05-12. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-662b274347c8ef282dd5/f113248e</id>
+  <title>Чланак у архиви: Zašto je direktorka Šabačke gimnazije podnela ostavku?</title>
+  <updated>2025-01-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/zastje-direktorka-sabacke-gimnazije-podnela-ostavku/" />
+  <summary type="text">Датум: 2025-01-21. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-662b274347c8ef282dd5/ffa910a0</id>
+  <title>Чланак у архиви: Maturanti Šabačke gimnazije u blokadi</title>
+  <updated>2024-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/maturatnzi-sabacke-gimnazije-u-bllokadi/" />
+  <summary type="text">Датум: 2024-12-20. Извор: nova-rs.</summary>
+ </entry>
+</feed>

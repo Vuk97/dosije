@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-357fa112448617ef6157.xml</id>
+ <title>Досије: Факултет заштите на раду у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-357fa112448617ef6157.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-357fa112448617ef6157" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/e0d518ed</id>
+  <title>Нов извор: Имовина и функције: Miroljub Grozdanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22922-miroljub-grozdanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/ab8fbc26</id>
+  <title>Нов извор: Имовина и функције: Vesna Miltojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19590-vesna-miltojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/3892d8b4</id>
+  <title>Нов извор: Имовина и функције: Ljiljana Živković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19589-ljiljana-zivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/22ce887c</id>
+  <title>Нов извор: Имовина и функције: Sonja Pavlović-Veselinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9445-sonja-pavlovic-veselinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/42652937</id>
+  <title>Чланак у архиви: U Nišu večeras 40 puta više štetnih čestica u vazduhu od dozvoljenog, pokazuje novi indeks kvaliteta</title>
+  <updated>2025-12-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-nisu-veceras-40-puta-vise-stetnih-cestica-u-vazduhu-od-dozvoljenog-pokazuje-novi-indeks-kvaliteta/" />
+  <summary type="text">Датум: 2025-12-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/a69190aa</id>
+  <title>Чланак у архиви: U Nišu zima miriše na dim – kako protiv zagađenja vazduha i energetskog siromaštva</title>
+  <updated>2025-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-nisu-zima-mirise-na-dim-kako-protiv-zagadjenja-vazduha-i-energetskog-siromastva/" />
+  <summary type="text">Датум: 2025-11-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-357fa112448617ef6157/f04efbc6</id>
+  <title>Чланак у архиви: Od ponedeljka onlajn nastavu počinju još dva fakulteta u Nišu</title>
+  <updated>2025-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/od-ponedeljka-onlajn-nastavu-pocinju-jos-dva-fakulteta-u-nisu/" />
+  <summary type="text">Датум: 2025-05-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

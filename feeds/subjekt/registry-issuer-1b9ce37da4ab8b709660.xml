@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-1b9ce37da4ab8b709660.xml</id>
+ <title>Досије: Развојна банка Војводине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-15T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-1b9ce37da4ab8b709660.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-1b9ce37da4ab8b709660" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/a2466187</id>
+  <title>Чланак у архиви: Studenti objavili ekonomski plan: Mnogo toga će menjati</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/studenti-ekonomski-plan-privreda-porezi-plate-dinar/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/11ee5cc9</id>
+  <title>Чланак у архиви: Da li je sliku iz zgrade Pokrajinske vlade iznela spremačica</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/zgrada-pokrajinske-vlade-slika-spremacica/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/5f8055b0</id>
+  <title>Чланак у архиви: Režimska menjačnica sa kriminalnim kursom</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/uzroci-i-posledice-sloma-alta-banke/" />
+  <summary type="text">Датум: 2026-11-05. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/4d6ca582</id>
+  <title>Нов извор: Имовина и функције: Predrag Dedeić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41384-predrag-dedeic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/64df548c</id>
+  <title>Нов извор: Имовина и функције: Dragomir Trninić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22147-dragomir-trninic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/44fcb59d</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Grujić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4250-aleksandar-grujic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/0f9bdd3d</id>
+  <title>Нов извор: Имовина и функције: Zlatko Minić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/588-zlatko-minic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/bb0cf708</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Da li se nakon Agrobanke bliži okončanje stečaja i za tri banke koje je Dinkić ugasio pre 22 godine</title>
+  <updated>2024-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-da-li-se-nakon-agrobanke-blizi-okoncanje-stecaja-i-za-tri-banke-koje-je-dinkic-ugasio-pre-22-godine/" />
+  <summary type="text">Датум: 2024-02-26. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-1b9ce37da4ab8b709660/072166b3</id>
+  <title>Чланак у архиви: N1 u Neobusu: Ostale prazne hale, dugovi i obećanja</title>
+  <updated>2015-01-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a27764-Neobus-doveden-do-propasti/" />
+  <summary type="text">Датум: 2015-01-15. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/associated-press.xml</id>
+ <title>Досије: Асошијетед прес</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/associated-press.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/associated-press" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/associated-press/c0789d05</id>
+  <title>Нов извор: Bosnian Serb authorities boost neighboring Serbia’s populist leader ahead of a key election</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/bosnia-serbia-dodik-election-vucic-students-da4baf8146e52bbd1b42352b52ba0b0e" />
+  <summary type="text">Датум: 2026-10-20. Извор: Associated Press.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/associated-press/d25e48b0</id>
+  <title>Нов извор: Kosovo court sentences 3 ethnic Serbs to life, 30 years in prison over 2023 clash</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/kosovo-verdict-banjska-sentence-e15e97be6eb75a00d29403d4e86dafd2" />
+  <summary type="text">Датум: 2026-04-24. Извор: Associated Press.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/associated-press/74bb668a</id>
+  <title>Нов извор: Rights groups denounce acquittal of former Serbian security officers accused of killing a journalist</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://apnews.com/article/8129c7fcb0974ebe927d484587d818b9" />
+  <summary type="text">Датум: 2024-02-03. Извор: Associated Press.</summary>
+ </entry>
+</feed>

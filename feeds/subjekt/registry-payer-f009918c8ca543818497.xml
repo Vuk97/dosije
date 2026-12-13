@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f009918c8ca543818497.xml</id>
+ <title>Досије: Савет за националну безбедност</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-f009918c8ca543818497.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-f009918c8ca543818497" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/fcec9987</id>
+  <title>Чланак у архиви: Oglasila se Zaharova: "Srbija ne želi da izda zemlju koja se uvek zalagala za njene interese!"</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/svet/4436803-zaharova-srbija-ne-uvodi-sankcije-rusiji-uprkos-pritiscima-eu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/9f5b3489</id>
+  <title>Чланак у архиви: Marinković u Vašingtonu s američkim kongresmenima o jačanju odnosa Srbije i Amerike</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/politika/286702/marinkovic-u-vasingtonu-s-americkim-kongresmenima-o-jacanju-odnosa-srbije-i-amerike/vest" />
+  <summary type="text">Датум: 2026-11-20. Извор: b92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/43147c53</id>
+  <title>Чланак у архиви: Vladimir Marinković održao niz sastanaka sa američkim kongresmenima u Vašingtonu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436783-vladimir-marinkovic-odrzao-niz-sastanaka-sa-americkim-kongresmenima-u-vasingtonu" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/ec272056</id>
+  <title>Чланак у архиви: Vučićev embargo na izvoz oružja zaobiđen, državna firma zaradila milione</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/oruzje-srbija-izvoz-uvoz-vojska-naoruzanje-jugoimport-sdpr/33898151.html" />
+  <summary type="text">Датум: 2026-11-16. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/fd4f4fe4</id>
+  <title>Чланак у архиви: Osloboditi državu od aparata koji je služio vlasti</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/politika/reforma-sluzbi-prvi-i-najtezi-posao/" />
+  <summary type="text">Датум: 2026-11-15. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/5db792e6</id>
+  <title>Чланак у архиви: Poverenje i razrešenje: Koji su zakonski koraci pri razrešenju direktora BIA</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/poverenje-i-razresenje-koji-su-zakonski-koraci-pri-razresenju-direktora-bia/" />
+  <summary type="text">Датум: 2026-11-12. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/84e17905</id>
+  <title>Чланак у архиви: Uspon iranskog bezbednosnog šefa Mohsena Rezaija</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/iran-bezbednost-mohsen-reazai/33894824.html" />
+  <summary type="text">Датум: 2026-11-11. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/8384cd26</id>
+  <title>Чланак у архиви: Šta bi moglo da se promeni za Kosovo sa demokratama na čelu Kongresa?</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-sad-izbori-kongres/33891777.html" />
+  <summary type="text">Датум: 2026-11-06. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/9dceb06b</id>
+  <title>Чланак у архиви: Lični podaci na tržištu</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/licni-podaci-na-trzistu/" />
+  <summary type="text">Датум: 2026-10-28. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/660c6e4f</id>
+  <title>Нов извор: Пријављена имовина: Ивица Дачић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/236-ivica-dacic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/be72ddf4</id>
+  <title>Чланак у архиви: Hoće li biti goriva za još jedan krug</title>
+  <updated>2026-10-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/nis-sankcije-hoce-li-biti-goriva/" />
+  <summary type="text">Датум: 2026-10-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/9e340b25</id>
+  <title>Чланак у архиви: Čekanje se isplatilo - Američki Ševron, sam u Venecueli - Vitraž</title>
+  <updated>2026-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vitraz.net/americki-sevron-u-venecueli/" />
+  <summary type="text">Датум: 2026-01-19. Извор: vitraz-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/c7aaf2c8</id>
+  <title>Чланак у архиви: Biljali: Osmani trebalo pravilno da citira Trampa - Kosovo Online</title>
+  <updated>2025-07-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/biljali-osmani-trebalo-pravilno-da-citira-trampa-14-7-2025" />
+  <summary type="text">Датум: 2025-07-14. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/94babdbf</id>
+  <title>Чланак у архиви: Đurić: Srbija u Sekretarijatu UN promenila glas koji je dala za ukrajinsku rezoluciju u uzdržano - Kosovo Online</title>
+  <updated>2025-03-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/djuric-za-nin-srbija-u-sekretarijatu-un-promenila-glas-koji-je-dala-za-ukrajinsku" />
+  <summary type="text">Датум: 2025-03-12. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-f009918c8ca543818497/a7c1221f</id>
+  <title>Чланак у архиви: Milorad Dodik osuđen na godinu dana zatvora zbog nepoštovanja odluka visokog predstavnika: Kakav će biti odgovor Vlade Republike Srpske na presudu?</title>
+  <updated>2025-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/milorad-dodik-osudjen-na-godinu-dana-zatvora-zbog-nepostovanja-odluka-visokog-predstavnika-kakav-ce-biti-odgovor-vlade-republike-srpske-na-presudu/" />
+  <summary type="text">Датум: 2025-02-26. Извор: nova-rs.</summary>
+ </entry>
+</feed>

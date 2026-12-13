@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-3009.xml</id>
+ <title>Досије: Слободан Цветковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-3009.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-3009" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3009/9f02ac81</id>
+  <title>Чланак у архиви: Nova Grčka destinacija na sajmu turizma u Novom Sadu! Preveza želi turiste iz Srbije, stranu delegaciju dočekao direktor Sajma Slobodan Cvetković</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/biz/vesti/nova-grcka-destinacija-na-sajmu-turizma-u-novom-sadu-preveza-zeli-turiste-iz-srbije-stranu-delegaciju-docekao-direktor-sajma-slobodan-cvetkovic-2026-11-20" />
+  <summary type="text">Датум: 2026-11-20. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3009/3538d0aa</id>
+  <title>Функција или улога: Председник управног одбора / Фонд за развој Републике Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3009-slobodan-cvetkovic" />
+  <summary type="text">Датум: 2023-09-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3009/9dcaaeab</id>
+  <title>Функција или улога: Министар / Министарство привреде. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3009-slobodan-cvetkovic" />
+  <summary type="text">Датум: 2023-09-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3009/30e4b386</id>
+  <title>Нов извор: Имовина и функције: Slobodan Cvetković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3009-slobodan-cvetkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3009/d7701150</id>
+  <title>Чланак у архиви: CINS Info kviz #9 - 19.01.2024.</title>
+  <updated>2024-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-9-19-01-2024/" />
+  <summary type="text">Датум: 2024-01-19. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

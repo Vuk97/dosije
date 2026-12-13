@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-869.xml</id>
+ <title>Досије: Славиша Динић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-869.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-869" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/8b655b74</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/869-slavisa-dinic" />
+  <summary type="text">Датум: 2024-08-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/48aeffd7</id>
+  <title>Функција или улога: Одборник / Скупштина Градске општине Пантелеј. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/869-slavisa-dinic" />
+  <summary type="text">Датум: 2024-07-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/2a3d3a11</id>
+  <title>Функција или улога: Одборник / Скупштина Градске општине Пантелеј. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/869-slavisa-dinic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/497c4883</id>
+  <title>Нов извор: Имовина и функције: Slaviša Dinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/869-slavisa-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/72e46759</id>
+  <title>Чланак у архиви: Počelo betoniranje kod Latinske crkve u Gornjem Matejevcu, meštani strahuju za spomenik kulture</title>
+  <updated>2025-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pocelo-betoniranje-kod-latinske-crkve-u-gornjem-matejevcu-mestani-strahuju-za-spomenik-kulture/" />
+  <summary type="text">Датум: 2025-09-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-869/7c4c4fa6</id>
+  <title>Чланак у архиви: Nastavlja se odbrana „Belinog vrha“: Meštani Matejevca ne odustaju od svojih pašnjaka koje im je oduzeo Niš</title>
+  <updated>2023-06-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavlja-se-odbrana-belinog-vrha-mestani-matejevca-ne-odustaju-od-svojih-pasnjaka-koje-im-je-oduzeo-nis/" />
+  <summary type="text">Датум: 2023-06-09. Извор: nova-rs.</summary>
+ </entry>
+</feed>

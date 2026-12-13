@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5012151.xml</id>
+ <title>Досије: Соња Шћекић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5012151.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5012151" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/fde48ace</id>
+  <title>Функција или улога: Директор / Сигурна кућа за жене и децу жртве породичног насиља Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012151-sonja-scekic" />
+  <summary type="text">Датум: 2025-11-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/ccb39341</id>
+  <title>Функција или улога: Директор / Сигурна кућа за жене и децу жртве породичног насиља Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012151-sonja-scekic" />
+  <summary type="text">Датум: 2021-10-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/ee824f81</id>
+  <title>Нов извор: Имовина и функције: Sonja Šćekić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012151-sonja-scekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/46726b6a</id>
+  <title>Чланак у архиви: Odbor za imenovanja prihvatio predloge za direktore Muzeja, Sigurne kuće i „Mare“, konačna reč na Skupštini</title>
+  <updated>2025-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/odbor-za-imenovanja-prihvatio-predloge-za-direktore-muzeja-sigurne-kuce-i-mare-konacna-rec-na-skupstini/" />
+  <summary type="text">Датум: 2025-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/18dce927</id>
+  <title>Чланак у архиви: Novi direktori predloženi za niški Narodni muzej i Ustanovu „Mara“, za Sigurnu kuću kandidat dosadašnja direktorka</title>
+  <updated>2025-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-direktori-predlozeni-za-niski-narodni-muzej-i-ustanovu-mara-za-sigurnu-kucu-kandidat-dosadasnja-direktorka/" />
+  <summary type="text">Датум: 2025-11-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5012151/4eabc027</id>
+  <title>Чланак у архиви: SNS kupio 1.000 karata za prevoz iz Niša u Jagodinu, u javnom sektoru uzimali jednodnevne odmore</title>
+  <updated>2025-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/sns-kupio-1-000-karata-za-prevoz-iz-nisa-u-jagodinu-u-javnom-sektoru-uzimali-jednodnevne-odmore/" />
+  <summary type="text">Датум: 2025-02-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

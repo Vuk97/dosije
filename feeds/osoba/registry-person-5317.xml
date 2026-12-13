@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5317.xml</id>
+ <title>Досије: Сања Перић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-06T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5317.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5317" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5317/07f56aa9</id>
+  <title>Чланак у архиви: OBRAT U SUĐENJU ZA INCIDENT NAKON PADANJA NADSTREŠNICE: Sudija Sanja Perić prihvatila predlog da se čeka izjašnjenje Ustavnog suda</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/obrat-u-sudjenju-za-incident-nakon-padanja-nadstresnice-sudija-sanja-peric-prihvatila-predlog-da-se-ceka-izjasnjenje-ustavnog-suda/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5317/15e5693d</id>
+  <title>Функција или улога: Судија / Виши суд у Новом Саду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5317-sanja-peric" />
+  <summary type="text">Датум: 2022-04-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5317/21fd282a</id>
+  <title>Нов извор: Имовина и функције: Sanja Perić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5317-sanja-peric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

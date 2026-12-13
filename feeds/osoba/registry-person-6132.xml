@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-6132.xml</id>
+ <title>Досије: Бојан Вранић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-6132.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-6132" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6132/766e4a3a</id>
+  <title>Нов извор: Имовина и функције: Bojan Vranić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6132-bojan-vranic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-6132/ca1f5471</id>
+  <title>Чланак у архиви: O značaju pedalanja do Strazbura – Bojan Vranić</title>
+  <updated>2025-04-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/o-znacaju-pedalanja-do-strazbura-bojan-vranic/" />
+  <summary type="text">Датум: 2025-04-16. Извор: nova-rs.</summary>
+ </entry>
+</feed>

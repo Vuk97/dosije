@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-17194.xml</id>
+ <title>Досије: Андраш Урбан</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-16T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-17194.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-17194" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/faf3151d</id>
+  <title>Чланак у архиви: SUBOTICA: Desiré festival kroz pozorište preispituje svet u kojem živimo – „Ovo nije kraj“</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/subotica-desire-festival-kroz-pozoriste-preispituje-svet-u-kojem-zivimo-ovo-nije-kraj/" />
+  <summary type="text">Датум: 2026-11-16. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/484f6e7b</id>
+  <title>Чланак у архиви: NOVOSADSKO POZORIŠTE: Kabare Pikolo Grande – Utopija u 19 sati</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novosadsko-pozoriste-kabare-pikolo-grande-utopija-u-19-sati-2/" />
+  <summary type="text">Датум: 2026-11-09. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/07b59eb6</id>
+  <title>Функција или улога: В.Д. Директора / Новосадско позориште, Нови Сад. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17194-andras-urban" />
+  <summary type="text">Датум: 2023-04-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/ca311524</id>
+  <title>Функција или улога: Члан Савета / Национални савет за културу. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17194-andras-urban" />
+  <summary type="text">Датум: 2021-11-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/3a0cc8ef</id>
+  <title>Функција или улога: Директор / Позориште "Косзтоланти Дезсо". Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17194-andras-urban" />
+  <summary type="text">Датум: 2006-06-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-17194/b6887384</id>
+  <title>Нов извор: Имовина и функције: Andraš Urban</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17194-andras-urban" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

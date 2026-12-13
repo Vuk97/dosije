@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6033.xml</id>
+ <title>Досије: Градска библиотека у Новом Саду</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6033.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6033" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6033/a203b413</id>
+  <title>Нов извор: Имовина и функције: Nenad Šaponja</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6033/460c2957</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Jokanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007036-aleksandar-jokanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6033/39e5d9bb</id>
+  <title>Чланак у архиви: Konkurs za književnu nagradu "Stevan Pešić" Gradske biblioteke u Novom Sadu</title>
+  <updated>2023-06-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2023/06/konkurs-za-knjizevnu-nagradu-stevan-pesic-gradske-biblioteke-u-novom-sadu/" />
+  <summary type="text">Датум: 2023-06-23. Извор: nsreporter-newsroom.</summary>
+ </entry>
+</feed>

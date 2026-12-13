@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5026819.xml</id>
+ <title>Досије: Бранислав Жежељ</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5026819.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5026819" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5026819/93ed8981</id>
+  <title>Функција или улога: Амбасадор РС / Министарство спољних послова. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5026819-branislav-zezelj" />
+  <summary type="text">Датум: 2023-12-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5026819/1b0fa2fb</id>
+  <title>Нов извор: Имовина и функције: Branislav Žeželj</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5026819-branislav-zezelj" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5026819/eb085cb7</id>
+  <title>Чланак у архиви: “Autoprevoz Loznica“: kako upropastiti preduzeće, a onda upravljati i stečajem (2)</title>
+  <updated>2011-04-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/autoprevoz-loznica-kako-upropastiti-preduzece-a-onda-upravljati-i-stecajem-2/" />
+  <summary type="text">Датум: 2011-04-12. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

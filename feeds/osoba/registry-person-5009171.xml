@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5009171.xml</id>
+ <title>Досије: Ненад Шапоња</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5009171.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5009171" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/06d2f2d1</id>
+  <title>Чланак у архиви: SVILARA: „Azbučnik večnog grada“ Mile Mihajlović u sredu pred publikom u Svilari</title>
+  <updated>2026-10-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/svilara-azbucnik-vecnog-grada-mile-mihajlovic-u-sredu-pred-publikom-u-svilari/" />
+  <summary type="text">Датум: 2026-10-28. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/d0b618cc</id>
+  <title>Функција или улога: В.Д. Директора / Културни центар Војводине "Милош Црњански" Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум: 2026-09-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/45441c40</id>
+  <title>Функција или улога: В.Д. Директора / Културни центар Војводине "Милош Црњански" Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум: 2025-09-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/ca897df7</id>
+  <title>Функција или улога: Председник надзорног одбора / Градска библиотека у Новом Саду. Именовао: Скупштина града Новог Сада.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум: 2022-09-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/a968447d</id>
+  <title>Функција или улога: Директор / Културни центар Војводине "Милош Црњански" Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум: 2021-08-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5009171/a203b413</id>
+  <title>Нов извор: Имовина и функције: Nenad Šaponja</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5009171-nenad-saponja" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

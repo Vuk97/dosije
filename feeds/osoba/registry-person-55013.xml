@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-55013.xml</id>
+ <title>Досије: Александра Имширагић Ђурић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-55013.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-55013" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-55013/f6b9bb62</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Змај Јова Јовановић", Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55013-aleksandra-imsiragic-djuric" />
+  <summary type="text">Датум: 2022-08-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-55013/f987c360</id>
+  <title>Функција или улога: Помоћник министра / Министарство заштите животне средине. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55013-aleksandra-imsiragic-djuric" />
+  <summary type="text">Датум: 2022-02-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-55013/c5d3da6e</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Ђура Даничић", Београд. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55013-aleksandra-imsiragic-djuric" />
+  <summary type="text">Датум: 2018-07-23. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-55013/a31733a0</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Imširagić Đurić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/55013-aleksandra-imsiragic-djuric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-55013/228eb6ad</id>
+  <title>Чланак у архиви: Kinezi izabrani da modernizuju „Konstantin Veliki“ – Vlada formirala Radnu grupu za niški aerodrom</title>
+  <updated>2025-10-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/kinezi-izabrani-da-modernizuju-konstantin-veliki-vlada-formirala-radnu-grupu-za-niski-aerodrom/" />
+  <summary type="text">Датум: 2025-10-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

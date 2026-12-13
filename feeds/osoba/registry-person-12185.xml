@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-12185.xml</id>
+ <title>Досије: Радован Пејановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-12185.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-12185" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12185/5530c0c8</id>
+  <title>Функција или улога: Члан Савета / Факултет спорта и физичког васпитања у Новом Саду. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12185-radovan-pejanovic" />
+  <summary type="text">Датум: 2023-06-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12185/92626257</id>
+  <title>Нов извор: Имовина и функције: Radovan Pejanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12185-radovan-pejanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-12185/031dde00</id>
+  <title>Чланак у архиви: Struka: Ukrupnjavanje poljoprivrednog zemljišta neminovno</title>
+  <updated>2015-12-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a118259-Strucnjaci-Ukrupnjavanje-poljoprivrednog-zemljista-neminovno/" />
+  <summary type="text">Датум: 2015-12-15. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5669.xml</id>
+ <title>Досије: Управа за трезор</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-14T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5669.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5669" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/c74bb4ec</id>
+  <title>Чланак у архиви: Važno obaveštenje za građane koji nisu podigli 6.000 dinara: Evo do kada važi rok za isplatu novca</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/biznis/pomoc-drzave/sta-se-desava-sa-6000-dinara-drzavne-pomoci/5jz71pf" />
+  <summary type="text">Датум: 2026-11-14. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/be41f847</id>
+  <title>Чланак у архиви: Milijarde, saradnja sa državom, pa stečaj: Kako je poslovala Alta banka?</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/alta-stecaj-davor-macura-srbija-banka/33889733.html" />
+  <summary type="text">Датум: 2026-11-04. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/3f44673c</id>
+  <title>Чланак у архиви: EPS: Zbog oduzimanja licence Alta banci nije ugroženo naše poslovanje i finansijska stabilnost preduzeća</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/eps-zbog-oduzimanja-licence-alta-banci-nisu-ugrozeni-poslovanje-i-finansijska-stabilnost/" />
+  <summary type="text">Датум: 2026-11-03. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/3efcac2b</id>
+  <title>Нов извор: Имовина и функције: Sonja Zigova Kovačević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4256-sonja-zigova-kovacevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/32d3afc9</id>
+  <title>Нов извор: Имовина и функције: Siniša Tadić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/900-sinisa-tadic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/19759a6a</id>
+  <title>Нов извор: Имовина и функције: Danica Magovac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9151-danica-magovac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/0a17a213</id>
+  <title>Нов извор: Имовина и функције: Mirjana Pokrajac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4058-mirjana-pokrajac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5669/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

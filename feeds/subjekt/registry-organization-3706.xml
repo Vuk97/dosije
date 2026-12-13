@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3706.xml</id>
+ <title>Досије: Агенција за заштиту животне средине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3706.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3706" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/d0fa444a</id>
+  <title>Нов извор: Имовина и функције: Srđan Lalić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57853-srdjan-lalic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/7c5660ce</id>
+  <title>Нов извор: Имовина и функције: Tamara Perunović Ćulić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/49058-tamara-perunovic-culic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/5b988634</id>
+  <title>Нов извор: Имовина и функције: Darko Damnjanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003723-darko-damnjanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/40fed680</id>
+  <title>Нов извор: Имовина и функције: Filip Radović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31583-filip-radovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/3d20ad3c</id>
+  <title>Нов извор: Имовина и функције: Stefan Simeunović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014738-stefan-simeunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/6ecb158b</id>
+  <title>Чланак у архиви: Porše 911 Karera T za 2026: Skup sportski automobil za one koji i dalje vole manuelni menjač</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/lifestyle/u-pokretu/porse-911-karera-t-za-2026-skup-sportski-automobil-za-one-koji-i-dalje-vole-manuelni-menjac/" />
+  <summary type="text">Датум: 2026-10-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/5fb7279e</id>
+  <title>Чланак у архиви: Pravo građana na zdravu životnu sredinu je pravo garantovano Ustavom Srbije</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/studentska-lista-ima-plan-za-zivotnu-sredinu/" />
+  <summary type="text">Датум: 2026-10-22. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/a5622e6a</id>
+  <title>Чланак у архиви: (VIDEO) Prevara zvana električni automobil: Nećete kopati! - Bez Cenzure</title>
+  <updated>2025-04-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://bezcenzure.rs/vas-glas/video-prevara-zvana-elektricni-automobil-necete-kopati" />
+  <summary type="text">Датум: 2025-04-02. Извор: bezcenzure-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/209abcd5</id>
+  <title>Чланак у архиви: Đurđević: Srbija najgora u Evropi po pitanju prevremenih smrti zbog zagađenja vazduha - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2023-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/djurdjevic-srbija-najgora-u-evropi-po-pitanju-prevremenih-smrti-zbog-zagadjenja-vazduha/" />
+  <summary type="text">Датум: 2023-11-09. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/f3b02a7f</id>
+  <title>Чланак у архиви: Амброзија – још колико дана ће нас мучити, и како на њу утичу најављене кише</title>
+  <updated>2023-09-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/Zdravlje/5273147/ambrozija-koncentracija-polena-vazduh-alergen-lekovi.html" />
+  <summary type="text">Датум: 2023-09-16. Извор: rts-public-service.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/19186d6f</id>
+  <title>Чланак у архиви: Maske koje život znače - Istinomer</title>
+  <updated>2020-01-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/maske-koje-zivot-znace/" />
+  <summary type="text">Датум: 2020-01-19. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/be8fe873</id>
+  <title>Чланак у архиви: Ne smrdi samo Vinča - Istinomer</title>
+  <updated>2017-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/analize/ne-smrdi-samo-vinca/" />
+  <summary type="text">Датум: 2017-06-22. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3706/e1acdb99</id>
+  <title>Чланак у архиви: Ispumpavanje kopa i budžeta | BIRN</title>
+  <updated>2015-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ispumpavanje-kopa-i-budzeta/" />
+  <summary type="text">Датум: 2015-01-08. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

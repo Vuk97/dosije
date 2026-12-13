@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-35784.xml</id>
+ <title>Досије: Саша Ранђеловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-35784.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-35784" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/df76febc</id>
+  <title>Функција или улога: Посебним решењем Скупштина општине Петровац на Млави утврдила је престанак претходног мандата директора ЈКП „Паркинг сервис” због истека. Засебан датум истека…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.petrovacnamlavi.rs/fajlovi/2026/11/sluzbeni-glasnik-broj-20-30-10-2026.pdf#page=279" />
+  <summary type="text">Датум: 2026-10-30. Извор: Скупштина општине Петровац на Млави.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/4563027d</id>
+  <title>Функција или улога: Скупштина општине Петровац на Млави поново га је именовала за директора ЈКП „Паркинг сервис” на четири године. Засебан датум почетка мандата није наведен.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.petrovacnamlavi.rs/fajlovi/2026/11/sluzbeni-glasnik-broj-20-30-10-2026.pdf#page=280" />
+  <summary type="text">Датум: 2026-10-30. Извор: Скупштина општине Петровац на Млави.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/d5b3b0c7</id>
+  <title>Нов извор: Решење о именовању директора ЈКП „Паркинг сервис”, Службени гласник 20/2026, стр. 280</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.petrovacnamlavi.rs/fajlovi/2026/11/sluzbeni-glasnik-broj-20-30-10-2026.pdf#page=280" />
+  <summary type="text">Датум није наведен. Извор: Скупштина општине Петровац на Млави.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/6a032116</id>
+  <title>Нов извор: Решење о престанку мандата директора ЈКП „Паркинг сервис”, Службени гласник 20/2026, стр. 279</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.petrovacnamlavi.rs/fajlovi/2026/11/sluzbeni-glasnik-broj-20-30-10-2026.pdf#page=279" />
+  <summary type="text">Датум није наведен. Извор: Скупштина општине Петровац на Млави.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/884bea4a</id>
+  <title>Функција или улога: Директор / ЈКП "Паркинг сервис" Петровац на Млави. Именовао: Скупштина општине Петровац на Млави.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35784-sasa-randjelovic" />
+  <summary type="text">Датум: 2022-11-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-35784/1d914d73</id>
+  <title>Нов извор: Имовина и функције: Saša Ranđelović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35784-sasa-randjelovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

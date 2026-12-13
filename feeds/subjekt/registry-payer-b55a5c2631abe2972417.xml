@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b55a5c2631abe2972417.xml</id>
+ <title>Досије: Завод за Јавно здравље Врање</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b55a5c2631abe2972417.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-b55a5c2631abe2972417" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/bd2c3093</id>
+  <title>Нов извор: Имовина и функције: Svetlana Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025186-svetlana-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/516cabce</id>
+  <title>Нов извор: Имовина и функције: Marko Tričković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41388-marko-trickovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/2349b68f</id>
+  <title>Нов извор: Имовина и функције: Eržika Antić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1563-erzika-antic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/0f67976f</id>
+  <title>Нов извор: Имовина и функције: Goran Tasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/20324-goran-tasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/01844a0e</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Zlatković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2860-aleksandar-zlatkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b55a5c2631abe2972417/22db6ed8</id>
+  <title>Чланак у архиви: Ekonomistkinja Gordana Cvetković nova direktorka Zavoda za javno zdravlje Vranje</title>
+  <updated>2026-04-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ekonomistkinja-gordana-cvetkovic-nova-direktorka-zavoda-za-javno-zdravlje-vranje/" />
+  <summary type="text">Датум: 2026-04-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

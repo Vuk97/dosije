@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/forbes-serbia.xml</id>
+ <title>Досије: Форбс Србија</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/forbes-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/forbes-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/forbes-serbia/2df74f78</id>
+  <title>Нов извор: Interesovanje firmi za EXPO nabavke: Gde ima konkurencije, a gde je ponuđač jedan</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-interesovanje-firmi-za-expo-nabavke-gde-ima-konkurencije-a-gde-je-ponudjac-jedan/" />
+  <summary type="text">Датум: 2026-08-11. Извор: Forbes Srbija / N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/forbes-serbia/5bab0bb0</id>
+  <title>Нов извор: Србијагас и даље послове гасификације додељује без тендера</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ko-gasifikuje-srbiju-mimo-tendera-medju-bajatovicevim-partnerima-ima-i-osumnjicenih-da-su-ostetili-srbijagas/" />
+  <summary type="text">Датум: 2025-10-03. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/forbes-serbia/e23162a0</id>
+  <title>Нов извор: EKSKLUZIVNO Telekom ostao dužan konsultantu za kupovinu prava na Premijer ligu: Britanci morali da traže izvršenje</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/ulaganje/ekskluzivno-telekom-ostao-duzan-konsultantu-za-kupovinu-prava-na-premijer-ligu-britanci-morali-da-traze-izvrsenje/" />
+  <summary type="text">Датум: 2024-10-25. Извор: Forbes Srbija.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4bd17d8d4d8739a42576.xml</id>
+ <title>Досије: ЈКП Водовод Ибар</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-4bd17d8d4d8739a42576.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-4bd17d8d4d8739a42576" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4bd17d8d4d8739a42576/ad88356b</id>
+  <title>Нов извор: Имовина и функције: Miodrag Ralić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005892-miodrag-ralic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4bd17d8d4d8739a42576/fd910af8</id>
+  <title>Чланак у архиви: Agencija pokrenula postupak protiv Gorana Rakića i još dva srpska funkcionera sa Kosova</title>
+  <updated>2020-07-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-pokrenula-postupak-protiv-gorana-rakica-i-jos-dva-srpska-funkcionera-sa-kosova/" />
+  <summary type="text">Датум: 2020-07-27. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4bd17d8d4d8739a42576/b22d7168</id>
+  <title>Чланак у архиви: Agencija pokreće postupak protiv šest funkcionera zaposlenih na Kosovu</title>
+  <updated>2020-05-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/agencija-pokrece-postupak-protiv-sest-funkcionera-zaposlenih-na-kosovu/" />
+  <summary type="text">Датум: 2020-05-28. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-4bd17d8d4d8739a42576/e56e7ff2</id>
+  <title>Чланак у архиви: Serbian Officials in Kosovo Do Not Report Property and Income According to Serbian Law</title>
+  <updated>2020-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/serbian-officials-in-kosovo-do-not-report-property-and-income-according-to-serbian-law/" />
+  <summary type="text">Датум: 2020-05-27. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

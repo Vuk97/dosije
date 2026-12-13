@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/serbia-zijin-copper.xml</id>
+ <title>Досије: Serbia Zijin Copper d.o.o. Bor</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbia-zijin-copper.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbia-zijin-copper" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-zijin-copper/18ec233d</id>
+  <title>Нов извор: Chinese company Zijin Mining officially takes over RTB Bor</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/135365/chinese-company-zijin-mining-officially-takes-over-rtb-bor.php" />
+  <summary type="text">Датум: 2018-12-18. Извор: Government of Serbia.</summary>
+ </entry>
+</feed>

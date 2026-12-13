@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7128.xml</id>
+ <title>Досије: Милан Стаматовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7128.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7128" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7128/839dbf3b</id>
+  <title>Функција или улога: Председник / Општина Чајетина. Именовао: Скупштина општине Чајетина.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7128-milan-stamatovic" />
+  <summary type="text">Датум: 2024-06-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7128/e03f0f22</id>
+  <title>Функција или улога: Председник / Општина Чајетина. Именовао: Скупштина општине Чајетина.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7128-milan-stamatovic" />
+  <summary type="text">Датум: 2020-06-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7128/275abc20</id>
+  <title>Нов извор: Имовина и функције: Milan Stamatović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7128-milan-stamatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7128/ddecc06b</id>
+  <title>Чланак у архиви: Serbia’s police shut down youth military camp</title>
+  <updated>2018-08-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.ba/english/news/a279709-Serbias-police-shut-down-youth-military-camp/" />
+  <summary type="text">Датум: 2018-08-17. Извор: n1-bih.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7128/b24cd19f</id>
+  <title>Чланак у архиви: Put do dozvole za gondolu popločan svađama i optužbama</title>
+  <updated>2017-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a287004-Pocinje-gradnja-gondole-na-Zlatiboru/" />
+  <summary type="text">Датум: 2017-07-28. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

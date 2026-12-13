@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-2e7d5791dc30bb2a9f1b.xml</id>
+ <title>Досије: Енерготехника Јужна Бачка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-2e7d5791dc30bb2a9f1b.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-2e7d5791dc30bb2a9f1b" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/db43b7dd</id>
+  <title>Нов извор: Имовина и функције: Bogdan Bijelica</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5617-bogdan-bijelica" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/2d8fbe3d</id>
+  <title>Чланак у архиви: Milenijum tim, Konkord Vest, Nukleus… Ko danas predstavlja nekada slavnu domaću građevinsku industriju</title>
+  <updated>2026-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/milenijum-tim-konkord-vest-nukleus-ko-danas-predstavlja-nekada-slavnu-domacu-gradjevinsku-industriju/" />
+  <summary type="text">Датум: 2026-07-10. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/2b659349</id>
+  <title>Чланак у архиви: Baza podataka: U čije ruke ide novac za EXPO</title>
+  <updated>2026-06-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/baza-podataka-u-cije-ruke-ide-novac-za-expo/" />
+  <summary type="text">Датум: 2026-06-22. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/244efb79</id>
+  <title>Чланак у архиви: Drastičan rast u Zbiljićevim firmama od ulaska Mađara: Za Forbes Srbija odgovaraju da li će promena vlasti u Budimpešti uticati na planove</title>
+  <updated>2026-05-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/drastican-rast-u-zbiljicevim-firmama-od-ulaska-madjara-za-forbes-srbija-odgovaraju-da-li-ce-promena-vlasti-u-budimpesti-uticati-na-planove/" />
+  <summary type="text">Датум: 2026-05-25. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/2b9d95e3</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Šta je dovršeno, a šta nedovršeno ostalo iza osovine Orban-Vučić: Zaostavština po službenoj dužnosti</title>
+  <updated>2026-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-sta-je-dovrseno-a-sta-nedovrseno-ostalo-iza-osovine-orban-vucic-zaostavstina-po-sluzbenoj-duznosti/" />
+  <summary type="text">Датум: 2026-04-15. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/ae0482af</id>
+  <title>Чланак у архиви: Radar: U investicioni fond SNS funkcionerke Tatjane Vukić novac uplatila i braća Vučića, Malog i Brnabić - Autonomija</title>
+  <updated>2025-12-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://autonomija.info/radar-u-investicioni-fond-sns-funkcionerke-tatjane-vukic-novac-uplatila-i-braca-vucica-malog-i-brnabic/" />
+  <summary type="text">Датум: 2025-12-11. Извор: autonomija-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/f9447c14</id>
+  <title>Чланак у архиви: OTKRIVAMO Energotehnika-Južna Bačka dobila posao instalacije 200.000 brojila u Nišu, Kraljevu i Čačku</title>
+  <updated>2025-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-energotehnika-juzna-backa-dobila-posao-instalacije-200-000-brojila-u-nisu-kraljevu-i-cacku/" />
+  <summary type="text">Датум: 2025-10-24. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/b529aa82</id>
+  <title>Чланак у архиви: Još mnogo milijardi na računima: Kakvi su bili rezultati nove poslovne elite u prošloj godini</title>
+  <updated>2024-04-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/jos-mnogo-milijardi-na-racunima-kakvi-su-bili-rezultati-nove-poslovne-elite-u-prosloj-godini/" />
+  <summary type="text">Датум: 2024-04-23. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/6690bb10</id>
+  <title>Чланак у архиви: Milionski ugovori za javno osvetljenje iz 2020. godine | BIRN</title>
+  <updated>2021-03-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/milionski-ugovori-za-javno-osvetljenje-iz-2020-godine/" />
+  <summary type="text">Датум: 2021-03-10. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/680364c9</id>
+  <title>Чланак у архиви: Osvetljavanje Srbije u mađarskom stilu | BIRN</title>
+  <updated>2019-06-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/osvetljavanje-srbije-u-madjarskom-stilu" />
+  <summary type="text">Датум: 2019-06-26. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/b2383355</id>
+  <title>Чланак у архиви: Još dva miliona evra za „Kip lajt“ - Raskrikavanje</title>
+  <updated>2018-09-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://raskrikavanje.rs/jos-dva-miliona-evra-za-kip-lajt/" />
+  <summary type="text">Датум: 2018-09-21. Извор: raskrikavanje-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/5824097d</id>
+  <title>Чланак у архиви: Polovne pumpe za nove poplave | BIRN</title>
+  <updated>2016-08-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/polovne-pumpe-za-nove-poplave" />
+  <summary type="text">Датум: 2016-08-19. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-2e7d5791dc30bb2a9f1b/e1acdb99</id>
+  <title>Чланак у архиви: Ispumpavanje kopa i budžeta | BIRN</title>
+  <updated>2015-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ispumpavanje-kopa-i-budzeta/" />
+  <summary type="text">Датум: 2015-01-08. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

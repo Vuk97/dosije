@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5009280.xml</id>
+ <title>Досије: Министарство животне средине</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5009280.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5009280" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/939e3baf</id>
+  <title>Чланак у архиви: Курти опет руши српске викендице на Газиводама</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804788/kurti-opet-rusi-srpske-vikendice-na-gazivodama" />
+  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/b20cc3fa</id>
+  <title>Чланак у архиви: KoSSev: Najavljena nova rušenja objekata na Gazivodama, blizu vile koja se povezuje sa Radoičićem</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kossev-najavljena-novih-rusenja-objekata-na-gazivodama-blizu-vile-koja-se-povezuje-sa-radoicicem/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/af240c96</id>
+  <title>Чланак у архиви: (VIDEO) Srušene još dve vikendice na Gazivodama, vlasnicima četiri objekta uručeno rešenje da ih sami uklone</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/srusene-jos-dve-vikendice-na-gazivodama-vlasnicima-cetiri-objekta-uruceno-resenje-da-ih-sami-uklone/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/a479e7ac</id>
+  <title>Чланак у архиви: Kancelarija za KiM: Neophodna reakcija EU i OEBS-a zbog rušenja objekata Srba na Gazivodama</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/129974/kancelarija-za-kim-obavesticemo-medunarodne-predstavnike-o-rusenju-srpske-imovine" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/90737df7</id>
+  <title>Чланак у архиви: Nastavlja se rušenje objekata na jezeru Gazivode na Kosovu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jezero-gazivode-sever-kosova-rusenje-objekata/33902544.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/80bac923</id>
+  <title>Чланак у архиви: Kosovska policija: Na Gazivodama srušene dve vikendice, a još četiri objekta moraju da se uklone za osam dana</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/kosovska-policija-na-gazivodama-srusene-dve-vikendice-a-jos-cetiri-objekta-moraju-da-se-uklone-za-osam-dana" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/53031b1a</id>
+  <title>Чланак у архиви: Gazivode: Teška mehanizacija stigla, srušene još dve vikendice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/gazivode-teska-mehanizacija-stigla-srusene-jos-dve-vikendice/" />
+  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/4d1daf61</id>
+  <title>Чланак у архиви: Rušenje na Gazivodama se nastavlja: Srušene još dve vikendice Srba</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129971/posle-letnjih-rusenja-nove-akcije-na-gazivodama-srusene-dve-vikendice" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/40409d4f</id>
+  <title>Чланак у архиви: Bageri i policija na obali Gazivoda: Počelo rušenje objekata koje Priština smatra nelegalnim</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/bageri-i-policija-na-obali-gazivoda-pocelo-rusenje-objekata-koje-pristina-smatra-nelegalnim" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/390c00ce</id>
+  <title>Чланак у архиви: Kancelarija za KiM se oglasila povodom rušenja na jezeru Gazivode!</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436640-kancelarija-za-kim-se-oglasila-povodom-rusenja-na-jezeru-gazivode" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/e214a2c3</id>
+  <title>Нов извор: Имовина и функције: Teodora Spasojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037660-teodora-spasojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/635a76ab</id>
+  <title>Нов извор: Имовина и функције: Jovana Milašević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037031-jovana-milasevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/582e48dd</id>
+  <title>Нов извор: Имовина и функције: Hadži Strahinja Stojković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030472-hadzi-strahinja-stojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5009280/10570af7</id>
+  <title>Чланак у архиви: Nepotrebna, preplaćena i građena na nezakonitim osnovama</title>
+  <updated>2026-10-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/brana-svrackovo-reportaza-rzav/" />
+  <summary type="text">Датум: 2026-10-25. Извор: radar-weekly.</summary>
+ </entry>
+</feed>

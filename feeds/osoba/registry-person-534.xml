@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-534.xml</id>
+ <title>Досије: Марко Миленковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-534.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-534" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-534/9ab7decc</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/534-marko-milenkovic" />
+  <summary type="text">Датум: 2024-11-27. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-534/018a7e12</id>
+  <title>Нов извор: Имовина и функције: Marko Milenković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/534-marko-milenkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-534/ceffc0a3</id>
+  <title>Чланак у архиви: Opština Žitorađa traži projektante za bunare u Dubovu i Novom Momčilovu</title>
+  <updated>2025-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opstina-zitoradja-trazi-projektante-za-bunare-u-dubovu-i-novom-momcilovu/" />
+  <summary type="text">Датум: 2025-11-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-534/f13fbbc8</id>
+  <title>Чланак у архиви: Opozicija u Prokuplju bojkotovala sednicu, predsednik DS-a kaže – „važno im je da ugase proteste, ne požare“</title>
+  <updated>2025-07-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opozicija-u-prokuplju-bojkotovala-sednicu-predsednik-ds-a-kaze-vazno-im-je-da-ugase-proteste-ne-pozare/" />
+  <summary type="text">Датум: 2025-07-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-534/caeeb0bc</id>
+  <title>Чланак у архиви: Protest u Žitorađi – „nema predaje do ispunjenja zahteva“ i poneko jaje na SNS</title>
+  <updated>2025-03-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/protest-u-zitoradji-nema-predaje-do-ispunjenja-zahteva-i-poneko-jaje-na-sns/" />
+  <summary type="text">Датум: 2025-03-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

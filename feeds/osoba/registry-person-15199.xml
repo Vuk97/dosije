@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-15199.xml</id>
+ <title>Досије: Михајло Јањић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-15199.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-15199" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/b94c8549</id>
+  <title>Нов извор: Одлука о престанку дужности вршиоца дужности директора ЈВП „Београдводе”, 118-949/26-С</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sllistbeograd.rs/pdf/2026/98-2026.pdf#page=1" />
+  <summary type="text">Датум: 2026-11-30. Извор: Скупштина града Београда.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/170aec82</id>
+  <title>Функција или улога: Скупштина града Београда утврдила је да му дужност вршиоца дужности директора ЈВП „Београдводе” престаје закључно са 23. новембром 2026.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sllistbeograd.rs/pdf/2026/98-2026.pdf#page=1" />
+  <summary type="text">Датум: 2026-11-23. Извор: Скупштина града Београда.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/719c1838</id>
+  <title>Функција или улога: В.Д. Директора / ЈВП Београдводе. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15199-mihajlo-janjic" />
+  <summary type="text">Датум: 2026-07-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/0de5702a</id>
+  <title>Функција или улога: В.Д. Директора / ЈВП Београдводе. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15199-mihajlo-janjic" />
+  <summary type="text">Датум: 2026-01-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/0ce7142f</id>
+  <title>Функција или улога: В.Д. Директора / ЈВП Београдводе. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15199-mihajlo-janjic" />
+  <summary type="text">Датум: 2025-01-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/f80bbf07</id>
+  <title>Функција или улога: В.Д. Директора / ЈВП Београдводе. Именовао: Скупштина града Београда.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15199-mihajlo-janjic" />
+  <summary type="text">Датум: 2024-07-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-15199/81fa1e31</id>
+  <title>Нов извор: Имовина и функције: Mihajlo Janjić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15199-mihajlo-janjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24520.xml</id>
+ <title>Досије: Данијела Спасовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24520.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24520" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/65d3b8aa</id>
+  <title>Функција или улога: В.д. заменика начелника / Град Ниш - Градска управа за финансије и локалне јавне приходе. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум: 2025-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/e6733c8a</id>
+  <title>Функција или улога: В.д. заменика начелника / Град Ниш - Градска управа за финансије. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум: 2024-10-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/27bb96a5</id>
+  <title>Функција или улога: В.д. заменика начелника / Град Ниш - Градска управа за финансије. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум: 2024-07-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/b10832eb</id>
+  <title>Функција или улога: В.д. начелника управе / Град Ниш - Градска управа за друштвене делатности. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум: 2024-04-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/8b1b2d94</id>
+  <title>Функција или улога: В.д. начелника управе / Град Ниш - Градска управа за друштвене делатности. Именовао: Градско веће града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум: 2024-01-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/faf5bd21</id>
+  <title>Нов извор: Имовина и функције: Danijela Spasović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24520-danijela-spasovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/8c3106f3</id>
+  <title>Чланак у архиви: Za pola godine budžet Niša popunjen sa oko 40% planiranog novca</title>
+  <updated>2025-07-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/za-pola-godine-budzet-nisa-popunjen-sa-oko-40-planiranog-novca/" />
+  <summary type="text">Датум: 2025-07-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/114234f8</id>
+  <title>Чланак у архиви: Još dve gradske uprave u Nišu dobile nove zamenike načelnika</title>
+  <updated>2025-06-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/jos-dve-gradske-uprave-u-nisu-dobile-nove-zamenike-nacelnika/" />
+  <summary type="text">Датум: 2025-06-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24520/975520ba</id>
+  <title>Чланак у архиви: Načelnica za finansije Nina Ilić podnela ostavku</title>
+  <updated>2024-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nacelnica-za-finansije-nina-ilic-podnela-ostavku/" />
+  <summary type="text">Датум: 2024-11-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

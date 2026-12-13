@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5035659.xml</id>
+ <title>Досије: Милица Радоњић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-06T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5035659.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5035659" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5035659/6743273a</id>
+  <title>Чланак у архиви: SUMNJE NA PRISILU I KUPOVINU GLASOVA: Šef BIA i čelnici Uprave za izvršenje krivičnih sankcija pod predistražnim postupkom</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/sumnje-na-prisilu-i-kupovinu-glasova-sef-bia-i-celnici-uprave-za-izvrsenje-krivicnih-sankcija-pod-predistraznim-postupkom/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5035659/137cf8bf</id>
+  <title>Функција или улога: Члан управног одбора / Развојна агенција Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035659-milica-radonjic" />
+  <summary type="text">Датум: 2025-06-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5035659/01bc640d</id>
+  <title>Функција или улога: Члан управног одбора / Развојна агенција Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035659-milica-radonjic" />
+  <summary type="text">Датум: 2025-03-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5035659/062815b5</id>
+  <title>Нов извор: Имовина и функције: Milica Radonjić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035659-milica-radonjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

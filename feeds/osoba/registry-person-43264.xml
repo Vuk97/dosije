@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-43264.xml</id>
+ <title>Досије: Данијела Нешић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-43264.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-43264" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43264/15b32c44</id>
+  <title>Функција или улога: Одборник / Скупштина града Ниша. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43264-danijela-nesic" />
+  <summary type="text">Датум: 2024-08-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43264/5f92cda9</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Црвени Крст. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43264-danijela-nesic" />
+  <summary type="text">Датум: 2020-08-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43264/6acb9181</id>
+  <title>Нов извор: Имовина и функције: Danijela Nešić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43264-danijela-nesic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-43264/33a808e6</id>
+  <title>Чланак у архиви: Naprednjaci najavili šetnju u Nišu u znak podrške Srbima na KiM</title>
+  <updated>2025-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/naprednjaci-najavili-setnju-u-nisu-u-znak-podrske-srbima-na-kim/" />
+  <summary type="text">Датум: 2025-10-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

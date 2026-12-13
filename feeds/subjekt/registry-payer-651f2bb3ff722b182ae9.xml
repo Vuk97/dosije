@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-651f2bb3ff722b182ae9.xml</id>
+ <title>Досије: Клиника за неурологију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-651f2bb3ff722b182ae9.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-651f2bb3ff722b182ae9" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/ff6d854d</id>
+  <title>Чланак у архиви: Pokrenuta inicijativa da se roditelji dečaka ubice liše roditeljskog prava: Traži se privremena mera pre njegovog punoletstva</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/pokrenuta-inicijativa-da-se-roditelji-decaka-ubice-lise-roditeljskog-prava-trazi-se-privremena-mera-pre-njegovog-punoletstva" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/4a45acb3</id>
+  <title>Чланак у архиви: Dunjić: Nelogično da Kecmanovići odlučuju o daljem lečenju K.K.</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063561/dunjic-nelogicno-da-kecmanovici-odlucuju-o-daljem-lecenju-kk.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/149edf6d</id>
+  <title>Чланак у архиви: Otvoreno pitanje roditeljskog prava Kecmanovića: Pokrenuta inicijativa za njegovo oduzimanje</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129988/dunjic-roditelji-k-k-ne-bi-trebalo-da-odlucuju-o-njegovom-lecenju" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/f07a8364</id>
+  <title>Чланак у архиви: Ribnikar: Ko odlučuje koliko će K. K. ostati u klinici?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/ribnikar-kk-psihijatrijska-klinika-smestaj-punoletstvo/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/240b7637</id>
+  <title>Чланак у архиви: Šta će biti sa dečakom ubicom iz Ribnikara kada napuni 18 godina</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/sta-ce-biti-sa-decakom-ubicom-iz-ribnikara-kada-napuni-18-godina/f9012rc" />
+  <summary type="text">Датум: 2026-11-18. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/7d3d1625</id>
+  <title>Чланак у архиви: Studentska lista o „Ribnikaru“ posle havarije u dečjoj klinici</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/studentska-lista-ribnikar-havarija-decja-klinika-psihijatrija/" />
+  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/b8f5ecde</id>
+  <title>Чланак у архиви: Majka ubijene devojčice iz „Ribnikara“ pita državu za plan</title>
+  <updated>2026-11-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/majka-ubijene-devojcice-iz-ribnikar-pita-sta-drzava-planira/" />
+  <summary type="text">Датум: 2026-11-15. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/9cc9fa6b</id>
+  <title>Нов извор: Имовина и функције: Jelena Drulović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030852-jelena-drulovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/7abcc5af</id>
+  <title>Чланак у архиви: Sedam novih ordinacija na staroj hirurgiji u niškom Kliničkom, kažu da će sada biti manje gužve</title>
+  <updated>2026-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sedam-novih-ordinacija-na-staroj-hirurgiji-u-niskom-klinickom-kazu-da-ce-sada-biti-manje-guzve/" />
+  <summary type="text">Датум: 2026-08-06. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/2c94eac9</id>
+  <title>Чланак у архиви: Malom Savi iz Niša potrebna pomoć za lekove, terapije i rehabilitaciju</title>
+  <updated>2025-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/malom-savi-iz-nisa-potrebna-pomoc-za-lekove-terapije-i-rehabilitaciju/" />
+  <summary type="text">Датум: 2025-12-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-651f2bb3ff722b182ae9/d11a164b</id>
+  <title>Чланак у архиви: Skandal trese Severnu Makedoniju: Čuveni neurohirurg snimljen kako meša BELI PRAH? Hitno smenjen posle ovog videa</title>
+  <updated>2025-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.espreso.co.rs/svet/makedonija/1566237/dr-igor-kuzmanovski-smenjen-jer-je-mesao-beli-prah" />
+  <summary type="text">Датум: 2025-10-24. Извор: espreso.</summary>
+ </entry>
+</feed>

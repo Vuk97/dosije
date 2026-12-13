@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/zorana-mihajlovic.xml</id>
+ <title>Досије: Зорана Михајловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/zorana-mihajlovic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/zorana-mihajlovic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/c5b4c2a1</id>
+  <title>Нов извор: Пријављена имовина: Зорана Михајловић</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22490-zorana-mihajlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/b2fb6c66</id>
+  <title>Функција или улога: Извештај о раду Владе за 2021. идентификује је као министарку рударства и енергетике.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/660091/izvestaj-o-radu-vlade-za-2021_lat.pdf" />
+  <summary type="text">Датум: 2021. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/6a883288</id>
+  <title>Функција или улога: Иста биографија наводи да је била посланица до избора за министарку енергетике, развоја и заштите животне средине у јулу 2012.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/lat/pdf/akta_procedura/2014/predlog%20sastava%20vlade%202014%20Lat.pdf" />
+  <summary type="text">Датум: 2012-07. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/4340a44a</id>
+  <title>Функција или улога: Биографија у прилогу владиног предлога наводи да је чланица Српске напредне странке од 2009. године.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/lat/pdf/akta_procedura/2014/predlog%20sastava%20vlade%202014%20Lat.pdf" />
+  <summary type="text">Датум: 2009. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/a325668a</id>
+  <title>Нов извор: Извештај о раду Владе за 2021. годину</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/660091/izvestaj-o-radu-vlade-za-2021_lat.pdf" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/zorana-mihajlovic/79215ec0</id>
+  <title>Нов извор: Predlog odluke o izboru Vlade sa biografijama kandidata</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/lat/pdf/akta_procedura/2014/predlog%20sastava%20vlade%202014%20Lat.pdf" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>

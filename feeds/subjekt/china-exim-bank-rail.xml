@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/china-exim-bank-rail.xml</id>
+ <title>Досије: Кинеска Ексим банка</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/china-exim-bank-rail.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/china-exim-bank-rail" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank-rail/a87af11d</id>
+  <title>Нов извор: Construction of Belgrade-Budapest railway begins</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/119315/construction-of-belgrade-budapest-railway-begins.php" />
+  <summary type="text">Датум: 2016-11-05. Извор: Government of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank-rail/f42dbd50</id>
+  <title>Чланак у архиви: Anketna komisija: Ugovor s Kinezima za rekonstrukciju pruge nema veću snagu od srpskih zakona</title>
+  <updated>2025-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-ugovor-s-kinezima-za-rekonstrukciju-pruge-nema-vecu-snagu-od-srpskih-zakona/" />
+  <summary type="text">Датум: 2025-05-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/china-exim-bank-rail/b0cf08ef</id>
+  <title>Чланак у архиви: Anketna komisija: Kinezi bi zbog kršenja ugovora mogli da traže momentalno vraćanje kredita od milijardu dolara</title>
+  <updated>2025-03-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-kinezi-bi-zbog-krsenja-ugovora-mogli-da-traze-momentalno-vracanje-kredita-od-milijardu-dolara/" />
+  <summary type="text">Датум: 2025-03-12. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

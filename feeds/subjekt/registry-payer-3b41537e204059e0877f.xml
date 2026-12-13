@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3b41537e204059e0877f.xml</id>
+ <title>Досије: Институт за физику</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3b41537e204059e0877f.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-3b41537e204059e0877f" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/38bee3ef</id>
+  <title>Чланак у архиви: Zemljotres magnitude 5,6 pogodio Rumuniju, osetio se i u Srbiji</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129735/zemljotres-u-rumuniji-magnitude-56-osetio-se-i-u-srbiji" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/715c5527</id>
+  <title>Нов извор: Имовина и функције: Dušan Borovčanin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032942-dusan-borovcanin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/4ca642c9</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Belić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33115-aleksandar-belic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/14e89f97</id>
+  <title>Нов извор: Имовина и функције: Saša Lazović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48308-sasa-lazovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/ddaf5cb6</id>
+  <title>Нов извор: Имовина и функције: Vladan Čelebonović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17282-vladan-celebonovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/9a1d01f1</id>
+  <title>Нов извор: Имовина и функције: Dragan Popović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4034-dragan-popovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/813ab176</id>
+  <title>Нов извор: Имовина и функције: Radomir Žikić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23326-radomir-zikic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/6358c913</id>
+  <title>Нов извор: Имовина и функције: Vladimir Udovičić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25187-vladimir-udovicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/53317217</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Zašto je nuklearka i opasna i neophodna: Vlast se ponaša kao da je to fabrika majoneza</title>
+  <updated>2026-02-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-zasto-je-nuklearka-i-opasna-i-neophodna-vlast-se-ponasa-kao-da-je-to-fabrika-majoneza/" />
+  <summary type="text">Датум: 2026-02-18. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3b41537e204059e0877f/338e4cc9</id>
+  <title>Чланак у архиви: O ženama i nauci: One su dokaz da Srbija ima mlade i talentovane istraživačice</title>
+  <updated>2022-12-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/o-zenama-i-nauci-one-su-dokaz-da-srbija-ima-mlade-i-talentovane-istrazivacice/" />
+  <summary type="text">Датум: 2022-12-29. Извор: nova-rs.</summary>
+ </entry>
+</feed>

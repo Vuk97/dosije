@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-22683.xml</id>
+ <title>Досије: Петар Станојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-22683.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-22683" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22683/11d5117e</id>
+  <title>Функција или улога: Члан управног одбора / Институт за међународну политику и привреду Београд. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22683-petar-stanojevic" />
+  <summary type="text">Датум: 2023-03-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22683/76ae2d91</id>
+  <title>Нов извор: Имовина и функције: Petar Stanojević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22683-petar-stanojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-22683/084bfb62</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Tržište goriva nakon uvođenja sankcija NIS-u: Da li je šverc neminovan</title>
+  <updated>2025-10-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-trziste-goriva-nakon-uvodjenja-sankcija-nis-u-da-li-je-sverc-neminovan/" />
+  <summary type="text">Датум: 2025-10-10. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

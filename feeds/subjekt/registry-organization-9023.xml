@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9023.xml</id>
+ <title>Досије: Стеријино позорје</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-16T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9023.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9023" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9023/11f3c378</id>
+  <title>Чланак у архиви: Biografija bez moralnih i profesionalnih kapaciteta</title>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/sterijino-pozorje-biografija-bez-moralnih-kapaciteta/" />
+  <summary type="text">Датум: 2026-11-16. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9023/0fed4012</id>
+  <title>Нов извор: Имовина и функције: Miroslav Radonjić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35400-miroslav-radonjic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9023/8ce553bb</id>
+  <title>Чланак у архиви: LUKA KECMAN: Izabran za selektora 72. Sterijinog pozorja</title>
+  <updated>2026-09-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/luka-kecman-izabran-za-selektora-72-sterijinog-pozorja/" />
+  <summary type="text">Датум: 2026-09-22. Извор: nsreporter-newsroom.</summary>
+ </entry>
+</feed>

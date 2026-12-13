@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/bojan-pajtic.xml</id>
+ <title>Досије: Бојан Пајтић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bojan-pajtic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bojan-pajtic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/5c866a5f</id>
+  <title>Нов извор: Председник Покрајинске владе др Бојан Пајтић образложио предлог за избор потпредседника и чланова Покрајинске владе</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vojvodina.gov.rs/vesti/predsednik-pokrajinske-vlade-dr-bojan-pajtic-obrazlozio-predlog-za-izbor-potpredsednika-i?id=33449" />
+  <summary type="text">Датум: 2014-11-03. Извор: Влада АП Војводине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/4c1d8030</id>
+  <title>Функција или улога: И даље је описан као председник Покрајинске владе у вести о саставу реконструисане владе.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vojvodina.gov.rs/vesti/predsednik-pokrajinske-vlade-dr-bojan-pajtic-obrazlozio-predlog-za-izbor-potpredsednika-i?id=33449" />
+  <summary type="text">Датум: 2014-11-03. Извор: Влада АП Војводине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/1ee2eac8</id>
+  <title>Нов извор: Престао посланички мандат новоизабраним министрима</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/173821/prestao-poslanicki-mandat-novoizabranim-ministrima.php" />
+  <summary type="text">Датум: 2012-07-27. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/4a3bc2ae</id>
+  <title>Нов извор: Изабрана Влада АП Војводине</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vojvodina.gov.rs/vesti/izabrana-vlada-ap-vojvodine?id=5998" />
+  <summary type="text">Датум: 2012-07-11. Извор: Влада АП Војводине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/015bb799</id>
+  <title>Функција или улога: Изабран је за председника Владе АП Војводине; извор бележи да је претходних осам година водио покрајинску владу.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vojvodina.gov.rs/vesti/izabrana-vlada-ap-vojvodine?id=5998" />
+  <summary type="text">Датум: 2012-07-11. Извор: Влада АП Војводине.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bojan-pajtic/07cd672c</id>
+  <title>Функција или улога: Покрајинска влада наводи 2004. као годину избора владе у сличном саставу, када је Пајтић био председник Извршног већа.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.vojvodina.gov.rs/vesti/predsednik-pokrajinske-vlade-dr-bojan-pajtic-obrazlozio-predlog-za-izbor-potpredsednika-i?id=33449" />
+  <summary type="text">Датум: 2004. Извор: Влада АП Војводине.</summary>
+ </entry>
+</feed>

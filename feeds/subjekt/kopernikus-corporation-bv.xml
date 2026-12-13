@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/kopernikus-corporation-bv.xml</id>
+ <title>Досије: Kopernikus Corporation B.V.</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/kopernikus-corporation-bv.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/kopernikus-corporation-bv" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-corporation-bv/5e86fa02</id>
+  <title>Функција или улога: АПР је регистровао друштво као јединог члана Kopernikus Systems-а са 100% удела, према образложењу Комисије.</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2017/08/2017-294-KOPERNIKUS-SYSTEMS-HOTEL-PRAG.pdf" />
+  <summary type="text">Датум: 2016-12-23. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/kopernikus-corporation-bv/db1a09f1</id>
+  <title>Нов извор: Решење бр. 6/0-02-294/2017-15, Kopernikus Systems d.o.o. Beograd - Hotelsko ugostiteljsko i turističko preduzeće Prag a.d. Beograd</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://kzk.gov.rs/kzk/wp-content/uploads/2017/08/2017-294-KOPERNIKUS-SYSTEMS-HOTEL-PRAG.pdf" />
+  <summary type="text">Датум није наведен. Извор: Комисија за заштиту конкуренције Републике Србије.</summary>
+ </entry>
+</feed>

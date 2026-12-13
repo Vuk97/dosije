@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-508.xml</id>
+ <title>Досије: Бора Димитријевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-508.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-508" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-508/f516745d</id>
+  <title>Функција или улога: Председник управног одбора / Народни музеј Зајечар. Именовао: Скупштина града Зајечара.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/508-bora-dimitrijevic" />
+  <summary type="text">Датум: 2022-11-28. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-508/8f878c05</id>
+  <title>Нов извор: Имовина и функције: Bora Dimitrijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/508-bora-dimitrijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-508/d9062ae5</id>
+  <title>Чланак у архиви: Od propasti do muzeja: Nekada su se predmeti ove fabrike iz Zaječara prodavali na Petoj aveniji u Njujorku</title>
+  <updated>2023-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/od-propasti-do-muzeja-nekada-su-se-predmeti-ove-fabrike-iz-zajecara-prodavali-u-petoj-aveniji-u-njujorku/" />
+  <summary type="text">Датум: 2023-03-03. Извор: nova-rs.</summary>
+ </entry>
+</feed>

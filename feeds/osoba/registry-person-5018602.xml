@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5018602.xml</id>
+ <title>Досије: Арно Гујон</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5018602.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5018602" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/d0fdb348</id>
+  <title>Нов извор: Кадровска решења, 136. седница Владе</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/191/8/Kadrovska_Resenja_0136_cyr.zip" />
+  <summary type="text">Датум: 2026-11-19. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/9527fc21</id>
+  <title>Функција или улога: Решењем Владе од 19. новембра разрешен је дужности вршиоца дужности директора са 17. новембром 2026, због преласка на другу дужност.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/191/8/Kadrovska_Resenja_0136_cyr.zip" />
+  <summary type="text">Датум: 2026-11-17. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/a93fa8d5</id>
+  <title>Функција или улога: В.Д. Директора / Канцеларија за јавну и културну дипломатију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018602-arno-gujon" />
+  <summary type="text">Датум: 2024-11-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/c77a42f3</id>
+  <title>Функција или улога: Директор / Канцеларија за јавну и културну дипломатију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018602-arno-gujon" />
+  <summary type="text">Датум: 2024-05-23. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/5f30a11d</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018602-arno-gujon" />
+  <summary type="text">Датум: 2024-02-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/b04b61df</id>
+  <title>Функција или улога: В.Д. Директора / Министарство спољних послова - Управа за сарадњу с дијаспором и Србима у региону. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018602-arno-gujon" />
+  <summary type="text">Датум: 2022-09-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5018602/e79b9686</id>
+  <title>Нов извор: Имовина и функције: Arno Gujon</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5018602-arno-gujon" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

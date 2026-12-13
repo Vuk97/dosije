@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c9ec93d6f2b58aa73037.xml</id>
+ <title>Досије: Управа за јавне набавке</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-c9ec93d6f2b58aa73037.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-c9ec93d6f2b58aa73037" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/c383c456</id>
+  <title>Нов извор: Имовина и функције: Predrag Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/853-predrag-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/8428f3ef</id>
+  <title>Нов извор: Имовина и функције: Milica Maletić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2179-milica-maletic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/d18a8c46</id>
+  <title>Чланак у архиви: Podela oko strategije za Tanjug: gašenje ili novi javni servis</title>
+  <updated>2019-02-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/podela-oko-strategije-za-tanjug-gasenje-ili-novi-javni-servis/" />
+  <summary type="text">Датум: 2019-02-26. Извор: cenzolovka.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/ca708b37</id>
+  <title>Чланак у архиви: Državne institucije Tanjugu isplatile više od 114 miliona dinara</title>
+  <updated>2018-05-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzavne-institucije-tanjugu-isplatile-vise-od-114-miliona-dinara/" />
+  <summary type="text">Датум: 2018-05-26. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/c2fb8e25</id>
+  <title>Чланак у архиви: CINS predstavio “Dobar, loš, korumpiran“</title>
+  <updated>2018-03-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-predstavio-dobar-los-korumpiran/" />
+  <summary type="text">Датум: 2018-03-27. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/ca68f8b9</id>
+  <title>Чланак у архиви: Pogrešno je što građanski nadzornik nije ranije obavestio Odbor za finansije - Istinomer</title>
+  <updated>2015-02-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.istinomer.rs/izjava/pogresno-je-sto-gradjanski-nadzornik-nije-ranije-obavestio-odbor-za-finansije/" />
+  <summary type="text">Датум: 2015-02-10. Извор: istinomer-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/e1acdb99</id>
+  <title>Чланак у архиви: Ispumpavanje kopa i budžeta | BIRN</title>
+  <updated>2015-01-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/ispumpavanje-kopa-i-budzeta/" />
+  <summary type="text">Датум: 2015-01-08. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/d7e39bf5</id>
+  <title>Чланак у архиви: Do BusPlusa kroz rupe u sistemu - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2012-07-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
+  <summary type="text">Датум: 2012-07-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-c9ec93d6f2b58aa73037/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

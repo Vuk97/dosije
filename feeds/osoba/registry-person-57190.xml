@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-57190.xml</id>
+ <title>Досије: Јована Филиповић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-57190.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-57190" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57190/5cedf8ed</id>
+  <title>Чланак у архиви: NOVI DETALJI SA ROČIŠTA U SLUČAJU ČEPKENOVIĆ: Odbrana osporava verodostojnost iskaza i dokaza o navodnom maltretiranju u Lipljanu</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novi-detalji-sa-rocista-u-slucaju-cepkenovic-odbrana-osporava-verodostojnost-iskaza-i-dokaza-o-navodnom-maltretiranju-u-lipljanu/" />
+  <summary type="text">Датум: 2026-11-18. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57190/b511f6dd</id>
+  <title>Чланак у архиви: Ispitivanjem svedoka tužilaštva nastavljeno suđenje Nadici Čepkenović</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/hronika/ispitivanjem-svedoka-tuzilastva-nastavljeno-sudjenje-nadici-cepkenovic-iz-lipljana-17" />
+  <summary type="text">Датум: 2026-11-17. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57190/26b8326c</id>
+  <title>Чланак у архиви: Filipović o suđenju Nadici Čepenković: Zapisnici o identifikaciji nisu vođeni po zakonu</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/filipovic-zapisnici-o-identifikaciji-nisu-sacinjeni-u-skladu-sa-zakonom-17-11-2026" />
+  <summary type="text">Датум: 2026-11-17. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57190/fa5c238e</id>
+  <title>Функција или улога: Заменик јавног тужиоца / Друго основно јавно тужилаштво у Београду. Именовао: Државно веће тужилаца.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57190-jovana-filipovic" />
+  <summary type="text">Датум: 2022-02-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57190/c3b0e79c</id>
+  <title>Нов извор: Имовина и функције: Jovana Filipović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57190-jovana-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-10665.xml</id>
+ <title>Досије: Милосав Миличковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-10665.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-10665" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10665/ad3126ef</id>
+  <title>Функција или улога: Председник надзорног одбора / ЈП Пословни центар Раковица, Београд. Именовао: Скупштина градске општине Раковица.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10665-milosav-milickovic" />
+  <summary type="text">Датум: 2023-09-15. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10665/bbc4dfd2</id>
+  <title>Нов извор: Имовина и функције: Milosav Miličković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10665-milosav-milickovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10665/8e262102</id>
+  <title>Чланак у архиви: Koluvijin „Savet za bezbednost“: Kako su iz MUP-a, BIA-e i VOA-e štitili plantažu marihuane</title>
+  <updated>2021-01-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/koluvijin-savet-za-bezbednost-kako-su-iz-mup-a-bia-e-i-voa-e-stitili-plantazu-marihuane/" />
+  <summary type="text">Датум: 2021-01-26. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

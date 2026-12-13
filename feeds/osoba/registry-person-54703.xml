@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-54703.xml</id>
+ <title>Досије: Данило Савић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-54703.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-54703" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54703/6217d165</id>
+  <title>Функција или улога: Председник Скупштине / ПД еКГ ИнфоДата, Крагујевац. Именовао: Скупштина града Крагујевца.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54703-danilo-savic" />
+  <summary type="text">Датум: 2025-06-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54703/363ece45</id>
+  <title>Нов извор: Имовина и функције: Danilo Savić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54703-danilo-savic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-54703/f77ce6d0</id>
+  <title>Чланак у архиви: Nastavlja se sednica skupštine o budžetu u Beogradu, a u Kragujevcu mandat je zlata vredan</title>
+  <updated>2024-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavlja-se-sednica-skupstine-o-budzetu-u-beogradu-a-u-kragujevcu-mandat-je-zlata-vredan/" />
+  <summary type="text">Датум: 2024-09-24. Извор: nova-rs.</summary>
+ </entry>
+</feed>

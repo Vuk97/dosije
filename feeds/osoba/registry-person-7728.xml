@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-7728.xml</id>
+ <title>Досије: Миомира Динић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-7728.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-7728" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7728/85e36f21</id>
+  <title>Функција или улога: Заменик правобраниоца / Градско јавно правобранилаштво Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7728-miomira-dinic" />
+  <summary type="text">Датум: 2025-11-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7728/a3fba8ab</id>
+  <title>Функција или улога: Заменик правобраниоца / Градско јавно правобранилаштво Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7728-miomira-dinic" />
+  <summary type="text">Датум: 2020-10-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7728/a6ea8bc2</id>
+  <title>Нов извор: Имовина и функције: Miomira Dinić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7728-miomira-dinic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-7728/c357b22f</id>
+  <title>Чланак у архиви: Dve sednice niške Skupštine u četvrtak – javna sa 26 tačaka i tajna sa samo jednom tačkom</title>
+  <updated>2025-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/dve-sednice-niske-skupstine-u-cetvrtak-javna-sa-26-tacaka-i-tajna-sa-samo-jednom-tackom/" />
+  <summary type="text">Датум: 2025-11-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

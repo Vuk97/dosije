@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1998.xml</id>
+ <title>Досије: Клинички центар Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1998.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1998" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/76d8cf39</id>
+  <title>Чланак у архиви: Trojica radnika povređena tokom rada na trafostanici kod Vranja, mladić (19) teško opečen</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129854/trojica-radnika-povredena-na-trafostanici-jedan-tesko-opecen" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/e2926051</id>
+  <title>Чланак у архиви: Univerzitetski klinički centar Srbije: Od desetoro dece primljene nakon incidenta u tržnom centru troje hirurški zbrinuto</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/univerzitetski-klinicki-centar-srbije-od-desetoro-dece-primljene-nakon-incidenta-u-trznom-centru-troje-hirurski-zbrinuto" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/52c3978c</id>
+  <title>Чланак у архиви: Osnovna škola "Despot Stefan Lazarević": Deca povređena u TC "Galerija" išla u bioskop koji je predviđen Godišnjim planom rada škole</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/osnovna-skola-despot-stefan-lazarevic-deca-povredena-u-tc-galerija-isli-u-bioskop-koji-je-predviden-godisnjim-planom-rada-skole" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/21fa590c</id>
+  <title>Чланак у архиви: EPS: Najveći dužnici su Železara Smederevo, Resavica, GSP, MUP - Vreme</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/eps-najveci-duznici-su-zelezara-smederevo-resavica-gsp-mup/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/ca07e886</id>
+  <title>Нов извор: Имовина и функције: Radomir Vujadin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34252-radomir-vujadin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/c907e6f3</id>
+  <title>Нов извор: Имовина и функције: Branislav Ivošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34251-branislav-ivosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/c664445e</id>
+  <title>Нов извор: Имовина и функције: Jelena Vrućinić - Kozić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34458-jelena-vrucinic-kozic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/9cc9fa6b</id>
+  <title>Нов извор: Имовина и функције: Jelena Drulović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030852-jelena-drulovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/9a7dc5de</id>
+  <title>Нов извор: Имовина и функције: Mitar Aleksić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5036952-mitar-aleksic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/5861589d</id>
+  <title>Нов извор: Имовина и функције: Nataša Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34460-natasa-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/f15458d8</id>
+  <title>Нов извор: Имовина и функције: Vladimir Obradović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1632-vladimir-obradovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/d32e511d</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Pavlović Marković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2425-aleksandra-pavlovic-markovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/bee6ca1e</id>
+  <title>Нов извор: Имовина и функције: Bojan Borovčanin</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25517-bojan-borovcanin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/65373982</id>
+  <title>Нов извор: Имовина и функције: Miroslav Vukadinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22769-miroslav-vukadinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/2da48096</id>
+  <title>Нов извор: Имовина и функције: Zorana Stojković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24042-zorana-stojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1998/26b71c57</id>
+  <title>Чланак у архиви: Pacijentima na dijalizi zbog korone skraćena terapija i do sat vremena - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2020-04-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/pacijentima-na-dijalizi-zbog-korone-skracena-terapija-i-do-sat-vremena/" />
+  <summary type="text">Датум: 2020-04-08. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

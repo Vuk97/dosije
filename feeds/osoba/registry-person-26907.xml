@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-26907.xml</id>
+ <title>Досије: Радомир Илић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-26907.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-26907" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26907/9fc30f8c</id>
+  <title>Функција или улога: Заменик јавног тужиоца / Друго основно јавно тужилаштво у Београду. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26907-radomir-ilic" />
+  <summary type="text">Датум: 2014-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26907/175b35ec</id>
+  <title>Нов извор: Имовина и функције: Radomir Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26907-radomir-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26907/29e4ae12</id>
+  <title>Чланак у архиви: Sudija Boljević: Nije tačno da predsednik Francuske bira sudije</title>
+  <updated>2020-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sudija-boljevic-nije-tacno-da-predsednik-francuske-bira-sudije/" />
+  <summary type="text">Датум: 2020-01-20. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26907/25323dbd</id>
+  <title>Чланак у архиви: Državu ne zanima borba protiv korupcije</title>
+  <updated>2016-05-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/drzavu-ne-zanima-borba-protiv-korupcije/" />
+  <summary type="text">Датум: 2016-05-26. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

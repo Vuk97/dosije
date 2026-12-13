@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-1a1016dfb14a3597b71c.xml</id>
+ <title>Досије: Завод за јавно здравље Краљево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-1a1016dfb14a3597b71c.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-1a1016dfb14a3597b71c" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/efe367a0</id>
+  <title>Чланак у архиви: Opasan virus hara Srbijom: Više od 10.800 obolelih za sedam dana</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17064747/opasan-virus-hara-srbijom-vise-od-10800-obolelih-za-sedam-dana.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/ce09b830</id>
+  <title>Чланак у архиви: Nije samo grip! Batut otkrio koji virus trenutno dominira u Srbiji - Više od 10.000 obolelih za sedam dana</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/vesti/1171838/batut-grip-srbija-pad-obolelih" />
+  <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/9fec9136</id>
+  <title>Чланак у архиви: Tri tipa virusa haraju Srbijom: Grip zvanično potvrđen u još okruga!</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/drustvo/17063996/tri-tipa-virusa-haraju-srbijom-grip-zvanicno-potvrdjen-u-jos-okruga.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/676a1a91</id>
+  <title>Чланак у архиви: Батут: прошле недеље у Србији 6.630 случајева обољења сличних грипу</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804748/batut-prosle-nedelje-u-srbiji-6-630-slucajeva-oboljenja-slicnih-gripu" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/23e42cce</id>
+  <title>Чланак у архиви: Grip u Srbiji: Najviše zaražene dece mlađe od 4 godina i školske dece</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/drustvo/784612/zarazeni-gripom-u-srbiji" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/1db17d37</id>
+  <title>Чланак у архиви: Batut: U Srbiji 6.630 slučajeva oboljenja sličnih gripu, beleži se pad</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436976-batut-u-srbiji-6630-slucajeva-oboljenja-slicnih-gripu-belezi-se-pad" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/56aa3993</id>
+  <title>Нов извор: Имовина и функције: Žarko Trifunović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5038290-zarko-trifunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-1a1016dfb14a3597b71c/f4e0193c</id>
+  <title>Нов извор: Имовина и функције: Tomislav Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4187-tomislav-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

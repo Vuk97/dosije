@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b34994d137480e4af87c.xml</id>
+ <title>Досије: Културни центар - Нови Сад</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-b34994d137480e4af87c.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-b34994d137480e4af87c" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/b839604f</id>
+  <title>Чланак у архиви: MALI LIKOVNI SALON: Izložba Ane Radulović „Nešto što bi imalo srce i krila” u 19 sati</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/mali-likovni-salon-izlozba-ane-radulovic-nesto-sto-bi-imalo-srce-i-krila-u-19-sati/" />
+  <summary type="text">Датум: 2026-11-23. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/f33fb3cb</id>
+  <title>Чланак у архиви: SKCNS NOVA ZGRADA: Osmi pozorišni festival “Upad” od 17. do 25. novembra</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/skcns-nova-zgrada-osmi-pozorisni-festival-upad-od-17-do-25-novembra/" />
+  <summary type="text">Датум: 2026-11-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/a631dc47</id>
+  <title>Чланак у архиви: SKCNS FABRIKA: Promocija knjige „Novosadska pank verzija vol. 4” u 19 sati</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/skcns-fabrika-promocija-knjige-novosadska-pank-verzija-vol-4-u-19-sati/" />
+  <summary type="text">Датум: 2026-11-12. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/c2a9ef58</id>
+  <title>Чланак у архиви: Nema zemlje za latinicu</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/otkup-knjiga-steta-je-na-pomolu/" />
+  <summary type="text">Датум: 2026-11-07. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/37551376</id>
+  <title>Чланак у архиви: SKCNS NOVA ZGRADA: Tri kultna filma Vonga Kar-Vaja tokom vikenda</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/skcns-nova-zgrada-tri-kultna-filma-vonga-kar-vaja-tokom-vikenda/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-b34994d137480e4af87c/11ede8d6</id>
+  <title>Нов извор: Имовина и функције: Lenka Erdely</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/431-lenka-erdely" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

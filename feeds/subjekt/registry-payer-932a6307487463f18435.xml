@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-932a6307487463f18435.xml</id>
+ <title>Досије: Машински факултет у Нишу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-932a6307487463f18435.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-932a6307487463f18435" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/490353de</id>
+  <title>Нов извор: Имовина и функције: Goran Janevski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5043361-goran-janevski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/a7647ffc</id>
+  <title>Нов извор: Имовина и функције: Žarko Ćojbašić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7160-zarko-cojbasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/9a79ba0b</id>
+  <title>Нов извор: Имовина и функције: Vlastimir Nikolić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3778-vlastimir-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/d9f0d5e0</id>
+  <title>Чланак у архиви: Dočekani studenti biciklisti u Nišu, ponovo uz kontraskup naprednjaka na istoj lokaciji</title>
+  <updated>2026-09-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/docekani-studenti-biciklisti-u-nisu-ponovo-uz-kontraskup-naprednjaka-na-istoj-lokaciji/" />
+  <summary type="text">Датум: 2026-09-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/9bf4e357</id>
+  <title>Чланак у архиви: Milica iz Niša među studentima čiji su telefoni špijunirani: Imali su pristup celom mom životu</title>
+  <updated>2026-09-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/milica-iz-nisa-medju-studentima-ciji-su-telefoni-spijunirani-imali-su-pristup-celom-mom-zivotu/" />
+  <summary type="text">Датум: 2026-09-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/d2055316</id>
+  <title>Чланак у архиви: Studentu iz Niša potrebna krv, njegove kolege pozivaju građane da pomognu</title>
+  <updated>2026-08-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studentu-iz-nisa-potrebna-krv-njegove-kolege-pozivaju-gradjane-da-pomognu/" />
+  <summary type="text">Датум: 2026-08-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/2fb9a5f1</id>
+  <title>Чланак у архиви: U Nišu predstavljen Vodič za energetsku obnovu zgrada, stručnjaci upozorili na nove obaveze i „pasivnost stanara“</title>
+  <updated>2025-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-nisu-predstavljen-vodic-za-energetsku-obnovu-zgrada-strucnjaci-upozorili-na-nove-obaveze-i-pasivnost-stanara/" />
+  <summary type="text">Датум: 2025-11-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/c75ab348</id>
+  <title>Чланак у архиви: Promene u savetima niških fakulteta – većnik razrešen na lični zahtev</title>
+  <updated>2025-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/promene-u-savetima-niskih-fakulteta-vecnik-razresen-na-licni-zahtev/" />
+  <summary type="text">Датум: 2025-06-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/33d8f41a</id>
+  <title>Чланак у архиви: Nastavak blokada, onlajn nastava, odgovor studenata do četvrtka</title>
+  <updated>2025-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/nastavak-blokada-onlajn-nastava-odgovor-studenata-do-cetvrtka/" />
+  <summary type="text">Датум: 2025-05-27. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/edc886dc</id>
+  <title>Чланак у архиви: Na lokalu gori, Naprednjaci nepoželjni u sve više opština i gradova</title>
+  <updated>2025-05-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/na-lokalu-gori-naprednjaci-nepozeljni-u-sve-vise-opstina-i-gradova/" />
+  <summary type="text">Датум: 2025-05-12. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/9ac71b03</id>
+  <title>Чланак у архиви: Niški student trkač na putu za Brisel: Ljudi nas dočekuju svuda, u Varaždinu i gradonačelnik</title>
+  <updated>2025-04-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niski-student-trkac-na-putu-za-brisel-ljudi-nas-docekuju-svuda-u-varazdinu-i-gradonacelnik/" />
+  <summary type="text">Датум: 2025-04-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/f4ac9d68</id>
+  <title>Чланак у архиви: Studenti u Nišu obišli Poštansku štedionicu i MTS, akcija FT1P završena blokadom i ćutnjom</title>
+  <updated>2025-03-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/studenti-u-nisu-obisli-postansku-stedionicu-i-mts-akcija-ft1p-zavrsena-blokadom-i-cutnjom/" />
+  <summary type="text">Датум: 2025-03-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/ff3048f7</id>
+  <title>Чланак у архиви: Pao deo fasade zgrade Mašinskog fakulteta u Nišu, nema povređenih</title>
+  <updated>2025-01-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/pao-deo-fasade-zgrade-masinskog-fakulteta-u-nisu-nema-povredjenih/" />
+  <summary type="text">Датум: 2025-01-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/04d6487f</id>
+  <title>Чланак у архиви: Gasna elektrana kod Niša ipak neće biti jačine 1 gigavat, već upola manje</title>
+  <updated>2024-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/gasna-elektrana-kod-nisa-ipak-nece-biti-jacine-1-gigavat-vec-upola-manje/" />
+  <summary type="text">Датум: 2024-12-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-932a6307487463f18435/3852d5da</id>
+  <title>Чланак у архиви: Šta donosi gasna elektrana kod Niša – stručnjaci kažu stabilno snabdevanje strujom, ali i rizik zbog cene gasa</title>
+  <updated>2024-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/sta-donosi-gasna-elektrana-kod-nisa-strucnjaci-kazu-stabilno-snabdevanje-strujom-ali-i-rizik-zbog-cene-gasa/" />
+  <summary type="text">Датум: 2024-11-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

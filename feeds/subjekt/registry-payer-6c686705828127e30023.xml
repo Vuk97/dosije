@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-6c686705828127e30023.xml</id>
+ <title>Досије: Дом здравља Лесковац</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-6c686705828127e30023.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-6c686705828127e30023" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6c686705828127e30023/4e56cab8</id>
+  <title>Нов извор: Имовина и функције: Marko Tošić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43151-marko-tosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6c686705828127e30023/a6ef7d85</id>
+  <title>Чланак у архиви: Na objavljenoj listi botova SNS-a sa juga blizu 1.300 naloga – prednjače Leskovčani, u Nišu njih 62</title>
+  <updated>2026-10-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/na-objavljenoj-listi-botova-sns-a-sa-juga-blizu-1-300-naloga-prednjace-leskovcani-u-nisu-njih-62/" />
+  <summary type="text">Датум: 2026-10-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6c686705828127e30023/2f4b1f80</id>
+  <title>Чланак у архиви: Ambulantu „na točkovima“ dobijaju niški Klinički, leskovački i kuršumlijski Dom zdravlja</title>
+  <updated>2026-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ambulantu-na-tockovima-dobijaju-niski-klinicki-leskovacki-i-kursumlijski-dom-zdravlja/" />
+  <summary type="text">Датум: 2026-07-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6c686705828127e30023/80d15a2e</id>
+  <title>Чланак у архиви: Konačno sledi rekonstrukcija Dečijeg dispanzera u Leskovcu, radovi vredni blizu 660 miliona</title>
+  <updated>2025-07-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/konacno-sledi-rekonstrukcija-decijeg-dispanzera-u-leskovcu-radovi-vredni-blizu-660-miliona/" />
+  <summary type="text">Датум: 2025-07-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-6c686705828127e30023/ed018b84</id>
+  <title>Чланак у архиви: Komisija ocenila da nije bilo propusta u lečenju 7-godišnjaka koji je preminuo, istraga Tužilaštva još traje</title>
+  <updated>2025-03-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/komisija-ocenila-da-nije-bilo-propusta-u-lecenju-7-godisnjaka-koji-je-preminuo-istraga-tuzilastva-jos-traje/" />
+  <summary type="text">Датум: 2025-03-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

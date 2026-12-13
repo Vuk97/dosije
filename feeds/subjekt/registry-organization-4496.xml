@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4496.xml</id>
+ <title>Досије: Општина Прешево</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4496.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4496" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/7ef70a58</id>
+  <title>Нов извор: Имовина и функције: Ardita Sinani</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005152-ardita-sinani" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/db77dbba</id>
+  <title>Нов извор: Имовина и функције: Ragmi Mustafa</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15572-ragmi-mustafa" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/d877d701</id>
+  <title>Нов извор: Имовина и функције: Muhamed Abdullahu</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15577-muhamed-abdullahu" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/d777d56e</id>
+  <title>Нов извор: Имовина и функције: Behlul Selimi</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15576-behlul-selimi" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/16a2ff93</id>
+  <title>Чланак у архиви: Arifi: Od kosovske vlade tražimo da u dijalog uključi pitanje "Preševske doline" - Kosovo Online</title>
+  <updated>2021-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/arifi-od-kosovske-vlade-trazimo-da-u-dijalog-ukljuci-pitanje-presevske-doline-27-5" />
+  <summary type="text">Датум: 2021-05-27. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4496/551aa1ac</id>
+  <title>Чланак у архиви: Rasim Ljajić: Imovina, zarada, biografija | KRIK</title>
+  <updated>2016-12-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovinapoliticara.krik.rs/profil.php?id=23" />
+  <summary type="text">Датум: 2016-12-19. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5522.xml</id>
+ <title>Досије: Никола Алтипармаков</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5522.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5522" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/e4b78e88</id>
+  <title>Функција или улога: Члан Фискалног Савета / Фискални савет Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5522-nikola-altiparmakov" />
+  <summary type="text">Датум: 2024-07-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/09e3dde0</id>
+  <title>Функција или улога: Члан Фискалног Савета / Фискални савет Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5522-nikola-altiparmakov" />
+  <summary type="text">Датум: 2017-07-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/074816ac</id>
+  <title>Нов извор: Имовина и функције: Nikola Altiparmakov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5522-nikola-altiparmakov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/d68d9c9d</id>
+  <title>Чланак у архиви: Pristupanje Srbije bi građane EU godišnje koštalo kao tri litre mleka, a Crne Gore kao glavica kupusa</title>
+  <updated>2025-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/pristupanje-srbije-bi-gradjane-eu-kostalo-kao-tri-litre-mleka-godisnje-a-crne-gore-kao-glavica-kupusa/" />
+  <summary type="text">Датум: 2025-12-22. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/93b60330</id>
+  <title>Чланак у архиви: Može li povećanje plata i penzija biti "veće nego ikada"?</title>
+  <updated>2017-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a331492-Moze-li-povecanje-plata-i-penzija-biti-vece-nego-ikada/" />
+  <summary type="text">Датум: 2017-09-29. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/a8bf2ab1</id>
+  <title>Чланак у архиви: Kasnije u penziju zbog dužeg životnog veka i manje mladih</title>
+  <updated>2017-03-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a236562-Pomeranje-starosne-granice-za-penziju/" />
+  <summary type="text">Датум: 2017-03-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/1454cbdd</id>
+  <title>Чланак у архиви: Pomerena granica za penziju: Stručnjaci kažu – neminovnost</title>
+  <updated>2017-01-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a218841-Starosna-granica-za-penziju/" />
+  <summary type="text">Датум: 2017-01-03. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/518490d8</id>
+  <title>Чланак у архиви: Fiskalni savet kritikuje budžet: Propuštena prilika</title>
+  <updated>2016-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a213547-Fiskalni-savet-kritikuje-budzet-Propustena-prilika/" />
+  <summary type="text">Датум: 2016-12-09. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5522/6f879699</id>
+  <title>Чланак у архиви: RTB Bor – umesto bisera privrede, novi teret za građane</title>
+  <updated>2015-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a120242-RTB-Bor-poslovanje/" />
+  <summary type="text">Датум: 2015-12-22. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

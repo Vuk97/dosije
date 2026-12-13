@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-3524.xml</id>
+ <title>Досије: Живорад Милосављевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-3524.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-3524" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3524/fd668ac6</id>
+  <title>Функција или улога: Председник / Градска Општина Сопот. Именовао: Скупштина градске општине Сопот.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3524-zivorad-milosavljevic" />
+  <summary type="text">Датум: 2024-07-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3524/b009ccca</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Сопот. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3524-zivorad-milosavljevic" />
+  <summary type="text">Датум: 2024-07-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3524/d5467e5f</id>
+  <title>Функција или улога: Председник / Градска Општина Сопот. Именовао: Скупштина градске општине Сопот.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3524-zivorad-milosavljevic" />
+  <summary type="text">Датум: 2020-09-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3524/6e93884c</id>
+  <title>Нов извор: Имовина и функције: Živorad Milosavljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3524-zivorad-milosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3524/fcf1cfa2</id>
+  <title>Чланак у архиви: Idete li u Kragujevac?</title>
+  <updated>2025-02-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/idete-li-u-kragujevac/" />
+  <summary type="text">Датум: 2025-02-12. Извор: masina-newsroom.</summary>
+ </entry>
+</feed>

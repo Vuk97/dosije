@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5027463.xml</id>
+ <title>Досије: Срђан Ристић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-06T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5027463.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5027463" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5027463/2dcc9ded</id>
+  <title>Чланак у архиви: NIS: Monodrama “Karađorđe – poslednja ispoved” prema tekstu Milovana Vitezovića u 20 sati</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/nis-monodrama-karadjordje-poslednja-ispoved-prema-tekstu-milovana-vitezovica-u-20-sati/" />
+  <summary type="text">Датум: 2026-11-06. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5027463/a30a8eb7</id>
+  <title>Функција или улога: В.Д. Директора / Библиотека "Милован Глишић" Љубовија. Именовао: Скупштина општине Љубовија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5027463-srdjan-ristic" />
+  <summary type="text">Датум: 2025-06-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5027463/f7af657c</id>
+  <title>Функција или улога: В.Д. Директора / Библиотека "Милован Глишић" Љубовија. Именовао: Скупштина општине Љубовија.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5027463-srdjan-ristic" />
+  <summary type="text">Датум: 2024-04-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5027463/21368d9b</id>
+  <title>Функција или улога: Одборник / Скупштина општине Љубовија. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5027463-srdjan-ristic" />
+  <summary type="text">Датум: 2024-01-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5027463/dcbaddd7</id>
+  <title>Нов извор: Имовина и функције: Srđan Ristić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5027463-srdjan-ristic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

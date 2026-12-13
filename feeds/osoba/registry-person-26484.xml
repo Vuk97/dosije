@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-26484.xml</id>
+ <title>Досије: Вили Хаџић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-26484.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-26484" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/3ecfe0d8</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Ниш. Именовао: Градоначелник.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26484-vili-hadzic" />
+  <summary type="text">Датум: 2024-10-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/888c1b1e</id>
+  <title>Нов извор: Имовина и функције: Vili Hadžić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26484-vili-hadzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/04f65ce0</id>
+  <title>Чланак у архиви: Smenjena sa mesta načelnika Uprave jer može u penziju, pa imenovana za pomoćnicu gradonačelnika Niša</title>
+  <updated>2026-09-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smenjena-sa-mesta-nacelnika-uprave-jer-moze-u-penziju-pa-izmenovana-za-pomocnicu-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2026-09-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/6d2b113c</id>
+  <title>Чланак у архиви: Smenjen Vili Hadžić, imenovan novi pomoćnik gradonačelnika Niša</title>
+  <updated>2025-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/smenjen-vili-hadzic-imenovan-novi-pomocnik-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2025-11-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/3a6a280a</id>
+  <title>Чланак у архиви: Novi pomoćnik gradonačelnika Niša Boban Mančev</title>
+  <updated>2025-06-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-pomocnik-gradonacelnika-nisa-boban-mancev/" />
+  <summary type="text">Датум: 2025-06-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/ae73c796</id>
+  <title>Чланак у архиви: „Kreni-promeni“ traži istragu zbog imenovanja „Rusa“ za pomoćnika gradonačelnika Niša</title>
+  <updated>2025-05-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/kreni-promeni-trazi-istragu-zbog-imenovanja-rusa-za-pomocnika-gradonacelnika-nisa/" />
+  <summary type="text">Датум: 2025-05-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/8eb98591</id>
+  <title>Чланак у архиви: Juče odbornik, danas pomoćnik – „Rus“ imenovan za pomoćnika gradonačelnika</title>
+  <updated>2025-04-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/juce-odbornik-danas-pomocnik-rus-imenovan-za-pomocnika-gradonacelnika/" />
+  <summary type="text">Датум: 2025-04-30. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/3c156d42</id>
+  <title>Чланак у архиви: U kabinetu gradonačelnika Niša zaposlena i novinarka „Kurira“, on nije siguran koje joj je radno mesto</title>
+  <updated>2025-02-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-kabinetu-gradonacelnika-nisa-zaposlena-i-novinarka-kurira-on-nije-siguran-koje-joj-je-radno-mesto/" />
+  <summary type="text">Датум: 2025-02-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26484/322f8285</id>
+  <title>Чланак у архиви: Ko sve radi u kabinetu gradonačelnika Niša – ugovore ima osmoro zaposlenih</title>
+  <updated>2025-01-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ko-sve-radi-u-kabinetu-gradonacelnika-nisa-ugovore-ima-osmoro-zaposlenih/" />
+  <summary type="text">Датум: 2025-01-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

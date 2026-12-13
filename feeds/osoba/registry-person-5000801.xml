@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5000801.xml</id>
+ <title>Досије: Јелена Раковић Радивојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5000801.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5000801" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/aec34acc</id>
+  <title>Функција или улога: Према N1, Скупштина града Ужица није изабрала предложену наследницу Весну Читаковић Ђуришић: добила је 33 гласа, а потребна су била 34.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/uzice-vesna-citakovic-djurisic-nije-izabrana/" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/2aca71b5</id>
+  <title>Нов извор: Ужице данас бира нову градоначелницу</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170083/uzice-bira-novu-gradonacelnicu-kandidatkinja-bivsa-odbojkasica" />
+  <summary type="text">Датум: 2026-11-23. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/2612d8bc</id>
+  <title>Нов извор: Весна Читаковић Ђуришић није изабрана за градоначелницу Ужица</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/uzice-vesna-citakovic-djurisic-nije-izabrana/" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/4db4efb9</id>
+  <title>Функција или улога: Према N1 и Куриру, почетком новембра поднела је оставку на функцију градоначелнице Ужица из здравствених разлога; функције су напустили и њени помоћници. Тачан…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/uzice-vesna-citakovic-djurisic-nije-izabrana/" />
+  <summary type="text">Датум: 2026-11. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/98eb3fe3</id>
+  <title>Чланак у архиви: Skupština grada Užica raspravlja o izboru nove gradonačelnice nakon ostavke Jelene Raković Radivojević, glasanje u toku dana</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/ostavka-jelene-rakovic-radivojevic-uzice-bira-novu-gradonacelnicu/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/5fc347c8</id>
+  <title>Чланак у архиви: UŽICE DANAS BIRA NOVU GRADONAČELNICU: Kandidatkinja SNS je bivša odbojkašica</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/politika/10170083/uzice-bira-novu-gradonacelnicu-kandidatkinja-bivsa-odbojkasica" />
+  <summary type="text">Датум: 2026-11-23. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/502a7f22</id>
+  <title>Чланак у архиви: Užice i dalje bez gradonačelnika: Vesna Čitaković Đurišić nije izabrana na tu funkciju</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sd.rs/vesti/info/uzice-i-dalje-bez-gradonacelnika-vesna-citakovic-durisic-nije-izabrana-na-tu-funkciju-2026-11-23" />
+  <summary type="text">Датум: 2026-11-23. Извор: srbijadanas-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/32199796</id>
+  <title>Чланак у архиви: Vesna Čitaković Đurišić nije izabrana za gradonačelnicu Užica</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/uzice-vesna-citakovic-djurisic-nije-izabrana/" />
+  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/b4795601</id>
+  <title>Функција или улога: Градоначелник / Град Ужице. Именовао: Скупштина града Ужица.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5000801-jelena-rakovic-radivojevic" />
+  <summary type="text">Датум: 2024-07-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/48a74c70</id>
+  <title>Функција или улога: Градоначелник / Град Ужице. Именовао: Скупштина града Ужица.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5000801-jelena-rakovic-radivojevic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5000801/507944b2</id>
+  <title>Нов извор: Имовина и функције: Jelena Raković Radivojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5000801-jelena-rakovic-radivojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

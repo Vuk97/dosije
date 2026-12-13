@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-52613.xml</id>
+ <title>Досије: Едита Стокић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-52613.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-52613" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-52613/920d0270</id>
+  <title>Функција или улога: В.Д. Директора / Клинички центар Војводине. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52613-edita-stokic" />
+  <summary type="text">Датум: 2019-02-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-52613/f0ca1aa1</id>
+  <title>Нов извор: Имовина и функције: Edita Stokić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52613-edita-stokic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-52613/ab3ff973</id>
+  <title>Чланак у архиви: Direktorka Kliničkog Centra Vojvodine se žali na novinare, a na pozive ne odgovara</title>
+  <updated>2020-04-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/direktorka-klinickog-centra-vojvodine-se-zali-na-novinare-a-na-pozive-ne-odgovara/" />
+  <summary type="text">Датум: 2020-04-03. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

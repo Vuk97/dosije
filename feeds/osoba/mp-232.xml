@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/mp-232.xml</id>
+ <title>Досије: Стојановић Зоран</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mp-232.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mp-232" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-232/89f37b04</id>
+  <title>Нов извор: Narodna skupština Republike Srbije | Aktuelni saziv</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/sastav/narodni-poslanici/aktuelni-saziv.00.890.html" />
+  <summary type="text">Датум није наведен. Извор: Narodna skupština Republike Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-232/7bf491c8</id>
+  <title>Нов извор: Narodna skupština Republike Srbije | Poslaničke grupe</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/narodna-skupstina-/sastav/poslanicke-grupe/poslanicke-grupe.154.5006.html" />
+  <summary type="text">Датум није наведен. Извор: Narodna skupština Republike Srbije.</summary>
+ </entry>
+</feed>

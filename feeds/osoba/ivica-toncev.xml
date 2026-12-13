@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/ivica-toncev.xml</id>
+ <title>Досије: Ивица Тончев</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-11T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ivica-toncev.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ivica-toncev" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/e393994c</id>
+  <title>Чланак у архиви: Ko je Rade Basta: Palmin policajac koji je bio za sankcije Rusiji</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/rade-basta-biografija-uhapsen-beogradske-elektrane/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/e9e92226</id>
+  <title>Чланак у архиви: Pobuna u SPS: Dačiću zameraju izborni debakl, traže se ostavke</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/pobuna-u-sps-u-dacicu-zameraju-izborni-debakl-traze-se-ostavke/" />
+  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/baaffc63</id>
+  <title>Чланак у архиви: KAD JE GRCALA MARAKANA, A SADA I ČAIR: Nestanak struje bacio senku na Mozzart Bet Superligu, poznato kada se igra novi duel!</title>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/kad-je-grcala-marakana-a-sada-i-cair-nestanak-struje-bacio-senku-na-mozzart-bet-superligu-poznato-kada-se-igra-novi-duel/" />
+  <summary type="text">Датум: 2026-11-03. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/821cd620</id>
+  <title>Чланак у архиви: CRVENI ALARM NA ČAIRU: Pritisak sa tribina učinio svoje, istorijska garnitura napustila Radnički posle najgoreg starta u poslednjih 15 godina!</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/10/crveni-alarm-na-cairu-pritisak-sa-tribina-ucinio-svoje-istorijska-garnitura-napustila-radnicki-posle-najgoreg-starta-u-poslednjih-15-godina/" />
+  <summary type="text">Датум: 2026-10-29. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/207965e7</id>
+  <title>Нов извор: Ivica Tončev: funkcije i prijave imovine</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22227-ivica-toncev" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/ab6d85b5</id>
+  <title>Чланак у архиви: Kosmajac preminuo od koronavirusa</title>
+  <updated>2020-04-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kosmajac-preminuo-od-koronavirusa/" />
+  <summary type="text">Датум: 2020-04-12. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/326c9d94</id>
+  <title>Чланак у архиви: Odbrana Branka Lazarevića traži da se iz dokaza izuzmu prisluškivani razgovori</title>
+  <updated>2016-02-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/odbrana-branka-lazarevica-trazi-da-se-iz-dokaza-izuzmu-prisluskivani-razgovori/" />
+  <summary type="text">Датум: 2016-02-05. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-toncev/762aa76e</id>
+  <title>Чланак у архиви: Ključni događaji u vezi sa kriminalom i korupcijom u 2015.</title>
+  <updated>2015-12-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/kljucni-dogadaji-u-vezi-sa-kriminalom-i-korupcijom-u-2015/" />
+  <summary type="text">Датум: 2015-12-31. Извор: krik-newsroom.</summary>
+ </entry>
+</feed>

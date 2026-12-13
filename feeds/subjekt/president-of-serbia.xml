@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/president-of-serbia.xml</id>
+ <title>Досије: Председник Републике Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/president-of-serbia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/president-of-serbia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/8ecf6c27</id>
+  <title>Чланак у архиви: Radićemo četiri dana za istu platu?! Ideja o kraćoj nedelji podelila Srbiju: Evo šta kažu stručnjaci i kako je u Evropi</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kurir.rs/vesti/drustvo/10165355/cetvorodnevna-radna-nedelja-da-li-je-moguca-u-srbiji" />
+  <summary type="text">Датум: 2026-11-21. Извор: platform-kurir.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/5753f29f</id>
+  <title>Чланак у архиви: Menjali i propise da bi se uselili, sada moraju da idu iz državnih vila: Gde će Brnabić, Nikolić i Vučić</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/menjali-i-propise-da-bi-se-uselili-sada-moraju-da-idu-iz-drzavnih-vila-gde-ce-brnabic-nikolic-i-vucic/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/6db0deea</id>
+  <title>Чланак у архиви: Konstitutivna sednica Narodne skupštine</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/konstitutivna-sednica-narodne-skupstine-2/" />
+  <summary type="text">Датум: 2026-11-17. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/8ab5bc46</id>
+  <title>Нов извор: На челу Србије</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.predsednik.rs/predsednik/na-celu-srbije" />
+  <summary type="text">Датум није наведен. Извор: Председник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/714197ae</id>
+  <title>Чланак у архиви: ODGOVOR NA SVE LAŽI: Vučić podsetio na fabrikovane slučajeve kojima je pokušano rušenje stabilnosti Srbije</title>
+  <updated>2026-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/odgovor-na-sve-lazi-vucic-podsetio-na-fabrikovane-slucajeve-kojima-je-pokusano-rusenje-stabilnosti-srbije/" />
+  <summary type="text">Датум: 2026-09-17. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/64c655df</id>
+  <title>Чланак у архиви: Drastično padaju cene: Ovo je detaljan spisak proizvoda koji će biti na sniženju</title>
+  <updated>2025-08-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://informer.rs/drustvo/vesti/1046789/proizvodi-snizenje-srbija" />
+  <summary type="text">Датум: 2025-08-27. Извор: informer-online.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/president-of-serbia/ff002584</id>
+  <title>Чланак у архиви: Suspendovanje pravnog sistema i javnog interesa: Slučaj Linglong</title>
+  <updated>2021-12-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://lmd.nedeljnik.rs/2021/12/suspendovanje-pravnog-sistema-i-javnog-interesa-slucaj-linglong.html" />
+  <summary type="text">Датум: 2021-12-01. Извор: nedeljnik.</summary>
+ </entry>
+</feed>

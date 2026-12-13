@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-26232.xml</id>
+ <title>Досије: Драган Гламочић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-26232.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-26232" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/5acc37f5</id>
+  <title>Функција или улога: Члан управног одбора / Фонд за развој Републике Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26232-dragan-glamocic" />
+  <summary type="text">Датум: 2025-05-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/9876265f</id>
+  <title>Функција или улога: Министар / Министарство пољопривреде, шумарства и водопривреде. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26232-dragan-glamocic" />
+  <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/a9272da9</id>
+  <title>Функција или улога: Саветник Председника / Генерални секретаријат Председника Републике. Именовао: Председник Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26232-dragan-glamocic" />
+  <summary type="text">Датум: 2024-06-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/19a70429</id>
+  <title>Функција или улога: Председник управног одбора / Институт за низијско шумарство и животну средину, Нови Сад. Именовао: Покрајинска Влада АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26232-dragan-glamocic" />
+  <summary type="text">Датум: 2023-06-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/76c80d41</id>
+  <title>Нов извор: Имовина и функције: Dragan Glamočić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26232-dragan-glamocic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/1a630e54</id>
+  <title>Чланак у архиви: Olakšano putovanje sa ljubimcima: Ukida se obavezan test na besnilo za ulazak u zemlje EU</title>
+  <updated>2026-06-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/olaksano-putovanje-sa-ljubimcima-ukida-se-obavezan-test-na-besnilo-za-ulazak-u-zemlje-eu/" />
+  <summary type="text">Датум: 2026-06-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/2821bc2d</id>
+  <title>Чланак у архиви: CINS Info kviz #113 - 20.2.2026.</title>
+  <updated>2026-02-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-113-20-2-2026/" />
+  <summary type="text">Датум: 2026-02-19. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/1b2531d9</id>
+  <title>Чланак у архиви: Brana i akumulacija „Selova“ – gradnja počela pre 39 godina, nadležni najavljuju završetak za 2030. godinu</title>
+  <updated>2025-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/brana-i-akumulacija-selova-gradnja-pocela-pre-39-godina-nadlezni-najavljuju-zavrsetak-za-2030-godinu/" />
+  <summary type="text">Датум: 2025-10-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/0cfe2740</id>
+  <title>Чланак у архиви: Ministar i direktor „Srbijavoda“ obećavaju moderan sistem vodosnabdevanja, a jug Srbije godinama žedan</title>
+  <updated>2025-10-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ministar-i-direktor-srbijavoda-obecavaju-moderan-sistem-vodosnabdevanja-a-jug-srbije-godinama-zedan/" />
+  <summary type="text">Датум: 2025-10-02. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/1f59dd9d</id>
+  <title>Чланак у архиви: U Vranju u četvrtak protest solidarnosti sa vojvođanskim poljoprivrednicima</title>
+  <updated>2025-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-vranju-u-cetvrtak-protest-solidarnosti-sa-vojvodjanskim-poljoprivrednicima/" />
+  <summary type="text">Датум: 2025-09-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/aeb58b47</id>
+  <title>Чланак у архиви: Stigle cisterne na Suvu planinu – Ministarstvo reagovalo, ali apeluje na vlasnike da planiraju unapred</title>
+  <updated>2025-08-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/stigle-cisterne-na-suvoj-planini-ministarstvo-reagovalo-ali-apeluje-na-vlasnike-da-planiraju-unapred/" />
+  <summary type="text">Датум: 2025-08-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-26232/f7f9ef77</id>
+  <title>Чланак у архиви: Stigle cisterne sa vodom na Suvu planinu, stočari traže trajno rešenje</title>
+  <updated>2025-07-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/stigle-cisterne-sa-vodom-na-suvu-planinu-stocari-traze-trajno-resenje/" />
+  <summary type="text">Датум: 2025-07-16. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

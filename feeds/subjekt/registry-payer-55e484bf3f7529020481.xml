@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-55e484bf3f7529020481.xml</id>
+ <title>Досије: Гимназија Пирот</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-55e484bf3f7529020481.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-55e484bf3f7529020481" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-55e484bf3f7529020481/57d2ffcf</id>
+  <title>Нов извор: Имовина и функције: Vladica Tošić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54107-vladica-tosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-55e484bf3f7529020481/11eeba82</id>
+  <title>Чланак у архиви: Gimnazija u Pirotu dobila sportsko odeljenje</title>
+  <updated>2026-04-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gimnazija-u-pirotu-dobila-sportsko-odeljenje/" />
+  <summary type="text">Датум: 2026-04-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-55e484bf3f7529020481/e19b7ddf</id>
+  <title>Чланак у архиви: U Gimnaziji Pirot većina nastavnika obustavlja nastavu</title>
+  <updated>2025-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/u-gimnaziji-pirot-vecina-nastavnika-obustavlja-nastavu/" />
+  <summary type="text">Датум: 2025-02-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

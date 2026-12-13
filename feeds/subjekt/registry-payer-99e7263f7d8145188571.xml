@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-99e7263f7d8145188571.xml</id>
+ <title>Досије: Општина Нишка Бања</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-99e7263f7d8145188571.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-99e7263f7d8145188571" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/cdaf7cfc</id>
+  <title>Нов извор: Имовина и функције: Saša Đorđević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11079-sasa-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/44a5aaf5</id>
+  <title>Нов извор: Имовина и функције: Dragić Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11036-dragic-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/b6a42104</id>
+  <title>Чланак у архиви: Na Dačićevoj listi 49 južnjaka – Novica Tončev najbolje rangiran</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-dacicevoj-listi-49-juznjaka-novica-toncev-najbolje-rangiran/" />
+  <summary type="text">Датум: 2026-09-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/94f87b7f</id>
+  <title>Чланак у архиви: POŽARI U SRBIJI: Suva planina i dalje gori, vatra ponovo buknula u Deliblatskoj peščari</title>
+  <updated>2026-09-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/09/pozari-u-srbiji-suva-planina-i-dalje-gori-vatra-ponovo-buknula-u-deliblatskoj-pescari/" />
+  <summary type="text">Датум: 2026-09-07. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/72f5111b</id>
+  <title>Чланак у архиви: Niške opštine hitno zasedaju – traži se mišljenje na predlog Generalnog urbanističkog plana</title>
+  <updated>2026-09-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niske-opstine-hitno-zasedaju-trazi-se-misljenje-na-predlog-generalnog-urbanistickog-plana/" />
+  <summary type="text">Датум: 2026-09-01. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/9e06075f</id>
+  <title>Чланак у архиви: Keba za Svetog Iliju u Niškoj Banji za oko 3.800 evra</title>
+  <updated>2026-07-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/keba-za-svetog-iliju-u-niskoj-banji-za-oko-3-800-evra/" />
+  <summary type="text">Датум: 2026-07-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/fb94e1f2</id>
+  <title>Чланак у архиви: Javne prezentacije Generalnog urbanističkog plana Niša zakazane za sledeću nedelju</title>
+  <updated>2026-07-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/javne-prezentacije-generalnog-urbanistickog-plana-nisa-zakazane-za-sledecu-nedelju/" />
+  <summary type="text">Датум: 2026-07-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/19c2c0a6</id>
+  <title>Чланак у архиви: Srbija Centar: Opština Niška Banja hitno da objavi ko je odgovoran za nepravilnosti u IPA projektu</title>
+  <updated>2026-07-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/srbija-centar-opstina-niska-banja-hitno-da-objavi-ko-je-odgovoran-za-nepravilnosti-u-ipa-projektu/" />
+  <summary type="text">Датум: 2026-07-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/09a3d023</id>
+  <title>Чланак у архиви: Niška Banja mora da plati više od 112.000 evra zbog nepravilnosti u IPA projektu – Grad Niš „uskače“ novcem građana</title>
+  <updated>2026-07-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/niska-banja-mora-da-plati-vise-od-112-000-evra-zbog-nepravilnosti-u-ipa-projektu-grad-nis-uskace-novcem-gradjana/" />
+  <summary type="text">Датум: 2026-07-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/938d4ad5</id>
+  <title>Чланак у архиви: Sajam cveća na otvorenom na šetalištu u Niškoj Banji</title>
+  <updated>2026-06-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sajam-cveca-na-otvorenom-na-setalistu-u-niskoj-banji/" />
+  <summary type="text">Датум: 2026-06-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/e5102624</id>
+  <title>Чланак у архиви: Sednica Skupštine Niša u sredu – pred odbornicima 46 tačaka, od budžeta do festivala</title>
+  <updated>2026-06-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/sednica-skupstine-nisa-u-sredu-pred-odbornicima-46-tacaka-od-budzeta-do-festivala/" />
+  <summary type="text">Датум: 2026-06-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/5aab3a76</id>
+  <title>Чланак у архиви: Novi letnjikovci, mobilijari i teretane na otvorenom u Niškoj Banji</title>
+  <updated>2026-05-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/novi-letnjikovci-mobilijari-i-teretane-na-otvorenom-u-niskoj-banji/" />
+  <summary type="text">Датум: 2026-05-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/aae1df36</id>
+  <title>Чланак у архиви: Zbog nadvožnjaka kod obilaznice, parka i parkinga u Panteleju menja se planska dokumentacija, javni uvid u toku</title>
+  <updated>2026-04-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zbog-nadvoznjaka-kod-obilaznice-parka-i-parkinga-u-panteleju-menja-se-planska-dokumentacija-javni-uvid-u-toku/" />
+  <summary type="text">Датум: 2026-04-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/3a94808e</id>
+  <title>Чланак у архиви: Gradsko veće Niša traži izmenu kriterijuma da učenici ne smeju biti uskraćeni za nagrade zbog prebivališta</title>
+  <updated>2026-02-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gradsko-vece-nisa-trazi-izmenu-kriterijuma-da-ucenici-ne-smeju-biti-uskraceni-za-nagrade-zbog-prebivalista/" />
+  <summary type="text">Датум: 2026-02-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/b25c1a6e</id>
+  <title>Чланак у архиви: Zbog pada na ledu operisano 15 osoba u niškom Kliničkom centru</title>
+  <updated>2026-01-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/zbog-pada-na-ledu-za-vikend-operisano-15-osoba-u-niskom-klinickom-centru/" />
+  <summary type="text">Датум: 2026-01-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/1921c6e2</id>
+  <title>Чланак у архиви: Vo na ražnju, „Transformersi“ i kuvano vino, rakija i čaj na „Danu porodice“ u Niškoj Banji</title>
+  <updated>2026-01-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/vo-na-raznju-transformersi-i-kuvano-vino-rakija-i-caj-na-danu-porodice-u-niskoj-banji/" />
+  <summary type="text">Датум: 2026-01-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/0f1ff3f5</id>
+  <title>Чланак у архиви: Plivanje za Časni krst i ove godine na Nišavi u naselju Ženeva, prijave do 12. januara</title>
+  <updated>2026-01-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/plivanje-za-casni-krst-i-ove-godine-na-nisavi-u-naselju-zeneva-prijave-do-12-januara/" />
+  <summary type="text">Датум: 2026-01-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/ee414f59</id>
+  <title>Чланак у архиви: Od stadiona „Čair“ do Gimnastičkog centra: Grad Niš menja prioritete, ali ne i praksu prenošenja „večitih problema“</title>
+  <updated>2025-12-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/od-stadiona-cair-do-gimnastickog-centra-grad-nis-menja-prioritete-ali-ne-i-praksu-prenosenja-vecitih-problema/" />
+  <summary type="text">Датум: 2025-12-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/74fe645a</id>
+  <title>Чланак у архиви: Sednica niške Skupštine naredne nedelje – odbornici o budžetu i programu infrastrukture</title>
+  <updated>2025-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sednica-niske-skupstine-naredne-nedelje-odbornici-o-budzetu-i-statusu-roditelj-negovatelj/" />
+  <summary type="text">Датум: 2025-12-12. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/84baec72</id>
+  <title>Чланак у архиви: Uspon na Crni kamen – simbolični početak nove planinarske sezone „Preslapa“ iz Niša</title>
+  <updated>2025-09-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/uspon-na-crni-kamen-simbolicni-pocetak-nove-planinarske-sezone-preslapa-iz-nisa/" />
+  <summary type="text">Датум: 2025-09-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/82591fcf</id>
+  <title>Чланак у архиви: Preminuo odbornik opozicije u skupštinama Niša i Niške Banje</title>
+  <updated>2025-08-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/preminuo-odbornik-opozicije-u-skupstinama-nisa-i-niske-banje/" />
+  <summary type="text">Датум: 2025-08-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/bc703f79</id>
+  <title>Чланак у архиви: Prskanje protiv ambrozije kod Elektronske industrije i Niške Banje</title>
+  <updated>2025-08-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prskanje-protiv-ambrozije-kod-elektronske-industrije-i-niske-banje/" />
+  <summary type="text">Датум: 2025-08-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/cc44a7f8</id>
+  <title>Чланак у архиви: Viteške borbe i srednjovekovno oružje u subotu u Niškoj Banji</title>
+  <updated>2025-07-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/viteske-borbe-i-srednjovekovno-oruzje-u-subotu-u-niskoj-banji/" />
+  <summary type="text">Датум: 2025-07-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/e4e25443</id>
+  <title>Чланак у архиви: Ulice u Nišu prohodne, poledica stvara probleme u planinskim selima</title>
+  <updated>2025-02-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ulice-u-nisu-prohodne-poledica-stvara-probleme-u-planinskim-selima/" />
+  <summary type="text">Датум: 2025-02-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-99e7263f7d8145188571/09c7a183</id>
+  <title>Чланак у архиви: Izbor direktora i programi rada preduzeća na sednici niške Skupštine zakazanoj za četvrtak</title>
+  <updated>2024-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izbor-direktora-i-programi-rada-preduzeca-na-sednici-niske-skupstine-zakazanoj-za-cetvrtak/" />
+  <summary type="text">Датум: 2024-12-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

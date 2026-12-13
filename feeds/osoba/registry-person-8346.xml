@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-8346.xml</id>
+ <title>Досије: Дејан Гарић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-8346.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-8346" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-8346/3a9e214e</id>
+  <title>Функција или улога: Судија / Виши суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8346-dejan-garic" />
+  <summary type="text">Датум: 2024-11-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-8346/f610cf46</id>
+  <title>Функција или улога: Судија / Други основни суд у Београду. Именовао: Високи савет судства.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8346-dejan-garic" />
+  <summary type="text">Датум: 2014-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-8346/94ce052d</id>
+  <title>Нов извор: Имовина и функције: Dejan Garić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8346-dejan-garic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-8346/4498adad</id>
+  <title>Чланак у архиви: Beskrajni procesi za krivična dela: Suđenje Miri Marković 50 puta odlagano tokom 13 godina</title>
+  <updated>2016-06-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/beskrajni-procesi-za-krivicna-dela-sudjenje-miri-markovic-50-puta-odlagano-tokom-13-godina/" />
+  <summary type="text">Датум: 2016-06-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

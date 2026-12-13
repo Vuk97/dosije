@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-863cff5393a76f02a9cd.xml</id>
+ <title>Досије: Институт за филозофију и друштвену теорију</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-863cff5393a76f02a9cd.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-863cff5393a76f02a9cd" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/e83dbacc</id>
+  <title>Нов извор: Имовина и функције: Milivoj Bešlin</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36115-milivoj-beslin" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/24d216d7</id>
+  <title>Нов извор: Имовина и функције: Dragan Mitrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36312-dragan-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/8e601d74</id>
+  <title>Нов извор: Имовина и функције: Vojin Rakić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/12179-vojin-rakic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/6bd6a069</id>
+  <title>Чланак у архиви: Vujo Ilić, politikolog: Do izbora će doći uz nastavak pritiska</title>
+  <updated>2025-05-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/vujo-ilic-politikolog-do-izbora-ce-doci-uz-nastavak-pritiska/" />
+  <summary type="text">Датум: 2025-05-17. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/b1418ad9</id>
+  <title>Чланак у архиви: Luka Glušac: Nema sistemskih rešenja nakon majskih tragedija u Ribnikaru, Duboni i Malom Orašju</title>
+  <updated>2024-05-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/luka-glusac-nema-sistemskih-resenja-nakon-majskih-tragedija-u-ribnikaru-duboni-i-malom-orasju/" />
+  <summary type="text">Датум: 2024-05-15. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-863cff5393a76f02a9cd/283e11e8</id>
+  <title>Чланак у архиви: Oformljena Mreža akademske solidarnosti i angažovanosti – MASA</title>
+  <updated>2019-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/oformljena-mreza-akademske-solidarnosti-i-angazovanosti/" />
+  <summary type="text">Датум: 2019-09-17. Извор: masina-newsroom.</summary>
+ </entry>
+</feed>

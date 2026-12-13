@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3c68da3f6edfbf52415a.xml</id>
+ <title>Досије: Основна школа "Јован Поповић"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-3c68da3f6edfbf52415a.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-3c68da3f6edfbf52415a" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3c68da3f6edfbf52415a/b72dc35c</id>
+  <title>Чланак у архиви: Kikindski osnovci u klupama od ponedeljka: 302 đaka bila na onlajn nastavi kad je otpao malter sa plafona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436988-kikindski-osnovci-u-klupama-od-ponedeljka-302-djaka-bila-na-onlajn-nastavi-kad-je-otpao-malter-sa-plafona" />
+  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3c68da3f6edfbf52415a/0cc21288</id>
+  <title>Нов извор: Имовина и функције: Rade Milić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31028-rade-milic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-3c68da3f6edfbf52415a/905a634c</id>
+  <title>Чланак у архиви: U većini gimnazija bez nastave, u ostalim školama skraćeni časovi</title>
+  <updated>2025-01-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/u-vecini-gimnazija-bez-nastave-u-ostalim-skolama-skraceni-casovi/" />
+  <summary type="text">Датум: 2025-01-29. Извор: nova-rs.</summary>
+ </entry>
+</feed>

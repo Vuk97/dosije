@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-14b725375e619f7b5365.xml</id>
+ <title>Досије: Казнено поправни завод у Сремској Митровици</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-09T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-14b725375e619f7b5365.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-14b725375e619f7b5365" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-14b725375e619f7b5365/c344088f</id>
+  <title>Чланак у архиви: GDE MOŽETE DA DATE KRV U VOJVODINI: Objavljen raspored akcija od 9. do 14. novembra, evo svih lokacija</title>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/gde-mozete-da-date-krv-u-vojvodini-objavljen-raspored-akcija-od-9-do-14-novembra-evo-svih-lokacija/" />
+  <summary type="text">Датум: 2026-11-09. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-14b725375e619f7b5365/4ee9a4ae</id>
+  <title>Нов извор: Имовина и функције: Slaviša Lazanski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/45164-slavisa-lazanski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-14b725375e619f7b5365/e1fcfb31</id>
+  <title>Нов извор: Имовина и функције: Nenad Vukmir</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25075-nenad-vukmir" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-14b725375e619f7b5365/0605ca96</id>
+  <title>Нов извор: Имовина и функције: Mirjana Pjevac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25320-mirjana-pjevac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

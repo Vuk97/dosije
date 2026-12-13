@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ffdc9761ec558ac5171d.xml</id>
+ <title>Досије: Управа за ветерину</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ffdc9761ec558ac5171d.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-ffdc9761ec558ac5171d" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/d03f092d</id>
+  <title>Чланак у архиви: Saobraćajna policija dronovima snimala kamione, otkriveno 5.924 prekršaja u Srbiji</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130059/mup-dronovima-kontrolisao-kamione-za-pet-dana-otkriveno-skoro-6000-prekrsaja" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/af7b61f3</id>
+  <title>Чланак у архиви: U Srbiji sutra hladno jutro, posle podne jače naoblačenje s kišom</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130049/vremenska-prognoza-posle-hladnog-jutra-stizu-kisa-i-pad-temperature-sirom-srbije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/a920285b</id>
+  <title>Чланак у архиви: VJT u Beogradu neće uložiti žalbu na odbijajuću presudu protiv optuženih za pozivanje na nasilnu promenu uređenja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130046/tuzilastvo-objasnjava-odustajanje-od-optuzbe-protiv-devetoro-okrivljenih-u-beogradu" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/5c987b9b</id>
+  <title>Чланак у архиви: Eparhija upozorava: Novi zakon na KiM mogao bi da ugrozi prava SPC i zaštitu svetinja</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130054/eparhija-rasko-prizrenska-zabrinuta-zbog-novih-ovlascenja-inspektorata-za-kulturno-naslede" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/4323d7f1</id>
+  <title>Чланак у архиви: Beogradski polumaraton: Velike izmene saobraćaja i javnog prevoza u nedelju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130048/beogradski-polumaraton-2026-zatvaraju-se-ulice-menjaju-se-trase-gradskih-linija" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/26b68a79</id>
+  <title>Чланак у архиви: Šapićev advokat o optužnom predlogu: Tužilac nije saslušao ključnog svedoka koji je bio udaljen dva metra</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130060/prelic-o-slucaju-sapic-tuzilac-je-radio-po-diktatu-politicke-organizacije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/fcafe93d</id>
+  <title>Чланак у архиви: Grad i tri naselja u Srbiji proglašeni zaraženim područjem: Na pijacama uvedene posebne mere</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130005/atipicna-kuga-zivine-u-srbiji-uvedene-posebne-mere-na-pijacama" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/c5364faa</id>
+  <title>Чланак у архиви: Kuga živine u Jagodini: Zabranjena prodaja žive živine</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/biznis/vesti/784545/ministarstvo-poljoprivrede-zarazne-bolesti-zivina" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/8e350852</id>
+  <title>Чланак у архиви: Atipična kuga živine u Jagodini: Zabranjena prodaja na pijacama</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/vesti/svet/17063797/atipicna-kuga-zivine-u-jagodini-zabranjena-prodaja-na-pijacama.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/85fc665b</id>
+  <title>Чланак у архиви: Афричка куга свиња стигла у шумадијска села</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804430/africka-kuga-svinja-stigla-u-sumadijska-sela" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/79b75d44</id>
+  <title>Чланак у архиви: Kuga živine u Jagodini - na ulazima i izlazima sa pijaca postavljene dezinfekcione barijere</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/kuga-zivine-u-jagodini-na-ulazima-i-izlazima-sa-pijaca-postavljene-dezinfekcione-barijere/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/2ed425a9</id>
+  <title>Чланак у архиви: Jagodina i tri okolna sela proglašeni zaraženim područjem: Zabranjena prodaja žive živine zbog atipične kuge</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/jagodina-i-tri-okolna-sela-proglaseni-zarazenim-podrucjem-zabranjena-prodaja-zive-zivine-zbog-atipicne-kuge" />
+  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/1a92fa27</id>
+  <title>Чланак у архиви: Na jučerašnjem suđenju za ubistvo dvogodišnje Danke: Optuženi izneli nove tvrdnje o događajima nakon nestanka devojčice</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129938/sta-su-optuzeni-juce-rekli-na-sudenju-za-ubistvo-danke-ilic" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/40fce1d7</id>
+  <title>Чланак у архиви: Upozorenje za celu Srbiju: Večeras snažno pogoršanje vremena, najjači udari u ovim delovima zemlje</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129809/rhmz-upalio-crveni-meteoalarm-gradane-veceras-ocekuje-opasno-vreme" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/1e12cfd1</id>
+  <title>Чланак у архиви: Međunarodni dan muškaraca: Više od 50 odsto zaposlenih muškaraca u Srbiji doživelo sagorevanje na poslu</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129836/muskarci-u-srbiji-rade-do-sagorevanja-vise-od-polovine-strahuje-za-svoje-zdravlje" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/ab308d04</id>
+  <title>Нов извор: Имовина и функције: Dejan Bugarski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31374-dejan-bugarski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/3f2de597</id>
+  <title>Нов извор: Имовина и функције: Miodrag Petrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38916-miodrag-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/7fa06f02</id>
+  <title>Нов извор: Имовина и функције: Goran Milošev</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3579-goran-milosev" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/1a630e54</id>
+  <title>Чланак у архиви: Olakšano putovanje sa ljubimcima: Ukida se obavezan test na besnilo za ulazak u zemlje EU</title>
+  <updated>2026-06-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/olaksano-putovanje-sa-ljubimcima-ukida-se-obavezan-test-na-besnilo-za-ulazak-u-zemlje-eu/" />
+  <summary type="text">Датум: 2026-06-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/c33667d8</id>
+  <title>Чланак у архиви: Prokupački „Vodovod“ počeo da odvozi pse u sporno prihvatilište – meštani sela peticijom traže hitno zatvaranje azila</title>
+  <updated>2025-08-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/prokupacki-vodovod-poceo-da-odvozi-pse-u-spornom-prihvatilistu-mestani-sela-peticijom-traze-hitno-zatvaranje-azila/" />
+  <summary type="text">Датум: 2025-08-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/5fcdd5f3</id>
+  <title>Чланак у архиви: Potvrđena zarazna bolest plavog jezika na dva gazdinstva u Bosilegradu</title>
+  <updated>2025-07-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/potvrdjena-zarazna-bolest-plavog-jezika-na-dva-gazdinstva-u-bosilegradu/" />
+  <summary type="text">Датум: 2025-07-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/bfd0e0b8</id>
+  <title>Чланак у архиви: Novi tender za zbrinjavanje pasa u Prokuplju — ovog puta bez unapred određene cene</title>
+  <updated>2025-06-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/novi-tender-za-zbrinjavanje-pasa-u-prokuplju-ovog-puta-bez-unapred-odredjene-cene/" />
+  <summary type="text">Датум: 2025-06-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/3071f047</id>
+  <title>Чланак у архиви: Prokupački Vodovod raspisao nabavku za zbrinjavanje napuštenih pasa</title>
+  <updated>2025-05-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prokupacki-vodovod-raspisao-nabavku-za-zbrinjavanje-napustenih-pasa/" />
+  <summary type="text">Датум: 2025-05-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/0cf1f0a6</id>
+  <title>Чланак у архиви: Poziv na protest za dobrobit životinja - Vitraž</title>
+  <updated>2025-05-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://vitraz.net/poziv-na-protest-za-dobrobit-zivotinja/" />
+  <summary type="text">Датум: 2025-05-06. Извор: vitraz-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/cd400372</id>
+  <title>Чланак у архиви: DRI: Uprava za veterinu mesecima nije pratila bezbednost hrane, ne znaju ni gde je 17.000 pasoša za kućne ljubimce</title>
+  <updated>2024-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/dri-uprava-za-veterinu-mesecima-nije-pratila-bezbednost-hrane-ne-znaju-gde-je-17-000-pasosa-za-kucne-ljubimce/" />
+  <summary type="text">Датум: 2024-12-21. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffdc9761ec558ac5171d/ea32d7fd</id>
+  <title>Чланак у архиви: U obračunu države sa Darkom Šarićem najviše ispaštaju radnici</title>
+  <updated>2013-07-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/u-obracunu-drzave-sa-darkom-saricem-najvise-ispastaju-radnici/" />
+  <summary type="text">Датум: 2013-07-25. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

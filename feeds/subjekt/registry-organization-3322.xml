@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3322.xml</id>
+ <title>Досије: Музеј савремене уметности</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-17T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3322.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3322" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/b2a71e2c</id>
+  <title>Чланак у архиви: Moć hiperrealizma</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/izlozba-korporealnost-u-msub/" />
+  <summary type="text">Датум: 2026-11-17. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/3e1c3670</id>
+  <title>Чланак у архиви: Bezvremena drskost duha</title>
+  <updated>2026-11-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/kultura-radar/izlozba-predraga-pede-neskovica/" />
+  <summary type="text">Датум: 2026-11-10. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/ae7e3615</id>
+  <title>Нов извор: Имовина и функције: Jelena Medaković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52334-jelena-medakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/875d890f</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Obradović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34174-aleksandra-obradovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/580a94d0</id>
+  <title>Нов извор: Имовина и функције: Viktor Kiš</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57019-viktor-kis" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/44f278af</id>
+  <title>Нов извор: Имовина и функције: Snežana Netković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037354-snezana-netkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/41cf570c</id>
+  <title>Нов извор: Имовина и функције: Mileta Poštić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41258-mileta-postic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/e6ea7c87</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Mladenović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29536-aleksandar-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/d881a6ce</id>
+  <title>Нов извор: Имовина и функције: Mirjana Mirosavić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/844-mirjana-mirosavic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3322/72887efe</id>
+  <title>Чланак у архиви: Sad je sve na kandidatima Studentske liste</title>
+  <updated>2026-10-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/kolumna/jasmina-lukac/sad-je-sve-na-kandidatima-studentske-liste/" />
+  <summary type="text">Датум: 2026-10-20. Извор: danas-newspaper.</summary>
+ </entry>
+</feed>

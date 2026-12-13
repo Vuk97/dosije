@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3412.xml</id>
+ <title>Досије: Позориште "Бошко Буха"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-14T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3412.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3412" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3412/2056318b</id>
+  <title>Чланак у архиви: Kad „Pepeljuga“ slavi rođendan - Vreme</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/kultura/kad-pepeljuga-slavi-rodjendan/" />
+  <summary type="text">Датум: 2026-11-14. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3412/b259b02d</id>
+  <title>Нов извор: Имовина и функције: Jovana Petronijević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021030-jovana-petronijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3412/07c25a6a</id>
+  <title>Нов извор: Имовина и функције: Maša Mihailović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/1779-masa-mihailovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3412/bac21424</id>
+  <title>Чланак у архиви: Радови на реконструкцији Позоришта „Бошко Буха" теку по плану</title>
+  <updated>2024-09-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/magazin/kultura/vesti/5532918/radovi-na-rekonstrukciji-pozorista-bosko-buha-teku-po-planu.html" />
+  <summary type="text">Датум: 2024-09-17. Извор: rts-public-service.</summary>
+ </entry>
+</feed>

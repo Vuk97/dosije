@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-856e1d368699483249c3.xml</id>
+ <title>Досије: Медицинска школа "Др Алекса Савић"</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-856e1d368699483249c3.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-856e1d368699483249c3" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/37887e41</id>
+  <title>Нов извор: Имовина и функције: Aca Vučurović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51850-aca-vucurovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/780bcc92</id>
+  <title>Чланак у архиви: Nakon Vučićeve „pretnje da više neće raditi“, Tončev „dobrovoljno“ o svom trošku sanira fasadu Gimnazije u Prokuplju</title>
+  <updated>2026-09-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nakon-vuciceve-pretnje-da-vise-nece-raditi-toncev-dobrovoljno-o-svom-trosku-sanira-fasadu-gimnazije-u-prokuplju/" />
+  <summary type="text">Датум: 2026-09-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/2d1ce9ca</id>
+  <title>Чланак у архиви: „Tončev gradnja ipak sanira fasadu Gimnazije u Prokuplju, 227 dana nakon obrušavanja</title>
+  <updated>2026-09-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/toncev-gradnja-ipak-sanira-fasadu-gimnazije-u-prokuplju-227-dana-nakon-obrusavanja/" />
+  <summary type="text">Датум: 2026-09-10. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/46d4ca5d</id>
+  <title>Чланак у архиви: Nagrađeni učenici iz Prokuplja, Grad za priznanja izdvojio 908.000 dinara</title>
+  <updated>2026-06-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nagradjeni-ucenici-iz-prokuplja-grad-za-priznanja-izdvojio-908-000-dinara/" />
+  <summary type="text">Датум: 2026-06-29. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/6464d5ed</id>
+  <title>Чланак у архиви: SSP: Nepravilnosti u rekonstrukciji Gimnazije u Prokuplju – skuplji radovi, sporan nadzor, otpala fasada</title>
+  <updated>2026-02-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/ssp-nepravilnosti-u-rekonstrukciji-gimnazije-u-prokuplju-skuplji-radovi-sporan-nadzor-otpala-fasada/" />
+  <summary type="text">Датум: 2026-02-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/0a15908e</id>
+  <title>Чланак у архиви: Radnici „Tončev gradnje“ saniraju zgradu Gimnazije u Prokuplju sa koje je otpao deo fasade</title>
+  <updated>2026-01-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/radnici-toncev-gradnje-saniraju-zgradu-gimnazije-u-prokuplju-sa-koje-je-otpao-deo-fasade/" />
+  <summary type="text">Датум: 2026-01-28. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/520739b3</id>
+  <title>Чланак у архиви: Protest građana i studenata zbog obrušavanja fasade Gimnazije, reagovali izvođač i tužilaštvo</title>
+  <updated>2026-01-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/protest-gradjana-i-studenata-zbog-obrusavanja-fasade-gimnazije-reagovali-izvodjac-i-tuzilastvo/" />
+  <summary type="text">Датум: 2026-01-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-856e1d368699483249c3/ae414656</id>
+  <title>Чланак у архиви: Južnjački srednjoškolci se takmičili idejama i proizvodima kako da pomognu penzionerima</title>
+  <updated>2025-09-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/juznjacki-srednjoskolci-se-takmicili-idejama-i-proizvodima-kako-da-pomognu-penzionerima/" />
+  <summary type="text">Датум: 2025-09-26. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4431.xml</id>
+ <title>Досије: Град Зајечар</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4431.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4431" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/e95fc6cb</id>
+  <title>Нов извор: Имовина и функције: Rodoljub Mitrović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037017-rodoljub-mitrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/ba481dfa</id>
+  <title>Нов извор: Имовина и функције: Elena Matković (Petrović)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5010912-elena-matkovic-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/af32d1e7</id>
+  <title>Нов извор: Имовина и функције: Milan Stanković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31366-milan-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/6819f2e3</id>
+  <title>Нов извор: Имовина и функције: Dušan Vrućkić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5037606-dusan-vruckic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/65874def</id>
+  <title>Нов извор: Имовина и функције: Nenad Dinulović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34839-nenad-dinulovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/18501d94</id>
+  <title>Нов извор: Имовина и функције: Vukašin Lakićević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43674-vukasin-lakicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/11525126</id>
+  <title>Нов извор: Имовина и функције: Selena Stojanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43669-selena-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/09616849</id>
+  <title>Нов извор: Имовина и функције: Saša Ivanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39452-sasa-ivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/96f33763</id>
+  <title>Нов извор: Имовина и функције: Boško Ničić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/418-bosko-nicic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/811ccb8a</id>
+  <title>Нов извор: Имовина и функције: Vladimir Videnović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10139-vladimir-videnovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/68c37a09</id>
+  <title>Нов извор: Имовина и функције: Boban Kostić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26210-boban-kostic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/37fa628f</id>
+  <title>Нов извор: Имовина и функције: Gordana Ognjanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4249-gordana-ognjanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/32b000f2</id>
+  <title>Нов извор: Имовина и функције: Vesna Stanković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26185-vesna-stankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/72265d1d</id>
+  <title>Чланак у архиви: Izabrani projektanti za rekonstrukciju i dogradnju Narodnog pozorišta Zoran Radmilović u Zaječaru</title>
+  <updated>2026-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/izabrani-projektanti-za-rekonstrukciju-i-dogradnju-narodnog-pozorista-zoran-radmilovic-u-zajecaru-40833" />
+  <summary type="text">Датум: 2026-10-09. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/2fb9dcd5</id>
+  <title>Чланак у архиви: Lokalni akcioni plan za unaprеđivanjе položaja žеna i rodnе ravnopravnosti grada Zajеčara: RADIONICA "ZNANjE ZA SAMOPOUZDANjE"</title>
+  <updated>2026-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/lokalni-akcioni-plan-za-unapredjivanje-polozaja-zena-i-rodne-ravnopravnosti-grada-zajecara-radionica-znanje-za-samopouzdanje-10806" />
+  <summary type="text">Датум: 2026-10-09. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/e5456b32</id>
+  <title>Чланак у архиви: Gradsko veće Zaječara dalo zeleno svetlo za Nacrt odluke o prodaji kompleksa Timočanke - Naslovi.net</title>
+  <updated>2026-09-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://naslovi.net/2026-09-08/ekapija/gradsko-vece-zajecara-dalo-zeleno-svetlo-za-nacrt-odluke-o-prodaji-kompleksa-timocanke/42330535" />
+  <summary type="text">Датум: 2026-09-08. Извор: naslovi-news-aggregator.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/be7abccb</id>
+  <title>Чланак у архиви: Prodaje se čuvena srpska fabrika: Nekadašnji gigant SFRJ zapošljavao 2.500 radnika, a sada na oglasu</title>
+  <updated>2026-07-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Ekonomija/a2261987/prodaja-nekadasnje-fabrike-timocanka-u-zajecaru.html" />
+  <summary type="text">Датум: 2026-07-29. Извор: mondo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4431/568864b1</id>
+  <title>Чланак у архиви: Kalčević: SNS uložila više novca u kupovinu glasova nego što je za 4 godine investirano u Zaječar</title>
+  <updated>2025-05-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://beta.rs/content/225370-kalcevic-sns-ulozila-vise-novca-u-kupovinu-glasova-nego-sto-je-za-4-godine-investirano-u-zajecar" />
+  <summary type="text">Датум: 2025-05-27. Извор: beta.</summary>
+ </entry>
+</feed>

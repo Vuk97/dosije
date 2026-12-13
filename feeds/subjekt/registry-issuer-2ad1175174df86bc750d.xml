@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-2ad1175174df86bc750d.xml</id>
+ <title>Досије: Новинска Агенција Бета</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-2ad1175174df86bc750d.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-2ad1175174df86bc750d" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2ad1175174df86bc750d/a8f08716</id>
+  <title>Нов извор: Имовина и функције: Radomir Diklić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4202-radomir-diklic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2ad1175174df86bc750d/b418b41b</id>
+  <title>Чланак у архиви: NUNS: Jun – ozbiljne pretnje novinarima i novinarkama i novi pritisci na medijske slobode</title>
+  <updated>2026-05-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/nuns-jun-ozbiljne-pretnje-novinarima-i-novinarkama-i-novi-pritisci-na-medijske-slobode-40834" />
+  <summary type="text">Датум: 2026-05-06. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2ad1175174df86bc750d/a54b21e1</id>
+  <title>Чланак у архиви: Da li postoje povlašćeni mediji? - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2018-05-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/da-li-postoje-povlasceni-mediji/" />
+  <summary type="text">Датум: 2018-05-28. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2ad1175174df86bc750d/3e934acf</id>
+  <title>Чланак у архиви: CINS-u nova nagrada za istraživačko novinarstvo</title>
+  <updated>2015-05-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-u-nova-nagrada-za-istrazivacko-novinarstvo/" />
+  <summary type="text">Датум: 2015-05-05. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2ad1175174df86bc750d/c5b352b1</id>
+  <title>Чланак у архиви: Kontrolisane informacije medijima na usluzi | BIRN</title>
+  <updated>2014-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/kontrolisane-informacije-medijima-na-usluzi/" />
+  <summary type="text">Датум: 2014-01-27. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

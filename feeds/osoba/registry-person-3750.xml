@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-3750.xml</id>
+ <title>Досије: Горан Љубић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-3750.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-3750" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/a0a52f20</id>
+  <title>Чланак у архиви: Uhapšeni vlasnici i direktor Međarčeve „Vodogradnje“, među njima sin i bratanac predsednika Opštine Doljevac</title>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/hronika/uhapseni-vlasnici-i-direktor-medjarceve-vodogradnje-medju-njima-sin-i-bratanac-predsednika-opstine-doljevac/" />
+  <summary type="text">Датум: 2026-11-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/aced0676</id>
+  <title>Функција или улога: Председник / Општина Дољевац. Именовао: Скупштина општине Дољевац.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3750-goran-ljubic" />
+  <summary type="text">Датум: 2023-12-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/4b13ab9e</id>
+  <title>Функција или улога: Председник привременог органа / Општина Дољевац. Именовао: Скупштина општине Дољевац.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3750-goran-ljubic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/fd03981d</id>
+  <title>Функција или улога: Председник / Општина Дољевац. Именовао: Скупштина општине Дољевац.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3750-goran-ljubic" />
+  <summary type="text">Датум: 2022-05-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/26748641</id>
+  <title>Нов извор: Имовина и функције: Goran Ljubić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3750-goran-ljubic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/4ab66625</id>
+  <title>Чланак у архиви: Grad Niš traži novog izvođača za izgradnju i rekonstrukciju ulica, ugovor na tri godine</title>
+  <updated>2026-10-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/grad-nis-trazi-novog-izvodjaca-za-izgradnju-i-rekonstrukciju-ulica-ugovor-na-tri-godine/" />
+  <summary type="text">Датум: 2026-10-22. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/260fcd66</id>
+  <title>Чланак у архиви: Međarcima i firmi „Trace“ za 3 meseca 2,7 miliona evra za izgradnju ulica u Nišu</title>
+  <updated>2026-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/medjarcima-i-firmi-trace-za-3-meseca-27-miliona-evra-za-izgradnju-ulica-u-nisu/" />
+  <summary type="text">Датум: 2026-10-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/e8e83d90</id>
+  <title>Чланак у архиви: Opštinski tender u Doljevcu dobila firma porodice predsednika Opštine – Međarci grade parking u Klisuri</title>
+  <updated>2026-08-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/opstinski-tender-u-doljevcu-dobila-firma-porodice-predsednika-opstine-medjarci-grade-parking-u-klisuri/" />
+  <summary type="text">Датум: 2026-08-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/1bf78450</id>
+  <title>Чланак у архиви: PZP: Obaviti reviziju i proveriti na terenu šta su „Međarci“ i „Trace“ uradili za milionske iznose</title>
+  <updated>2025-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/pzp-obaviti-reviziju-i-proveriti-na-terenu-sta-su-medjarci-i-trace-uradili-za-milionske-iznose/" />
+  <summary type="text">Датум: 2025-11-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/e409f1ca</id>
+  <title>Чланак у архиви: Firmi naprednjaka iz Doljevca i bugarskom „Trace“-u poslovi vredni milijarde u Nišu – koliko su rupa zakrpili i gde su gradili nove puteve</title>
+  <updated>2025-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/firmi-naprednjaka-iz-doljevca-i-bugarskom-trace-u-poslovi-vredni-milijarde-u-nisu-koliko-su-rupa-zakrpili-i-gde-su-gradili-nove-puteve/" />
+  <summary type="text">Датум: 2025-11-05. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/b3a4eb21</id>
+  <title>Чланак у архиви: „Međarcima“ i firmi „Trace“ preko 2 miliona evra za izgradnju puteva u Nišu od jula do oktobra</title>
+  <updated>2025-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/medjarcima-i-firmi-trace-preko-2-miliona-evra-za-izgradnju-puteva-u-nisu-od-jula-do-oktobra/" />
+  <summary type="text">Датум: 2025-10-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/7a54ba6a</id>
+  <title>Чланак у архиви: Gde su dozvole i koliko sve košta – sporna rekonstrukcija „humanitarnog“ parkinga u Nišu</title>
+  <updated>2025-07-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/gde-su-dozvole-i-koliko-sve-kosta-sporna-rekonstrukcija-humanitarnog-parkinga-u-nisu/" />
+  <summary type="text">Датум: 2025-07-09. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/07e30eff</id>
+  <title>Чланак у архиви: Za izgradnju puteva u Nišu od aprila do juna firmama „Trace“ i „Vodogradnja“ preko 620.000 evra</title>
+  <updated>2025-07-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/za-izgradnju-puteva-u-nisu-od-maja-do-juna-firmama-trace-i-vodogradnja-preko-620-000-evra/" />
+  <summary type="text">Датум: 2025-07-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/7b6424d1</id>
+  <title>Чланак у архиви: Šta je sa akva-parkom u Nišu – završeno 60% radova, spor izvođača i nadzora i potraga za privatnim partnerom</title>
+  <updated>2025-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/sta-je-sa-akva-parkom-u-nisu-zavrseno-60-radova-spor-izvodjaca-i-nadzora-i-potraga-za-privatnim-partnerom/" />
+  <summary type="text">Датум: 2025-06-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/37922ad7</id>
+  <title>Чланак у архиви: Vojkan Denić svakog dana sam protestuje u Doljevcu – podržava studente i traži pravdu</title>
+  <updated>2025-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/vojkan-denic-svakog-dana-sam-protestuje-u-doljevcu-podrzava-studente-i-trazi-pravdu/" />
+  <summary type="text">Датум: 2025-02-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-3750/92a9fa30</id>
+  <title>Чланак у архиви: Za tromesečno održavanja puteva u Nišu „Vodogradnja“ i „Trace“ dobili skoro 120 miliona dinara</title>
+  <updated>2025-01-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/za-tromesecno-odrzavanja-puteva-u-nisu-vodogradnja-i-trace-dobili-skoro-120-miliona-dinara/" />
+  <summary type="text">Датум: 2025-01-27. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

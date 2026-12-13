@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5153.xml</id>
+ <title>Досије: ЈП Путеви Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-5153.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-5153" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/31ba750c</id>
+  <title>Чланак у архиви: Na graničnom prelazu Batrovci teretna vozila čekaju šest sati na izlaz, putevi bez snega</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/na-granicnom-prelazu-batrovci-teretna-vozila-cekaju-sest-sati-na-izlaz-putevi-bez-snega" />
+  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/41043287</id>
+  <title>Чланак у архиви: Teretna vozila na Batrovcima čekaju do sedam sati, na pojedinim putevima učestali odroni</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/teretna-vozila-na-batrovcima-cekaju-do-sedam-sati-na-pojedinim-putevima-ucestali-odroni" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/ae963b15</id>
+  <title>Чланак у архиви: Agencija za bezbednost saobraćaja kreće u veliku akciju na putevima</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.blic.rs/vesti/drustvo/agencija-za-bezbednost-saobracaja-krece-u-veliku-akciju-na-putevima/s5l4530" />
+  <summary type="text">Датум: 2026-11-06. Извор: blic.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/a803812c</id>
+  <title>Нов извор: Имовина и функције: Anita Dimoski</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002089-anita-dimoski" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/655027ed</id>
+  <title>Нов извор: Имовина и функције: Predrag Rajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/52183-predrag-rajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/3be905c8</id>
+  <title>Нов извор: Имовина и функције: Ivan Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5039111-ivan-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/24b1c398</id>
+  <title>Нов извор: Имовина и функције: Miloš Adamović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40969-milos-adamovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/d36c09d9</id>
+  <title>Нов извор: Имовина и функције: Velimir Kopanja</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/26382-velimir-kopanja" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/c258dbf5</id>
+  <title>Нов извор: Имовина и функције: Bajram Omeragić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/96-bajram-omeragic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/27570e79</id>
+  <title>Нов извор: Имовина и функције: Zoran Drobnjak</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/786-zoran-drobnjak" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/231c30b7</id>
+  <title>Чланак у архиви: Stanje na putevima: Gužve na graničnim prelazima</title>
+  <updated>2026-10-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.glas-zajecara.com/drustvo/stanje-na-putevima-guzve-na-granicnim-prelazima-11-5365" />
+  <summary type="text">Датум: 2026-10-09. Извор: glas-zajecara.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/dbb071c1</id>
+  <title>Чланак у архиви: Ovo je tačno stanje na graničnim prelazima u Srbiji</title>
+  <updated>2025-09-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.espreso.co.rs/vesti/drustvo/1557997/ovo-je-tacno-stanje-na-granicnim-prelazima-u-srbiji" />
+  <summary type="text">Датум: 2025-09-06. Извор: espreso.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-5153/90371826</id>
+  <title>Чланак у архиви: Gužve na izlazu iz zemlje! Na ovoj granici se ubedljivo najviše čeka</title>
+  <updated>2025-08-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.espreso.co.rs/vesti/drustvo/1553605/guzve-na-izlazu-iz-zemlje-na-ovoj-granici-se-ubedljivo-najvise-ceka" />
+  <summary type="text">Датум: 2025-08-12. Извор: espreso.</summary>
+ </entry>
+</feed>

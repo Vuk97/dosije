@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e88df1b437cc9e41517a.xml</id>
+ <title>Досије: Правни факултет у Крагујевцу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-e88df1b437cc9e41517a.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-e88df1b437cc9e41517a" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/f3a76ed0</id>
+  <title>Нов извор: Имовина и функције: Dragan Vujisić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43533-dragan-vujisic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/ebc5e92e</id>
+  <title>Нов извор: Имовина и функције: Jelena Vučković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004540-jelena-vuckovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/ae1e7643</id>
+  <title>Нов извор: Имовина и функције: Stanko Bejatović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35999-stanko-bejatovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/9c9a6bed</id>
+  <title>Нов извор: Имовина и функције: Milan Rapajić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5039871-milan-rapajic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/3163dae6</id>
+  <title>Нов извор: Имовина и функције: Sanja Unković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004179-sanja-unkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/ecd4452c</id>
+  <title>Нов извор: Имовина и функције: Predrag Stojanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/17279-predrag-stojanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/9d91a15f</id>
+  <title>Нов извор: Имовина и функције: Nenad Đurđević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4340-nenad-djurdjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/de4e501b</id>
+  <title>Чланак у архиви: Izabran novi načelnik Uprave niške Opštine Medijana</title>
+  <updated>2026-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabran-novi-nacelnik-uprave-niske-opstine-medijana/" />
+  <summary type="text">Датум: 2026-03-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/40199520</id>
+  <title>Чланак у архиви: Svi fakulteti počeli sa nastavom: Određeni datumi za prijemne ispite</title>
+  <updated>2025-07-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/svi-fakulteti-poceli-sa-nastavom-odredjeni-datumi-za-prijemne-ispite/" />
+  <summary type="text">Датум: 2025-07-10. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/225b700d</id>
+  <title>Чланак у архиви: Srpsko pravosuđe: Što veći slučaj, to veća šansa za zastarelost</title>
+  <updated>2018-01-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/srpsko-pravosudje-sto-veci-slucaj-to-veca-sansa-za-zastarelost/" />
+  <summary type="text">Датум: 2018-01-15. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/4498adad</id>
+  <title>Чланак у архиви: Beskrajni procesi za krivična dela: Suđenje Miri Marković 50 puta odlagano tokom 13 godina</title>
+  <updated>2016-06-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/beskrajni-procesi-za-krivicna-dela-sudjenje-miri-markovic-50-puta-odlagano-tokom-13-godina/" />
+  <summary type="text">Датум: 2016-06-24. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-e88df1b437cc9e41517a/ee1c93c4</id>
+  <title>Чланак у архиви: Advokati na (službenoj) dužnosti</title>
+  <updated>2014-12-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/advokati-na-sluzbenoj-duznosti/" />
+  <summary type="text">Датум: 2014-12-30. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

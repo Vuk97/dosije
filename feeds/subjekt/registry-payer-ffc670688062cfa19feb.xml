@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ffc670688062cfa19feb.xml</id>
+ <title>Досије: Општина Лепосавић</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-19T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-ffc670688062cfa19feb.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-ffc670688062cfa19feb" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/9f9e5c1b</id>
+  <title>Чланак у архиви: Simić: Mehanizacija ponovo u selu Dren, ko je utvrdio šta je javni interes koji opravdava eksproprijaciju?</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/simic-mehanizacija-ponovo-u-selu-dren-ko-je-utvrdio-da-je-eksproprijacija-imovine" />
+  <summary type="text">Датум: 2026-11-19. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/e9c616a3</id>
+  <title>Нов извор: Имовина и функције: Dejan Marjanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032850-dejan-marjanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/ecc8aa13</id>
+  <title>Нов извор: Имовина и функције: Branko Ninić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/331-branko-ninic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/708c1200</id>
+  <title>Нов извор: Имовина и функције: Dragiša Vasić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23229-dragisa-vasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/5973a955</id>
+  <title>Нов извор: Имовина и функције: Radoš Mihajlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/30972-rados-mihajlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/c61269da</id>
+  <title>Чланак у архиви: Radoičić povezan sa uzgajivačima marihuane na severu Kosova | BIRN</title>
+  <updated>2023-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/milan-radoicic-marihuana-na-severu-kosova/" />
+  <summary type="text">Датум: 2023-12-12. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-ffc670688062cfa19feb/d20be71a</id>
+  <title>Чланак у архиви: Kome pripadne Trepča, bogatiji za nekoliko milijardi evra</title>
+  <updated>2016-10-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a199946-Kome-pripadne-Trepca-bogatiji-za-nekoliko-milijardi-evra/" />
+  <summary type="text">Датум: 2016-10-08. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24753.xml</id>
+ <title>Досије: Бојана Тошић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24753.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24753" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24753/ed2cef18</id>
+  <title>Функција или улога: Директор / Републички секретаријат за јавне политике. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24753-bojana-tosic" />
+  <summary type="text">Датум: 2025-01-18. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24753/c3f4b0ca</id>
+  <title>Функција или улога: Директор / Републички секретаријат за јавне политике. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24753-bojana-tosic" />
+  <summary type="text">Датум: 2020-01-17. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24753/da1ea73d</id>
+  <title>Нов извор: Имовина и функције: Bojana Tošić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24753-bojana-tosic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24753/54343a81</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Srbija nema državni plan razvoja, ali ima Vučićeve: Zašto vlast godinama beži od ovog dokumenta</title>
+  <updated>2025-10-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-srbija-nema-drzavni-plan-razvoja-ali-ima-vuciceve-zasto-vlast-godinama-bezi-od-ovog-dokumenta/" />
+  <summary type="text">Датум: 2025-10-23. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2320.xml</id>
+ <title>Досије: Данијела Вељковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2320.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2320" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2320/c17ab8a2</id>
+  <title>Функција или улога: Судија / Други основни суд у Београду. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2320-danijela-veljkovic" />
+  <summary type="text">Датум: 2014-01-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2320/4f96e313</id>
+  <title>Нов извор: Имовина и функције: Danijela Veljković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2320-danijela-veljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2320/cf880a5c</id>
+  <title>Чланак у архиви: Prosvetna inspekcija se „rastrčala“ po niškim školama, gimnazije nastavljaju sa obustavom</title>
+  <updated>2025-01-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/prosvetna-inspekcija-se-rastrcala-po-niskim-skolama-tri-gimnazije-nastavljaju-sa-obustavom/" />
+  <summary type="text">Датум: 2025-01-21. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

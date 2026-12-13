@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-11060.xml</id>
+ <title>Досије: Владимир Војводић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-11060.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-11060" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11060/5ff15792</id>
+  <title>Функција или улога: Члан школског одбора / Основна школа "Ратко Вукићевић", Ниш. Именовао: Скупштина града Ниша.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11060-vladimir-vojvodic" />
+  <summary type="text">Датум: 2024-02-14. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11060/d0ad431e</id>
+  <title>Нов извор: Имовина и функције: Vladimir Vojvodić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/11060-vladimir-vojvodic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11060/c75ab348</id>
+  <title>Чланак у архиви: Promene u savetima niških fakulteta – većnik razrešen na lični zahtev</title>
+  <updated>2025-06-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/promene-u-savetima-niskih-fakulteta-vecnik-razresen-na-licni-zahtev/" />
+  <summary type="text">Датум: 2025-06-11. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-11060/aeb5b984</id>
+  <title>Чланак у архиви: Direktor TON-a i odbornik SNS-a nakon hapšenja razrešeni u Savetu Univerziteta i Filozofskog fakulteta u Nišu</title>
+  <updated>2025-03-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/direktor-ton-a-i-odbornik-sns-a-nakon-hapsenja-razreseni-duznosti-clanova-saveta-univerziteta-i-filozofskog-fakulteta-u-nisu/" />
+  <summary type="text">Датум: 2025-03-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

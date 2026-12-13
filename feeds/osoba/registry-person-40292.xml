@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-40292.xml</id>
+ <title>Досије: Милован Бојић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-02T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-40292.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-40292" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/bf37924f</id>
+  <title>Чланак у архиви: INSTITUT „DEDINJE“: Nema uništavanja dokumentacije, ustanova radi u skladu sa zakonom</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/institut-dedinje-nema-unistavanja-dokumentacije-ustanova-radi-u-skladu-sa-zakonom/" />
+  <summary type="text">Датум: 2026-11-02. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/c0fea5c8</id>
+  <title>Функција или улога: Директор / Институт за кардиоваскуларне болести "Дедиње". Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40292-milovan-bojic" />
+  <summary type="text">Датум: 2021-06-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/8a0b1ca7</id>
+  <title>Нов извор: Имовина и функције: Milovan Bojić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40292-milovan-bojic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/7bc645e4</id>
+  <title>Чланак у архиви: Dodelom priznanja obeležen Dan Svrljiga, Damir Jocić odbio plaketu Opštine</title>
+  <updated>2025-05-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/dodelom-priznanja-obelezen-dan-svrljiga-damir-jocic-odbio-plaketu-opstine/" />
+  <summary type="text">Датум: 2025-05-08. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/4068e79b</id>
+  <title>Чланак у архиви: KRIK-ova priča o poslovima bivšeg gradskog urbaniste Folića dobila EU nagradu</title>
+  <updated>2021-11-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/krik-ova-prica-o-poslovima-bivseg-gradskog-urbaniste-folica-dobila-eu-nagradu/" />
+  <summary type="text">Датум: 2021-11-16. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40292/d77cd386</id>
+  <title>Чланак у архиви: Coronavirus: Health Care Institutions Tight-Lipped About Ventilators, Nearly All Ventilators at Dedinje Hospital in Use</title>
+  <updated>2020-03-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/coronavirus-health-care-institutions-tight-lipped-about-ventilators-nearly-all-ventilators-at-dedinje-hospital-in-use/" />
+  <summary type="text">Датум: 2020-03-24. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

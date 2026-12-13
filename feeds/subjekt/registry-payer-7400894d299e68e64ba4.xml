@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-7400894d299e68e64ba4.xml</id>
+ <title>Досије: Општинска управа општине Блаце</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-17T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-7400894d299e68e64ba4.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-7400894d299e68e64ba4" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/ca1ce7dc</id>
+  <title>Чланак у архиви: Besplatni novogodišnji paketići za mališane sa teritorije Blaca</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/besplatni-novogodisnji-paketici-za-malisane-sa-teritorije-blaca/" />
+  <summary type="text">Датум: 2026-11-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/f7b1373b</id>
+  <title>Нов извор: Имовина и функције: Jasmina Lapčević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22692-jasmina-lapcevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/e5a0c991</id>
+  <title>Нов извор: Имовина и функције: Julijana Jovanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2366-julijana-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/fe4804db</id>
+  <title>Чланак у архиви: Sutra ističe rok za upis u akciji „Svoj na svome“, produženo radno vreme na šalterima u većini gradova i opština</title>
+  <updated>2026-02-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/sutra-istice-rok-za-upis-u-akciji-svoj-na-svome-produzeno-radno-vreme-na-salterima-u-vecini-gradova-i-opstina/" />
+  <summary type="text">Датум: 2026-02-04. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/9c6f8d76</id>
+  <title>Чланак у архиви: Opština Blace traži koncesionara za gradski i prigradski prevoz</title>
+  <updated>2026-01-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opstina-blace-trazi-koncesionara-za-gradski-i-prigradski-prevoz/" />
+  <summary type="text">Датум: 2026-01-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-7400894d299e68e64ba4/0a29bf2a</id>
+  <title>Чланак у архиви: Blace po hitnom postupku nabavilo cisternu za vodu za preko 100.000 evra</title>
+  <updated>2025-01-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/blace-po-hitnom-postupku-nabavilo-cisternu-za-vodu-za-preko-100-000-evra/" />
+  <summary type="text">Датум: 2025-01-13. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

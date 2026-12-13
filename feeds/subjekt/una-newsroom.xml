@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/una-newsroom.xml</id>
+ <title>Досије: УНА</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/una-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/una-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/una-newsroom/1b0e24ec</id>
+  <title>Нов извор: Slučaj braće Panić dobija nastavak: Tužilaštvo najavilo žalbu na oslobađajuću presudu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.una.rs/vesti/crna-hronika/slucaj-brace-panic-dobija-nastavak-tuzilastvo-najavilo-zalbu-na-oslobadajucu-presudu" />
+  <summary type="text">Датум: 2026-03-31. Извор: UNA.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/una-newsroom/206e316b</id>
+  <title>Нов извор: Afera "Prisluškivanje": MUP obavio istragu o prisluškivanju Vučića, poznati dalji koraci</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/vesti/politika/afera-prisluskivanje-mup-obavio-istragu-o-prisluskivanju-vucica-poznati-dalji-koraci" />
+  <summary type="text">Датум: 2023-01-16. Извор: UNA.</summary>
+ </entry>
+</feed>

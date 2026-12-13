@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-36569.xml</id>
+ <title>Досије: Новица Николић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-12T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-36569.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-36569" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36569/cecb0a1d</id>
+  <title>Функција или улога: Скупштина града Лесковца донела је одлуку о разрешењу директора ЈП „Урбанизам и изградња Лесковац” због истека мандата. Одлука важи од 30. новембра 2026; посеб…</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://gradleskovac.org/wp-content/uploads/2026/12/29.-Sluzbeni-glasnik-grada-Leskovca-broj-29-od-30.11.2026.pdf#page=146" />
+  <summary type="text">Датум: 2026-11-30. Извор: Скупштина града Лесковца.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36569/892f3d4c</id>
+  <title>Нов извор: Решење о разрешењу директора ЈП „Урбанизам и изградња Лесковац”, Службени гласник 29/2026</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://gradleskovac.org/wp-content/uploads/2026/12/29.-Sluzbeni-glasnik-grada-Leskovca-broj-29-od-30.11.2026.pdf#page=146" />
+  <summary type="text">Датум: 2026-11-30. Извор: Скупштина града Лесковца.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36569/8b3e9974</id>
+  <title>Функција или улога: Директор / ЈП "Урбанизам и изградња" Лесковац. Именовао: Скупштина града Лесковца.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36569-novica-nikolic" />
+  <summary type="text">Датум: 2018-09-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-36569/b8e10483</id>
+  <title>Нов извор: Имовина и функције: Novica Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/36569-novica-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

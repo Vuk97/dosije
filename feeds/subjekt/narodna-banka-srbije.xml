@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/narodna-banka-srbije.xml</id>
+ <title>Досије: Народна банка Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-21T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/narodna-banka-srbije.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/narodna-banka-srbije" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/fcb76284</id>
+  <title>Чланак у архиви: NBS: Agencija Fič potvrdila pozitivne izglede da Srbija dobije investicioni kreditni rejting</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/nbs-agencija-fic-potvrdila-pozitivne-izglede-da-srbija-dobije-investicioni-kreditni-rejting" />
+  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/ec2356ab</id>
+  <title>Чланак у архиви: MENJATE BANKE I GOMILATE DUG? Prestanak korišćenja računa ne znači da je on automatski zatvoren</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673426/menjate-banke-gomilate-dug-prestanak-koriscenja-racuna-znaci-automatski-zatvoren" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/e34c6398</id>
+  <title>Чланак у архиви: Zelenski: Ukrajini nisu zvanično ponuđene bezbednosne garancije na nivou Člana 5 NATO</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130068/zelenski-ukrajini-nisu-zvanicno-ponudene-bezbednosne-garancije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/df93c976</id>
+  <title>Чланак у архиви: Dokumenti Pentagona o NLO: Planirana izgradnja podzemnog trezora za egzotične uzorke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130082/spisi-pentagona-otkrivaju-plan-za-podzemni-nlo-trezor" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/d0929521</id>
+  <title>Чланак у архиви: Zelenski otkrio šta je Tramp poručio evropskim liderima o novcu za Ukrajinu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130079/zelenski-tramp-porucio-evropi-da-bi-novac-za-ukrajinu-mogla-da-trosi-na-sebe" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/cff43425</id>
+  <title>Чланак у архиви: Američki mediji otkrili dvojac koji bi mogao da bude presudan za trku demokrata na predsedničkim izborima 2028.</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130077/haris-i-okasio-kortez-kljucne-figure-u-trci-demokrata-za-predsednika-sad-2028" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/cb89540e</id>
+  <title>Чланак у архиви: FBI upozorava avio-prevoznike: Al Kaida poziva na napade i otmice aviona</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130067/sad-upozorile-avio-kompanije-na-pozive-al-kaide-da-ponove-pokusaj-otmice-aviona" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/b83f16df</id>
+  <title>Чланак у архиви: Finska sumnja da je ruski helikopter povredio njen vazdušni prostor kod Lovise</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130073/sumnja-se-da-je-ruski-helikopter-povredio-vazdusni-prostor-finske" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/b24c07ab</id>
+  <title>Чланак у архиви: Alta leasing u likvidaciji: Ugovori klijenata ostaju na snazi, rate se plaćaju na novi račun</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://una.rs/biznis/ekonomija/alta-leasing-u-likvidaciji-ugovori-klijenata-ostaju-na-snazi-rate-se-placaju-na-novi-racun" />
+  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/a85dbeac</id>
+  <title>Чланак у архиви: Porodice žrtava požara u Kočanima strahuju da će više od 200 svedoka odužiti suđenje</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130072/tragedija-u-kocanima-porodice-zrtava-strahuju-od-odugovlacenja-sudenja" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/a5b4663b</id>
+  <title>Чланак у архиви: Afrička fudbalska konfederacija podržala Infantina na izborima za predsednika FIFA</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/sport/vesti/130085/caf-potvrdio-podrsku-infantinu-na-izborima-za-predsednika-fifa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/a2f117be</id>
+  <title>Чланак у архиви: Raguš: Nema komunikacije između vlasti i opozicije, ne znamo kada će skupštinski odbori biti formirani</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130063/ragus-nema-komunikacije-izmedu-vlasti-i-opozicije-o-skupstinskim-odborima-u-utorak" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/887902b4</id>
+  <title>Чланак у архиви: Kreditni rejting Srbije ostao na nivou BB+</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/kreditni-rejting-srbija-kreditna-sposobnost/" />
+  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/8454a51a</id>
+  <title>Чланак у архиви: MENJA SE KURS DINARA: Odluka NBS stupa na snagu 23. novembra u 8 časova</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.novosti.rs/ekonomija/vesti/1673321/menja-kurs-dinara-odluka-nbs-stupa-snagu-23-novembra-8-casova" />
+  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/7e6f1347</id>
+  <title>Чланак у архиви: SNS pisala međunarodnim institucijama:SL nedemokratski preuzima pozicije u parlamentu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130086/apel-sns-a-stranim-institucijama-zbog-poteza-studentske-liste-u-parlamentu" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/7d8cf226</id>
+  <title>Чланак у архиви: Ambasada SAD upozorila građane u Moldaviji na moguću opasnost od napada tokom praznika</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130074/sad-upozorile-gradane-u-moldaviji-izbegavajte-guzve-i-javna-okupljanja-tokom-praznika" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/5711b19f</id>
+  <title>Чланак у архиви: Rute: NATO će braniti svaki pedalj poljske teritorije</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130076/rute-nato-spreman-da-brani-svaki-pedalj-poljske" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/515f3cfd</id>
+  <title>Чланак у архиви: Koliko vode dnevno zaista treba piti za zdrav krvni pritisak: Kardiolozi izneli konkretne preporuke</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/magazin/vesti/130069/koliko-vode-dnevno-treba-piti-za-regulisanje-krvnog-pritiska-preporuke-kardiologa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/50e7e3b6</id>
+  <title>Чланак у архиви: Agencija za osiguranje depozita: Svi ugovori klijenata Alta Leasing ostaju na snazi bez obzira na likvidaciju</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/130078/aod-svi-ugovori-klijenata-kompanije-alta-leasing-ostaju-vazeci-uprkos-likvidaciji" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/4c62a2d4</id>
+  <title>Чланак у архиви: Evo kakav nas kurs evra očekuje u ponedeljak: Objavljena nova vrednost dinara</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064448/kurs-evra-u-ponedeljak-23-novembra-evo-koliko-iznosi-srednji-kurs-dinara.html" />
+  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/476d7df7</id>
+  <title>Чланак у архиви: Strah od sajber napada i nestanka struje: Amerikanci gomilaju zalihe za krizu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130081/amerikanci-masovno-prave-zalihe-hrane-i-vode-zbog-straha-od-tehnoloskog-kolapsa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/238b83f6</id>
+  <title>Чланак у архиви: Evropa formira pregovarački tim za Ukrajinu: Ko će razgovarati sa Putinom?</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130014/evropa-zeli-mesto-za-pregovarackim-stolom-ko-ce-pregovarati-sa-putinom" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/0d60426d</id>
+  <title>Чланак у архиви: Ispod Aja Sofije otkriveni tuneli dugi 420 metara i šest podzemnih prostorija</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130083/veliko-arheolosko-otkrice-u-istanbulu-sta-se-krije-ispod-aja-sofije" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/09474221</id>
+  <title>Чланак у архиви: Francuska postavila uslov za pregovore o Ukrajini: Evropa mora imati punu ulogu</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/svet/vesti/130075/pariz-porucuje-moskvi-nema-pregovora-bez-punog-ucesca-evrope" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/07cae1a3</id>
+  <title>Чланак у архиви: Hronična usamljenost povećava rizik od demencije za 38 odsto, ali povremena nema isti efekat</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/magazin/vesti/130066/istrazivanje-naucnika-iz-bordoa-zasto-je-hronicna-usamljenost-faktor-izika-za-demenciju" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/0638bf1f</id>
+  <title>Чланак у архиви: Paunović:Teško da 2,5 miliona ljudi glasa dva puta za nešto, a da ne zna za šta glasa, SPS mora da prođe kroz promene</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/politika/vesti/130064/paunovic-tesko-da-25-miliona-biraca-dva-puta-ne-zna-za-sta-glasa" />
+  <summary type="text">Датум: 2026-11-21. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/00aea5d1</id>
+  <title>Чланак у архиви: NBS: Agencija Fič potvrdila pozitivne izglede da Srbija dobije investicioni kreditni rejting</title>
+  <updated>2026-11-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/nbs-agencija-fic-potvrdila-pozitivne-izglede-da-srbija-dobije-investicioni-kreditni-rejting/" />
+  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/987a1505</id>
+  <title>Чланак у архиви: Objavljen današnji kurs evra: Dinar neznatno oslabio, poznata i vrednost dolara</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129909/kurs-evra-danas-20-novembra-nbs-objavila-novu-vrednost-dinara-i-dolara" />
+  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/86e106b2</id>
+  <title>Чланак у архиви: Ko je Branislav Šoškić, otac Dejana Šoškića?</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.republika.rs/vesti/politika/784528/dejan-soskic-otac-branislav-soskic" />
+  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/70b64850</id>
+  <title>Чланак у архиви: Евро ће у понедељак вредети 117,64 динара</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804686/evro-ce-u-ponedeljak-vredeti-117-64-dinara" />
+  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/d4c059f0</id>
+  <title>Чланак у архиви: Pre nego što ili tek kad đavo dođe po svoje</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/odgovor-na-reagovanje-veljka-mijuskovica/" />
+  <summary type="text">Датум: 2026-11-19. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/9c641b21</id>
+  <title>Чланак у архиви: Andrej Vučić vilu guvernera koristi kao privatnu rezidenciju</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/andrej-vucic-vila-guvernera-koristi-kao-privatnu-rezidenciju/" />
+  <summary type="text">Датум: 2026-11-19. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/6d3eadae</id>
+  <title>Чланак у архиви: NBS objavila kurs evra za danas: Evo koliko vredi dinar i šta pokazuju najnoviji podaci</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129772/kurs-evra-danas-19-novembra-nbs-objavila-novu-kursnu-listu" />
+  <summary type="text">Датум: 2026-11-19. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/1f0e6db1</id>
+  <title>Чланак у архиви: Devojčicu (8) u školi u Beogradu vukli po betonu i na silu odvojili od oca, on tvrdi da je dete zlostavljano</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4435861-devojcicu-8-u-skoli-u-beogradu-vukli-po-betonu-i-na-silu-odvojili-od-oca-on-tvrdi-da-je-dete-zlostavljano" />
+  <summary type="text">Датум: 2026-11-19. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/d82e4e7e</id>
+  <title>Чланак у архиви: NBS očekuje višu inflaciju i sporiji rast privrede u 2027. godini, objavila kada bi rast cena mogao da dostigne vrhunac</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129700/nbs-podigla-prognozu-inflacije-u-srbiji-za-2027-godinu-na-49-odsto" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/b39d92c6</id>
+  <title>Чланак у архиви: Alta lizing: Šta će biti sa vozilima Hitne pomoći</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/alta-lizing-poslovi-sa-drzavom-hitna-pomoc-sanitetska-vozila/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/83e5b5c2</id>
+  <title>Чланак у архиви: NBS oduzela još jednu dozvolu: Likvidacija lizing društva ALTA Leasing</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.nin.rs/ekonomija/vesti/129677/oduzeta-licenca-alta-leasing" />
+  <summary type="text">Датум: 2026-11-18. Извор: nin-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/7bc5cee2</id>
+  <title>Чланак у архиви: „Vreme“ saznaje: NBS blokirala račune kineskoj firmi koja je radila rekonstrukciju nadstrešnice</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/ekonomija/vreme-saznaje-nbs-blokirala-racune-kineskoj-firmi-koja-je-rekonstruisala-nadstresnicu/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/327d796c</id>
+  <title>Чланак у архиви: NBS oduzela dozvolu za obavljanje poslova finansijskog lizinga društvu ALTA Leasing</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://insajder.net/prenosimo/nbs-oduzela-dozvolu-za-obavljanje-poslova-finansijskog-lizinga-drustvu-alta-leasing" />
+  <summary type="text">Датум: 2026-11-18. Извор: insajder-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/014141ad</id>
+  <title>Чланак у архиви: NBS oduzela dozvolu Alta lizingu: Šta će biti sa ugovorima?</title>
+  <updated>2026-11-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/razno/nbs-oduzela-dozvolu-alta-lizingu-sta-ce-biti-sa-postojecim-ugovorima/" />
+  <summary type="text">Датум: 2026-11-18. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/4f228624</id>
+  <title>Чланак у архиви: Od tajnog kol-centra i kvota do maloletnika na spiskovima sigurnih glasova</title>
+  <updated>2026-11-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/kako-je-dunav-osiguranje-pretvoreno-u-102-izborna-staba-sns-a/" />
+  <summary type="text">Датум: 2026-11-17. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/6dfcfeaf</id>
+  <title>Чланак у архиви: Vučićevi ljudi na ulici, Studentska lista u vlasti: Kuda vodi tranzicija u Srbiji?</title>
+  <updated>2026-11-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/studentska-lista-srbija-izbori-vucic/33897975.html" />
+  <summary type="text">Датум: 2026-11-14. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/b7c578d3</id>
+  <title>Чланак у архиви: Počinje isplata depozita klijentima Alta banke</title>
+  <updated>2026-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/drustvo/postanska-stedionica-isplata-osiguranih-depozita-alta-banka/" />
+  <summary type="text">Датум: 2026-11-13. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/2683c44d</id>
+  <title>Чланак у архиви: Da li su u trezoru Alta banke bile i falsifikovane novčanice od 500 evra</title>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/ekonomija/alta-banka-falsifikovane-novcanice/" />
+  <summary type="text">Датум: 2026-11-12. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/82a786ab</id>
+  <title>Чланак у архиви: Novi Radar: BIA se raspada pred našim očima</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://radar.nova.rs/drustvo/novi-radar-bia-prelevic-adzic-poreska-alta/" />
+  <summary type="text">Датум: 2026-11-11. Извор: radar-weekly.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/3909a280</id>
+  <title>Чланак у архиви: „Posle mene potop“: Kako Vučić pokušava da izazove paniku</title>
+  <updated>2026-11-11T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/aleksandar-vucic-politicke-promene-ekononska-drustvena-stabilnost/" />
+  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/81a1cfff</id>
+  <title>Чланак у архиви: Malim investitorima klijentima Alta banke isplata najviše do 20.000 evra</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/malim-investitorima-klijentima-alta-banke-isplata-najvise-do-20-000-evra/" />
+  <summary type="text">Датум: 2026-11-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/3f104d41</id>
+  <title>Чланак у архиви: NBS: Menjači sa ugovorom sa Alta bankom efektivu da prodaju drugoj banci</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/vesti/nbs-menjaci-sa-ugovorom-sa-alta-bankom-efektivu-da-prodaju-drugoj-banci/" />
+  <summary type="text">Датум: 2026-11-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/eb72dfd5</id>
+  <title>Чланак у архиви: Dokument tužilaštva: Veći deo novca uzetog iz Alta banke nije ni bio u trezoru; Jorgovanka Tabaković među svedocima - KRIK</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.krik.rs/dokument-tuzilastva-veci-deo-novca-uzetog-iz-alta-banke-nije-ni-bio-u-trezoru-jorgovanka-tabakovic-medju-svedocima/" />
+  <summary type="text">Датум: 2026-11-04. Извор: krik-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/narodna-banka-srbije/a44d64ad</id>
+  <title>Чланак у архиви: Deset dana od izbora</title>
+  <updated>2026-11-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/deset-dana-od-izbora-ko-je-sve-uhapsen-i-smenjen-i-kako-to-odjednom/" />
+  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
+ </entry>
+</feed>

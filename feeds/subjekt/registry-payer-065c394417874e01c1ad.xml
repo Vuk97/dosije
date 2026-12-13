@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-065c394417874e01c1ad.xml</id>
+ <title>Досије: Акцијски фонд</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-065c394417874e01c1ad.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-065c394417874e01c1ad" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-065c394417874e01c1ad/45c999d1</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Gračanac</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/643-aleksandar-gracanac" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-065c394417874e01c1ad/61bc46a0</id>
+  <title>Чланак у архиви: Firma Igora Žeželja sada drugi najveći akcionar BAS-a: Aditors Inc prešao prag od 10 odsto udela</title>
+  <updated>2026-03-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/firma-igora-zezelja-sada-drugi-najveci-akcionar-bas-a-aditors-inc-presao-prag-od-10-odsto-udela/" />
+  <summary type="text">Датум: 2026-03-20. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-065c394417874e01c1ad/173c3d89</id>
+  <title>Чланак у архиви: Šta Lukoil ima u Srbiji: Sankcije će učiniti ono što nisu ni sud ni „sporna“ privatizacija</title>
+  <updated>2025-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/sta-lukoil-ima-u-srbiji-sankcije-ce-uciniti-ono-sto-nisu-ni-sud-ni-sporna-privatizacija/" />
+  <summary type="text">Датум: 2025-10-29. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-065c394417874e01c1ad/5578f66f</id>
+  <title>Чланак у архиви: Umesto presude za zloupotrebe u Jugoremediji – suđenje se nastavlja</title>
+  <updated>2019-06-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/umesto-presude-za-zloupotrebe-u-jugoremediji-sudjenje-se-nastavlja/" />
+  <summary type="text">Датум: 2019-06-12. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

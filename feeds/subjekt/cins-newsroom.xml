@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/cins-newsroom.xml</id>
+ <title>Досије: ЦИНС</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/cins-newsroom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/cins-newsroom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/c001095d</id>
+  <title>Нов извор: SNS Call Center Case Shuffled Between Police and Prosecutors - Proceedings Stalled for Years</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/sns-call-center-case-shuffled-between-police-and-prosecutors-proceedings-stalled-for-years/" />
+  <summary type="text">Датум: 2026-09-17. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/4eecb301</id>
+  <title>Нов извор: Baza podataka: U čije ruke ide novac za EXPO</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/baza-podataka-u-cije-ruke-ide-novac-za-expo/" />
+  <summary type="text">Датум: 2026-06-22. Извор: CINS.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/add05a17</id>
+  <title>Нов извор: Milionski poslovi za firmu povezanu sa Nikolom Petrovićem</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/milionski-poslovi-za-firmu-povezanu-sa-nikolom-petrovicem/" />
+  <summary type="text">Датум: 2025-12-22. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/0a9e623d</id>
+  <title>Нов извор: Subvencije za MHE: Nikola Petrović više nije među glavnim igračima</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/subvencije-za-mhe-nikola-petrovic-vise-nije-medju-glavnim-igracima/" />
+  <summary type="text">Датум: 2024-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/d3742884</id>
+  <title>Нов извор: Secret Contract: How Serbia Bought Medical Equipment During the Pandemic</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/secret-contract-how-serbia-bought-medical-equipment-during-the-pandemic/" />
+  <summary type="text">Датум: 2023-02-20. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/e0ca2d40</id>
+  <title>Нов извор: Iza borbe za natalitet: Milioni čačanskom udruženju na reč</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/iza-borbe-za-natalitet-milioni-cacanskom-udruzenju-na-rec/" />
+  <summary type="text">Датум: 2022-12-20. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/014aef61</id>
+  <title>Нов извор: Match Without a Referee: How Cases of Misuse of SNS Funding Collapsed</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/match-without-a-referee-how-cases-of-misuse-of-sns-funding-collapsed/" />
+  <summary type="text">Датум: 2022-05-27. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/be6294aa</id>
+  <title>Нов извор: Expropriation near Bor: Land Deforested Without Permission, Zijin Builds Mine There</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/expropriation-near-bor-land-deforested-without-permission-zijin-builds-mine-there/" />
+  <summary type="text">Датум: 2021-12-23. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/6c3bfadb</id>
+  <title>Нов извор: Prikrivene donacije: Kako firma Igora Žeželja kreira kampanje naprednjaka</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/prikrivene-donacije-kako-firma-igora-zezelja-kreira-kampanje-naprednjaka/" />
+  <summary type="text">Датум: 2021-10-28. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/ca8f5e49</id>
+  <title>Нов извор: Život posle državnog posla: Gde odlaze javni funkcioneri</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/zivot-posle-drzavnog-posla-gde-odlaze-javni-funkcioneri/" />
+  <summary type="text">Датум: 2021-09-15. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/fc5dda78</id>
+  <title>Нов извор: Mitrovićevim firmama država ponovo odložila plaćanje milionskog poreskog duga</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/mitrovicevim-firmama-drzava-ponovo-odlozila-placanje-milionskog-poreskog-duga/" />
+  <summary type="text">Датум: 2021-05-19. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/a96c6c7e</id>
+  <title>Нов извор: Обрадовић: То што нисам у медијима је моја одлука, питање је зашто нема Крушика</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/obradovic-to-sto-nisam-u-medijima-je-moja-odluka-pitanje-je-zasto-nema-krusika/" />
+  <summary type="text">Датум: 2020-03-06. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/9a188a11</id>
+  <title>Нов извор: Chinese investor in Court for Pollution in Bor</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/chinese-investor-in-court-for-pollution-in-bor/" />
+  <summary type="text">Датум: 2020-02-24. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/d1b0c9be</id>
+  <title>Нов извор: Luka Beograd: Bubalo ponovo oslobođen</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/luka-beograd-bubalo-ponovo-osloboden/" />
+  <summary type="text">Датум: 2020-01-10. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/2e70d05e</id>
+  <title>Нов извор: Активисти СНС-а имали приступ Куриру и Еспресу преко ВотР2</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/sns-botovi-imali-pristup-kuriru-i-espresu/" />
+  <summary type="text">Датум: 2019-09-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/6b79d0e3</id>
+  <title>Нов извор: Podnosioci žalbi: doktorat Malog je plagijat, Odbor beži od odgovornosti</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/podnosioci-zalbi-doktorat-malog-je-plagijat-odbor-bezi-od-odgovornosti/" />
+  <summary type="text">Датум: 2019-08-13. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/b30f097c</id>
+  <title>Нов извор: Multimillion Investment by a Public Official’s Son Falls Through</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/en/multimillion-investment-by-a-public-officials-son-falls-through/" />
+  <summary type="text">Датум: 2019-07-19. Извор: Center for Investigative Journalism of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/5a72b830</id>
+  <title>Нов извор: Odgovor na reakcije u vezi sa tekstom „Nova elektrana i još više novca za Vučićevog kuma i partnere”</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/odgovor-na-reakcije-u-vezi-sa-tekstom-nova-elektrana-i-jos-vise-novca-za-vucicevog-kuma-i-partnere/" />
+  <summary type="text">Датум: 2019-03-07. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/0f5618f3</id>
+  <title>Нов извор: Radoica Milosavljević među 27 donatora prostorija SNS-u</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/radoica-milosavljevic-medju-27-donatora-prostorija-sns-u/" />
+  <summary type="text">Датум: 2019-02-14. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/9b76a277</id>
+  <title>Нов извор: Nedozvoljena donacija SNS-u od 1,3 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/nedozvoljena-donacija-sns-u-od-13-miliona-evra/" />
+  <summary type="text">Датум: 2019-01-22. Извор: Centar za istraživačko novinarstvo Srbije (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/dab098ae</id>
+  <title>Нов извор: Posledice ostale, krivičnog dela nema</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/prica/posledice-ostale-krivicnog-dela-nema" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/985e0a56</id>
+  <title>Нов извор: C MARKET</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/cmarket" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/8a7b1c4c</id>
+  <title>Нов извор: NACIONALNA ŠTEDIONICA</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/nacionalnastedionica" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/8053247b</id>
+  <title>Нов извор: VETERINARSKI ZAVOD</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/veterinarskizavod" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/09c3c606</id>
+  <title>Нов извор: AZOTARA</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://funkcioneri.cins.rs/sr/slucajevi/azotara" />
+  <summary type="text">Датум: 2018-10-29. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/fd66d670</id>
+  <title>Нов извор: Željko Mitrović: Među najvećim smo izvoznicima u Srbiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/zeljko-mitrovic-medju-najvecim-smo-izvoznicima-u-srbiji/" />
+  <summary type="text">Датум: 2018-01-25. Извор: Centar za istraživačko novinarstvo Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/a74fdb7a</id>
+  <title>Нов извор: Jorgovanka Tabaković plagirala značajan deo doktorata</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/jorgovanka-tabakovic-plagirala-znacajan-deo-doktorata/" />
+  <summary type="text">Датум: 2016-12-21. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/e18f3f18</id>
+  <title>Нов извор: Grad Novi Pazar mimo zakona uložio milion i po evra u izgradnju stadiona</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/grad-novi-pazar-mimo-zakona-ulozio-milion-i-po-evra-u-izgradnju-stadiona/" />
+  <summary type="text">Датум: 2013-04-04. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/b6f0562c</id>
+  <title>Нов извор: Problematične nabavke i krediti ugrozili kruševačku Toplanu</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/problematicne-nabavke-i-krediti-ugrozili-krusevacku-toplanu/" />
+  <summary type="text">Датум: 2013-02-28. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/cins-newsroom/73a5a19c</id>
+  <title>Нов извор: До БусПлуса кроз рупе у систему</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
+  <summary type="text">Датум: 2012-07-13. Извор: Центар за истраживачко новинарство Србије.</summary>
+ </entry>
+</feed>

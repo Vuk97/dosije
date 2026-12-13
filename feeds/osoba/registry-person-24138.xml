@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-24138.xml</id>
+ <title>Досије: Небојша Иванов</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-24138.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-24138" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24138/74b4b74d</id>
+  <title>Функција или улога: Директор / ЈКП Регионална депонија Пирот, Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24138-nebojsa-ivanov" />
+  <summary type="text">Датум: 2025-09-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24138/fab20da1</id>
+  <title>Функција или улога: Директор / ЈКП Регионална депонија Пирот, Пирот. Именовао: Скупштина Града Пирота.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24138-nebojsa-ivanov" />
+  <summary type="text">Датум: 2021-09-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24138/a83e1f0c</id>
+  <title>Нов извор: Имовина и функције: Nebojša Ivanov</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24138-nebojsa-ivanov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-24138/f8baf4aa</id>
+  <title>Чланак у архиви: Puštena u probni rad kompostana u Pirotu – prva i jedina u Srbiji</title>
+  <updated>2025-07-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/ekonomija/pustena-u-probni-rad-kompostana-u-pirotu-prva-i-jedina-u-srbiji/" />
+  <summary type="text">Датум: 2025-07-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

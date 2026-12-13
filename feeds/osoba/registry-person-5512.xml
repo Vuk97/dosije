@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5512.xml</id>
+ <title>Досије: Драгана Ћорић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5512.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5512" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5512/77a90f51</id>
+  <title>Функција или улога: Покрајински Омбудсман / Покрајински заштитник грађана - Омбудсман. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5512-dragana-coric" />
+  <summary type="text">Датум: 2022-11-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5512/0145cea3</id>
+  <title>Нов извор: Имовина и функције: Dragana Ćorić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5512-dragana-coric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5512/70bca533</id>
+  <title>Чланак у архиви: Dragana Janković: Aleksin zakon će zbog tolikog čekanja biti prevaziđen</title>
+  <updated>2020-08-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/dragana-jankovic-aleksin-zakon-ce-zbog-tolikog-cekanja-biti-prevaziden/" />
+  <summary type="text">Датум: 2020-08-25. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

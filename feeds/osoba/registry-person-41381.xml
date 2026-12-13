@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-41381.xml</id>
+ <title>Досије: Ненад Вујовић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-41381.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-41381" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41381/5c915698</id>
+  <title>Функција или улога: в.д. помоћника министра / Министарство пољопривреде, шумарства и водопривреде. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41381-nenad-vujovic" />
+  <summary type="text">Датум: 2023-09-23. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41381/4a6ca0c9</id>
+  <title>Нов извор: Имовина и функције: Nenad Vujović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41381-nenad-vujovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-41381/bd343262</id>
+  <title>Чланак у архиви: Veruju li građani deklaracijama u Srbiji?</title>
+  <updated>2016-09-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a193087-Veruju-li-gradjani-u-Srbiji-deklaracijama/" />
+  <summary type="text">Датум: 2016-09-13. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

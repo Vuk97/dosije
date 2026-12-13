@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-47489fd7b73a4f5f336f.xml</id>
+ <title>Досије: Институт за српску културу – Приштина</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-47489fd7b73a4f5f336f.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-47489fd7b73a4f5f336f" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-47489fd7b73a4f5f336f/ea50cde1</id>
+  <title>Нов извор: Имовина и функције: Bojan Ševo</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/32750-bojan-sevo" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-47489fd7b73a4f5f336f/016a6148</id>
+  <title>Нов извор: Имовина и функције: Gordan Bojković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/24439-gordan-bojkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-47489fd7b73a4f5f336f/c2b01837</id>
+  <title>Чланак у архиви: Prelasci i sporne saglasnosti – Fakultet srpskih studija dobio pojačanja, ne još i dozvolu, ministar „nagoveštava pomake“</title>
+  <updated>2026-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/istrazujemo/prelasci-i-sporne-saglasnosti-fakultet-srpskih-studija-dobio-pojacanja-ne-jos-i-dozvolu-ministar-nagovestava-pomake/" />
+  <summary type="text">Датум: 2026-10-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

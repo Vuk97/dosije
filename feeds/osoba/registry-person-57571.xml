@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-57571.xml</id>
+ <title>Досије: Милош Драгићевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-57571.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-57571" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/88e840fe</id>
+  <title>Функција или улога: Начелник / Градска општина Медијана. Именовао: Градско веће.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57571-milos-dragicevic" />
+  <summary type="text">Датум: 2021-04-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/1d6041f1</id>
+  <title>Нов извор: Имовина и функције: Miloš Dragićević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57571-milos-dragicevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/7fac5b87</id>
+  <title>Чланак у архиви: Grad sufinansira obnovu fasada do 90%, stanari plaćaju ostatak i pripremu dokumentacije</title>
+  <updated>2026-03-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/grad-sufinansira-obnovu-fasada-do-90-stanari-placaju-ostatak-i-pripremu-dokumentacije/" />
+  <summary type="text">Датум: 2026-03-20. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/de4e501b</id>
+  <title>Чланак у архиви: Izabran novi načelnik Uprave niške Opštine Medijana</title>
+  <updated>2026-03-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabran-novi-nacelnik-uprave-niske-opstine-medijana/" />
+  <summary type="text">Датум: 2026-03-03. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/3394a6d0</id>
+  <title>Чланак у архиви: Osnovano je još jedno gradsko telo u nizu – Komisija za obnovu oronulih fasada u Nišu</title>
+  <updated>2026-02-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/osnovano-je-jos-jedno-gradsko-telo-u-nizu-komisija-za-obnovu-oronulih-fasada-u-nisu/" />
+  <summary type="text">Датум: 2026-02-23. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/7914dbef</id>
+  <title>Чланак у архиви: Izabrana nova načelnica Uprave opozicione niške Opštine Medijana</title>
+  <updated>2025-07-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/izabrana-nova-nacelnica-uprave-opozicione-niske-opstine-medijana/" />
+  <summary type="text">Датум: 2025-07-25. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/90eb2569</id>
+  <title>Чланак у архиви: Opština Medijana raspisala konkurs za novog načelnika Uprave</title>
+  <updated>2025-05-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opstina-medijana-raspisala-konkurs-za-novog-nacelnika-uprave/" />
+  <summary type="text">Датум: 2025-05-15. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/0af7bf8c</id>
+  <title>Чланак у архиви: Načelnik Uprave opozicione Medijane podneo ostavku</title>
+  <updated>2025-04-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nacelnik-uprave-opozicione-medijane-podneo-ostavku/" />
+  <summary type="text">Датум: 2025-04-17. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-57571/fb3a41eb</id>
+  <title>Чланак у архиви: NPS podnosi krivičnu prijavu protiv Kocića i traži smenu načelnika Uprave Opštine Medijana</title>
+  <updated>2025-03-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/nps-podnosi-krivicnu-prijavu-protiv-kocica-i-trazi-smenu-nacelnika-uprave-opstine-medijana/" />
+  <summary type="text">Датум: 2025-03-18. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

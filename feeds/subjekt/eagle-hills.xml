@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/eagle-hills.xml</id>
+ <title>Досије: Игл Хилс</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-02T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/eagle-hills.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/eagle-hills" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/800075b0</id>
+  <title>Чланак у архиви: OTKRIVAMO Mohamed Alabar prodao svoj stan u Beogradu na vodi: Odlazi iz Srbije ili ostaje?</title>
+  <updated>2026-11-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/otkrivamo-mohamed-alabar-prodao-svoj-stan-u-beogradu-na-vodi-odlazi-ili-ostaje/" />
+  <summary type="text">Датум: 2026-11-02. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/f5698bd0</id>
+  <title>Нов извор: Država bez kontrole imovine u Savamali</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/drzava-bez-kontrole-imovine-u-savamali/" />
+  <summary type="text">Датум није наведен. Извор: BIRN Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/257ff58f</id>
+  <title>Чланак у архиви: Da li nedavne izmene pravilnika donose upotrebnu dozvolu Kuli Beograd: Da Vučić i Alabar otvaraju, a da ne fali jedan papir</title>
+  <updated>2026-04-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/da-li-nedavne-izmene-pravilnika-donose-upotrebnu-dozvolu-kuli-beograd-da-vucic-i-alabar-otvaraju-a-da-im-ne-fali-jedan-papir/" />
+  <summary type="text">Датум: 2026-04-27. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/bda9546f</id>
+  <title>Чланак у архиви: Kula Beograd i dalje bez upotrebne dozvole</title>
+  <updated>2025-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/kula-beograd-i-dalje-bez-upotrebne-dozvole/" />
+  <summary type="text">Датум: 2025-11-07. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/5ea3850b</id>
+  <title>Чланак у архиви: Igl hils o planovima u Crnoj Gori: Poštujemo zakone i želimo da donesemo dugoročnu ekonomsku vrednost</title>
+  <updated>2025-03-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/igl-hils-o-planovima-u-crnoj-gori-postujemo-zakone-i-zelimo-da-donesemo-dugorocnu-ekonomsku-vrednost/" />
+  <summary type="text">Датум: 2025-03-25. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/35a925d6</id>
+  <title>Чланак у архиви: Vidikovac proradio na papiru: BW Kula registrovala ogranak</title>
+  <updated>2024-08-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/vidikovac-proradio-na-papiru-bw-kula-registrovala-ogranak/" />
+  <summary type="text">Датум: 2024-08-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eagle-hills/38fb2fae</id>
+  <title>Чланак у архиви: Zašto su Česi i Slovaci sve prisutniji u Srbiji i na Balkanu: PPF grupa kao predvodnik i misterija ulaganja u medije</title>
+  <updated>2024-06-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/zasto-su-cesi-i-slovaci-sve-prisutniji-u-srbiji-i-na-balkanu-ppf-grupa-kao-predvodnik-i-misterija-ulaganja-u-medije/" />
+  <summary type="text">Датум: 2024-06-20. Извор: forbes-serbia.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-159.xml</id>
+ <title>Досије: Александар Мартиновић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-159.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-159" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-159/32222ee5</id>
+  <title>Функција или улога: Члан управног одбора / Фонд за развој Републике Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/159-aleksandar-martinovic" />
+  <summary type="text">Датум: 2024-05-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-159/97606f88</id>
+  <title>Функција или улога: Министар / Министарство пољопривреде, шумарства и водопривреде. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/159-aleksandar-martinovic" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-159/e3dfd2c2</id>
+  <title>Функција или улога: Министар / Министарство државне управе и локалне самоуправе. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/159-aleksandar-martinovic" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-159/d74395f7</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Martinović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/159-aleksandar-martinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-159/473a8ed1</id>
+  <title>Чланак у архиви: Novi protest malinara u Arilju: Protestna vožnja do Požege, pa na sastanak sa novim ministrom Martinovićem</title>
+  <updated>2024-05-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/novi-protest-malinara-u-arilju-protestna-voznja-do-pozege-pa-na-sastanak-sa-novim-ministrom-martinovicem/" />
+  <summary type="text">Датум: 2024-05-10. Извор: nova-rs.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5041886.xml</id>
+ <title>Досије: Дубравка Валић Недељковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5041886.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5041886" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5041886/4c4ac916</id>
+  <title>Функција или улога: Члан Савета / Регулаторно тело за електронске медије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041886-dubravka-valic-nedeljkovic" />
+  <summary type="text">Датум: 2026-07-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5041886/60b40112</id>
+  <title>Нов извор: Имовина и функције: Dubravka Valić Nedeljković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5041886-dubravka-valic-nedeljkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5041886/191d29b7</id>
+  <title>Чланак у архиви: NUNS podržava povratak nezavisnih članova u REM, opozicija upozorava da četiri glasa nisu dovoljna</title>
+  <updated>2026-07-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.masina.rs/nuns-podrzava-povratak-nezavisnih-clanova-u-rem-opozicija-upozorava-da-cetiri-glasa-nisu-dovoljna/" />
+  <summary type="text">Датум: 2026-07-07. Извор: masina-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5041886/92fa5a97</id>
+  <title>Чланак у архиви: Anketna komisija: Prorežimski mediji su se bavili svime osim bezbednošću stanice u Novom Sadu</title>
+  <updated>2025-03-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/anketna-komisija-prorezimski-mediji-su-se-bavili-svime-osim-bezbednoscu-stanice-u-novom-sadu/" />
+  <summary type="text">Датум: 2025-03-05. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5041886/a7c1028a</id>
+  <title>Чланак у архиви: Vlast gura pouzdane igrače, usvojena lista kandidata za Savet REM</title>
+  <updated>2024-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/vlast-gura-pouzdane-igrace-usvojena-lista-kandidata-za-savet-rem/" />
+  <summary type="text">Датум: 2024-12-20. Извор: nova-rs.</summary>
+ </entry>
+</feed>

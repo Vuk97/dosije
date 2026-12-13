@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-28993.xml</id>
+ <title>Досије: Предраг Вулетић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-07T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-28993.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-28993" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/e4643708</id>
+  <title>Чланак у архиви: PRITVOR DO 30 DANA ZA VULETIĆA I MILOVIĆ: Istraga zbog sumnje na zloupotrebu 130,9 miliona dinara</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/pritvor-do-30-dana-za-vuletica-i-milovic-istraga-zbog-sumnje-na-zloupotrebu-1309-miliona-dinara/" />
+  <summary type="text">Датум: 2026-11-07. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/1bccafc7</id>
+  <title>Чланак у архиви: NOVI SAD: Tužilaštvo traži pritvor za pokrajinskog sekretara P. V. zbog štete od 130,9 miliona dinara</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/novi-sad-tuzilastvo-trazi-pritvor-za-pokrajinskog-sekretara-p-v-zbog-stete-od-1309-miliona-dinara/" />
+  <summary type="text">Датум: 2026-11-07. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/ecd6cb46</id>
+  <title>Чланак у архиви: PROŠIRENA ISTRAGA U VOJVODINI: Nakon upada inspektora uhapšen pokrajinski sekretar Predrag Vuletić</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nsreporter.rs/2026/11/prosirena-istraga-u-vojvodini-nakon-upada-inspektora-uhapsen-pokrajinski-sekretar-predrag-vuletic/" />
+  <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/7fc936ee</id>
+  <title>Функција или улога: Покрајински секретар / Покрајински секретаријат за социјалну политику, демографију и равноправност полова. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/28993-predrag-vuletic" />
+  <summary type="text">Датум: 2024-05-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/61872a3d</id>
+  <title>Функција или улога: Покрајински секретар / Покрајински секретаријат за социјалну политику, демографију и равноправност полова. Именовао: Скупштина АП Војводине.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/28993-predrag-vuletic" />
+  <summary type="text">Датум: 2020-10-29. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-28993/984b9c97</id>
+  <title>Нов извор: Имовина и функције: Predrag Vuletić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/28993-predrag-vuletic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-53324.xml</id>
+ <title>Досије: Бранислав Васов</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-53324.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-53324" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53324/33108b5f</id>
+  <title>Функција или улога: Члан Већа / Општина Димитровград. Именовао: Скупштина општине Димитровград.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53324-branislav-vasov" />
+  <summary type="text">Датум: 2024-01-25. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53324/b708ffe5</id>
+  <title>Нов извор: Имовина и функције: Branislav Vasov</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53324-branislav-vasov" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53324/767be0b3</id>
+  <title>Чланак у архиви: Na listi SNS-a 28 južnjaka – najbolje rangirani doktor Goran Stanojević i odbornik Uroš Radulović</title>
+  <updated>2026-09-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/politika/na-listi-sns-a-28-juznjaka-najbolje-rangirani-doktor-goran-stanojevic-i-odbornik-uros-radulovic/" />
+  <summary type="text">Датум: 2026-09-14. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

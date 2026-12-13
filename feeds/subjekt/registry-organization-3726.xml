@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3726.xml</id>
+ <title>Досије: Завод за заштиту природе Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3726.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3726" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/0885e9c0</id>
+  <title>Чланак у архиви: "Teror nad prirodom trajao je 18 meseci": Biološki fakultet traži hitnu procenu štete u Pionirskom parku posle Ćacilenda</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/teror-nad-prirodom-trajao-je-18-meseci-bioloski-fakultet-trazi-hitnu-procenu-stete-u-pionirskom-parku-posle-cacilenda/" />
+  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/27010d1b</id>
+  <title>Чланак у архиви: OTKRIVAMO Zelenilo-Beograd nikad nije odobrilo postavljanje šatora u Pionirskom parku: Satelitski snimci pokazuju kako je izgledao Ćacilend</title>
+  <updated>2026-11-19T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/otkrivamo-zelenilo-beograd-nikad-nije-odobrilo-postavljanje-satora-u-pionirskom-parku-satelitski-snimci-pokazuju-kako-je-izgledao-cacilend/" />
+  <summary type="text">Датум: 2026-11-19. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/ab62aa5d</id>
+  <title>Чланак у архиви: Udruženje pejzažnih arhitekata: Pionirski park pretrpeo ozbiljna oštećenja, traži se hitna reakcija institucija</title>
+  <updated>2026-11-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/udruzenje-pejzaznih-arhitekata-pionirski-park-pretrpeo-ozbiljna-ostecenja-trazi-se-hitna-reakcija-institucija/" />
+  <summary type="text">Датум: 2026-11-08. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/771a0948</id>
+  <title>Нов извор: Имовина и функције: Marina Šibalić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40279-marina-sibalic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/66b999a6</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Došlić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5035504-aleksandra-doslic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/ec1952e3</id>
+  <title>Нов извор: Имовина и функције: Ksenija Hajduković (Đošanović)</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/25868-ksenija-hajdukovic-djosanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/5653ffb0</id>
+  <title>Чланак у архиви: CINS Info kviz #60 - 7.2.2025. - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2025-02-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-60-7-2-2025/" />
+  <summary type="text">Датум: 2025-02-06. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/08437766</id>
+  <title>Чланак у архиви: Direktorat nije utvrdio ko je ugrozio beloglave supove, let možda nije prijavljen - Centar za istraživačko novinarstvo Srbije</title>
+  <updated>2020-11-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/direktorat-nije-utvrdio-ko-je-ugrozio-beloglave-supove-let-mozda-nije-prijavljen/" />
+  <summary type="text">Датум: 2020-11-13. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3726/2839d264</id>
+  <title>Чланак у архиви: Divlja gradnja na vrhu Kopaonika | BIRN</title>
+  <updated>2017-11-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/divlja-gradnja-kafana-na-vrhu-srbije" />
+  <summary type="text">Датум: 2017-11-30. Извор: birn-newsroom.</summary>
+ </entry>
+</feed>

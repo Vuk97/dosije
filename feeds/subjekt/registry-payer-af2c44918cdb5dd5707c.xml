@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-af2c44918cdb5dd5707c.xml</id>
+ <title>Досије: ЈП Пошта Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-af2c44918cdb5dd5707c.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-af2c44918cdb5dd5707c" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/83d29224</id>
+  <title>Нов извор: Имовина и функције: Goran Ćirić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/370-goran-ciric" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/506f7d31</id>
+  <title>Чланак у архиви: Počinje prijavljivanje za legalizaciju: Ovo su svi saveti kako da prođete proceduru i na šta da obratite pažnju</title>
+  <updated>2025-12-08T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/pocinje-prijavljivanje-za-legalizaciju-ovo-su-svi-saveti-kako-da-prodjete-proceduru-i-na-sta-da-obratite-paznju/" />
+  <summary type="text">Датум: 2025-12-08. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/e452a1af</id>
+  <title>Чланак у архиви: Lošije poslovanje velikih državnih preduzeća u 2024: Kako su se istopili profiti</title>
+  <updated>2025-05-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/losije-poslovanje-velikih-drzavnih-preduzeca-u-2024-kako-su-se-istopili-profiti/" />
+  <summary type="text">Датум: 2025-05-04. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/cbfd2101</id>
+  <title>Чланак у архиви: Uvećani računi za struju, rok za žalbe istekao: Kako smo stigli od propusta do popusta?</title>
+  <updated>2024-01-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/uvecani-racuni-za-struju-rok-za-zalbe-istekao-kako-smo-stigli-od-propusta-do-popusta/" />
+  <summary type="text">Датум: 2024-01-30. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/6b2e6c34</id>
+  <title>Чланак у архиви: CINS Info kviz - 24. novembar 2023.</title>
+  <updated>2023-11-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-24-novembar-2023/" />
+  <summary type="text">Датум: 2023-11-24. Извор: cins-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/77b42cd3</id>
+  <title>Чланак у архиви: Štrajk poštara u Srbiji: Stižu pretnje otkazima dok Vučićeva pisma stižu penzionerima</title>
+  <updated>2023-11-03T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/strajk-postara-u-srbiji-stizu-pretnje-otkazima-dok-vuciceva-pisma-stizu-penzionerima/" />
+  <summary type="text">Датум: 2023-11-03. Извор: nova-rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-af2c44918cdb5dd5707c/58ecc3d6</id>
+  <title>Чланак у архиви: A od kuma – upravni odbor</title>
+  <updated>2011-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/a-od-kuma-upravni-odbor/" />
+  <summary type="text">Датум: 2011-12-17. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

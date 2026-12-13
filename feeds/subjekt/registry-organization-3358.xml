@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3358.xml</id>
+ <title>Досије: Музеј Николе Тесле</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-3358.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-3358" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3358/e86da055</id>
+  <title>Нов извор: Имовина и функције: Andrija Bojanić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38446-andrija-bojanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3358/6cfbf3a9</id>
+  <title>Нов извор: Имовина и функције: Ivona Jevtić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34921-ivona-jevtic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3358/65a11543</id>
+  <title>Нов извор: Имовина и функције: Ana Urošević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53735-ana-urosevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-3358/4bc1a244</id>
+  <title>Чланак у архиви: Nikola Tesla napušta Krunsku posle 70 godina: Muzej se seli na novu lokaciju, poznato i gde</title>
+  <updated>2026-06-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Beograd/a2247547/muzej-nikole-tesle-se-seli-na-beograd-na-vodi.html" />
+  <summary type="text">Датум: 2026-06-30. Извор: mondo.</summary>
+ </entry>
+</feed>

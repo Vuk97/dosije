@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5523.xml</id>
+ <title>Досије: Павле Петровић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5523.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5523" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/3e9084f8</id>
+  <title>Функција или улога: Председник / Фискални савет Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5523-pavle-petrovic" />
+  <summary type="text">Датум: 2017-07-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/0848183f</id>
+  <title>Нов извор: Имовина и функције: Pavle Petrović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5523-pavle-petrovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/f55b6d3c</id>
+  <title>Чланак у архиви: ISTRAŽUJEMO Kakvo je stanje u državnoj kasi: Prihodi ne rastu, iako bi trebalo</title>
+  <updated>2025-03-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/istrazujemo-kakvo-je-stanje-u-drzavnoj-kasi-prihodi-ne-rastu-iako-bi-trebalo/" />
+  <summary type="text">Датум: 2025-03-28. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/3fc494f5</id>
+  <title>Чланак у архиви: Pavle Petrović o četiri velike inflacije koje su pregurale Jugoslavija i Srbija: Svima je okidač bio isti</title>
+  <updated>2025-01-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/novac/pavle-petrovic-o-cetiri-velike-inflacije-koje-su-pregurale-jugoslavija-i-srbija-svima-je-okidac-bio-isti/" />
+  <summary type="text">Датум: 2025-01-12. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/b997755e</id>
+  <title>Чланак у архиви: INTERVJU Milojko Arsić: Ovaj model rasta i politika kursa mogu da traju najduže do kraja ove decenije</title>
+  <updated>2025-01-01T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/biznis/intervju-milojko-arsic-ovaj-model-rasta-i-politika-kursa-mogu-da-traju-najduze-do-kraja-ove-decenije/" />
+  <summary type="text">Датум: 2025-01-01. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/7d88a8be</id>
+  <title>Чланак у архиви: EKSKLUZIVNO Blagoje Paunović, novi predsednik Fiskalnog saveta: Najosetljiviji deo javnih finansija su najavljena kapitalna ulaganja</title>
+  <updated>2024-08-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://forbes.n1info.rs/lideri/ekskluzivno-blagoje-paunovic-novi-predsednik-fiskalnog-saveta-najosetljiviji-deo-javnih-finansija-su-najavljena-kapitalna-ulaganja/" />
+  <summary type="text">Датум: 2024-08-06. Извор: forbes-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/6e7f1ed4</id>
+  <title>Чланак у архиви: Analitičari: Politički motivisana odluka za plate i penzije</title>
+  <updated>2017-10-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a335203-Analiticari-o-povecanju-plata-i-penzija/" />
+  <summary type="text">Датум: 2017-10-15. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/93b60330</id>
+  <title>Чланак у архиви: Može li povećanje plata i penzija biti "veće nego ikada"?</title>
+  <updated>2017-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a331492-Moze-li-povecanje-plata-i-penzija-biti-vece-nego-ikada/" />
+  <summary type="text">Датум: 2017-09-29. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/5e4a3bdf</id>
+  <title>Чланак у архиви: "Posebna metodologija" Siniše Malog o dugu Beograda</title>
+  <updated>2017-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a331516-Posebna-metodologija-Sinise-Malog-o-dugu-Beograda/" />
+  <summary type="text">Датум: 2017-09-29. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/1435f180</id>
+  <title>Чланак у архиви: Pavle Petrović: Mali računa dug po "svojoj metodologiji"</title>
+  <updated>2017-09-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a331378-Pavle-Petrovic-o-dugu-Beograda/" />
+  <summary type="text">Датум: 2017-09-29. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/879304dc</id>
+  <title>Чланак у архиви: Upozorenje sa Kopaonika: Uzaludan uspeh bez nastavka štednje</title>
+  <updated>2017-03-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a233181-Nastavak-stednje-neophodan/" />
+  <summary type="text">Датум: 2017-03-07. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/bdf42a0d</id>
+  <title>Чланак у архиви: Kakav standard građani mogu da očekuju u 2017?</title>
+  <updated>2017-01-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a220356-Standard-gradjana-u-2017/" />
+  <summary type="text">Датум: 2017-01-10. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/344d7372</id>
+  <title>Чланак у архиви: Za veće plate potrebno više investicija</title>
+  <updated>2017-01-10T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a220314-Za-vece-plate-potrebno-vise-investicija/" />
+  <summary type="text">Датум: 2017-01-10. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/32fc2b84</id>
+  <title>Чланак у архиви: Ekonomski uspešna godina, ali građani to ne osećaju</title>
+  <updated>2016-12-30T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a218005-Ekonomski-uspesna-godina-ali-gradjani-to-ne-osecaju/" />
+  <summary type="text">Датум: 2016-12-30. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/518490d8</id>
+  <title>Чланак у архиви: Fiskalni savet kritikuje budžet: Propuštena prilika</title>
+  <updated>2016-12-09T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a213547-Fiskalni-savet-kritikuje-budzet-Propustena-prilika/" />
+  <summary type="text">Датум: 2016-12-09. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/de474694</id>
+  <title>Чланак у архиви: Odbor prihvatio predlog budžeta i pored zahteva za odlaganje</title>
+  <updated>2016-12-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a212303-Sednica-Odbora-za-finansije/" />
+  <summary type="text">Датум: 2016-12-04. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/d68a9680</id>
+  <title>Чланак у архиви: Vujović o budžetu: Gledajte malo đevrek, a ne samo rupu</title>
+  <updated>2016-12-04T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a212363-Vujovic-o-budzetu-Gledajte-malo-djevrek-a-ne-samo-rupu/" />
+  <summary type="text">Датум: 2016-12-04. Извор: n1-serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5523/2bb3fe05</id>
+  <title>Чланак у архиви: Da li je Vlada Srbije dobro skockala budžet?</title>
+  <updated>2014-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a22301-Budzet-za-2015-dobar-zaokret/" />
+  <summary type="text">Датум: 2014-12-23. Извор: n1-serbia.</summary>
+ </entry>
+</feed>

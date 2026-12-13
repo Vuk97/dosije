@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-10710.xml</id>
+ <title>Досије: Миодраг Гавриловић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-10710.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-10710" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10710/a45c7bce</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Вождовац. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10710-miodrag-gavrilovic" />
+  <summary type="text">Датум: 2024-07-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10710/9f87c32e</id>
+  <title>Функција или улога: Народни посланик / Народна скупштина Републике Србије. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10710-miodrag-gavrilovic" />
+  <summary type="text">Датум: 2022-08-01. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10710/643f002d</id>
+  <title>Нов извор: Имовина и функције: Miodrag Gavrilović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/10710-miodrag-gavrilovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-10710/9ea4e196</id>
+  <title>Чланак у архиви: Miodrag Gavrilović: Na Novom Beogradu se ne bi desila ova izborna tragedija da je stranka Dragana Đilasa imala svoje predstavnike u GIK-u</title>
+  <updated>2024-06-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/emisije/miodrag-gavrilovic-na-novom-beogradu-se-ne-bi-desila-ova-izborna-tragedija-da-je-stranka-dragana-djilasa-imala-svoje-predstavnike-u-gik-u/" />
+  <summary type="text">Датум: 2024-06-05. Извор: nova-rs.</summary>
+ </entry>
+</feed>

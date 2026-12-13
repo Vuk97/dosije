@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/rts-public-service.xml</id>
+ <title>Досије: Радио-телевизија Србије</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/rts-public-service.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/rts-public-service" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/602f94ea</id>
+  <title>Нов извор: Укинута пресуда Дијани Хркаловић, наложено да се суђење понови</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/pretraga/tagStories.html?tag=dijana-hrkalovic&amp;tagId=32270" />
+  <summary type="text">Датум: 2025-12-05. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/e7d3f1a2</id>
+  <title>Нов извор: Одбрана и тужилаштво тражили да се понови суђење Хркаловићевој и осталим окривљенима</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5806100/sudjenje-dijani-hrkalovic.html" />
+  <summary type="text">Датум: 2025-10-14. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/c247ac2e</id>
+  <title>Нов извор: Hapšenje u „Ziđinu” u Boru, dva radnika primala mito za informacije o nabavkama</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/5563326/.html?print=true" />
+  <summary type="text">Датум: 2024-10-24. Извор: Radio-televizija Srbije.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/c6b8a2ec</id>
+  <title>Нов извор: Бивши радници ДБ-а, ослобођени кривице за убиство Ћурувије, пишу тужбе на више адреса и траже одштету</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/drustvo/5464359/ratko-romic-milan-radonjic-tuzbe-.html" />
+  <summary type="text">Датум: 2024-06-11. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/c56221f0</id>
+  <title>Нов извор: Тужилаштво демантује повезаност предмета ЕПС-а и премештања тужитељке; Савовић: Нисам тражила премештај</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/drustvo/5135335/tuziteljka-smena-savovic-eps.html" />
+  <summary type="text">Датум: 2023-02-24. Извор: Радио-телевизија Србије (РТС).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/454367c3</id>
+  <title>Нов извор: Pravosnažna presuda u slučaju "Galenika 1" - Ognjanoviću smanjena kazna za šest meseci</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/hronika/4711862/.html?print=true" />
+  <summary type="text">Датум: 2022-02-21. Извор: РТС, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/89c7dc73</id>
+  <title>Нов извор: Бубало правоснажно ослобођен оптужби око приватизације Луке Београд</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://rts.rs/vesti/hronika/4565245/bubalo-luka-beograd-oslobodjen-apelacioni-sud.html" />
+  <summary type="text">Датум: 2021-10-26. Извор: Radio Television of Serbia (RTS) / Tanjug.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/5a3c9a05</id>
+  <title>Нов извор: Potvrđena optužnica protiv Belivukove grupe</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4551936/potvrdjena-optuznica-protiv-belivukove-grupe.html" />
+  <summary type="text">Датум: 2021-10-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/a8e98a7e</id>
+  <title>Нов извор: Александру Митровићу годину дана кућног затвора јер је возилом усмртио девојку</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/hronika/4456013/aleksandar-mitrovic-andrea-bojanic.html" />
+  <summary type="text">Датум: 2021-07-24. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/f78dae6c</id>
+  <title>Нов извор: Milutin Jeličić Jutka osuđen na tri meseca zatvora, Marija Lukić: Zadovoljna sam</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/4014328/milutin-jelicic-jutka-osudjen-na-tri-meseca-zatvora-marija-lukic-zadovoljna-sam.html" />
+  <summary type="text">Датум: 2020-07-10. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/fe6d4989</id>
+  <title>Нов извор: Presude u aferi "Indeks" – ukupno 61 godina zatvora</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/3764618/presude-u-aferi-indeks--ukupno-61-godina-zatvora.html" />
+  <summary type="text">Датум: 2019-12-06. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/802c4a30</id>
+  <title>Нов извор: El Dahra proglašena kupcem, za PKB ponudila 105,05 miliona evra</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/ekonomija/3258118/.html?print=true" />
+  <summary type="text">Датум: 2018-09-14. Извор: Radio Television of Serbia.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/8107f1e7</id>
+  <title>Нов извор: Obustavljena istraga protiv Bogoljuba Karića za "Mobtel"</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/hronika/2576655/obustavljena-istraga-protiv-bogoljuba-karica-za-mobtel.html" />
+  <summary type="text">Датум: 2016-12-27. Извор: Radio Television of Serbia (RTS).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/8d5c3e2a</id>
+  <title>Нов извор: Obustavljena istraga protiv Mlađana Dinkića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/2574730/.html?print=true" />
+  <summary type="text">Датум: 2016-12-26. Извор: РТС, пренос саопштења тужилаштва.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/6b11154a</id>
+  <title>Нов извор: Ukinut pritvor sinu Željka Mitrovića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/1409684/Ukinut%2Bpritvor%2Bsinu%2B%C5%BDeljka%2BMitrovi%C4%87a.html" />
+  <summary type="text">Датум: 2013-10-04. Извор: Радио-телевизија Србије, пренос Танјуга.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/c718ca25</id>
+  <title>Нов извор: Rat TV Pinka i Blica</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Prenosimo/1373944/Rat%2BTV%2B%22Pinka%22%2Bi%2B%22Blica%22.html" />
+  <summary type="text">Датум: 2013-08-07. Извор: Radio-televizija Srbije, preneto iz Politike.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/13ec2041</id>
+  <title>Нов извор: Министар Кнежевић ослобођен оптужби</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/1203474/ministar-knezevic-oslobodjen-optuzbi.html" />
+  <summary type="text">Датум: 2012-11-01. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/25e41bd6</id>
+  <title>Нов извор: Presude carinskoj mafiji</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/Hronika/867482/.html?print=true" />
+  <summary type="text">Датум: 2011-06-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/06a108d9</id>
+  <title>Нов извор: Потврђена пресуда у афери „Кофер“</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/839632/potvrdjena-presuda-u-aferi-kofer.html" />
+  <summary type="text">Датум: 2011-02-08. Извор: РТС, пренос саопштења Апелационог суда у Београду.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/105dfd95</id>
+  <title>Нов извор: Maksimalne kazne za Đinđićeve ubice</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/321231/.html?print=true" />
+  <summary type="text">Датум: 2009-11-24. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/rts-public-service/5e2d36bc</id>
+  <title>Нов извор: Vrhovni sud potvrdio presudu za ubistvo Đinđića</title>
+  <updated>2026-10-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/36021/vrhovni-sud-potvrdio-presudu-za-ubistvo-djindjica.html" />
+  <summary type="text">Датум: 2008-12-29. Извор: Радио-телевизија Србије.</summary>
+ </entry>
+</feed>

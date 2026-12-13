@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-19272.xml</id>
+ <title>Досије: Владислава Ивковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-07T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-19272.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-19272" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/f318566b</id>
+  <title>Чланак у архиви: Advokatska komora Niša traži proveru Vučićevih pomilovanja u krivičnim postupcima pred niškim sudom</title>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/advokatska-komora-nisa-trazi-proveru-vucicevih-pomilovanja-u-krivicnim-postupcima-pred-niskim-sudom/" />
+  <summary type="text">Датум: 2026-11-07. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/95744877</id>
+  <title>Функција или улога: Помоћник Градоначелника / Град Ниш. Именовао: Градоначелник.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19272-vladislava-ivkovic" />
+  <summary type="text">Датум: 2020-09-03. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/fa1c18a7</id>
+  <title>Функција или улога: Начелник управе / Град Ниш - Управа за комуналне делатности, енергетику и саобраћај. Именовао: Агенција за борбу против корупције.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19272-vladislava-ivkovic" />
+  <summary type="text">Датум: 2011-03-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/e5d3a283</id>
+  <title>Нов извор: Имовина и функције: Vladislava Ivković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/19272-vladislava-ivkovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/c8c15576</id>
+  <title>Чланак у архиви: 12 uhapšenih članova niškog Štaba priznalo krivicu i pušteno da se brane sa slobode</title>
+  <updated>2025-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/12-uhapsenih-clanova-niskog-staba-priznalo-krivicu-i-pusteno-da-se-brane-sa-slobode/" />
+  <summary type="text">Датум: 2025-02-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/9a35317e</id>
+  <title>Чланак у архиви: Predsednik DS Srđan Milivojević: Niš je SNS-ova prestonica korupcije</title>
+  <updated>2025-02-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/predsednik-ds-srdjan-milivojevic-nis-je-sns-ova-prestonica-korupcije/" />
+  <summary type="text">Датум: 2025-02-24. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19272/2447308f</id>
+  <title>Чланак у архиви: Niške profesorke podržale studente, pa izbačene iz „Niša i Vizantije“: Nadležni ćute, profesori ih brane</title>
+  <updated>2025-01-31T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.juznevesti.com/drustvo/niske-profesorke-podrzale-studente-pa-izbacene-iz-nisa-i-vizantije-nadlezni-cute-profesori-ih-brane/" />
+  <summary type="text">Датум: 2025-01-31. Извор: juzne-vesti-newsroom.</summary>
+ </entry>
+</feed>

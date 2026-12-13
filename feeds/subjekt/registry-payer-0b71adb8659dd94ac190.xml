@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-0b71adb8659dd94ac190.xml</id>
+ <title>Досије: Општина Зубин Поток</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-11-20T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-payer-0b71adb8659dd94ac190.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-payer-0b71adb8659dd94ac190" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/933a7e75</id>
+  <title>Чланак у архиви: Sve je srušeno DO TEMELJA: Ministarka tzv. Kosova se pohvalila rušenjem na Gazivodama</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/srbija/4436617-sve-je-sruseno-do-temelja-ministarka-tzv-kosova-se-pohvalila-rusenjem-na-gazivodama" />
+  <summary type="text">Датум: 2026-11-20. Извор: telegraf-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/90737df7</id>
+  <title>Чланак у архиви: Nastavlja se rušenje objekata na jezeru Gazivode na Kosovu</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jezero-gazivode-sever-kosova-rusenje-objekata/33902544.html" />
+  <summary type="text">Датум: 2026-11-20. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/6f343fc7</id>
+  <title>Чланак у архиви: Srušene još dve vikendice na Gazivodama, vlasnicima četiri letnjikovca uručeni zahtevi za uklanjanje objekata</title>
+  <updated>2026-11-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/srusene-jos-dve-vikendice-na-gazivodama-vlasnicima-cetiri-letnjikovca-urucen-zahtev" />
+  <summary type="text">Датум: 2026-11-20. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/9dc67431</id>
+  <title>Чланак у архиви: Donosi li promjena vlasti u Srbiji novu priliku za dijalog sa Srbima na Kosovu?</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-promjena-vlasti-srpska-lista-dijalog/33892306.html" />
+  <summary type="text">Датум: 2026-11-06. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/d6d69765</id>
+  <title>Нов извор: Имовина и функције: Veljko Nestorović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5006796-veljko-nestorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/2f724f26</id>
+  <title>Нов извор: Имовина и функције: Dejan Eraković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50733-dejan-erakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/eec53c6e</id>
+  <title>Нов извор: Имовина и функције: Radosav Božović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5797-radosav-bozovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/8e4958fc</id>
+  <title>Нов извор: Имовина и функције: Ivica Trifunović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5801-ivica-trifunovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/0679c491</id>
+  <title>Нов извор: Имовина и функције: Jovica Kapetanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2825-jovica-kapetanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/ada57b3f</id>
+  <title>Чланак у архиви: Kurti: Srbija sprema nove napade na Kosovo - Kosovo Online</title>
+  <updated>2023-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/vesti/politika/kurti-srbija-sprema-nove-napade-na-kosovo-23-12-2023" />
+  <summary type="text">Датум: 2023-12-23. Извор: kosovo-online-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/c61269da</id>
+  <title>Чланак у архиви: Radoičić povezan sa uzgajivačima marihuane na severu Kosova | BIRN</title>
+  <updated>2023-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://birn.rs/milan-radoicic-marihuana-na-severu-kosova/" />
+  <summary type="text">Датум: 2023-12-12. Извор: birn-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-payer-0b71adb8659dd94ac190/e0b66524</id>
+  <title>Чланак у архиви: Bombe i meci: strah i prezir na severu Kosova</title>
+  <updated>2019-01-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cins.rs/bombe-i-meci-strah-i-prezir-na-severu-kosova/" />
+  <summary type="text">Датум: 2019-01-16. Извор: cins-newsroom.</summary>
+ </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6527.xml</id>
+ <title>Досије: Општина Пећ</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-10-29T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6527.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6527" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6527/c4594a59</id>
+  <title>Чланак у архиви: Suspendovane glavna tužiteljka u Peći i tužiteljka u slučaju Arlinde Zekaj, kao i 11 policajaca</title>
+  <updated>2026-10-29T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-tuzilastvo-spuspenzije-zekaj/33886716.html" />
+  <summary type="text">Датум: 2026-10-29. Извор: rfe-newsroom.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6527/738689f1</id>
+  <title>Нов извор: Имовина и функције: Miloš Dimitrijević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4665-milos-dimitrijevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6527/e8aa1e6b</id>
+  <title>Чланак у архиви: STARICA (74) KOJA NIJE HTELA DA ODE IZ PRIŠTINE: Mileva je jedna od retkih Srba koji i dalje žive u ovom gradu</title>
+  <updated>2021-01-02T00:00:00Z</updated>
+  <link rel="alternate" href="https://mondo.rs/Info/Drustvo/a1418355/srbi-koji-zive-u-pristini-da-li-ima-srba-u-pristini-pristina-srpsko-stanovnistvo.html" />
+  <summary type="text">Датум: 2021-01-02. Извор: mondo.</summary>
+ </entry>
+</feed>
