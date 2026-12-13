@@ -706,8 +706,29 @@
     localize(section);
     if(focusPanel){const title=document.getElementById('home-map-panel-title');if(title)title.focus();}
   }
+  function homeNowSection() {
+    // The three dossiers whose newest dated, non-scheduled event is latest: what is moving now.
+    const today=new Date().toISOString().slice(0,10);
+    const last=c=>(c.events||[]).filter(e=>e.date&&!e.scheduled&&String(e.date)<=today).map(e=>String(e.date)).sort().pop()||'';
+    const moving=D.cases.map(c=>[last(c),c]).filter(([d])=>d).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,3);
+    const cards=moving.map(([d,c])=>{const ev=(c.events||[]).filter(e=>String(e.date)===d&&!e.scheduled).pop();const n=(c.events||[]).length;
+      return `<a class="home-now-case" href="#/slucaj/${esc(c.id)}"><span class="home-now-date">${esc(d)}</span><strong>${esc(c.title)}</strong><small>${esc(String(ev?.text||c.summary||'').slice(0,170))}${String(ev?.text||c.summary||'').length>170?'…':''}</small><span class="home-now-meta">${n} датираних записа · ${esc(c.status?.label||'стање није наведено')}</span></a>`;}).join('');
+    const tools=[
+      ['lupa.html','Лупа','питај базу као истраживач: одговор из јавних записа и ниво поузданости','optional'],
+      ['#/izbori','Избори 2026','збирни резултати РИК-а по општинама и бирачким местима',officialRegistersEnabled()],
+      ['#/konkursi','Јавни новац за медије','16.590 додела на конкурсима 2015–2022, по општини и медију',officialRegistersEnabled()],
+      ['#/rokovi','Најаве и рокови','шта је обећано, до када, и шта су извори касније забележили',promisesEnabled()],
+      ['#/obrasci','Обрасци','исти актери у више предмета и догађаји током функције',patternsEnabled()],
+      ['#/zakljucci','Закључци из доказа','шта правила изводе из датираних записа, са нивоом поузданости',conclusionsEnabled()],
+      ['#/praznine','Празнине','где хронологија ћути и који предмети су застали',gapsEnabled()],
+      ['#/novo','Ново у издању','шта је додато од прошлог издања',true],
+    ].filter(t=>t[3]);
+    const toolHtml=tools.map(([href,name,text,on])=>`<li${on==='optional'?` hidden data-optional-page="${esc(href)}"`:''}><a href="${esc(href)}"><strong>${name}</strong><span>${esc(text)}</span></a></li>`).join('');
+    return `<section class="home-now" aria-labelledby="home-now-title"><div class="home-now-head"><span class="world-kicker">САДА У ФОКУСУ</span><h2 id="home-now-title">Шта се управо мења и чиме то можеш да провериш</h2><p>Предмети са најновијим датираним записом у бази, и алати којима се записи повезују кроз године. Сваки запис води до јавног извора; сигнал није доказ.</p></div><div class="home-now-cases">${cards}</div><ul class="home-now-tools">${toolHtml}</ul></section>`;
+  }
   function enhanceHome() {
     if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0])window.DOSIJE_HOME_CORPUS?.mount(app);
+    if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0]&&!document.querySelector('.home-now')){const hero=document.querySelector('.world-hero')||document.querySelector('.intro');if(hero){hero.insertAdjacentHTML('afterend',homeNowSection());document.querySelectorAll('.home-now [data-optional-page]').forEach(item=>fetch(item.dataset.optionalPage,{method:'HEAD'}).then(r=>{if(r.ok)item.hidden=false;}).catch(()=>{}));}}
     const intro=document.querySelector('.intro');if(!intro)return;
     intro.classList.add('atlas-summary');
     document.querySelectorAll('.intro .stat span').forEach((label,i)=>{label.textContent=['ПРОФИЛА У ПРЕГЛЕДУ','ДОСИЈЕА','ИЗВОРА'][i];});
