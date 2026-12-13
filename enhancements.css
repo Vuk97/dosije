@@ -507,3 +507,22 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .home-now-tools a:hover,.home-now-tools a:focus-visible{border-color:currentColor}
 .home-now-tools strong{font-size:15px}
 .home-now-tools span{font-size:13px;opacity:.7;line-height:1.4}
+
+/* Главна навигација по питањима читаоца (questionNav у app.js) */
+.qnav{gap:.15rem;flex-wrap:wrap;min-height:44px;position:relative}
+.qnav>a,.qnav>button,.qnav-group>summary{display:inline-flex;align-items:center;gap:.35rem;padding:.6rem .75rem;color:#eaf5e5;font:600 13px/1 var(--sans,system-ui,sans-serif);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;list-style:none}
+.qnav-group>summary::-webkit-details-marker{display:none}
+.qnav-group>summary span{font-size:10px;opacity:.7}
+.qnav>a:hover,.qnav>button:hover,.qnav-group>summary:hover,.qnav-group[open]>summary{background:#ffffff14}
+.qnav>a.current,.qnav-group.current>summary{border-bottom-color:#e2b04a}
+.qnav-plain{font-weight:500!important;text-transform:none!important;letter-spacing:0!important;opacity:.85}
+.qnav-spacer{flex:1}
+.qnav-group{position:static}
+.qnav-panel{position:absolute;left:1.5rem;right:1.5rem;top:100%;z-index:45;background:#173a37;border:1px solid #789786;border-top:0;box-shadow:0 18px 40px #071b1bcc;padding:1rem 1.25rem 1.25rem;color:#eaf5e5}
+.qnav-panel>p{margin:0 0 .75rem;font-size:14px;opacity:.75}
+.qnav-panel ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.4rem}
+.qnav-panel a{display:flex;flex-direction:column;gap:.2rem;padding:.6rem .7rem;color:#eaf5e5;text-decoration:none;border:1px solid #52736a;height:100%}
+.qnav-panel a:hover,.qnav-panel a:focus-visible,.qnav-panel a[aria-current="page"]{border-color:#e2b04a;background:#ffffff0d}
+.qnav-panel strong{font-size:15px}
+.qnav-panel span{font-size:13px;opacity:.75;line-height:1.35}
+@media (max-width:760px){.qnav-spacer{display:none}.qnav-panel{left:.5rem;right:.5rem}.qnav>a,.qnav>button,.qnav-group>summary{padding:.55rem .5rem;font-size:12px}}
