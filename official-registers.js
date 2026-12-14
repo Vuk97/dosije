@@ -473,7 +473,7 @@
     const codes = new Set(rows.map(row => row.code));
     const apart = grants.byBody.filter(row => !codes.has(row[0]));
     append(area, 'h3', 'Органи ван списка општина');
-    append(area, 'p', 'Градови са градским општинама додељују новац на нивоу града, а министарство и покрајински секретаријат немају шифру општине. Зато нису спојени са изборним резултатом.');
+    append(area, 'p', 'У датотеци постоје засебни записи о доделама и за градове и за поједине градске општине. Органи испод немају шифру која се поклапа са изборним записом; њихови износи нису приписани градским општинама.');
     const list = append(area, 'ul');
     for (const row of apart.sort((a, b) => b[3] - a[3])) {
       const item = append(list, 'li');
@@ -482,6 +482,14 @@
     }
     append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
     append(area, 'p', 'Износ по бирачу је номинални збир из одлука 2015–2022. подељен бројем уписаних бирача 2026; служи само за поређење величина.', 'official-source');
+    for (const id of [election.register, grants.register]) {
+      const source = data.registers.find(row => row.id === id);
+      if (source) {
+        const paragraph = append(area, 'p', 'Извор: ', 'official-source');
+        link(paragraph, source.title, source.url, true);
+        paragraph.append(` (архивски снимак од ${captured(source.captured)}).`);
+      }
+    }
     draw();
   }
   function fillPlace(area, data, detail, code) {

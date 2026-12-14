@@ -3,12 +3,54 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml</id>
  <title>Досије: Братислав Гашић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-14T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bratislav-gasic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/eba519f5</id>
+  <title>Функција или улога: Министар / Министарство одбране. Именовао: Народна скупштина Републике Србије. (до 2025-04)</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/02b6ffc9</id>
+  <title>Функција или улога: Министар / Министарство унутрашњих послова. Именовао: Народна скупштина Републике Србије. (до 2024-05)</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2fe13c71</id>
+  <title>Функција или улога: Директор Безбедносно-информативне агенције (до 2022-10)</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/296027/bratislav-gasic.php" />
+  <summary type="text">Датум: 2017-05-29. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/f31fb373</id>
+  <title>Функција или улога: Министар одбране у Влади Републике Србије (до 2016-02)</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/296027/bratislav-gasic.php" />
+  <summary type="text">Датум: 2014-04. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/37c9c7ab</id>
+  <title>Функција или улога: Градоначелник града Крушевца (до 2014-04)</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/296027/bratislav-gasic.php" />
+  <summary type="text">Датум: 2012-06. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/0cf46b3a</id>
+  <title>Нов извор: Братислав Гашић</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/296027/bratislav-gasic.php" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2662bfa9</id>
   <title>Догађај у повезаном предмету: Јовањица: Према БИРН-у, на суђењу су приказане поруке из апликације „Разговор“; суд је одложио доказе о Тошићу јер БИА више од шест месеци није одговорила на захтев да с…</title>
@@ -178,25 +220,11 @@
   <summary type="text">Датум: 2025-04-16. Извор: Imovina funkcionera.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/9cfef169</id>
-  <title>Функција или улога: Министар / Министарство одбране. Именовао: Народна скупштина Републике Србије.</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
-  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5e539a37</id>
   <title>Функција или улога: Одборник / Скупштина града Крушевца. Именовао: Непосредно од грађана.</title>
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
   <summary type="text">Датум: 2024-01-31. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ba45526b</id>
-  <title>Функција или улога: Министар / Министарство унутрашњих послова. Именовао: Народна скупштина Републике Србије.</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
-  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5a65934b</id>
@@ -330,33 +358,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=4" />
   <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/725ff00a</id>
-  <title>Нов извор: Vučić: Država je rešila aferu Jovanjica</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/31113859.html" />
-  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/43cef6d3</id>
-  <title>Нов извор: Načelnik Milenković: Nije pronađena bilo kakva veza porodice Vučić sa Jovanjicom</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://rtv.rs/sr_lat/hronika/nacelnik-milenkovic-nije-pronadjena-bilo-kakva-veza-porodice-vucic-sa-jovanjicom_1083053.html" />
-  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2dc880b7</id>
-  <title>Догађај у повезаном предмету: Јовањица: МУП је објавио Миленковићеву изјаву да истрагом није утврђена веза породице Вучић са случајем и да он није трпео притиске од било кога из МУП-а. То је званична…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=2" />
-  <summary type="text">Датум: 2020-01-10. Извор: Radio-televizija Vojvodine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ecf4ef38</id>
-  <title>Догађај у повезаном предмету: Јовањица: Полиција је привела Колувију након саобраћајне контроле и претресла имање Јовањица; оптужница касније тврди да је заплењено око 1,6 тона осушеног канабиса.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=1" />
-  <summary type="text">Датум: 2019-11-13. Извор: BIRN Srbija.</summary>
  </entry>
 </feed>
