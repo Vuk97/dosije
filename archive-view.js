@@ -145,6 +145,11 @@
       form.vrsta.insertAdjacentHTML('beforeend', index.kinds.map(k => `<option value="${esc(k)}">${esc(KIND_LABELS[k] || k)}</option>`).join(''));
       const actorAt = new Map(index.actors.map(([id], i) => [id, i]));
       const p = params();
+      const yearAvailable = value => !value || index.years.some(entry => entry.year === value);
+      // A native select clears an unlisted deep link to its empty/all option.
+      // Keep that selection visible instead of silently broadening the result.
+      if (!yearAvailable(p.godina)) form.godina.insertAdjacentHTML('beforeend',
+        `<option value="${esc(p.godina)}">Година није у овом издању</option>`);
       const selectedSource=sourceSelection(p.medij,index.sources);
       if(selectedSource===null)form.medij.insertAdjacentHTML('beforeend',`<option value="${esc(p.medij)}">Медиј није у овом издању</option>`);
       form.q.value = p.q; form.medij.value = selectedSource>=0&&selectedSource!==null?index.sources[selectedSource][0]:p.medij; form.godina.value = p.godina; form.vrsta.value = p.vrsta;
@@ -173,7 +178,7 @@
         const actorIndex = actorId ? actorAt.get(actorId) : -1;
         const source = sourceSelection(form.medij.value,index.sources);
         const year = form.godina.value, kind = form.vrsta.value;
-        matches = actorId === null || source === null ? [] : state.rows.filter(({ row, key }) =>
+        matches = actorId === null || source === null || !yearAvailable(year) ? [] : state.rows.filter(({ row, key }) =>
           (actorIndex < 0 || row[4].includes(actorIndex)) && (source < 0 || row[1] === source)
           && (!year || row[0].startsWith(year)) && (!kind || row[5].includes(kind))
           && matchesScope(row) && words.every(word => key.includes(word)));
@@ -208,6 +213,7 @@
         count.textContent = matches.length === total
           ? `${total.toLocaleString('sr-RS')} чланака у јавној архиви. Засебан попис сачуваног корпуса: ${censusLabel}`
           : `${matches.length.toLocaleString('sr-RS')} од ${total.toLocaleString('sr-RS')} чланака.`;
+        if (!yearAvailable(form.godina.value)) count.textContent = 'Подаци јавне архиве за ту годину нису доступни у овом издању.';
         if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
         if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
         list.innerHTML = matches.slice(0, shown).map(({ row }) => {

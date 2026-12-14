@@ -4324,18 +4324,36 @@
     return window.DOSIJE_TIMELINE_SCENE?.renderUnavailableScope?.()||
       '<p role="status">Избор хронологије није доступан; приказ није проширен. <a href="#/hronologija">Изричито отвори целу хронологију</a></p>';
   }
+  // years-terms:start
+  // Office terms for the year page. Pure, so scripts/test_years_terms.cjs can run it on the checked-in graph.
+  // A profile timeline mixes offices with other dated facts. A row counts only when its first clause names an
+  // office and does not say the office ended, belongs to someone else, is a party or company post, or is merely
+  // reported about a suspect. A row without an end date is counted for the year it is dated in and no further:
+  // the graph does not know how long the term lasted.
+  function yearOfficeTerms(entities) {
+    const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
+    const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
+    const OFFICE=/председни|потпредседни|министар|министарк|посланик|посланич|градоначелни|директор|одборни|секретар|помоћни|члан управног|члан владе|гувернер|амбасадор|саветни|судија|тужилац/i;
+    const NOT_HELD=/чланств|навод|подне(?:о|ла)(?: је)? оставку|престао|престала|престанак|више није|окончао|окончала|смењен|разрешен|бивш|тадашњ|осумњичен|осуд|пресуд|оптуж|прешло је на|изабрал[аои] је \p{Lu}|изборн\p{L}* лист|најави|изјав|председни\p{L}*\s+(?:\p{Lu}\p{L}*\s+){0,3}(?:странк|партиј|покрет)|власни|заступни/iu;
+    const clause=t=>String(t.text||'').split(/[;(]/)[0].trim();
+    const terms=[];
+    for(const p of entities||[]){
+      if(p.type!=='person'||String(p.id).startsWith('registry-'))continue;
+      for(const t of p.timeline||[]){
+        const d=String(t.date||''),c=clause(t);
+        if(!/^\d{4}/.test(d)||!OFFICE.test(c)||NOT_HELD.test(c))continue;
+        terms.push({p,t,from:lo(d),to:t.endDate?hi(t.endDate):d.slice(0,4)+'-12-31',open:!t.endDate,label:c.length>110?c.slice(0,107)+'…':c});
+      }
+    }
+    return terms;
+  }
+  // years-terms:end
   function yearsPage(id) {
     // Year by year: dated case events, and which curated people held a public office on that date
     // according to their own sourced timeline. Holding office says nothing about responsibility.
     const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
     const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
-    const people=D.entities.filter(e=>e.type==='person'&&!String(e.id).startsWith('registry-')&&(e.timeline||[]).length);
-    const terms=[];
-    // A timeline mixes offices with other dated facts; only a clause naming an office counts, never a membership.
-    const OFFICE=/председни|потпредседни|министар|министарк|посланик|посланич|градоначелни|директор|одборни|секретар|помоћни|члан управног|члан владе|гувернер|амбасадор|саветни|судија|тужилац/i;
-    const label=t=>{const c=String(t.text||'').split(/[;(]/)[0].trim();return c.length>110?c.slice(0,107)+'…':c;};
-    for(const p of people){const tl=(p.timeline||[]).filter(t=>/^\d{4}/.test(String(t.date||''))&&OFFICE.test(label(t))&&!/чланств|наводи/i.test(label(t))).sort((a,b)=>lo(a.date).localeCompare(lo(b.date)));
-      tl.forEach((t,i)=>terms.push({p,t,from:lo(t.date),to:t.endDate?hi(t.endDate):(i===tl.length-1?(+String(t.date).slice(0,4)+3)+'-12-31':null),ongoing:false,open:!t.endDate,label:label(t)}));}
+    const terms=yearOfficeTerms(D.entities);
     const heldAt=(pid,day)=>terms.filter(x=>x.p.id===pid&&x.from<=day&&x.to&&day<=x.to);
     const events=[];for(const c of D.cases)(c.events||[]).forEach((e,i)=>{if(/^\d{4}/.test(String(e.date||'')))events.push({c,e,i,y:String(e.date).slice(0,4)});});
     const counts={};events.forEach(x=>{counts[x.y]=(counts[x.y]||0)+1;});
@@ -4357,7 +4375,7 @@
       return `<li class="years-event"><time>${esc(String(e.date))}</time><div><a class="years-case" href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a>${newCases.has(c.id)&&i===0?'<b class="years-new">нов предмет</b>':''}${e.scheduled?'<b class="years-new">заказано</b>':''}<p>${esc(e.text||'')}</p><small>${n} ${n===1?'извор':'извора'}${office.length?` · учесници предмета који су тада имали јавну функцију: ${[...new Set(office)].slice(0,4).join(', ')}`:''}</small></div></li>`;}).join('');
     const stats=[[yearEvents.length,'датираних записа'],[new Set(yearEvents.map(x=>x.c.id)).size,'предмета у којима се нешто десило'],[newCases.size,'предмета који почињу те године'],[inYear.length,'забележених функција те године']];
     return directoryShell('Године моћи','Изабери годину: шта је забележено у предметима и ко је тада имао јавну функцију, према изворима уз сваки профил. Функција у истом тренутку није доказ одговорности ни везе са догађајем.','',
-      ribbon+`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само ако је последња у профилу, и то најдуже три године после почетка.</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
+      ribbon+`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
   }
   function chronologyPage() {
     const options=chronologyOptions();
