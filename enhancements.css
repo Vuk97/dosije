@@ -561,3 +561,17 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .world-hero-console a.world-example:last-child{border-bottom:0;padding-bottom:0}
 .world-hero-console a.world-example span{font-style:italic;opacity:.75;margin-right:2px}
 .world-hero-console a.world-example:hover,.world-hero-console a.world-example:focus-visible{opacity:1;text-decoration:underline}
+/* Person page: through the years */
+.person-years{margin:1rem 2.9rem 1.2rem;padding:1rem 1.25rem;border:1px solid #557467;border-radius:10px;background:#102c29e8;color:#eff2e4}
+.person-years-head{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;margin-bottom:.6rem}
+.person-years-head strong{font-size:1rem;letter-spacing:.02em}
+.person-years-head span{font-size:.85rem;color:#b9cfc0}
+.person-years-row{display:flex;gap:3px;overflow-x:auto;padding-bottom:4px}
+.person-years-row a{flex:1 0 22px;min-width:22px;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#94b3a0;font-size:.68rem;padding:4px 0;border-radius:4px}
+.person-years-row a:hover,.person-years-row a:focus-visible{background:#1d4640;color:#eff2e4}
+.person-years-row .py-bar{display:block;width:100%;height:8px;border-radius:2px;background:#24413b}
+.person-years-row a.held .py-bar{background:#c9a64a}
+.person-years-row .py-dots{height:.9rem;line-height:.9rem;color:#9fd3a8;font-size:.7rem;letter-spacing:-1px}
+.person-years-key{margin:.5rem 0 0;font-size:.78rem;color:#b9cfc0}
+.person-years-key .py-bar{display:inline-block;width:14px;height:8px;border-radius:2px;background:#c9a64a;vertical-align:middle}
+.person-years-key .py-dots{color:#9fd3a8}
