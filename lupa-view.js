@@ -54,7 +54,14 @@
       .map((s) => `<li><a href="${esc(safeHref(s[2]))}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a> <span>${esc(s[1])}</span></li>`).join('');
     const facts = (f.facts || []).map((x) => `<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('');
     const head = ((tool.rowHeadBy || {})[f.regime] || tool.rowHead || []).map((h) => `<th scope="col">${esc(h)}</th>`).join('');
-    const rows = (f.rows || []).map((r) => `<tr>${r.map((cell) => `<td>${esc(srDate(cell) || cell || 'отворено')}</td>`).join('')}</tr>`).join('');
+    const rows = (f.rows || []).map((r, ridx) => `<tr>${r.map((cell, cidx) => {
+      if (tool.id !== 'krug') return `<td>${esc(srDate(cell) || cell || 'отворено')}</td>`;
+      const refs = (f.rowLinks?.[ridx] || []).filter(([col]) => col === cidx).map(([, label, i]) => {
+        const href = f.sources?.includes(i) && safeHref(data.sources[i]?.[2]);
+        return href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : '';
+      }).filter(Boolean);
+      return `<td>${esc(srDate(cell) || cell || (!refs.length && cidx === 4 ? 'нема приказане референце' : ''))}${cell && refs.length ? '<br>' : ''}${refs.join('<br>')}</td>`;
+    }).join('')}</tr>`).join('');
     const hidden = f.rowsHidden ? `<p class="lupa-muted">Још ${esc(f.rowsHidden)} записа је у извору.</p>` : '';
     const why = (f.why || []).map((w) => `<li>${esc(w)}</li>`).join('');
     const next = (tool.next || []).map((w) => `<li>${esc(w)}</li>`).join('');

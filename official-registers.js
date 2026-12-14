@@ -45,6 +45,11 @@
   }
   const captured = stamp => `${Number(stamp.slice(6, 8))}. ${Number(stamp.slice(4, 6))}. ${stamp.slice(0, 4)}.`;
   const place = name => name.replace(/^Градска општина\s+/, '');
+  function electoralGroup(row) {
+    if (row[0] === '33000' && row[1] === 'Иностранство' && row[2] === '/33000') return 'abroad';
+    if (row[0] === '55001' && row[1] === 'Заводи за извршење кривичних санкција' && row[2] === '/55001') return 'institutions';
+    return null;
+  }
   /* Rows of one list, best share first. Row: [code,name,region,map,stations,registered,voted,valid,invalid,votes]. */
   function ranking(election, listNo, query) {
     const needle = (query || '').trim().toLowerCase();
@@ -117,7 +122,7 @@
     append(host, 'p', `${place(row[1])}: ${number(stations.length)} бирачких места. Записник је скенирани документ бирачког одбора на сајту РИК-а.`);
     const table = append(host, 'table');
     const head = append(append(table, 'thead'), 'tr');
-    for (const label of ['Бр.', 'Бирачко место', 'Уписано', 'Гласало', `Листа ${listNo}`, 'Удео', 'Највише гласова', 'Записник']) append(head, 'th', label);
+    for (const label of ['Бр.', 'Бирачко место', 'Уписано', 'Изашло на биралишта', `Листа ${listNo}`, 'Удео', 'Највише гласова', 'Записник']) append(head, 'th', label);
     const body = append(table, 'tbody');
     for (const [, no, title, registered, voted, valid, , votes, record] of stations) {
       const line = append(body, 'tr');
@@ -128,26 +133,34 @@
       append(line, 'td', number(votes[listNo - 1]));
       append(line, 'td', share(votes[listNo - 1], valid));
       const first = leader(votes);
-      append(line, 'td', first ? `листа ${first} (${share(votes[first - 1], valid)})` : '–');
+      const leaders = first ? votes.flatMap((value, at) => value === votes[first - 1] ? [at + 1] : []) : [];
+      append(line, 'td', leaders.length > 1
+        ? `изједначено: листе ${leaders.join(', ')} (${share(votes[first - 1], valid)})`
+        : first ? `листа ${first} (${share(votes[first - 1], valid)})` : '–');
       const cell = append(line, 'td');
       if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true); else cell.textContent = '–';
     }
   }
 
-  function fillPage(area, data, wanted) {
+  function fillPage(area, data, wanted, wantedPlace) {
     area.textContent = '';
     const election = data.elections[0];
-    const state = {list: election.lists.some(item => item.no === wanted) ? wanted : election.lists.reduce((a, b) => (b.votes > a.votes ? b : a)).no, query: '', open: ''};
+    const stationRegions = new Set(election.regions.filter(row => typeof row[2] === "string" && /^[a-z0-9-]+$/.test(row[2])).map(row => row[0]));
+    const knownPlace = /^[0-9]{5}$/.test(wantedPlace) && election.municipalities.some(
+      row => row[0] === wantedPlace && row[4] > 0 && stationRegions.has(row[2]));
+    const state = {list: election.lists.some(item => item.no === wanted) ? wanted : election.lists.reduce((a, b) => (b.votes > a.votes ? b : a)).no, query: '', open: knownPlace ? wantedPlace : ''};
     append(area, 'h2', election.title);
     const totals = election.totals;
     const facts = append(area, 'dl', undefined, 'official-facts');
+    const specialGroups = election.municipalities.filter(electoralGroup).length;
     for (const [label, value] of [
       ['Уписаних бирача', number(totals.registered)],
-      ['Гласало', `${number(totals.voted)} (${share(totals.voted, totals.registered)})`],
+      ['Изашло на биралишта', `${number(totals.voted)} (${share(totals.voted, totals.registered)})`],
       ['Важећих гласова', number(totals.valid)],
       ['Неважећих листића', number(totals.invalid)],
       ['Бирачких места', number(totals.stations)],
-      ['Општина и градова', number(election.municipalities.length)],
+      ['Општина и градова', number(election.municipalities.length - specialGroups)],
+      ...(specialGroups ? [['Засебних изборних група', number(specialGroups)]] : []),
     ]) { const item = append(facts, 'div'); append(item, 'dt', label); append(item, 'dd', value); }
 
     append(area, 'h3', 'Листе');
@@ -164,17 +177,17 @@
       const bar = append(line, 'td', share(item.votes, totals.valid));
       bar.style.setProperty('--official-share', `${(100 * item.votes / totals.valid).toFixed(2)}%`);
       bar.className = 'official-bar';
-      const pick = append(append(line, 'td'), 'button', 'по општинама');
+      const pick = append(append(line, 'td'), 'button', 'по општинама и групама');
       pick.type = 'button';
       pick.dataset.officialList = String(item.no);
     }
 
-    append(area, 'h3', 'По општинама');
+    append(area, 'h3', 'По општинама и засебним изборним групама');
     const controls = append(area, 'p', undefined, 'official-controls');
     const selectLabel = append(controls, 'label', 'Листа ');
     const select = append(selectLabel, 'select');
     for (const item of election.lists) { const option = append(select, 'option', `${item.no}. ${item.name.slice(0, 70)}`); option.value = String(item.no); }
-    const searchLabel = append(controls, 'label', ' Општина ');
+    const searchLabel = append(controls, 'label', ' Општина или група ');
     const search = append(searchLabel, 'input');
     search.type = 'search';
     search.placeholder = 'нпр. Чачак';
@@ -183,7 +196,7 @@
     summary.setAttribute('role', 'status');
     const table = append(area, 'table', undefined, 'official-places');
     const placeHead = append(append(table, 'thead'), 'tr');
-    for (const label of ['Општина', 'Округ', 'Излазност', 'Гласова за листу', 'Удео', '']) append(placeHead, 'th', label);
+    for (const label of ['Општина или група', 'Округ', 'Излазност', 'Гласова за листу', 'Удео', '']) append(placeHead, 'th', label);
     const body = append(table, 'tbody');
     const stationsHost = append(area, 'div', undefined, 'official-stations');
     stationsHost.setAttribute('aria-live', 'polite');
@@ -203,7 +216,8 @@
       select.value = String(state.list);
       const rows = ranking(election, state.list, state.query);
       const item = election.lists[state.list - 1];
-      summary.textContent = `Листа ${item.no}: ${number(item.votes)} гласова, ${share(item.votes, totals.valid)} важећих. Приказано општина: ${rows.length}, поређаних по уделу.`;
+      const groupCount = rows.filter(({row}) => electoralGroup(row)).length;
+      summary.textContent = `Листа ${item.no}: ${number(item.votes)} гласова, ${share(item.votes, totals.valid)} важећих. Приказано општина и градова: ${rows.length - groupCount}; засебних изборних група: ${groupCount}.`;
       body.textContent = '';
       for (const {row, votes, valid} of rows) {
         const line = append(body, 'tr');
@@ -233,6 +247,7 @@
 
   /* --- Јавни новац за медијске пројекте ---------------------------------------------------- */
   const money = value => `${number(value)} дин.`;
+  const GRANT_VALUE_NOTE = 'Износи су у номиналним динарима из одлука о додели. Не потврђују исплату и нису прилагођени инфлацији.';
   const grantKinds = Object.freeze({
     applicant: ['primalac', 'Као подносилац пројекта'],
     outlet: ['medij', 'За медиј под овим називом'],
@@ -269,21 +284,31 @@
   function fillGrants(area, data, detail, query) {
     area.textContent = '';
     const grants = data.grants[0];
+    const registrations = new Map(), repeatedRegistrations = new Set();
+    for (const [name, registration] of detail.applicants) {
+      if (!registration) continue;
+      if (registrations.has(registration) && registrations.get(registration) !== name) {
+        repeatedRegistrations.add(registration);
+      } else {
+        registrations.set(registration, name);
+      }
+    }
     const state = {q: query.get('q') || '', body: query.get('organ') || '', year: Number(query.get('godina')) || 0, applicant: query.get('primalac') || '', outlet: query.get('medij') || '', open: -1};
     append(area, 'h2', grants.title);
-    append(area, 'p', grants.status);
+    append(area, 'p', grants.status.replace('ко је добио новац', 'коме је одлуком одобрен износ'));
+    append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
     const totals = grants.totals;
     const facts = append(area, 'dl', undefined, 'official-facts');
-    for (const [label, value] of [['Додела', number(totals.awards)], ['Укупно', money(totals.rsd)], ['Органа који су расписивали', number(totals.bodies)], ['Подносилаца', number(totals.applicants)]]) {
+    for (const [label, value] of [['Додела', number(totals.awards)], ['Износ по одлукама', money(totals.rsd)], ['Органа у датотеци', number(totals.bodies)], ['Подносилаца', number(totals.applicants)]]) {
       const item = append(facts, 'div'); append(item, 'dt', label); append(item, 'dd', value);
     }
     const years = append(area, 'table');
     const yearHead = append(append(years, 'thead'), 'tr');
-    for (const label of ['Година', 'Додела', 'Динара']) append(yearHead, 'th', label);
+    for (const label of ['Година', 'Додела', 'Номинални динари']) append(yearHead, 'th', label);
     const yearBody = append(years, 'tbody');
     for (const [year, awards, rsd] of grants.byYear) { const line = append(yearBody, 'tr'); append(line, 'td', String(year)); append(line, 'td', number(awards)); append(line, 'td', number(rsd)); }
 
-    append(area, 'h3', 'Ко је добио новац');
+    append(area, 'h3', 'Подносиоци у одлукама о додели');
     const controls = append(area, 'p', undefined, 'official-controls');
     const search = append(append(controls, 'label', 'Претрага '), 'input');
     search.type = 'search'; search.placeholder = 'подносилац, медиј или пројекат'; search.value = state.q;
@@ -300,7 +325,7 @@
     summary.setAttribute('role', 'status');
     const table = append(area, 'table', undefined, 'official-places');
     const head = append(append(table, 'thead'), 'tr');
-    for (const label of ['Подносилац', 'Матични број', 'Медији', 'Органа', 'Додела', 'Динара', '']) append(head, 'th', label);
+    for (const label of ['Подносилац', 'Матични број', 'Медији', 'Органа', 'Додела', 'Номинални динари', '']) append(head, 'th', label);
     const body = append(table, 'tbody');
     const rowsHost = append(area, 'div', undefined, 'official-stations');
     rowsHost.setAttribute('aria-live', 'polite');
@@ -314,7 +339,7 @@
       if (mine.length > 300) append(rowsHost, 'p', `Приказано је првих 300 од ${number(mine.length)} додела; сузите претрагу за остале.`);
       const list = append(rowsHost, 'table');
       const listHead = append(append(list, 'thead'), 'tr');
-      for (const label of ['Година', 'Орган', 'Медиј', 'Пројекат', 'Тема', 'Динара']) append(listHead, 'th', label);
+      for (const label of ['Година', 'Орган', 'Медиј', 'Пројекат', 'Тема', 'Номинални динари']) append(listHead, 'th', label);
       const listBody = append(list, 'tbody');
       for (const row of mine.slice(0, 300)) {
         const line = append(listBody, 'tr');
@@ -338,7 +363,7 @@
         const line = append(body, 'tr');
         const cell = append(line, 'td');
         if (entity && identity.test(entity)) link(cell, name, `#/subjekt/${entity}`); else cell.textContent = name;
-        append(line, 'td', registration || '–');
+        append(line, 'td', repeatedRegistrations.has(registration) ? 'Непотврђен' : registration || '–');
         append(line, 'td', [...item.outlets].slice(0, 4).join(', ') + (item.outlets.size > 4 ? '…' : ''));
         append(line, 'td', number(item.bodies.size));
         append(line, 'td', number(item.awards));
@@ -359,7 +384,7 @@
     });
     append(area, 'h3', 'Извор и ограничења');
     const box = append(area, 'div', undefined, 'official-source');
-    append(box, 'p', `Матични број је уписан онако како стоји у датотеци. У ${number(totals.bodyYearsWithoutAward)} случајева датотека бележи да орган те године није доделио средства. Везе ка профилима у досијеу ручно су прегледане и има их ${number(grants.links.length)}; остали подносиоци нису повезани.`);
+    append(box, 'p', `Матични број је наведен према датотеци. Исти број уз различите називе није потврђен као идентификатор. У ${number(totals.bodyYearsWithoutAward)} случајева датотека бележи да орган те године није доделио средства. Везе ка профилима у досијеу ручно су прегледане и има их ${number(grants.links.length)}; остали подносиоци нису повезани.`);
     const register = data.registers.find(row => row.id === grants.register);
     if (register) { const source = append(box, 'p'); link(source, register.title, register.url, true); source.append(`. Снимак од ${captured(register.captured)} из архиве ${register.archive} (${register.crawl}). ${register.licence}`); }
     draw();
@@ -377,6 +402,7 @@
         const more = append(panel, 'p');
         link(more, 'Све доделе →', `#/konkursi?${param}=${encodeURIComponent(item.query)}`);
       }
+      append(panel, 'p', GRANT_VALUE_NOTE, 'official-source');
       append(panel, 'p', 'Навод датотеке са Портала отворених података; веза са овим профилом је по називу или матичном броју из датотеке. Додела новца на конкурсу није знак неправилности.');
     }
     return shown;
@@ -390,16 +416,19 @@
     const linked = new Map(data.places);
     return election.municipalities.map(row => {
       const top = leader(row[9]);
-      const body = byCode.get(row[0]);
-      return {code: row[0], name: row[1], registered: row[5], voted: row[6], valid: row[7], votes: row[9], top,
-        topShare: top && row[7] ? row[9][top - 1] / row[7] : 0, awards: body ? body[2] : 0, rsd: body ? body[3] : 0,
-        years: body ? [body[4], body[5]] : null, perVoter: body && row[5] ? body[3] / row[5] : 0, entities: linked.get(row[0]) || []};
+      const group = electoralGroup(row);
+      const abroad = group === 'abroad', institutions = group === 'institutions';
+      const body = group ? null : byCode.get(row[0]);
+      return {code: row[0], name: row[1], abroad, institutions, registered: row[5], voted: row[6], valid: row[7], votes: row[9], top,
+        topShare: top && row[7] ? row[9][top - 1] / row[7] : 0, awards: body ? body[2] : null, rsd: body ? body[3] : null,
+        years: body ? [body[4], body[5]] : null, perVoter: body && row[5] ? body[3] / row[5] : null, entities: group ? [] : linked.get(row[0]) || []};
     });
   }
+  const descendingKnown = (a, b) => a === null ? (b === null ? 0 : 1) : b === null ? -1 : b - a;
   const placeSorts = Object.freeze({
     name: (a, b) => place(a.name).localeCompare(place(b.name), 'sr'),
-    rsd: (a, b) => b.rsd - a.rsd,
-    perVoter: (a, b) => b.perVoter - a.perVoter,
+    rsd: (a, b) => descendingKnown(a.rsd, b.rsd),
+    perVoter: (a, b) => descendingKnown(a.perVoter, b.perVoter),
     turnout: (a, b) => b.voted / (b.registered || 1) - a.voted / (a.registered || 1),
     topShare: (a, b) => b.topShare - a.topShare,
   });
@@ -408,22 +437,25 @@
     const election = data.elections[0], grants = data.grants[0];
     const rows = placeRows(data);
     const state = {sort: 'perVoter', query: ''};
-    append(area, 'p', `Свака општина из извоза РИК-а (${election.title.replace(/\.$/, '')}) спојена је званичном шифром општине са новцем који је њен орган доделио на конкурсима за медије 2015–2022. Два податка стоје један поред другог; један не објашњава други.`);
+    append(area, 'p', `Када обе датотеке имају запис за исту званичну шифру општине, резултат избора (${election.title.replace(/\.$/, '')}) приказан је поред додела за медије 2015–2022. Када нема одговарајућег записа, износ није познат. Два податка стоје један поред другог; један не објашњава други.`);
     const controls = append(area, 'p', undefined, 'official-controls');
     const search = append(append(controls, 'label', 'Општина '), 'input');
     search.type = 'search';
     const select = append(append(controls, 'label', ' Поређај по '), 'select');
-    for (const [value, label] of [['perVoter', 'динара за медије по уписаном бирачу'], ['rsd', 'динара за медије укупно'], ['turnout', 'излазности'], ['topShare', 'уделу прве листе'], ['name', 'називу']]) append(select, 'option', label).value = value;
+    for (const [value, label] of [['perVoter', 'номиналном износу по уписаном бирачу'], ['rsd', 'укупном номиналном износу'], ['turnout', 'излазности'], ['topShare', 'уделу прве листе'], ['name', 'називу']]) append(select, 'option', label).value = value;
     const summary = append(area, 'p');
     summary.setAttribute('role', 'status');
     const table = append(area, 'table', undefined, 'official-places');
     const head = append(append(table, 'thead'), 'tr');
-    for (const label of ['Општина', 'Излазност', 'Прва листа', 'Удео', 'Додела за медије', 'Динара', 'По бирачу']) append(head, 'th', label);
+    for (const label of ['Општина', 'Излазност', 'Прва листа', 'Удео', 'Додела за медије', 'Номинални динари', 'Номинални износ по бирачу']) append(head, 'th', label);
     const body = append(table, 'tbody');
     function draw() {
       const needle = state.query.trim().toLowerCase();
       const shown = rows.filter(row => !needle || row.name.toLowerCase().includes(needle)).sort(placeSorts[state.sort] || placeSorts.name);
-      summary.textContent = `Општина: ${shown.length}; са доделама за медије: ${shown.filter(row => row.awards).length}.`;
+      const municipalities = shown.filter(row => !row.abroad && !row.institutions);
+      summary.textContent = `Општина: ${municipalities.length}; са доделама за медије: ${municipalities.filter(row => row.awards).length}.` +
+        (shown.some(row => row.abroad) ? ' Иностранство је засебна изборна група.' : '') +
+        (shown.some(row => row.institutions) ? ' Заводи за извршење кривичних санкција су засебна изборна група.' : '');
       body.textContent = '';
       for (const row of shown) {
         const line = append(body, 'tr');
@@ -431,9 +463,9 @@
         append(line, 'td', share(row.voted, row.registered));
         append(line, 'td', row.top ? `листа ${row.top}` : '–');
         append(line, 'td', row.top ? share(row.votes[row.top - 1], row.valid) : '–');
-        append(line, 'td', row.awards ? number(row.awards) : '–');
-        append(line, 'td', row.awards ? number(row.rsd) : '–');
-        append(line, 'td', row.awards ? number(Math.round(row.perVoter)) : '–');
+        append(line, 'td', row.abroad || row.institutions ? 'Није применљиво' : row.awards === null ? 'Нема податка' : number(row.awards));
+        append(line, 'td', row.rsd === null ? '–' : number(row.rsd));
+        append(line, 'td', row.perVoter === null ? '–' : number(Math.round(row.perVoter)));
       }
     }
     search.addEventListener('input', () => { state.query = search.value; draw(); });
@@ -448,7 +480,8 @@
       link(item, row[1], `#/konkursi?organ=${encodeURIComponent(row[1])}`);
       item.append(`: ${number(row[2])} додела, ${money(row[3])}, ${row[4]}–${row[5]}.`);
     }
-    append(area, 'p', 'Број по бирачу је укупан износ 2015–2022. подељен бројем уписаних бирача 2026; служи само за поређење величина.', 'official-source');
+    append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
+    append(area, 'p', 'Износ по бирачу је номинални збир из одлука 2015–2022. подељен бројем уписаних бирача 2026; служи само за поређење величина.', 'official-source');
     draw();
   }
   function fillPlace(area, data, detail, code) {
@@ -457,14 +490,14 @@
     const row = placeRows(data).find(item => item.code === code);
     if (!row) { append(area, 'p', 'Општина са овом шифром није у извозу РИК-а.'); return; }
     append(area, 'h2', place(row.name));
-    append(area, 'p', `Шифра општине ${row.code}.`);
+    append(area, 'p', `Шифра ${row.abroad ? 'изборне групе за иностранство' : row.institutions ? 'изборне групе за заводе' : 'општине'} ${row.code}.`);
     if (row.entities.length) {
       const profiles = append(area, 'p', 'Профили у досијеу: ');
       row.entities.forEach((id, at) => { if (at) profiles.append(', '); if (identity.test(id)) link(profiles, `запис ${at + 1}`, `#/subjekt/${id}`); });
       profiles.append('. Повезани су по пуном називу општине.');
     }
     append(area, 'h3', election.title);
-    append(area, 'p', `Уписано ${number(row.registered)}, гласало ${number(row.voted)} (${share(row.voted, row.registered)}), важећих ${number(row.valid)}.`);
+    append(area, 'p', `Уписано ${number(row.registered)}, изашло на биралишта ${number(row.voted)} (${share(row.voted, row.registered)}), важећих ${number(row.valid)}.`);
     const votes = append(area, 'table');
     const head = append(append(votes, 'thead'), 'tr');
     for (const label of ['Бр.', 'Листа', 'Гласова', 'Удео']) append(head, 'th', label);
@@ -473,21 +506,28 @@
       const line = append(body, 'tr');
       append(line, 'td', String(item.no)); append(line, 'td', item.name); append(line, 'td', number(row.votes[item.no - 1])); append(line, 'td', share(row.votes[item.no - 1], row.valid));
     }
-    link(append(area, 'p'), 'Бирачка места ове општине →', `#/izbori?lista=${row.top || 1}`);
+    link(append(area, 'p'), row.abroad ? 'Бирачка места у иностранству →' : row.institutions ? 'Бирачка места у заводима →' : 'Бирачка места ове општине →', `#/izbori?lista=${row.top || 1}&opstina=${encodeURIComponent(row.code)}`);
     append(area, 'h3', grants.title);
     const mine = detail.rows.filter(item => detail.bodies[item[0]][1] === code);
-    if (!mine.length) { append(area, 'p', 'У датотеци нема додела које је расписао орган са овом шифром.'); }
+    if (row.abroad || row.institutions) {
+      append(area, 'p', `Подаци о општинским доделама нису применљиви на изборну групу за ${row.abroad ? 'иностранство' : 'заводе'}.`);
+    } else if (row.awards === null) {
+      append(area, 'p', 'У датотеци нема одговарајућег записа за ову шифру општине. То не значи да је износ нула.');
+    } else if (!mine.length) {
+      append(area, 'p', 'Запис за ову шифру нема појединачне доделе у датотеци.');
+    }
     else {
       const bodyName = detail.bodies[mine[0][0]][0];
       append(area, 'p', `Орган „${bodyName}”: ${number(mine.length)} додела, укупно ${money(row.rsd)}, ${row.years[0]}–${row.years[1]}. Додела новца на конкурсу није знак неправилности.`);
+      append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
       const years = new Map();
       for (const item of mine) { const sum = years.get(item[1]) || [0, 0]; sum[0] += 1; sum[1] += item[5]; years.set(item[1], sum); }
       const yearTable = append(area, 'table');
       const yearHead = append(append(yearTable, 'thead'), 'tr');
-      for (const label of ['Година', 'Додела', 'Динара']) append(yearHead, 'th', label);
+      for (const label of ['Година', 'Додела', 'Номинални динари']) append(yearHead, 'th', label);
       const yearBody = append(yearTable, 'tbody');
       for (const year of [...years.keys()].sort()) { const line = append(yearBody, 'tr'); append(line, 'td', String(year)); append(line, 'td', number(years.get(year)[0])); append(line, 'td', number(years.get(year)[1])); }
-      append(area, 'p', 'Десет подносилаца са највећим збиром:');
+      append(area, 'p', 'Десет подносилаца са највећим номиналним збиром:');
       const top = append(area, 'ol');
       for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} додела, ${share(item.rsd, row.rsd)} новца овог органа)`);
       link(append(area, 'p'), 'Све доделе овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
@@ -498,9 +538,10 @@
     const hit = data.places.find(row => row[1].includes(entityId));
     if (!hit) return false;
     const row = placeRows(data).find(item => item.code === hit[0]);
-    if (!row) return false;
+    if (!row || row.abroad || row.institutions) return false;
     append(panel, 'h2', 'Општина у званичним подацима');
-    append(panel, 'p', `${place(row.name)}: излазност 2026. ${share(row.voted, row.registered)}${row.top ? `, највише гласова листа ${row.top} (${share(row.votes[row.top - 1], row.valid)})` : ''}.${row.awards ? ` На конкурсима за медије 2015–2022. додељено ${money(row.rsd)} у ${number(row.awards)} додела.` : ''}`);
+    append(panel, 'p', `${place(row.name)}: излазност 2026. ${share(row.voted, row.registered)}${row.top ? `, највише гласова листа ${row.top} (${share(row.votes[row.top - 1], row.valid)})` : ''}.${row.awards ? ` Одлукама за медије 2015–2022. одобрено је ${money(row.rsd)} (номинално) у ${number(row.awards)} додела.` : ''}`);
+    if (row.awards) append(panel, 'p', GRANT_VALUE_NOTE, 'official-source');
     link(append(panel, 'p'), 'Избори и новац за медије у овој општини →', `#/opstina/${row.code}`);
     append(panel, 'p', 'Профил је повезан по пуном називу општине. Наводи су из извоза РИК-а и датотеке са Портала отворених података.');
     return true;
@@ -517,7 +558,7 @@
     for (const [election, item] of hits) {
       const rank = [...election.lists].sort((a, b) => b.votes - a.votes).findIndex(row => row.no === item.no) + 1;
       append(panel, 'p', `${election.title} Листа број ${item.no}, „${item.name}”: ${number(item.votes)} гласова, ${share(item.votes, election.totals.valid)} важећих, ${rank}. по броју гласова од ${election.lists.length} листа.${item.entityKind === 'party' ? ' Овај профил је странка која је носила листу.' : ''}`);
-      const best = ranking(election, item.no).filter(row => row.valid >= 1000).slice(0, 5);
+      const best = ranking(election, item.no).filter(({row, valid}) => !electoralGroup(row) && valid >= 1000).slice(0, 5);
       const list = append(panel, 'ol');
       for (const {row, votes, valid} of best) append(list, 'li', `${place(row[1])}: ${share(votes, valid)} (${number(votes)} гласова)`);
       append(panel, 'p', 'Горе је пет општина са највећим уделом, међу онима са бар 1.000 важећих гласова.');
@@ -546,7 +587,10 @@
       const query = new URLSearchParams(location.hash.split('?')[1] || '');
       load().then(data => {
         if (!host.isConnected) return undefined;
-        if (kind === 'page') return fillPage(host, data, Number(query.get('lista')) || 0);
+        if (kind === 'page') {
+          const places = query.getAll('opstina');
+          return fillPage(host, data, Number(query.get('lista')) || 0, places.length === 1 ? places[0] : '');
+        }
         if (kind === 'grants') return loadGrants(data.grants[0]).then(detail => { if (host.isConnected) fillGrants(host, data, detail, query); });
         if (kind === 'places') return fillPlaces(host, data);
         if (kind === 'place') return loadGrants(data.grants[0]).then(detail => { if (host.isConnected) fillPlace(host, data, detail, host.dataset.officialCode || ''); });

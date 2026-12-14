@@ -46,7 +46,8 @@
       if(!byProfile.has(id))byProfile.set(id,{appointed:[],appointedBy:[],institutionActs:[],chains:[]});
       return byProfile.get(id);
     }
-    const steps=[];
+    const steps=[], dismissals=new Map();
+    const roleKey = s => JSON.stringify([s.institutionId,s.appointeeId,s.legalRole]);
     for(const rel of unique(data?.relations).values()){
       const m=rel.metadata, action=m&&Object.hasOwn(acts,m.relationshipType)?acts[m.relationshipType]:null;
       if(!action)continue;
@@ -68,6 +69,7 @@
       }
       const step={relationId:rel.id, authorityId:by.id, appointeeId:who.id, institutionId:where.id,
         action,date:m.eventDate,first:span[0],last:span[1],label,sources:provenance,
+        legalRole: typeof m.legalRole==='string'&&m.legalRole.trim()?m.legalRole:'',
         confidence:rel.claimClass==='FACT'&&rel.kind==='documented'?'documented':'attributed'};
       if(rel.claimClass&& !['FACT','ALLEGATION','DISPUTED'].includes(rel.claimClass)) {
         unresolved.add(who.id);unresolved.add(where.id);continue;
@@ -81,6 +83,10 @@
         const k=where.id+'|'+by.id;
         if(!outgoing.has(k))outgoing.set(k,[]);
         outgoing.get(k).push(step);
+      } else if(action==='dismissal'&&step.legalRole&&step.first===step.last&&step.confidence==='documented'){
+        const k=roleKey(step);
+        if(!dismissals.has(k))dismissals.set(k,[]);
+        dismissals.get(k).push(step);
       }
     }
     const order=(a,b)=>b.date.localeCompare(a.date)||a.relationId.localeCompare(b.relationId);
@@ -88,9 +94,11 @@
     // exact observations only for chain ranking, retaining direct audit rows.
     // Labels, confidence and exact URL locators keep distinct evidence separate.
     const observation = s => JSON.stringify([s.authorityId,s.appointeeId,s.institutionId,
-      s.action,s.date,s.label,s.confidence,[...new Set(s.sources.map(v=>v.url))].sort()]);
+      s.action,s.date,s.label,s.legalRole,s.confidence,[...new Set(s.sources.map(v=>v.url))].sort()]);
     const observations=new Map(steps.map(s=>[s,observation(s)]));
     const seenChains=new Set();
+    for(const [k,items] of dismissals)
+      dismissals.set(k,[...new Map(items.sort(order).map(s=>[observations.get(s),s])).values()]);
     for(const items of outgoing.values())items.sort(order);
     for (const a of [...steps].sort(order)) {
       if(a.action!=='appointment')continue;
@@ -99,7 +107,11 @@
         const key=JSON.stringify([observations.get(a),observations.get(b)]);
         if(seenChains.has(key))continue;
         seenChains.add(key);
-        const chain={steps:[a,b],confidence:[a,b].some(s=>s.confidence==='disputed')?'disputed':
+        // An act date is not an effective end date. Disclose the documented
+        // dismissal, not a conclusion that the later act was unauthorized.
+        const continuityEvidence=a.legalRole?(dismissals.get(roleKey(a))||[])
+          .filter(s=>a.last<s.first&&s.first<=b.first):[];
+        const chain={steps:[a,b],continuityEvidence,confidence:[a,b].some(s=>s.confidence==='disputed')?'disputed':
           [a,b].every(s=>s.confidence==='documented')?'documented':'attributed'};
         for(const id of new Set([a.authorityId,a.appointeeId,b.appointeeId,a.institutionId]))profile(id).chains.push(chain);
       }
@@ -124,7 +136,8 @@
     const step=s=>`<li><strong>${name(s.authorityId)} → ${name(s.appointeeId)}</strong> · ${name(s.institutionId)} · <time datetime="${esc(s.date)}">${esc(s.date)}</time> · ${s.action==='dismissal'?'разрешење':s.action==='election'?'избор':'именовање'} · ${confidence[s.confidence]}<p>${esc(s.label)}</p><ul>${s.sources.map(v=>`<li><a href="${esc(v.url)}" rel="noopener noreferrer">${esc(v.title)}</a></li>`).join('')}</ul></li>`;
     const list=(title,items)=>items?.length?`<h3>${title}</h3><ol>${items.map(step).join('')}</ol>`:'';
     const direct=p&&list('Поставио / разрешио',p.appointed)+list('Постављен / разрешен од',p.appointedBy)+list('Записи за институцију',p.institutionActs);
-    const chains=p?.chains.length?`<h3>Ланци по институцији и датуму</h3><ul>${p.chains.map(c=>`<li><strong>Сигнал · ${confidence[c.confidence]}</strong><ol>${c.steps.map(step).join('')}</ol></li>`).join('')}</ul>`:
+    const continuity=items=>items.length?'<p>Наставак овлашћења по тој функцији није утврђен. Забележен је засебан акт о разрешењу; ово није оцена ваљаности каснијег акта.</p><ol>'+items.map(step).join('')+'</ol>':'';
+    const chains=p?.chains.length?`<h3>Ланци по институцији и датуму</h3><ul>${p.chains.map(c=>`<li><strong>Сигнал · ${confidence[c.confidence]}</strong><ol>${c.steps.map(step).join('')}</ol>${continuity(c.continuityEvidence)}</li>`).join('')}</ul>`:
       '<p>Нема два датована и изворима повезана именовања са тачно утврђеним актерима у истој институцији.</p>';
     return `<details class="scene-archive appointment-chains"><summary>Поставио / постављен од</summary><div><p>Ово су сигнали из јавног графа, не доказ утицаја, контроле или кривице. Датум означава радњу из извора, не трајање функције.</p>${direct||''}${chains}${unresolved.has(id)?'<p>Део записа о функцијама нема засебно датован акт или тачан идентификатор органа који је одлучио; они се не спајају по имену.</p>':''}</div></details>`;
   }
