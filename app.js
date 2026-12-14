@@ -764,9 +764,28 @@
     const toolHtml=tools.map(([href,name,text,on])=>`<li${on==='optional'?` hidden data-optional-page="${esc(href)}"`:''}><a href="${esc(href)}"><strong>${name}</strong><span>${esc(text)}</span></a></li>`).join('');
     return `<section class="home-now" aria-labelledby="home-now-title"><div class="home-now-head"><span class="world-kicker">САДА У ФОКУСУ</span><h2 id="home-now-title">Шта се управо мења и чиме то можеш да провериш</h2><p>Предмети са најновијим датираним записом у бази, и алати којима се записи повезују кроз године. Сваки запис води до јавног извора; сигнал није доказ.</p></div><div class="home-now-cases">${cards}</div><ul class="home-now-tools">${toolHtml}</ul></section>`;
   }
+  function homeExamples() {
+    // Concrete first steps: each starting point gets one live example from this edition's data.
+    const box=document.querySelector('.world-hero-console');if(!box||box.dataset.examples)return;box.dataset.examples='1';
+    const today=new Date().toISOString().slice(0,10),short=(t,n=58)=>{t=String(t||'');return t.length>n?t.slice(0,n-1).trimEnd()+'…':t;};
+    const ex=(href,text)=>`<a class="world-example" href="${esc(href)}"><span>нпр.</span> ${esc(text)} ↗</a>`;
+    const counts=new Map();for(const r of D.relations||[]){for(const id of [r.from,r.to])counts.set(id,(counts.get(id)||0)+1);}
+    const person=(D.entities||[]).filter(e=>e.type==='person'&&!String(e.id).startsWith('registry-')).map(e=>[counts.get(e.id)||0,e]).sort((a,b)=>b[0]-a[0])[0];
+    const last=c=>(c.events||[]).filter(e=>e.date&&!e.scheduled&&String(e.date)<=today).map(e=>String(e.date)).sort().pop()||'';
+    const moving=(D.cases||[]).map(c=>[last(c),c]).filter(([d])=>d).sort((a,b)=>b[0].localeCompare(a[0]))[0];
+    const add=(href,html)=>{const a=[...box.children].find(el=>el.getAttribute('href')===href||(href==='#/mreza'&&/Ко је повезан/.test(el.textContent)));if(a&&html)a.insertAdjacentHTML('afterend',html);};
+    if(person&&person[0])add('#/mreza',ex('#/osoba/'+person[1].id,`${person[1].name} и његове везе`));
+    if(moving){const c=moving[1],n=(c.events||[]).filter(e=>e.date&&!e.scheduled).length;add('#/slucajevi',ex('#/slucaj/'+c.id,`${short(c.title)} (${n} датираних догађаја)`));}
+    const year=today.slice(0,4),yc=(D.cases||[]).filter(c=>(c.events||[]).some(e=>!e.scheduled&&String(e.date||'').startsWith(year))),
+      yn=yc.reduce((s,c)=>s+(c.events||[]).filter(e=>!e.scheduled&&String(e.date||'').startsWith(year)).length,0);
+    const num=String(Math.max(0,...[...box.querySelectorAll(':scope > * > b')].map(b=>+b.textContent||0))+1).padStart(2,'0');
+    const tail=box.lastElementChild;
+    const years=`<a href="#/godine"><b aria-hidden="true">${num}</b><span><strong>Шта се дешавало које године?</strong><small>Догађаји по годинама и ко је тада имао функцију</small></span>↗</a>`+(yn?ex('#/godine/'+year,`${year}: ${yn} записа у ${yc.length} предмета`):'');
+    if(tail)tail.insertAdjacentHTML('afterend',years);
+  }
   function enhanceHome() {
     if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0])window.DOSIJE_HOME_CORPUS?.mount(app);
-    if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0]&&!document.querySelector('.home-now')){const hero=document.querySelector('.world-hero')||document.querySelector('.intro');if(hero){hero.insertAdjacentHTML('afterend',homeNowSection());document.querySelectorAll('.home-now [data-optional-page]').forEach(item=>fetch(item.dataset.optionalPage,{method:'HEAD'}).then(r=>{if(r.ok)item.hidden=false;}).catch(()=>{}));}}
+    if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0]&&!document.querySelector('.home-now')){const hero=document.querySelector('.world-hero')||document.querySelector('.intro');if(hero){homeExamples();hero.insertAdjacentHTML('afterend',homeNowSection());document.querySelectorAll('.home-now [data-optional-page]').forEach(item=>fetch(item.dataset.optionalPage,{method:'HEAD'}).then(r=>{if(r.ok)item.hidden=false;}).catch(()=>{}));}}
     const intro=document.querySelector('.intro');if(!intro)return;
     intro.classList.add('atlas-summary');
     document.querySelectorAll('.intro .stat span').forEach((label,i)=>{label.textContent=['ПРОФИЛА У ПРЕГЛЕДУ','ДОСИЈЕА','ИЗВОРА'][i];});

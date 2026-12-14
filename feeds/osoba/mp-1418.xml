@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/mp-1418.xml</id>
  <title>Досије: Шкријељ Ахмедин (Шкријељ Ахмедин)</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-12T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mp-1418.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mp-1418" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1418/3b339498</id>
+  <title>Нов извор: Прва седница Народне скупштине Републике Србије у Петнаестом сазиву</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Prva_sednica_Narodne_skupstine_Republike_Srbije_u_Petnaestom_sazivu.54099.941.html" />
+  <summary type="text">Датум: 2026-11-17. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1418/24fe1a51</id>
+  <title>Функција или улога: Потврђен посланички мандат у 15. сазиву Народне скупштине.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Prva_sednica_Narodne_skupstine_Republike_Srbije_u_Petnaestom_sazivu.54099.941.html" />
+  <summary type="text">Датум: 2026-11-17. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1418/f52f4fe0</id>
+  <title>Нов извор: Решење РИК о додели посланичких мандата, 013-1428/26, стр. 12</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/822/554/Re%C5%A1enje%20o%20dodeli%20mandata%20narodnih%20poslanika%20Narodne%20skup%C5%A1tine.pdf#page=12" />
+  <summary type="text">Датум није наведен. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1418/881f121a</id>
+  <title>Нов извор: Званични профил Народне скупштине, запис 1418</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/%D0%90%D0%A5%D0%9C%D0%95%D0%94%D0%98%D0%9D_%D0%A8%D0%9A%D0%A0%D0%98%D0%88%D0%95%D0%89.1418.245.html" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/mp-1418/f6de4a4c</id>
   <title>Нов извор: Narodna skupština Republike Srbije | Poslaničke grupe</title>

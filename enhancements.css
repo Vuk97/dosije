@@ -555,3 +555,9 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .years-offices span{font-size:13.5px}
 .years-offices small{font-size:12px;opacity:.65}
 .years-grid aside .tiny{font-size:12px;opacity:.7;line-height:1.4}
+/* Concrete example under each home starting point */
+.world-hero-console>:has(+ a.world-example){border-bottom:0;padding-bottom:.3rem}
+.world-hero-console a.world-example{display:block;margin:0;padding:0 0 .9rem 2.35rem;border-bottom:1px solid #557467;font-size:.82rem;line-height:1.35;color:#cfe3c2;opacity:.92;text-decoration:none}
+.world-hero-console a.world-example:last-child{border-bottom:0;padding-bottom:0}
+.world-hero-console a.world-example span{font-style:italic;opacity:.75;margin-right:2px}
+.world-hero-console a.world-example:hover,.world-hero-console a.world-example:focus-visible{opacity:1;text-decoration:underline}
