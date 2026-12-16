@@ -4524,7 +4524,7 @@
       return `<li class="veza-step"><div class="veza-node"><a href="${esc(vezaHref(to))}">${esc(vezaName(to))}</a>${C.has(to)?'<small>предмет</small>':''}</div><div class="veza-edge"><b class="veza-badge ${bc}">${bl}</b><span>${esc(vezaName(subj))}: ${esc(e.label)}${e.period?` (${esc(String(e.period))})`:''}${e.kind!=='case'?` → ${esc(vezaName(obj))}`:''}</span><small>${src?`<a href="${esc(sourceRecordHref(src))}">${n} ${n===1?'извор':'извора'}</a>`:'без извора'}</small></div></li>`;};
     const paths=r.paths.map((p,i)=>`<section class="veza-path"><h3>${i?'Друга путања':'Најкраћа путања'} · ${p.length} ${p.length===1?'корак':'корака'}</h3><ol><li class="veza-step veza-start"><div class="veza-node"><a href="${esc(vezaHref(a))}">${esc(vezaName(a))}</a></div></li>${p.map(step).join('')}</ol></section>`).join('');
     const more=r.total>r.paths.length?`<p class="veza-more">Укупно ${r.total>=400?'400 и више путања':r.total+' '+(r.total%10>=2&&r.total%10<=4&&(r.total%100<12||r.total%100>14)?'путање':'путања')} исте дужине; приказане су оне које иду преко најмање повезаних чворова, јер такве више говоре од заједничких великих институција.</p>`:'';
-    return shell(head+`<p class="veza-summary">${r.dist===1?'Директна веза у бази.':`Повезани су у ${r.dist} корака.`}</p>`+paths+more+vezaTimeline(a,b)+vezaComention(a,b));
+    return shell(head+`<p class="veza-summary">${r.dist===1?'Директна веза у бази.':`Повезани су у ${r.dist} корака.`}</p>`+vezaDiagram(a,r.paths)+paths+more+vezaTimeline(a,b)+vezaComention(a,b));
   }
   function vezaComentionRows(){
     const all=window.DOSIJE_COMENTIONS;if(!all||!all.byEntity)return null;
@@ -4556,6 +4556,23 @@
     if(!rows.length)return '';
     const li=rows.slice(0,12).map(r=>`<li><a href="#/veza/${esc(r.a)}~${esc(r.b)}"><strong>${esc(vezaName(r.a))}</strong> и <strong>${esc(vezaName(r.b))}</strong></a><span>${r.articles} ${vezaArticles(r.articles)} · ${esc(vezaStrength[r.strength]||r.strength)}</span></li>`).join('');
     return `<section class="veza-suggest veza-leads"><h3>Често у истим чланцима, а директна веза није забележена</h3><p class="veza-note">Ови парови се у корпусу помињу заједно чешће него што би се очекивало, а база још нема запис о директној вези са извором. То су трагови за читање, не налази. Исти чланак може да помиње сараднике, супарнике или само исту тему.</p><ul>${li}</ul></section>`;
+  }
+  function vezaDiagram(a,paths) {
+    // The shown paths drawn as one small picture: one column per step, each node once per column.
+    if(!paths.length)return '';
+    const cols=[[a]];
+    for(const p of paths)p.forEach((st,i)=>{(cols[i+1]||(cols[i+1]=[]));if(!cols[i+1].includes(st.to))cols[i+1].push(st.to);});
+    const W=176,H=54,pad=14,bw=150,bh=36,rows=Math.max(...cols.map(c=>c.length));
+    const width=cols.length*W-(W-bw)+pad*2,height=rows*H-(H-bh)+pad*2;
+    const pos=(i,id)=>{const c=cols[i],k=c.indexOf(id);return [pad+i*W,pad+(rows-c.length)*H/2+k*H];};
+    const cut=t=>t.length>21?t.slice(0,20)+'…':t;
+    const edges=new Set(),lines=[];
+    for(const p of paths)p.forEach((st,i)=>{const key=i+'|'+st.from+'|'+st.to;if(edges.has(key))return;edges.add(key);
+      const [x1,y1]=pos(i,st.from),[x2,y2]=pos(i+1,st.to),k=st.edge.kind;
+      lines.push(`<path class="vd-edge vd-${esc(k)}" d="M${x1+bw} ${y1+bh/2} C${x1+bw+14} ${y1+bh/2},${x2-14} ${y2+bh/2},${x2} ${y2+bh/2}"><title>${esc(vezaName(st.from))} → ${esc(vezaName(st.to))}: ${esc(st.edge.label||'')}</title></path>`);});
+    const nodes=cols.flatMap((c,i)=>c.map(id=>{const [x,y]=pos(i,id),n=vezaName(id),end=i===0||i===cols.length-1;
+      return `<a href="${esc(vezaHref(id))}"><g class="vd-node${C.has(id)?' vd-case':''}${end?' vd-end':''}"><rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="8"></rect><text x="${x+bw/2}" y="${y+bh/2+4}" text-anchor="middle">${esc(cut(n))}</text><title>${esc(n)}${C.has(id)?' (предмет)':''}</title></g></a>`;}));
+    return `<figure class="veza-diagram"><div class="vd-scroll"><svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="Цртеж приказаних путања, ${cols.length-1} корака">${lines.join('')}${nodes.join('')}</svg></div><figcaption><span class="vd-key vd-documented">документовано</span><span class="vd-key vd-attributed">навод</span><span class="vd-key vd-register">према регистру</span><span class="vd-key vd-case">учешће у предмету</span><span class="vd-key vd-casenode">предмет</span></figcaption></figure>`;
   }
   function vezaTimeline(a,b) {
     // Both actors year by year: sourced public offices and dated events of cases they share.
