@@ -52,9 +52,16 @@
       .map((e) => `<a class="lupa-actor" href="${esc(ctx.profile)}${encodeURIComponent(e[0])}">${esc(e[1])}</a>`).join('');
     const sources = (f.sources || []).map((i) => data.sources[i]).filter((s) => s && safeHref(s[2]))
       .map((s) => `<li><a href="${esc(safeHref(s[2]))}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a> <span>${esc(s[1])}</span></li>`).join('');
+    const pair = f.bridgeCases;
+    const caseLinks = tool.id === 'mostovi' && Array.isArray(pair) && pair.length === 2
+      && pair.every((row) => Array.isArray(row) && row.length === 2
+        && typeof row[0] === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(row[0])
+        && typeof row[1] === 'string' && row[1].trim()) && pair[0][0] !== pair[1][0]
+      ? pair.map(([id, title]) => `<a href="index.html#/slucaj/${encodeURIComponent(id)}">${esc(title)}</a>`).join(' · ') : '';
     const facts = (f.facts || []).map((x) => `<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('');
     const head = ((tool.rowHeadBy || {})[f.regime] || tool.rowHead || []).map((h) => `<th scope="col">${esc(h)}</th>`).join('');
     const rows = (f.rows || []).map((r, ridx) => `<tr>${r.map((cell, cidx) => {
+      if (tool.id === 'dogadjaj' && f.regime === 'иста установа' && cidx === 1 && cell === '') return '<td>датум није уписан</td>';
       if (tool.id !== 'krug') return `<td>${esc(srDate(cell) || cell || 'отворено')}</td>`;
       const refs = (f.rowLinks?.[ridx] || []).filter(([col]) => col === cidx).map(([, label, i]) => {
         const href = f.sources?.includes(i) && safeHref(data.sources[i]?.[2]);
@@ -68,13 +75,13 @@
     return `<article class="lupa-finding lupa-${LEVELS.indexOf(f.level)}" id="${esc(f.id)}">
       <header><span class="lupa-level">Поузданост: ${esc(f.level)}</span>${f.group ? `<a class="lupa-group" href="${esc(link(ctx.base, state, { organ: f.group, trag: '', n: PAGE }))}">${esc(f.group)}</a>` : ''}<a class="lupa-perma" href="${esc(link(ctx.base, { alat: tool.id }, { trag: f.id }))}" title="Стална веза до овог трага">#</a></header>
       <p class="lupa-text">${esc(f.text)}</p>
-      ${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
+      ${caseLinks ? `<p class="lupa-case-links">Проверите године у хронологијама случајева: ${caseLinks}</p>` : ''}${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
       ${actors ? `<p class="lupa-actors">${actors}</p>` : ''}
       <details${open ? ' open' : ''}><summary>Записи, извор и шта још проверити</summary>
         ${rows ? `<table class="lupa-rows"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>${hidden}` : ''}
         ${why ? `<h4>Зашто овај ниво поузданости</h4><ul>${why}</ul>` : ''}
         ${next ? `<h4>Шта још проверити</h4><ul>${next}</ul>` : ''}
-        ${sources ? `<h4>Извор</h4><ul class="lupa-sources">${sources}</ul>` : ''}
+        ${sources ? `<h4>${tool.id === 'mostovi' ? 'Извор везе између учесника' : 'Извор'}</h4><ul class="lupa-sources">${sources}</ul>` : ''}
       </details>
     </article>`;
   }

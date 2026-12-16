@@ -575,3 +575,56 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .person-years-key{margin:.5rem 0 0;font-size:.78rem;color:#b9cfc0}
 .person-years-key .py-bar{display:inline-block;width:14px;height:8px;border-radius:2px;background:#c9a64a;vertical-align:middle}
 .person-years-key .py-dots{color:#9fd3a8}
+/* Како су повезани */
+.veza-picker{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}
+.veza-picker label{display:flex;flex-direction:column;gap:.2rem;flex:1 1 15rem;font-size:.8rem;opacity:.85}
+.veza-picker input{font:inherit;padding:.55rem .7rem;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:inherit;border-radius:4px}
+.veza-error{flex-basis:100%;color:#f0a0a0;margin:.2rem 0 0}
+.veza-note{font-size:.85rem;opacity:.8;max-width:60rem;margin:0 0 1rem}
+.veza-title{font:700 clamp(26px,3.4vw,40px)/1.15 var(--serif,Georgia,serif);margin:.3rem 0 .4rem}
+.veza-title span{opacity:.6;font-weight:400}
+.veza-summary{font-size:1.05rem;margin:0 0 1rem}
+.veza-path{margin:0 0 1.4rem;padding:1rem 1.2rem;border:1px solid rgba(201,166,74,.35);border-radius:6px;background:rgba(0,0,0,.18)}
+.veza-path h3{margin:0 0 .7rem;font-size:.95rem;letter-spacing:.02em;color:#c9a64a}
+.veza-path ol{list-style:none;margin:0;padding:0}
+.veza-step{position:relative;padding:0 0 .9rem 1.4rem;border-left:2px solid rgba(201,166,74,.45);margin-left:.4rem}
+.veza-step:last-child{border-left-color:transparent;padding-bottom:0}
+.veza-step::before{content:"";position:absolute;left:-.42rem;top:.2rem;width:.7rem;height:.7rem;border-radius:50%;background:#c9a64a}
+.veza-edge{display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:baseline;font-size:.85rem;opacity:.9;margin:.1rem 0 .35rem}
+.veza-step .veza-edge{order:-1}
+.veza-step{display:flex;flex-direction:column}
+.veza-node{font-weight:600;font-size:1rem}
+.veza-node small{margin-left:.4rem;font-weight:400;opacity:.65}
+.veza-badge{font-size:.7rem;font-weight:600;padding:.05rem .4rem;border-radius:3px;background:rgba(255,255,255,.12)}
+.veza-badge.att{background:rgba(224,140,80,.25);color:#f2c09a}
+.veza-badge.doc{background:rgba(159,211,168,.2);color:#bfe6c5}
+.veza-badge.reg{background:rgba(140,170,230,.2);color:#c3d3f4}
+.veza-badge.case{background:rgba(201,166,74,.2);color:#e6d29a}
+.veza-more{font-size:.82rem;opacity:.75}
+.veza-suggest ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
+.veza-suggest li{padding:.7rem .9rem;border:1px solid rgba(255,255,255,.14);border-radius:5px;display:flex;flex-direction:column;gap:.25rem}
+.veza-suggest li span{font-size:.8rem;opacity:.75}
+.veza-entry{margin:.4rem 2.9rem 1rem;font-size:.9rem}
+.veza-entry a{color:#c9a64a}
+.case-ties{margin:1.2rem auto;max-width:76rem;padding:1.2rem 1.4rem;border:1px solid rgba(201,166,74,.3);border-radius:6px;background:rgba(0,0,0,.2)}
+.case-ties h3{margin:0 0 .3rem;font-size:1.15rem}
+.case-ties-grid{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(21rem,1fr))}
+.case-tie{padding:.7rem .9rem;border:1px solid rgba(255,255,255,.12);border-radius:5px}
+.case-tie h4{margin:0 0 .4rem;font-size:.95rem}
+.case-tie ul{margin:0 0 .4rem;padding-left:1rem;font-size:.85rem;display:grid;gap:.25rem}
+.case-tie-more{font-size:.8rem;color:#c9a64a}
+.veza-timeline{margin:1.4rem 0;padding:1rem 1.2rem;border:1px solid rgba(255,255,255,.14);border-radius:6px;background:rgba(0,0,0,.18)}
+.veza-timeline h3{margin:0 0 .3rem;font-size:1rem;color:#c9a64a}
+.vt-row{display:flex;align-items:center;gap:.6rem;margin:.15rem 0}
+.vt-name{flex:0 0 11rem;font-size:.8rem;text-align:right;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vt-cells{display:flex;flex:1;gap:2px}
+.vt-cells>a,.vt-cells>span{flex:1;min-width:0;height:16px;border-radius:2px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;text-decoration:none}
+.vt-cells>a.held{background:#c9a64a}
+.vt-cells>a.ev b{color:#9fd3a8;font-size:16px;line-height:1}
+.vt-axis .vt-cells>span{background:none;font-size:.65rem;opacity:.6;height:auto}
+.vt-both{font-size:.85rem;margin:.7rem 0 .4rem}
+.vt-events{list-style:none;padding:0;margin:.4rem 0;display:grid;gap:.35rem;font-size:.85rem}
+.vt-events li{display:grid;grid-template-columns:5.5rem 1fr;column-gap:.6rem;align-items:baseline}
+.vt-events time{opacity:.7;min-width:5.5rem}
+.vt-events span{grid-column:2;opacity:.8}
+@media (max-width:640px){.vt-name{flex-basis:5.5rem}}
