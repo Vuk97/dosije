@@ -1,85 +1,30 @@
-# Dosije
+![Dosije · Досије — Follow public money back to the source](.github/dosije/cover.png)
 
-**Dosije is an open investigative site that follows power in Serbia over the years.** It uncovers and connects documented traces of crime, corruption and abuse of power, shows who works with whom (people, companies, public bodies, contracts and money), and links events across years to the actors involved, always with a dated public source. Follow a case timeline, inspect a documented relationship, or open the original record. A listing is not an accusation, and an indictment is not a verdict.
+[**Explore Dosije ↗**](https://vuk97.github.io/dosije/) · [**See the viral post on X ↗**](https://x.com/v4rvl/status/2115553174643994797) · [Српски](README.sr.md) · [Suggest a correction](https://github.com/Vuk97/dosije/issues/new?template=dosije-correction.md)
 
-[**Start in English**](https://vuk97.github.io/dosije/en/) · [Open the atlas (Serbian)](https://vuk97.github.io/dosije/) · [Browse cases (Serbian)](https://vuk97.github.io/dosije/share/slucajevi/) · [About the project (Serbian)](https://vuk97.github.io/dosije/share/o-projektu/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Српски](#досије)
+# Dosije — Public accountability in Serbia
 
-![The public Dosije homepage, with search and suggested starting points](docs/screenshots/pocetna.jpg)
+**Who won a public contract? Who ran the company at the time? What happened after the story broke?**
 
-[See the public municipality map screenshot](docs/screenshots/opstine.jpg). Screenshots show a prior public release; [current coverage](https://vuk97.github.io/dosije/en/#coverage) is calculated from the build.
+Dosije brings Serbian public records and investigative reporting together so readers can follow a question across people, companies, institutions and cases. **We work with investigative journalists in Serbia** to trace those connections and check them against the evidence.
 
-### Cite a record
+## Follow a contract
 
-Cite Dosije as an index, then cite the original document for the claim. Include the **record title, stable record URL and access date**. If you use the dataset, also give the **public release commit**. See [citation metadata](CITATION.cff) and [public releases](https://github.com/Vuk97/dosije/commits/main/).
+Imagine you’re checking a story about a municipal tender. Start with the company that won it.
 
-### Report a correction
+1. **Find the right company.** Search in Serbian Latin or Cyrillic. Check the full legal name against the award notice, especially when several companies have similar names.
+2. **Check the dates.** Compare the award date with the dates of the director’s appointment. A current director may have joined after the contract was signed.
+3. **Read the underlying record.** Follow the citation for each relationship. Check whether the document describes an award, a signed agreement or an actual payment.
+4. **Look for the outcome.** Review later reporting, official responses and decisions. If the record ends with a complaint, the outcome is still an open question.
 
-[Open a correction issue](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md) with the record URL, what should change, and the public source and page or section that supports it. GitHub issues are public. Do not attach private data, confidential documents, or full articles. See the [contribution guide](CONTRIBUTING.md) and [legal notice (Serbian)](https://vuk97.github.io/dosije/share/pravno/).
+> A line on the map is a starting point. It can represent an appointment, ownership or another documented relationship. A shared mention alone establishes neither a relationship nor wrongdoing.
 
----
+## What’s public
 
-<div align="center">
+[**Vuk97/dosije**](https://github.com/Vuk97/dosije) presents the public edition. We keep the full research collection and work in progress in a separate, private repository. The public edition shows selected material with its sources. Coverage varies by subject and period.
 
-# Досије
+## Help improve a record
 
-**Прати траг. Провери причу.**
+Found a missing decision, a mistaken identity or an outdated role? [Submit a public correction](https://github.com/Vuk97/dosije/issues/new?template=dosije-correction.md) with the record link, the precise change and a published source. A page number or timestamp helps us check it.
 
-Истраживачки сајт који прати моћ у Србији кроз године: открива и повезује документоване трагове криминала, корупције и злоупотребе власти, показује ко с ким ради и повезује догађаје кроз године са актерима. Свака тврдња има извор, датум и статус.
-
-[**Отвори Досије**](https://vuk97.github.io/dosije/) · [Случајеви](https://vuk97.github.io/dosije/share/slucajevi/) · [Институције и фирме](https://vuk97.github.io/dosije/share/subjekti/) · [О пројекту](https://vuk97.github.io/dosije/share/o-projektu/) · [Методологија](https://vuk97.github.io/dosije/share/metodologija/) · [Предложи исправку](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md)
-
-![Почетна страна Досијеа](docs/pocetna.jpg)
-
-</div>
-
-## Шта је Досије
-
-Досије повезује расуте јавне изворе: регистре, ревизорске извештаје, саопштења тужилаштава, судске одлуке и новинарска истраживања. Читалац може да прати запис до изворног документа и да провери шта се касније догодило.
-
-[Обухват јавног издања](https://vuk97.github.io/dosije/en/#coverage) се рачуна из података при свакој објави.
-
-## Шта можете да урадите
-
-- **Пратите случај кроз време.** Хронологија, актери онако како их извори описују, одговори и демантији, правни исход.
-- **Истражите мрежу односа.** Ко је с ким повезан, кад и на основу ког документа. Мрежа се филтрира по години, врсти односа и предмету.
-- **Погледајте мапу Србије.** Где се помињу установе из регистра функција и где се дешавају догађаји о којима извештавају медији.
-- **Видите ко се помиње заједно.** Сигнали из чланака показују парове имена која се јављају заједно далеко изнад случаја, са јачином сигнала и чланцима за читање. Сигнал је траг, не утврђена веза.
-- **Проверите извор.** Библиотека извора показује издавача, датум објаве и датум провере.
-- **Читајте без JavaScripta.** Сваки случај и свака институција имају брзу статичну страницу која ради и на спором телефону.
-
-<table><tr>
-<td><img src="docs/slucaj.jpg" alt="Случај у интерактивном Досијеу"></td>
-<td><img src="docs/mreza.jpg" alt="Мрежа јавних односа"></td>
-</tr><tr>
-<td><img src="docs/opstine.jpg" alt="Мапа општина"></td>
-<td><img src="docs/stranica-slucaja.jpg" alt="Статична страница случаја"></td>
-</tr></table>
-
-## Како читати Досије
-
-**Присуство у бази не значи да је неко оптужен или осуђен. Оптужба није пресуда.**
-
-- Новинарски налаз приписујемо редакцији, процесни навод тужилаштву, а одлуку суду.
-- Истрага, оптужница, првостепена и правноснажна пресуда, ослобађање и укидање одлуке имају засебне статусе.
-- Запис означен као **радни** прочитан је уз помоћ алата и чека уреднички преглед.
-- Линија на графу има опис, период и извор. Заједнички помен у чланку није веза.
-- Када каснији исход није утврђен, пише „није потврђен у овој бази“.
-
-Детаљно: [мисија и границе](https://vuk97.github.io/dosije/share/o-projektu/), [методологија](https://vuk97.github.io/dosije/share/metodologija/) и [правна напомена](LEGAL.md).
-
-## Исправке, демантији и права на податке
-
-- **Јавна исправка или демант:** [образац за исправку](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md). Пријава је предлог за преглед и не мења запис аутоматски.
-- **Приватни захтев о подацима:** порука власнику на [X налогу @v4rvl](https://x.com/v4rvl). Не шаљите поверљиве документе тим путем.
-- **Безбедносни пропуст:** [приватна пријава](https://github.com/Vuk97/dosije/security/advisories/new).
-- Можете се обратити и [Поверенику за информације од јавног значаја и заштиту података о личности](https://poverenik.rs/zastita-podataka/kako-da-ostvarite-svoja-prava/).
-
-## Допринос
-
-Нови извор, одговор на отворено питање, предлог алгоритма: [упутство за сараднике](CONTRIBUTING.md) и [обрасци](https://github.com/Vuk97/dosije/issues/new/choose).
-
-## О овом спремишту
-
-Ово спремиште садржи готово јавно издање сајта, које GitHub Pages служи на [vuk97.github.io/dosije](https://vuk97.github.io/dosije/). Издање се гради из уредничког спремишта, а свака објава је нови commit на `main` са списком измена, па измене не уносите овде ручно. Интерни корпус чланака и истраживачки алати нису део јавног издања.
-
-Код је под [MIT лиценцом](LICENSE). Сопствени извози су под CC BY 4.0, уз изузетке наведене у [правној напомени](LEGAL.md). Права на чланке, фотографије и документе трећих лица остају њиховим ауторима; Досије на њих упућује линком. Обриси општина: © сарадници OpenStreetMap, ODbL, преко geoBoundaries ([заслуге](ASSET-CREDITS.md)).
+**GitHub issues are public.** Keep confidential tips, unpublished documents, personal identifiers and information that could identify a source out of issues and pull requests.
