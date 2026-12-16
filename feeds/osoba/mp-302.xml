@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/mp-302.xml</id>
  <title>Досије: Рагуш Марина</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-12T00:00:00Z</updated>
+ <updated>2026-12-16T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mp-302.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mp-302" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-302/03b86f95</id>
+  <title>Функција или улога: Потпредседница Народне скупштине у 14. сазиву; изабрана одлуком РС 2/24; функција у том сазиву престала је окончањем посланичког мандата 17. новембра 2026. год…</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/cir/pdf/ostala_akta/14_saziv/RS2-24.pdf" />
+  <summary type="text">Датум: 2024-03-20. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-302/d1d71e41</id>
+  <title>Нов извор: РС 2/24, одељак II: избор потпредседника Народне скупштине</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/cir/pdf/ostala_akta/14_saziv/RS2-24.pdf" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mp-302/cd2112bb</id>
+  <title>Нов извор: Закон о Народној скупштини, чл. 21 и 25</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/documents/412-10.pdf" />
+  <summary type="text">Датум није наведен. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/mp-302/ffbef146</id>
   <title>Функција или улога: Потврђен посланички мандат у 15. сазиву Народне скупштине.</title>

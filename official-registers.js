@@ -75,9 +75,30 @@
     return votes[best] ? best + 1 : 0;
   }
 
+  // RIK, 75th sitting and aggregate report of 5 November 2026.
+  // This compares national figures only; it does not validate individual station records.
+  const FINAL_RIK_2026 = Object.freeze({
+    stations:8392, registered:6451292, appeared:4444310, ballots:4441636, valid:4385065, invalid:56571,
+    votes:Object.freeze([1731323,94766,2354417,20638,35461,12440,6503,39503,12570,12596,20045,2686,1187,4286,2022,3705,27683,3234]),
+    url:'https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/822/431/Ukupan%20izve%C5%A1taj%20o%20rezultatima%20izbora%20za%20narodne%20poslanike%20Narodne%20skup%C5%A1tine.pdf',
+  });
+  function finalNationalComparison(election) {
+    const f = FINAL_RIK_2026, n = election.totals;
+    return election.id === 'parlament-2026' && election.register === 'rik-parlament-2026-rezultati'
+      && n.stations === f.stations && n.registered === f.registered && n.voted === f.appeared
+      && n.valid === f.valid && n.invalid === f.invalid && n.valid + n.invalid === f.ballots
+      && election.lists.length === f.votes.length
+      && election.lists.every((row, i) => row.no === i + 1 && row.votes === f.votes[i]);
+  }
+
   function sourceNote(area, data, election) {
     const box = append(area, 'div', undefined, 'official-source');
     append(box, 'p', election.status);
+    if (finalNationalComparison(election)) {
+      const note = append(box, 'p', 'Републички збирови и број гласова за свих 18 листа поклапају се са ');
+      link(note, 'Укупним извештајем РИК-а од 5. новембра 2026.', FINAL_RIK_2026.url, true);
+      note.append(' Извештај разликује 4.444.310 изашлих бирача од 4.441.636 гласача. Ово поређење не потврђује сваки појединачни записник нити право на мандат из снимка.');
+    }
     append(box, 'p', election.abroadCheck);
     const list = append(box, 'ul');
     for (const id of [election.register, election.namesRegister]) {
@@ -116,9 +137,51 @@
     append(figure, 'figcaption', `Тамније значи већи удео у важећим гласовима; најтамнија општина има ${(top * 100).toFixed(1).replace('.', ',')} %. Општине на Косову и Метохији, иностранство и заводи нису на мапи, али јесу у табели. ${geo.attribution || ''}`);
   }
 
+  // Separate signed 1 November rerun protocols, not CSV-derived locators.
+  const SIGNED_RERUNS = {
+    '80233': [{region:'RS12/05', no:14, tuple:JSON.stringify(['80233',14,'МАЂАРСКИ КУЛТУРНИ ЦЕНТАР "НЕПКЕР" - ВЕЛИКА САЛА',849,484,477,7,[121,7,230,0,117,0,0,0,0,0,1,0,0,0,0,1,0,0],'']),
+      url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/394/6ae79f8387646/@%D0%91%D0%9C%2014%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D1%99%D0%B5%D0%BD%D0%BE_6138a42ec2a4659fd125d331540eb737.pdf'}],
+    '70050': [{region:'RS22/22', no:24, tuple:JSON.stringify(["70050",24,"МЕСНА ЗАЈЕДНИЦА",37,16,16,0,[6,1,8,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/262/6ae7994db5a8e/@%D0%9F%D0%9024%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%20%D0%B3%D0%BB%D0%B0%D1%81%D0%B0%D1%9A%D0%B5_1a06bb2d1f045798a30ef6227682d4d7.pdf"}],
+    '70025': [{region:'RS22/20', no:3, tuple:JSON.stringify(["70025",3,"ОСНОВНА ШКОЛА",131,52,52,0,[20,7,22,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/346/6ae79dc6d5abc/@%D0%9F%D0%903%D0%9F_a97ee723865f430a6ec8671738e214bd.pdf"},
+      {region:'RS22/20', no:13, tuple:JSON.stringify(["70025",13,"ОСНОВНА ШКОЛА",910,289,288,1,[155,2,127,0,0,3,0,1,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/433/6ae7a2b55fda0/@%D0%9F%D0%9013%D0%9F_bfed086251a01fb4164d23ce3d66ccd5.pdf"}],
+    '70637': [{region:'RS21/08', no:10, tuple:JSON.stringify(["70637",10,"ОШ \"МИЋА СТАНОЈЛОВИЋ\" - ИЗДВОЈЕНО ОДЕЉЕЊЕ",232,162,161,1,[68,2,89,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/310/6ae79b6a6b121/@%D0%9F%D0%9010_eaa0b2b89918fb8c70207cb06a0e886e.pdf"},
+      {region:'RS21/08', no:4, tuple:JSON.stringify(['70637',4,'ШКОЛСКИ ОБЈЕКАТ ОШ "МИЋА СТАНОЈЛОВИЋ"',111,69,67,2,[42,6,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],'']),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/385/6ae79f27609a4/@%D0%9F%D0%904_60849f75782d4d53fb73e4dfab971e45.pdf"},
+      {region:'RS21/08', no:26, tuple:JSON.stringify(['70637',26,'ШКОЛСКИ ОБЈЕКАТ ОШ "МИЋА СТАНОЈЛОВИЋ"',183,106,105,1,[64,0,40,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0],'']),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/331/6ae79cd229904/@%D0%9F%D0%9026_9609833361900f7503d4d5e23ba4a353.pdf"}],
+    '70947': [{region:'RS22/11', no:3, tuple:JSON.stringify(['70947',3,'ОСНОВНА ШКОЛА',449,115,115,0,
+      [66,13,35,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],'']),
+      url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/451/6ae7a34be0a72/@zapisnik%20bm%203%20beranje%20ponovno_b31d22cb26af4cc13cc4722722fc9868.pdf'}],
+    '70939': [{region:'RS22/22', no:33, tuple:JSON.stringify(['70939',33,'ОШ "СВЕТИ САВА"',1207,619,617,2,
+      [290,7,299,0,0,17,1,1,0,0,1,0,0,0,0,0,0,1],'']),
+      url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/454/6ae7a3f999b64/@%D0%9F%D0%9033-%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%20%D0%B3%D0%BB%D0%B0%D1%81%D0%B0%D1%9A%D0%B5_7219c7bcbfd8ed3be6d2429c9a34c5cb.pdf'}],
+    '70157': [
+      {region:'RS11/00', no:25, tuple:JSON.stringify(['70157',25,'ОШ "РАДЕ КОНЧАР"',1675,810,808,1,
+        [211,3,581,1,1,0,0,3,6,1,1,0,0,0,0,0,0,0],'']),
+        url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/562/6ae7be2180ddf/@%D0%9F%D0%9025_d189d27605ee2c688aa0ea91c0ddc454.pdf'},
+      {region:'RS11/00', no:1, tuple:JSON.stringify(['70157',1,'ОШ "СВЕТОЗАР МИЛЕТИЋ"',1364,704,699,5,
+        [130,4,558,3,0,0,0,3,0,0,1,0,0,0,0,0,0,0],'']),
+        url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/520/6ae7aab71a0a6/@%D0%9F%D0%901_c41c1ceda12f7298232345d589b750e1.pdf'},
+    ],
+  };
+
   function stationTable(host, election, row, part, listNo) {
     host.textContent = '';
     const stations = part.stations.filter(station => station[0] === row[0]);
+    const protocols = Object.hasOwn(SIGNED_RERUNS,row[0]) ? SIGNED_RERUNS[row[0]] : [];
+    const confirmedReruns = new Map();
+    if (election.id === 'parlament-2026' && part.election === election.id && part.version === 1 && part.region === row[2]) {
+      for (const protocol of protocols) {
+        const rerunRows = stations.filter(station => station[1] === protocol.no);
+        if (row[2] === protocol.region && rerunRows.length === 1 && JSON.stringify(rerunRows[0]) === protocol.tuple) {
+          confirmedReruns.set(protocol.no, protocol.url);
+        }
+      }
+    }
     append(host, 'p', `${place(row[1])}: ${number(stations.length)} бирачких места. Записник је скенирани документ бирачког одбора на сајту РИК-а.`);
     const table = append(host, 'table');
     const head = append(append(table, 'thead'), 'tr');
@@ -138,7 +201,9 @@
         ? `изједначено: листе ${leaders.join(', ')} (${share(votes[first - 1], valid)})`
         : first ? `листа ${first} (${share(votes[first - 1], valid)})` : '–');
       const cell = append(line, 'td');
-      if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true); else cell.textContent = '–';
+      if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true);
+      else if (confirmedReruns.has(no)) link(cell, 'Поновљено гласање · PDF', confirmedReruns.get(no), true);
+      else cell.textContent = '–';
     }
   }
 

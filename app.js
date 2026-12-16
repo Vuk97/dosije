@@ -182,7 +182,7 @@
       if([search,search.split('?',1)[0]].some(query=>new URLSearchParams(query).getAll('view').includes('evidence-outcomes')))return false;
     }
     const carryTrail=['slucaj','osoba','subjekt'].includes(route)&&location.hash.includes('?trag=');
-    const files=({novo:['scene-edition-delta.js'],mediji:['media-data.js','media-orientation-data.js','media-timeline-data.js','media-source-coverage-data.js','media-events-data.js','headline-events-data.js','resource-status-data.js'],novac:['finance-data.js'],poredjenje:['comparison-data.js'],istrazivanje:['research-state.js','analysis-signals.js','corpus-candidates.js','corpus-discovery-metadata.js'],mreza:['corpus-candidates.js','analysis-signals.js','comention-data.js'],tragovi:['research-state.js'],trag:['public-investigation-search.js','investigation-model.js','investigation-trail-nav.js','scene-investigation-evidence.js','investigation-compare.js','investigation-compare-panel.js','investigation-workspace.js','investigation-brief.js','investigation-brief-ui.js','investigation-page.js'],signali:['analysis-signals.js','comention-data.js'],doprinesi:['analysis-signals.js'],revizija:['audit-data.js'], 'radni-sto':['inbox.js'],imovina:['asset-logic.js'],'registar-imovine':['asset-logic.js'],osoba:['asset-logic.js','finance-data.js','media-data.js','corpus-candidates.js','corpus-mentions-data.js','comention-data.js'],subjekt:['finance-data.js','media-data.js','corpus-candidates.js','corpus-mentions-data.js','comention-data.js']})[carryTrail?'trag':route]||[];
+    const files=({novo:['scene-edition-delta.js'],veza:['comention-data.js'],mediji:['media-data.js','media-orientation-data.js','media-timeline-data.js','media-source-coverage-data.js','media-events-data.js','headline-events-data.js','resource-status-data.js'],novac:['finance-data.js'],poredjenje:['comparison-data.js'],istrazivanje:['research-state.js','analysis-signals.js','corpus-candidates.js','corpus-discovery-metadata.js'],mreza:['corpus-candidates.js','analysis-signals.js','comention-data.js'],tragovi:['research-state.js'],trag:['public-investigation-search.js','investigation-model.js','investigation-trail-nav.js','scene-investigation-evidence.js','investigation-compare.js','investigation-compare-panel.js','investigation-workspace.js','investigation-brief.js','investigation-brief-ui.js','investigation-page.js'],signali:['analysis-signals.js','comention-data.js'],doprinesi:['analysis-signals.js'],revizija:['audit-data.js'], 'radni-sto':['inbox.js'],imovina:['asset-logic.js'],'registar-imovine':['asset-logic.js'],osoba:['asset-logic.js','finance-data.js','media-data.js','corpus-candidates.js','corpus-mentions-data.js','comention-data.js'],subjekt:['finance-data.js','media-data.js','corpus-candidates.js','corpus-mentions-data.js','comention-data.js']})[carryTrail?'trag':route]||[];
     const profileAsset=!carryTrail&&['osoba','subjekt'].includes(route)&&profileCorpusAsset(profileCorpusRouteActor(route));
     if(profileAsset&&viewAssets.get(profileAsset)!=='failed'&&(viewAssets.get(profileAsset)!=='ready'||window.DOSIJE_PROFILE_CORPUS?.[profileAsset])){
       for(const full of ['corpus-candidates.js','corpus-mentions-data.js']){const idx=files.indexOf(full);if(idx>=0)files.splice(idx,1);}
@@ -1727,7 +1727,7 @@
   }
   let assetRegisterCatalog=null,assetRegisterProgress=null,assetRegisterLoading=false,assetRegisterError='';
   let wholeRegistryPayload=null,wholeRegistryLoading=null,wholeRegistryVersion=null,organizationTaxonomyPayload=null;
-  let registryDataDir='';
+  let registryDataDir='shared-data/';
   const organizationDataUrl=path=>new URL(registryDataDir+path,new URL('.',location.href)).href;
   function prepareOrganizationTaxonomy(taxonomy){
     if(!Number.isSafeInteger(taxonomy?.version)||!Array.isArray(taxonomy.dimensions)||taxonomy.dimensions.some(item=>typeof item.id!=='string'||typeof item.label!=='string'||typeof item.pattern!=='string'))return null;
@@ -1779,7 +1779,7 @@
   }
   async function loadWholeRegistry(){
     if(routeSlice&&(!wholeRegistryExplicit||!await hydrateRouteSlice()))return;
-    try{if(!organizationTaxonomyPayload){try{const taxonomyResponse=await fetch(organizationDataUrl('organization-dimensions.json'));if(taxonomyResponse.ok)organizationTaxonomyPayload=prepareOrganizationTaxonomy(await taxonomyResponse.json());}catch{}}let response=await fetch(organizationDataUrl('asset-register-graph.json'));if(!response.ok&&response.status!==304&&!registryDataDir){registryDataDir='shared-data/';response=await fetch(organizationDataUrl('asset-register-graph.json'));}if(response.status===304||!response.ok)return;const manifest=await response.json(),version=Array.isArray(manifest.parts)?JSON.stringify([manifest.revision,manifest.roleCategories,manifest.counts,manifest.parts]):manifest.revision;if(version&&version===wholeRegistryVersion)return;const graph=await expandRegistryGraph(manifest);if(!['entities','relations','sources','roleCategories'].every(k=>Array.isArray(graph[k])))return;if(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]')))return;wholeRegistryPayload=graph;wholeRegistryVersion=version;installWholeRegistryGraph(graph,organizationTaxonomyPayload);if(!document.querySelector('dialog[open]')){const active=document.activeElement?.id,results=document.getElementById('directory-results'),route=location.hash.split('/')[1];if(results&&['directory-search','directory-related-query'].includes(active)&&['ljudi','subjekti'].includes(route)){results.innerHTML=route==='ljudi'?peopleResults():entityResults();localize(results);}else render(false);}else wholeRegistryRenderPending=true;}
+    try{if(!organizationTaxonomyPayload){try{const taxonomyResponse=await fetch(new URL('organization-dimensions.json',new URL('.',location.href)).href);if(taxonomyResponse.ok)organizationTaxonomyPayload=prepareOrganizationTaxonomy(await taxonomyResponse.json());}catch{}}let response=await fetch(organizationDataUrl('asset-register-graph.json'));if(!response.ok&&response.status!==304&&!registryDataDir){registryDataDir='shared-data/';response=await fetch(organizationDataUrl('asset-register-graph.json'));}if(response.status===304||!response.ok)return;const manifest=await response.json(),version=Array.isArray(manifest.parts)?JSON.stringify([manifest.revision,manifest.roleCategories,manifest.counts,manifest.parts]):manifest.revision;if(version&&version===wholeRegistryVersion)return;const graph=await expandRegistryGraph(manifest);if(!['entities','relations','sources','roleCategories'].every(k=>Array.isArray(graph[k])))return;if(document.hidden||(!wholeRegistryExplicit&&document.querySelector('dialog[open]')))return;wholeRegistryPayload=graph;wholeRegistryVersion=version;installWholeRegistryGraph(graph,organizationTaxonomyPayload);if(!document.querySelector('dialog[open]')){const active=document.activeElement?.id,results=document.getElementById('directory-results'),route=location.hash.split('/')[1];if(results&&['directory-search','directory-related-query'].includes(active)&&['ljudi','subjekti'].includes(route)){results.innerHTML=route==='ljudi'?peopleResults():entityResults();localize(results);}else render(false);}else wholeRegistryRenderPending=true;}
     catch{}
   }
   // Search snapshots the data already loaded. A registry route or the
@@ -4512,19 +4512,50 @@
       const picks=pairs.sort((x,y)=>x[2].dist-y[2].dist||x[0].name.localeCompare(y[0].name,'sr')).slice(0,10);
       const list=picks.map(([x,y,r])=>`<li><a href="#/veza/${esc(x.id)}~${esc(y.id)}"><strong>${esc(x.name)}</strong> и <strong>${esc(y.name)}</strong></a><span>${r.dist} корака преко: ${r.paths[0].slice(0,-1).map(st=>esc(vezaName(st.to))).join(', ')}</span></li>`).join('');
       const missing=a&&b?'<p role="status">Неки од изабраних актера нема записе веза у овом издању. Изаберите са списка.</p>':'';
-      return shell(`${missing}<section class="veza-suggest"><h3>Почни од актера који се најчешће јављају у предметима</h3>${list?`<ul>${list}</ul>`:'<p>Нема предлога у овом издању.</p>'}</section>`);
+      return shell(`${missing}<section class="veza-suggest"><h3>Почни од актера који се најчешће јављају у предметима</h3>${list?`<ul>${list}</ul>`:'<p>Нема предлога у овом издању.</p>'}</section>${vezaComentionLeads()}`);
     }
-    const r=vezaPaths(a,b,4,3);
+    const r=vezaPaths(a,b,8,3);
     const head=`<h2 class="veza-title"><a href="${esc(vezaHref(a))}">${esc(vezaName(a))}</a> <span>и</span> <a href="${esc(vezaHref(b))}">${esc(vezaName(b))}</a></h2>`;
     if(a===b)return shell(head+'<p role="status">Изабрали сте исти актер два пута.</p>');
-    if(!r.paths.length)return shell(head+vezaTimeline(a,b)+'<p role="status">У овом издању нема путање краће од пет корака између ова два актера кроз везе са извором и предмете. То не значи да веза не постоји, већ да није забележена у бази.</p>');
+    if(!r.paths.length)return shell(head+'<p role="status">У овом издању ова два актера нису повезана ни једним ланцем веза са извором и предмета. То не значи да веза не постоји, већ да није забележена у бази.</p>'+vezaTimeline(a,b)+vezaComention(a,b));
     const badge={documented:['документовано','doc'],attributed:['навод','att'],register:['према регистру','reg'],case:['учесник у предмету','case']};
     const step=st=>{const e=st.edge,[bl,bc]=badge[e.kind]||['веза',''],n=e.sourceIds.length,src=e.sourceIds[0];
       const from=st.from,to=st.to,subj=e.kind==='case'?(C.has(to)?from:to):e.dir===1?from:to,obj=subj===from?to:from;
       return `<li class="veza-step"><div class="veza-node"><a href="${esc(vezaHref(to))}">${esc(vezaName(to))}</a>${C.has(to)?'<small>предмет</small>':''}</div><div class="veza-edge"><b class="veza-badge ${bc}">${bl}</b><span>${esc(vezaName(subj))}: ${esc(e.label)}${e.period?` (${esc(String(e.period))})`:''}${e.kind!=='case'?` → ${esc(vezaName(obj))}`:''}</span><small>${src?`<a href="${esc(sourceRecordHref(src))}">${n} ${n===1?'извор':'извора'}</a>`:'без извора'}</small></div></li>`;};
     const paths=r.paths.map((p,i)=>`<section class="veza-path"><h3>${i?'Друга путања':'Најкраћа путања'} · ${p.length} ${p.length===1?'корак':'корака'}</h3><ol><li class="veza-step veza-start"><div class="veza-node"><a href="${esc(vezaHref(a))}">${esc(vezaName(a))}</a></div></li>${p.map(step).join('')}</ol></section>`).join('');
     const more=r.total>r.paths.length?`<p class="veza-more">Укупно ${r.total>=400?'400 и више путања':r.total+' '+(r.total%10>=2&&r.total%10<=4&&(r.total%100<12||r.total%100>14)?'путање':'путања')} исте дужине; приказане су оне које иду преко најмање повезаних чворова, јер такве више говоре од заједничких великих институција.</p>`:'';
-    return shell(head+`<p class="veza-summary">${r.dist===1?'Директна веза у бази.':`Повезани су у ${r.dist} корака.`}</p>`+paths+more+vezaTimeline(a,b));
+    return shell(head+`<p class="veza-summary">${r.dist===1?'Директна веза у бази.':`Повезани су у ${r.dist} корака.`}</p>`+paths+more+vezaTimeline(a,b)+vezaComention(a,b));
+  }
+  function vezaComentionRows(){
+    const all=window.DOSIJE_COMENTIONS;if(!all||!all.byEntity)return null;
+    const ok=id=>E.has(id)&&!String(id).startsWith('registry-');
+    return {all,ok};
+  }
+  const vezaStrength={jak:'јак сигнал',srednji:'средњи сигнал',slab:'слаб сигнал'};
+  function vezaArticles(n){return n%10===1&&n%100!==11?'заједнички чланак':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?'заједничка чланка':'заједничких чланака';}
+  function vezaComention(a,b) {
+    // Articles in the private corpus that name both actors: titles, outlets, dates and links only.
+    const ctx=vezaComentionRows();if(!ctx||!ctx.ok(a)||!ctx.ok(b))return '';
+    const row=(ctx.all.byEntity[a]||[]).find(r=>r[0]===b);
+    if(!row)return `<section class="veza-comention"><h3>У истим чланцима</h3><p class="veza-note">Овај пар није међу паровима које корпус издваја као сигнал заједничког помињања. То не значи да се никад не помињу заједно, а корпус није потпун.</p></section>`;
+    const [,articles,sentences,,strength,known,examples]=row;
+    const ex=(examples||[]).slice(0,8).map(([pub,src,title,url])=>{const u=safeUrl(url);return `<li><time>${esc(String(pub||'').slice(0,10))}</time> <span>${esc(src||'')}</span> ${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(title||'чланак')}</a>`:esc(title||'')}</li>`;}).join('');
+    return `<section class="veza-comention"><h3>У истим чланцима <b class="veza-badge">${esc(vezaStrength[strength]||strength)}</b></h3><p>${articles} ${vezaArticles(articles)}, ${sentences} ${sentences%10===1&&sentences%100!==11?'реченица':(sentences%10>=2&&sentences%10<=4&&(sentences%100<12||sentences%100>14))?'реченице':'реченица'} у којима се помињу оба имена.${known?' Директна веза између њих је већ забележена у бази.':' Директна веза између њих није забележена у бази.'}</p>${ex?`<ul>${ex}</ul>`:''}<p class="veza-note">${esc(ctx.all.note||'')}</p></section>`;
+  }
+  function vezaComentionLeads() {
+    // Pairs that the corpus names together often although no relation is recorded: leads, not findings.
+    const ctx=vezaComentionRows();if(!ctx)return '';
+    const seen=new Set(),rows=[];
+    for(const [a,list] of Object.entries(ctx.all.byEntity))for(const r of list){
+      const b=r[0],k=[a,b].sort().join('~');if(seen.has(k))continue;seen.add(k);
+      if(!ctx.ok(a)||!ctx.ok(b)||r[5]||r[4]==='slab')continue;
+      const ta=E.get(a).type,tb=E.get(b).type;if(!(ta==='person'&&tb==='person')&&!(['person','company'].includes(ta)&&['person','company'].includes(tb)))continue;
+      rows.push({a,b,articles:r[1],strength:r[4],lift:r[3]});
+    }
+    rows.sort((x,y)=>(x.strength==='jak'?0:1)-(y.strength==='jak'?0:1)||y.articles-x.articles);
+    if(!rows.length)return '';
+    const li=rows.slice(0,12).map(r=>`<li><a href="#/veza/${esc(r.a)}~${esc(r.b)}"><strong>${esc(vezaName(r.a))}</strong> и <strong>${esc(vezaName(r.b))}</strong></a><span>${r.articles} ${vezaArticles(r.articles)} · ${esc(vezaStrength[r.strength]||r.strength)}</span></li>`).join('');
+    return `<section class="veza-suggest veza-leads"><h3>Често у истим чланцима, а директна веза није забележена</h3><p class="veza-note">Ови парови се у корпусу помињу заједно чешће него што би се очекивало, а база још нема запис о директној вези са извором. То су трагови за читање, не налази. Исти чланак може да помиње сараднике, супарнике или само исту тему.</p><ul>${li}</ul></section>`;
   }
   function vezaTimeline(a,b) {
     // Both actors year by year: sourced public offices and dated events of cases they share.
@@ -4541,7 +4572,7 @@
     const row=(id,name)=>`<div class="vt-row"><span class="vt-name">${esc(name)}</span><div class="vt-cells">${years.map(y=>{const h=held(id,y);return `<a href="#/godine/${y}" class="${h.length?'held':''}" title="${esc(y+': '+(h.map(t=>t.label).join('; ')||'нема уписане функције'))}"><i></i></a>`;}).join('')}</div></div>`;
     const evYears={};evs.forEach(x=>{const y=String(x.e.date).slice(0,4);evYears[y]=(evYears[y]||0)+1;});
     const caseRow=shared.length?`<div class="vt-row"><span class="vt-name">Заједнички предмети</span><div class="vt-cells">${years.map(y=>`<a href="#/godine/${y}" class="${evYears[y]?'ev':''}" title="${esc(y+': '+(evYears[y]?evYears[y]+' датираних записа':'нема записа'))}"><b>${evYears[y]?'•':''}</b></a>`).join('')}</div></div>`:'';
-    const axis=`<div class="vt-row vt-axis"><span class="vt-name"></span><div class="vt-cells">${years.map(y=>`<span>${(+y%5===0||y===years[0]||y===years[years.length-1])?y.slice(2):''}</span>`).join('')}</div></div>`;
+    const axis=`<div class="vt-row vt-axis"><span class="vt-name"></span><div class="vt-cells">${years.map(y=>`<span>${((+y%5===0&&+years[years.length-1]-+y>=3)||y===years[0]||y===years[years.length-1])?y.slice(2):''}</span>`).join('')}</div></div>`;
     const both=years.filter(y=>held(a,y).length&&held(b,y).length);
     const bothList=both.length?`<p class="vt-both"><strong>Истовремено на уписаним функцијама:</strong> ${both.length} ${both.length%10>=2&&both.length%10<=4&&(both.length%100<12||both.length%100>14)?'године':'година'}${both.length>1?`, између ${esc(both[0])}. и ${esc(both[both.length-1])}`:` (${esc(both[0])})`}. То је податак о две хронологије, не доказ везе.</p>`:'';
     const evList=evs.length?`<ol class="vt-events">${evs.slice(-8).reverse().map(({c,e,i})=>`<li><time>${esc(String(e.date))}</time> <a href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a><span>${esc(String(e.text||'').slice(0,180))}${String(e.text||'').length>180?'…':''}</span></li>`).join('')}</ol>${evs.length>8?`<p class="veza-more">Приказано је последњих 8 од ${evs.length} датираних записа у заједничким предметима.</p>`:''}`:'';

@@ -634,4 +634,6 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .vt-events li{display:grid;grid-template-columns:5.5rem 1fr;column-gap:.6rem;align-items:baseline}
 .vt-events time{opacity:.7;min-width:5.5rem}
 .vt-events span{grid-column:2;opacity:.8}
-@media (max-width:640px){.vt-name{flex-basis:5.5rem}}
+@media (max-width:640px){.vt-name{flex-basis:5.5rem}.vt-events li{grid-template-columns:1fr}.vt-events span{grid-column:1}.vt-events time{min-width:0}}
+
+.veza-comention{margin-top:1.6rem}.veza-comention h3 .veza-badge{margin-left:.5rem;vertical-align:middle}.veza-comention ul{list-style:none;padding:0;margin:.6rem 0;display:grid;gap:.45rem}.veza-comention li{display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:baseline}.veza-comention li time,.veza-comention li span{font-size:.82rem;opacity:.75}.veza-leads{margin-top:1.6rem}
