@@ -128,7 +128,10 @@
     return boxes.length?`<section class="scene-case-sentences"><h2 class="scene-subheading">Казне по конкретним одлукама</h2>${boxes.join('')}</section>`:'';
   }
   function viewCase(c,data,options){
-    const historicalCaption=c.id==='azotara-fertilizer-sales'&&options?.historicalStatusCaption===true;
+    const historicalCaption=(c.id==='azotara-fertilizer-sales'&&options?.historicalStatusCaption===true) ||
+      (c.id==='hrkalovic-influence-trial-appeal'&&c.status?.asOf==='2026-05-13'&&Array.isArray(c.events)&&
+       c.events.some(e=>e?.date==='2026-09-27'&&Array.isArray(e.sourceIds)&&
+         e.sourceIds.includes('s-822087fad')&&e.sourceIds.includes('s-6f90659cf')));
     const entities=new Map(data.entities.map(x=>[x.id,x])),resolve=sceneSourceResolver(data.sources);
     const query=params(),ordinals=query.getAll('dogadjaj'),pins=query.getAll('event-revision');
     const explicitBacklink=query.get('source-reference')==='encoded'&&(ordinals.length>0||pins.length>0);

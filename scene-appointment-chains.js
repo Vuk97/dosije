@@ -126,9 +126,12 @@
   let cached;
   function render(data,id) {
     if(!exactId(id)||!data||typeof data!=='object')return '';
-    if(!cached||cached.data!==data||cached.entities!==data.entities||cached.sources!==data.sources||
-       cached.relations!==data.relations||cached.size!==data.relations?.length){
-      cached={data,entities:data.entities,sources:data.sources,relations:data.relations,size:data.relations?.length,model:build(data)};
+    // A same-edition scoped context is separate from ordinary dossier graph rows.
+    // Full hydration removes the window marker, so any leftover field is ignored.
+    const graph=globalThis.DOSIJE_ROUTE_SLICE&&data.appointmentChainContext||data;
+    if(!cached||cached.data!==graph||cached.entities!==graph.entities||cached.sources!==graph.sources||
+       cached.relations!==graph.relations||cached.size!==graph.relations?.length){
+      cached={data:graph,entities:graph.entities,sources:graph.sources,relations:graph.relations,size:graph.relations?.length,model:build(graph)};
     }
     const {entities,byProfile,unresolved}=cached.model, e=entities.get(id);
     if(!e||!(e.type===person||types.has(e.type)))return '';
@@ -138,7 +141,7 @@
     const direct=p&&list('Поставио / разрешио',p.appointed)+list('Постављен / разрешен од',p.appointedBy)+list('Записи за институцију',p.institutionActs);
     const continuity=items=>items.length?'<p>Наставак овлашћења по тој функцији није утврђен. Забележен је засебан акт о разрешењу; ово није оцена ваљаности каснијег акта.</p><ol>'+items.map(step).join('')+'</ol>':'';
     const chains=p?.chains.length?`<h3>Ланци по институцији и датуму</h3><ul>${p.chains.map(c=>`<li><strong>Сигнал · ${confidence[c.confidence]}</strong><ol>${c.steps.map(step).join('')}</ol>${continuity(c.continuityEvidence)}</li>`).join('')}</ul>`:
-      '<p>Нема два датована и изворима повезана именовања са тачно утврђеним актерима у истој институцији.</p>';
+      '<p>Није приказан ланац именовања по институцији и датуму.</p>';
     return `<details class="scene-archive appointment-chains"><summary>Поставио / постављен од</summary><div><p>Ово су сигнали из јавног графа, не доказ утицаја, контроле или кривице. Датум означава радњу из извора, не трајање функције.</p>${direct||''}${chains}${unresolved.has(id)?'<p>Део записа о функцијама нема засебно датован акт или тачан идентификатор органа који је одлучио; они се не спајају по имену.</p>':''}</div></details>`;
   }
   return {build,render};

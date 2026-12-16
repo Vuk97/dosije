@@ -1018,9 +1018,27 @@
   function accountabilityOutcome(c){
     return ({CONVICTED_FINAL:'Правноснажна осуда у предмету',ACQUITTED_FINAL:'Правноснажно ослобађање у предмету',DISMISSED:'Поступак обустављен или окончан по извору',OVERTURNED:'Пресуда укинута',MIXED:'Различити исходи за поједина лица',NOT_APPLICABLE:'Некривични предмет',UNKNOWN:'Коначни правни исход није потврђен'})[c.legalOutcome]||'Исход није наведен';
   }
+  function pardonNoticeReference(c,p){
+    if(p?.id!=='dijana-hrkalovic')return '';
+    const index=pardonNoticeEventIndex(c);
+    if(index<0)return '';
+    return '<p><a class="timeline-source" href="#/slucaj/hrkalovic-influence-trial-appeal?dogadjaj='+index+'">Саопштење суда и пренос РТС-а у хронологији предмета</a></p>';
+  }
+  function pardonNoticeEventIndex(c){
+    if(c.id!=='hrkalovic-influence-trial-appeal')return -1;
+    const refs=['s-822087fad','s-6f90659cf'];
+    const hits=(c.events||[]).map((event,index)=>({event,index})).filter(({event})=>
+      event?.date==='2026-09-27'&&event.eventKind==='institution'&&Array.isArray(event.sourceIds)
+      &&refs.every(sid=>event.sourceIds.includes(sid)));
+    if(hits.length!==1||!refs.every(sid=>{
+      const matches=(D.sources||[]).filter(s=>s?.id===sid);
+      return matches.length===1&&safeUrl(matches[0].url).startsWith('https://');
+    }))return -1;
+    return hits[0].index;
+  }
   function accountabilitySources(c,p){
     const refs=[...new Set([...(p?.judgmentSourceIds||[]),...(c.sourceIds||[]),...(c.rebuttal?.sourceIds||[])])].filter(sid=>S.has(sid));
-    return `<details class="accountability-sources"><summary>Ограничења и извори</summary>${c.unknownNote?`<p>${esc(c.unknownNote)}</p>`:''}${refs.map(sid=>{const s=S.get(sid);return `<a class="timeline-source" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.publisher)} · ${esc(s.title)} · ${date(s.publishedAt)} ${icon('external',10)}</a>`;}).join('')}</details>`;
+    return `<details class="accountability-sources"><summary>Ограничења и извори</summary>${c.unknownNote?`<p>${esc(c.unknownNote)}</p>`:''}${pardonNoticeReference(c,p)}${refs.map(sid=>{const s=S.get(sid);return `<a class="timeline-source" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.publisher)} · ${esc(s.title)} · ${date(s.publishedAt)} ${icon('external',10)}</a>`;}).join('')}</details>`;
   }
   function accountabilityHelp(id,cases,scoped){
     const allowed=new Set(cases.map(c=>c.id));
@@ -2118,7 +2136,10 @@
   }
   function caseDetailsPage(c) {
     const citations=caseArchiveSourceLinks(c.sourceIds,c.rebuttal);
-    return `<div class="breadcrumbs"><a href="#/slucajevi">Случајеви</a>${icon('chevron',10)}<span>${esc(c.title)}</span></div>`+pageHeader(`ДОСИЈЕ / ${esc(c.category)}`,esc(c.title),esc(c.subtitle),`<div class="item-feed-actions">${followButton(c.id)}${itemFeedLink(c.id)}</div>`)+`<div class="detail-layout"><div class="detail-main"><div class="status-box"><div class="status-box-top">${badge(c)}<span class="tiny">СТАЊЕ У ИЗВОРУ: ${date(c.status.asOf)}</span></div><h3>Последње укључено сазнање.</h3><p>${esc(c.unknownNote)}</p><div class="status-note">${icon('info',15)}<span>Актуелни коначни правни исход: <strong>није потврђен у овој бази.</strong> Датум провере извора је 24.10.2026; то не значи да је каснији исход утврђен.</span></div></div><div class="detail-tabs"><a href="#summary" data-anchor="summary">Укратко</a><a href="#timeline" data-anchor="timeline">Хронологија</a><a href="#documents" data-anchor="documents">Документи и извори</a></div><section id="summary"><h2>Шта знамо.</h2><p class="body-copy">${esc(c.summary)}</p></section>${c.rebuttal?`<section class="rebuttal"><div class="eyebrow">ОДГОВОР / ${esc(c.rebuttal.by)}</div><p>${esc(c.rebuttal.text)}</p>${citations.rebuttal}</section>`:''}<section id="timeline" class="detail-section"><h2>Како се случај развијао. <small>${c.events.length} догађаја</small></h2>${timelineEvents(c.events)}</section><section id="documents" class="detail-section"><h2>Проверите изворе.</h2>${citations.documents}</section><div class="local-note">${icon('plus',16)}<div>Имате новију вест или документ? Додајте га у свој радни сто као траг за проверу.<br><button class="text-link" data-action="add" data-id="${c.id}">Додај извор овом случају ${icon('arrow',13)}</button><br><button class="text-link" data-action="contribute" data-kind="ispravka" data-case-id="${esc(c.id)}">Пријави грешку на овом запису ${icon('arrow',13)}</button></div></div></div><aside class="detail-sidebar"><section><div class="sidebar-label">Улоге у овом предмету</div>${c.participants.map(p=>entityMini(E.get(p.id),p.role)).join('')}</section><section><div class="sidebar-label">Повезани односи</div><p class="scope-badge">Истражите пословне и институционалне везе субјеката из овог досијеа.</p><a class="text-link" href="#/mreza/slucaj-${c.id}">Погледај мрежу ${icon('network',14)}</a></section><section><div class="sidebar-label">Праћење предмета</div><p class="scope-badge">Чува се у овом прегледачу. Нове изворе додајете ручно; обавештења се не шаљу.</p><a class="text-link" href="#/radni-sto">Мој радни сто ${icon('arrow',13)}</a></section></aside></div>`;
+    const sourceDateNote=pardonNoticeEventIndex(c)>=0
+      ? (c.status.asOf==='2026-05-13'?'Датум 13. мај 2026. односи се на историјски процесни пресек. ':'')+'Касније саопштење наведено је у хронологији.'
+      : 'Датум провере извора је 24.10.2026; то не значи да је каснији исход утврђен.';
+    return `<div class="breadcrumbs"><a href="#/slucajevi">Случајеви</a>${icon('chevron',10)}<span>${esc(c.title)}</span></div>`+pageHeader(`ДОСИЈЕ / ${esc(c.category)}`,esc(c.title),esc(c.subtitle),`<div class="item-feed-actions">${followButton(c.id)}${itemFeedLink(c.id)}</div>`)+`<div class="detail-layout"><div class="detail-main"><div class="status-box"><div class="status-box-top">${badge(c)}<span class="tiny">СТАЊЕ У ИЗВОРУ: ${date(c.status.asOf)}</span></div><h3>Последње укључено сазнање.</h3><p>${esc(c.unknownNote)}</p><div class="status-note">${icon('info',15)}<span>Актуелни коначни правни исход: <strong>није потврђен у овој бази.</strong> ${esc(sourceDateNote)}</span></div></div><div class="detail-tabs"><a href="#summary" data-anchor="summary">Укратко</a><a href="#timeline" data-anchor="timeline">Хронологија</a><a href="#documents" data-anchor="documents">Документи и извори</a></div><section id="summary"><h2>Шта знамо.</h2><p class="body-copy">${esc(c.summary)}</p></section>${c.rebuttal?`<section class="rebuttal"><div class="eyebrow">ОДГОВОР / ${esc(c.rebuttal.by)}</div><p>${esc(c.rebuttal.text)}</p>${citations.rebuttal}</section>`:''}<section id="timeline" class="detail-section"><h2>Како се случај развијао. <small>${c.events.length} догађаја</small></h2>${timelineEvents(c.events)}</section><section id="documents" class="detail-section"><h2>Проверите изворе.</h2>${citations.documents}</section><div class="local-note">${icon('plus',16)}<div>Имате новију вест или документ? Додајте га у свој радни сто као траг за проверу.<br><button class="text-link" data-action="add" data-id="${c.id}">Додај извор овом случају ${icon('arrow',13)}</button><br><button class="text-link" data-action="contribute" data-kind="ispravka" data-case-id="${esc(c.id)}">Пријави грешку на овом запису ${icon('arrow',13)}</button></div></div></div><aside class="detail-sidebar"><section><div class="sidebar-label">Улоге у овом предмету</div>${c.participants.map(p=>entityMini(E.get(p.id),p.role)).join('')}</section><section><div class="sidebar-label">Повезани односи</div><p class="scope-badge">Истражите пословне и институционалне везе субјеката из овог досијеа.</p><a class="text-link" href="#/mreza/slucaj-${c.id}">Погледај мрежу ${icon('network',14)}</a></section><section><div class="sidebar-label">Праћење предмета</div><p class="scope-badge">Чува се у овом прегледачу. Нове изворе додајете ручно; обавештења се не шаљу.</p><a class="text-link" href="#/radni-sto">Мој радни сто ${icon('arrow',13)}</a></section></aside></div>`;
   }
   function casePage(c) { const azotaraNotice=window.DOSIJE_SOURCES_SCENE?.renderAzotaraAppealNotice?.({caseId:c.id,cases:D.cases,sources:D.sources})||''; return (window.DOSIJE_SOURCE_SCOPE_CAUTION?.render(S.get('s-98b29b032'),c.id)||'')+azotaraNotice+window.DOSIJE_SCENE.renderCase(c,D,{historicalStatusCaption:c.id==='azotara-fertilizer-sales'&&Boolean(azotaraNotice)})+(window.DOSIJE_TIMELINE_SCENE?.caseLink?.(c,D.cases)||'')+sourceDirectoryRecordLink('case',c.id)+(window.DOSIJE_SOURCES_SCENE?.renderJovanovicEditorialReading?.({caseId:c.id,cases:D.cases,sources:D.sources,metadata:window.DOSIJE_BIBLIOGRAPHIC_SOURCE_METADATA})||'')+(window.DOSIJE_SOURCES_SCENE?.renderNSProceduralNotice?.({caseId:c.id,cases:D.cases,sources:D.sources,context:window.DOSIJE_SOURCE_REVIEW_DATA})||'')+(window.DOSIJE_SOURCES_SCENE?.renderNSAdministrativeDevelopments?.({caseId:c.id,cases:D.cases,sources:D.sources,context:window.DOSIJE_SOURCE_REVIEW_DATA})||'')+(window.DOSIJE_SOURCES_SCENE?.renderJadarProcedureDates?.({caseId:c.id,cases:D.cases,sources:D.sources})||'')+(window.DOSIJE_SOURCES_SCENE?.renderVectorEditorialNavigation?.({caseId:c.id,cases:D.cases,sources:D.sources,metadata:window.DOSIJE_BIBLIOGRAPHIC_SOURCE_METADATA})||'')+(window.DOSIJE_SOURCES_SCENE?.renderCaseChecklist?.({caseId:c.id,cases:D.cases,sources:D.sources})||'')+(window.DOSIJE_CASE_RESEARCH?.render?.({caseRecord:c,cases:D.cases,sources:D.sources,data:window.DOSIJE_SIGNALS,caution:(source,scope)=>window.DOSIJE_SOURCE_SCOPE_CAUTION?.lookup?.(source,scope),resolveReview:window.DOSIJE_SOURCE_REVIEWS?.selectForSource,reviewContext:window.DOSIJE_SOURCE_REVIEW_DATA,renderReview:window.DOSIJE_SOURCE_REVIEWS_SCENE?.render})||(window.DOSIJE_SIGNALS_SCENE?.renderCaseLink?.(c.id,window.DOSIJE_SIGNALS)||''))+`<details class="scene-archive" data-case-details="${esc(c.id)}"><summary>Детаљна хронологија и извори предмета</summary><div class="scene-archive-content"></div></details>`; }
   /* OWNERSHIP-DERIVE-START
@@ -4333,14 +4354,14 @@
   // Office terms for the year page. Pure, so scripts/test_years_terms.cjs can run it on the checked-in graph.
   // A profile timeline mixes offices with other dated facts. A row counts only when its first clause names an
   // office and does not say the office ended, belongs to someone else, is a party or company post, or is merely
-  // reported about a suspect. A row without an end date is counted for the year it is dated in and no further:
-  // the graph does not know how long the term lasted.
+  // reported about a suspect. A row without an end date is counted for the year it is dated in and no further,
+  // unless the register relation for the same office gives its end: the graph then knows how long the term lasted.
   function personYearsStrip(route,id) {
     // One row per year for this person: sourced public offices (bar) and dated events in cases where they are a participant (dots).
     if(route!=='osoba'||!id)return;const head=document.querySelector('.person-profile .profile-scope')||document.querySelector('.person-profile .profile-hero');if(!head||document.querySelector('.person-years'))return;
     const person=E.get(id);if(!person||person.type!=='person')return;
     const thisYear=new Date().toISOString().slice(0,4),today=new Date().toISOString().slice(0,10);
-    const terms=yearOfficeTerms([person]);
+    const terms=yearOfficeTerms([person],D.relations);
     const ev={};for(const c of D.cases)if((c.participants||[]).some(pt=>pt.id===id))(c.events||[]).forEach(e=>{const y=String(e.date||'').slice(0,4);if(/^\d{4}$/.test(y)&&!e.scheduled&&String(e.date)<=today)(ev[y]=ev[y]||[]).push(c);});
     const ys=[...terms.flatMap(x=>[x.from.slice(0,4),(x.to||x.from).slice(0,4)]),...Object.keys(ev)].filter(y=>y>='1990'&&y<=thisYear).sort();
     if(!ys.length)return;
@@ -4352,19 +4373,50 @@
     const officeYears=years.filter(y=>held(y).length).length,eventYears=years.filter(y=>ev[y]).length;
     head.insertAdjacentHTML('afterend',`<section class="person-years" aria-label="Кроз године"><div class="person-years-head"><strong>Кроз године</strong><span>${officeYears?`${officeYears} ${(n=>n%10===1&&n%100!==11?'година':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'године':'година')(officeYears)} са уписаном јавном функцијом`:'без уписане јавне функције'}${eventYears?` · записи у предметима у ${eventYears} ${eventYears===1?'години':'година'}`:''}</span></div><nav class="person-years-row">${cells}</nav><p class="person-years-key"><i class="py-bar"></i> јавна функција према извору уз профил <b class="py-dots">•</b> датиран запис у предмету где је учесник · клик на годину води на „Године моћи“. Функција и запис у истој години нису доказ везе.</p></section>`);
   }
-  function yearOfficeTerms(entities) {
+  function yearOfficeTerms(entities,relations) {
     const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
     const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
     const OFFICE=/председни|потпредседни|министар|министарк|посланик|посланич|градоначелни|директор|одборни|секретар|помоћни|члан управног|члан владе|гувернер|амбасадор|саветни|судија|тужилац/i;
     const NOT_HELD=/чланств|навод|подне(?:о|ла)(?: је)? оставку|престао|престала|престанак|више није|окончао|окончала|смењен|разрешен|бивш|тадашњ|осумњичен|осуд|пресуд|оптуж|прешло је на|изабрал[аои] је \p{Lu}|изборн\p{L}* лист|најави|изјав|председни\p{L}*\s+(?:\p{Lu}\p{L}*\s+){0,3}(?:странк|партиј|покрет)|власни|заступни/iu;
     const clause=t=>String(t.text||'').split(/[;(]/)[0].trim();
+    // Legacy register rows have no appointment ID. Match only the same source, office,
+    // raw organization in the evidence locator, and appointing authority; never join by role alone.
+    const REG='функција према регистру: ',loc='Функције / ',appointments=new Map();
+    const spelling=text=>latin(String(text)).normalize('NFC').toLowerCase();
+    const validDay=value=>{
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(value||''))return false;
+      const date=new Date(value+'T00:00:00Z');
+      return !Number.isNaN(date.valueOf())&&date.toISOString().slice(0,10)===value;
+    };
+    for(const r of relations||[]){
+      const m=r.metadata,v=m?.validity,authority=m?.appointingAuthorityName;
+      if(m?.relationshipType!=='APPOINTMENT'||r.kind!=='documented'||r.verificationStatus!=='SECONDARY_REGISTER_DISPLAY'
+          ||v?.precision!=='DAY'||!validDay(v.from)||!authority||!r.to||!r.sourceIds?.length
+          ||!String(r.label||'').startsWith(REG)||!String(r.evidenceLocator||'').startsWith(loc))continue;
+      const place=r.evidenceLocator.slice(loc.length),role=r.label.slice(REG.length);
+      if(!spelling(place).startsWith(spelling(role)+' / '))continue;
+      const key=JSON.stringify([r.from,v.from,spelling(place),spelling(authority)]);
+      if(!appointments.has(key))appointments.set(key,[]);
+      appointments.get(key).push(r);
+    }
+    const registerEnd=(p,t)=>{
+      const match=/^(.+ \/ .+)\. Именовао: (.+)\.$/.exec(String(t.text||''));
+      if(!match||!t.sourceIds?.length)return null;
+      const found=(appointments.get(JSON.stringify([p.id,t.date,spelling(match[1]),spelling(match[2])]))||[])
+        .filter(r=>r.sourceIds.some(id=>t.sourceIds.includes(id)));
+      if(!found.length||new Set(found.map(r=>r.to)).size!==1)return null;
+      const ends=new Set(found.map(r=>r.metadata.validity.to||''));
+      if(ends.size!==1)return null;
+      const to=[...ends][0];return validDay(to)&&to>=String(t.date)?to:null;
+    };
     const terms=[];
     for(const p of entities||[]){
       if(p.type!=='person'||String(p.id).startsWith('registry-'))continue;
       for(const t of p.timeline||[]){
         const d=String(t.date||''),c=clause(t);
         if(!/^\d{4}/.test(d)||!OFFICE.test(c)||NOT_HELD.test(c))continue;
-        terms.push({p,t,from:lo(d),to:t.endDate?hi(t.endDate):d.slice(0,4)+'-12-31',open:!t.endDate,label:c.length>110?c.slice(0,107)+'…':c});
+        const end=t.endDate||registerEnd(p,t);
+        terms.push({p,t,from:lo(d),to:end?hi(end):d.slice(0,4)+'-12-31',open:!end,label:c.length>110?c.slice(0,107)+'…':c});
       }
     }
     return terms;
@@ -4375,15 +4427,17 @@
     // according to their own sourced timeline. Holding office says nothing about responsibility.
     const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
     const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
-    const terms=yearOfficeTerms(D.entities);
+    const terms=yearOfficeTerms(D.entities,D.relations);
     const heldAt=(pid,day)=>terms.filter(x=>x.p.id===pid&&x.from<=day&&x.to&&day<=x.to);
     const events=[];for(const c of D.cases)(c.events||[]).forEach((e,i)=>{if(/^\d{4}/.test(String(e.date||'')))events.push({c,e,i,y:String(e.date).slice(0,4)});});
     const counts={};events.forEach(x=>{counts[x.y]=(counts[x.y]||0)+1;});
     const thisYear=new Date().toISOString().slice(0,4);
     const years=Object.keys(counts).filter(y=>y>='2000'&&y<=thisYear).sort();
-    const year=years.includes(id)?id:years[years.length-1];
+    const year=id||years[years.length-1];
     const max=Math.max(...years.map(y=>counts[y]));
     const ribbon=`<nav class="years-ribbon" aria-label="Изабери годину">${years.map(y=>`<a href="#/godine/${y}" class="${y===year?'current':''}" ${y===year?'aria-current="page"':''} title="${counts[y]} датираних записа"><i style="height:${Math.max(4,Math.round(56*counts[y]/max))}px"></i><span>${y}</span></a>`).join('')}</nav>`;
+    const shell=results=>directoryShell('Године моћи','Изабери годину: шта је забележено у предметима и ко је тада имао јавну функцију, према изворима уз сваки профил. Функција у истом тренутку није доказ одговорности ни везе са догађајем.','',ribbon+results);
+    if(!years.includes(year))return shell('<p role="status">За изабрану годину нема датираних записа у овом издању. Изаберите годину са списка.</p>');
     const yStart=year+'-01-01',yEnd=year+'-12-31';
     const inYear=terms.filter(x=>x.to&&x.from<=yEnd&&x.to>=yStart);
     const rank=l=>/председник(а|ом)? Републике/i.test(l)?0:/председник(а)? Владе|премијер/i.test(l)?1:/председни(к|ца|цу) (Народне )?Скупштине/i.test(l)?2:/потпредседни/i.test(l)?3:/министар|министарка/i.test(l)?4:/градоначелни|директор/i.test(l)?5:6;
@@ -4396,8 +4450,7 @@
       const n=(e.sourceIds||[]).length;
       return `<li class="years-event"><time>${esc(String(e.date))}</time><div><a class="years-case" href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a>${newCases.has(c.id)&&i===0?'<b class="years-new">нов предмет</b>':''}${e.scheduled?'<b class="years-new">заказано</b>':''}<p>${esc(e.text||'')}</p><small>${n} ${n===1?'извор':'извора'}${office.length?` · учесници предмета који су тада имали јавну функцију: ${[...new Set(office)].slice(0,4).join(', ')}`:''}</small></div></li>`;}).join('');
     const stats=[[yearEvents.length,'датираних записа'],[new Set(yearEvents.map(x=>x.c.id)).size,'предмета у којима се нешто десило'],[newCases.size,'предмета који почињу те године'],[inYear.length,'забележених функција те године']];
-    return directoryShell('Године моћи','Изабери годину: шта је забележено у предметима и ко је тада имао јавну функцију, према изворима уз сваки профил. Функција у истом тренутку није доказ одговорности ни везе са догађајем.','',
-      ribbon+`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
+    return shell(`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
   }
   function chronologyPage() {
     const options=chronologyOptions();
@@ -5402,7 +5455,7 @@
     else if(route==='optuzeni')content=accusedPage();
     else if(route==='izvori')content=sourcesPage();
     else if(route==='hronologija')content=chronologyPage();
-    else if(route==='godine')content=yearsPage(id);
+    else if(route==='godine')content=yearsPage(parts.slice(2).some(Boolean)?'!':id);
     else if(route==='registar')content=allRecordsPage();
     else if(route==='pretraga')content=searchPage();
     else if(route==='novo')content=editionUpdatePage(id);
