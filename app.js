@@ -775,14 +775,18 @@
     const last=c=>(c.events||[]).filter(e=>e.date&&!e.scheduled&&String(e.date)<=today).map(e=>String(e.date)).sort().pop()||'';
     const moving=(D.cases||[]).map(c=>[last(c),c]).filter(([d])=>d).sort((a,b)=>b[0].localeCompare(a[0]))[0];
     const add=(href,html)=>{const a=[...box.children].find(el=>el.getAttribute('href')===href||(href==='#/mreza'&&/Ко је повезан/.test(el.textContent)));if(a&&html)a.insertAdjacentHTML('afterend',html);};
-    if(person&&person[0])add('#/mreza',ex('#/osoba/'+person[1].id,`${person[1].name} и његове везе`));
+    if(person&&person[0])add('#/mreza',ex('#/osoba/'+person[1].id,`${person[1].name}: везе са изворима`));
     if(moving){const c=moving[1],n=(c.events||[]).filter(e=>e.date&&!e.scheduled).length;add('#/slucajevi',ex('#/slucaj/'+c.id,`${short(c.title)} (${n} датираних догађаја)`));}
     const year=today.slice(0,4),yc=(D.cases||[]).filter(c=>(c.events||[]).some(e=>!e.scheduled&&String(e.date||'').startsWith(year))),
       yn=yc.reduce((s,c)=>s+(c.events||[]).filter(e=>!e.scheduled&&String(e.date||'').startsWith(year)).length,0);
     const num=String(Math.max(0,...[...box.querySelectorAll(':scope > * > b')].map(b=>+b.textContent||0))+1).padStart(2,'0');
     const tail=box.lastElementChild;
     const years=`<a href="#/godine"><b aria-hidden="true">${num}</b><span><strong>Шта се дешавало које године?</strong><small>Догађаји по годинама и ко је тада имао функцију</small></span>↗</a>`+(yn?ex('#/godine/'+year,`${year}: ${yn} записа у ${yc.length} предмета`):'');
-    if(tail)tail.insertAdjacentHTML('afterend',years);
+    let pairEx='';
+    try{const top=(D.entities||[]).filter(e=>e.type==='person'&&!String(e.id).startsWith('registry-')).map(e=>[(D.cases||[]).filter(c=>(c.participants||[]).some(p=>p.id===e.id)).length,e]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).slice(0,6).map(x=>x[1]);
+      outer:for(let i=0;i<top.length;i++)for(let j=i+1;j<top.length;j++){const r=vezaPaths(top[i].id,top[j].id,3,1);if(r.dist>=2){pairEx=ex('#/veza/'+top[i].id+'~'+top[j].id,`${top[i].name} и ${top[j].name}: ${r.dist} корака`);break outer;}}}catch{}
+    const conn=`<a href="#/veza"><b aria-hidden="true">${String(+num+1).padStart(2,'0')}</b><span><strong>Како су два актера повезана?</strong><small>Путања између два актера, корак по корак, са извором</small></span>↗</a>`+pairEx;
+    if(tail)tail.insertAdjacentHTML('afterend',years+conn);
   }
   function enhanceHome() {
     if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0])window.DOSIJE_HOME_CORPUS?.mount(app);
@@ -4551,9 +4555,25 @@
       location.hash='#/veza/'+a+'~'+b;});
   }
   function personVezaLink(route,id) {
-    if(route!=='osoba'&&route!=='subjekt')return;if(!id||document.querySelector('.veza-entry')||!vezaGraph().adj.has(id))return;
+    if(route!=='osoba'&&route!=='subjekt')return;if(!id||document.querySelector('.veza-entry'))return;
+    const {adj}=vezaGraph();if(!adj.has(id))return;
     const anchor=document.querySelector('.person-years')||document.querySelector('.person-profile .profile-scope')||document.querySelector('.investigation-open');if(!anchor)return;
-    anchor.insertAdjacentHTML('afterend',`<p class="veza-entry"><a href="#/veza/${esc(id)}~">Веза са другим актером: нађи путању кроз записе са изворима →</a></p>`);
+    // Who appears closest to this actor in the edition: direct sourced relations, shared cases,
+    // and shared small organisations. Closeness in the records is not evidence of cooperation.
+    const deg=n=>(adj.get(n)||[]).length,score=new Map(),why=new Map();
+    const bump=(o,w,k)=>{if(o===id||C.has(o)||!E.has(o))return;score.set(o,(score.get(o)||0)+w);const r=why.get(o)||{rel:0,cases:0,orgs:0};r[k]++;why.set(o,r);};
+    const direct=new Map();for(const e of adj.get(id)||[])if(!direct.has(e.to))direct.set(e.to,e);
+    for(const [n] of direct){
+      const others=new Set((adj.get(n)||[]).map(f=>f.to));
+      if(C.has(n)){for(const o of others)bump(o,2,'cases');continue;}
+      if(E.get(n)?.type==='person'){bump(n,3,'rel');continue;}
+      if(others.size<=40)for(const o of others)if(E.get(o)?.type==='person')bump(o,1,'orgs');
+    }
+    const top=[...score].filter(([,v])=>v>=2).sort((x,y)=>y[1]-x[1]||(E.get(y[0])?.type==='person')-(E.get(x[0])?.type==='person')||vezaName(x[0]).localeCompare(vezaName(y[0]),'sr')).slice(0,8);
+    const plural=(n,one,few,many)=>n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many;
+    const items=top.map(([o])=>{const r=why.get(o),bits=[r.rel?`${r.rel} ${plural(r.rel,'веза','везе','веза')} са извором`:'',r.cases?`${r.cases} ${plural(r.cases,'заједнички предмет','заједничка предмета','заједничких предмета')}`:'',r.orgs?`${r.orgs} ${plural(r.orgs,'заједничка организација','заједничке организације','заједничких организација')}`:''].filter(Boolean).join(' · ');
+      return `<li><a href="#/veza/${esc(id)}~${esc(o)}"><strong>${esc(vezaName(o))}</strong><span>${bits}</span></a></li>`;}).join('');
+    anchor.insertAdjacentHTML('afterend',`<section class="veza-entry" aria-label="Најближи у записима"><div class="veza-entry-head"><strong>Најближи у записима</strong><a href="#/veza/${esc(id)}~">Нађи везу са било ким →</a></div>${items?`<ul>${items}</ul><p>Блискост у записима значи заједничке предмете, везе са извором и мале организације. Није доказ сарадње. Клик отвара путању корак по корак.</p>`:''}</section>`);
   }
   function caseParticipantTies(route,id) {
     // For a case: how its participants are connected outside this case, through sourced relations,

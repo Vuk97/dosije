@@ -604,8 +604,15 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .veza-suggest ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
 .veza-suggest li{padding:.7rem .9rem;border:1px solid rgba(255,255,255,.14);border-radius:5px;display:flex;flex-direction:column;gap:.25rem}
 .veza-suggest li span{font-size:.8rem;opacity:.75}
-.veza-entry{margin:.4rem 2.9rem 1rem;font-size:.9rem}
-.veza-entry a{color:#c9a64a}
+section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;padding:.8rem 1rem;border:1px solid rgba(255,255,255,.12);border-radius:6px;background:rgba(0,0,0,.18)}
+.veza-entry-head{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
+.veza-entry-head a{color:#c9a64a}
+.veza-entry ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+.veza-entry li a{display:flex;flex-direction:column;padding:.45rem .6rem;border-radius:4px;background:rgba(255,255,255,.05);text-decoration:none;color:inherit}
+.veza-entry li a:hover{background:rgba(201,166,74,.15)}
+.veza-entry li span{font-size:.75rem;opacity:.7}
+.veza-entry p{font-size:.75rem;opacity:.65;margin:.5rem 0 0}
+@media (max-width:640px){section.veza-entry{margin:.6rem 1rem 1rem}}
 .case-ties{margin:1.2rem auto;max-width:76rem;padding:1.2rem 1.4rem;border:1px solid rgba(201,166,74,.3);border-radius:6px;background:rgba(0,0,0,.2)}
 .case-ties h3{margin:0 0 .3rem;font-size:1.15rem}
 .case-ties-grid{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(21rem,1fr))}

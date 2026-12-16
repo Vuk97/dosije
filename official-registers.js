@@ -259,6 +259,102 @@
     if (!parts.has(name)) parts.set(name, getJson(name).catch(error => { parts.delete(name); throw error; }));
     return parts.get(name);
   }
+  // Issuer decision 06-31-2/2022-01, § I item 2 conflicts with the archived applicant.
+  // Match the exact recorded award; never change the archive or infer a replacement identity.
+  const CAJETINA_ACT = 'https://www.cajetina.org.rs/sites/default/files/dokumenta/05-2022/Re%C5%A1enjemedijisajt2.pdf#page=1';
+  function disputedGrant(detail, row) {
+    if (row[1] !== 2022 || row[5] !== 300000 || row[6] !== 'Čajetina za ponos Srbije') return false;
+    const body = detail.bodies[row[0]], applicant = detail.applicants[row[2]], outlet = detail.outlets[row[3]];
+    return body?.[1] === '71234' && body[0] === 'Čajetina'
+      && applicant?.[1] === '17429957' && applicant[0] === 'DOO TELEVIZIJA KANAL 9 KRAGUJEVAC'
+      && outlet?.[0] === 'TV Kanal 9';
+  }
+  function showDisputedGrants(host, detail, rows) {
+    host.textContent = '';
+    for (const row of rows.filter(row => disputedGrant(detail, row))) {
+      const note = append(host, 'p', `${row[1]}, ${detail.bodies[row[0]][0]}, „${row[6]}”: ${money(row[5])}. Подносилац није потврђен: у одлуци општине и архивској датотеци наведена су различита правна лица. `, 'official-source');
+      link(note, 'Одлука општине, одељак I, ставка 2', CAJETINA_ACT, true);
+    }
+  }
+  // Zrenjanin published decision 451-2-45/22-II, § I rows 10–11 and reasons pp. 8–9.
+  // Use issuer amounts only when the two precise archive rows are both present once.
+  const ZRENJANIN_ACT = 'https://zrenjanin.rs/wp-content/uploads/2025/10/45-Resenje-o-raspodeli-sredstava.pdf#page=2';
+  // Separately published August decision 451-2-81/22-II, section I, items 1–8.
+  // These disposition amounts are shown apart from the frozen April-based file.
+  const ZRENJANIN_AUGUST = 'https://zrenjanin.rs/wp-content/uploads/2025/10/81-Resenje-o-raspodeli.pdf#page=1';
+  const AUGUST_AMOUNTS = [240000, 200000, 400000, 1000000, 1700000, 300000, 300000, 160000];
+  function showZrenjaninSupplement(host, detail) {
+    host.textContent = '';
+    const archived = detail.rows.filter(row => row[1] === 2022 && detail.bodies[row[0]]?.[1] === '80152');
+    if (archived.length !== 17 || archived.reduce((n, row) => n+row[5], 0) !== 15900000
+        || !reviewedAmounts(detail).size) return;
+    const sameAmounts = archived.filter(row => AUGUST_AMOUNTS.includes(row[5]));
+    // The only repeated value is a different issuer-listed project and applicant.
+    if (sameAmounts.length !== 1 || sameAmounts[0][6] !== 'Kroz Zrenjanin'
+        || detail.applicants[sameAmounts[0][2]]?.[1] !== '21049883') return;
+    const panel = append(host, 'section', undefined, 'official-source');
+    panel.dataset.grantSupplement = 'zrenjanin-2022-08';
+    append(panel, 'h3', 'Засебна одлука града Зрењанина од 31. августа 2022.');
+    append(panel, 'p', 'Одлука бележи 8 додела и 4.300.000 дин. без одговарајућих записа у упоређеној архивској датотеци. Ове доделе нису урачунате у архивске збирове ни рангирање. Одлука не потврђује исплату.');
+    const ref = append(panel, 'p');
+    link(ref, 'Одлука 451-2-81/22-II, одељак I', ZRENJANIN_AUGUST, true);
+    const table = append(panel, 'table');
+    const header = append(append(table, 'thead'), 'tr');
+    for (const label of ['Ставка у одлуци', 'Номинални динари']) append(header, 'th', label);
+    const body = append(table, 'tbody');
+    AUGUST_AMOUNTS.forEach((value, index) => {
+      const line = append(body, 'tr');
+      append(line, 'td', String(index+1));
+      append(line, 'td', number(value));
+    });
+  }
+  function showBlaceArchiveOverlap(area, detail, rows) {
+    if (detail.version !== 1 || detail.grants !== 'medijski-konkursi') return;
+    const selected = new Set(rows.filter(row => row[1] === 2022));
+    if (selected.size !== 12 || [...selected].reduce((sum, row) => sum + row[5], 0) !== 2800000) return;
+    // Exact recorded one-based ordinals 2075–2080 and 16170–16175, not inferred award IDs.
+    for (let i = 0; i < 6; i++) {
+      const first = detail.rows[2074+i], second = detail.rows[16169+i];
+      if (!selected.has(first) || !selected.has(second) || detail.bodies[first[0]]?.[0] !== 'Blace'
+          || detail.bodies[first[0]]?.[1] !== '70262' || first[0] !== second[0]) return;
+      if (i !== 2) {
+        if (JSON.stringify(first) !== JSON.stringify(second)) return;
+      } else if (first[2] !== second[2] || detail.applicants[first[2]]?.[1] !== '28337981'
+          || first[4] !== second[4] || first[5] !== 50000 || second[5] !== 50000
+          || first[6] !== 'Blace - mesto gde poljoprivreda koji budućnost'
+          || second[6] !== 'Blace - mesto gde poljoporivreda koji budućnost'
+          || detail.outlets[first[3]]?.[0] !== 'www.krug.rs' || detail.outlets[second[3]]?.[0] !== 'Produkcija') return;
+    }
+    const note = append(area, 'p', 'Архивски снимак за Блаце 2022. садржи 12 редова (2.800.000 дин.). Пет парова редова је истоветно, а шести пар има исти износ и подносиоца, али другачији назив пројекта и медиј. Без изворног решења није потврђено да ли се ради о засебним доделама. Архивски збир није промењен и не потврђује исплату.', 'official-source');
+    note.dataset.grantReview = 'blace-2022-overlap';
+    const account = append(area, 'p', 'Општинско образложење завршног рачуна за 2022. (табела 3) одвојено наводи шест уговора: 1.400.000 дин. одобрено и 1.399.405,08 дин. евидентирано као пренето. То су подаци општине, не замењују изворно решење нити спајају архивске редове. ', 'official-source');
+    account.dataset.grantReview = 'blace-2022-account';
+    link(account, 'Извор: завршни рачун, табела 3 (PDF)', 'https://www.blace.ls.gov.rs/wp-content/uploads/2025/01/obrazlozenje_odluke_o_zavrsnom_racunu_opstine_blace_2022.pdf#page=11');
+  }
+  const amountCorrections = new WeakMap();
+  function reviewedAmounts(detail) {
+    if (!amountCorrections.has(detail)) {
+      const pair = [
+        ['Zrenjanin grad aktuelnosti', '08677808', 'WEB SOLUTION MEDIA OD, ZRENJANIN', 700000, 100000],
+        ['Kulturno i umetničko stvaralaštvo u Zrenjinu', '21443204', 'DVP PRODUKCIJA DOO NOVI SAD', 100000, 700000],
+      ].map(([project, registration, name, recorded, approved]) => [
+        detail.rows.filter(row => row[1] === 2022 && row[5] === recorded && row[6] === project
+          && detail.bodies[row[0]]?.[1] === '80152' && detail.bodies[row[0]][0] === 'Zrenjanin'
+          && detail.applicants[row[2]]?.[1] === registration && detail.applicants[row[2]][0] === name),
+        approved,
+      ]);
+      amountCorrections.set(detail, pair.every(([rows]) => rows.length === 1)
+        ? new Map(pair.map(([rows, approved]) => [rows[0], approved])) : new Map());
+    }
+    return amountCorrections.get(detail);
+  }
+  function grantAmount(detail, row) { return reviewedAmounts(detail).get(row) ?? row[5]; }
+  function showAmountReview(host, detail, rows) {
+    host.textContent = '';
+    if (!rows.some(row => reviewedAmounts(detail).has(row))) return;
+    const note = append(host, 'p', 'Износ је наведен према одлуци града. Архивска датотека је заменила износе између два пројекта. Одлука не потврђује исплату. ', 'official-source');
+    link(note, 'Одлука града, одељак I, ставке 10–11', ZRENJANIN_ACT, true);
+  }
   /* filter: {q, body, year, applicant, outlet}; names are exact, q is a case-insensitive text search. */
   function grantRows(detail, filter) {
     const needle = (filter.q || '').trim().toLowerCase();
@@ -266,6 +362,7 @@
       const body = detail.bodies[row[0]][0], applicant = detail.applicants[row[2]][0], outlet = detail.outlets[row[3]][0];
       if (filter.year && row[1] !== filter.year) return false;
       if (filter.body && body !== filter.body) return false;
+      if (disputedGrant(detail, row)) return !filter.applicant && !filter.outlet && (!needle || row[6].toLowerCase().includes(needle));
       if (filter.applicant && applicant !== filter.applicant) return false;
       if (filter.outlet && outlet !== filter.outlet) return false;
       return !needle || applicant.toLowerCase().includes(needle) || outlet.toLowerCase().includes(needle) || row[6].toLowerCase().includes(needle);
@@ -274,8 +371,9 @@
   function grantRecipients(detail, rows) {
     const sums = new Map();
     for (const row of rows) {
+      if (disputedGrant(detail, row)) continue;
       const sum = sums.get(row[2]) || {at: row[2], awards: 0, rsd: 0, bodies: new Set(), outlets: new Set()};
-      sum.awards += 1; sum.rsd += row[5]; sum.bodies.add(row[0]);
+      sum.awards += 1; sum.rsd += grantAmount(detail, row); sum.bodies.add(row[0]);
       if (detail.outlets[row[3]][0] && detail.outlets[row[3]][0] !== 'Produkcija') sum.outlets.add(detail.outlets[row[3]][0]);
       sums.set(row[2], sum);
     }
@@ -299,7 +397,7 @@
     append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
     const totals = grants.totals;
     const facts = append(area, 'dl', undefined, 'official-facts');
-    for (const [label, value] of [['Додела', number(totals.awards)], ['Износ по одлукама', money(totals.rsd)], ['Органа у датотеци', number(totals.bodies)], ['Подносилаца', number(totals.applicants)]]) {
+    for (const [label, value] of [['Додела', number(totals.awards)], ['Износ по одлукама', money(totals.rsd)], ['Органа у датотеци', number(totals.bodies)], ['Подносилаца у датотеци', number(totals.applicants)]]) {
       const item = append(facts, 'div'); append(item, 'dt', label); append(item, 'dd', value);
     }
     const years = append(area, 'table');
@@ -329,11 +427,14 @@
     const body = append(table, 'tbody');
     const rowsHost = append(area, 'div', undefined, 'official-stations');
     rowsHost.setAttribute('aria-live', 'polite');
+    const disputedHost = append(area, 'div');
+    const amountHost = append(area, 'div');
+    const supplementHost = append(area, 'div');
 
     function showRows(rows) {
       rowsHost.textContent = '';
       if (state.open < 0) return;
-      const mine = rows.filter(row => row[2] === state.open).sort((a, b) => b[1] - a[1] || b[5] - a[5]);
+      const mine = rows.filter(row => row[2] === state.open && !disputedGrant(detail, row)).sort((a, b) => b[1] - a[1] || grantAmount(detail, b) - grantAmount(detail, a));
       if (!mine.length) return;
       append(rowsHost, 'h3', detail.applicants[state.open][0]);
       if (mine.length > 300) append(rowsHost, 'p', `Приказано је првих 300 од ${number(mine.length)} додела; сузите претрагу за остале.`);
@@ -344,7 +445,7 @@
       for (const row of mine.slice(0, 300)) {
         const line = append(listBody, 'tr');
         append(line, 'td', String(row[1])); append(line, 'td', detail.bodies[row[0]][0]); append(line, 'td', detail.outlets[row[3]][0]);
-        append(line, 'td', row[6]); append(line, 'td', detail.themes[row[4]]); append(line, 'td', number(row[5]));
+        append(line, 'td', row[6]); append(line, 'td', detail.themes[row[4]]); append(line, 'td', number(grantAmount(detail, row)));
       }
     }
     function draw() {
@@ -356,7 +457,7 @@
         const clear = append(exact, 'button', 'прикажи све');
         clear.type = 'button'; clear.dataset.officialClear = '1';
       }
-      summary.textContent = `Додела: ${number(rows.length)}, укупно ${money(rows.reduce((sum, row) => sum + row[5], 0))}, подносилаца: ${number(recipients.length)}.${recipients.length > 100 ? ' Приказано је првих 100 по износу.' : ''}`;
+      summary.textContent = `Додела: ${number(rows.length)}, укупно ${money(rows.reduce((sum, row) => sum + grantAmount(detail, row), 0))}, подносилаца: ${number(recipients.length)}.${recipients.length > 100 ? ' Приказано је првих 100 по износу.' : ''}`;
       body.textContent = '';
       for (const item of recipients.slice(0, 100)) {
         const [name, registration, entity] = detail.applicants[item.at];
@@ -373,6 +474,11 @@
       }
       if (recipients.length === 1) state.open = recipients[0].at;
       showRows(rows);
+      showDisputedGrants(disputedHost, detail, rows);
+      showAmountReview(amountHost, detail, rows);
+      if (state.body==='Zrenjanin' && (!state.year || state.year===2022) && !state.q.trim() && !state.applicant && !state.outlet)
+        showZrenjaninSupplement(supplementHost, detail);
+      else supplementHost.textContent='';
     }
     search.addEventListener('input', () => { state.q = search.value; draw(); });
     bodySelect.addEventListener('change', () => { state.body = bodySelect.value; draw(); });
@@ -432,26 +538,45 @@
     turnout: (a, b) => b.voted / (b.registered || 1) - a.voted / (a.registered || 1),
     topShare: (a, b) => b.topShare - a.topShare,
   });
+  // Search aliases do not change canonical municipality codes or labels.
+  const placeCyrillic = 'абвгдђежзијклљмнњопрстћуфхцчџш';
+  const placeLatin = 'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ');
+  function placeMatches(name, needle, latinQuery, asciiQuery) {
+    const label = name.normalize('NFC').toLowerCase();
+    if (!needle || label.includes(needle)) return true;
+    if (!latinQuery) return false;
+    const latin = label.replace(/[абвгдђежзијклљмнњопрстћуфхцчџш]/g, c => placeLatin[placeCyrillic.indexOf(c)]);
+    return latin.includes(needle) ||
+      (asciiQuery && latin.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').includes(needle));
+  }
+
+  function appendLocalElectionStatus(host, election) {
+    if (typeof election.status === 'string' && election.status.trim()) append(host, 'p', election.status, 'official-source');
+  }
+
   function fillPlaces(area, data) {
     area.textContent = '';
     const election = data.elections[0], grants = data.grants[0];
     const rows = placeRows(data);
     const state = {sort: 'perVoter', query: ''};
-    append(area, 'p', `Када обе датотеке имају запис за исту званичну шифру општине, резултат избора (${election.title.replace(/\.$/, '')}) приказан је поред додела за медије 2015–2022. Када нема одговарајућег записа, износ није познат. Два податка стоје један поред другог; један не објашњава други.`);
+    append(area, 'p', `Када обе датотеке имају запис за исту званичну шифру општине, резултат избора (${election.title.replace(/\.$/, '')}) приказан је поред додела за медије 2015–2022. Износи покривају само доделе које су у датотеци. Када нема одговарајућег записа, износ није познат. Два податка стоје један поред другог; један не објашњава други.`);
+    appendLocalElectionStatus(area, election);
     const controls = append(area, 'p', undefined, 'official-controls');
     const search = append(append(controls, 'label', 'Општина '), 'input');
     search.type = 'search';
     const select = append(append(controls, 'label', ' Поређај по '), 'select');
-    for (const [value, label] of [['perVoter', 'номиналном износу по уписаном бирачу'], ['rsd', 'укупном номиналном износу'], ['turnout', 'излазности'], ['topShare', 'уделу прве листе'], ['name', 'називу']]) append(select, 'option', label).value = value;
+    for (const [value, label] of [['perVoter', 'номиналном износу по уписаном бирачу'], ['rsd', 'укупном номиналном износу'], ['turnout', 'излазности'], ['topShare', 'уделу листе са највише гласова'], ['name', 'називу']]) append(select, 'option', label).value = value;
     const summary = append(area, 'p');
     summary.setAttribute('role', 'status');
     const table = append(area, 'table', undefined, 'official-places');
     const head = append(append(table, 'thead'), 'tr');
-    for (const label of ['Општина', 'Излазност', 'Прва листа', 'Удео', 'Додела за медије', 'Номинални динари', 'Номинални износ по бирачу']) append(head, 'th', label);
+    for (const label of ['Општина', 'Излазност', 'Листа са највише гласова', 'Удео у важећим гласовима', 'Додела за медије', 'Номинални динари', 'Номинални износ по бирачу']) append(head, 'th', label);
     const body = append(table, 'tbody');
     function draw() {
-      const needle = state.query.trim().toLowerCase();
-      const shown = rows.filter(row => !needle || row.name.toLowerCase().includes(needle)).sort(placeSorts[state.sort] || placeSorts.name);
+      const needle = state.query.trim().normalize('NFC').toLowerCase();
+      const latinQuery = /[a-zčćđšž]/.test(needle);
+      const asciiQuery = latinQuery && /^[\x00-\x7f]+$/.test(needle);
+      const shown = rows.filter(row => placeMatches(row.name, needle, latinQuery, asciiQuery)).sort(placeSorts[state.sort] || placeSorts.name);
       const municipalities = shown.filter(row => !row.abroad && !row.institutions);
       summary.textContent = `Општина: ${municipalities.length}; са доделама за медије: ${municipalities.filter(row => row.awards).length}.` +
         (shown.some(row => row.abroad) ? ' Иностранство је засебна изборна група.' : '') +
@@ -481,7 +606,7 @@
       item.append(`: ${number(row[2])} додела, ${money(row[3])}, ${row[4]}–${row[5]}.`);
     }
     append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
-    append(area, 'p', 'Износ по бирачу је номинални збир из одлука 2015–2022. подељен бројем уписаних бирача 2026; служи само за поређење величина.', 'official-source');
+    append(area, 'p', 'Износ по бирачу је номинални збир из доступних записа о одлукама 2015–2022. подељен бројем уписаних бирача 2026; служи само за поређење величина.', 'official-source');
     for (const id of [election.register, grants.register]) {
       const source = data.registers.find(row => row.id === id);
       if (source) {
@@ -491,6 +616,18 @@
       }
     }
     draw();
+  }
+  function showKnjazevacAggregateCheck(area, detail, rows) {
+    if (detail.version !== 1 || detail.grants !== 'medijski-konkursi') return;
+    const year = rows.filter(row => row[1] === 2022);
+    if (year.length !== 23 || year.some(row => detail.bodies[row[0]]?.[0] !== 'Knjaževac'
+        || detail.bodies[row[0]]?.[1] !== '70602') || year.reduce((sum, row) => sum + row[5], 0) !== 14250000) return;
+    const box = append(area, 'div', '', 'official-source');
+    box.dataset.grantReview = 'knjazevac-2022-aggregate';
+    link(append(box, 'p', 'Књажевац 2022: архивски снимак има 23 реда у номиналном збиру од 14.250.000 дин. За конкурс је планирано 14.250.000 дин.; то не потврђује збир појединачних додела. '),
+      'Комисија за контролу државне помоћи (PDF, стр. 2)', 'https://arhiva.kkdp.gov.rs/doc/odluke/2022/250222/knjazevac-resenje-javno-informisanje.pdf#page=2', true);
+    link(append(box, 'p', 'Државна ревизорска институција засебно наводи 14.150.000 дин. извршених расхода по решењу 345-18/2022-09 од 24.5.2022. и закљученим уговорима. Извештај не повезује расходе са појединачним архивским редовима. Архивски редови и збирови нису промењени. '),
+      'ДРИ, извештај о ревизији (PDF, стр. 75)', 'https://knjazevac.ls.gov.rs/Dokumenti/Izvestaj%20revizora%202022.pdf#page=75', true);
   }
   function fillPlace(area, data, detail, code) {
     area.textContent = '';
@@ -506,6 +643,7 @@
     }
     append(area, 'h3', election.title);
     append(area, 'p', `Уписано ${number(row.registered)}, изашло на биралишта ${number(row.voted)} (${share(row.voted, row.registered)}), важећих ${number(row.valid)}.`);
+    appendLocalElectionStatus(area, election);
     const votes = append(area, 'table');
     const head = append(append(votes, 'thead'), 'tr');
     for (const label of ['Бр.', 'Листа', 'Гласова', 'Удео']) append(head, 'th', label);
@@ -526,19 +664,31 @@
     }
     else {
       const bodyName = detail.bodies[mine[0][0]][0];
-      append(area, 'p', `Орган „${bodyName}”: ${number(mine.length)} додела, укупно ${money(row.rsd)}, ${row.years[0]}–${row.years[1]}. Додела новца на конкурсу није знак неправилности.`);
+      append(area, 'p', `Орган „${bodyName}”: ${number(mine.length)} додела евидентираних у архивском снимку, укупно ${money(row.rsd)}, ${row.years[0]}–${row.years[1]}. Збир обухвата само записе у датотеци; одсуство записа није нулти износ. Додела новца на конкурсу није знак неправилности.`);
       append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
       const years = new Map();
-      for (const item of mine) { const sum = years.get(item[1]) || [0, 0]; sum[0] += 1; sum[1] += item[5]; years.set(item[1], sum); }
+      for (const item of mine) { const sum = years.get(item[1]) || [0, 0]; sum[0] += 1; sum[1] += grantAmount(detail, item); years.set(item[1], sum); }
       const yearTable = append(area, 'table');
       const yearHead = append(append(yearTable, 'thead'), 'tr');
       for (const label of ['Година', 'Додела', 'Номинални динари']) append(yearHead, 'th', label);
       const yearBody = append(yearTable, 'tbody');
-      for (const year of [...years.keys()].sort()) { const line = append(yearBody, 'tr'); append(line, 'td', String(year)); append(line, 'td', number(years.get(year)[0])); append(line, 'td', number(years.get(year)[1])); }
-      append(area, 'p', 'Десет подносилаца са највећим номиналним збиром:');
+      const archiveYears = new Set([...grants.byYear.map(([year]) => year), ...years.keys()]);
+      for (const year of [...archiveYears].sort((a, b) => a - b)) {
+        const line = append(yearBody, 'tr');
+        const total = years.get(year);
+        append(line, 'td', String(year));
+        append(line, 'td', total ? number(total[0]) : 'Нема записа');
+        append(line, 'td', total ? number(total[1]) : '–');
+      }
+      append(area, 'p', 'Десет подносилаца са највећим номиналним збиром у архивском снимку:');
       const top = append(area, 'ol');
-      for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} додела, ${share(item.rsd, row.rsd)} новца овог органа)`);
-      link(append(area, 'p'), 'Све доделе овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
+      for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} додела, ${share(item.rsd, row.rsd)} од евидентираних номиналних додела овог органа)`);
+      showDisputedGrants(append(area, 'div'), detail, mine);
+      showAmountReview(append(area, 'div'), detail, mine);
+      if (code==='70262') showBlaceArchiveOverlap(area, detail, mine);
+      if (code==='70602') showKnjazevacAggregateCheck(area, detail, mine);
+      if (code==='80152') showZrenjaninSupplement(append(area, 'div'), detail);
+      link(append(area, 'p'), 'Све евидентиране доделе овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
     }
     link(append(area, 'p'), '← Све општине', '#/opstina');
   }
@@ -548,7 +698,8 @@
     const row = placeRows(data).find(item => item.code === hit[0]);
     if (!row || row.abroad || row.institutions) return false;
     append(panel, 'h2', 'Општина у званичним подацима');
-    append(panel, 'p', `${place(row.name)}: излазност 2026. ${share(row.voted, row.registered)}${row.top ? `, највише гласова листа ${row.top} (${share(row.votes[row.top - 1], row.valid)})` : ''}.${row.awards ? ` Одлукама за медије 2015–2022. одобрено је ${money(row.rsd)} (номинално) у ${number(row.awards)} додела.` : ''}`);
+    append(panel, 'p', `${place(row.name)}: излазност 2026. ${share(row.voted, row.registered)}${row.top ? `, највише гласова листа ${row.top} (${share(row.votes[row.top - 1], row.valid)})` : ''}.${row.awards ? ` У доступним записима о доделама за медије 2015–2022. наведено је ${money(row.rsd)} (номинално) у ${number(row.awards)} додела.` : ''}`);
+    appendLocalElectionStatus(panel, data.elections[0]);
     if (row.awards) append(panel, 'p', GRANT_VALUE_NOTE, 'official-source');
     link(append(panel, 'p'), 'Избори и новац за медије у овој општини →', `#/opstina/${row.code}`);
     append(panel, 'p', 'Профил је повезан по пуном називу општине. Наводи су из извоза РИК-а и датотеке са Портала отворених података.');
