@@ -1,0 +1,70 @@
+{
+ "baseSha": "66e4e760b010876c3b0d463867372284e8609bee",
+ "brojevi": {
+  "akteri": 365,
+  "izvori": 548,
+  "predmeti": 165,
+  "signali": 31,
+  "tackePredmeta": 645,
+  "veze": 148
+ },
+ "fajlovi": {
+  "akteri.jsonl": {
+   "bajtova": 54641,
+   "opis": "Актери који се јављају у предметима или у везама са извором.",
+   "redova": 365,
+   "sha256": "fac657bf616cc7b15845462bd3f9cb795371ddf48d5afc96f36c67e4fdfd376f"
+  },
+  "arhiva-meta.json": {
+   "bajtova": 188,
+   "opis": "Јавна архива издања (датум, медиј, наслов, линк). Не копира се други пут.",
+   "redova": null,
+   "sha256": "8211983c2ea7d07c8a52b4f52db98c41f331949ac5624018e4e5945062715d6a"
+  },
+  "dogadjaji-predmeta.jsonl": {
+   "bajtova": 257420,
+   "opis": "Датиране тачке предмета, са описом редакције и изворима.",
+   "redova": 645,
+   "sha256": "45fa4ec733d31ca9babd672cf11cf94aad6106e418985fd2fa209fb5d1af857c"
+  },
+  "izvori.jsonl": {
+   "bajtova": 166575,
+   "opis": "Извори на које се позивају предмети и везе: наслов, издавач, датум, линк.",
+   "redova": 548,
+   "sha256": "b9670a1ed81737a121e85db41939dd7793b85d5dd742bcb7e8be37071443251d"
+  },
+  "predmeti.jsonl": {
+   "bajtova": 85624,
+   "opis": "Предмети: назив, статус, област и распон датираних тачака.",
+   "redova": 165,
+   "sha256": "251825abfd0a5599f799663fe7ee16f554fa99f1c3da2a7a990b8ad3e3aa2f79"
+  },
+  "sema.json": {
+   "bajtova": 4976,
+   "opis": "Шема свих скупова (JSON Schema).",
+   "redova": null,
+   "sha256": "e86bcb2974fbcc537ffa06dd6ce328f67fe38731df5d87609ae520e1f84be1c2"
+  },
+  "signali.jsonl": {
+   "bajtova": 23244,
+   "opis": "Често заједничко помињање у корпусу (јак и средњи сигнал). Траг, не доказ везе.",
+   "redova": 31,
+   "sha256": "9c2a4f04a37f3ab5466ae80b63537bd64cb3e8805f4a8e843c0cdae41a1a5489"
+  },
+  "ucesnici.jsonl": {
+   "bajtova": 86283,
+   "opis": "Учесници предмета и њихова улога у предмету.",
+   "redova": 467,
+   "sha256": "4c6e9e975e746374bf886c6c56266a62ee853f59568e1004cca9c19121b1c563"
+  },
+  "veze.jsonl": {
+   "bajtova": 35251,
+   "opis": "Везе између актера са извором, после провере извора.",
+   "redova": 148,
+   "sha256": "36f964e4eb77157c640e8ca546e1a02072f08456fb787d433c62f86bd5f64391"
+  }
+ },
+ "izdanje": "66e4e760",
+ "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
+ "prethodnoIzdanje": null
+}

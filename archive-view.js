@@ -38,8 +38,24 @@
         return r.json();
       })));
     }).then(years => {
-      const rows = [];
-      years.forEach(year => year.rows.forEach(row => rows.push({ row, key: fold(row[2]) })));
+      const index = state.index, rows = [];
+      if (index?.version !== 1 || !Number.isSafeInteger(index.total) || index.total < 0
+          || !Array.isArray(index.sources) || !Array.isArray(index.actors) || !Array.isArray(index.kinds)
+          || new Set(index.years.map(entry => entry.year)).size !== years.length) throw new Error('invalid archive index');
+      years.forEach((year, at) => {
+        const entry = index.years[at];
+        if (year?.year !== entry.year || !Array.isArray(year.rows) || year.rows.length !== entry.count)
+          throw new Error('invalid archive year');
+        year.rows.forEach(row => {
+          if (!Array.isArray(row) || row.length !== 6 || typeof row[0] !== 'string'
+              || !row[0].startsWith(entry.year + '-') || !Number.isSafeInteger(row[1]) || !index.sources[row[1]]
+              || typeof row[2] !== 'string' || typeof row[3] !== 'string'
+              || !Array.isArray(row[4]) || !row[4].every(i => Number.isSafeInteger(i) && index.actors[i])
+              || !Array.isArray(row[5])) throw new Error('invalid archive row');
+          rows.push({ row, key: fold(row[2]) });
+        });
+      });
+      if (rows.length !== index.total) throw new Error('invalid archive total');
       rows.sort((a, b) => (a.row[0] < b.row[0] ? 1 : a.row[0] > b.row[0] ? -1 : 0));
       state.rows = rows;
       return state;
@@ -122,6 +138,7 @@
   function bind(root, { entityRoute, entities } = {}) {
     const view = root.querySelector('[data-archive-view]');
     if (!view) return;
+    delete view.dataset.archiveReady;
     const form = view.querySelector('[data-archive-form]');
     const list = view.querySelector('[data-archive-list]');
     const count = view.querySelector('.archive-count');
@@ -185,6 +202,7 @@
         shown = PAGE;
         if (write) setParams({ q: form.q.value.trim(), akter: actorId ?? routeActor, medij: form.medij.value, godina: year, vrsta: kind }, scope);
         draw();
+        return true;
       }
       function matchesScope(row) {
         const {predmet, mesec} = scope;
@@ -245,7 +263,7 @@
         setTimeout(apply, 0);
       });
       more.addEventListener('click', () => { shown += PAGE; draw(); });
-      apply(false);
+      if (apply(false) === true) view.dataset.archiveReady = '1';
     }).catch(() => {
       count.textContent = 'Архива није део овог издања или није могла да се учита.';
     });

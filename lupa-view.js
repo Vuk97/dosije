@@ -72,7 +72,7 @@
     const hidden = f.rowsHidden ? `<p class="lupa-muted">Још ${esc(f.rowsHidden)} записа је у извору.</p>` : '';
     const why = (f.why || []).map((w) => `<li>${esc(w)}</li>`).join('');
     const next = (tool.next || []).map((w) => `<li>${esc(w)}</li>`).join('');
-    return `<article class="lupa-finding lupa-${LEVELS.indexOf(f.level)}" id="${esc(f.id)}">
+    return `<article class="lupa-finding lupa-${LEVELS.indexOf(f.level)}" id="${esc(f.id)}"${tool.id === 'dogadjaj' && open ? ' tabindex="-1" data-lupa-event-target' : ''}>
       <header><span class="lupa-level">Поузданост: ${esc(f.level)}</span>${f.group ? `<a class="lupa-group" href="${esc(link(ctx.base, state, { organ: f.group, trag: '', n: PAGE }))}">${esc(f.group)}</a>` : ''}<a class="lupa-perma" href="${esc(link(ctx.base, { alat: tool.id }, { trag: f.id }))}" title="Стална веза до овог трага">#</a></header>
       <p class="lupa-text">${esc(f.text)}</p>
       ${caseLinks ? `<p class="lupa-case-links">Проверите године у хронологијама случајева: ${caseLinks}</p>` : ''}${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
@@ -121,20 +121,28 @@
     </section>`;
   }
 
+  const eventContextRoute = (state) => state.alat === 'dogadjaj' ||
+    (!state.alat && /^dogadjaj-[a-f0-9]{10}$/.test(state.trag));
+  const eventContextNotice = (finding) => `<section class="lupa-tool" aria-labelledby="lupa-event-context-unavailable"><h2 id="lupa-event-context-unavailable" aria-describedby="lupa-event-context-unavailable-message" tabindex="-1" data-lupa-event-target>Контекст догађаја</h2><p id="lupa-event-context-unavailable-message">${finding ? 'Овај траг није доступан у овом издању.' : 'Овај алат није доступан у овом издању.'}</p></section>`;
+
   function page(data, state, ctx) {
     ctx = Object.assign({ base: '#', profile: 'index.html#/mreza/' }, ctx || {});
-    if (!data || !Array.isArray(data.tools) || !data.tools.length) return '<section class="lupa"><p>Лупа није део овог издања.</p></section>';
     state = Object.assign(params(''), state || {});
-    let tool = data.tools.find((t) => t.id === state.alat);
-    if (!tool && state.trag) tool = data.tools.find((t) => t.findings.some((f) => f.id === state.trag));
-    tool = tool || data.tools[0];
-    state.alat = tool.id;
+    const event = eventContextRoute(state);
+    if (!data || !Array.isArray(data.tools) || !data.tools.length) return event
+      ? `<section class="lupa">${eventContextNotice(false)}</section>`
+      : '<section class="lupa"><p>Лупа није део овог издања.</p></section>';
+    let tool = data.tools.find((t) => t.id === (event ? 'dogadjaj' : state.alat));
+    if (!event && !tool && state.trag) tool = data.tools.find((t) => t.findings.some((f) => f.id === state.trag));
+    if (!event) tool = tool || data.tools[0];
+    if (tool) state.alat = tool.id;
+    const missingEvent = event && (!tool || (state.trag && !tool.findings.some((f) => f.id === state.trag)));
     const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}</span></a>`).join('');
     return `<section class="lupa">
       <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
       <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>
       <nav class="lupa-tabs" aria-label="Алати">${tabs}</nav>
-      ${toolPanel(data, tool, state, ctx)}
+      ${missingEvent ? eventContextNotice(Boolean(tool)) : toolPanel(data, tool, state, ctx)}
     </section>`;
   }
 
@@ -142,7 +150,13 @@
     const render = () => {
       const state = params(win.location.hash);
       node.innerHTML = page(data, state, { base: '#', profile: 'index.html#/mreza/' });
-      if (state.trag) { const hit = win.document.getElementById(state.trag); if (hit) hit.scrollIntoView(); }
+      if (eventContextRoute(state)) {
+        const target = node.querySelector('[data-lupa-event-target]');
+        if (target) {
+          target.focus({ preventScroll: true });
+          target.scrollIntoView();
+        }
+      } else if (state.trag) { const hit = win.document.getElementById(state.trag); if (hit) hit.scrollIntoView(); }
     };
     node.addEventListener('submit', (event) => {
       const form = event.target.closest('[data-lupa-form]');

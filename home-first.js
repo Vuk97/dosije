@@ -53,6 +53,14 @@
       new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))) : raw;
     return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(decoded));
   }
+  function validRouteTarget(data, route) {
+    const [family,id] = route.split('/');
+    const rows = family === 'slucaj' ? data.cases : data.entities;
+    const matches = rows.filter(row=>row?.id === id);
+    return matches.length === 1 && (family !== 'osoba' ||
+      (matches[0].type === 'person' && !data.cases.some(row=>row?.id === id)));
+  }
+
   async function initialRouteSnapshot(route) {
     try {
       if (hasWorkbench() || !globalThis.crypto?.subtle) return null;
@@ -78,6 +86,7 @@
       const [family,id] = route.split('/');
       const rows = family === 'slucaj' ? data.cases : data.entities;
       if (rows.filter(row=>row?.id === id).length !== 1) return null;
+      if (family === 'osoba' && !validRouteTarget(data, route)) return null;
       return {data,stamp:Object.freeze({route,revision:latest.revision,coreSha256:latest.coreSha256,
         relationsSha256:latest.relationsSha256, people:slice.people??shared.people, caseCount:shared.caseCount,
         registryFooter:slice.registryFooter??shared.registryFooter})};
@@ -97,6 +106,18 @@
     return load(false);
   }
 
+  function restoreHomePreviewStyles() {
+    const placeholders = [...document.head.querySelectorAll('template[data-home-preview-style]')];
+    return Promise.all(placeholders.map(placeholder=>new Promise(resolve=>{
+      const link = placeholder.content.firstElementChild.cloneNode(true);
+      link.addEventListener('load',resolve,{once:true});
+      // A failed optional stylesheet has the same result as an eager link error:
+      // leave the original URL in its cascade slot and continue into the app.
+      link.addEventListener('error',resolve,{once:true});
+      placeholder.replaceWith(link);
+    })));
+  }
+
   function loadApp() {
     if (appPromise) return appPromise;
     // Dynamic classic scripts default to async. Setting async=false before insertion
@@ -113,7 +134,8 @@
       };
       document.head.appendChild(script);
     })));
-    appPromise = loadScopedOrFull(load).then(() => {
+    appPromise = Promise.resolve().then(restoreHomePreviewStyles).then(()=>loadScopedOrFull(load)).then(() => {
+      document.documentElement.classList.remove('home-preview-font');
       if (searchRequested && isHome()) {
         const opener = container.querySelector('.world-search[data-action="search"]')
           || container.querySelector('button[data-action="search"]');
@@ -132,6 +154,7 @@
   const preview = isHome() && view && window.DOSIJE_HOME_WORLD?.renderFirst
     ? window.DOSIJE_HOME_WORLD.renderFirst(view) : '';
   if (!preview) {
+    document.documentElement.classList.remove('home-preview-font');
     loadApp();
     return;
   }

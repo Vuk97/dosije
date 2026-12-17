@@ -1,0 +1,9 @@
+Dosije: javni skupovi metapodataka
+
+Izvedeni metapodaci u ovom direktorijumu (identifikatori, datumi, vrste, brojevi, opisi
+koje je napisala redakcija Dosijea) objavljeni su pod licencom Creative Commons
+Autorstvo 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Naslovi i linkovi članaka i dokumenata ostaju vlasništvo izdavača; ovde se navode samo
+kao upućivanje na izvor. Skupovi ne sadrže tekst članaka ni lične podatke privatnih lica.
+Ispravke: https://vuk97.github.io/dosije/#/doprinesi

@@ -1,0 +1,291 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "fajlovi": {
+  "akteri.jsonl": {
+   "additionalProperties": false,
+   "description": "Актери који се јављају у предметима или у везама са извором.",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "ime": {
+     "type": "string"
+    },
+    "predmeti": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "vrsta": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "ime",
+    "predmeti",
+    "vrsta"
+   ],
+   "type": "object"
+  },
+  "dogadjaji-predmeta.jsonl": {
+   "additionalProperties": false,
+   "description": "Датиране тачке предмета, са описом редакције и изворима.",
+   "properties": {
+    "datum": {
+     "type": "string"
+    },
+    "izvori": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "opis": {
+     "type": "string"
+    },
+    "predmet": {
+     "type": "string"
+    },
+    "vrsta": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "zakazano": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "datum",
+    "izvori",
+    "opis",
+    "predmet",
+    "vrsta",
+    "zakazano"
+   ],
+   "type": "object"
+  },
+  "izvori.jsonl": {
+   "additionalProperties": false,
+   "description": "Извори на које се позивају предмети и везе: наслов, издавач, датум, линк.",
+   "properties": {
+    "datum": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "id": {
+     "type": "string"
+    },
+    "izdavac": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "naslov": {
+     "type": "string"
+    },
+    "url": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "vrsta": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "datum",
+    "id",
+    "izdavac",
+    "naslov",
+    "url",
+    "vrsta"
+   ],
+   "type": "object"
+  },
+  "predmeti.jsonl": {
+   "additionalProperties": false,
+   "description": "Предмети: назив, статус, област и распон датираних тачака.",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "izvori": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "naziv": {
+     "type": "string"
+    },
+    "oblast": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "poslednjaTacka": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "prvaTacka": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "status": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "statusNaDan": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "tacaka": {
+     "type": "integer"
+    },
+    "ucesnika": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "id",
+    "izvori",
+    "naziv",
+    "oblast",
+    "poslednjaTacka",
+    "prvaTacka",
+    "status",
+    "statusNaDan",
+    "tacaka",
+    "ucesnika"
+   ],
+   "type": "object"
+  },
+  "signali.jsonl": {
+   "additionalProperties": false,
+   "description": "Често заједничко помињање у корпусу (јак и средњи сигнал). Траг, не доказ везе.",
+   "properties": {
+    "a": {
+     "type": "string"
+    },
+    "b": {
+     "type": "string"
+    },
+    "clanaka": {
+     "type": "integer"
+    },
+    "jacina": {
+     "type": "string"
+    },
+    "primeri": {
+     "items": {
+      "type": "array"
+     },
+     "type": "array"
+    },
+    "recenica": {
+     "type": "integer"
+    },
+    "vezaZabelezena": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "a",
+    "b",
+    "clanaka",
+    "jacina",
+    "primeri",
+    "recenica",
+    "vezaZabelezena"
+   ],
+   "type": "object"
+  },
+  "ucesnici.jsonl": {
+   "additionalProperties": false,
+   "description": "Учесници предмета и њихова улога у предмету.",
+   "properties": {
+    "akter": {
+     "type": "string"
+    },
+    "predmet": {
+     "type": "string"
+    },
+    "uloga": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "akter",
+    "predmet",
+    "uloga"
+   ],
+   "type": "object"
+  },
+  "veze.jsonl": {
+   "additionalProperties": false,
+   "description": "Везе између актера са извором, после провере извора.",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "izvori": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "ka": {
+     "type": "string"
+    },
+    "od": {
+     "type": "string"
+    },
+    "opis": {
+     "type": "string"
+    },
+    "period": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "vrsta": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "id",
+    "izvori",
+    "ka",
+    "od",
+    "opis",
+    "period",
+    "vrsta"
+   ],
+   "type": "object"
+  }
+ }
+}

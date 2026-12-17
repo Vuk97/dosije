@@ -141,12 +141,24 @@
   const SIGNED_RERUNS = {
     '80233': [{region:'RS12/05', no:14, tuple:JSON.stringify(['80233',14,'МАЂАРСКИ КУЛТУРНИ ЦЕНТАР "НЕПКЕР" - ВЕЛИКА САЛА',849,484,477,7,[121,7,230,0,117,0,0,0,0,0,1,0,0,0,0,1,0,0],'']),
       url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/394/6ae79f8387646/@%D0%91%D0%9C%2014%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D1%99%D0%B5%D0%BD%D0%BE_6138a42ec2a4659fd125d331540eb737.pdf'}],
-    '70050': [{region:'RS22/22', no:24, tuple:JSON.stringify(["70050",24,"МЕСНА ЗАЈЕДНИЦА",37,16,16,0,[6,1,8,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],""]),
+    '70050': [{region:'RS22/22', no:26, tuple:JSON.stringify(["70050",26,"ОСНОВНА ШКОЛА - УЧИОНИЦА БР. 1",117,44,44,0,[28,1,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/319/6ae79c15092c0/@%D0%9F%D0%9026%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%20%D0%B3%D0%BB%D0%B0%D1%81%D0%B0%D1%9A%D0%B5_037c8fb657ec3dfcc8e3389be6cc7c6f.pdf"},
+      {region:'RS22/22', no:24, tuple:JSON.stringify(["70050",24,"МЕСНА ЗАЈЕДНИЦА",37,16,16,0,[6,1,8,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],""]),
       url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/262/6ae7994db5a8e/@%D0%9F%D0%9024%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%20%D0%B3%D0%BB%D0%B0%D1%81%D0%B0%D1%9A%D0%B5_1a06bb2d1f045798a30ef6227682d4d7.pdf"}],
-    '70025': [{region:'RS22/20', no:3, tuple:JSON.stringify(["70025",3,"ОСНОВНА ШКОЛА",131,52,52,0,[20,7,22,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+    '70025': [{region:'RS22/20', no:42, tuple:JSON.stringify(["70025",42,"ОСНОВНА ШКОЛА",62,26,26,0,[18,1,6,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/382/6ae79f0cb5056/@%D0%9F%D0%9042%D0%9F_d3f3810f63595ff8ca43b3cd9314b02d.pdf"},
+      {region:'RS22/20', no:46, tuple:JSON.stringify(["70025",46,"ДОМ КУЛТУРЕ",101,40,40,0,[28,0,7,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/355/6ae79df85ecaa/@%D0%9F%D0%9046%D0%9F_c4cdb54dc218f232e17eb66b49967d3b.pdf"},
+      {region:'RS22/20', no:47, tuple:JSON.stringify(["70025",47,"ДОМ КУЛТУРЕ",108,57,57,0,[29,0,26,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/358/6ae79e07ab4ed/@%D0%9F%D0%9047%D0%9F_782de508261f55d40edc432bfa585e54.pdf"},
+      {region:'RS22/20', no:74, tuple:JSON.stringify(["70025",74,"ДОМ КУЛТУРЕ",622,226,224,2,[109,1,61,0,0,53,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/364/6ae79e1770069/@%D0%9F%D0%9074%D0%9F_9dd436851cb7432f4af4606c2afcdb49.pdf"},
+      {region:'RS22/20', no:3, tuple:JSON.stringify(["70025",3,"ОСНОВНА ШКОЛА",131,52,52,0,[20,7,22,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0],""]),
       url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/346/6ae79dc6d5abc/@%D0%9F%D0%903%D0%9F_a97ee723865f430a6ec8671738e214bd.pdf"},
       {region:'RS22/20', no:13, tuple:JSON.stringify(["70025",13,"ОСНОВНА ШКОЛА",910,289,288,1,[155,2,127,0,0,3,0,1,0,0,0,0,0,0,0,0,0,0],""]),
-      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/433/6ae7a2b55fda0/@%D0%9F%D0%9013%D0%9F_bfed086251a01fb4164d23ce3d66ccd5.pdf"}],
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/433/6ae7a2b55fda0/@%D0%9F%D0%9013%D0%9F_bfed086251a01fb4164d23ce3d66ccd5.pdf"},
+      {region:'RS22/20', no:16, tuple:JSON.stringify(["70025",16,"ДОМ КУЛТУРЕ",1050,347,333,14,[282,2,42,0,0,4,1,0,0,0,0,0,0,0,0,0,0,2],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/349/6ae79dd5777e5/@%D0%9F%D0%9016%D0%9F_4e8ae04ceb31539318b753b540438f2f.pdf"}],
     '70637': [{region:'RS21/08', no:10, tuple:JSON.stringify(["70637",10,"ОШ \"МИЋА СТАНОЈЛОВИЋ\" - ИЗДВОЈЕНО ОДЕЉЕЊЕ",232,162,161,1,[68,2,89,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0],""]),
       url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/310/6ae79b6a6b121/@%D0%9F%D0%9010_eaa0b2b89918fb8c70207cb06a0e886e.pdf"},
       {region:'RS21/08', no:4, tuple:JSON.stringify(['70637',4,'ШКОЛСКИ ОБЈЕКАТ ОШ "МИЋА СТАНОЈЛОВИЋ"',111,69,67,2,[42,6,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],'']),
@@ -340,6 +352,30 @@
       const note = append(host, 'p', `${row[1]}, ${detail.bodies[row[0]][0]}, „${row[6]}”: ${money(row[5])}. Подносилац није потврђен: у одлуци општине и архивској датотеци наведена су различита правна лица. `, 'official-source');
       link(note, 'Одлука општине, одељак I, ставка 2', CAJETINA_ACT, true);
     }
+    const bela = [
+      ['Belocrkvanski televizijski građanski', 1200000, '08665320', 'DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU ZA MARKETING I USLUGE RADIO LAV VRŠAC', 'TV Lav', 5,
+        'Архивски наслов је краћи. У решењу је наведен „Belocrkvanski televizijski građanski glas“.'],
+      ['Javni interes u Beloj Crkvi', 900000, '21443395', 'DVP DIGITAL DOO NOVI SAD', 'Dnevnik', 9,
+        'У архиви је наведен DVP Digital, а у решењу DVP Produkcija. Правно лице из решења није повезано са овим редом.'],
+    ];
+    for (const [title, amount, registration, applicant, outlet, ordinal, disclosure] of bela) {
+      const hits = rows.filter(row => row[1] === 2022 && row[5] === amount && row[6] === title
+        && detail.bodies[row[0]]?.[0] === 'Bela Crkva' && detail.bodies[row[0]]?.[1] === '80098'
+        && detail.applicants[row[2]]?.[0] === applicant && detail.applicants[row[2]]?.[1] === registration
+        && detail.outlets[row[3]]?.[0] === outlet);
+      if (hits.length !== 1 || detail.rows.filter(row => JSON.stringify(row) === JSON.stringify(hits[0])).length !== 1) continue;
+      const note = append(host, 'p', `${disclosure} Ово не потврђује исплату. `, 'official-source');
+      link(note, `Решење општине Бела Црква 06-24/2022-02, одељак I, ставка ${ordinal}`, 'https://belacrkva.rs/wp-content/uploads/2017/02/%D0%A0%D0%B5%D1%88%D0%B5%D1%9A%D0%B5-%D0%BE-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0.pdf', true);
+    }
+    const valjevoMatch = row => row[1] === 2022 && row[5] === 500000
+      && row[6] === 'Pogled sa Meljena i Povlena na valjevski narodni preporod!'
+      && detail.bodies[row[0]]?.[0] === 'Valjevo' && detail.bodies[row[0]]?.[1] === '70360'
+      && detail.applicants[row[2]]?.[0] === 'UDRUŽENJE ZA BORBU PROTIV DISKRIMINACIJE POSMATRAČ'
+      && detail.applicants[row[2]]?.[1] === '28230389' && detail.outlets[row[3]]?.[0] === 'Embargo.rs';
+    if (rows.filter(valjevoMatch).length === 1 && detail.rows.filter(valjevoMatch).length === 1) {
+      const note = append(host, 'p', 'Архивски наслов садржи „Meljena“, а потписано решење у ставци 7 наводи „Маљена“. У оба записа износ је 500.000 дин. Ово не потврђује идентитет подносиоца или исплату. ', 'official-source');
+      link(note, 'Решење Града Ваљева 40-646/2022-09, одељак I, ставка 7', 'https://valjevo.rs/Dokumenta/GradValjevo/Oglasi_Obavestenja/2022/resenje_dodela_sredstva_nac_manjine_novo.pdf#page=2', true);
+    }
   }
   // Zrenjanin published decision 451-2-45/22-II, § I rows 10–11 and reasons pp. 8–9.
   // Use issuer amounts only when the two precise archive rows are both present once.
@@ -456,7 +492,10 @@
         registrations.set(registration, name);
       }
     }
-    const state = {q: query.get('q') || '', body: query.get('organ') || '', year: Number(query.get('godina')) || 0, applicant: query.get('primalac') || '', outlet: query.get('medij') || '', open: -1};
+    const requestedYears = query.getAll('godina');
+    const selectedYear = requestedYears.length === 0 || (requestedYears.length === 1 && requestedYears[0] === '0') ? 0
+      : requestedYears.length === 1 && grants.byYear.some(([year]) => String(year) === requestedYears[0]) ? Number(requestedYears[0]) : null;
+    const state = {q: query.get('q') || '', body: query.get('organ') || '', year: selectedYear, applicant: query.get('primalac') || '', outlet: query.get('medij') || '', open: -1};
     append(area, 'h2', grants.title);
     append(area, 'p', grants.status.replace('ко је добио новац', 'коме је одлуком одобрен износ'));
     append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
@@ -482,7 +521,7 @@
     const yearSelect = append(append(controls, 'label', ' Година '), 'select');
     append(yearSelect, 'option', 'све').value = '0';
     for (const [year] of grants.byYear) append(yearSelect, 'option', String(year)).value = String(year);
-    yearSelect.value = String(state.year);
+    yearSelect.value = state.year === null ? '' : String(state.year);
     const exact = append(area, 'p');
     const summary = append(area, 'p');
     summary.setAttribute('role', 'status');
@@ -514,7 +553,7 @@
       }
     }
     function draw() {
-      const rows = grantRows(detail, state);
+      const rows = state.year === null ? [] : grantRows(detail, state);
       const recipients = grantRecipients(detail, rows);
       exact.textContent = '';
       if (state.applicant || state.outlet) {
@@ -522,7 +561,7 @@
         const clear = append(exact, 'button', 'прикажи све');
         clear.type = 'button'; clear.dataset.officialClear = '1';
       }
-      summary.textContent = `Додела: ${number(rows.length)}, укупно ${money(rows.reduce((sum, row) => sum + grantAmount(detail, row), 0))}, подносилаца: ${number(recipients.length)}.${recipients.length > 100 ? ' Приказано је првих 100 по износу.' : ''}`;
+      summary.textContent = state.year === null ? 'Година из везе није доступна у овом архивском снимку. Изаберите једну од понуђених година.' : `Додела: ${number(rows.length)}, укупно ${money(rows.reduce((sum, row) => sum + grantAmount(detail, row), 0))}, подносилаца: ${number(recipients.length)}.${recipients.length > 100 ? ' Приказано је првих 100 по износу.' : ''}`;
       body.textContent = '';
       for (const item of recipients.slice(0, 100)) {
         const [name, registration, entity] = detail.applicants[item.at];
@@ -541,9 +580,65 @@
       showRows(rows);
       showDisputedGrants(disputedHost, detail, rows);
       showAmountReview(amountHost, detail, rows);
-      if (state.body==='Zrenjanin' && (!state.year || state.year===2022) && !state.q.trim() && !state.applicant && !state.outlet)
+      if (state.year !== null && state.body==='Zrenjanin' && (!state.year || state.year===2022) && !state.q.trim() && !state.applicant && !state.outlet)
         showZrenjaninSupplement(supplementHost, detail);
-      else supplementHost.textContent='';
+      else {
+        supplementHost.textContent = '';
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '71005')) {
+          showLocalAwardSources(supplementHost, '71005', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '70408')) {
+          showLocalAwardSources(supplementHost, '70408', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '79049')) {
+          append(supplementHost, 'h4', 'Град Пожаревац — документа за 2022.');
+          append(supplementHost, 'p', 'Предлог комисије није коначно решење о додели. Завршни рачун приказује извршење програма за цео град и не потврђује појединачне исплате за архивске редове.');
+          link(append(supplementHost, 'p'), 'Предлог комисије од 31. маја (PDF)', 'https://pozarevac.rs/wp-content/uploads/2022/05/mediji_compressed.pdf', true);
+          link(append(supplementHost, 'p'), 'Завршни рачун — извршење програма (PDF, стр. 133)', 'https://budzet.pozarevac.rs/wp-content/uploads/2023/07/Odluka_zavrsni_racun_2022.pdf#page=133', true);
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '79022')) {
+          append(supplementHost, 'h4', 'Град Ниш — извори за 2022.');
+          append(supplementHost, 'p', 'Решење документује доделе на конкурсу. Завршни рачун приказује збирно извршење програма за цео град. Износи додела нису потврда појединачних исплата.');
+          link(append(supplementHost, 'p'), 'Решење о додели од 13. јуна (PDF)', 'https://www.ni.rs/wp-content/uploads/2022/06/Resenje-o-raspodeli-sredstava-javno-informisanje-2022..pdf#page=1', true);
+          link(append(supplementHost, 'p'), 'Завршни рачун — извршење програма (ZIP)', 'https://www.ni.rs/wp-content/uploads/2023/07/budzet.zip', true);
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '80314')) {
+          showLocalAwardSources(supplementHost, '80314', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '70874')) {
+          showLocalAwardSources(supplementHost, '70874', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '70904')) {
+          showLocalAwardSources(supplementHost, '70904', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '80110')) {
+          showLocalAwardSources(supplementHost, '80110', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '71200')) {
+          showLocalAwardSources(supplementHost, '71200', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '70793')) {
+          showLocalAwardSources(supplementHost, '70793', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '70840')) {
+          showLocalAwardSources(supplementHost, '70840', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '71218')) {
+          showLocalAwardSources(supplementHost, '71218', new Set([2022]));
+        }
+      }
     }
     search.addEventListener('input', () => { state.q = search.value; draw(); });
     bodySelect.addEventListener('change', () => { state.body = bodySelect.value; draw(); });
@@ -694,6 +789,61 @@
     link(append(box, 'p', 'Државна ревизорска институција засебно наводи 14.150.000 дин. извршених расхода по решењу 345-18/2022-09 од 24.5.2022. и закљученим уговорима. Извештај не повезује расходе са појединачним архивским редовима. Архивски редови и збирови нису промењени. '),
       'ДРИ, извештај о ревизији (PDF, стр. 75)', 'https://knjazevac.ls.gov.rs/Dokumenti/Izvestaj%20revizora%202022.pdf#page=75', true);
   }
+  function showLocalAwardSources(area, code, years) {
+    if (!years.has(2022)) return;
+    const sources = code === '71005' ? [
+      ['Решење о додели 642-18/22-01 — Општина Ражањ (PDF, стр. 1–2)', 'https://razanj.ls.gov.rs/media/p0mof5yl/%D1%80%D0%B5%D1%88%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B4%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-2022-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D1%83.pdf#page=1'],
+    ] : code === '70408' ? [
+      ['Решење о додели 401-145/2022-III — Општина Владимирци (PDF)', 'https://vladimirci.org.rs/web/wp-content/uploads/2022/05/resenje-o-raspodeli-sredstava.pdf'],
+    ] : code === '70726' ? [
+      ['Решење о додели — Град Лесковац (PDF, стр. 1)', 'https://starisajt.gradleskovac.org/images/stories/dokumenta/projektikonkursi/Resenje_o_raspodeli_sredstava_za_sufinansiranje_projekata_u_oblasti_javnog_informisanja.pdf#page=1'],
+      ['Завршни рачун — збирно извршење (PDF, стр. 102)', 'https://novi.gradleskovac.org/wp-content/uploads/2023/07/26.-%D1%81%D0%B5%D0%B4%D0%BD%D0%B8%D1%86%D0%B0-%D0%A1%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5-%D0%93%D1%80%D0%B0%D0%B4%D0%B0-%D0%9B%D0%B5%D1%81%D0%BA%D0%BE%D0%B2%D1%86%D0%B0-27.-%D1%98%D1%83%D0%BD-2023.-%D0%B3..pdf#page=102'],
+      ['Извештај независног ревизора — узорак уговора (PDF, стр. 44)', 'https://novi.gradleskovac.org/wp-content/uploads/2023/07/%D0%98%D0%97%D0%92%D0%95%D0%A8%D0%A2%D0%90%D0%88-%D0%9D%D0%95%D0%97%D0%90%D0%92%D0%98%D0%A1%D0%9D%D0%9E%D0%93-%D0%A0%D0%95%D0%92%D0%98%D0%97%D0%9E%D0%A0%D0%90-%D0%9E-%D0%A0%D0%95%D0%92%D0%98%D0%97%D0%98%D0%88%D0%98-%D0%9A%D0%9E%D0%9D%D0%A1%D0%9E%D0%9B%D0%98%D0%94%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%A5-%D0%A4%D0%98%D0%9D%D0%90%D0%9D%D0%A1%D0%98%D0%88%D0%A1%D0%9A%D0%98%D0%A5-%D0%98%D0%97%D0%92%D0%95%D0%A8%D0%A2%D0%90%D0%88%D0%90-%D0%97%D0%90%D0%92%D0%A0%D0%A8%D0%9D%D0%9E%D0%93-%D0%A0%D0%90%D0%A7%D0%A3%D0%9D%D0%90-%D0%91%D0%A3%D0%8F%D0%95%D0%A2%D0%90-%D0%93%D0%A0%D0%90%D0%94%D0%90-%D0%9B%D0%95%D0%A1%D0%9A%D0%9E%D0%92%D0%A6%D0%90-%D0%97%D0%90-2022.-%D0%93%D0%9E%D0%94%D0%98%D0%9D%D0%A3.pdf#page=44'],
+    ] : code === '80179' ? [
+      ['Решење о додели — Општина Инђија (PDF, стр. 104)', 'https://www.indjija.rs/upload/2022/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8%20%D0%BB%D0%B8%D1%81%D1%82/Sluzbeni%20list%2013%20-%202022.pdf#page=104'],
+      ['Општински извештај — збирни подаци (PDF, стр. 137)', 'https://www.indjija.rs/upload/2023/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8%20%D0%BB%D0%B8%D1%81%D1%82/Sluzbeni%20list%207%20-%202023.pdf#page=137'],
+    ] : code === '80438' ? [
+      ['Решење о додели — Град Суботица (PDF, стр. 2; копија на сајту НУНС-а)', 'https://nuns.rs/media/2022/05/Spisak-dobitnika.pdf#page=2'],
+      ['Завршни рачун — збирно извршење (PDF, стр. 190)', 'https://subotica.ls.gov.rs/web/wp-content/uploads/2020/07/su_sl_2023_16_sr.pdf#page=190'],
+      ['Државна ревизорска институција — узорак преноса и засебно појединачно давање (PDF, стр. 102)', 'https://www.dri.rs/storage/newaudits/2023-2-Grad%20Subotica.pdf#page=102'],
+    ] : code === '80314' ? [
+      ['Решење о додели — Град Панчево (PDF)', 'https://www.pancevo.rs/sadrzaj/uploads/2022/06/RESENJE-O-ODOBRENJU-SREDSTAVA-INFORMISANJE-2022.pdf'],
+      ['Завршни рачун — збирно извршење (PDF, стр. 54)', 'https://www.pancevo.rs/?wpfb_dl=4957#page=54'],
+    ] : code === '70874' ? [
+      ['Решење о додели 401-1031/22 — Град Нови Пазар (PDF, стр. 1–2)', 'https://oglasi.novipazar.rs/wp-content/uploads/2022/02/resenje%20o%20dodeli%20sredstava_mediji.pdf#page=1'],
+    ] : code === '70904' ? [
+      ['Решење о додели 400-1394/2022-III — Општина Параћин (PDF, стр. 1–2)', 'https://paracin.rs/FilesNovi/LokalnaSamouprava/KonkursiIJavniOglasi/konkursi2022/resenje.pdf#page=1'],
+    ] : code === '80110' ? [
+      ['Решење о додели II 400-68/2022 — Општина Бечеј (PDF, стр. 1–2)', 'https://www.becej.rs/wp-content/uploads/2022/06/resenje-o-raspodeli-sredstava-INFORMISANJE.pdf#page=1'],
+    ] : code === '71200' ? [
+      ['Потписано решење о додели 06-77-4/2022-01-1 — Општина Ћуприја (PDF, стр. 6)', 'https://cuprija.rs/sr/wp-content/uploads/2022/04/RESENJE.pdf#page=6'],
+      ['Изрека решења о додели — службени гласник (PDF, стр. 1)', 'https://cuprija.rs/sr/wp-content/uploads/2022/01/0010.pdf#page=1'],
+    ] : code === '70793' ? [
+      ['Решење о додели 06-308/2022-34 — Општина Мали Зворник (PDF, стр. 1–3)', 'https://malizvornik.ls.gov.rs/wp-content/uploads/2022/05/Resenje-Mediji-2022.pdf#page=1'],
+    ] : code === '70840' ? [
+      ['Решење о додели 401-262/2022-III/07 — Општина Неготин (PDF, стр. 1–2)', 'https://www.negotin.rs/resources/konkursi/2022/konkursi/mediji/Reenje_o_raspodeli-compressed.pdf#page=1'],
+    ] : code === '71218' ? [
+      ['Решење о додели 06-15-6/2022-01 — Општина Уб (PDF, стр. 1)', 'https://media.readycms.io/aKNp9K8i5OXkLzd/2022/04/27/5%20Re%C5%A1enje%20o%20dodeli%20sredstava%20informisanje%2018%2004%202022%20ST_1651054722.pdf#page=1'],
+    ] : null;
+    if (!sources) return;
+    const box = append(area, 'section', undefined, 'official-source');
+    append(box, 'h4', 'Извори за доделе за медије у 2022.');
+    append(box, 'p', code === '71005'
+      ? 'Решење документује одобрене износе. Наслови пројеката у архиви нису дословно исти као у решењу. Решење не потврђује матичне бројеве подносилаца ни појединачне исплате.'
+      : code === '70408'
+      ? 'Решење документује доделе. За ставку 4 изрека и образложење наводе различите називе подносиоца. Идентитет није потврђен. Решење не потврђује појединачне исплате.'
+      : code === '80438'
+      ? 'Решење о додели и завршни рачун не потврђују појединачне исплате. Ревизија описује узорак преноса и засебно децембарско давање, ван конкурса. Датум захтева за пренос није датум књижења у банци; узорак није потпун списак исплата.'
+      : code === '70874'
+        ? 'Решење документује доделе на конкурсу. У четири архивска реда идентитет или тадашњи правни облик подносиоца није потврђен. Решење не потврђује појединачне исплате.'
+        : code === '80110'
+          ? 'Решење документује доделе. У ставци 5 назив из изреке није прочитан исто као назив из образложења. Идентитет подносиоца није потврђен. Решење не потврђује појединачне исплате.'
+          : code === '71200'
+            ? 'Решење документује доделе. За ставку 7 правни облик подносиоца на дан доделе није потврђен. Решење не потврђује појединачне исплате.'
+            : 'Ови извори не потврђују појединачне исплате.');
+    const list = append(box, 'ul');
+    for (const [label, url] of sources) link(append(list, 'li'), label, url, true);
+  }
   function fillPlace(area, data, detail, code) {
     area.textContent = '';
     const election = data.elections[0], grants = data.grants[0];
@@ -745,6 +895,7 @@
         append(line, 'td', total ? number(total[0]) : 'Нема записа');
         append(line, 'td', total ? number(total[1]) : '–');
       }
+      showLocalAwardSources(area, code, years);
       append(area, 'p', 'Десет подносилаца са највећим номиналним збиром у архивском снимку:');
       const top = append(area, 'ol');
       for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} додела, ${share(item.rsd, row.rsd)} од евидентираних номиналних додела овог органа)`);

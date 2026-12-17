@@ -645,3 +645,9 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .vd-edge{fill:none;stroke-width:2;stroke:#8fa3b8}.vd-edge.vd-documented{stroke:#7fc29b}.vd-edge.vd-attributed{stroke:#e0a16b;stroke-dasharray:5 4}.vd-edge.vd-register{stroke:#8fa3d8}.vd-edge.vd-case{stroke:#b9a46a;stroke-dasharray:2 3}
 .veza-diagram figcaption{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;opacity:.8;margin-top:.4rem}.vd-key::before{content:"";display:inline-block;width:18px;height:0;border-top:2px solid #8fa3b8;vertical-align:middle;margin-right:.35rem}
 .vd-key.vd-documented::before{border-color:#7fc29b}.vd-key.vd-attributed::before{border-color:#e0a16b;border-top-style:dashed}.vd-key.vd-register::before{border-color:#8fa3d8}.vd-key.vd-case::before{border-color:#b9a46a;border-top-style:dotted}.vd-key.vd-casenode::before{width:14px;height:10px;border:1px dashed #d9b45a;background:rgba(217,180,90,.14)}
+
+.datasets-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem}.datasets-table th,.datasets-table td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid rgba(255,255,255,.14);vertical-align:top}
+.datasets-table td:nth-child(3),.datasets-table td:nth-child(4){white-space:nowrap}.datasets-stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.datasets-cite{font-family:ui-monospace,monospace;padding:.6rem .8rem;background:rgba(255,255,255,.06);border-radius:6px}.datasets-note{opacity:.85}
+@media (max-width:640px){.datasets-table{display:block;overflow-x:auto}}
+.datasets a{text-decoration:underline;text-underline-offset:2px}.datasets h3{margin-top:1.4rem}.datasets-table th,.datasets-table td{border-bottom-color:rgba(0,0,0,.12)}
