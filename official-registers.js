@@ -139,6 +139,14 @@
 
   // Separate signed 1 November rerun protocols, not CSV-derived locators.
   const SIGNED_RERUNS = {
+    // NP2026 reruns observed 2026-11-01; the archive has no per-row vote date.
+    '80071': [{region:"RS12/01", no:34, tuple:JSON.stringify(["80071",34,"ЗГРАДА БИВШЕ ШКОЛЕ",118,71,69,2,[52,0,11,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/400/6ae7a047aef9e/%40%D0%9F%D0%90-34_b18bfe8e5520f2cfdf35b2b9b664dd62.pdf"}],
+    '70769': [{region:"RS21/09", no:20, tuple:JSON.stringify(["70769",20,"СШ \"ХИЉАДУ ТРИСТА КАПЛАРА\"",412,202,199,3,[37,0,157,0,0,0,1,0,0,0,1,0,0,1,1,0,0,1],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/268/6ae7998f5070e/%40%D0%9F%D0%9020-%D0%A0%D0%932%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D1%99%D0%B5%D0%BD%D0%BE_7b4ae2881c32146fcc6b381b0a1f4d60.pdf"}],
+    // NP2026 rerun observed 2026-11-01; archive rows carry no vote date.
+    '71170': [{region:'RS21/19', no:66, tuple:JSON.stringify(["71170",66,"ОШ \"РАДЕ ДОДИЋ\" МИЛУТОВАЦ",163,59,57,2,[36,3,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/229/6ae79670683a8/%40%D0%9F%D0%9066%D0%9F_42e1c7ad79eb5ab112c5fd0b2bae68bd.pdf"}],
     '80233': [{region:'RS12/05', no:14, tuple:JSON.stringify(['80233',14,'МАЂАРСКИ КУЛТУРНИ ЦЕНТАР "НЕПКЕР" - ВЕЛИКА САЛА',849,484,477,7,[121,7,230,0,117,0,0,0,0,0,1,0,0,0,0,1,0,0],'']),
       url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/394/6ae79f8387646/@%D0%91%D0%9C%2014%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D1%99%D0%B5%D0%BD%D0%BE_6138a42ec2a4659fd125d331540eb737.pdf'}],
     '70050': [{region:'RS22/22', no:26, tuple:JSON.stringify(["70050",26,"ОСНОВНА ШКОЛА - УЧИОНИЦА БР. 1",117,44,44,0,[28,1,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
@@ -589,6 +597,8 @@
         showZrenjaninSupplement(supplementHost, detail);
       else {
         supplementHost.textContent = '';
+        if (state.year === 2022 && state.body === 'Svrljig' && !state.q.trim() && !state.applicant && !state.outlet)
+          showSvrljigSignedAward(supplementHost, detail, rows);
         if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
             rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '71005')) {
           showLocalAwardSources(supplementHost, '71005', new Set([2022]));
@@ -792,6 +802,27 @@
     }
     draw();
   }
+  function showSvrljigSignedAward(area, detail, rows) {
+    if (detail.version !== 1 || detail.grants !== 'medijski-konkursi' ||
+        detail.bodies[127]?.[0] !== 'Svrljig' || detail.bodies[127]?.[1] !== '71064') return;
+    const exact = rows.filter(row => row[1] === 2022);
+    // Signed disposition 401-36/2022, § I. Compare only project titles and award amounts.
+    const signed = [
+      ['Informisani građani bolji partneri lokalnoj samoupravi', 50000],
+      ['Svrljig na dlanu', 400000], ['Agromozaik', 900000], ['Svrljig nekada i danas...', 2150000],
+      ['Ekologija je naša budućnost', 1300000], ['Kultura u funkciji obrazovanja i turizma', 4000000],
+      ['Od Kopajkošare do Milankovićevog mosta', 200000],
+    ];
+    const title = value => value.normalize('NFC').toLowerCase()
+      .replace(/[абвгдђежзијклљмнњопрстћуфхцчџш]/g, c => placeLatin[placeCyrillic.indexOf(c)])
+      .replace(/…/g, '...').trim().replace(/\s+/g, ' ');
+    if (exact.length !== signed.length || exact.some((row, i) =>
+        row !== detail.rows[16474 + i] || row[0] !== 127 || row[5] !== signed[i][1] ||
+        typeof row[6] !== 'string' || title(row[6]) !== title(signed[i][0]))) return;
+    const note = append(area, 'p', 'Коначно потписано решење општине Сврљиг од 6. априла 2022. потврђује седам конкурсних додела у укупном номиналном износу од 9.000.000 дин. Наслови пројеката и износи поклапају се са архивским снимком. Ово нису додатне доделе нити потврда појединачних исплата или матичних бројева подносилаца. ', 'official-source');
+    note.dataset.grantReview = 'svrljig-2022-signed-award';
+    link(note, 'Решење 401-36/2022, одељак I (PDF, стр. 1–2)', 'https://www.svrljig.rs/uploads/2022/01/mediji-2022.pdf#page=1', true);
+  }
   function showKnjazevacAggregateCheck(area, detail, rows) {
     if (detail.version !== 1 || detail.grants !== 'medijski-konkursi') return;
     const year = rows.filter(row => row[1] === 2022);
@@ -911,6 +942,7 @@
         append(line, 'td', total ? number(total[1]) : '–');
       }
       showLocalAwardSources(area, code, years);
+      if (code === '71064') showSvrljigSignedAward(area, detail, mine);
       append(area, 'p', 'Десет подносилаца са највећим номиналним збиром у архивском снимку:');
       const top = append(area, 'ol');
       for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} додела, ${share(item.rsd, row.rsd)} од евидентираних номиналних додела овог органа)`);

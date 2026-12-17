@@ -154,7 +154,7 @@
       '<li>Раст уз низак приход: од прве до последње пријаве (бар три пријаве, бар три године) површина објеката или земљишта се бар удвостручи и порасте бар 200 m², а просечан пријављени годишњи приход је испод 1,5 мил. RSD.</li><li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
   }
 
-  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf} = {}) {
+  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf, links = null} = {}) {
     const reports = ordered(record), latest = reports[reports.length - 1];
     if (!latest) return '<section class="asset-full"><p>Регистар не приказује ниједну пријаву за овај профил.</p></section>';
     const first = reports[0];
@@ -164,30 +164,66 @@
     const selected = record.selectedReportId && record.selectedReportId !== latest.id ? reports.find(r => r.id === record.selectedReportId) : latest;
     return `<section class="asset-full"><h3>Имовинске пријаве</h3><p class="adv-meta">${reports.length} ${plural(reports.length, 'пријава', 'пријаве', 'пријава')}, од ${esc(day(first.filedAt))} до ${esc(day(latest.filedAt))} ` +
       `Подаци су приказ јавног регистра Агенције за спречавање корупције преко огледала регистра; оригинал Агенције није независно проверен. ${link(latest.originalUrl, 'Последња пријава код Агенције')}</p>` +
-      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf})}` +
+      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf})}${relatedSection(links)}` +
       `<h3>Пријава ${esc(day(selected?.filedAt))}${selected ? ` · ${esc(filing(selected.filingType))}` : ''}</h3>${declaration(record)}` +
       `<h3>Све пријаве кроз године</h3>${historyTable(record, base)}</section>`;
+  }
+
+  /* Bodies that investigate or judge are case participants by office; holding a post there is not a link to the case. */
+  const OVERSIGHT = /тужилаштв|tužilaštv|суд\b|суд у|sud\b|savet tužilaštva|савет тужилаштва|регулаторно тело|regulatorno telo|агенциј[аеу] за спречавање корупције/i;
+  /* Documented Dosije cases that involve the official (by register id or a reviewed identity link) or an organization where the
+     official held a function. Identity comes from register ids only, never from a name. */
+  function related(record, {cases = [], name = () => '', entityId = null} = {}) {
+    const id = String(record?.id || ''), out = [], seen = new Set();
+    const mine = new Set([`registry-person-${id}`, entityId].filter(Boolean));
+    const fns = (Array.isArray(record?.functions) ? record.functions : []).filter(f => f && f.organizationId);
+    for (const c of Array.isArray(cases) ? cases : []) {
+      const parts = Array.isArray(c.participants) ? c.participants : [];
+      const title = String(c.title || ''), status = String(c.status?.label || '');
+      const self = parts.find(p => mine.has(p.id));
+      if (self && !seen.has(c.id)) { seen.add(c.id); out.push({via: 'person', caseId: c.id, caseTitle: title, status, detail: String(self.role || '').slice(0, 200)}); continue; }
+      const dates = (Array.isArray(c.events) ? c.events : []).map(e => String(e?.date || '')).filter(d => /^\d{4}/.test(d)).sort();
+      const start = dates[0] ? dates[0].slice(0, 4) + '-01-01' : null, end = dates.length ? dates[dates.length - 1].slice(0, 4) + '-12-31' : null;
+      for (const f of fns) {
+        const org = `registry-organization-${f.organizationId}`, orgName = name(org) || f.organizationName || '';
+        if (!parts.some(p => p.id === org) || OVERSIGHT.test(orgName) || seen.has(c.id)) continue;
+        /* the function has to overlap the years the case record covers */
+        if (!start || !f.from || f.from > end || (f.to && f.to < start)) continue;
+        seen.add(c.id);
+        out.push({via: 'organization', caseId: c.id, caseTitle: title, status,
+          detail: `${f.displayRole || f.role || 'функција'}, ${orgName}, ${f.from ? day(f.from) : '?'} – ${f.to ? day(f.to) : 'и даље'}`.slice(0, 240)});
+      }
+    }
+    return out.sort((a, b) => (a.via === 'person' ? 0 : 1) - (b.via === 'person' ? 0 : 1) || a.caseTitle.localeCompare(b.caseTitle)).slice(0, 8);
+  }
+  function relatedSection(list) {
+    if (!list || !list.length) return '';
+    const items = list.map(r => `<li><a href="#/slucaj/${esc(r.caseId)}">${esc(r.caseTitle)}</a>${r.status ? ` <small>· ${esc(r.status)}</small>` : ''}<p>${r.via === 'person' ? 'Функционер је учесник у запису предмета' : 'Функција у органу који је учесник предмета'}: ${esc(r.detail)}</p></li>`).join('');
+    return `<section class="adv-related"><h3>Предмети у Досијеу повезани са овим функционером</h3><p class="adv-note">Сигнал за уредника: исти функционер или орган у ком је имао функцију појављује се у документованом предмету. Веза је по броју у регистру, не по имену. Не значи да је функционер учествовао у спорном поступању, нити да је имовина повезана са предметом.</p><ul>${items}</ul></section>`;
   }
 
   const KIND = {growth: 'Скок између пријава', 'long-growth': 'Раст уз низак приход', drop: 'Нестале ставке', 'no-area': 'Површина нестала', 'no-entry': 'Нема пријаве при ступању', 'no-exit': 'Нема пријаве при престанку'};
   const WEIGHT = {'long-growth': 4, growth: 3, drop: 2, 'no-area': 1, 'no-entry': 1, 'no-exit': 1};
   /* one summary row per profile for the site-wide list */
-  function summarize(record, opts) {
+  function summarize(record, opts = {}) {
     const list = checks(record, opts);
     if (!list.length) return null;
+    const links = opts.context ? related(record, opts.context) : [];
     const top = list.slice().sort((x, y) => WEIGHT[y.kind] - WEIGHT[x.kind] || y.date.localeCompare(x.date))[0];
     const fn = (record.functions || []).filter(f => !f.to).map(f => [f.displayRole || f.role, f.organizationName].filter(Boolean).join(', '))[0] || '';
     return {id: String(record.id), name: String(record.name || ''), role: fn.slice(0, 160), score: list.reduce((n, c) => n + WEIGHT[c.kind], 0), count: list.length,
-      kinds: [...new Set(list.map(c => c.kind))], date: list[0].date, top: {kind: top.kind, title: top.title, detail: top.detail.slice(0, 400)}};
+      kinds: [...new Set(list.map(c => c.kind))], date: list[0].date, top: {kind: top.kind, title: top.title, detail: top.detail.slice(0, 400)},
+      links: links.slice(0, 3).map(r => ({via: r.via, caseId: String(r.caseId), caseTitle: r.caseTitle.slice(0, 160)}))};
   }
   function listPage(index, {kind = 'all', query = '', limit = 100} = {}) {
     const intro = '<p class="adv-note">Ово је листа питања за проверу, не листа сумњивих. Рачунар издваја бројеве из имовинских пријава који заслужују поглед уредника; није доказ незаконитог стицања, пропуста ни кривице. Све ставке чекају уредничку проверу.</p>';
     if (!index || !Array.isArray(index.items)) return '<p>Листу није било могуће учитати.</p>';
     const q = String(query || '').toLowerCase();
-    const items = index.items.filter(i => (kind === 'all' || i.kinds.includes(kind)) && (!q || (i.name + ' ' + i.role).toLowerCase().includes(q)));
-    const counts = Object.entries(index.kinds || {}).map(([k, n]) => `<button type="button" class="adv-kind${k === kind ? ' is-active' : ''}" data-kind="${esc(k)}">${esc(KIND[k] || k)} (${esc(fmt(n))})</button>`).join('');
+    const items = index.items.filter(i => (kind === 'all' || (kind === 'linked' ? (i.links || []).length > 0 : i.kinds.includes(kind))) && (!q || (i.name + ' ' + i.role).toLowerCase().includes(q)));
+    const linkedCount = index.items.filter(i => (i.links || []).length).length;
+    const counts = (linkedCount ? `<button type="button" class="adv-kind${kind === 'linked' ? ' is-active' : ''}" data-kind="linked">Повезано са предметом (${esc(fmt(linkedCount))})</button>` : '') + Object.entries(index.kinds || {}).map(([k, n]) => `<button type="button" class="adv-kind${k === kind ? ' is-active' : ''}" data-kind="${esc(k)}">${esc(KIND[k] || k)} (${esc(fmt(n))})</button>`).join('');
     const rows = items.slice(0, limit).map((i, n) => `<li class="adv-check"><strong><a href="#/registar-imovine/person/${esc(i.id)}">${esc(i.name)}</a></strong>${i.role ? ` <small>· ${esc(i.role)}</small>` : ''}` +
-      `<p><span class="adv-pill">${esc(KIND[i.top.kind] || i.top.kind)}</span> ${esc(i.top.detail)}</p><small>${esc(i.count)} ${plural(i.count, 'питање', 'питања', 'питања')} за проверу · ${esc(i.kinds.map(k => KIND[k] || k).join(', '))} · чека уредничку проверу</small></li>`).join('');
+      `<p><span class="adv-pill">${esc(KIND[i.top.kind] || i.top.kind)}</span> ${esc(i.top.detail)}</p>${(i.links || []).length ? `<p class="adv-linked">Повезано у Досијеу: ${i.links.map(l => `<a href="#/slucaj/${esc(l.caseId)}">${esc(l.caseTitle)}</a> <small>(${l.via === 'person' ? 'учесник' : 'орган у ком је имао функцију'})</small>`).join(' · ')}</p>` : ''}<small>${esc(i.count)} ${plural(i.count, 'питање', 'питања', 'питања')} за проверу · ${esc(i.kinds.map(k => KIND[k] || k).join(', '))} · чека уредничку проверу</small></li>`).join('');
     return `<section class="asset-full asset-checks-list"><h2>Нелогичности у имовинским пријавама</h2>${intro}` +
       `<p class="adv-meta">${esc(fmt(index.profiles))} профила прегледано, ${esc(fmt(index.withChecks))} има бар једно питање. Стање ${esc(day(index.asOf))} Листа чува до 3.000 профила са највише питања. Подаци: приказ јавног регистра Агенције за спречавање корупције преко огледала регистра.</p>` +
       `<div class="adv-kinds"><button type="button" class="adv-kind${kind === 'all' ? ' is-active' : ''}" data-kind="all">Све</button>${counts}</div>` +
@@ -207,5 +243,5 @@
       .catch(() => { box.innerHTML = '<p>Листу није било могуће учитати. Профили у регистру су и даље доступни.</p>'; });
   }
 
-  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, WEIGHT};
+  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, related, WEIGHT};
 });

@@ -701,3 +701,7 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .adv-pill{display:inline-block;font-size:.75rem;padding:.05rem .45rem;border-radius:6px;background:rgba(217,164,65,.18);margin-right:.3rem}
 .asset-checks-list ol{padding-left:1.4rem}
 .adv-more{margin:.8rem 0;padding:.4rem .9rem;font:inherit;cursor:pointer}
+.adv-related{margin:1rem 0;padding:.8rem 1rem;border-left:3px solid #6aa6d9;background:rgba(106,166,217,.06);border-radius:8px}
+.adv-related ul{padding-left:1.1rem;margin:.5rem 0}
+.adv-related li p{margin:.15rem 0 .5rem}
+.adv-linked{margin:.25rem 0}
