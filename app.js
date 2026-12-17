@@ -199,6 +199,7 @@
         files.push('analysis-signals.js');
     }
     if(route==='slucaj')files.push('case-timeline-view.js');
+    if(route==='registar-imovine'&&/^#\/registar-imovine\/person\//.test(location.hash))files.push('asset-declarations-view.js');
     if(route==='slucaj'&&document.querySelector('meta[name="dosije-office-at-time"]')?.content==='1')files.push('scene-office-at-time.js','office-at-time-data.js');
     if(['mediji','osoba','subjekt','slucaj'].includes(route)&&mediaFrequencyEnabled())
       files.push('media-frequency-data.js','media-frequency.js');
@@ -1917,7 +1918,7 @@
       const reports=registryDeclaredTablesSection(record)+registryFundingSection(record)+(record.reports||[]).slice().reverse().map(r=>`<article class="asset-report"><strong>${date(r.filedAt)}</strong>${r.filingType?`<p>Врста пријаве: ${esc(filingTypeLabel(r.filingType))}</p>`:''}<p>Непокретности: ${r.propertyCount} · објекти ${esc(r.buildingsDisplay)} · земљиште ${esc(r.landDisplay)} · возила ${esc(r.vehiclesDisplay)}</p><p>Приход по приказу: ${esc(r.annualIncomeDisplay.replace('mil.','милиона'))}</p><a href="#/registar-imovine/person/${esc(id)}/prijava/${esc(r.id)}">Приказ пријаве у Досијеу</a> · <a href="${esc(r.originalUrl)}" target="_blank" rel="noopener noreferrer">Оригинал пријаве</a></article>`).join('');
       const members=(record.linkedPublicProfiles||[]).map(r=>{const actor=assetRegisterLookup.get('person:'+r.id);return actor?`<li><a href="#/registar-imovine/person/${esc(r.id)}">${esc(actor.label)}</a></li>`:'';}).join('');
       if(kind==='organization')return status+`<section class="asset-declarations"><a href="#/registar-imovine">Цео регистар</a><h2>${esc(record.name)}</h2>${source}<p>Орган или организација у евиденцији извора. Прочитано ${date(record.retrievedAt.slice(0,10))}.</p>${registryConnectionsSection(id,showGraph)}<details><summary>Линкови са саме странице органа</summary>${members?`<ul>${members}</ul>`:'<p>Линкови ка профилима нису издвојени из ове странице.</p>'}</details></section>`;
-      return status+`<section class="asset-declarations"><a href="#/registar-imovine">Цео регистар</a><h2>${esc(record.name)}</h2>${source}${row.entityId?` · <a href="#/osoba/${esc(row.entityId)}">Повезани досије</a>`:''}<p>Прочитано ${date(record.retrievedAt.slice(0,10))}. Приказ огледала регистра; оригинал Агенције није независно проверен.</p><h3>Функције и органи</h3>${functions||'<p>Списак функција није издвојен из овог приказа.</p>'}<h3>Пријаве кроз време</h3>${reports||`<p>${record.reportStatus==='NO_PUBLIC_REPORTS'?'Извор изричито наводи да нема јавно приказане пријаве.':'Пријаве нису издвојене; то није доказ да их нема.'}</p>`}${registryPersonChangesHtml(record)}${members?`<details><summary>Линкови ка профилима на страници органа</summary><ul>${members}</ul><p>Ово су везе са странице извора; за конкретну функцију проверити запис и период.</p></details>`:''}</section>`;
+      return status+`<section class="asset-declarations"><a href="#/registar-imovine">Цео регистар</a><h2>${esc(record.name)}</h2>${source}${row.entityId?` · <a href="#/osoba/${esc(row.entityId)}">Повезани досије</a>`:''}<p>Прочитано ${date(record.retrievedAt.slice(0,10))}. Приказ огледала регистра; оригинал Агенције није независно проверен.</p>${window.DOSIJE_ASSET_DECLARATIONS_VIEW?window.DOSIJE_ASSET_DECLARATIONS_VIEW.render(record,{base:'#/registar-imovine/person/'+id}):''}<h3>Функције и органи</h3>${functions||'<p>Списак функција није издвојен из овог приказа.</p>'}<h3>Пријаве кроз време</h3>${reports||`<p>${record.reportStatus==='NO_PUBLIC_REPORTS'?'Извор изричито наводи да нема јавно приказане пријаве.':'Пријаве нису издвојене; то није доказ да их нема.'}</p>`}${registryPersonChangesHtml(record)}${members?`<details><summary>Линкови ка профилима на страници органа</summary><ul>${members}</ul><p>Ово су везе са странице извора; за конкретну функцију проверити запис и период.</p></details>`:''}</section>`;
     }
     const query=normalize(assetRegisterQuery),matches=catalog.records.filter(r=>!query||normalize(r.label+' '+r.id).includes(query));
     const pages=Math.max(1,Math.ceil(matches.length/50));assetRegisterPageNumber=Math.min(assetRegisterPageNumber,pages-1);
@@ -1937,6 +1938,7 @@
       return `<article class="asset-person"><h4>${entityLink(p.entityId)}</h4>
         <div class="asset-summary"><strong>Непокретности: ${latest.propertyCount}</strong><span>Објекти ${esc(latest.buildingsDisplay)}</span><span>Пријава ${date(latest.filedAt)}</span></div>
         <p>Пријава: ${reports.length} · ${date(reports[reports.length-1].filedAt)} до ${date(latest.filedAt)} · разлика за проверу: ${p.changes?.length||0}</p>
+        <p><a href="#/registar-imovine/person/${esc(p.officialId)}">Пун преглед пријава и нелогичности за проверу →</a></p>
         <details><summary>Имовинска хронологија и извори</summary>${rows}</details>
         ${changesHtml?`<details><summary>Промене између пријава</summary>${changesHtml}</details>`:''}
         <details><summary>Функције, органи и периоди</summary>${functions||'<p>У преузетом приказу нема засебног списка функција. То није доказ да функција није било.</p>'}</details>
@@ -4375,16 +4377,30 @@
     const thisYear=new Date().toISOString().slice(0,4),today=new Date().toISOString().slice(0,10);
     const terms=yearOfficeTerms([person],D.relations);
     const ev={};for(const c of D.cases)if((c.participants||[]).some(pt=>pt.id===id))(c.events||[]).forEach(e=>{const y=String(e.date||'').slice(0,4);if(/^\d{4}$/.test(y)&&!e.scheduled&&String(e.date)<=today)(ev[y]=ev[y]||[]).push(c);});
-    const ys=[...terms.flatMap(x=>[x.from.slice(0,4),(x.to||x.from).slice(0,4)]),...Object.keys(ev)].filter(y=>y>='1990'&&y<=thisYear).sort();
+    const ys=[...terms.flatMap(x=>[x.from.slice(0,4),termThroughYear(x)]),...Object.keys(ev)].filter(y=>y>='1990'&&y<=thisYear).sort();
     if(!ys.length)return;
     const from=Math.max(+ys[0],+thisYear-35),years=[];for(let y=from;y<=+thisYear;y++)years.push(String(y));
-    const held=y=>terms.filter(x=>x.to&&x.from<=y+'-12-31'&&x.to>=y+'-01-01');
+    const held=y=>terms.filter(x=>termInYear(x,y));
     const cells=years.map(y=>{const h=held(y),cs=ev[y]||[],nc=new Set(cs.map(c=>c.id)).size;
-      const tip=[h.length?h.map(x=>x.label).join('; '):'',cs.length?`${cs.length} датираних записа у ${nc} ${nc===1?'предмету':'предмета'}`:''].filter(Boolean).join(' · ')||'нема записа';
+      const tip=[h.length?h.map(x=>termYearLabel(x,y)).join('; '):'',cs.length?`${cs.length} датираних записа у ${nc} ${nc===1?'предмету':'предмета'}`:''].filter(Boolean).join(' · ')||'нема записа';
       return `<a href="#/godine/${y}" title="${esc(y+': '+tip)}" class="${h.length?'held':''}${cs.length?' has-events':''}"><i class="py-bar"></i><b class="py-dots">${cs.length?'•'.repeat(Math.min(cs.length,4)):''}</b><span>${y.slice(2)}</span></a>`;}).join('');
     const officeYears=years.filter(y=>held(y).length).length,eventYears=years.filter(y=>ev[y]).length;
     head.insertAdjacentHTML('afterend',`<section class="person-years" aria-label="Кроз године"><div class="person-years-head"><strong>Кроз године</strong><span>${officeYears?`${officeYears} ${(n=>n%10===1&&n%100!==11?'година':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'године':'година')(officeYears)} са уписаном јавном функцијом`:'без уписане јавне функције'}${eventYears?` · записи у предметима у ${eventYears} ${eventYears===1?'години':'година'}`:''}</span></div><nav class="person-years-row">${cells}</nav><p class="person-years-key"><i class="py-bar"></i> јавна функција према извору уз профил <b class="py-dots">•</b> датиран запис у предмету где је учесник · клик на годину води на „Године моћи“. Функција и запис у истој години нису доказ везе.</p></section>`);
   }
+
+  // #250: keep year evidence separate from the former office’s unknown legal end.
+  function termOfficeEvidence(p,t) {
+    if(p.id!=='aleksandar-vulin'||t.date!=='2022-12-01'||t.endDate!=='2023-11-03'
+        ||t.text!=="Директор Безбедносно-информативне агенције од 1. децембра 2022, према извештају Владе; неопозиву оставку поднео је 3. новембра 2023, према Танјугу"||!["s-067a2a8eb","s-a07f8f4ea","s-cb3a36dc4"].every(id=>t.sourceIds?.includes(id)))return null;
+    return {fromYear:'2022',throughYear:'2023',observedMonth:'2023-12',former:true,legalEndDate:null,
+      exactDays:['2022-12-01','2023-07-11'],
+      monthSource:'https://www.bia.gov.rs/muzej/rukovodstvo-bia-kroz-istoriju/'};
+  }
+  function termThroughYear(x){return x.officeEvidence?.throughYear||(x.to||x.from).slice(0,4);}
+  function termInYear(x,y){const ev=x.officeEvidence;return ev?ev.fromYear<=y&&y<=ev.throughYear:!!(x.to&&x.from<=y+'-12-31'&&x.to>=y+'-01-01');}
+  function termOnDay(x,day,rawDate=day){return x.officeEvidence?rawDate===day&&x.officeEvidence.exactDays.includes(day):!!(x.from<=day&&x.to&&day<=x.to);}
+  function termYearLabel(x,y){return x.officeEvidence?.observedMonth?.slice(0,4)===y?x.label+' (потврђено на нивоу месеца; тачан крај није утврђен)':x.label;}
+  function termEndHTML(x){const ev=x.officeEvidence;return ev?'функција забележена и у децембру 2023. (<a href="'+esc(ev.monthSource)+'">извор</a>; тачан крај није утврђен)':x.t.endDate?esc(String(x.t.endDate)):'крај није наведен';}
   function yearOfficeTerms(entities,relations) {
     const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
     const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
@@ -4427,8 +4443,9 @@
       for(const t of p.timeline||[]){
         const d=String(t.date||''),c=clause(t);
         if(!/^\d{4}/.test(d)||!OFFICE.test(c)||NOT_HELD.test(c))continue;
-        const end=t.endDate||registerEnd(p,t);
-        terms.push({p,t,from:lo(d),to:end?hi(end):d.slice(0,4)+'-12-31',open:!end,label:c.length>110?c.slice(0,107)+'…':c});
+        const officeEvidence=termOfficeEvidence(p,t);
+        const end=officeEvidence?null:(t.endDate||registerEnd(p,t));
+        terms.push({p,t,from:lo(d),to:officeEvidence?null:end?hi(end):d.slice(0,4)+'-12-31',open:officeEvidence?null:!end,label:c.length>110?c.slice(0,107)+'…':c,...(officeEvidence?{officeEvidence}:{})});
       }
     }
     return terms;
@@ -4440,7 +4457,7 @@
     const lo=d=>{const t=String(d||'');return t.length===4?t+'-01-01':t.length===7?t+'-01':t;};
     const hi=d=>{const t=String(d||'');return t.length===4?t+'-12-31':t.length===7?t+'-31':t;};
     const terms=yearOfficeTerms(D.entities,D.relations);
-    const heldAt=(pid,day)=>terms.filter(x=>x.p.id===pid&&x.from<=day&&x.to&&day<=x.to);
+    const heldAt=(pid,day,raw)=>terms.filter(x=>x.p.id===pid&&termOnDay(x,day,raw));
     const events=[];for(const c of D.cases)(c.events||[]).forEach((e,i)=>{if(/^\d{4}/.test(String(e.date||'')))events.push({c,e,i,y:String(e.date).slice(0,4)});});
     const counts={};events.forEach(x=>{counts[x.y]=(counts[x.y]||0)+1;});
     const thisYear=new Date().toISOString().slice(0,4);
@@ -4450,19 +4467,18 @@
     const ribbon=`<nav class="years-ribbon" aria-label="Изабери годину">${years.map(y=>`<a href="#/godine/${y}" class="${y===year?'current':''}" ${y===year?'aria-current="page"':''} title="${counts[y]} датираних записа"><i style="height:${Math.max(4,Math.round(56*counts[y]/max))}px"></i><span>${y}</span></a>`).join('')}</nav>`;
     const shell=results=>directoryShell('Године моћи','Изабери годину: шта је забележено у предметима и ко је тада имао јавну функцију, према изворима уз сваки профил. Функција у истом тренутку није доказ одговорности ни везе са догађајем.','',ribbon+results);
     if(!years.includes(year))return shell('<p role="status">За изабрану годину нема датираних записа у овом издању. Изаберите годину са списка.</p>');
-    const yStart=year+'-01-01',yEnd=year+'-12-31';
-    const inYear=terms.filter(x=>x.to&&x.from<=yEnd&&x.to>=yStart);
+    const inYear=terms.filter(x=>termInYear(x,year));
     const rank=l=>/председник(а|ом)? Републике/i.test(l)?0:/председник(а)? Владе|премијер/i.test(l)?1:/председни(к|ца|цу) (Народне )?Скупштине/i.test(l)?2:/потпредседни/i.test(l)?3:/министар|министарка/i.test(l)?4:/градоначелни|директор/i.test(l)?5:6;
     const held=inYear.sort((a,b)=>rank(a.label)-rank(b.label)||a.p.name.localeCompare(b.p.name,'sr')).slice(0,40);
-    const officeList=held.map(x=>`<li><a href="#/osoba/${esc(x.p.id)}">${esc(x.p.name)}</a><span>${esc(x.label)}</span><small>${esc(String(x.t.date))} – ${x.t.endDate?esc(String(x.t.endDate)):'крај није наведен'}</small></li>`).join('');
+    const officeList=held.map(x=>`<li><a href="#/osoba/${esc(x.p.id)}">${esc(x.p.name)}</a><span>${esc(x.label)}</span><small>${esc(String(x.t.date))} – ${termEndHTML(x)}</small></li>`).join('');
     const yearEvents=events.filter(x=>x.y===year).sort((a,b)=>String(a.e.date).localeCompare(String(b.e.date)));
     const newCases=new Set(D.cases.filter(c=>{const d=(c.events||[]).map(e=>String(e.date||'')).filter(Boolean).sort()[0];return d&&d.slice(0,4)===year;}).map(c=>c.id));
     const eventRows=yearEvents.map(({c,e,i})=>{const day=lo(e.date);
-      const office=(c.participants||[]).flatMap(pt=>heldAt(pt.id,day).map(x=>`<a href="#/osoba/${esc(x.p.id)}">${esc(x.p.name)}</a> (${esc(x.label)}${x.open?', крај није наведен':''})`));
+      const office=(c.participants||[]).flatMap(pt=>heldAt(pt.id,day,String(e.date)).map(x=>`<a href="#/osoba/${esc(x.p.id)}">${esc(x.p.name)}</a> (${esc(x.label)}${x.officeEvidence?', извор потврђује функцију тог дана; тачан крај није утврђен':x.open?', крај није наведен':''})`));
       const n=(e.sourceIds||[]).length;
       return `<li class="years-event"><time>${esc(String(e.date))}</time><div><a class="years-case" href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a>${newCases.has(c.id)&&i===0?'<b class="years-new">нов предмет</b>':''}${e.scheduled?'<b class="years-new">заказано</b>':''}<p>${esc(e.text||'')}</p><small>${n} ${n===1?'извор':'извора'}${office.length?` · учесници предмета који су тада имали јавну функцију: ${[...new Set(office)].slice(0,4).join(', ')}`:''}</small></div></li>`;}).join('');
     const stats=[[yearEvents.length,'датираних записа'],[new Set(yearEvents.map(x=>x.c.id)).size,'предмета у којима се нешто десило'],[newCases.size,'предмета који почињу те године'],[inYear.length,'забележених функција те године']];
-    return shell(`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
+    return shell(`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.${inYear.some(x=>x.officeEvidence)?' Када је познат само месец, он не доказује функцију на одређени дан.':''}</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
   }
   // veza:start
   let vezaGraphCache=null;
@@ -4588,16 +4604,17 @@
     const today=new Date().toISOString().slice(0,10),thisYear=+today.slice(0,4);
     const shared=D.cases.filter(c=>{const ids=new Set((c.participants||[]).map(p=>p.id));return ids.has(a)&&ids.has(b);});
     const evs=shared.flatMap(c=>(c.events||[]).map((e,i)=>({c,e,i}))).filter(x=>/^\d{4}/.test(String(x.e.date||''))&&!x.e.scheduled&&String(x.e.date)<=today).sort((x,y)=>String(x.e.date).localeCompare(String(y.e.date)));
-    const ys=[...terms.flatMap(t=>[+t.from.slice(0,4),+(t.to||t.from).slice(0,4)]),...evs.map(x=>+String(x.e.date).slice(0,4))].filter(y=>y>=1990&&y<=thisYear);
+    const ys=[...terms.flatMap(t=>[+t.from.slice(0,4),+termThroughYear(t)]),...evs.map(x=>+String(x.e.date).slice(0,4))].filter(y=>y>=1990&&y<=thisYear);
     if(!ys.length)return '';
     const from=Math.max(Math.min(...ys),thisYear-30),years=[];for(let y=from;y<=thisYear;y++)years.push(String(y));
-    const held=(id,y)=>terms.filter(t=>t.p.id===id&&t.to&&t.from<=y+'-12-31'&&t.to>=y+'-01-01');
-    const row=(id,name)=>`<div class="vt-row"><span class="vt-name">${esc(name)}</span><div class="vt-cells">${years.map(y=>{const h=held(id,y);return `<a href="#/godine/${y}" class="${h.length?'held':''}" title="${esc(y+': '+(h.map(t=>t.label).join('; ')||'нема уписане функције'))}"><i></i></a>`;}).join('')}</div></div>`;
+    const held=(id,y)=>terms.filter(t=>t.p.id===id&&termInYear(t,y));
+    const row=(id,name)=>`<div class="vt-row"><span class="vt-name">${esc(name)}</span><div class="vt-cells">${years.map(y=>{const h=held(id,y);return `<a href="#/godine/${y}" class="${h.length?'held':''}" title="${esc(y+': '+(h.map(t=>termYearLabel(t,y)).join('; ')||'нема уписане функције'))}"><i></i></a>`;}).join('')}</div></div>`;
     const evYears={};evs.forEach(x=>{const y=String(x.e.date).slice(0,4);evYears[y]=(evYears[y]||0)+1;});
     const caseRow=shared.length?`<div class="vt-row"><span class="vt-name">Заједнички предмети</span><div class="vt-cells">${years.map(y=>`<a href="#/godine/${y}" class="${evYears[y]?'ev':''}" title="${esc(y+': '+(evYears[y]?evYears[y]+' датираних записа':'нема записа'))}"><b>${evYears[y]?'•':''}</b></a>`).join('')}</div></div>`:'';
     const axis=`<div class="vt-row vt-axis"><span class="vt-name"></span><div class="vt-cells">${years.map(y=>`<span>${((+y%5===0&&+years[years.length-1]-+y>=3)||y===years[0]||y===years[years.length-1])?y.slice(2):''}</span>`).join('')}</div></div>`;
     const both=years.filter(y=>held(a,y).length&&held(b,y).length);
-    const bothList=both.length?`<p class="vt-both"><strong>Истовремено на уписаним функцијама:</strong> ${both.length} ${both.length%10>=2&&both.length%10<=4&&(both.length%100<12||both.length%100>14)?'године':'година'}${both.length>1?`, између ${esc(both[0])}. и ${esc(both[both.length-1])}`:` (${esc(both[0])})`}. То је податак о две хронологије, не доказ везе.</p>`:'';
+    const monthOverlap=both.some(y=>[...held(a,y),...held(b,y)].some(t=>t.officeEvidence));
+    const bothList=both.length?`<p class="vt-both"><strong>${monthOverlap?'Уписане функције у истој години:':'Истовремено на уписаним функцијама:'}</strong> ${both.length} ${both.length%10>=2&&both.length%10<=4&&(both.length%100<12||both.length%100>14)?'године':'година'}${both.length>1?`, између ${esc(both[0])}. и ${esc(both[both.length-1])}`:` (${esc(both[0])})`}.${monthOverlap?' Иста година не доказује да су функције обављане истог дана.':''} То је податак о две хронологије, не доказ везе.</p>`:'';
     const evList=evs.length?`<ol class="vt-events">${evs.slice(-8).reverse().map(({c,e,i})=>`<li><time>${esc(String(e.date))}</time> <a href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a><span>${esc(String(e.text||'').slice(0,180))}${String(e.text||'').length>180?'…':''}</span></li>`).join('')}</ol>${evs.length>8?`<p class="veza-more">Приказано је последњих 8 од ${evs.length} датираних записа у заједничким предметима.</p>`:''}`:'';
     return `<section class="veza-timeline"><h3>Кроз године</h3><p class="veza-note">Злато значи јавну функцију уписану уз профил, са извором; тачка значи датиран запис у предмету у коме се јављају оба актера. Клик на годину води на „Године моћи“.</p>${row(a,vezaName(a))}${row(b,vezaName(b))}${caseRow}${axis}${bothList}${evList}</section>`;
   }

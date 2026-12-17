@@ -164,7 +164,12 @@
       {region:'RS21/08', no:4, tuple:JSON.stringify(['70637',4,'ШКОЛСКИ ОБЈЕКАТ ОШ "МИЋА СТАНОЈЛОВИЋ"',111,69,67,2,[42,6,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],'']),
       url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/385/6ae79f27609a4/@%D0%9F%D0%904_60849f75782d4d53fb73e4dfab971e45.pdf"},
       {region:'RS21/08', no:26, tuple:JSON.stringify(['70637',26,'ШКОЛСКИ ОБЈЕКАТ ОШ "МИЋА СТАНОЈЛОВИЋ"',183,106,105,1,[64,0,40,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0],'']),
-      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/331/6ae79cd229904/@%D0%9F%D0%9026_9609833361900f7503d4d5e23ba4a353.pdf"}],
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/331/6ae79cd229904/@%D0%9F%D0%9026_9609833361900f7503d4d5e23ba4a353.pdf"},
+      // NP2026, 2026-11-01: both official reruns verified; the archive has no per-row vote date.
+      {region:'RS21/08', no:14, tuple:JSON.stringify(["70637",14,"ОШ \"МИЋА СТАНОЈЛОВИЋ\" - ИЗДВОЈЕНО ОДЕЉЕЊЕ",145,76,76,0,[44,1,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+        url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/301/6ae79a8b88d2a/%40%D0%9F%D0%9014_9c546d8719a05b959ff6564e65958787.pdf"},
+      {region:'RS21/08', no:32, tuple:JSON.stringify(["70637",32,"ШКОЛСКИ ОБЈЕКАТ ОШ \"МИЋА СТАНОЈЛОВИЋ\"",176,121,118,3,[60,4,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+        url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/256/6ae7986d528ec/%40%D0%9F%D0%9032_5c720956219b92734ca3a375e9f3caab.pdf"}],
     '70947': [{region:'RS22/11', no:3, tuple:JSON.stringify(['70947',3,'ОСНОВНА ШКОЛА',449,115,115,0,
       [66,13,35,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],'']),
       url:'https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/451/6ae7a34be0a72/@zapisnik%20bm%203%20beranje%20ponovno_b31d22cb26af4cc13cc4722722fc9868.pdf'}],
@@ -602,6 +607,16 @@
         if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
             rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '79022')) {
           append(supplementHost, 'h4', 'Град Ниш — извори за 2022.');
+          // Section I of the signed city decision, in order. This check never reassigns awards or amounts.
+          const amounts = [250000, 180000, 200000, 1800000, 15100000, 450000, 120000, 150000, 250000, 450000,
+            1200000, 450000, 1650000, 19000000, 900000, 16000000, 200000, 200000, 400000, 200000,
+            150000, 13200000, 150000, 4000000, 1620000, 1200000, 200000, 800000, 800000, 800000,
+            1400000, 200000, 230000, 250000, 200000, 200000, 250000, 200000];
+          if (detail.version === 1 && detail.grants === 'medijski-konkursi' && rows.length === amounts.length &&
+              rows.every((row, i) => row[5] === amounts[i])) {
+            const note = append(supplementHost, 'p', 'Коначно потписано решење Града Ниша 665-98-1/2022-07 од 13. јуна 2022. (одељак I, стр. 1–3) одобрава 38 додела у укупном номиналном износу од 85.000.000 дин. Број и редослед износа поклапају се са архивским снимком. Ово нису додатне доделе. Решење не потврђује матичне бројеве подносилаца.');
+            note.dataset.grantReview = 'nis-2022-signed-award';
+          }
           append(supplementHost, 'p', 'Решење документује доделе на конкурсу. Завршни рачун приказује збирно извршење програма за цео град. Износи додела нису потврда појединачних исплата.');
           link(append(supplementHost, 'p'), 'Решење о додели од 13. јуна (PDF)', 'https://www.ni.rs/wp-content/uploads/2022/06/Resenje-o-raspodeli-sredstava-javno-informisanje-2022..pdf#page=1', true);
           link(append(supplementHost, 'p'), 'Завршни рачун — извршење програма (ZIP)', 'https://www.ni.rs/wp-content/uploads/2023/07/budzet.zip', true);
