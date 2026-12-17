@@ -143,22 +143,24 @@
   }
 
   const REVIEW = {checked: 'Проверено', explained: 'Објашњено', dismissed: 'Одбачено'};
-  const reviewKey = (profileId, c) => `${profileId}:${c.kind}:${c.date}`;
-  /* an editor's review of one question: {profileId, kind, date, status, note, reviewedAt} */
-  function reviewFor(reviews, profileId, c) {
+  const reviewKey = (profileId, c) => JSON.stringify([String(profileId), c.kind, c.date, c.reports.map(String), c.title, c.detail]);
+  /* an editor's review of one question: {profileId, kind, date, reports, title, detail, status, reviewedAt} */
+  function reviewFor(reviews, profileId, c, findings) {
     const map = reviews && typeof reviews === 'object' ? (reviews.byKey || reviews) : null;
-    const r = map && map[reviewKey(profileId, c)];
+    const key = reviewKey(profileId, c);
+    const r = map && map[key];
+    if (r && findings.filter(f => reviewKey(profileId, f) === key).length !== 1) return null;
     return r && REVIEW[r.status] ? r : null;
   }
   function reviewBadge(r) {
     if (!r) return '<small>· чека уредничку проверу</small>';
-    return `<small class="adv-reviewed">· ${esc(REVIEW[r.status])} ${esc(day(r.reviewedAt))}</small>${r.note ? `<p class="adv-review-note">Белешка уредника: ${esc(r.note)}</p>` : ''}`;
+    return `<small class="adv-reviewed">· ${esc(REVIEW[r.status])} ${esc(day(r.reviewedAt))}</small>`;
   }
   function checksSection(record, opts) {
     const list = checks(record, opts);
     const intro = '<p class="adv-note">Свака ставка је питање за проверу које рачунар издваја из бројева у пријавама. Није доказ незаконитог стицања, пропуста ни кривице. Док уредник не провери, ставка чека уредничку проверу.</p>';
     if (!list.length) return `<section class="adv-checks"><h3>Нелогичности за проверу</h3>${intro}<p>Правила нису издвојила ниједно питање за овај профил.</p></section>`;
-    const items = list.map(c => `<li class="adv-check adv-${esc(c.kind)}"><strong>${esc(c.title)}</strong> ${reviewBadge(reviewFor(opts.reviews, String(record?.id || ''), c))}<p>${esc(c.detail)}</p>` +
+    const items = list.map(c => `<li class="adv-check adv-${esc(c.kind)}"><strong>${esc(c.title)}</strong> ${reviewBadge(reviewFor(opts.reviews, String(record?.id || ''), c, list))}<p>${esc(c.detail)}</p>` +
       (c.reports.length ? `<small>Пријаве: ${c.reports.map(id => `<a href="${esc(opts.base)}/prijava/${esc(id)}">${esc(id)}</a>`).join(' · ')}</small>` : '') + '</li>').join('');
     return `<section class="adv-checks"><h3>Нелогичности за проверу (${list.length})</h3>${intro}<ol>${items}</ol><p><a href="#/registar-imovine/nelogicnosti">Сва питања за проверу у регистру →</a></p>` +
       '<details><summary>Како се рачуна</summary><ul><li>Скок: између две узастопне пријаве површина објеката или земљишта порасте бар 100 m² и бар 50%, или број непокретности порасте бар за два.</li>' +
@@ -166,7 +168,7 @@
       '<li>Раст уз низак приход: од прве до последње пријаве (бар три пријаве, бар три године) површина објеката или земљишта се бар удвостручи и порасте бар 200 m², а просечан пријављени годишњи приход је испод 1,5 мил. RSD.</li><li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
   }
 
-  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf, links = null, reviews = null} = {}) {
+  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf, links = null, reviews = null, articles = null} = {}) {
     const reports = ordered(record), latest = reports[reports.length - 1];
     if (!latest) return '<section class="asset-full"><p>Регистар не приказује ниједну пријаву за овај профил.</p></section>';
     const first = reports[0];
@@ -176,7 +178,7 @@
     const selected = record.selectedReportId && record.selectedReportId !== latest.id ? reports.find(r => r.id === record.selectedReportId) : latest;
     return `<section class="asset-full"><h3>Имовинске пријаве</h3><p class="adv-meta">${reports.length} ${plural(reports.length, 'пријава', 'пријаве', 'пријава')}, од ${esc(day(first.filedAt))} до ${esc(day(latest.filedAt))} ` +
       `Подаци су приказ јавног регистра Агенције за спречавање корупције преко огледала регистра; оригинал Агенције није независно проверен. ${link(latest.originalUrl, 'Последња пријава код Агенције')}</p>` +
-      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf, reviews})}${relatedSection(links)}` +
+      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf, reviews})}${relatedSection(links)}${articlesSection(articles)}` +
       `<h3>Пријава ${esc(day(selected?.filedAt))}${selected ? ` · ${esc(filing(selected.filingType))}` : ''}</h3>${declaration(record)}` +
       `<h3>Све пријаве кроз године</h3>${historyTable(record, base)}</section>`;
   }
@@ -218,6 +220,16 @@
     }
     return out.sort((a, b) => (a.via === 'person' ? 0 : 1) - (b.via === 'person' ? 0 : 1) || a.caseTitle.localeCompare(b.caseTitle)).slice(0, 8);
   }
+  /* public archive headlines for an official with a reviewed identity link: title, date, publisher, link only */
+  function articlesSection(a) {
+    if (!a || !Array.isArray(a.rows) || !a.rows.length) return '';
+    const rows = a.rows.filter(r => Array.isArray(r) && /^https:\/\//.test(String(r[3]))).slice(0, 10);
+    if (!rows.length) return '';
+    const items = rows.map(([date, title, publisher, url]) => `<li><a href="${esc(url)}" rel="noopener" target="_blank">${esc(title)}</a> <small>· ${esc(publisher)} · ${esc(day(date))}</small></li>`).join('');
+    const more = a.entityId ? `<p><a href="#/arhiva?akter=${esc(encodeURIComponent(a.entityId))}">Сви чланци у архиви (${esc(fmt(a.total || rows.length))}) →</a></p>` : '';
+    return `<section class="adv-articles"><h3>Чланци о овом функционеру у јавној архиви</h3><p class="adv-note">Чланци о истој особи по уредничкој вези профила и записа у Досијеу, не по имену. Нису доказ у вези са питањима о имовини.</p><ul>${items}</ul>${more}</section>`;
+  }
+
   function relatedSection(list) {
     if (!list || !list.length) return '';
     const items = list.map(r => `<li><a href="#/slucaj/${esc(r.caseId)}">${esc(r.caseTitle)}</a>${r.status ? ` <small>· ${esc(r.status)}</small>` : ''}<p>${r.via === 'person' ? 'Функционер је учесник у запису предмета' : overlapLabel(r)}: ${esc(r.detail)}</p></li>`).join('');
@@ -231,7 +243,7 @@
     const list = checks(record, opts);
     if (!list.length) return null;
     const links = opts.context ? related(record, opts.context) : [];
-    const reviewed = list.filter(c => reviewFor(opts.reviews, String(record.id), c)).length;
+    const reviewed = list.filter(c => reviewFor(opts.reviews, String(record.id), c, list)).length;
     const top = list.slice().sort((x, y) => WEIGHT[y.kind] - WEIGHT[x.kind] || y.date.localeCompare(x.date))[0];
     const fn = (record.functions || []).filter(f => !f.to).map(f => [f.displayRole || f.role, f.organizationName].filter(Boolean).join(', '))[0] || '';
     return {id: String(record.id), name: String(record.name || ''), role: fn.slice(0, 160), score: list.reduce((n, c) => n + WEIGHT[c.kind], 0), count: list.length,
@@ -269,5 +281,5 @@
       .catch(() => { box.innerHTML = '<p>Листу није било могуће учитати. Профили у регистру су и даље доступни.</p>'; });
   }
 
-  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, related, reviewKey, WEIGHT};
+  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, related, reviewKey, articlesSection, WEIGHT};
 });
