@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-2307.xml</id>
+ <title>Досије: Зоран Пановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-2307.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-2307" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/11b9f46b</id>
+  <title>Функција или улога: Решење Владе од 4. децембра 2026, 24 број 119-11728/2026, тачка I: Поставља се Зоран Пановић за вршиоца дужности директора Завода за социјално осигурање од 13.…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум: 2026-12-13. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/8bdce78b</id>
+  <title>Нов извор: Кадровска решења 138. седнице Владе, 4. децембар 2026.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/ff7e69a1</id>
+  <title>Функција или улога: В.Д. Директора / Завод за социјално осигурање. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2307-zoran-panovic" />
+  <summary type="text">Датум: 2026-03-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/ea425dd3</id>
+  <title>Функција или улога: В.Д. Директора / Завод за социјално осигурање. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2307-zoran-panovic" />
+  <summary type="text">Датум: 2025-03-06. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/9af4832d</id>
+  <title>Функција или улога: В.Д. Директора / Завод за социјално осигурање. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2307-zoran-panovic" />
+  <summary type="text">Датум: 2023-12-08. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/2c58b37e</id>
+  <title>Функција или улога: В.Д. Директора / Завод за социјално осигурање. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2307-zoran-panovic" />
+  <summary type="text">Датум: 2023-09-07. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-2307/649286f4</id>
+  <title>Нов извор: Имовина и функције: Zoran Panović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/2307-zoran-panovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

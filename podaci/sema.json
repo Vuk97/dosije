@@ -198,8 +198,14 @@
     },
     "primeri": {
      "items": {
+      "items": {
+       "type": "string"
+      },
+      "maxItems": 4,
+      "minItems": 4,
       "type": "array"
      },
+     "maxItems": 3,
      "type": "array"
     },
     "recenica": {

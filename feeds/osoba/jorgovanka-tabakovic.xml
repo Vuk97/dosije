@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/jorgovanka-tabakovic.xml</id>
  <title>Досије: Јоргованка Табаковић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-16T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/jorgovanka-tabakovic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/jorgovanka-tabakovic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jorgovanka-tabakovic/8b2a893d</id>
+  <title>Функција или улога: Објављена је одлука РС број 15; Народна скупштина њоме је изабрала Јоргованку Табаковић за гувернерку Народне банке Србије. Одлука не наводи датум почетка трећ…</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/cir/pdf/ostala_akta/14_saziv/RS15-24.pdf" />
+  <summary type="text">Датум: 2024-07-31. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jorgovanka-tabakovic/1f71210c</id>
+  <title>Нов извор: Одлука РС број 15 од 31. јула 2024. о избору гувернера Народне банке Србије</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/upload/archive/files/cir/pdf/ostala_akta/14_saziv/RS15-24.pdf" />
+  <summary type="text">Датум: 2024-07-31. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/jorgovanka-tabakovic/6f796351</id>
   <title>Нов извор: Шта следи за гувернерку Табаковић после пропасти Алта банке</title>

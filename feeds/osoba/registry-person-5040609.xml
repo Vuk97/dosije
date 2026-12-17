@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040609.xml</id>
+ <title>Досије: Марко Јанковић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040609.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5040609" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040609/71588f2e</id>
+  <title>Функција или улога: Решење Владе од 4. децембра 2026, 24 број 119-11734/2026, тачка I: Поставља се Марко Јанковић за вршиоца дужности директора Управе за дуван у Министарству фина…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум: 2026-12-14. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040609/8bdce78b</id>
+  <title>Нов извор: Кадровска решења 138. седнице Владе, 4. децембар 2026.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040609/b6f3c9f7</id>
+  <title>Функција или улога: В.Д. Директора / Министарство финансија - Управа за дуван. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040609-marko-jankovic" />
+  <summary type="text">Датум: 2026-03-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040609/7b65accc</id>
+  <title>Нов извор: Имовина и функције: Marko Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040609-marko-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

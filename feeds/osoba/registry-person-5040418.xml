@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040418.xml</id>
+ <title>Досије: Христина Јовановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-13T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5040418.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5040418" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040418/84dfda5a</id>
+  <title>Функција или улога: Решење Владе од 4. децембра 2026, 24 број 119-11653/2026, тачка I: Поставља се Христина Јовановић за вршиоца дужности директора Службе за управљање кадровима о…</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум: 2026-12-07. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040418/8bdce78b</id>
+  <title>Нов извор: Кадровска решења 138. седнице Владе, 4. децембар 2026.</title>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/extfile/sr/101/310/6/kadrovska_resenja138_2026_cyr.zip" />
+  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040418/0ebe6bd7</id>
+  <title>Функција или улога: В.Д. Директора / Служба за управљање кадровима. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040418-hristina-jovanovic" />
+  <summary type="text">Датум: 2026-03-05. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5040418/d4804c6c</id>
+  <title>Нов извор: Имовина и функције: Hristina Jovanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040418-hristina-jovanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

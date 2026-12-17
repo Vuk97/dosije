@@ -4,9 +4,34 @@
 
 [**Start in English**](https://vuk97.github.io/dosije/en/) · [Open the atlas (Serbian)](https://vuk97.github.io/dosije/) · [Browse cases (Serbian)](https://vuk97.github.io/dosije/share/slucajevi/) · [About the project (Serbian)](https://vuk97.github.io/dosije/share/o-projektu/) · [Methodology (Serbian)](https://vuk97.github.io/dosije/share/metodologija/) · [Српски](#досије)
 
-![The public Dosije homepage, with search and suggested starting points](docs/screenshots/pocetna.jpg)
+![The Dosije homepage: search, headline counts and seven research questions as starting points](docs/pocetna.jpg)
 
-[See the public municipality map screenshot](docs/screenshots/opstine.jpg). Screenshots show a prior public release; [current coverage](https://vuk97.github.io/dosije/en/#coverage) is calculated from the build.
+### What you can do on the site
+
+- **Follow a case over time.** Each case page has a dated timeline, the people and bodies involved with the roles sources give them, the latest documented state, and the sources beside every entry. Follow a case and the site shows what is new since your last visit, or subscribe to its RSS/Atom feed.
+- **Ask how two actors are connected.** [Kako su povezani](https://vuk97.github.io/dosije/#/veza) finds the shortest documented paths between two people or organisations, up to eight steps, and draws them as a diagram where every link names its document. It also shows the articles in which both appear, and says plainly when no direct link is recorded.
+- **See who held power when.** [Godine moći](https://vuk97.github.io/dosije/#/godine) lists, year by year, what happened in the cases and who held the relevant public office at the time. Profiles show offices over time and the closest actors on record.
+- **Run investigative checks.** [Lupa](https://vuk97.github.io/dosije/lupa.html) is a set of twelve research tools over public records: acting officials kept past the legal limit, waves of dismissals, temporary bodies, deadlines that keep slipping, cases with no recorded outcome, cases resting on a single source, actors who connect separate cases, and who led an institution when an event happened. Every trace has a source, a confidence level and a list of what still needs checking. A trace is a lead, not proof.
+- **Read the news of each edition.** [Novo u izdanju](https://vuk97.github.io/dosije/#/novo) lists what a release added and changed.
+- **Download the data.** [Podaci](https://vuk97.github.io/dosije/#/podaci) offers each edition's cases, case events, participants, actors, reviewed relationships, sources and co-mention signals as JSON Lines, with a JSON Schema, a manifest and SHA256SUMS so you can verify the files. Derived metadata is CC BY 4.0; article titles and links stay their publishers'.
+- **Use it anywhere.** Switch between Cyrillic and Latin script, save items to a personal workbench in the browser, read fast static pages for every case and institution without JavaScript, or start from the [English overview](https://vuk97.github.io/dosije/en/).
+
+<table><tr>
+<td><img src="docs/slucaj.jpg" alt="A case page: timeline, latest documented state, participants and their roles, sources"></td>
+<td><img src="docs/veza.jpg" alt="How two actors are connected: documented paths drawn step by step"></td>
+</tr><tr>
+<td><img src="docs/lupa.jpg" alt="Lupa: twelve investigative checks over public records"></td>
+<td><img src="docs/podaci.jpg" alt="Podaci: downloadable datasets with schema and checksums"></td>
+</tr><tr>
+<td><img src="docs/profil.jpg" alt="A person's profile with offices over time and closest actors on record"></td>
+<td><img src="docs/godine.jpg" alt="Years of power: events by year and who held office then"></td>
+</tr></table>
+
+<p align="center"><img src="docs/telefon.jpg" alt="A case page on a phone" width="300"></p>
+
+### How to read it, and its limits
+
+Every claim links a dated public source: registers, audit reports, prosecutors' and court releases, official gazettes and published journalism. A journalistic finding is attributed to its outlet, an allegation to the prosecutor and a decision to the court. Signals such as co-mentions and Lupa traces are labelled as signals with a confidence level; appearing together in an article is not a relationship. Records read with tool assistance are marked as awaiting editorial review. Private individuals are kept to a minimum and are not exported. Coverage is uneven and the editorial archive behind the site is not public; [current coverage](https://vuk97.github.io/dosije/en/#coverage) is calculated at every release. Screenshots show the edition of 17 December 2026.
 
 ### Cite a record
 
@@ -45,14 +70,19 @@ Cite Dosije as an index, then cite the original document for the claim. Include 
 - **Погледајте мапу Србије.** Где се помињу установе из регистра функција и где се дешавају догађаји о којима извештавају медији.
 - **Видите ко се помиње заједно.** Сигнали из чланака показују парове имена која се јављају заједно далеко изнад случаја, са јачином сигнала и чланцима за читање. Сигнал је траг, не утврђена веза.
 - **Проверите извор.** Библиотека извора показује издавача, датум објаве и датум провере.
-- **Читајте без JavaScripta.** Сваки случај и свака институција имају брзу статичну страницу која ради и на спором телефону.
+- **Питајте како су двојица актера повезана.** [Како су повезани](https://vuk97.github.io/dosije/#/veza) налази најкраће документоване путање, до осам корака, и црта их тако да свака веза носи свој документ. Показује и чланке у којима се обоје помињу и јасно каже кад директна веза није забележена.
+- **Видите ко је имао власт кад.** [Године моћи](https://vuk97.github.io/dosije/#/godine) по годинама показују шта се десило у предметима и ко је тада био на функцији.
+- **Покрените истраживачке провере.** [Лупа](https://vuk97.github.io/dosije/lupa.html) има дванаест алата над јавним записима: в.д. стање дуже од законског рока, таласи смена, привремени органи, рокови који клизе, предмети без епилога, предмети на једном извору, актери који спајају различите случајеве. Сваки траг има извор, ниво поузданости и списак онога што треба проверити. Траг није доказ.
+- **Пратите предмет.** Дугме „Прати случај“ показује шта је ново од последње посете, а сваки предмет има и RSS/Atom фид. [Ново у издању](https://vuk97.github.io/dosije/#/novo) показује шта је објава додала.
+- **Преузмите податке.** [Подаци](https://vuk97.github.io/dosije/#/podaci): предмети, догађаји, учесници, актери, прегледане везе, извори и сигнали као JSON Lines, са шемом, манифестом и SHA256SUMS. Изведени метаподаци су под CC BY 4.0.
+- **Читајте без JavaScripta, ћирилицом или латиницом.** Сваки случај и свака институција имају брзу статичну страницу која ради и на спором телефону.
 
 <table><tr>
-<td><img src="docs/slucaj.jpg" alt="Случај у интерактивном Досијеу"></td>
-<td><img src="docs/mreza.jpg" alt="Мрежа јавних односа"></td>
+<td><img src="docs/slucaj.jpg" alt="Страница предмета: хронологија, последње стање, учесници и извори"></td>
+<td><img src="docs/veza.jpg" alt="Како су повезани: документоване путање корак по корак"></td>
 </tr><tr>
+<td><img src="docs/mreza.jpg" alt="Мрежа јавних односа"></td>
 <td><img src="docs/opstine.jpg" alt="Мапа општина"></td>
-<td><img src="docs/stranica-slucaja.jpg" alt="Статична страница случаја"></td>
 </tr></table>
 
 ## Како читати Досије

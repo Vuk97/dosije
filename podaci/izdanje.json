@@ -1,5 +1,5 @@
 {
- "baseSha": "66e4e760b010876c3b0d463867372284e8609bee",
+ "baseSha": "b8e5f3fc79e268196049bb2dc6412bdf61439f24",
  "brojevi": {
   "akteri": 365,
   "izvori": 548,
@@ -40,10 +40,10 @@
    "sha256": "251825abfd0a5599f799663fe7ee16f554fa99f1c3da2a7a990b8ad3e3aa2f79"
   },
   "sema.json": {
-   "bajtova": 4976,
+   "bajtova": 5088,
    "opis": "Шема свих скупова (JSON Schema).",
    "redova": null,
-   "sha256": "e86bcb2974fbcc537ffa06dd6ce328f67fe38731df5d87609ae520e1f84be1c2"
+   "sha256": "44c98ed667ba9fa3a52aa1aac5d9b2e2bfdf50e4aa7c87e620912f9afd7ff4a0"
   },
   "signali.jsonl": {
    "bajtova": 23244,
@@ -64,7 +64,7 @@
    "sha256": "36f964e4eb77157c640e8ca546e1a02072f08456fb787d433c62f86bd5f64391"
   }
  },
- "izdanje": "66e4e760",
+ "izdanje": "b8e5f3fc",
  "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
  "prethodnoIzdanje": null
 }
