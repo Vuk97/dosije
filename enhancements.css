@@ -705,3 +705,5 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .adv-related ul{padding-left:1.1rem;margin:.5rem 0}
 .adv-related li p{margin:.15rem 0 .5rem}
 .adv-linked{margin:.25rem 0}
+.adv-reviewed{color:var(--muted,#667);margin-left:.35em}
+.adv-review-note{margin:.25em 0 0;font-size:.92em;color:var(--muted,#667)}

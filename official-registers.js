@@ -139,6 +139,20 @@
 
   // Separate signed 1 November rerun protocols, not CSV-derived locators.
   const SIGNED_RERUNS = {
+    // NP2026 reruns observed 2026-11-01; each pair of official locators is byte-identical.
+    '80195': [{region:"RS12/03", no:4, tuple:JSON.stringify(["80195",4,"ОШ \"КАРАС КАРОЛИНА\"",500,264,263,1,[134,45,41,1,39,0,1,0,1,0,0,0,0,0,0,0,1,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/361/6ae79e16c03b2/%40%D0%9F%D0%904_34c79ef136bfa7b5d4b44f6709055c23.pdf"}],
+    '70912': [{region:"RS22/11", no:27, tuple:JSON.stringify(["70912",27,"ДОМ КУЛТУРЕ",330,122,120,2,[104,1,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/265/6ae79979931c4/%40%D0%91%D0%9C27%20%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D1%99%D0%B5%D0%BD%D0%B8_b73d4192406aac4d99d0255230b6a2ce.pdf"}],
+    // NP2026 reruns observed 2026-11-01; the archive has no per-row vote date.
+    '71200': [{region:"RS21/13", no:21, tuple:JSON.stringify(["71200",21,"ОШ \"ВУК КАРАЏИЋ\"",579,153,151,2,[129,0,21,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/499/6ae7a7d2655f0/%40PA%2021%20pg_831c2a666285f7e19d81f3d9d1eee7de.pdf"}],
+    '70734': [{region:"RS21/08", no:32, tuple:JSON.stringify(["70734",32,"ОШ \"ПЕТАР ТАСИЋ\" - ХОЛ",1593,644,644,0,[279,4,333,0,0,26,1,1,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/511/6ae7a9baa5797/%40PA32_25a49f50779d2899f61f0cdcb2f67dde.pdf"}],
+    '70998': [{region:"RS22/21", no:12, tuple:JSON.stringify(["70998",12,"ДОМ КУЛТУРЕ",391,132,132,0,[70,10,50,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/220/6ae794e122ba0/%40BN%2012%20-%20ponovljeno%20glasanje_c967971d6f3b8030b64d5c479b4f05d4.pdf"}],
+    '70670': [{region:"RS21/19", no:111, tuple:JSON.stringify(["70670",111,"ОСНОВНА ШКОЛА",611,292,291,1,[118,31,137,0,0,2,2,1,0,0,0,0,0,0,0,0,0,0],""]),
+      url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/439/6ae7a2ce2809d/%40%D0%9F%D0%90%20111%20%D0%A0%D0%93-2_9f6653d39aa9504dd0d55fc57d1fb8e3.pdf"}],
     // NP2026 reruns observed 2026-11-01; the archive has no per-row vote date.
     '80071': [{region:"RS12/01", no:34, tuple:JSON.stringify(["80071",34,"ЗГРАДА БИВШЕ ШКОЛЕ",118,71,69,2,[52,0,11,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0],""]),
       url:"https://www.rik.parlament.gov.rs/extfile/sr/election_results/838/400/6ae7a047aef9e/%40%D0%9F%D0%90-34_b18bfe8e5520f2cfdf35b2b9b664dd62.pdf"}],
