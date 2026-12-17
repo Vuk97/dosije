@@ -199,7 +199,7 @@
         files.push('analysis-signals.js');
     }
     if(route==='slucaj')files.push('case-timeline-view.js');
-    if(route==='registar-imovine'&&/^#\/registar-imovine\/person\//.test(location.hash))files.push('asset-declarations-view.js');
+    if(route==='registar-imovine'&&/^#\/registar-imovine\/(person|nelogicnosti)(\/|$)/.test(location.hash))files.push('asset-declarations-view.js');
     if(route==='slucaj'&&document.querySelector('meta[name="dosije-office-at-time"]')?.content==='1')files.push('scene-office-at-time.js','office-at-time-data.js');
     if(['mediji','osoba','subjekt','slucaj'].includes(route)&&mediaFrequencyEnabled())
       files.push('media-frequency-data.js','media-frequency.js');
@@ -1892,10 +1892,12 @@
     return `<section class="asset-declarations"><h3>Детаљи изабране пријаве.</h3><p>Пријава ${esc(record.selectedReportId)}. Пријављена стопа прихода није доказ стварно примљеног новца. Годишњи приказ може бити прерачун извора; номинална вредност хартија није тржишна вредност или контролни удео.</p>${Object.entries(labels).map(([key,label])=>{const table=record.publicDetailTables[key]||{status:'UNKNOWN'};return `<details ${key==='income'?'open':''}><summary>${label} · ${table.status==='PARSED'?table.rows.length:table.status==='EMPTY_REPORTED'?'извор наводи да нема':'није издвојено'}</summary>${table.status==='PARSED'?`<div class="asset-table-scroll"><table><thead><tr>${table.headers.map(h=>`<th>${esc(headers[h]||h)}</th>`).join('')}</tr></thead><tbody>${table.rows.map(row=>`<tr>${row.map(c=>`<td data-original-source>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:table.status==='EMPTY_REPORTED'?'<p>У овој пријави извор изричито наводи да нема ових ставки.</p>':'<p>Ова табела није издвојена из сачуваног приказа. Непознато није нула.</p>'}</details>`;}).join('')}</section>`;
   }
   function assetRegisterPage(kind=null,id=null,showGraph=false,selectedReport=null){
+    if(kind==='nelogicnosti')return '<p><a href="#/registar-imovine">Цео регистар</a></p><div id="asset-checks-mount"><p role="status">Учитавање листе питања за проверу...</p></div>';
     if(!assetRegisterCatalog&&!assetRegisterError){loadAssetRegister(kind,id);return '<p role="status">Учитавање целог индекса регистра...</p>';}
     if(assetRegisterError)return `<p role="status">${esc(assetRegisterError)}</p>`;
     const catalog=assetRegisterCatalog,progress=assetRegisterProgress;
     const status=`<p class="scope-badge">Индекс: ${catalog.counts.person.toLocaleString('sr-RS')} профила и ${catalog.counts.organization.toLocaleString('sr-RS')} органа. Преузето страница: ${progress?.queue.done||0}. На чекању: ${progress?.queue.pending||0}. Неуспешно: ${progress?.queue.failed||0}. ${progress?.running?'Увоз је активан.':'Увоз тренутно није активан.'}</p><p>Индекс није исто што и обрађена пријава. Имена из URL-а су приближне ознаке; пуно изворно име се чита из преузетог профила. Присуство у регистру не означава неправилност.</p>`;
+    const checksLink='<p><a href="#/registar-imovine/nelogicnosti">Нелогичности у имовинским пријавама: листа питања за проверу →</a></p>';
     const row=id?assetRegisterLookup.get(kind+':'+id):null;
     if(row){
       const record=assetRegisterRecords.get(kind+':'+id);
@@ -1923,7 +1925,7 @@
     const query=normalize(assetRegisterQuery),matches=catalog.records.filter(r=>!query||normalize(r.label+' '+r.id).includes(query));
     const pages=Math.max(1,Math.ceil(matches.length/50));assetRegisterPageNumber=Math.min(assetRegisterPageNumber,pages-1);
     const cards=matches.slice(assetRegisterPageNumber*50,assetRegisterPageNumber*50+50).map(r=>`<article class="asset-person"><a href="#/registar-imovine/${r.kind}/${esc(r.id)}">${esc(r.label)}</a><small> · ${r.kind==='person'?'Профил функционера':'Орган или организација'} · број ${esc(r.id)}</small>${r.entityId?` · <a href="#/osoba/${esc(r.entityId)}">Повезани досије</a>`:''}</article>`).join('');
-    return status+`<form id="asset-register-search"><label>Претрага свих профила и органа <input name="query" value="${esc(assetRegisterQuery)}" placeholder="Име, назив или број у регистру"></label><button type="submit">Претражи</button></form><p>Резултата: ${matches.length.toLocaleString('sr-RS')} · страна ${assetRegisterPageNumber+1} од ${pages}</p>${cards}<button data-action="asset-register-prev" ${assetRegisterPageNumber===0?'disabled':''}>Претходна</button> <button data-action="asset-register-next" ${assetRegisterPageNumber+1>=pages?'disabled':''}>Следећа</button>`;
+    return status+checksLink+`<form id="asset-register-search"><label>Претрага свих профила и органа <input name="query" value="${esc(assetRegisterQuery)}" placeholder="Име, назив или број у регистру"></label><button type="submit">Претражи</button></form><p>Резултата: ${matches.length.toLocaleString('sr-RS')} · страна ${assetRegisterPageNumber+1} од ${pages}</p>${cards}<button data-action="asset-register-prev" ${assetRegisterPageNumber===0?'disabled':''}>Претходна</button> <button data-action="asset-register-next" ${assetRegisterPageNumber+1>=pages?'disabled':''}>Следећа</button>`;
   }
   function assetDeclarationSection(id=null) {
     const entityLink=ident=>`<a href="${entityRoute(E.get(ident))}">${esc(E.get(ident).name)}</a>`;
@@ -5762,6 +5764,7 @@
     if(route==='veze-kroz-vreme')window.DOSIJE_TIES_TIMELINE_VIEW?.bind(app);
     if(route==='veza')bindVezaPicker();
     if(route==='slucaj'&&id)window.DOSIJE_CASE_TIMELINE_VIEW?.mount(app,{caseId:id,localize});
+    if(route==='registar-imovine'&&id==='nelogicnosti')window.DOSIJE_ASSET_DECLARATIONS_VIEW?.mountList(app,{localize});
     if(route==='pokrivenost'&&corpusCoverageEnabled())window.DOSIJE_CORPUS_COVERAGE_VIEW?.bind(app);
     if(['subjekt','izbori','konkursi','opstina'].includes(route)&&officialRegistersEnabled())window.DOSIJE_OFFICIAL_REGISTERS?.bind(app);
     if((route==='mediji'||route==='slucaj')&&mediaFrequencyEnabled())window.DOSIJE_MEDIA_FREQUENCY_VIEW?.bindCaseCoverage?.(app,{caseId:route==='slucaj'?id:'',localize});

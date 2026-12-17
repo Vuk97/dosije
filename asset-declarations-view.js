@@ -19,7 +19,8 @@
     'Prestanak javne funkcije': 'Престанак функције', 'Promene posle prestanka funkcije': 'Промене после престанка', Nepoznat: 'Врста није наведена',
   };
   const filing = value => FILING[value] || value || 'Врста није наведена';
-  const DAY = 86400000;
+  const DAY = 86400000, LOW_INCOME = 1500000;
+  const fmt = n => Number(n).toLocaleString('sr-RS');
   const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / DAY);
   const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
 
@@ -70,6 +71,20 @@
         detail: `${span}: ${missing.join(', ')}, а пријава и даље наводи ${b.propertyCount} непокретности. Проверити оригинал пријаве код Агенције.`});
       if (drops.length) out.push({kind: 'drop', date: b.filedAt, reports: [a.id, b.id], title: 'Ставке нестале између две узастопне пријаве',
         detail: `${span}: ${drops.join(', ')}. Проверити да ли је отуђење наведено и коме је имовина прешла.`});
+    }
+    if (reports.length >= 3) {
+      const a = reports[0], b = reports[reports.length - 1], years = days(a.filedAt, b.filedAt) / 365.25;
+      const incomes = reports.map(r => parseIncome(r.annualIncomeDisplay)).filter(n => n !== null && n > 0);
+      const avg = incomes.length >= 2 ? incomes.reduce((x, y) => x + y, 0) / incomes.length : null;
+      const grew = [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']].filter(([key]) => {
+        const x = parseArea(a[key]) ?? 0, y = parseArea(b[key]);
+        return y !== null && y - x >= 200 && y >= 2 * Math.max(x, 1);
+      });
+      if (years >= 3 && avg !== null && avg < LOW_INCOME && grew.length)
+        out.push({kind: 'long-growth', date: b.filedAt, reports: [a.id, b.id], title: 'Раст имовине уз низак пријављени приход',
+          detail: `${day(a.filedAt)} → ${day(b.filedAt)} (${Math.round(years)} год.): ${grew.map(([key, label]) => `${label} ${a[key] || '-'} → ${b[key]}`).join(', ')}. ` +
+            `Просечан пријављени годишњи приход у ${incomes.length} ${plural(incomes.length, 'пријави', 'пријаве', 'пријава')}: ${fmt(Math.round(avg / 1000) * 1000)} RSD (од ${fmt(Math.min(...incomes))} до ${fmt(Math.max(...incomes))}). ` +
+            'Проверити основ стицања и да ли постоје приходи који се не пријављују у овом делу пријаве (наслеђе, поклон, приходи супружника).'});
     }
     const filed = reports.map(r => r.filedAt);
     const near = (iso, before, after) => filed.some(d => d >= addDays(iso, -before) && d <= addDays(iso, after));
@@ -133,10 +148,10 @@
     if (!list.length) return `<section class="adv-checks"><h3>Нелогичности за проверу</h3>${intro}<p>Правила нису издвојила ниједно питање за овај профил.</p></section>`;
     const items = list.map(c => `<li class="adv-check adv-${esc(c.kind)}"><strong>${esc(c.title)}</strong> <small>· чека уредничку проверу</small><p>${esc(c.detail)}</p>` +
       (c.reports.length ? `<small>Пријаве: ${c.reports.map(id => `<a href="${esc(opts.base)}/prijava/${esc(id)}">${esc(id)}</a>`).join(' · ')}</small>` : '') + '</li>').join('');
-    return `<section class="adv-checks"><h3>Нелогичности за проверу (${list.length})</h3>${intro}<ol>${items}</ol>` +
+    return `<section class="adv-checks"><h3>Нелогичности за проверу (${list.length})</h3>${intro}<ol>${items}</ol><p><a href="#/registar-imovine/nelogicnosti">Сва питања за проверу у регистру →</a></p>` +
       '<details><summary>Како се рачуна</summary><ul><li>Скок: између две узастопне пријаве површина објеката или земљишта порасте бар 100 m² и бар 50%, или број непокретности порасте бар за два.</li>' +
       '<li>Нестале ставке: исти праг у паду.</li><li>Пријава после ступања или престанка: функционер улази у јавну функцију или из ње излази (нема друге активне функције у регистру), а нема пријаве од 30 дана пре до 90 дана после тог датума. Само функције од 2010.</li>' +
-      '<li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
+      '<li>Раст уз низак приход: од прве до последње пријаве (бар три пријаве, бар три године) површина објеката или земљишта се бар удвостручи и порасте бар 200 m², а просечан пријављени годишњи приход је испод 1,5 мил. RSD.</li><li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
   }
 
   function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf} = {}) {
@@ -154,5 +169,43 @@
       `<h3>Све пријаве кроз године</h3>${historyTable(record, base)}</section>`;
   }
 
-  return {render, checks, declaration, parseArea, parseIncome};
+  const KIND = {growth: 'Скок између пријава', 'long-growth': 'Раст уз низак приход', drop: 'Нестале ставке', 'no-area': 'Површина нестала', 'no-entry': 'Нема пријаве при ступању', 'no-exit': 'Нема пријаве при престанку'};
+  const WEIGHT = {'long-growth': 4, growth: 3, drop: 2, 'no-area': 1, 'no-entry': 1, 'no-exit': 1};
+  /* one summary row per profile for the site-wide list */
+  function summarize(record, opts) {
+    const list = checks(record, opts);
+    if (!list.length) return null;
+    const top = list.slice().sort((x, y) => WEIGHT[y.kind] - WEIGHT[x.kind] || y.date.localeCompare(x.date))[0];
+    const fn = (record.functions || []).filter(f => !f.to).map(f => [f.displayRole || f.role, f.organizationName].filter(Boolean).join(', '))[0] || '';
+    return {id: String(record.id), name: String(record.name || ''), role: fn.slice(0, 160), score: list.reduce((n, c) => n + WEIGHT[c.kind], 0), count: list.length,
+      kinds: [...new Set(list.map(c => c.kind))], date: list[0].date, top: {kind: top.kind, title: top.title, detail: top.detail.slice(0, 400)}};
+  }
+  function listPage(index, {kind = 'all', query = '', limit = 100} = {}) {
+    const intro = '<p class="adv-note">Ово је листа питања за проверу, не листа сумњивих. Рачунар издваја бројеве из имовинских пријава који заслужују поглед уредника; није доказ незаконитог стицања, пропуста ни кривице. Све ставке чекају уредничку проверу.</p>';
+    if (!index || !Array.isArray(index.items)) return '<p>Листу није било могуће учитати.</p>';
+    const q = String(query || '').toLowerCase();
+    const items = index.items.filter(i => (kind === 'all' || i.kinds.includes(kind)) && (!q || (i.name + ' ' + i.role).toLowerCase().includes(q)));
+    const counts = Object.entries(index.kinds || {}).map(([k, n]) => `<button type="button" class="adv-kind${k === kind ? ' is-active' : ''}" data-kind="${esc(k)}">${esc(KIND[k] || k)} (${esc(fmt(n))})</button>`).join('');
+    const rows = items.slice(0, limit).map((i, n) => `<li class="adv-check"><strong><a href="#/registar-imovine/person/${esc(i.id)}">${esc(i.name)}</a></strong>${i.role ? ` <small>· ${esc(i.role)}</small>` : ''}` +
+      `<p><span class="adv-pill">${esc(KIND[i.top.kind] || i.top.kind)}</span> ${esc(i.top.detail)}</p><small>${esc(i.count)} ${plural(i.count, 'питање', 'питања', 'питања')} за проверу · ${esc(i.kinds.map(k => KIND[k] || k).join(', '))} · чека уредничку проверу</small></li>`).join('');
+    return `<section class="asset-full asset-checks-list"><h2>Нелогичности у имовинским пријавама</h2>${intro}` +
+      `<p class="adv-meta">${esc(fmt(index.profiles))} профила прегледано, ${esc(fmt(index.withChecks))} има бар једно питање. Стање ${esc(day(index.asOf))} Листа чува до 3.000 профила са највише питања. Подаци: приказ јавног регистра Агенције за спречавање корупције преко огледала регистра.</p>` +
+      `<div class="adv-kinds"><button type="button" class="adv-kind${kind === 'all' ? ' is-active' : ''}" data-kind="all">Све</button>${counts}</div>` +
+      `<label class="adv-search">Тражи по имену или функцији <input type="search" value="${esc(query)}" data-adv-query></label>` +
+      `<p class="adv-meta">Приказано ${esc(fmt(Math.min(limit, items.length)))} од ${esc(fmt(items.length))}, по тежини питања па по датуму.</p><ol>${rows}</ol>` +
+      (items.length > limit ? '<button type="button" class="adv-more" data-adv-more>Прикажи још</button>' : '') + '</section>';
+  }
+  function mountList(app, {fetchImpl = (typeof fetch === 'function' ? fetch : null), localize} = {}) {
+    const box = app && app.querySelector('#asset-checks-mount');
+    if (!box || !fetchImpl) return;
+    const state = {kind: 'all', query: '', limit: 100};
+    const paint = index => { box.innerHTML = listPage(index, state); if (localize) localize(box);
+      box.querySelectorAll('[data-kind]').forEach(b => b.addEventListener('click', () => { state.kind = b.dataset.kind; state.limit = 100; paint(index); }));
+      const input = box.querySelector('[data-adv-query]'); if (input) input.addEventListener('change', () => { state.query = input.value; state.limit = 100; paint(index); });
+      const more = box.querySelector('[data-adv-more]'); if (more) more.addEventListener('click', () => { state.limit += 200; paint(index); }); };
+    fetchImpl('asset-checks-index.json').then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then(paint)
+      .catch(() => { box.innerHTML = '<p>Листу није било могуће учитати. Профили у регистру су и даље доступни.</p>'; });
+  }
+
+  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, WEIGHT};
 });

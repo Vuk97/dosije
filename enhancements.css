@@ -693,3 +693,11 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .adv-check p{margin:.2rem 0}
 .adv-check small{color:var(--muted,#9aa4b2)}
 @media (max-width:520px){.asset-full{padding:.8rem .7rem}.adv-stats{grid-template-columns:repeat(2,1fr)}}
+.adv-kinds{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.adv-kind{border:1px solid var(--line,#2a3140);background:transparent;color:inherit;border-radius:999px;padding:.25rem .7rem;font:inherit;font-size:.85rem;cursor:pointer}
+.adv-kind.is-active{border-color:#d9a441;background:rgba(217,164,65,.15)}
+.adv-search{display:block;margin:.6rem 0}
+.adv-search input{display:block;width:100%;max-width:420px;margin-top:.25rem;padding:.4rem .5rem}
+.adv-pill{display:inline-block;font-size:.75rem;padding:.05rem .45rem;border-radius:6px;background:rgba(217,164,65,.18);margin-right:.3rem}
+.asset-checks-list ol{padding-left:1.4rem}
+.adv-more{margin:.8rem 0;padding:.4rem .9rem;font:inherit;cursor:pointer}

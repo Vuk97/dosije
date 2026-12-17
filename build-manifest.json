@@ -24,12 +24,18 @@
  "officialRegisterFiles": 34,
  "datasetFiles": 12,
  "caseTimelineFiles": 165,
+ "assetChecks": {
+  "written": true,
+  "profiles": 24076,
+  "withChecks": 7663,
+  "kept": 3000
+ },
  "mediaFrequencyFiles": 2,
  "corpusCoverageFiles": 1,
  "routeSliceEntries": 5177,
  "routeSliceFiles": 5179,
  "copiedMB": 744.8,
- "totalMB": 919.5,
+ "totalMB": 921.3,
  "paths": [
   "accessibility.css",
   "actor-chronology-scene.js",
