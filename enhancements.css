@@ -651,3 +651,23 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .datasets-cite{font-family:ui-monospace,monospace;padding:.6rem .8rem;background:rgba(255,255,255,.06);border-radius:6px}.datasets-note{opacity:.85}
 @media (max-width:640px){.datasets-table{display:block;overflow-x:auto}}
 .datasets a{text-decoration:underline;text-underline-offset:2px}.datasets h3{margin-top:1.4rem}.datasets-table th,.datasets-table td{border-bottom-color:rgba(0,0,0,.12)}
+/* Live case timeline (case-timeline-view.js) */
+.case-live-timeline{margin:1.2rem 0;padding:1rem 1.1rem;border:1px solid rgba(214,230,214,.25);border-radius:10px;background:rgba(10,30,28,.55);color:#eef3ea;max-width:100%;box-sizing:border-box}
+.case-live-timeline h2{margin:0 0 .5rem;font-size:1.25rem}
+.case-live-timeline a{color:#f0c77a;text-decoration:underline}
+.clt-last{margin:.2rem 0}.clt-days{margin:.2rem 0 .4rem;color:#f0c77a}.clt-days strong{font-size:1.3rem}
+.clt-note{font-size:.85rem;opacity:.85;margin:.3rem 0}.clt-error{color:#ffd3b0}
+.clt-legend{list-style:none;padding:0;margin:.6rem 0;display:grid;gap:.25rem;font-size:.85rem}
+.clt-legend li{display:flex;gap:.45rem;align-items:baseline}
+.clt-filter{border:0;padding:0;margin:.4rem 0 .7rem;display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.9rem}
+.clt-filter legend{font-weight:600;padding:0;margin-bottom:.2rem;width:100%}
+.clt-axis{list-style:none;margin:0;padding:0 0 0 .4rem;border-left:2px solid rgba(214,230,214,.3)}
+.clt-point{display:flex;gap:.6rem;padding:.35rem 0 .35rem .2rem;margin-left:-.75rem}
+.clt-point[hidden]{display:none}
+.clt-point p{margin:.15rem 0;overflow-wrap:anywhere}.clt-point small{opacity:.9}.clt-source{overflow-wrap:anywhere}
+.clt-dot{flex:0 0 auto;width:.8rem;height:.8rem;margin-top:.25rem;border-radius:50%;background:#9fd3a8;border:2px solid #0f2b28}
+.clt-institutional .clt-dot{background:#f0c77a;border-radius:2px}
+.clt-media-signal .clt-dot{background:transparent;border:2px dashed #b9c7c0}
+.clt-media-signal p{font-style:italic}
+.clt-older summary{cursor:pointer;margin:.2rem 0 .4rem;font-weight:600}
+@media (max-width:480px){.case-live-timeline{padding:.8rem}.clt-filter{flex-direction:column}}
