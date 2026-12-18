@@ -788,7 +788,26 @@
     try{const top=(D.entities||[]).filter(e=>e.type==='person'&&!String(e.id).startsWith('registry-')).map(e=>[(D.cases||[]).filter(c=>(c.participants||[]).some(p=>p.id===e.id)).length,e]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).slice(0,6).map(x=>x[1]);
       outer:for(let i=0;i<top.length;i++)for(let j=i+1;j<top.length;j++){const r=vezaPaths(top[i].id,top[j].id,3,1);if(r.dist>=2){pairEx=ex('#/veza/'+top[i].id+'~'+top[j].id,`${top[i].name} и ${top[j].name}: ${r.dist} корака`);break outer;}}}catch{}
     const conn=`<a href="#/veza"><b aria-hidden="true">${String(+num+1).padStart(2,'0')}</b><span><strong>Како су два актера повезана?</strong><small>Путања између два актера, корак по корак, са извором</small></span>↗</a>`+pairEx;
-    if(tail)tail.insertAdjacentHTML('afterend',years+conn);
+    const q=(n,href,title,sub)=>`<a href="${href}"><b aria-hidden="true">${String(+num+n).padStart(2,'0')}</b><span><strong>${title}</strong><small>${sub}</small></span>↗</a>`;
+    const more=q(2,'#/novo','Шта је ново у овом издању?','Нови догађаји, предмети и извори од прошлог издања')+q(3,'#/pokrivenost','Колико знамо и где су празнине?','Покривеност извора по годинама и мере мисије');
+    if(tail)tail.insertAdjacentHTML('afterend',years+conn+more);
+    homeLiveFigures(box);
+  }
+  /* Live figures from this edition's mission metrics (mission-metrics.json). A missing measure shows nothing, never 0. */
+  function homeLiveFigures(box){
+    if(!box||box.dataset.live||typeof fetch!=='function')return;box.dataset.live='1';
+    fetch('mission-metrics.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(m=>{
+      const M=k=>m&&m.measures&&m.measures[k]||{},has=v=>typeof v==='number'&&Number.isFinite(v),n=v=>Number(v).toLocaleString('sr-RS');
+      const lines={
+        '#/slucajevi':has(M('M4').numerator)&&has(M('M4').denominator)?`${n(M('M4').numerator)} од ${n(M('M4').denominator)} предмета има живу хронологију са извором последњег корака`:'',
+        '#/novo':has(M('M7').value)?(M('M7').value===0?'Најновији чланак у архиви је од дана издања':`Најновији чланак у архиви је ${n(M('M7').value)} ${M('M7').value%10===1&&M('M7').value%100!==11?'дан':'дана'} старији од издања`):'',
+        '#/arhiva':has(M('M2').denominator)?`${n(M('M2').denominator)} записа у архиви`:'',
+        '#/pokrivenost':has(M('M8').numerator)&&has(M('M8').denominator)?`${n(M('M8').numerator)} од ${n(M('M8').denominator)} извора има чланке у свакој години од 2020. до 2026.`:'',
+      };
+      const date=m&&/^\d{4}-\d{2}-\d{2}$/.test(m.generated||'')?m.generated.split('-').reverse().map(Number).join('. ')+'.':'';
+      for(const [href,text] of Object.entries(lines)){if(!text)continue;const a=[...box.children].find(el=>el.getAttribute('href')===href);
+        if(a&&!a.querySelector('.world-live'))a.querySelector('span')?.insertAdjacentHTML('beforeend',`<small class="world-live">${esc(text)}${date?` · издање ${esc(date)}`:''}</small>`);}
+    }).catch(()=>{});
   }
   function enhanceHome() {
     if(!location.hash.replace(/^#\/?/,'').split(/[/?]/)[0])window.DOSIJE_HOME_CORPUS?.mount(app);
