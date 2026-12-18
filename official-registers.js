@@ -250,9 +250,25 @@
     ],
   };
 
+  const VENUE_HOLDS = Object.freeze({
+    '70025': {region: 'RS22/20', stations: [24]},
+    '70416': {region: 'RS22/24', stations: [27, 39]},
+    '70874': {region: 'RS21/18', stations: [81]},
+  });
+
   function stationTable(host, election, row, part, listNo) {
     host.textContent = '';
+    const hold = election.id === 'parlament-2026' && Object.hasOwn(VENUE_HOLDS, row[0]) ? VENUE_HOLDS[row[0]] : null;
+    if (hold && (!part || !Array.isArray(part.stations) || row[2] !== hold.region || part.election !== election.id || part.version !== 1 || part.region !== hold.region)) {
+      append(host, 'p', 'Бирачка места нису учитана. Покушајте поново.');
+      return;
+    }
     const stations = part.stations.filter(station => station[0] === row[0]);
+    if (hold && (stations.some(station => !Array.isArray(station) || station.length !== 9 || !Number.isInteger(station[1]))
+      || hold.stations.some(no => stations.filter(station => station[1] === no).length !== 1))) {
+      append(host, 'p', 'Бирачка места нису учитана. Покушајте поново.');
+      return;
+    }
     const protocols = Object.hasOwn(SIGNED_RERUNS,row[0]) ? SIGNED_RERUNS[row[0]] : [];
     const confirmedReruns = new Map();
     if (election.id === 'parlament-2026' && part.election === election.id && part.version === 1 && part.region === row[2]) {
@@ -271,7 +287,8 @@
     for (const [, no, title, registered, voted, valid, , votes, record] of stations) {
       const line = append(body, 'tr');
       append(line, 'td', String(no));
-      append(line, 'td', title);
+      const withheld = hold !== null && hold.stations.includes(no);
+      append(line, 'td', withheld ? 'Бирачко место' : title);
       append(line, 'td', number(registered));
       append(line, 'td', `${number(voted)} (${share(voted, registered)})`);
       append(line, 'td', number(votes[listNo - 1]));
@@ -282,7 +299,8 @@
         ? `изједначено: листе ${leaders.join(', ')} (${share(votes[first - 1], valid)})`
         : first ? `листа ${first} (${share(votes[first - 1], valid)})` : '–');
       const cell = append(line, 'td');
-      if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true);
+      if (withheld) cell.textContent = '–';
+      else if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true);
       else if (confirmedReruns.has(no)) link(cell, 'Поновљено гласање · PDF', confirmedReruns.get(no), true);
       else cell.textContent = '–';
     }
