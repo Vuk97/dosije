@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-38016.xml</id>
+ <title>Досије: Данијела Кујунџић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-38016.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-38016" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38016/a58c752c</id>
+  <title>Функција или улога: Влада је поставила Данијелу Кујунџић за в.д. секретара Министарства финансија од 22. децембра 2026, на три месеца (решење 24 број 119-11919/2026).</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/prikaz/1014018" />
+  <summary type="text">Датум: 2026-12-10. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38016/a2a8fe39</id>
+  <title>Нов извор: Влада Републике Србије: кадровска решења са седнице 10. децембра 2026.</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/prikaz/1014018" />
+  <summary type="text">Датум: 2026-12-10. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38016/f59d4a25</id>
+  <title>Функција или улога: Члан управног одбора / Агенција за реституцију. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38016-danijela-kujundzic" />
+  <summary type="text">Датум: 2024-08-22. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38016/42aeaaa3</id>
+  <title>Функција или улога: В.д. секретара / Министарство финансија. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38016-danijela-kujundzic" />
+  <summary type="text">Датум: 2024-06-13. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-38016/32d9fd20</id>
+  <title>Нов извор: Имовина и функције: Danijela Kujundžić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/38016-danijela-kujundzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

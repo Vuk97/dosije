@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-53300.xml</id>
+ <title>Досије: Ђорђе Николић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-18T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-53300.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-53300" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53300/a2a8fe39</id>
+  <title>Нов извор: Влада Републике Србије: кадровска решења са седнице 10. децембра 2026.</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/prikaz/1014018" />
+  <summary type="text">Датум: 2026-12-10. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53300/68211953</id>
+  <title>Функција или улога: Влада је разрешила Ђорђа Николића дужности председника Управног одбора Института за технологију нуклеарних и других минералних сировина, на лични захтев (решењ…</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/prikaz/1014018" />
+  <summary type="text">Датум: 2026-12-10. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53300/61c80bb2</id>
+  <title>Функција или улога: Одборник / Скупштина Града Бора. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53300-djordje-nikolic" />
+  <summary type="text">Датум: 2026-05-11. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53300/7cd2c357</id>
+  <title>Функција или улога: Председник управног одбора / Институт за технологију нуклеарних и других минералних сировина. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53300-djordje-nikolic" />
+  <summary type="text">Датум: 2026-04-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-53300/bf0d89ab</id>
+  <title>Нов извор: Имовина и функције: Đorđe Nikolić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/53300-djordje-nikolic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>
