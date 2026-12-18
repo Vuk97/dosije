@@ -13,7 +13,7 @@
     try { const url = new URL(String(value)); return ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password ? url.href : ''; }
     catch { return ''; }
   };
-  const labels = {FACT:'Предложена чињеница', ALLEGATION:'Приписани навод', INFERENCE:'Закључак за проверу', HYPOTHESIS:'Хипотеза', DISPUTED:'Оспорен навод'};
+  const labels = {...(window.DOSIJE_CLAIM_LABELS || {ALLEGATION:'Приписани навод', INFERENCE:'Закључак за проверу', HYPOTHESIS:'Хипотеза', DISPUTED:'Оспорени навод'}), FACT:'Предложена чињеница'};
   const question = task => {
     const raw = String(task?.question || '');
     const match = /^(?:Verify or disconfirm this source-bound analytical question: |Verify this specific public professional evidence gap: )([\s\S]*?)(?:\. Read the original cited passages and counterevidence\.| Treat parent assertions as hypotheses\.)/.exec(raw);
