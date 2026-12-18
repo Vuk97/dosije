@@ -80,7 +80,10 @@
     }));
   }
 
-  function mount(app, {caseId, fetchImpl = globalThis.fetch, localize = () => {}} = {}) {
+  /* optional html after the timeline (e.g. case gaps); a failing hook never hides the timeline */
+  function extra(after, doc) { try { return typeof after === 'function' ? String(after(doc) || '') : ''; } catch (e) { return ''; } }
+
+  function mount(app, {caseId, fetchImpl = globalThis.fetch, localize = () => {}, after = null} = {}) {
     if (!app || !caseId || !/^[a-z0-9][a-z0-9-]{0,120}$/.test(caseId)) return null;
     const anchor = app.querySelector('.scene-case-status');
     if (!anchor || app.querySelector('.case-live-timeline')) return null;
@@ -98,7 +101,7 @@
     return Promise.resolve()
       .then(() => fetchImpl(`slucaj-hronologija/${encodeURIComponent(caseId)}.json`))
       .then(response => { if (!response.ok) throw new Error(String(response.status)); return response.json(); })
-      .then(doc => done(doc && doc.case === caseId ? render(doc) : error()), () => done(error()));
+      .then(doc => done(doc && doc.case === caseId ? render(doc) + extra(after, doc) : error() + extra(after, null)), () => done(error() + extra(after, null)));
   }
 
   return {render, error, mount, valid, date};

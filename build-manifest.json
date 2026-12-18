@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 24703,
+ "files": 24704,
  "sharePages": 5184,
  "casePages": 165,
  "subjectPages": 3562,
@@ -27,11 +27,11 @@
  "assetChecks": {
   "written": true,
   "reviews": 0,
-  "articleProfiles": 16,
+  "articleProfiles": 0,
   "profiles": 24076,
-  "withChecks": 7663,
+  "withChecks": 7509,
   "linked": 38,
-  "kept": 3021
+  "kept": 3022
  },
  "mediaFrequencyFiles": 2,
  "corpusCoverageFiles": 1,
@@ -16937,6 +16937,7 @@
   "atlas.html",
   "audit-data.js",
   "audit-summary.js",
+  "case-gaps.js",
   "case-institutional-steps-data.js",
   "case-institutional-steps.js",
   "case-river-data.js",

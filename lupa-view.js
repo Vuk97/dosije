@@ -47,6 +47,33 @@
       && (!needle || fold(`${f.text} ${f.group} ${(f.facts || []).map((x) => x[1]).join(' ')}`).includes(needle)));
   }
 
+  function circleRefs(data, f, row, column) {
+    return (f.rowLinks?.[row] || []).filter(([col]) => col === column)
+      .map(([, label, i]) => [label, f.sources?.includes(i) && safeHref(data.sources[i]?.[2])])
+      .filter(([, href]) => {
+        if (!href || href.includes('\\')) return false;
+        try { const u = new URL(href); return u.protocol === 'https:' && !u.username && !u.password; }
+        catch { return false; }
+      });
+  }
+
+  function circleDownload(data, tool, f) {
+    if (tool.id !== 'krug' || !f.rows?.length) return '';
+    const clean = value => {
+      const text = Array.from(String(value ?? ''), c =>
+        c.length === 1 && /[\ud800-\udfff]/.test(c) ? '\ufffd' : c).join('')
+        .replace(/[\x00-\x1f\x7f-\x9f\u2028\u2029]/g, ' ').replace(/\p{Cf}/gu, '');
+      return /^\s*[=+@-]/.test(text) ? "'"+text : text;
+    };
+    const head = (tool.rowHeadBy || {})[f.regime] || tool.rowHead || [];
+    const rows = f.rows.map((row, index) => {
+      const refs = column => circleRefs(data, f, index, column).map(([label, href]) => label+' — '+href).join(' | ');
+      return [f.group, row[0], row[1], row[2], row[3], [row[4], refs(4)].filter(Boolean).join(' | '), refs(2)];
+    });
+    const text = [['Актер круга', ...head.slice(0, 5), 'Извори везе'], ...rows].map(row => row.map(clean).join('\t')).join('\n');
+    return `<p><a download="krug-aktera.tsv" href="data:text/tab-separated-values;charset=utf-8,${esc(encodeURIComponent(text).replace(/'/g, '%27'))}">Преузми приказане редове и изворе (TSV)</a></p>`;
+  }
+
   function finding(data, tool, f, ctx, state, open) {
     const actors = (f.actors || []).map((i) => data.entities[i]).filter(Boolean)
       .map((e) => `<a class="lupa-actor" href="${esc(ctx.profile)}${encodeURIComponent(e[0])}">${esc(e[1])}</a>`).join('');
@@ -63,10 +90,8 @@
     const rows = (f.rows || []).map((r, ridx) => `<tr>${r.map((cell, cidx) => {
       if (tool.id === 'dogadjaj' && f.regime === 'иста установа' && cidx === 1 && cell === '') return '<td>датум није уписан</td>';
       if (tool.id !== 'krug') return `<td>${esc(srDate(cell) || cell || 'отворено')}</td>`;
-      const refs = (f.rowLinks?.[ridx] || []).filter(([col]) => col === cidx).map(([, label, i]) => {
-        const href = f.sources?.includes(i) && safeHref(data.sources[i]?.[2]);
-        return href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : '';
-      }).filter(Boolean);
+      const refs = circleRefs(data, f, ridx, cidx).map(([label, href]) =>
+        `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`);
       return `<td>${esc(srDate(cell) || cell || (!refs.length && cidx === 4 ? 'нема приказане референце' : ''))}${cell && refs.length ? '<br>' : ''}${refs.join('<br>')}</td>`;
     }).join('')}</tr>`).join('');
     const hidden = f.rowsHidden ? `<p class="lupa-muted">Још ${esc(f.rowsHidden)} записа је у извору.</p>` : '';
@@ -78,7 +103,7 @@
       ${caseLinks ? `<p class="lupa-case-links">Проверите године у хронологијама случајева: ${caseLinks}</p>` : ''}${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
       ${actors ? `<p class="lupa-actors">${actors}</p>` : ''}
       <details${open ? ' open' : ''}><summary>Записи, извор и шта још проверити</summary>
-        ${rows ? `<table class="lupa-rows"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>${hidden}` : ''}
+        ${rows ? `<table class="lupa-rows"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>${hidden}` : ''}${open ? circleDownload(data, tool, f) : ''}
         ${why ? `<h4>Зашто овај ниво поузданости</h4><ul>${why}</ul>` : ''}
         ${next ? `<h4>Шта још проверити</h4><ul>${next}</ul>` : ''}
         ${sources ? `<h4>${tool.id === 'mostovi' ? 'Извор везе између учесника' : 'Извор'}</h4><ul class="lupa-sources">${sources}</ul>` : ''}

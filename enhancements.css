@@ -709,3 +709,10 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .adv-review-note{margin:.25em 0 0;font-size:.92em;color:var(--muted,#667)}
 .adv-articles ul{margin:.4em 0;padding-left:1.1em}
 .adv-articles li{margin:.25em 0}
+.case-gaps{margin:1.2rem 0;padding:1rem 1.1rem;border:1px dashed rgba(240,199,122,.45);border-radius:10px}
+.case-gaps h2{margin:0 0 .4rem;font-size:1.2rem}
+.case-gaps .cg-note{margin:0 0 .6rem;opacity:.85}
+.case-gaps a{color:#f0c77a;text-decoration:underline}
+.case-gaps .cg-list{margin:0;padding-left:1.1rem;display:grid;gap:.55rem}
+.case-gaps .cg-item p{margin:.15rem 0 0}
+.case-gaps .cg-examples{margin:.3rem 0 0;padding-left:1rem;font-size:.92em;opacity:.9}

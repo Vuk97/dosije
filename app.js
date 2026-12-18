@@ -198,7 +198,7 @@
       if(new URLSearchParams(query).get('reviewed')==='visual'||window.DOSIJE_SOURCE_APPROVED_QUESTIONS?.requestId?.(query,{sources:typeof D!=='undefined'?D.sources:[]}))
         files.push('analysis-signals.js');
     }
-    if(route==='slucaj')files.push('case-timeline-view.js');
+    if(route==='slucaj')files.push('case-timeline-view.js','case-gaps.js');
     if(route==='registar-imovine'&&/^#\/registar-imovine\/(person|nelogicnosti)(\/|$)/.test(location.hash))files.push('asset-declarations-view.js','asset-question-reviews.js','asset-articles.js');
     if(route==='slucaj'&&document.querySelector('meta[name="dosije-office-at-time"]')?.content==='1')files.push('scene-office-at-time.js','office-at-time-data.js');
     if(['mediji','osoba','subjekt','slucaj'].includes(route)&&mediaFrequencyEnabled())
@@ -5763,7 +5763,7 @@
     if(route==='arhiva')window.DOSIJE_ARCHIVE_VIEW?.bind(app,{entityRoute,entities:E});
     if(route==='veze-kroz-vreme')window.DOSIJE_TIES_TIMELINE_VIEW?.bind(app);
     if(route==='veza')bindVezaPicker();
-    if(route==='slucaj'&&id)window.DOSIJE_CASE_TIMELINE_VIEW?.mount(app,{caseId:id,localize});
+    if(route==='slucaj'&&id)window.DOSIJE_CASE_TIMELINE_VIEW?.mount(app,{caseId:id,localize,after:doc=>{const G=window.DOSIJE_CASE_GAPS,c=D.cases.find(x=>x.id===id);return G&&c?G.render(G.find(c,doc,{sources:D.sources})):'';}});
     if(route==='registar-imovine'&&id==='nelogicnosti')window.DOSIJE_ASSET_DECLARATIONS_VIEW?.mountList(app,{localize});
     if(route==='pokrivenost'&&corpusCoverageEnabled())window.DOSIJE_CORPUS_COVERAGE_VIEW?.bind(app);
     if(['subjekt','izbori','konkursi','opstina'].includes(route)&&officialRegistersEnabled())window.DOSIJE_OFFICIAL_REGISTERS?.bind(app);

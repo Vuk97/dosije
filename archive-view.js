@@ -26,6 +26,31 @@
   }
   const state = { index: null, rows: null, loading: null, failed: false };
 
+  // A reprinted agency story is one source: same folded title (labels like FOTO or VIDEO dropped,
+  // numbers kept) within one calendar day of the first record. Short generic titles never group.
+  const LABELS = new Set(['foto', 'video', 'audio', 'uzivo', 'intervju', 'galerija', 'dokument', 'mapa', 'anketa', 'blog', 'tv']);
+  function titleKey(title) {
+    const words = fold(title).split(' ').filter(w => w && !LABELS.has(w));
+    const key = words.join(' ');
+    return words.length >= 4 && key.length >= 20 ? key : '';
+  }
+  const dayOf = date => Math.floor(Date.parse(String(date).slice(0, 10) + 'T00:00:00Z') / 864e5);
+  function groupReprints(entries, rowOf = entry => entry) {
+    const order = entries.map((_, i) => i).sort((a, b) => String(rowOf(entries[a])[0]).localeCompare(String(rowOf(entries[b])[0])) || a - b);
+    const open = new Map(), groups = [];
+    for (const i of order) {
+      const row = rowOf(entries[i]), key = titleKey(row[2]), day = dayOf(row[0]);
+      const current = key ? open.get(key) : null;
+      if (current && Number.isFinite(day) && day - current.day <= 1) { current.items.push(i); continue; }
+      const group = { day, items: [i] };
+      if (key) open.set(key, group);
+      groups.push(group);
+    }
+    for (const g of groups) g.at = Math.min(...g.items);
+    groups.sort((a, b) => a.at - b.at);
+    return groups.map(g => ({ lead: entries[g.items[0]], reprints: g.items.slice(1).map(i => entries[i]) }));
+  }
+
   function load() {
     if (state.loading) return state.loading;
     state.loading = fetch('archive/index.json', { cache: 'no-cache' }).then(r => {
@@ -234,8 +259,10 @@
         if (!yearAvailable(form.godina.value)) count.textContent = 'Подаци јавне архиве за ту годину нису доступни у овом издању.';
         if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
         if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
-        list.innerHTML = matches.slice(0, shown).map(({ row }) => {
-          const [date, sourceAt, title, url, actorIdx, kinds] = row;
+        const groups = groupReprints(matches, entry => entry.row);
+        if (groups.length < matches.length && /чланака/.test(count.textContent)) count.textContent += ` Независних објава: ${groups.length.toLocaleString('sr-RS')}; остало су пренете вести.`;
+        list.innerHTML = groups.slice(0, shown).map(({ lead, reprints }) => {
+          const [date, sourceAt, title, url, actorIdx, kinds] = lead.row;
           const actors = actorIdx.slice(0, 6).map(i => {
             const [id, name] = index.actors[i];
             const href = route(id);
@@ -244,9 +271,9 @@
           const labels = kinds.map(k => `<span class="archive-kind">${esc(KIND_LABELS[k] || k)}</span>`).join('');
           return `<li class="archive-row"><div class="archive-meta"><time datetime="${esc(date)}">${esc(date)}</time> · ${esc(index.sources[sourceAt][0])}</div>
             <a class="archive-title" href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(title)}</a>
-            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div></li>`;
+            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div>${reprints.length ? `<details class="archive-reprints"><summary>Први објавио ${esc(index.sources[sourceAt][0])}; пренето у још ${reprints.length.toLocaleString('sr-RS')} ${reprints.length % 10 === 1 && reprints.length % 100 !== 11 ? 'запису' : 'записа'}</summary><ul>${reprints.map(({ row: r }) => `<li><time datetime="${esc(r[0])}">${esc(r[0])}</time> · ${esc(index.sources[r[1]][0])} · <a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer nofollow">${esc(r[2])}</a></li>`).join('')}</ul></details>` : ''}</li>`;
         }).join('') || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
-        more.hidden = matches.length <= shown;
+        more.hidden = groups.length <= shown;
         explainScope();
       }
       let timer;
@@ -271,5 +298,5 @@
 
   // Rows already in memory, for the global search; never starts a download.
   function loaded() { return state.rows && state.index ? { rows: state.rows, sources: state.index.sources } : null; }
-  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load, loaded, sourceSelection };
+  window.DOSIJE_ARCHIVE_VIEW = { shell, bind, fold, load, loaded, sourceSelection, groupReprints, titleKey };
 })();

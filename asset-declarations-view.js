@@ -24,10 +24,21 @@
   const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / DAY);
   const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
 
-  /* "1.230 m²" -> 1230, "99,9 m²" -> 99.9, "-" -> null */
+  /* "1.230 m²" -> 1230, "99,9 m²" -> 99.9, "3,14 ha" -> 31400, "-" -> null. The register shows larger land in hectares. */
   function parseArea(text) {
-    const m = String(text ?? '').match(/^\s*([\d.]+(?:,\d+)?)\s*m²\s*$/);
-    return m ? Number(m[1].replace(/\./g, '').replace(',', '.')) : null;
+    const m = String(text ?? '').match(/^\s*([\d.]+(?:,\d+)?)\s*(m²|ha)\s*$/);
+    return m ? Math.round(Number(m[1].replace(/\./g, '').replace(',', '.')) * (m[2] === 'ha' ? 10000 : 1) * 100) / 100 : null;
+  }
+  /* What the declaration itself says about items it lists for the first time after `since`: 'none' when every item was already
+     listed, 'declared' when each new item is stated as inheritance, gift or restitution, 'other' otherwise. null when the record's
+     item list is not the list of that report or an item has no first-listed date. */
+  const GRATUITOUS = /^(nasledstvo|poklon|restitucija)\b/i;
+  const listedOn = text => { const m = String(text ?? '').match(/^(\d{2})\.(\d{2})\.(\d{4})\.?$/); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; };
+  function newItemsBasis(record, report, since) {
+    const items = Array.isArray(record?.propertyItems) ? record.propertyItems : [];
+    if (!report || !items.length || String(record.selectedReportId ?? '') !== String(report.id) || items.some(p => !listedOn(p?.firstReportedDisplay))) return null;
+    const fresh = items.filter(p => listedOn(p.firstReportedDisplay) > since);
+    return !fresh.length ? 'none' : fresh.every(p => GRATUITOUS.test(String(p.acquisitionDisplay ?? '').trim())) ? 'declared' : 'other';
   }
   /* "3,13 mil. RSD" -> 3130000, "117.631 RSD" -> 117631, "-" -> null */
   function parseIncome(text) {
@@ -65,8 +76,10 @@
       if (pa !== null && pb !== null && pa - pb >= 2) drops.push(`непокретности ${pa} → ${pb}`);
       const span = `${day(a.filedAt)} → ${day(b.filedAt)}`;
       const income = `Годишњи приход по пријавама: ${incomeText(a.annualIncomeDisplay)} → ${incomeText(b.annualIncomeDisplay)}.`;
-      if (parts.length) out.push({kind: 'growth', date: b.filedAt, reports: [a.id, b.id], title: 'Скок имовине између две узастопне пријаве',
-        detail: `${span}: ${parts.join(', ')}. ${income} Проверити основ стицања (куповина, наслеђе, поклон, изградња) у пријави.`});
+      const basis = parts.length ? newItemsBasis(record, b, a.filedAt) : null;
+      if (parts.length && basis !== 'none') out.push({kind: 'growth', date: b.filedAt, reports: [a.id, b.id], title: 'Скок имовине између две узастопне пријаве', ...(basis === 'declared' ? {basis} : {}),
+        detail: `${span}: ${parts.join(', ')}. ${income} ` + (basis === 'declared' ? 'Пријава за све ставке наведене први пут после претходне пријаве као основ наводи наслеђе, поклон или реституцију.'
+          : 'Проверити основ стицања (куповина, наслеђе, поклон, изградња) у пријави.')});
       if (missing.length) out.push({kind: 'no-area', date: b.filedAt, reports: [a.id, b.id], title: 'Површина нестала из приказа',
         detail: `${span}: ${missing.join(', ')}, а пријава и даље наводи ${b.propertyCount} непокретности. Проверити оригинал пријаве код Агенције.`});
       if (drops.length) out.push({kind: 'drop', date: b.filedAt, reports: [a.id, b.id], title: 'Ставке нестале између две узастопне пријаве',
@@ -77,10 +90,13 @@
       const incomes = reports.map(r => parseIncome(r.annualIncomeDisplay)).filter(n => n !== null && n > 0);
       const avg = incomes.length >= 2 ? incomes.reduce((x, y) => x + y, 0) / incomes.length : null;
       const grew = [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']].filter(([key]) => {
-        const x = parseArea(a[key]) ?? 0, y = parseArea(b[key]);
+        const first = parseArea(a[key]), x = first ?? 0, y = parseArea(b[key]);
+        /* a first filing that lists real estate without an area is not a zero to grow from */
+        if (first === null && (count(a.propertyCount) || 0) > 0) return false;
         return y !== null && y - x >= 200 && y >= 2 * Math.max(x, 1);
       });
-      if (years >= 3 && avg !== null && avg < LOW_INCOME && grew.length)
+      /* the declaration answers the question when everything listed since the first filing is inherited, gifted or restituted */
+      if (years >= 3 && avg !== null && avg < LOW_INCOME && grew.length && !['none', 'declared'].includes(newItemsBasis(record, b, a.filedAt)))
         out.push({kind: 'long-growth', date: b.filedAt, reports: [a.id, b.id], title: 'Раст имовине уз низак пријављени приход',
           detail: `${day(a.filedAt)} → ${day(b.filedAt)} (${Math.round(years)} год.): ${grew.map(([key, label]) => `${label} ${a[key] || '-'} → ${b[key]}`).join(', ')}. ` +
             `Просечан пријављени годишњи приход у ${incomes.length} ${plural(incomes.length, 'пријави', 'пријаве', 'пријава')}: ${fmt(Math.round(avg / 1000) * 1000)} RSD (од ${fmt(Math.min(...incomes))} до ${fmt(Math.max(...incomes))}). ` +
@@ -163,12 +179,12 @@
     const items = list.map(c => `<li class="adv-check adv-${esc(c.kind)}"><strong>${esc(c.title)}</strong> ${reviewBadge(reviewFor(opts.reviews, String(record?.id || ''), c, list))}<p>${esc(c.detail)}</p>` +
       (c.reports.length ? `<small>Пријаве: ${c.reports.map(id => `<a href="${esc(opts.base)}/prijava/${esc(id)}">${esc(id)}</a>`).join(' · ')}</small>` : '') + '</li>').join('');
     return `<section class="adv-checks"><h3>Нелогичности за проверу (${list.length})</h3>${intro}<ol>${items}</ol><p><a href="#/registar-imovine/nelogicnosti">Сва питања за проверу у регистру →</a></p>` +
-      '<details><summary>Како се рачуна</summary><ul><li>Скок: између две узастопне пријаве површина објеката или земљишта порасте бар 100 m² и бар 50%, или број непокретности порасте бар за два.</li>' +
+      '<details><summary>Како се рачуна</summary><ul><li>Скок: између две узастопне пријаве површина објеката или земљишта порасте бар 100 m² и бар 50%, или број непокретности порасте бар за два. Површина је збир целих парцела и објеката, без обзира на удео. Када последња пријава за све нове ставке наводи наслеђе, поклон или реституцију, питање то каже и носи најмању тежину; када нема ниједне нове ставке, питања нема.</li>' +
       '<li>Нестале ставке: исти праг у паду.</li><li>Пријава после ступања или престанка: функционер улази у јавну функцију или из ње излази (нема друге активне функције у регистру), а нема пријаве од 30 дана пре до 90 дана после тог датума. Само функције од 2010.</li>' +
-      '<li>Раст уз низак приход: од прве до последње пријаве (бар три пријаве, бар три године) површина објеката или земљишта се бар удвостручи и порасте бар 200 m², а просечан пријављени годишњи приход је испод 1,5 мил. RSD.</li><li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
+      '<li>Раст уз низак приход: од прве до последње пријаве (бар три пријаве, бар три године) површина објеката или земљишта се бар удвостручи и порасте бар 200 m², а просечан пријављени годишњи приход је испод 1,5 мил. RSD. Не рачуна се од прве пријаве која наводи непокретности без површине, ни када последња пријава за све ставке наведене после прве као основ наводи наслеђе, поклон или реституцију.</li><li>Непокретности без површине: последња пријава наводи непокретности без површине.</li><li>Упоређују се само бројеви како их приказ регистра даје. Вредност имовине се не процењује.</li></ul></details></section>';
   }
 
-  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf, links = null, reviews = null, articles = null} = {}) {
+  function render(record, {base = '#/registar-imovine/person/' + (record?.id || ''), asOf, links = null, reviews = null} = {}) {
     const reports = ordered(record), latest = reports[reports.length - 1];
     if (!latest) return '<section class="asset-full"><p>Регистар не приказује ниједну пријаву за овај профил.</p></section>';
     const first = reports[0];
@@ -178,7 +194,7 @@
     const selected = record.selectedReportId && record.selectedReportId !== latest.id ? reports.find(r => r.id === record.selectedReportId) : latest;
     return `<section class="asset-full"><h3>Имовинске пријаве</h3><p class="adv-meta">${reports.length} ${plural(reports.length, 'пријава', 'пријаве', 'пријава')}, од ${esc(day(first.filedAt))} до ${esc(day(latest.filedAt))} ` +
       `Подаци су приказ јавног регистра Агенције за спречавање корупције преко огледала регистра; оригинал Агенције није независно проверен. ${link(latest.originalUrl, 'Последња пријава код Агенције')}</p>` +
-      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf, reviews})}${relatedSection(links)}${articlesSection(articles)}` +
+      `<div class="adv-stats">${growth}</div>${checksSection(record, {base, asOf, reviews})}${relatedSection(links)}` +
       `<h3>Пријава ${esc(day(selected?.filedAt))}${selected ? ` · ${esc(filing(selected.filingType))}` : ''}</h3>${declaration(record)}` +
       `<h3>Све пријаве кроз године</h3>${historyTable(record, base)}</section>`;
   }
@@ -220,16 +236,6 @@
     }
     return out.sort((a, b) => (a.via === 'person' ? 0 : 1) - (b.via === 'person' ? 0 : 1) || a.caseTitle.localeCompare(b.caseTitle)).slice(0, 8);
   }
-  /* public archive headlines for an official with a reviewed identity link: title, date, publisher, link only */
-  function articlesSection(a) {
-    if (!a || !Array.isArray(a.rows) || !a.rows.length) return '';
-    const rows = a.rows.filter(r => Array.isArray(r) && /^https:\/\//.test(String(r[3]))).slice(0, 10);
-    if (!rows.length) return '';
-    const items = rows.map(([date, title, publisher, url]) => `<li><a href="${esc(url)}" rel="noopener" target="_blank">${esc(title)}</a> <small>· ${esc(publisher)} · ${esc(day(date))}</small></li>`).join('');
-    const more = a.entityId ? `<p><a href="#/arhiva?akter=${esc(encodeURIComponent(a.entityId))}">Сви чланци у архиви (${esc(fmt(a.total || rows.length))}) →</a></p>` : '';
-    return `<section class="adv-articles"><h3>Чланци о овом функционеру у јавној архиви</h3><p class="adv-note">Чланци о истој особи по уредничкој вези профила и записа у Досијеу, не по имену. Нису доказ у вези са питањима о имовини.</p><ul>${items}</ul>${more}</section>`;
-  }
-
   function relatedSection(list) {
     if (!list || !list.length) return '';
     const items = list.map(r => `<li><a href="#/slucaj/${esc(r.caseId)}">${esc(r.caseTitle)}</a>${r.status ? ` <small>· ${esc(r.status)}</small>` : ''}<p>${r.via === 'person' ? 'Функционер је учесник у запису предмета' : overlapLabel(r)}: ${esc(r.detail)}</p></li>`).join('');
@@ -238,15 +244,17 @@
 
   const KIND = {growth: 'Скок између пријава', 'long-growth': 'Раст уз низак приход', drop: 'Нестале ставке', 'no-area': 'Површина нестала', 'no-entry': 'Нема пријаве при ступању', 'no-exit': 'Нема пријаве при престанку'};
   const WEIGHT = {'long-growth': 4, growth: 3, drop: 2, 'no-area': 1, 'no-entry': 1, 'no-exit': 1};
+  /* a jump the declaration itself explains as inheritance, gift or restitution ranks with the lightest questions */
+  const weight = c => c.basis === 'declared' ? 1 : WEIGHT[c.kind];
   /* one summary row per profile for the site-wide list */
   function summarize(record, opts = {}) {
     const list = checks(record, opts);
     if (!list.length) return null;
     const links = opts.context ? related(record, opts.context) : [];
     const reviewed = list.filter(c => reviewFor(opts.reviews, String(record.id), c, list)).length;
-    const top = list.slice().sort((x, y) => WEIGHT[y.kind] - WEIGHT[x.kind] || y.date.localeCompare(x.date))[0];
+    const top = list.slice().sort((x, y) => weight(y) - weight(x) || y.date.localeCompare(x.date))[0];
     const fn = (record.functions || []).filter(f => !f.to).map(f => [f.displayRole || f.role, f.organizationName].filter(Boolean).join(', '))[0] || '';
-    return {id: String(record.id), name: String(record.name || ''), role: fn.slice(0, 160), score: list.reduce((n, c) => n + WEIGHT[c.kind], 0), count: list.length,
+    return {id: String(record.id), name: String(record.name || ''), role: fn.slice(0, 160), score: list.reduce((n, c) => n + weight(c), 0), count: list.length,
       kinds: [...new Set(list.map(c => c.kind))], date: list[0].date, top: {kind: top.kind, title: top.title, detail: top.detail.slice(0, 400)},
       reviewed,
       links: links.slice(0, 3).map(r => ({via: r.via, ...(r.overlap ? {overlap: r.overlap} : {}), caseId: String(r.caseId), caseTitle: r.caseTitle.slice(0, 160)}))};
@@ -281,5 +289,5 @@
       .catch(() => { box.innerHTML = '<p>Листу није било могуће учитати. Профили у регистру су и даље доступни.</p>'; });
   }
 
-  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, related, reviewKey, articlesSection, WEIGHT};
+  return {render, checks, declaration, parseArea, parseIncome, summarize, listPage, mountList, related, reviewKey, WEIGHT};
 });

@@ -23,3 +23,7 @@
   .archive-controls input, .archive-controls select { min-width: 0; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .archive-view * { transition: none !important; } }
+.archive-reprints { font-size: .9rem; color: #c9d6d2; }
+.archive-reprints summary { cursor: pointer; }
+.archive-reprints ul { margin: .35rem 0 0; padding-left: 1.1rem; display: grid; gap: .25rem; }
+.archive-reprints a { color: #e7efe9; overflow-wrap: anywhere; }
