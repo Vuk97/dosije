@@ -208,7 +208,9 @@
   const overlapLabel = r => r.overlap === 'day' ? 'Датум догађаја је у периоду функције'
     : r.overlap === 'year' ? 'Исти орган, само контекст по годинама'
     : 'Исти орган, временско преклапање није проверено';
-  function related(record, {cases = [], name = () => '', entityId = null} = {}) {
+  /* Links through an organization alone (the official is not named in the case) stay off the public site until an editor
+     reviews them; only `organizationLinks: true` computes them. */
+  function related(record, {cases = [], name = () => '', entityId = null, organizationLinks = false} = {}) {
     const id = String(record?.id || ''), out = [], seen = new Set();
     const mine = new Set([`registry-person-${id}`, entityId].filter(Boolean));
     const fns = (Array.isArray(record?.functions) ? record.functions : []).filter(f => f && f.organizationId);
@@ -217,6 +219,7 @@
       const title = String(c.title || ''), status = String(c.status?.label || '');
       const self = parts.find(p => mine.has(p.id));
       if (self && !seen.has(c.id)) { seen.add(c.id); out.push({via: 'person', caseId: c.id, caseTitle: title, status, detail: String(self.role || '').slice(0, 200)}); continue; }
+      if (!organizationLinks) continue;
       const dates = (Array.isArray(c.events) ? c.events : []).filter(e => e && !e.scheduled).map(e => String(e.date || '')).filter(d => /^\d{4}/.test(d)).sort();
       const start = dates[0] ? dates[0].slice(0, 4) + '-01-01' : null, end = dates.length ? dates[dates.length - 1].slice(0, 4) + '-12-31' : null;
       let context;
