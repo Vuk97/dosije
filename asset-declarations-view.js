@@ -33,11 +33,20 @@
      listed, 'declared' when each new item is stated as inheritance, gift or restitution, 'other' otherwise. null when the record's
      item list is not the list of that report or an item has no first-listed date. */
   const GRATUITOUS = /^(nasledstvo|poklon|restitucija)\b/i;
-  const listedOn = text => { const m = String(text ?? '').match(/^(\d{2})\.(\d{2})\.(\d{4})\.?$/); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; };
+  const listedOn = text => {
+    const m = String(text ?? '').trim().match(/^(\d{2})\.(\d{2})\.(\d{4})\.?$/);
+    const iso = m ? [m[3], m[2], m[1]].join('-') : '';
+    return m && m[3] !== '0000' && Number.isFinite(Date.parse(iso))
+      && new Date(iso).toISOString().slice(0, 10) === iso ? iso : null;
+  };
   function newItemsBasis(record, report, since) {
     const items = Array.isArray(record?.propertyItems) ? record.propertyItems : [];
-    if (!report || !items.length || String(record.selectedReportId ?? '') !== String(report.id) || items.some(p => !listedOn(p?.firstReportedDisplay))) return null;
-    const fresh = items.filter(p => listedOn(p.firstReportedDisplay) > since);
+    if (!report || !items.length || record.reportStatus !== 'PARSED' || !/^[0-9a-f]{64}$/.test(record.sourceSha256 || '')
+      || String(record.selectedReportId ?? '') !== String(report.id) || report.propertyCount !== items.length
+      || record.reports.filter(r => String(r?.id) === String(report.id)).length !== 1) return null;
+    const dated = items.map(p => listedOn(p?.firstReportedDisplay));
+    if (dated.some(d => !d || d > report.filedAt)) return null;
+    const fresh = items.filter((_, i) => dated[i] > since);
     return !fresh.length ? 'none' : fresh.every(p => GRATUITOUS.test(String(p.acquisitionDisplay ?? '').trim())) ? 'declared' : 'other';
   }
   /* "3,13 mil. RSD" -> 3130000, "117.631 RSD" -> 117631, "-" -> null */
@@ -48,7 +57,11 @@
     m = s.match(/^([\d.]+)\s*RSD$/);
     return m ? Number(m[1].replace(/\./g, '')) : null;
   }
-  const count = value => { const n = Number(value); return Number.isFinite(n) ? n : null; };
+  const count = value => {
+    if (typeof value !== 'number' && !(typeof value === 'string' && /^\d+$/.test(value.trim()))) return null;
+    const n = Number(value);
+    return Number.isSafeInteger(n) && n >= 0 ? n : null;
+  };
   const incomeText = text => (!text || text === '-') ? 'приход није наведен' : String(text).replace('mil.', 'мил.');
   const plural = (n, one, few, many) => { const t = n % 100, u = n % 10; return u === 1 && t !== 11 ? one : u >= 2 && u <= 4 && (t < 12 || t > 14) ? few : many; };
   const day = iso => { const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})$/); return m ? `${Number(m[3])}. ${Number(m[2])}. ${m[1]}.` : String(iso || ''); };
@@ -64,14 +77,14 @@
     for (let i = 1; i < reports.length; i++) {
       const a = reports[i - 1], b = reports[i];
       const parts = [], drops = [], missing = [];
+      const pa = count(a.propertyCount), pb = count(b.propertyCount);
       for (const [key, label] of [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']]) {
         const x = parseArea(a[key]), y = parseArea(b[key]);
-        if (x !== null && y === null && (count(b.propertyCount) || 0) > 0) { missing.push(`${label} ${a[key]} → без површине`); continue; }
+        if (x !== null && y === null && pb > 0) { missing.push(`${label} ${a[key]} → без површине`); continue; }
         const xs = x ?? 0, ys = y ?? 0;
-        if (!(x === null && (count(a.propertyCount) || 0) > 0) && ys - xs >= 100 && ys >= 1.5 * xs) parts.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
+        if ((x !== null || pa === 0) && y !== null && ys - xs >= 100 && ys >= 1.5 * xs) parts.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
         if (y !== null && xs - ys >= 100 && ys <= 0.5 * xs) drops.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
       }
-      const pa = count(a.propertyCount), pb = count(b.propertyCount);
       if (pa !== null && pb !== null && pb - pa >= 2) parts.push(`непокретности ${pa} → ${pb}`);
       if (pa !== null && pb !== null && pa - pb >= 2) drops.push(`непокретности ${pa} → ${pb}`);
       const span = `${day(a.filedAt)} → ${day(b.filedAt)}`;
@@ -92,7 +105,7 @@
       const grew = [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']].filter(([key]) => {
         const first = parseArea(a[key]), x = first ?? 0, y = parseArea(b[key]);
         /* a first filing that lists real estate without an area is not a zero to grow from */
-        if (first === null && (count(a.propertyCount) || 0) > 0) return false;
+        if (first === null && count(a.propertyCount) !== 0) return false;
         return y !== null && y - x >= 200 && y >= 2 * Math.max(x, 1);
       });
       /* the declaration answers the question when everything listed since the first filing is inherited, gifted or restituted */
