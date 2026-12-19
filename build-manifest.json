@@ -37,8 +37,8 @@
  "corpusCoverageFiles": 1,
  "routeSliceEntries": 5177,
  "routeSliceFiles": 5179,
- "copiedMB": 745.0,
- "totalMB": 921.6,
+ "copiedMB": 744.9,
+ "totalMB": 921.5,
  "paths": [
   "accessibility.css",
   "actor-chronology-scene.js",
