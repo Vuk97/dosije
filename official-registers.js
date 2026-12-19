@@ -919,6 +919,7 @@
       'ДРИ, извештај о ревизији (PDF, стр. 75)', 'https://knjazevac.ls.gov.rs/Dokumenti/Izvestaj%20revizora%202022.pdf#page=75', true);
   }
   const reviewedSignedAwardSources = {
+    '70831': ["Mionica", "Потписано решење о додели 642-19/2022 — Мионица (званична страница конкурса)", "https://mionica.rs/lat/preuzimanja/javnipoziv/rhiv/2022/informisanje-2022/resenje-za-javno-informisanje/", [50000, 50000, 100000, 600000, 400000, 50000, 50000, 50000, 50000, 50000, 200000, 50000, 250000, 50000], ["Uvek rado slušani", "Put razvoja", "Srpsko kolo Mionica", "Blaga Mionice - drugi deo, voda, kamen i ljudi", "Mionička panorama", "Mionica - opština po meri građana", "Mionica danas", "Mionica bez straha", "Sprečimo bolesti zavisnosti Mionice", "Domaće iz Mionice", "Mladost u Mionici", "Sve boje mioničke kulture", "Želimo čistu Mionicu", "Zaposli se brzo i lako"]],
     '80322': ['Pećinci', 'Потписано решење о додели 40-53/2022-IV — Пећинци (званична страница конкурса)', 'https://pecinci.org/info/konkursi.135.html', [1450000,1250000,400000,2400000,1130000,800000,570000]],
     '70769': ['Ljig', 'Потписано решење о додели II 453-39/2022 — Љиг (званична страница конкурса)', 'https://ljig.rs/opstina/%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81-%D0%B7%D0%B0-%D1%81%D1%83%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BF%D1%80%D0%BEj%D0%B5%D0%BA%D0%B0%D1%82%D0%B0-%D0%BF%D1%80-2/', [700000,900000,500000,800000,600000]],
     '71102': ['Smederevska Palanka', 'Потписано решење о додели 400-617/2022-02/1 — Смедеревска Паланка (званична страница конкурса)', 'https://www.smederevskapalanka.rs/%D1%98%D0%B0%D0%B2%D0%BD%D0%B5-%D0%BD%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B5-%D0%B8-%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%D0%B8-2/', [2000000,400000,400000,400000,600000,400000,400000,600000,600000,300000]],
@@ -930,10 +931,11 @@
   };
   function exactReviewedSignedAwardSource(detail, rows, code) {
     if (!Object.hasOwn(reviewedSignedAwardSources, code)) return null;
-    const [issuer, title, url, amounts] = reviewedSignedAwardSources[code];
+    const [issuer, title, url, amounts, projectTitles] = reviewedSignedAwardSources[code];
     const awards2022 = rows.filter(row => row[1] === 2022);
     return awards2022.length === amounts.length && awards2022.every((row, i) =>
-      row[5] === amounts[i] && detail.bodies[row[0]]?.[0] === issuer &&
+      row[5] === amounts[i] && (!projectTitles || row[6] === projectTitles[i]) &&
+      detail.bodies[row[0]]?.[0] === issuer &&
       detail.bodies[row[0]]?.[1] === code) ? [[title, url]] : null;
   }
   function showLocalAwardSources(area, code, years, reviewed = null) {
