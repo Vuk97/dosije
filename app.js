@@ -4414,7 +4414,7 @@
 
   // #250: keep year evidence separate from the former office’s unknown legal end.
   function termOfficeEvidence(p,t) {
-    if(p.id!=='aleksandar-vulin'||t.date!=='2022-12-01'||t.endDate!=='2023-11-03'
+    if(p.id!=='aleksandar-vulin'||t.date!=='2022-12-01'||![null,undefined,'2023-11-03'].includes(t.endDate)
         ||t.text!=="Директор Безбедносно-информативне агенције од 1. децембра 2022, према извештају Владе; неопозиву оставку поднео је 3. новембра 2023, према Танјугу"||!["s-067a2a8eb","s-a07f8f4ea","s-cb3a36dc4"].every(id=>t.sourceIds?.includes(id)))return null;
     return {fromYear:'2022',throughYear:'2023',observedMonth:'2023-12',former:true,legalEndDate:null,
       exactDays:['2022-12-01','2023-07-11'],
@@ -4465,6 +4465,9 @@
     for(const p of entities||[]){
       if(p.type!=='person'||String(p.id).startsWith('registry-'))continue;
       for(const t of p.timeline||[]){
+        // This dated disposition is evidence of adoption, not a second appointment.
+        if(p.id==='aleksandar-vulin'&&t.date==='2023-12-07'&&t.sourceIds?.includes('s-7bc4c4fa5')
+            &&t.text==='Влада је усвојила решење о разрешењу директора БИА. Датум ступања на снагу није утврђен.')continue;
         const d=String(t.date||''),c=clause(t);
         if(!/^\d{4}/.test(d)||!OFFICE.test(c)||NOT_HELD.test(c))continue;
         const officeEvidence=termOfficeEvidence(p,t);
