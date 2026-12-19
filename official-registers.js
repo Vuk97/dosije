@@ -737,6 +737,15 @@
             rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '71218')) {
           showLocalAwardSources(supplementHost, '71218', new Set([2022]));
         }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length &&
+            rows.every(row => row[1] === 2022 && detail.bodies[row[0]][1] === '80446')) {
+          showLocalAwardSources(supplementHost, '80446', new Set([2022]));
+        }
+        if (state.year === 2022 && state.body && !state.q.trim() && !state.applicant && !state.outlet && rows.length) {
+          const code = detail.bodies[rows[0][0]][1];
+          const reviewed = exactReviewedSignedAwardSource(detail, rows, code);
+          if (reviewed) showLocalAwardSources(supplementHost, code, new Set([2022]), reviewed);
+        }
       }
     }
     search.addEventListener('input', () => { state.q = search.value; draw(); });
@@ -909,7 +918,25 @@
     link(append(box, 'p', 'Државна ревизорска институција засебно наводи 14.150.000 дин. извршених расхода по решењу 345-18/2022-09 од 24.5.2022. и закљученим уговорима. Извештај не повезује расходе са појединачним архивским редовима. Архивски редови и збирови нису промењени. '),
       'ДРИ, извештај о ревизији (PDF, стр. 75)', 'https://knjazevac.ls.gov.rs/Dokumenti/Izvestaj%20revizora%202022.pdf#page=75', true);
   }
-  function showLocalAwardSources(area, code, years) {
+  const reviewedSignedAwardSources = {
+    '80322': ['Pećinci', 'Потписано решење о додели 40-53/2022-IV — Пећинци (званична страница конкурса)', 'https://pecinci.org/info/konkursi.135.html', [1450000,1250000,400000,2400000,1130000,800000,570000]],
+    '70769': ['Ljig', 'Потписано решење о додели II 453-39/2022 — Љиг (званична страница конкурса)', 'https://ljig.rs/opstina/%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81-%D0%B7%D0%B0-%D1%81%D1%83%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BF%D1%80%D0%BEj%D0%B5%D0%BA%D0%B0%D1%82%D0%B0-%D0%BF%D1%80-2/', [700000,900000,500000,800000,600000]],
+    '71102': ['Smederevska Palanka', 'Потписано решење о додели 400-617/2022-02/1 — Смедеревска Паланка (званична страница конкурса)', 'https://www.smederevskapalanka.rs/%D1%98%D0%B0%D0%B2%D0%BD%D0%B5-%D0%BD%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B5-%D0%B8-%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%D0%B8-2/', [2000000,400000,400000,400000,600000,400000,400000,600000,600000,300000]],
+    '80047': ['Apatin', 'Потписано решење о додели 02-19/2022-II — Апатин (страница конкурса)', 'https://www.soapatin.org/konkursi/konkurs-za-sufinansiranje-projekata-proizvodnje-medijskih-sadrzaja-iz-oblasti-javnog-informisanja-na-teritoriji-opstine-apatin-u-2022-godini_168', [600000,500000,600000,1000000,3300000,1200000,1100000,600000,1000000,500000]],
+    '70866': ['Nova Varoš', 'Потписано решење о додели 653-2/7/2022-01 — Нова Варош (PDF, стр. 2–3)', 'https://www.novavaros.rs/images/M_images/novosti/resenjeoraspodelisredstavasjinf2022.pdf#page=2', [200000,1100000,1100000,400000,150000,50000,600000,800000,100000,300000]],
+    '70777': ['Ljubovija', 'Потписано решење о додели 400-169/2022-04 — Љубовија (PDF, стр. 1–2)', 'https://www.ljubovija.rs/dokumenta/resenje1606.pdf#page=1', [300000,100000,450000,600000,50000,125000,400000,200000,200000,325000,100000,150000]],
+    '70394': ['Veliko Gradište', 'Потписано решење о додели 401-155/8/2022-01-2 — Велико Градиште (PDF, стр. 1)', 'https://velikogradiste.rs/wp-content/uploads/2022/06/resenje-o-raspodeli-sredstava.pdf#page=1', [500000,350000,100000,100000,100000,50000]],
+    '70068': ['Bajina Bašta', 'Потписано решење о додели 06-11/2022-6 — Бајина Башта (PDF, стр. 1–3)', 'https://bajinabasta.rs/wp-content/uploads/2022/05/Javno-informisanje.pdf#page=1', [250000,450000,400000,600000,100000,100000,300000,250000,720000,320000,300000,100000,400000,2500000,100000,460000,500000,500000,150000]],
+  };
+  function exactReviewedSignedAwardSource(detail, rows, code) {
+    if (!Object.hasOwn(reviewedSignedAwardSources, code)) return null;
+    const [issuer, title, url, amounts] = reviewedSignedAwardSources[code];
+    const awards2022 = rows.filter(row => row[1] === 2022);
+    return awards2022.length === amounts.length && awards2022.every((row, i) =>
+      row[5] === amounts[i] && detail.bodies[row[0]]?.[0] === issuer &&
+      detail.bodies[row[0]]?.[1] === code) ? [[title, url]] : null;
+  }
+  function showLocalAwardSources(area, code, years, reviewed = null) {
     if (!years.has(2022)) return;
     const sources = code === '71005' ? [
       ['Решење о додели 642-18/22-01 — Општина Ражањ (PDF, стр. 1–2)', 'https://razanj.ls.gov.rs/media/p0mof5yl/%D1%80%D0%B5%D1%88%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B4%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-2022-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D1%83.pdf#page=1'],
@@ -944,11 +971,17 @@
       ['Решење о додели 401-262/2022-III/07 — Општина Неготин (PDF, стр. 1–2)', 'https://www.negotin.rs/resources/konkursi/2022/konkursi/mediji/Reenje_o_raspodeli-compressed.pdf#page=1'],
     ] : code === '71218' ? [
       ['Решење о додели 06-15-6/2022-01 — Општина Уб (PDF, стр. 1)', 'https://media.readycms.io/aKNp9K8i5OXkLzd/2022/04/27/5%20Re%C5%A1enje%20o%20dodeli%20sredstava%20informisanje%2018%2004%202022%20ST_1651054722.pdf#page=1'],
-    ] : null;
+    ] : code === '80446' ? [
+      ['Службени лист општине Темерин 11/2022 — Решење 06-1/22-58-3-01 (PDF, стр. 7–8)', 'https://temerin.rs/upload/Sluzbeni%20list/sl.%2011%20od%2001.06.2022.pdf#page=7'],
+    ] : reviewed;
     if (!sources) return;
     const box = append(area, 'section', undefined, 'official-source');
     append(box, 'h4', 'Извори за доделе за медије у 2022.');
-    append(box, 'p', code === '71005'
+    append(box, 'p', reviewed
+      ? 'Потписано решење документује доделе, али не потврђује матичне бројеве подносилаца ни појединачне исплате.'
+      : code === '80446'
+      ? 'У службеном листу објављено је коначно решење о додели. Оно не потврђује матичне бројеве подносилаца ни појединачне исплате.'
+      : code === '71005'
       ? 'Решење документује одобрене износе. Наслови пројеката у архиви нису дословно исти као у решењу. Решење не потврђује матичне бројеве подносилаца ни појединачне исплате.'
       : code === '70408'
       ? 'Решење документује доделе. За ставку 4 изрека и образложење наводе различите називе подносиоца. Идентитет није потврђен. Решење не потврђује појединачне исплате.'
@@ -1015,7 +1048,14 @@
         append(line, 'td', total ? number(total[0]) : 'Нема записа');
         append(line, 'td', total ? number(total[1]) : '–');
       }
-      showLocalAwardSources(area, code, years);
+      showLocalAwardSources(area, code, years, exactReviewedSignedAwardSource(detail, mine, code));
+      if (code === '70955' && detail.version === 1 && detail.grants === 'medijski-konkursi' &&
+          !years.has(2022) && mine.every(item => detail.bodies[item[0]]?.[0] === 'Požega' &&
+            detail.bodies[item[0]]?.[1] === code)) {
+        const note = append(area, 'div', undefined, 'official-source');
+        append(note, 'p', 'У архивском снимку нема редова за Пожегу за 2022. Потписано решење 01 020-138/22 од 21. априла 2022. одобрава 12 додела за укупно 8.500.000 дин. То је засебан извор; износи нису додати архивском збиру и решење не потврђује појединачне исплате.');
+        link(append(note, 'p'), 'Документа Општине Пожега — Информисање, Медији 2022', 'https://www.pozega.org.rs/index.php?id_strane=41', true);
+      }
       if (code === '71064') showSvrljigSignedAward(area, detail, mine);
       append(area, 'p', 'Десет подносилаца са највећим номиналним збиром у архивском снимку:');
       const top = append(area, 'ol');

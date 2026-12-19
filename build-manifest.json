@@ -29,7 +29,7 @@
   "reviews": 0,
   "articleProfiles": 0,
   "profiles": 24076,
-  "withChecks": 7514,
+  "withChecks": 7516,
   "linked": 11,
   "kept": 3004
  },
@@ -37,8 +37,8 @@
  "corpusCoverageFiles": 1,
  "routeSliceEntries": 5177,
  "routeSliceFiles": 5179,
- "copiedMB": 744.8,
- "totalMB": 921.4,
+ "copiedMB": 744.9,
+ "totalMB": 921.5,
  "paths": [
   "accessibility.css",
   "actor-chronology-scene.js",

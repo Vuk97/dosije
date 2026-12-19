@@ -25,10 +25,20 @@
   const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
 
   /* "1.230 m²" -> 1230, "99,9 m²" -> 99.9, "3,14 ha" -> 31400, "-" -> null. The register shows larger land in hectares. */
+  const WHOLE = '[0-9]+|[0-9]{1,3}(?:\\.[0-9]{3})+';
+  const DECIMAL = '(?:' + WHOLE + ')(?:,[0-9]+)?';
+  const AREA = new RegExp('^\\s*(' + DECIMAL + ')\\s*(m²|ha)\\s*$');
+  const MILLIONS = new RegExp('^(' + DECIMAL + ')\\s*mil\\.\\s*RSD$');
+  const DINARS = new RegExp('^(' + WHOLE + ')\\s*RSD$');
+  const numberFromDisplay = s => Number(s.replace(/\./g, '').replace(',', '.'));
+  const finite = value => Number.isFinite(value) ? value : null;
   function parseArea(text) {
-    const m = String(text ?? '').match(/^\s*([\d.]+(?:,\d+)?)\s*(m²|ha)\s*$/);
-    return m ? Math.round(Number(m[1].replace(/\./g, '').replace(',', '.')) * (m[2] === 'ha' ? 10000 : 1) * 100) / 100 : null;
+    const m = String(text ?? '').match(AREA);
+    return m ? finite(Math.round(numberFromDisplay(m[1]) * (m[2] === 'ha' ? 10000 : 1) * 100) / 100) : null;
   }
+  const blankArea = value => value == null || (typeof value === 'string' && ['', '-'].includes(value.trim()));
+  const knownZeroArea = (value, properties) => blankArea(value)
+    && (properties === 0 || (typeof properties === 'string' && properties.trim() === '0'));
   /* What the declaration itself says about items it lists for the first time after `since`: 'none' when every item was already
      listed, 'declared' when each new item is stated as inheritance, gift or restitution, 'other' otherwise. null when the record's
      item list is not the list of that report or an item has no first-listed date. */
@@ -49,13 +59,66 @@
     const fresh = items.filter((_, i) => dated[i] > since);
     return !fresh.length ? 'none' : fresh.every(p => GRATUITOUS.test(String(p.acquisitionDisplay ?? '').trim())) ? 'declared' : 'other';
   }
+  const LAND_TYPE = /^(Njiva(?: \/ oranica Njiva)?|Građevinsko zemljište|Ostalo zemljište|Šuma|Voćnjak|Livada|Pašnjak|Vinograd)$/u;
+  const BUILDING_TYPE = /^(Stan(?: dvosoban| garsonjera)?|Kuća(?: porodična)?|Garaža|Poslovni prostor|Vikendica|Pomoćni objekat|Stambeni objekat|Drugi objekat)$/u;
+  const DECLARED_BASIS = /^(nasledstvo|poklon|restitucija)(?:\s*·\s*([0-9]{4}))?$/iu;
+  const isLongAreaGrowth = (before, after) => after !== null && after - before >= 200 && after >= 2 * Math.max(before, 1);
+  const validIso = iso => typeof iso === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(iso)
+    && iso.slice(0, 4) !== '0000' && Number.isFinite(Date.parse(iso))
+    && new Date(iso).toISOString().slice(0, 10) === iso;
+  const basisText = s => s.toLowerCase().trim().split(/\s+/u).join(' ');
+  const exactArea = text => {
+    const m = String(text ?? '').match(AREA);
+    return m ? finite(numberFromDisplay(m[1]) * (m[2] === 'ha' ? 10000 : 1)) : null;
+  };
+
+  // Legacy custody and filing digests need not pin the same bytes. When a
+  // filing-level attestation is supplied, require it to corroborate this report.
+  function filingProofConsistent(record, report) {
+    if (!Object.hasOwn(record, 'selectedReportParse') && !Object.hasOwn(report, 'filingSha256')) return true;
+    const parsed = record.selectedReportParse;
+    const digest = report.filingSha256;
+    return typeof digest === 'string' && /^[a-f0-9]{64}$/.test(digest)
+      && parsed !== null && typeof parsed === 'object' && !Array.isArray(parsed)
+      && Object.keys(parsed).length === 3 && ['reportId', 'filingSha256', 'status'].every(k => Object.hasOwn(parsed, k))
+      && parsed.status === 'PARSED' && parsed.filingSha256 === digest
+      && String(parsed.reportId ?? '') === String(report.id ?? '');
+  }
+
+  function explainedLongArea(record, report, since, key, before) {
+    if (!validIso(since) || !validIso(report.filedAt) || since >= report.filedAt
+      || newItemsBasis(record, report, since) === null || !filingProofConsistent(record, report)) return false;
+    let total = 0, excluded = 0;
+    for (const item of record.propertyItems) {
+      const type = String(item.typeDisplay ?? '').trim();
+      const split = type.indexOf(' udeo ');
+      const label = split < 0 ? type : type.slice(0, split);
+      const detail = split < 0 ? null : type.slice(split + ' udeo '.length);
+      if (detail !== null && !/^[1-9]\d*\/[1-9]\d* · [^·\r\n]+(?:·\s*[0-9]{4})?$/u.test(detail)) return false;
+      const kind = LAND_TYPE.test(label) ? 'landDisplay' : BUILDING_TYPE.test(label) ? 'buildingsDisplay' : null;
+      if (kind === null) return false;
+      if (kind !== key) continue;
+      const basis = String(item.acquisitionDisplay ?? '').trim();
+      if (detail !== null && basisText(detail.slice(detail.indexOf(' · ') + 3)) !== basisText(basis)) return false;
+      const area = exactArea(item.areaDisplay);
+      if (area === null || area <= 0) return false;
+      total += area;
+      const listed = listedOn(item.firstReportedDisplay);
+      const declared = DECLARED_BASIS.exec(basis);
+      if (listed > since && declared && (!declared[2] || (declared[2] >= since.slice(0, 4) && declared[2] <= listed.slice(0, 4)))) excluded += area;
+    }
+    const reported = exactArea(report[key]);
+    return excluded > 0 && reported !== null && Math.abs(total - reported) <= 1e-6
+      && !isLongAreaGrowth(before, reported - excluded);
+  }
+
   /* "3,13 mil. RSD" -> 3130000, "117.631 RSD" -> 117631, "-" -> null */
   function parseIncome(text) {
     const s = String(text ?? '').trim();
-    let m = s.match(/^([\d.]+(?:,\d+)?)\s*mil\.\s*RSD$/);
-    if (m) return Math.round(Number(m[1].replace(/\./g, '').replace(',', '.')) * 1e6);
-    m = s.match(/^([\d.]+)\s*RSD$/);
-    return m ? Number(m[1].replace(/\./g, '')) : null;
+    const million = s.match(MILLIONS);
+    if (million) return finite(Math.round(numberFromDisplay(million[1]) * 1e6));
+    const dinars = s.match(DINARS);
+    return dinars ? finite(numberFromDisplay(dinars[1])) : null;
   }
   const count = value => {
     if (typeof value !== 'number' && !(typeof value === 'string' && /^\d+$/.test(value.trim()))) return null;
@@ -82,7 +145,7 @@
         const x = parseArea(a[key]), y = parseArea(b[key]);
         if (x !== null && y === null && pb > 0) { missing.push(`${label} ${a[key]} → без површине`); continue; }
         const xs = x ?? 0, ys = y ?? 0;
-        if ((x !== null || pa === 0) && y !== null && ys - xs >= 100 && ys >= 1.5 * xs) parts.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
+        if ((x !== null || knownZeroArea(a[key], a.propertyCount)) && y !== null && ys - xs >= 100 && ys >= 1.5 * xs) parts.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
         if (y !== null && xs - ys >= 100 && ys <= 0.5 * xs) drops.push(`${label} ${a[key] || '-'} → ${b[key] || '-'}`);
       }
       if (pa !== null && pb !== null && pb - pa >= 2) parts.push(`непокретности ${pa} → ${pb}`);
@@ -105,11 +168,11 @@
       const grew = [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']].filter(([key]) => {
         const first = parseArea(a[key]), x = first ?? 0, y = parseArea(b[key]);
         /* a first filing that lists real estate without an area is not a zero to grow from */
-        if (first === null && count(a.propertyCount) !== 0) return false;
-        return y !== null && y - x >= 200 && y >= 2 * Math.max(x, 1);
+        if (first === null && !knownZeroArea(a[key], a.propertyCount)) return false;
+        return isLongAreaGrowth(x, y) && !explainedLongArea(record, b, a.filedAt, key, x);
       });
-      /* the declaration answers the question when everything listed since the first filing is inherited, gifted or restituted */
-      if (years >= 3 && avg !== null && avg < LOW_INCOME && grew.length && !['none', 'declared'].includes(newItemsBasis(record, b, a.filedAt)))
+      /* The declaration answers the question only for the growing property kind it explains. */
+      if (years >= 3 && avg !== null && avg < LOW_INCOME && grew.length)
         out.push({kind: 'long-growth', date: b.filedAt, reports: [a.id, b.id], title: 'Раст имовине уз низак пријављени приход',
           detail: `${day(a.filedAt)} → ${day(b.filedAt)} (${Math.round(years)} год.): ${grew.map(([key, label]) => `${label} ${a[key] || '-'} → ${b[key]}`).join(', ')}. ` +
             `Просечан пријављени годишњи приход у ${incomes.length} ${plural(incomes.length, 'пријави', 'пријаве', 'пријава')}: ${fmt(Math.round(avg / 1000) * 1000)} RSD (од ${fmt(Math.min(...incomes))} до ${fmt(Math.max(...incomes))}). ` +
