@@ -15,7 +15,26 @@
   <script src="lupa-view.js"></script>
   <script src="lupa-data.js"></script>
   <script>
-    window.DOSIJE_LUPA_VIEW.mount(document.getElementById('lupa'), window.DOSIJE_LUPA_DATA, window);
+    (function () {
+      // Трагови сваког алата су у свом фајлу (lupa-parts/<алат>.js); приказ чека да сви стигну.
+      var data = window.DOSIJE_LUPA_DATA, ids = (data && Array.isArray(data.parts)) ? data.parts : [], left = ids.length;
+      function mount() {
+        var parts = window.DOSIJE_LUPA_PARTS || {};
+        if (data && Array.isArray(data.tools)) {
+          data.tools.forEach(function (tool) { if (Array.isArray(parts[tool.id])) tool.findings = parts[tool.id]; });
+          delete data.parts;
+        }
+        window.DOSIJE_LUPA_VIEW.mount(document.getElementById('lupa'), data, window);
+      }
+      if (!left) return mount();
+      ids.forEach(function (id) {
+        if (!/^[a-z0-9]+$/.test(id)) { if (--left === 0) mount(); return; }
+        var script = document.createElement('script');
+        script.src = 'lupa-parts/' + id + '.js';
+        script.onload = script.onerror = function () { if (--left === 0) mount(); };
+        document.body.appendChild(script);
+      });
+    })();
   </script>
 </body>
 </html>
