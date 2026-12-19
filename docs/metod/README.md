@@ -1,0 +1,25 @@
+# Metodologija: kako se računa svaka mera i signal
+
+> Javna kopija dokumenta iz uredničkog repozitorijuma Dosijea. Skripte i testovi koje dokument navodi nalaze se u tom repozitorijumu, koji nije javan; ovde su navedeni kao putanje.
+
+Svaka mera i svaki signal na sajtu ima ovde jedan dokument: definiciju u dve rečenice, ulazne fajlove, skriptu koja računa, test koji je čuva, komandu za ponavljanje iz korena repoa, poznate greške, izmerenu preciznost (ako postoji) i šta mera **ne** znači. Opisi su napisani prema kodu; kada se kod promeni, menja se i dokument.
+
+Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja i nivo pouzdanosti su signali za čitanje i proveru, ne tvrdnje o ljudima. Signal nije optužba. Granice rada su u `docs/misija-4.md`.
+
+| Dokument | Šta opisuje |
+| --- | --- |
+| [Pominjanje aktera](pominjanje-aktera.md) | kada se smatra da članak imenuje aktera iz grafa i koje zaštite odbacuju lažne pogotke |
+| [Zajedničko pominjanje i signali povezanosti](zajednicko-pominjanje-i-signali-povezanosti.md) | parovi aktera iz istih članaka i tri vrste signala sa nivoom LOW, MEDIUM, HIGH |
+| [Događaj u medijima](dogadjaj-u-medijima.md) | rečnički tragovi vrste događaja u naslovima i pasusima |
+| [Pokrivenost korpusa](pokrivenost-korpusa.md) | broj zapisa po izvoru i godini i promena od prethodnog snimka |
+| [Učestalost po mediju](ucestalost-po-mediju.md) | udeo analiziranih članaka jednog medija u mesecu koji pominju aktera |
+| [Govornik izjave](govornik-izjave.md) | kome rečenica pripisuje izjavu i koga pominje |
+| [Funkcija u vremenu](funkcija-u-vremenu.md) | ko je bio na rukovodećoj javnoj funkciji na datum događaja predmeta |
+| [Živa hronologija](ziva-hronologija.md) | jedna vremenska osa predmeta, poslednji korak organa i dani bez pomaka |
+| [Ponovljena vest](ponovljena-vest.md) | kako se ista vest iz više medija prikazuje kao jedna stavka |
+| [Mere misije](mere-misije.md) | deset mera M1–M10 iz `scripts/mission_metrics.py` |
+| [Pitanja o imovinskim prijavama](pitanja-o-imovini.md) | pravila koja izdvajaju nelogičnosti u imovinskim prijavama za uredničku proveru |
+
+Veze ka skriptama i testovima proverava `scripts/test_docs_links.py` (`python3 -B scripts/test_docs_links.py`): svaka relativna veza u `docs/**/*.md` mora voditi na postojeći fajl, a svaka putanja `scripts/…`, `harvest/…` i `tools/…` pomenuta u ovom direktorijumu mora postojati.
+
+Izmerena preciznost: nijedna mera još nema objavljenu preciznost (M3 je `null` dok ne postoji `research/precision/rezultat.json`). Delimične ručne revizije postoje u `research/quality/`, sa alatima `scripts/audit_linking.py` i `scripts/audit_attribution.py`, ali njihovi uzorci nisu potpuno označeni.
