@@ -47,6 +47,15 @@
       && (!needle || fold(`${f.text} ${f.group} ${(f.facts || []).map((x) => x[1]).join(' ')}`).includes(needle)));
   }
 
+  // Иста реч из претраге у осталим алатима, да читалац не мора да отвара један по један.
+  function elsewhere(data, tool, state, ctx) {
+    if (!state.q || state.trag) return '';
+    const hits = data.tools.filter((t) => t !== tool && Array.isArray(t.findings))
+      .map((t) => [t, select(t, { q: state.q, nivo: '', organ: '' }).length]).filter(([, n]) => n > 0);
+    if (!hits.length) return '';
+    return `<p class="lupa-elsewhere">Иста реч у другим алатима: ${hits.map(([t, n]) => `<a href="${esc(link(ctx.base, { alat: t.id, q: state.q }, { n: PAGE }))}">${esc(t.title)} (${esc(n)})</a>`).join(', ')}</p>`;
+  }
+
   function circleRefs(data, f, row, column) {
     return (f.rowLinks?.[row] || []).filter(([col]) => col === column)
       .map(([, label, i]) => [label, f.sources?.includes(i) && safeHref(data.sources[i]?.[2])])
@@ -141,6 +150,7 @@
         ${active.length ? `<span class="lupa-active">${esc(active.join(' · '))} <a href="${esc(link(ctx.base, { alat: tool.id }, {}))}">поништи</a></span>` : ''}
       </form>
       <p class="lupa-count" role="status">${esc(chosen.length)} ${tragova(chosen.length)}${tool.omitted ? `. Још ${esc(tool.omitted)} слабијих није у овом издању.` : '.'}</p>
+      ${elsewhere(data, tool, state, ctx)}
       <div class="lupa-findings">${shown.map((f) => finding(data, tool, f, ctx, state, Boolean(state.trag))).join('') || '<p class="lupa-muted">Нема трагова за овај избор.</p>'}</div>
       ${more}
     </section>`;
