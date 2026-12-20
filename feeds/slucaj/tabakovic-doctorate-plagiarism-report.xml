@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
  <id>https://vuk97.github.io/dosije/feeds/slucaj/tabakovic-doctorate-plagiarism-report.xml</id>
- <title>Досије: Докторска дисертација Јоргованке Табаковић: налаз CINS-а о непотписаном преузимању</title>
+ <title>Досије: Докторска дисертација Јоргованке Табаковић: налаз ЦИНС-а о непотписаном преузимању</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
  <updated>2026-12-13T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/tabakovic-doctorate-plagiarism-report.xml" type="application/atom+xml" />
@@ -46,7 +46,7 @@
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/tabakovic-doctorate-plagiarism-report/2a2576a1</id>
-  <title>Нов догађај у предмету: CINS је објавио поређење и свој налаз о више од 20 одсто текста без цитирања.</title>
+  <title>Нов догађај у предмету: ЦИНС је објавио поређење и свој налаз о више од 20 одсто текста без цитирања.</title>
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tabakovic-doctorate-plagiarism-report?dogadjaj=4" />
   <summary type="text">Датум: 2016-12-21. Извор: Центар за истраживачко новинарство Србије (CINS).</summary>

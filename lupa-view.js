@@ -174,7 +174,27 @@
 
   // Преглед: сви алати одједном, са питањем и бројем трагова по нивоу, пре избора једног алата.
   const OVERVIEW = 'pregled';
-  function overviewPanel(data, ctx) {
+  // Иста реч у свим алатима: број трагова по алату и веза која задржава претрагу; алати без погодака у једном реду.
+  function overviewHits(data, state, ctx) {
+    const hits = data.tools.map((t) => [t, Array.isArray(t.findings) ? select(t, { q: state.q, nivo: '', organ: '' }).length : 0]);
+    const found = hits.filter(([, n]) => n > 0), none = hits.filter(([, n]) => n === 0);
+    const total = found.reduce((sum, [, n]) => sum + n, 0);
+    const list = found.map(([t, n]) => `<li><a href="${esc(link(ctx.base, { alat: t.id, q: state.q }, { n: PAGE }))}">${esc(t.title)}</a> <span>${esc(n)} ${tragova(n)}</span></li>`).join('');
+    return `<p class="lupa-count" role="status">${esc(total)} ${tragova(total)} са речју „${esc(state.q)}“ у ${esc(found.length)} од ${esc(hits.length)} алата.</p>
+      ${list ? `<ul class="lupa-overview-hits">${list}</ul>` : ''}
+      ${none.length ? `<p class="lupa-muted lupa-overview-none">Без трагова: ${none.map(([t]) => esc(t.title)).join(', ')}.</p>` : ''}`;
+  }
+
+  function overviewPanel(data, state, ctx) {
+    const form = `<form class="lupa-filter" data-lupa-form="${OVERVIEW}" role="search">
+        <label>Тражи у траговима свих алата <input type="search" name="q" value="${esc(state.q)}" placeholder="реч из трага"></label><button type="submit">Тражи</button>
+        ${state.q ? `<span class="lupa-active">${esc(`текст: ${state.q}`)} <a href="${esc(link(ctx.base, { alat: OVERVIEW }, {}))}">поништи</a></span>` : ''}
+      </form>`;
+    if (state.q) return `<section class="lupa-overview" aria-labelledby="lupa-overview-title">
+      <h2 id="lupa-overview-title">Сви алати</h2>
+      ${form}
+      ${overviewHits(data, state, ctx)}
+    </section>`;
     const cards = data.tools.map((t) => {
       const counts = t.counts || {};
       const total = LEVELS.reduce((sum, l) => sum + (Number(counts[l]) || 0), 0);
@@ -188,6 +208,7 @@
     return `<section class="lupa-overview" aria-labelledby="lupa-overview-title">
       <h2 id="lupa-overview-title">Сви алати</h2>
       <p class="lupa-how">Сваки алат поставља једно питање јавним записима. Бројеви кажу колико трагова алат има на сваком нивоу поузданости; траг је сигнал за проверу.</p>
+      ${form}
       <ul class="lupa-cards">${cards}</ul>
     </section>`;
   }
@@ -217,7 +238,7 @@
       <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
       <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>
       <nav class="lupa-tabs" aria-label="Алати">${tabs}</nav>
-      ${overview ? overviewPanel(data, ctx) : missingEvent ? eventContextNotice(Boolean(tool)) : toolPanel(data, tool, state, ctx)}
+      ${overview ? overviewPanel(data, state, ctx) : missingEvent ? eventContextNotice(Boolean(tool)) : toolPanel(data, tool, state, ctx)}
     </section>`;
   }
 
@@ -237,7 +258,11 @@
       const form = event.target.closest('[data-lupa-form]');
       if (!form) return;
       event.preventDefault();
-      win.location.hash = link('', params(win.location.hash), { q: form.elements.q.value.trim(), trag: '', n: PAGE });
+      const q = form.elements.q.value.trim();
+      // Претрага са прегледа остаје на прегледу, ма шта да је било у адреси.
+      win.location.hash = form.dataset.lupaForm === OVERVIEW
+        ? link('', { alat: OVERVIEW, q }, {})
+        : link('', params(win.location.hash), { q, trag: '', n: PAGE });
     });
     node.addEventListener('click', (event) => {
       const button = event.target.closest && event.target.closest('[data-lupa-export]');

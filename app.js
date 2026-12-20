@@ -465,6 +465,22 @@
   function refreshLupaTraces(shard){
     document.querySelectorAll('[data-lupa-slot]').forEach(slot=>{const id=slot.dataset.lupaSlot;if(lupaShard(id)!==shard)return;const state=lupaTraceState.get(shard),html=state?.status==='ready'?lupaTracesHTML(id,state.part):'';const host=slot.parentElement;if(html)slot.insertAdjacentHTML('afterend',html);slot.remove();if(html&&host)localize(host);});
   }
+  // Претрага: иста реч у траговима Лупе. Веза постоји само ако издање има Лупу (lupa-summary/all.json), провера једном.
+  let lupaSearchState=null;
+  function lupaSearchLinkHTML(query){const q=String(query||'').trim().slice(0,200);return q?`<p class="search-notice search-lupa"><a class="text-link" href="${esc('lupa.html#alat=pregled&q='+encodeURIComponent(q))}">Тражи исти појам у трагу Лупе</a></p>`:'';}
+  function lupaSearchLink(query){
+    if(!String(query||'').trim())return '';
+    if(lupaSearchState==='ready')return lupaSearchLinkHTML(query);
+    if(lupaSearchState==='missing')return '';
+    if(!lupaSearchState){
+      lupaSearchState='loading';
+      fetch('lupa-summary/all.json',{credentials:'same-origin'}).then(r=>r.ok?r.json():null).then(summary=>{lupaSearchState=summary&&typeof summary==='object'?'ready':'missing';},()=>{lupaSearchState='missing';}).then(refreshLupaSearchLink);
+    }
+    return `<span data-lupa-search-slot="${esc(query)}" hidden></span>`;
+  }
+  function refreshLupaSearchLink(){
+    document.querySelectorAll('[data-lupa-search-slot]').forEach(slot=>{const html=lupaSearchState==='ready'?lupaSearchLinkHTML(slot.dataset.lupaSearchSlot):'';const host=slot.parentElement;if(html)slot.insertAdjacentHTML('afterend',html);slot.remove();if(html&&host)localize(host);});
+  }
   function portrait(e, tag=true) {
     return `<div class="portrait">${e.image?`<img src="${esc(e.image)}" alt="${esc(e.name)}" loading="lazy">`:`<span class="initials" aria-hidden="true">${esc(initials(e.name))}</span>`}${tag?`<span class="portrait-tag">${personCategory(e)}</span>`:''}</div>`;
   }
@@ -5546,7 +5562,7 @@
     const counts=new Map();for(const hit of result.hits)counts.set(hit.group,(counts.get(hit.group)||0)+1);
     const filters=`<nav class="search-filter" aria-label="Врста записа"><a href="${esc(searchHref(query))}"${only?'':' aria-current="page"'}>Све <span>${result.hits.length}</span></a>${window.DOSIJE_SEARCH.SECTIONS.filter(([key])=>counts.get(key)).map(([key,label])=>`<a href="${esc(searchHref(query,key))}"${only===key?' aria-current="page"':''}>${esc(label)} <span>${counts.get(key)}</span></a>`).join('')}</nav>`;
     const archive=archiveEnabled()&&!index.archive?'<p class="search-notice"><button type="button" class="button secondary" data-action="search-load-archive">Укључи наслове из архиве чланака</button> Учитава јавну архиву (наслов, медиј, датум и линк).</p>':'';
-    return header+form+filters+archive+rankedSearchHtml(result,true,only);
+    return header+form+lupaSearchLink(query)+filters+archive+rankedSearchHtml(result,true,only);
   }
   function pathSourceIndex(){
     const ids=new Map(),urls=new Map();
