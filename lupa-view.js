@@ -56,6 +56,21 @@
     return `<p class="lupa-elsewhere">Иста реч у другим алатима: ${hits.map(([t, n]) => `<a href="${esc(link(ctx.base, { alat: t.id, q: state.q }, { n: PAGE }))}">${esc(t.title)} (${esc(n)})</a>`).join(', ')}</p>`;
   }
 
+  // Преузимање: исти трагови као на страници, са именима актера и јавним изворима; траг није доказ.
+  function exportTool(data, tool, state) {
+    const chosen = state && (state.q || state.nivo || state.organ) ? select(tool, state) : tool.findings;
+    return {
+      alat: tool.id, naziv: tool.title, pitanje: tool.question, stanjeRegistra: data.asOf, upozorenje: data.caution,
+      tragovi: chosen.map((f) => ({
+        id: f.id, nivo: f.level, tekst: f.text, grupa: f.group, rezim: f.regime, obrazlozenje: f.why || [],
+        akteri: (f.actors || []).map((i) => data.entities[i]).filter(Boolean).map((e) => ({ id: e[0], ime: e[1], vrsta: e[2] })),
+        cinjenice: f.facts || [], zapisi: f.rows || [],
+        izvori: (f.sources || []).map((i) => data.sources[i]).filter((x) => x && safeHref(x[2])).map((x) => ({ naslov: x[0], izdavac: x[1], url: x[2] })),
+        link: `lupa.html#alat=${encodeURIComponent(tool.id)}&trag=${encodeURIComponent(f.id)}`,
+      })),
+    };
+  }
+
   function circleRefs(data, f, row, column) {
     return (f.rowLinks?.[row] || []).filter(([col]) => col === column)
       .map(([, label, i]) => [label, f.sources?.includes(i) && safeHref(data.sources[i]?.[2])])
@@ -149,6 +164,7 @@
         <label>Тражи у траговима <input type="search" name="q" value="${esc(state.q)}" placeholder="реч из трага"></label><button type="submit">Тражи</button>
         ${active.length ? `<span class="lupa-active">${esc(active.join(' · '))} <a href="${esc(link(ctx.base, { alat: tool.id }, {}))}">поништи</a></span>` : ''}
       </form>
+      <p class="lupa-export"><button type="button" data-lupa-export="${esc(tool.id)}">Преузми приказане трагове (JSON)</button></p>
       <p class="lupa-count" role="status">${esc(chosen.length)} ${tragova(chosen.length)}${tool.omitted ? `. Још ${esc(tool.omitted)} слабијих није у овом издању.` : '.'}</p>
       ${elsewhere(data, tool, state, ctx)}
       <div class="lupa-findings">${shown.map((f) => finding(data, tool, f, ctx, state, Boolean(state.trag))).join('') || '<p class="lupa-muted">Нема трагова за овај избор.</p>'}</div>
@@ -199,9 +215,22 @@
       event.preventDefault();
       win.location.hash = link('', params(win.location.hash), { q: form.elements.q.value.trim(), trag: '', n: PAGE });
     });
+    node.addEventListener('click', (event) => {
+      const button = event.target.closest && event.target.closest('[data-lupa-export]');
+      if (!button) return;
+      const state = params(win.location.hash);
+      const tool = data.tools.find((t) => t.id === button.dataset.lupaExport);
+      if (!tool) return;
+      const blob = new win.Blob([JSON.stringify(exportTool(data, tool, state), null, 1) + '\n'], { type: 'application/json' });
+      const url = win.URL.createObjectURL(blob);
+      const a = win.document.createElement('a');
+      a.href = url; a.download = `lupa-${tool.id}.json`;
+      win.document.body.appendChild(a); a.click(); a.remove();
+      win.setTimeout(() => win.URL.revokeObjectURL(url), 1000);
+    });
     win.addEventListener('hashchange', render);
     render();
   }
 
-  return { PAGE, LEVELS, esc, safeHref, srDate, params, link, select, page, mount };
+  return { PAGE, LEVELS, esc, safeHref, srDate, params, link, select, exportTool, page, mount };
 });
