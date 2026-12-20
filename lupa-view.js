@@ -98,7 +98,7 @@
     const why = (f.why || []).map((w) => `<li>${esc(w)}</li>`).join('');
     const next = (tool.next || []).map((w) => `<li>${esc(w)}</li>`).join('');
     return `<article class="lupa-finding lupa-${LEVELS.indexOf(f.level)}" id="${esc(f.id)}"${tool.id === 'dogadjaj' && open ? ' tabindex="-1" data-lupa-event-target' : ''}>
-      <header><span class="lupa-level">Поузданост: ${esc(f.level)}</span>${f.group ? `<a class="lupa-group" href="${esc(link(ctx.base, state, { organ: f.group, trag: '', n: PAGE }))}">${esc(f.group)}</a>` : ''}<a class="lupa-perma" href="${esc(link(ctx.base, { alat: tool.id }, { trag: f.id }))}" title="Стална веза до овог трага">#</a></header>
+      <header><span class="lupa-level">Поузданост: ${esc(f.level)}</span>${Array.isArray(tool.fresh) && tool.fresh.includes(f.id) ? '<span class="lupa-fresh">ново у издању</span>' : ''}${f.group ? `<a class="lupa-group" href="${esc(link(ctx.base, state, { organ: f.group, trag: '', n: PAGE }))}">${esc(f.group)}</a>` : ''}<a class="lupa-perma" href="${esc(link(ctx.base, { alat: tool.id }, { trag: f.id }))}" title="Стална веза до овог трага">#</a></header>
       <p class="lupa-text">${esc(f.text)}</p>
       ${caseLinks ? `<p class="lupa-case-links">Проверите године у хронологијама случајева: ${caseLinks}</p>` : ''}${facts ? `<dl class="lupa-facts">${facts}</dl>` : ''}
       ${actors ? `<p class="lupa-actors">${actors}</p>` : ''}
@@ -162,7 +162,7 @@
     if (!event) tool = tool || data.tools[0];
     if (tool) state.alat = tool.id;
     const missingEvent = event && (!tool || (state.trag && !tool.findings.some((f) => f.id === state.trag)));
-    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}</span></a>`).join('');
+    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}${Array.isArray(t.fresh) && t.fresh.length ? ` · ${esc(t.fresh.length)} ново` : ''}</span></a>`).join('');
     return `<section class="lupa">
       <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
       <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>

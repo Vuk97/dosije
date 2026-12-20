@@ -53,3 +53,5 @@
 .lupa-more { display: inline-block; margin-top: .8rem; padding: .5rem 1rem; border: 1px solid #f1c77f; border-radius: 6px; text-decoration: none; font-weight: 800; }
 .lupa :focus-visible { outline: 3px solid #ffda91; outline-offset: 2px; }
 @media (max-width: 560px) { .lupa-finding { padding: .75rem; } .lupa th, .lupa td { padding: .3rem; font-size: .82rem; } }
+
+.lupa-fresh{display:inline-block;margin-left:8px;padding:1px 6px;border-radius:4px;background:#173a34;color:#fff;font-size:.75rem}
