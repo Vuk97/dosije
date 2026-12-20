@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 24746,
+ "files": 24747,
  "sharePages": 5184,
  "casePages": 165,
  "subjectPages": 3562,
@@ -19001,6 +19001,7 @@
   "lupa-parts/teme.js",
   "lupa-parts/ukrstanje.js",
   "lupa-parts/vd.js",
+  "lupa-places/all.json",
   "lupa-view.css",
   "lupa-view.js",
   "lupa.html",

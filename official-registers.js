@@ -1047,6 +1047,29 @@
       });
     });
   }
+  let lupaPlaces = null;
+  function loadLupaPlaces() {
+    lupaPlaces ||= getJson('lupa-places/all.json').then(data => {
+      if (!data || data.version !== 1 || !data.places || typeof data.places !== 'object') throw new Error('Invalid Lupa places');
+      return data;
+    }).catch(error => { lupaPlaces = null; throw error; });
+    return lupaPlaces;
+  }
+  function showLupaPlace(host, code, index) {
+    const rows = Object.hasOwn(index.places, code) && Array.isArray(index.places[code]) ? index.places[code] : [];
+    const valid = rows.filter(row => Array.isArray(row) && row.length === 4 && /^[a-z0-9]+$/.test(row[0])
+      && /^[a-z0-9]+-[a-f0-9]{10}$/.test(row[1]) && typeof row[2] === 'string' && typeof row[3] === 'string');
+    if (!valid.length) return false;
+    append(host, 'h3', 'Лупа: питања за проверу');
+    append(host, 'p', 'Механички траг из исте датотеке конкурса. Питање је за уредника, не тврдња о неправилности.');
+    const list = append(host, 'ul');
+    for (const [tool, finding, level, text] of valid) {
+      const item = append(list, 'li');
+      link(item, text, `lupa.html#alat=${encodeURIComponent(tool)}&trag=${encodeURIComponent(finding)}`, false);
+      append(item, 'small', ` ${Object.hasOwn(index.tools || {}, tool) ? index.tools[tool] : tool} · поузданост: ${level}`);
+    }
+    return true;
+  }
   function showLocalAwardSources(area, code, years, reviewed = null) {
     if (!years.has(2022)) return;
     const sources = code === '71005' ? [
@@ -1162,6 +1185,21 @@
         append(line, 'td', total ? number(total[1]) : '–');
       }
       showLocalAwardSources(area, code, years, exactReviewedSignedAwardSource(detail, mine, code));
+      const lupaTrigger = append(area, 'button', 'Прикажи трагове Лупе за општину');
+      lupaTrigger.type = 'button';
+      lupaTrigger.dataset.lupaPlaceAction = '1';
+      const lupaHost = append(area, 'div');
+      lupaTrigger.addEventListener('click', () => {
+        if (lupaTrigger.disabled) return;
+        lupaTrigger.disabled = true;
+        loadLupaPlaces().then(index => {
+          lupaTrigger.hidden = true;
+          if (!showLupaPlace(lupaHost, code, index)) append(lupaHost, 'p', 'Лупа у овом издању нема трагова о конкурсима ове општине.');
+        }).catch(() => {
+          lupaTrigger.disabled = false;
+          append(lupaHost, 'p', 'Трагови Лупе тренутно нису доступни.');
+        });
+      });
       if (code === '70955' && detail.version === 1 && detail.grants === 'medijski-konkursi' &&
           !years.has(2022) && mine.every(item => detail.bodies[item[0]]?.[0] === 'Požega' &&
             detail.bodies[item[0]]?.[1] === code)) {
