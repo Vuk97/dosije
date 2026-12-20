@@ -42,7 +42,6 @@
   /* What the declaration itself says about items it lists for the first time after `since`: 'none' when every item was already
      listed, 'declared' when each new item is stated as inheritance, gift or restitution, 'other' otherwise. null when the record's
      item list is not the list of that report or an item has no first-listed date. */
-  const GRATUITOUS = /^(nasledstvo|poklon|restitucija)\b/i;
   const listedOn = text => {
     const m = String(text ?? '').trim().match(/^(\d{2})\.(\d{2})\.(\d{4})\.?$/);
     const iso = m ? [m[3], m[2], m[1]].join('-') : '';
@@ -57,7 +56,7 @@
     const dated = items.map(p => listedOn(p?.firstReportedDisplay));
     if (dated.some(d => !d || d > report.filedAt)) return null;
     const fresh = items.filter((_, i) => dated[i] > since);
-    return !fresh.length ? 'none' : fresh.every(p => GRATUITOUS.test(String(p.acquisitionDisplay ?? '').trim())) ? 'declared' : 'other';
+    return !fresh.length ? 'none' : fresh.every(p => DECLARED_BASIS.test(String(p.acquisitionDisplay ?? '').trim())) ? 'declared' : 'other';
   }
   const LAND_TYPE = /^(Njiva(?: \/ oranica Njiva)?|Građevinsko zemljište|Ostalo zemljište|Šuma|Voćnjak|Livada|Pašnjak|Vinograd)$/u;
   const BUILDING_TYPE = /^(Stan(?: dvosoban| garsonjera)?|Kuća(?: porodična)?|Garaža|Poslovni prostor|Vikendica|Pomoćni objekat|Stambeni objekat|Drugi objekat)$/u;
@@ -152,7 +151,7 @@
       if (pa !== null && pb !== null && pa - pb >= 2) drops.push(`непокретности ${pa} → ${pb}`);
       const span = `${day(a.filedAt)} → ${day(b.filedAt)}`;
       const income = `Годишњи приход по пријавама: ${incomeText(a.annualIncomeDisplay)} → ${incomeText(b.annualIncomeDisplay)}.`;
-      const basis = parts.length ? newItemsBasis(record, b, a.filedAt) : null;
+      const basis = parts.length && filingProofConsistent(record, b) ? newItemsBasis(record, b, a.filedAt) : null;
       if (parts.length && basis !== 'none') out.push({kind: 'growth', date: b.filedAt, reports: [a.id, b.id], title: 'Скок имовине између две узастопне пријаве', ...(basis === 'declared' ? {basis} : {}),
         detail: `${span}: ${parts.join(', ')}. ${income} ` + (basis === 'declared' ? 'Пријава за све ставке наведене први пут после претходне пријаве као основ наводи наслеђе, поклон или реституцију.'
           : 'Проверити основ стицања (куповина, наслеђе, поклон, изградња) у пријави.')});
@@ -166,7 +165,8 @@
       const incomes = reports.map(r => parseIncome(r.annualIncomeDisplay)).filter(n => n !== null && n > 0);
       const avg = incomes.length >= 2 ? incomes.reduce((x, y) => x + y, 0) / incomes.length : null;
       const grew = [['buildingsDisplay', 'објекти'], ['landDisplay', 'земљиште']].filter(([key]) => {
-        const first = parseArea(a[key]), x = first ?? 0, y = parseArea(b[key]);
+        // Long growth uses the same unrounded area as Lupa and the filing proof.
+        const first = exactArea(a[key]), x = first ?? 0, y = exactArea(b[key]);
         /* a first filing that lists real estate without an area is not a zero to grow from */
         if (first === null && !knownZeroArea(a[key], a.propertyCount)) return false;
         return isLongAreaGrowth(x, y) && !explainedLongArea(record, b, a.filedAt, key, x);
