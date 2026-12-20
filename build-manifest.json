@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 24744,
+ "files": 24745,
  "sharePages": 5184,
  "casePages": 165,
  "subjectPages": 3562,
@@ -21,7 +21,7 @@
  "gapFiles": 1,
  "promiseFiles": 1,
  "tiesTimelineFiles": 66,
- "officialRegisterFiles": 34,
+ "officialRegisterFiles": 35,
  "datasetFiles": 12,
  "caseTimelineFiles": 165,
  "assetChecks": {
@@ -19026,6 +19026,7 @@
   "official-registers.css",
   "official-registers.js",
   "official-registers.json",
+  "official-registers/grant-verification.json",
   "official-registers/media-grants.json",
   "official-registers/parlament-2026-33000.json",
   "official-registers/parlament-2026-55001.json",
