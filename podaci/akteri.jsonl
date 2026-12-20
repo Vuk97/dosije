@@ -237,7 +237,7 @@
 {"id":"platform-progress-rs","ime":"Progress.rs","predmeti":["progress-ocisti-claims-2026"],"vrsta":"platform"}
 {"id":"platform-twitter","ime":"Твитер","predmeti":["meta-serbia-cib-takedown-2022-2023","serbia-twitter-removal-8558-2020","sns-castle-network-2019-2020"],"vrsta":"platform"}
 {"id":"platform-youtube","ime":"Јутјуб","predmeti":["meta-serbia-cib-takedown-2022-2023"],"vrsta":"platform"}
-{"id":"police-ministry","ime":"Министарство унутрашњих послова Републике Србије","predmeti":["2022-vote-buying-reports","bia-hybrid-threats-centre-surveillance-claims-2026"],"vrsta":"institution"}
+{"id":"police-ministry","ime":"Министарство унутрашњих послова Републике Србије","predmeti":["2022-vote-buying-reports","bac-pio-fund-temporary-contracts-2026","bia-hybrid-threats-centre-surveillance-claims-2026"],"vrsta":"institution"}
 {"id":"policija-beograd","ime":"Полицијска управа за град Београд","predmeti":["savamala"],"vrsta":"institution"}
 {"id":"policija-republike-srpske","ime":"Полиција Републике Српске","predmeti":["republika-srpska-support-vucic-election-2026"],"vrsta":"institution"}
 {"id":"power-china","ime":"Пауер Констракшн Корпорејшн оф Чајна","predmeti":["belgrade-metro-direct-contracting"],"vrsta":"company"}

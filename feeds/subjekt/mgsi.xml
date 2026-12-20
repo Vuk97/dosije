@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml</id>
  <title>Досије: Министарство грађевинарства, саобраћаја и инфраструктуре</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-20T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/mgsi" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/f690be32</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Према Forbes Србији, Марко Милановић из Фискалног савета оценио је да је физичка реализација Моравског коридора већа од 92 одсто и навео да је комерциј…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-29. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/446c14d5</id>
+  <title>Догађај у повезаном предмету: Београдски метро: директно уговарање радова по међудржавном споразуму: Према Forbes Србији, у јуну 2026. добијене су прве дозволе за припремне радове на првој фази Линије 1, а захтев за привремену грађевинску…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-metro-direct-contracting?dogadjaj=3" />
+  <summary type="text">Датум: 2026-07-12. Извор: Forbes Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/4a59f389</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Према НС Репортеру, ВЈТ у Београду усвојило је и други захтев за изузеће, поднет 16. новембра, оценивши д…</title>
@@ -343,20 +357,6 @@
   <title>Нов извор: Имовина и функције: Anita Dimoski</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002089-anita-dimoski" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a6e0da79</id>
-  <title>Нов извор: Имовина и функције: Nataša Milidragović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33344-natasa-milidragovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a4e0d753</id>
-  <title>Нов извор: Имовина и функције: Saša Stojanović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33346-sasa-stojanovic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

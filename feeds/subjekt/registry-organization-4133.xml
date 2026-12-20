@@ -3,12 +3,47 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml</id>
  <title>Досије: Више јавно тужилаштво у Новом Саду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-20T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4133" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a097f8e9</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према саопштењу ВЈТ у Новом Саду које преносе Еуроњуз Србија и N1, тужилаштво сумња да је ангажована особа уме…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/796221d7</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Блицу, МУП је саопштио да је Служба за борбу против корупције УКП-а извршила хапшења; полиција процењује…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-22. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/300b5cda</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Еуроњуз Србија, N1 и Новостима, по налогу Посебног одељења за сузбијање корупције ВЈТ у Новом Саду ухапш…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/205bad03</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Еуроњуз Србија и Новостима, тужилаштво је осумњиченима одобрило задржавање до 48 часова, у ком року је т…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/2849219b</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Блицу, МУП сумња да је од јула до октобра 2026. једна особа примала зараду по уговорима у филијали Фонда…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-07. Извор: Блиц.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/4d59dcbc</id>
   <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Према Времену, Савет факултета разрешио је Дрида дужности декана са 15 гласова за и једним против и изабрао вршиоца дужности…</title>
@@ -323,19 +358,5 @@
   <updated>2016-06-02T00:00:00Z</updated>
   <link rel="alternate" href="https://www.cins.rs/borba-protiv-korupcije-spektakl-pred-kamerama-muk-u-sudnicama/" />
   <summary type="text">Датум: 2016-06-02. Извор: cins-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e1acdb99</id>
-  <title>Чланак у архиви: Ispumpavanje kopa i budžeta | BIRN</title>
-  <updated>2015-01-08T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/ispumpavanje-kopa-i-budzeta/" />
-  <summary type="text">Датум: 2015-01-08. Извор: birn-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/fa1a851b</id>
-  <title>Чланак у архиви: Država deceniju sarađuje sa višestruko optuživanim biznismenom - Centar za istraživačko novinarstvo Srbije</title>
-  <updated>2014-01-28T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/drzava-deceniju-saradjuje-sa-visestruko-optuzivanim-biznismenom/" />
-  <summary type="text">Датум: 2014-01-28. Извор: cins-newsroom.</summary>
  </entry>
 </feed>

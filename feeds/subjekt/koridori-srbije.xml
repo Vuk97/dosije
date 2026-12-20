@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/koridori-srbije.xml</id>
  <title>Досије: Коридори Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-20T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/koridori-srbije.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/koridori-srbije" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/koridori-srbije/f690be32</id>
+  <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Према Forbes Србији, Марко Милановић из Фискалног савета оценио је да је физичка реализација Моравског коридора већа од 92 одсто и навео да је комерциј…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/morava-corridor-cost-and-contract-disclosure?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-29. Извор: Forbes Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/koridori-srbije/f8734bcd</id>
   <title>Догађај у повезаном предмету: Моравски коридор: раст цене и недоступни уговорни анекси: Бехтел је за Форбс Србија навео да се јединична цена није мењала и да раст цене одражава ескалациону формулу из уговора, систем управљања саобраћајем и…</title>

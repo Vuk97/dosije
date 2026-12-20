@@ -507,6 +507,15 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .home-now-tools a:hover,.home-now-tools a:focus-visible{border-color:currentColor}
 .home-now-tools strong{font-size:15px}
 .home-now-tools span{font-size:13px;opacity:.7;line-height:1.4}
+/* Почетна: улаз у Лупу (трагови високе поузданости и нови трагови по алату) */
+.home-lupa{max-width:1240px;margin:20px auto 8px;padding:0 24px}
+.home-lupa-head h2{font:600 clamp(20px,2.2vw,28px)/1.15 var(--serif,Georgia,serif);margin:6px 0 8px}
+.home-lupa-head p{opacity:.75;max-width:760px;margin:0 0 14px;font-size:15px}
+.home-lupa-tools{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.home-lupa-tools li{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid rgba(127,127,127,.35)}
+.home-lupa-tools strong{font-size:15px}
+.home-lupa-tools span{font-size:13px;opacity:.75}
+.home-lupa-tools a,.home-lupa-all{font-size:13px;font-weight:600;color:inherit;margin-top:auto}
 
 /* Главна навигација по питањима читаоца (questionNav у app.js) */
 .qnav{gap:.15rem;flex-wrap:wrap;min-height:44px;position:relative}

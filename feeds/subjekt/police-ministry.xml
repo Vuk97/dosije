@@ -3,12 +3,47 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml</id>
  <title>Досије: Министарство унутрашњих послова Републике Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-20T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/police-ministry" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/a097f8e9</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према саопштењу ВЈТ у Новом Саду које преносе Еуроњуз Србија и N1, тужилаштво сумња да је ангажована особа уме…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/796221d7</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Блицу, МУП је саопштио да је Служба за борбу против корупције УКП-а извршила хапшења; полиција процењује…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-22. Извор: Блиц.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/300b5cda</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Еуроњуз Србија, N1 и Новостима, по налогу Посебног одељења за сузбијање корупције ВЈТ у Новом Саду ухапш…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/205bad03</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Еуроњуз Србија и Новостима, тужилаштво је осумњиченима одобрило задржавање до 48 часова, у ком року је т…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-22. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/2849219b</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према Блицу, МУП сумња да је од јула до октобра 2026. једна особа примала зараду по уговорима у филијали Фонда…</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-07. Извор: Блиц.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/9ff32de8</id>
   <title>Догађај у повезаном предмету: Тврдње о „ситуационом центру за хибридне претње“ у БИА и праћењу студената, новинара и опозиције: Према Времену и N1, Миливојевић је на конференцији за медије тврдио да је у БИА две године радио центар за праћ…</title>
@@ -322,41 +357,6 @@
   <title>Нов извор: Пријављена имовина: Ивица Дачић</title>
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/236-ivica-dacic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/5a65934b</id>
-  <title>Нов извор: Пријављена имовина: Братислав Гашић</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22481-bratislav-gasic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/4d263aa5</id>
-  <title>Нов извор: Имовина и функције: Miodrag Miljković</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/197-miodrag-miljkovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/48f359d6</id>
-  <title>Нов извор: Имовина и функције: Igor Perić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23407-igor-peric" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/434f19ac</id>
-  <title>Нов извор: Имовина и функције: Veljko Odalović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51-veljko-odalovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/3c550587</id>
-  <title>Нов извор: Имовина и функције: Željko Veselinović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/29833-zeljko-veselinovic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>
