@@ -172,6 +172,26 @@
     </section>`;
   }
 
+  // Преглед: сви алати одједном, са питањем и бројем трагова по нивоу, пре избора једног алата.
+  const OVERVIEW = 'pregled';
+  function overviewPanel(data, ctx) {
+    const cards = data.tools.map((t) => {
+      const counts = t.counts || {};
+      const total = LEVELS.reduce((sum, l) => sum + (Number(counts[l]) || 0), 0);
+      const levels = LEVELS.map((l, i) => `<div class="lupa-${i}"><dt>${esc(l)}</dt><dd>${esc(Number(counts[l]) || 0)}</dd></div>`).join('');
+      const fresh = Array.isArray(t.fresh) ? ` · ново у издању: ${esc(t.fresh.length)}` : '';
+      return `<li class="lupa-card"><h3><a href="${esc(link(ctx.base, { alat: t.id }, {}))}">${esc(t.title)}</a></h3>
+        <p>${esc(t.question)}</p>
+        <dl class="lupa-card-levels" aria-label="Трагови по нивоу поузданости">${levels}</dl>
+        <p class="lupa-muted">${esc(total)} ${tragova(total)}${fresh}</p></li>`;
+    }).join('');
+    return `<section class="lupa-overview" aria-labelledby="lupa-overview-title">
+      <h2 id="lupa-overview-title">Сви алати</h2>
+      <p class="lupa-how">Сваки алат поставља једно питање јавним записима. Бројеви кажу колико трагова алат има на сваком нивоу поузданости; траг је сигнал за проверу.</p>
+      <ul class="lupa-cards">${cards}</ul>
+    </section>`;
+  }
+
   const eventContextRoute = (state) => state.alat === 'dogadjaj' ||
     (!state.alat && /^dogadjaj-[a-f0-9]{10}$/.test(state.trag));
   const eventContextNotice = (finding) => `<section class="lupa-tool" aria-labelledby="lupa-event-context-unavailable"><h2 id="lupa-event-context-unavailable" aria-describedby="lupa-event-context-unavailable-message" tabindex="-1" data-lupa-event-target>Контекст догађаја</h2><p id="lupa-event-context-unavailable-message">${finding ? 'Овај траг није доступан у овом издању.' : 'Овај алат није доступан у овом издању.'}</p></section>`;
@@ -183,17 +203,21 @@
     if (!data || !Array.isArray(data.tools) || !data.tools.length) return event
       ? `<section class="lupa">${eventContextNotice(false)}</section>`
       : '<section class="lupa"><p>Лупа није део овог издања.</p></section>';
-    let tool = data.tools.find((t) => t.id === (event ? 'dogadjaj' : state.alat));
-    if (!event && !tool && state.trag) tool = data.tools.find((t) => t.findings.some((f) => f.id === state.trag));
-    if (!event) tool = tool || data.tools[0];
+    // Празан хеш или alat=pregled води на преглед; прави алат и стална веза трага раде као и пре.
+    const filtered = Boolean(state.trag || state.q || state.nivo || state.organ);
+    let tool = state.alat === OVERVIEW && !event ? null : data.tools.find((t) => t.id === (event ? 'dogadjaj' : state.alat));
+    if (!event && !tool && state.alat !== OVERVIEW && state.trag) tool = data.tools.find((t) => (t.findings || []).some((f) => f.id === state.trag));
+    if (!event && !tool && !state.alat && filtered) tool = data.tools[0];
+    const overview = !event && !tool;
     if (tool) state.alat = tool.id;
     const missingEvent = event && (!tool || (state.trag && !tool.findings.some((f) => f.id === state.trag)));
-    const tabs = data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}${Array.isArray(t.fresh) && t.fresh.length ? ` · ${esc(t.fresh.length)} ново` : ''}</span></a>`).join('');
+    const first = `<a class="lupa-tab${overview ? ' active' : ''}" href="${esc(link(ctx.base, { alat: OVERVIEW }, {}))}"${overview ? ' aria-current="page"' : ''}><b>Преглед</b><span>сви алати</span></a>`;
+    const tabs = first + data.tools.map((t) => `<a class="lupa-tab${t === tool ? ' active' : ''}" href="${esc(link(ctx.base, { alat: t.id }, {}))}"${t === tool ? ' aria-current="page"' : ''}><b>${esc(t.title)}</b><span>${esc(t.findings.length)} ${tragova(t.findings.length)}${Array.isArray(t.fresh) && t.fresh.length ? ` · ${esc(t.fresh.length)} ново` : ''}</span></a>`).join('');
     return `<section class="lupa">
       <header class="lupa-head"><p class="lupa-kicker">Истраживачки алати</p><h1>Лупа</h1><p>${esc(data.note)}</p>
       <p class="lupa-caution" role="note">${esc(data.caution)}</p><p class="lupa-muted">Стање регистра функција: ${esc(srDate(data.asOf))}</p></header>
       <nav class="lupa-tabs" aria-label="Алати">${tabs}</nav>
-      ${missingEvent ? eventContextNotice(Boolean(tool)) : toolPanel(data, tool, state, ctx)}
+      ${overview ? overviewPanel(data, ctx) : missingEvent ? eventContextNotice(Boolean(tool)) : toolPanel(data, tool, state, ctx)}
     </section>`;
   }
 

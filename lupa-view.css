@@ -57,3 +57,14 @@
 .lupa-fresh{display:inline-block;margin-left:8px;padding:1px 6px;border-radius:4px;background:#173a34;color:#fff;font-size:.75rem}
 .lupa-elsewhere{margin:.25rem 0 1rem;font-size:.95rem}
 .lupa-export{margin:.5rem 0}
+.lupa-overview h2{margin:.5rem 0;font:800 clamp(1.4rem,3.5vw,2rem)/1.15 Georgia,serif}
+.lupa-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem;margin:1rem 0;padding:0;list-style:none}
+.lupa-card{display:flex;flex-direction:column;gap:.4rem;padding:.9rem 1rem;border:1px solid #54766b;border-radius:8px;background:#153634}
+.lupa-card h3{margin:0;font-size:1.1rem}
+.lupa-card p{margin:0}
+.lupa-card-levels{display:flex;gap:1rem;margin:.2rem 0 0;padding-top:.4rem;border-top:1px solid #3c5f57}
+.lupa-card-levels div{border-left:4px solid #69877a;padding-left:.4rem}
+.lupa-card-levels .lupa-0{border-left-color:#e58d62}
+.lupa-card-levels .lupa-1{border-left-color:#f1c77f}
+.lupa-card-levels dt{font-size:.72rem;color:#c4d4c5;text-transform:uppercase;letter-spacing:.05em}
+.lupa-card-levels dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
