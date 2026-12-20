@@ -946,38 +946,106 @@
       detail.bodies[row[0]]?.[0] === issuer &&
       detail.bodies[row[0]]?.[1] === code) ? [[title, url]] : null;
   }
-  // Јединствени преглед провере према званичној одлуци (official-registers/grant-verification.json).
   const GRANT_CHECK = {
-    match: ['Слаже се са потписаним решењем', 'Износи из решења се по редоследу слажу са архивском датотеком. Исплате и идентитет примаоца нису проверени.'],
-    mismatch: ['Разликује се од званичне одлуке', 'Број се односи на прегледане редове званичне одлуке, не на поклапања са архивом; званични распоред се разликује од архиве и не потврђује исплате.'],
-    partial: ['Делимично проверено', 'Број се односи на прегледане званичне редове, ако их има, не на поклапања са архивом; доступни докази не потврђују појединачне исплате.'],
-    secondary: ['Само секундарни извор', 'Ниједан званични ред није проверен; секундарно извештавање не потврђује коначни распоред ни појединачне исплате.'],
-    conflict: ['Извори се не слажу', 'Број се односи на прегледане званичне редове, ако их има; неслагање извора није разрешено, а исплате нису проверене.'],
+    match: ['Износи се по редоследу слажу са архивом', 'Исплате и идентитет примаоца нису проверени.', 'Source-approved amounts match the archive in order; payment and recipient identity are not verified.'],
+    mismatch: ['Званични распоред се разликује од архиве', 'Приказујемо прегледане званичне редове, не број поклапања. Исплате нису проверене.', 'The count covers official award rows inspected, not archive matches; the official schedule differs from the archive and does not verify payments.'],
+    partial: ['Делимично проверено', 'Доступни докази не потврђују појединачне исплате.', 'The count covers official award rows inspected, if any, not archive matches; the available evidence does not establish individual payments.'],
+    secondary: ['Само секундарни извор', 'Секундарно извештавање не потврђује коначни распоред ни појединачне исплате.', 'No official award rows were verified; secondary reporting does not establish a final award schedule or individual payments.'],
+    conflict: ['Извори се не слажу', 'Неслагање извора није разрешено, а исплате нису проверене.', 'The count covers official award rows inspected, if any, not archive matches; a source discrepancy remains unresolved and payments are unverified.'],
   };
+  const GRANT_CHECK_FIELDS = ['authorityCode', 'year', 'status', 'decisionNumber', 'decisionDate', 'sourceUrl', 'verifiedRowCount', 'note'];
+  function grantCheckDate(value) {
+    if (typeof value !== 'string' || !/^(?!0000)\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+    const date = new Date(value + 'T00:00:00Z');
+    if (!Number.isFinite(date.valueOf()) || date.toISOString().slice(0, 10) !== value) return '';
+    const [year, month, day] = value.split('-');
+    return `${Number(day)}. ${Number(month)}. ${year}.`;
+  }
+  function grantCheckUrl(value) {
+    if (typeof value !== 'string' || value.length > 1000 || /\s|%(?![a-f\d]{2})/iu.test(value)) return false;
+    const match = /^https:\/\/((?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,63})(\/[^?#]*)(?:#page=[1-9][0-9]*)?$/.exec(value);
+    if (!match || /\.(?:local|internal|localhost|test|invalid)$/.test(match[1])) return false;
+    try {
+      const pathname = decodeURIComponent(match[2]);
+      return !/[%][a-f\d]{2}|[\u0000-\u001f\u007f\\]/i.test(pathname)
+        && !pathname.toLowerCase().split('/').some(part => /^\.{1,2}$|^\.(?:git|harvest)$|^(?:private|private-deliveries|working|office-change-intake)$/.test(part));
+    } catch (_) { return false; }
+  }
+  function grantCheckIndex(text, dataCatalog, detail) {
+    const data = JSON.parse(text);
+    // The reviewed producer emits compact JSON plus one LF. Round-trip equality
+    // rejects duplicate JSON keys at the browser boundary without last-wins.
+    if (text !== JSON.stringify(data) + '\n' || !data || Object.keys(data).length !== 2
+      || data.version !== 1 || !Array.isArray(data.entries)) throw new Error('Invalid grant verification');
+    const authorities = new Set([
+      ...dataCatalog.elections.flatMap(election => election.municipalities.map(row => row[0])),
+      ...dataCatalog.grants.flatMap(grant => grant.byBody.map(row => row[0])),
+    ]);
+    const archiveCounts = new Map();
+    for (const row of detail.rows) {
+      const key = `${detail.bodies[row[0]]?.[1]}/${row[1]}`;
+      archiveCounts.set(key, (archiveCounts.get(key) || 0) + 1);
+    }
+    const indexed = new Map();
+    for (const entry of data.entries) {
+      if (!entry || typeof entry !== 'object' || Object.keys(entry).length !== GRANT_CHECK_FIELDS.length
+        || !GRANT_CHECK_FIELDS.every(key => Object.hasOwn(entry, key))) throw new Error('Invalid grant verification record');
+      const {authorityCode, year, status, note, decisionNumber, decisionDate, sourceUrl, verifiedRowCount} = entry;
+      const key = `${authorityCode}/${year}`;
+      const hasDecision = decisionNumber !== null || decisionDate !== null;
+      if (typeof authorityCode !== 'string' || !/^[0-9]{5}$/.test(authorityCode) || !authorities.has(authorityCode)
+        || !Number.isInteger(year) || year < 1900 || year > 2099
+        || typeof status !== 'string' || !Object.hasOwn(GRANT_CHECK, status) || note !== GRANT_CHECK[status][2]
+        || !Number.isSafeInteger(verifiedRowCount) || verifiedRowCount < 0 || (status === 'secondary' && verifiedRowCount !== 0)
+        || (status === 'match' && (verifiedRowCount === 0 || verifiedRowCount !== archiveCounts.get(key)))
+        || ((status === 'match' || status === 'mismatch') && !hasDecision)
+        || (hasDecision && (typeof decisionNumber !== 'string' || decisionNumber.length > 80
+          || !/^(?:[IVXLCDMІВХСМ]{1,6}[ .-])?[0-9]+(?:[ .:/-](?:[0-9]+|[IVXLCDMІВХСМ]{1,6}))*$/.test(decisionNumber)
+          || !grantCheckDate(decisionDate))) || !grantCheckUrl(sourceUrl) || indexed.has(key)) throw new Error('Invalid grant verification record');
+      indexed.set(key, entry);
+    }
+    return indexed;
+  }
   let grantCheck = null;
-  function loadGrantCheck() {
-    grantCheck ||= getJson('official-registers/grant-verification.json').then(data => {
-      if (!data || data.version !== 1 || !Array.isArray(data.entries)) throw new Error('Invalid grant verification');
-      return data.entries;
-    }).catch(error => { grantCheck = null; throw error; });
+  function loadGrantCheck(data, detail) {
+    grantCheck ||= fetch('official-registers/grant-verification.json', {credentials: 'same-origin'}).then(response => {
+      if (!response.ok) throw new Error('Unavailable grant verification');
+      return response.text();
+    }).then(text => grantCheckIndex(text, data, detail)).catch(() => null);
     return grantCheck;
   }
-  function grantCheckDate(value) {
-    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || '');
-    return m ? `${Number(m[3])}. ${Number(m[2])}. ${m[1]}.` : '';
-  }
-  function showGrantCheck(host, code, entries) {
-    const mine = entries.filter(item => item && item.authorityCode === code && GRANT_CHECK[item.status])
-      .sort((a, b) => a.year - b.year);
-    if (!mine.length) return false;
-    append(host, 'h3', 'Провера према званичној одлуци');
-    for (const item of mine) {
-      const [label, note] = GRANT_CHECK[item.status];
-      const decision = item.decisionNumber ? ` Решење ${item.decisionNumber}${item.decisionDate && grantCheckDate(item.decisionDate) ? ` од ${grantCheckDate(item.decisionDate)}` : '.'}` : '';
-      const line = append(host, 'p', `${item.year}: ${label}.${decision} Прегледаних званичних редова: ${number(item.verifiedRowCount || 0)}. ${note} `);
-      line.dataset.grantCheck = item.status;
-    }
-    return true;
+  function showGrantCheckAction(area, code, evidenceYears, archiveYears, data, detail) {
+    const route = location.hash;
+    const trigger = append(area, 'button', 'Прикажи преглед извора за општину');
+    trigger.type = 'button';
+    trigger.dataset.grantCheckAction = '1';
+    const result = append(area, 'div', undefined, 'official-source');
+    result.setAttribute('aria-live', 'polite');
+    trigger.addEventListener('click', () => {
+      if (trigger.disabled || !result.isConnected || location.hash !== route) return;
+      trigger.disabled = true;
+      loadGrantCheck(data, detail).then(entries => {
+        if (!result.isConnected || location.hash !== route) return;
+        const items = evidenceYears.map(year => entries?.get(`${code}/${year}`)).filter(Boolean);
+        if (!items.length) {
+          append(result, 'p', 'Нема доступне проверене ставке за овај избор.');
+          return;
+        }
+        for (const item of items) {
+          const [label, note] = GRANT_CHECK[item.status];
+          const decision = item.decisionNumber === null ? '' : ` Решење ${item.decisionNumber} од ${grantCheckDate(item.decisionDate)}`;
+          const count = item.verifiedRowCount ? `Прегледаних званичних редова: ${number(item.verifiedRowCount)}.` : 'Званични редови нису прегледани.';
+          const line = append(result, 'p', `${item.year}: ${label}.${decision} ${count} ${note}`);
+          line.dataset.grantCheck = item.status;
+          if (!archiveYears.has(item.year)) {
+            append(result, 'p', `${item.year}: Нема редова у архивском снимку за ову шифру и годину. Извор прегледа је засебан; одсуство редова не значи да је износ нула.`);
+          }
+          if (Array.from(area.querySelectorAll('a')).some(existing => existing.getAttribute('href') === item.sourceUrl)) {
+            append(result, 'p', 'Извор прегледа је већ наведен на картици.');
+          } else link(append(result, 'p'), 'Извор прегледа', item.sourceUrl, true);
+        }
+      });
+    });
   }
   function showLocalAwardSources(area, code, years, reviewed = null) {
     if (!years.has(2022)) return;
@@ -1040,10 +1108,11 @@
     const list = append(box, 'ul');
     for (const [label, url] of sources) link(append(list, 'li'), label, url, true);
   }
-  function fillPlace(area, data, detail, code) {
+  function fillPlace(area, data, detail, code, query) {
     area.textContent = '';
     const election = data.elections[0], grants = data.grants[0];
-    const row = placeRows(data).find(item => item.code === code);
+    const placeHits = placeRows(data).filter(item => item.code === code);
+    const row = placeHits[0];
     if (!row) { append(area, 'p', 'Општина са овом шифром није у извозу РИК-а.'); return; }
     append(area, 'h2', place(row.name));
     append(area, 'p', `Шифра ${row.abroad ? 'изборне групе за иностранство' : row.institutions ? 'изборне групе за заводе' : 'општине'} ${row.code}.`);
@@ -1066,6 +1135,8 @@
     link(append(area, 'p'), row.abroad ? 'Бирачка места у иностранству →' : row.institutions ? 'Бирачка места у заводима →' : 'Бирачка места ове општине →', `#/izbori?lista=${row.top || 1}&opstina=${encodeURIComponent(row.code)}`);
     append(area, 'h3', grants.title);
     const mine = detail.rows.filter(item => detail.bodies[item[0]][1] === code);
+    const yearsWithArchiveRows = new Set(mine.map(item => item[1]));
+    const catalogFiscalYears = new Set([...grants.byYear.map(([year]) => year), ...yearsWithArchiveRows]);
     if (row.abroad || row.institutions) {
       append(area, 'p', `Подаци о општинским доделама нису применљиви на изборну групу за ${row.abroad ? 'иностранство' : 'заводе'}.`);
     } else if (row.awards === null) {
@@ -1083,8 +1154,7 @@
       const yearHead = append(append(yearTable, 'thead'), 'tr');
       for (const label of ['Година', code === '70262' ? 'Архивски редови (без уклањања преклапања)' : 'Додела', 'Номинални динари']) append(yearHead, 'th', label);
       const yearBody = append(yearTable, 'tbody');
-      const archiveYears = new Set([...grants.byYear.map(([year]) => year), ...years.keys()]);
-      for (const year of [...archiveYears].sort((a, b) => a - b)) {
+      for (const year of [...catalogFiscalYears].sort((a, b) => a - b)) {
         const line = append(yearBody, 'tr');
         const total = years.get(year);
         append(line, 'td', String(year));
@@ -1092,8 +1162,6 @@
         append(line, 'td', total ? number(total[1]) : '–');
       }
       showLocalAwardSources(area, code, years, exactReviewedSignedAwardSource(detail, mine, code));
-      const checkHost = append(area, 'div');
-      loadGrantCheck().then(entries => { showGrantCheck(checkHost, code, entries); }).catch(() => {});
       if (code === '70955' && detail.version === 1 && detail.grants === 'medijski-konkursi' &&
           !years.has(2022) && mine.every(item => detail.bodies[item[0]]?.[0] === 'Požega' &&
             detail.bodies[item[0]]?.[1] === code)) {
@@ -1112,6 +1180,15 @@
       if (code==='80152') showZrenjaninSupplement(append(area, 'div'), detail);
       link(append(area, 'p'), 'Све евидентиране доделе овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
     }
+    const selectedYears = query.getAll('godina');
+    const wholeAuthority = !query.size || (query.size === 1 && selectedYears.length === 1 && /^[0-9]{4}$/.test(selectedYears[0]));
+    // Review scope uses the catalog's fiscal-year availability, not whether
+    // this municipality happens to have an archive table or a row for that year.
+    const evidenceYears = [...catalogFiscalYears].sort((a, b) => a - b).filter(year => Number.isInteger(year) && year >= 1900 && year <= 2099
+      && (!selectedYears.length || String(year) === selectedYears[0])
+      && new Set(mine.filter(item => item[1] === year).map(item => item[0])).size <= 1);
+    if (placeHits.length === 1 && !row.abroad && !row.institutions && /^[0-9]{5}$/.test(code)
+        && wholeAuthority && evidenceYears.length) showGrantCheckAction(area, code, evidenceYears, yearsWithArchiveRows, data, detail);
     link(append(area, 'p'), '← Све општине', '#/opstina');
   }
   function placePanel(panel, data, entityId) {
@@ -1174,7 +1251,7 @@
         }
         if (kind === 'grants') return loadGrants(data.grants[0]).then(detail => { if (host.isConnected) fillGrants(host, data, detail, query); });
         if (kind === 'places') return fillPlaces(host, data);
-        if (kind === 'place') return loadGrants(data.grants[0]).then(detail => { if (host.isConnected) fillPlace(host, data, detail, host.dataset.officialCode || ''); });
+        if (kind === 'place') return loadGrants(data.grants[0]).then(detail => { if (host.isConnected) fillPlace(host, data, detail, host.dataset.officialCode || '', query); });
         return fillPanel(host, data, host.dataset.officialEntity);
       }).catch(() => { if (page && host.isConnected) host.textContent = 'Званични подаци нису учитани. Освежите страну.'; });
     }
