@@ -1,5 +1,5 @@
 {
- "baseSha": "2de9d2464dfcfdc4a0e0cd2f2bb77b001ce27b17",
+ "baseSha": "242aa5b780bd6d712ac53c507fbaa82a8a8b1a6f",
  "brojevi": {
   "akteri": 365,
   "izvori": 557,
@@ -34,10 +34,10 @@
    "sha256": "6fc19e9bec44e8ee13fca508a9f37497a81435fd0335124aa0343364e2310168"
   },
   "predmeti.jsonl": {
-   "bajtova": 86345,
+   "bajtova": 88979,
    "opis": "Предмети: назив, статус, област и распон датираних тачака.",
    "redova": 166,
-   "sha256": "d0959c925298fc58df5e325c2f99a76ba394b0b0d43154f3f86aa400a00ba0f2"
+   "sha256": "1258dffa4564534519e27e1416ad2ffc06686d92853dae0fea6267d5a8520f2f"
   },
   "sema.json": {
    "bajtova": 5088,
@@ -64,7 +64,7 @@
    "sha256": "36f964e4eb77157c640e8ca546e1a02072f08456fb787d433c62f86bd5f64391"
   }
  },
- "izdanje": "2de9d246",
+ "izdanje": "242aa5b7",
  "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
  "prethodnoIzdanje": null
 }
