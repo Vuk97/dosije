@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5032677.xml</id>
+ <title>Досије: Драшко Живановић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-16T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5032677.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5032677" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032677/0c22af69</id>
+  <title>Нов извор: Службени лист Града Београда 105/2026: престанак мандата директора ЈП Лазаревац</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.sllistbeograd.rs/pdf/2026/105-2026.pdf#page=1" />
+  <summary type="text">Датум: 2026-12-03. Извор: Град Београд.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032677/ec5c99b4</id>
+  <title>Функција или улога: Директор / Јавно предузеће за комуналну привреду "Лазаревац". Именовао: Скупштина градске општине Лазаревац. (до 2026-11-30)</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032677-drasko-zivanovic" />
+  <summary type="text">Датум: 2025-06-20. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032677/48fa540a</id>
+  <title>Функција или улога: В.Д. Директора / Јавно предузеће за комуналну привреду "Лазаревац". Именовао: Скупштина градске општине Лазаревац.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032677-drasko-zivanovic" />
+  <summary type="text">Датум: 2024-10-04. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5032677/e1136012</id>
+  <title>Нов извор: Имовина и функције: Draško Živanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5032677-drasko-zivanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>
