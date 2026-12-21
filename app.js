@@ -4943,6 +4943,43 @@
   }
   function allRecordsPage(){return pageHeader('ЈЕДИНСТВЕНИ РЕГИСТАР','Све на једном месту.','Људи, компаније, институције и предмети у истој претрази. Графикони описују само унети избор.')+analytics()+`<div class="toolbar">${directorySearch('Претражи цео регистар')}</div><div id="directory-results">${unifiedResults()}</div>`;}
   function unifiedResults(){const q=normalizeSearch(state.query);const items=[...D.entities.filter(e=>!q||normalizeSearch(e.name+' '+e.role).includes(q)).map(e=>({title:e.name,description:e.role,type:kindName(e.type),url:entityRoute(e)})),...D.cases.filter(c=>!q||normalizeSearch(c.title+' '+c.subtitle).includes(q)).map(c=>({title:c.title,description:c.subtitle,type:'Предмет / '+c.status.label,url:'#/slucaj/'+c.id}))];const shown=directorySlice(items);return `<div class="results-count">${items.length} записа у избору</div>${shown.map(e=>`<a class="search-result" href="${e.url}"><span class="result-icon">${icon('file',17)}</span><div><small>${esc(e.type)}</small><strong>${esc(e.title)}</strong><small>${esc(e.description)}</small></div></a>`).join('')||empty('Нема резултата.','Покушајте са другим именом или појмом.')}${directoryPagination(items.length)}`;}
+  // Ново у издању: кратак преглед нових трагова Лупе по алату. Чита само сажетак lupa-summary/all.json,
+  // једном и тек на овој страни; ако сажетка нема (издање без Лупе), одељак се не приказује.
+  let editionLupaState=null;
+  function editionLupaHTML(summary){
+    if(!summary||typeof summary!=='object'||!Array.isArray(summary.tools))return '';
+    const amount=value=>Number.isSafeInteger(value)&&value>0?value:0,n=value=>value.toLocaleString('sr-RS'),seen=new Set(),rows=[];
+    summary.tools.forEach((tool,index)=>{
+      if(!tool||typeof tool!=='object')return;
+      const id=tool.id,title=typeof tool.title==='string'?tool.title.trim():'';
+      if(typeof id!=='string'||!/^[a-z0-9][a-z0-9-]*$/.test(id)||seen.has(id)||!title)return;
+      seen.add(id);
+      const fresh=Array.isArray(tool.fresh)?new Set(tool.fresh.filter(x=>typeof x==='string'&&x)).size:amount(tool.fresh);
+      const counts=tool.counts&&typeof tool.counts==='object'&&!Array.isArray(tool.counts)?tool.counts:{};
+      const total=Object.values(counts).reduce((sum,value)=>sum+amount(value),0);
+      rows.push({id,title,fresh,total,index});
+    });
+    const overview='<p><a class="text-link" href="lupa.html">Преглед свих алата Лупе</a></p>';
+    const fresh=rows.filter(row=>row.fresh).sort((a,b)=>b.fresh-a.fresh||a.index-b.index);
+    const head='<section class="prose edition-lupa" data-edition-lupa aria-labelledby="edition-lupa-title"><h2 id="edition-lupa-title">Нови трагови Лупе</h2>';
+    if(!fresh.length)return head+'<p>Лупа нема нових трагова у овом издању.</p>'+overview+'</section>';
+    const items=fresh.map(row=>`<li><a href="${esc('lupa.html#alat='+encodeURIComponent(row.id))}">${esc(row.title)}</a>: ${n(row.fresh)} ${plural(row.fresh,['нов траг','нова трага','нових трагова'])}${row.total>=row.fresh?`, од укупно ${n(row.total)}`:''}.</li>`).join('');
+    const quiet=rows.length-fresh.length;
+    return head+`<ul>${items}</ul>`+(quiet?`<p>Без нових трагова: ${n(quiet)} ${plural(quiet,['алат','алата','алата'])}.</p>`:'')+
+      '<p>Траг је питање за проверу, а не доказ.</p>'+overview+'</section>';
+  }
+  function editionLupaSection(){
+    if(editionLupaState&&editionLupaState.status==='ready')return editionLupaHTML(editionLupaState.summary);
+    if(editionLupaState)return editionLupaState.status==='loading'?'<span data-edition-lupa-slot hidden></span>':'';
+    editionLupaState={status:'loading'};
+    fetch('lupa-summary/all.json',{credentials:'same-origin'}).then(r=>r.ok?r.json():null)
+      .then(summary=>{editionLupaState=summary&&typeof summary==='object'?{status:'ready',summary}:{status:'missing'};},()=>{editionLupaState={status:'missing'};})
+      .then(refreshEditionLupa);
+    return '<span data-edition-lupa-slot hidden></span>';
+  }
+  function refreshEditionLupa(){
+    document.querySelectorAll('[data-edition-lupa-slot]').forEach(slot=>{const html=editionLupaState?.status==='ready'?editionLupaHTML(editionLupaState.summary):'';const host=slot.parentElement;if(html)slot.insertAdjacentHTML('afterend',html);slot.remove();if(html&&host)localize(host);});
+  }
   const editionCaseArchiveSupported=id=>archiveEnabled()&&
     (document.querySelector('meta[name="dosije-archive-case-ids"]')?.content||'').split(' ').includes(id);
   let editionUpdate={status:'idle'};
@@ -4972,13 +5009,15 @@
     if(!ready){
       const message=!api||editionUpdate.status==='error'?'Издање није учитано. Освежите страницу.':
         editionUpdate.status==='empty'?'Ово издање још нема доступан преглед промена.':'Учитава се преглед издања…';
-      return header+'<p role="status">'+message+'</p>';
+      return header+'<p role="status">'+message+'</p>'+(editionId?'':editionLupaSection());
     }
+    // Нови трагови Лупе важе само за текуће издање; старије издање из списка их не приказује.
+    const latest=typeof api.sortEditions==='function'?api.sortEditions(editionUpdate.data.editions)[0]?.id:'';
     return header+api.render(editionUpdate.data,{
       cases:new Map(D.cases.map(row=>[row.id,row.title])),
       actors:new Map(D.entities.map(row=>[row.id,row.name])),
       followed:follow?workspace.saved:[],editionId,caseFilterSupported:editionCaseArchiveSupported
-    });
+    })+(!editionId||editionId===latest?editionLupaSection():'');
   }
 
   function workspacePage() {

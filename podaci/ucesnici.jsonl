@@ -78,7 +78,7 @@
 {"akter":"miroslav-miskovic","predmet":"c-market-takeover","uloga":"Један од пословних актера у трансакцији према ЦИНС-у; кривична одговорност у овом предмету није утврђена"}
 {"akter":"milan-beko","predmet":"c-market-takeover","uloga":"Пословни актер наведен у извештају ЦИНС-а; кривична одговорност у овом предмету није утврђена"}
 {"akter":"rfzo","predmet":"covid-secret-medical-equipment-contract","uloga":"Јавни фонд који је уговорио и спроводио набавку"}
-{"akter":"sinopharm","predmet":"covid-secret-medical-equipment-contract","uloga":"Уговорна компанија наведена у документу који је CINS објавио"}
+{"akter":"sinopharm","predmet":"covid-secret-medical-equipment-contract","uloga":"Уговорна компанија наведена у документу који је ЦИНС објавио"}
 {"akter":"serbian-health-institutions","predmet":"covid-secret-medical-equipment-contract","uloga":"Крајњи корисници медицинске опреме"}
 {"akter":"rfzo","predmet":"covid-ventilator-intermediary-transaction","uloga":"Јавни фонд коме је новац враћен према сведочењима учесника"}
 {"akter":"serbian-health-institutions","predmet":"covid-ventilator-intermediary-transaction","uloga":"Предвиђени корисници респиратора у болницама"}
@@ -167,7 +167,7 @@
 {"akter":"zoran-bastovanovic","predmet":"jovanjica","uloga":"Оптужени полицијски службеник; негирао кривицу"}
 {"akter":"slavisa-milinkovic","predmet":"jovanjica","uloga":"Оптужени цивилни сарадник; власник и директор друштва „Биологистик“"}
 {"akter":"milos-tofilovic","predmet":"jovanjica","uloga":"Оптужени возач; тужилаштво га терети за помоћ при транспорту и лажно представљање"}
-{"akter":"sasa-vujisic","predmet":"jovanjica","uloga":"Оптужени официр VOA; поступак се води у одсуству према извештају БИРН-а"}
+{"akter":"sasa-vujisic","predmet":"jovanjica","uloga":"Оптужени официр ВОА; поступак се води у одсуству према извештају БИРН-а"}
 {"akter":"slobodan-milenkovic","predmet":"jovanjica","uloga":"Тадашњи начелник IV одељења београдске полиције; водио акцију и сведок"}
 {"akter":"dusan-mitic","predmet":"jovanjica","uloga":"Инспектор који је учествовао у акцији и касније сведочио о наводним притисцима"}
 {"akter":"bratislav-gasic","predmet":"jovanjica","uloga":"Тадашњи директор БИА; његово име је помињано у Митићевом сведочењу и другим медијским извештајима, али није оптужен у овим предметима"}
@@ -365,19 +365,19 @@
 {"akter":"aleksandar-vucic","predmet":"sns-belgrade-headquarters-property-gift","uloga":"Према ЦИНС-у, потписао уговор о поклону у име СНС-а."}
 {"akter":"velibor-jovanovic-krusevac","predmet":"sns-belgrade-headquarters-property-gift","uloga":"Одборник СНС-а; купац и потписник."}
 {"akter":"radoica-milosavljevic","predmet":"sns-belgrade-headquarters-property-gift","uloga":"Члан конзорцијума; појединачни удео није познат."}
-{"akter":"srpska-napredna-stranka","predmet":"sns-castle-network-2019-2020","uloga":"Странка чији је интернет тим повезан са Castle системом у BIRN-овом извештају; странка је одбацила опис тајног тима."}
-{"akter":"software-castle","predmet":"sns-castle-network-2019-2020","uloga":"Апликација за координацију активности како ју је описао BIRN."}
-{"akter":"platform-twitter","predmet":"sns-castle-network-2019-2020","uloga":"Једна од платформи чија су правила, према BIRN-у, била заобиђена активностима које је пратио."}
-{"akter":"platform-facebook","predmet":"sns-castle-network-2019-2020","uloga":"Једна од платформи чија су правила, према BIRN-у, била заобиђена активностима које је пратио."}
+{"akter":"srpska-napredna-stranka","predmet":"sns-castle-network-2019-2020","uloga":"Странка чији је интернет тим повезан са Castle системом у БИРН-овом извештају; странка је одбацила опис тајног тима."}
+{"akter":"software-castle","predmet":"sns-castle-network-2019-2020","uloga":"Апликација за координацију активности како ју је описао БИРН."}
+{"akter":"platform-twitter","predmet":"sns-castle-network-2019-2020","uloga":"Једна од платформи чија су правила, према БИРН-у, била заобиђена активностима које је пратио."}
+{"akter":"platform-facebook","predmet":"sns-castle-network-2019-2020","uloga":"Једна од платформи чија су правила, према БИРН-у, била заобиђена активностима које је пратио."}
 {"akter":"srpska-napredna-stranka","predmet":"sns-leaked-bot-list-2023","uloga":"Странка којој су налози приписани у непотврђеном списку; атрибуција није независно потврђена."}
 {"akter":"srpska-napredna-stranka","predmet":"sns-proxy-donations-2014-2017","uloga":"Странка чије је финансирање било предмет провере; нема судског налаза."}
 {"akter":"aleksandar-vucic","predmet":"sns-proxy-donations-2014-2017","uloga":"Кандидат 2017; овде нема доказа да је он усмеравао уплате."}
 {"akter":"serbian-progressive-party","predmet":"sns-united-russia-party-agreement","uloga":"Српска потписница и партнер"}
 {"akter":"united-russia-party","predmet":"sns-united-russia-party-agreement","uloga":"Руска потписница и партнер"}
 {"akter":"srpska-napredna-stranka","predmet":"sns-valter-skynet-fortress-2014-2015","uloga":"Странка којој извештаји приписују интернет тим и коришћење описаних алата; улога остаје медијски навод."}
-{"akter":"srpska-napredna-stranka","predmet":"sns-votr2-comment-voting-2019","uloga":"CINS је путем IP адресе и анализе кода приписао апликацију интернет тиму странке; то је новинарски налаз."}
-{"akter":"platform-kurir","predmet":"sns-votr2-comment-voting-2019","uloga":"Медиј чији су коментари били мета гласања према CINS-овој анализи; није оптужен за контролу апликације."}
-{"akter":"platform-espreso","predmet":"sns-votr2-comment-voting-2019","uloga":"Медиј чији су коментари били мета гласања према CINS-овој анализи; његова директорка је негирала да је дала код."}
+{"akter":"srpska-napredna-stranka","predmet":"sns-votr2-comment-voting-2019","uloga":"ЦИНС је путем IP адресе и анализе кода приписао апликацију интернет тиму странке; то је новинарски налаз."}
+{"akter":"platform-kurir","predmet":"sns-votr2-comment-voting-2019","uloga":"Медиј чији су коментари били мета гласања према ЦИНС-овој анализи; није оптужен за контролу апликације."}
+{"akter":"platform-espreso","predmet":"sns-votr2-comment-voting-2019","uloga":"Медиј чији су коментари били мета гласања према ЦИНС-овој анализи; његова директорка је негирала да је дала код."}
 {"akter":"vjt-beograd","predmet":"sound-device-15-march-2025-investigation-echr","uloga":"Водило предмет и окончало га службеном белешком; комисија је утврдила пропусте у његовом поступању."}
 {"akter":"vlada","predmet":"sound-device-15-march-2025-investigation-echr","uloga":"Тужена страна пред Европским судом; треба да се изјасни до 15. јануара 2027."}
 {"akter":"aleksandar-vucic","predmet":"sound-device-15-march-2025-investigation-echr","uloga":"Као тадашњи председник, према N1, негирао је употребу звучног уређаја 15. марта 2025."}
@@ -389,7 +389,7 @@
 {"akter":"dm-invest","predmet":"srbijagas-gasification-audit","uloga":"Извођач радова наведен у табелама ДРИ за 2024."}
 {"akter":"stanko-subotic","predmet":"subotic-cigarette-smuggling","uloga":"Окривљени; правоснажно ослобођен дела оптужби"}
 {"akter":"mihalj-kertes","predmet":"subotic-cigarette-smuggling","uloga":"Бивши царински директор и окривљени; ослобођен или оптужбе одбијене због застарелости"}
-{"akter":"jorgovanka-tabakovic","predmet":"tabakovic-doctorate-plagiarism-report","uloga":"Ауторка дисертације о којој је CINS објавио анализу"}
+{"akter":"jorgovanka-tabakovic","predmet":"tabakovic-doctorate-plagiarism-report","uloga":"Ауторка дисертације о којој је ЦИНС објавио анализу"}
 {"akter":"educons","predmet":"tabakovic-doctorate-plagiarism-report","uloga":"Универзитет на ком је дисертација одбрањена"}
 {"akter":"nbs","predmet":"tabakovic-doctorate-plagiarism-report","uloga":"Институција чија је гувернерка била Табаковић"}
 {"akter":"telekom-srbija","predmet":"telekom-kopernikus-acquisition-2018","uloga":"Купац који је добио одобрење регулатора за стицање контроле."}
