@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/serbiagas.xml</id>
  <title>Досије: Јавно предузеће „Србијагас“</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-21T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbiagas.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbiagas" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbiagas/541383d8</id>
+  <title>Догађај у повезаном предмету: Међувладин енергетски споразум Србије и Русије: Према Форбс Србији, закон о потврђивању споразума и даље је на снази; портал наводи да његов члан 2 искључује експропријацију и национализацију имовине пројект…</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-russia-oil-gas-framework?dogadjaj=1" />
+  <summary type="text">Датум: 2025-11-26. Извор: Forbes Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbiagas/b81d0bb5</id>
+  <title>Догађај у повезаном предмету: Међувладин енергетски споразум Србије и Русије: Према Форбс Србији, закон којим је Србија потврдила међувладин споразум са Русијом о сарадњи у нафтној и гасној привреди усвојен је 2008. Тачан дан усвајања у…</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-russia-oil-gas-framework?dogadjaj=0" />
+  <summary type="text">Датум: 2008. Извор: Forbes Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/serbiagas/5e4d8092</id>
   <title>Нов извор: Споразум између Владе Републике Србије и Владе Руске Федерације о сарадњи у области нафтне и гасне привреде</title>

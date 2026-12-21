@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/ministry-public-investments.xml</id>
  <title>Досије: Министарство за јавна улагања</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-21T00:00:00Z</updated>
+ <updated>2026-12-21T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ministry-public-investments.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ministry-public-investments" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-public-investments/a166fc83</id>
+  <title>Догађај у повезаном предмету: Тиршова 2: обустављен тендер након једине понуде изнад процене: Према Нова.рс, почетком августа 2024. на градилишту Тиршове 2 радило се у три смене, а нови најављени рок завршетка је 2025. или пре ЕКСПО-а, пос…</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/tirsova-2-tender-cancellation?dogadjaj=1" />
+  <summary type="text">Датум: 2024-08-07. Извор: Нова.рс.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-public-investments/e7e16fb5</id>
   <title>Чланак у архиви: Vlada Srbije se smanjuje: Nema više „bez portfelja“?</title>

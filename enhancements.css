@@ -548,6 +548,7 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .years-stats div{border:1px solid rgba(127,127,127,.35);padding:.75rem .9rem;display:flex;flex-direction:column;gap:.2rem}
 .years-stats strong{font-size:26px}
 .years-stats span{font-size:13px;opacity:.75}
+.years-lupa{font-size:13px;opacity:.75;margin:-.75rem 0 1.25rem}.years-lupa a{text-decoration:underline;text-underline-offset:2px}
 .years-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:2rem;align-items:start}
 @media (max-width:860px){.years-grid{grid-template-columns:1fr}}
 .years-grid h3{font-size:18px;margin:0 0 .75rem}

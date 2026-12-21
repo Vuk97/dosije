@@ -4561,7 +4561,32 @@
       const n=(e.sourceIds||[]).length;
       return `<li class="years-event"><time>${esc(String(e.date))}</time><div><a class="years-case" href="#/slucaj/${esc(c.id)}?dogadjaj=${i}">${esc(c.title)}</a>${newCases.has(c.id)&&i===0?'<b class="years-new">нов предмет</b>':''}${e.scheduled?'<b class="years-new">заказано</b>':''}<p>${esc(e.text||'')}</p><small>${n} ${n===1?'извор':'извора'}${office.length?` · учесници предмета који су тада имали јавну функцију: ${[...new Set(office)].slice(0,4).join(', ')}`:''}</small></div></li>`;}).join('');
     const stats=[[yearEvents.length,'датираних записа'],[new Set(yearEvents.map(x=>x.c.id)).size,'предмета у којима се нешто десило'],[newCases.size,'предмета који почињу те године'],[inYear.length,'забележених функција те године']];
-    return shell(`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div><div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.${inYear.some(x=>x.officeEvidence)?' Када је познат само месец, он не доказује функцију на одређени дан.':''}</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
+    return shell(`<section class="years-view"><h2 class="years-title">${year}.</h2><div class="years-stats">${stats.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div>${yearsLupaLine(year)}<div class="years-grid"><div><h3>Шта се десило</h3>${eventRows?`<ol class="years-events">${eventRows}</ol>`:'<p>За ову годину нема датираних записа у предметима.</p>'}</div><aside><h3>Ко је тада имао функцију</h3><p class="tiny">Само профили са сопственом, изворно забележеном хронологијом функција. Функција без наведеног краја рачуна се само за годину у којој је забележена; колико је после тога трајала, граф не зна.${inYear.some(x=>x.officeEvidence)?' Када је познат само месец, он не доказује функцију на одређени дан.':''}</p>${officeList?`<ul class="years-offices">${officeList}</ul>`:'<p>Нема забележених функција за ову годину.</p>'}${inYear.length>held.length?`<p class="tiny">Приказано ${held.length} од ${inYear.length}; највише функције прве.</p>`:''}</aside></div></section>`);
+  }
+  // Године моћи: један ред по години ка Лупи. Лупа не објављује мали индекс трагова по датуму, па ред отвара
+  // претрагу прегледа Лупе по броју године, тј. трагове чији текст помиње ту годину. Ред постоји само ако издање
+  // има Лупу: lupa-summary/all.json се чита једном и памти; ако фајла нема или није исправан, ред се не приказује.
+  let yearsLupaState=null;
+  function yearsLupaLineHTML(year){
+    const y=String(year??'');if(!/^\d{4}$/.test(y))return '';
+    return `<p class="years-lupa"><a href="${esc('lupa.html#alat=pregled&q='+encodeURIComponent(y))}">${esc('Трагови Лупе који помињу '+y+'.')}</a></p>`;
+  }
+  function yearsLupaLine(year){
+    const y=String(year??'');if(!/^\d{4}$/.test(y))return '';
+    if(yearsLupaState==='ready')return yearsLupaLineHTML(y);
+    if(yearsLupaState==='missing')return '';
+    if(!yearsLupaState){
+      if(typeof fetch!=='function'){yearsLupaState='missing';return '';}
+      yearsLupaState='loading';
+      Promise.resolve().then(()=>fetch('lupa-summary/all.json',{credentials:'same-origin'})).then(r=>r&&r.ok?r.json():null)
+        .then(summary=>{yearsLupaState=summary&&typeof summary==='object'&&Array.isArray(summary.tools)&&summary.tools.length?'ready':'missing';},()=>{yearsLupaState='missing';})
+        .then(refreshYearsLupaLine);
+    }
+    return `<span data-years-lupa-slot="${esc(y)}" hidden></span>`;
+  }
+  function refreshYearsLupaLine(){
+    if(typeof document==='undefined'||typeof document.querySelectorAll!=='function')return;
+    document.querySelectorAll('[data-years-lupa-slot]').forEach(slot=>{const html=yearsLupaState==='ready'?yearsLupaLineHTML(slot.dataset.yearsLupaSlot):'';const host=slot.parentElement;if(html)slot.insertAdjacentHTML('afterend',html);slot.remove();if(html&&host&&typeof localize==='function')localize(host);});
   }
   // veza:start
   let vezaGraphCache=null;
