@@ -1,0 +1,126 @@
+(() => {
+  'use strict';
+  const CODE = /^[789][0-9]{4}$/;
+  const SECTIONS = [
+    ['election','Избори 2026.'],['grants','Медијски конкурси'],['offices','Јавне функције'],
+    ['cases','Предмети'],['procurement','Јавне набавке'],['articles','Чланци']
+  ];
+  const UNKNOWN = 'немамо податак';
+  const STYLE = 'display:block;box-sizing:border-box;max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:break-word;';
+  const esc = value => String(value ?? UNKNOWN).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeURL = value => {
+    if (typeof value !== 'string' || /\s|\\/.test(value)) return null;
+    try {
+      const u = new URL(value);
+      return ['http:','https:'].includes(u.protocol) && !u.username && !u.password ? value : null;
+    } catch { return null; }
+  };
+  const codeOK = value => typeof value === 'string' && CODE.test(value);
+  const idOK = value => typeof value === 'string' && /^[A-Za-z0-9][A-Za-z0-9_-]{0,179}$/.test(value);
+  const KINDS = Object.freeze({'archive capture':'снимљено','archive capture of list names':'снимљено','checked':'прочитано','publication':'објављено',
+    'article date in geo index':'објављено','article date in retained exact URL and publisher metadata':'објављено','case status date':'стање на дан',
+    'observed register':'прочитано','registry last modification':'последња измена'});
+  const day = v => /^\d{4}-\d{2}-\d{2}$/.test(v||'') ? v.split('-').reverse().map(Number).join('. ')+'.' : /^\d{4}$/.test(v||'') ? v+'.' : String(v||'');
+  const num = v => typeof v==='number' && Number.isFinite(v) ? v.toLocaleString('sr-RS') : UNKNOWN;
+  const cite = ref => {
+    const url = safeURL(ref?.url);
+    if (!url || typeof ref.publisher !== 'string' || typeof ref.date !== 'string') return '';
+    return `<a href="${esc(url)}" rel="noopener noreferrer">${esc(ref.publisher)}</a> <small>(${esc(KINDS[ref.dateKind]?KINDS[ref.dateKind]+' ':'')}${esc(day(ref.date))})</small>`;
+  };
+  const citations = rows => [...new Set((Array.isArray(rows) ? rows : []).map(cite).filter(Boolean))].join('; ');
+  // A row without a public source and a date is never shown.
+  const usable = rows => (Array.isArray(rows) ? rows : []).filter(r => r && typeof r==='object' && typeof r.date==='string' && citations(r.sources));
+  const allSources = rows => `<p><small>Извор: ${citations(rows.flatMap(r=>r.sources))}</small></p>`;
+  const CELL = 'padding:.4rem .5rem;border-top:1px solid rgba(160,190,170,.4);text-align:left;vertical-align:top;overflow-wrap:break-word;';
+  const table = (heads, rows) => `<table style="width:100%;border-collapse:collapse;margin:.5rem 0"><thead><tr>${heads.map(h=>`<th scope="col" style="${CELL}white-space:nowrap">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td style="${CELL}${/^[\d.,]+%?$/.test(String(c))?'white-space:nowrap':''}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  const more = (label, all, shown, draw) => draw(all.slice(0,shown)) + (all.length>shown ? `<details><summary style="cursor:pointer;padding:.6rem 0;min-height:24px">${label} (још ${num(all.length-shown)})</summary>${draw(all.slice(shown))}</details>` : '');
+  const caseHref = id => idOK(id) ? `#/slucaj/${esc(id)}` : '';
+  const period = r => `${r.from ? day(r.from) : 'почетак није уписан'} – ${r.to ? day(r.to) : 'крај није уписан'}`;
+  const DRAW = {
+    election(rows, s) {
+      const valid = s.totals?.valid, t = s.totals || {};
+      const sorted = [...rows].sort((a,b)=>(b.votes||0)-(a.votes||0));
+      const line = t.registered ? `<p>Уписано ${num(t.registered)} бирача, гласало ${num(t.appeared)} (${(100*t.appeared/t.registered).toFixed(1).replace('.',',')}%), на ${num(t.stations)} бирачких места. Неважећих листића: ${num(t.invalid)}.</p>` : '';
+      return line + more('Прикажи све листе', sorted, 5, part => table(['Листа','Гласови','Удео'], part.map(r=>[esc(r.label ?? UNKNOWN), num(r.votes), valid ? (100*r.votes/valid).toFixed(1).replace('.',',')+'%' : UNKNOWN]))) + allSources(rows);
+    },
+    grants(rows) { return table(['Година','Додела','Износ, РСД'], rows.map(r=>[esc(r.year ?? r.date), num(r.count), num(r.rsd)])) + allSources(rows); },
+    offices(rows) {
+      const sorted = [...rows].sort((a,b)=>Number(Boolean(a.to))-Number(Boolean(b.to)) || String(b.from||'').localeCompare(String(a.from||'')));
+      return more('Прикажи све уписе', sorted, 8, part => table(['Функционер','Функција и период','Извор'], part.map(r=>[esc(r.officeholder ?? UNKNOWN),
+        `${esc(String(r.publicFunction ?? UNKNOWN).replace(/^функција према регистру:\s*/u,''))}${r.institution?`, ${esc(r.institution)}`:''}<br><small>${esc(period(r))}</small>`, citations(r.sources)])));
+    },
+    cases(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0"><a href="${caseHref(r.caseId)||'#/slucajevi'}">${esc(r.title || 'Отвори предмет')}</a>${r.category?` · ${esc(r.category)}`:''}<br><small>Стање на дан ${esc(day(r.date))} Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
+    procurement(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0">${r.procurementId?`Набавка ${esc(r.procurementId)}`:`<a href="${caseHref(r.caseId)||'#/slucajevi'}">Отвори предмет</a>`} · ${esc(day(r.date))}<br><small>${r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
+    articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}</li>`).join('')}</ul>`); },
+  };
+  function summary(sections) {
+    const e = usable(sections.election?.rows), g = usable(sections.grants?.rows), o = usable(sections.offices?.rows), t = sections.election?.totals || {}, out = [];
+    if (e.length) { const top = [...e].sort((a,b)=>(b.votes||0)-(a.votes||0))[0]; out.push(`Највише гласова 25. октобра 2026: ${esc(top.label)} (${num(top.votes)})`); }
+    if (t.registered) out.push(`излазност ${(100*t.appeared/t.registered).toFixed(1).replace('.',',')}%`);
+    if (g.length) out.push(`${num(g.reduce((n,r)=>n+(r.rsd||0),0))} РСД додељено медијима на конкурсима ${esc(g[0].year)}–${esc(g[g.length-1].year)}`);
+    if (o.length) out.push(`${num(o.length)} уписа јавних функција`);
+    return out.length ? `<ul style="padding-left:1.2rem">${out.map(x=>`<li>${x[0].toLocaleUpperCase('sr-RS')+x.slice(1)}</li>`).join('')}</ul>` : '';
+  }
+  function render(data, code) {
+    if (!codeOK(code) || !data || data.version!==1 || data.code!==code || typeof data.name!=='string' ||
+        !data.sections || Object.keys(data.sections).length!==SECTIONS.length ||
+        SECTIONS.some(([key]) => !Object.hasOwn(data.sections,key))) throw new Error('Invalid municipal dossier identity');
+    let html=`<section style="${STYLE}" aria-label="Досије општине"><h2 style="${STYLE}">${esc(data.name)}</h2>${summary(data.sections)}`;
+    for (const [key,label] of SECTIONS) {
+      const s = data.sections[key];
+      if (!s || !['DATA','UNKNOWN'].includes(s.status) || !Array.isArray(s.rows)) throw new Error('Invalid municipal dossier section');
+      const rows = s.status==='DATA' ? usable(s.rows) : [];
+      html += `<section style="${STYLE}margin:2rem 0" data-opstina-section="${key}"><h3>${label}</h3>`;
+      if (rows.length) {
+        html += DRAW[key](rows, s);
+        const recipients = key==='grants' ? usable(s.recipients) : [];
+        if (recipients.length) html += `<h4>Прегледани примаоци</h4>${more('Прикажи све примаоце', recipients, 5, part => table(['Година','Прималац','Износ, РСД'], part.map(r=>[esc(r.year ?? r.date), esc(r.recipient ?? UNKNOWN), num(r.rsd)])))}${s.recipientNote?`<p><small>${esc(s.recipientNote)}</small></p>`:''}`;
+        if (s.note) html += `<p style="${STYLE}"><small>${esc(s.note)}</small></p>`;
+      } else { html += `<p>${UNKNOWN}</p>`; }
+      html += '</section>';
+    }
+    return html+`<p><small>Званична шифра: ${esc(code)}</small></p></section>`;
+  }
+  function renderDirectory(data) {
+    if (!data || data.version!==1 || !Array.isArray(data.municipalities)) throw new Error('Invalid municipality directory');
+    const seen=new Set();
+    const keys=new Map(SECTIONS);
+    const rows=data.municipalities.map(row=>{
+      if (!row || !codeOK(row.code) || seen.has(row.code) || typeof row.name!=='string' || !row.name.trim() ||
+          !Array.isArray(row.knownSections) || row.knownSections.some(k=>!keys.has(k)) ||
+          new Set(row.knownSections).size!==row.knownSections.length) throw new Error('Invalid municipality directory row');
+      seen.add(row.code);
+      return `<li style="${STYLE}padding:.5rem 0;border-top:1px solid #aaa"><a href="#/opstina/${esc(row.code)}">${esc(row.name)}</a> · ${esc(row.code)} · ${row.knownSections.length}/6 одељака са подацима<div>${row.knownSections.map(k=>esc(keys.get(k))).join(' · ')||UNKNOWN}</div></li>`;
+    });
+    return `<section style="${STYLE}" aria-label="Досијеи општина"><h2>Досијеи општина</h2><p>${rows.length} досијеа по званичним шифрама. Број одељака показује доступне изворне записе, не потпуност података.</p><ul style="${STYLE}list-style:none;padding-left:0">${rows.join('')}</ul></section>`;
+  }
+  const targetOK=value=>value==='index'||codeOK(value);
+  const exactHash=value=>value==='index'?'#/opstina':`#/opstina/${value}`;
+  function shell(code) {
+    return targetOK(code) ? `<div style="${STYLE}" data-opstina-dosije="${esc(code)}"><p role="status">Учитавање досијеа…</p></div>` : `<p role="status">${UNKNOWN}</p>`;
+  }
+  const requests = new WeakMap();
+  async function load(node, code, {fetchImpl = (...args)=>fetch(...args), current = c => typeof location!=='undefined' && location.hash===exactHash(c)}={}) {
+    if (!node || !targetOK(code) || node.dataset?.opstinaDosije !== code) return false;
+    const token = {};
+    requests.set(node,token);
+    const active = () => node.isConnected!==false && node.dataset?.opstinaDosije===code && requests.get(node)===token && current(code);
+    if (!active()) return false;
+    try {
+      const response = await fetchImpl(`opstina-dosije/${code}.json`,{credentials:'same-origin'});
+      if (!response.ok) throw new Error('Unknown municipal dossier');
+      const data = await response.json();
+      if (!active()) return false;
+      const html=code==='index'?renderDirectory(data):render(data,code);
+      if (!active()) return false;
+      node.innerHTML=html;
+      return true;
+    } catch {
+      if (active()) node.innerHTML=`<p role="status">${UNKNOWN}</p>`;
+      return false;
+    }
+  }
+  const api=Object.freeze({shell,render,renderDirectory,load});
+  if (typeof module!=='undefined' && module.exports) module.exports=api;
+  if (typeof window!=='undefined') window.DOSIJE_OPSTINA_DOSIJE=api;
+})();

@@ -146,6 +146,9 @@
   function patternContext(){return {entityHref:id=>E.has(id)?entityRoute(E.get(id)):'',caseHref:id=>C.has(id)?'#/slucaj/'+encodeURIComponent(id):'',eventText:(caseId,index)=>C.get(caseId)?.events?.[index]?.text||''};}
   function patternSection(scope){return patternsReady()?window.DOSIJE_PATTERNS_VIEW.section(window.DOSIJE_PATTERNS_DATA,scope,patternContext()):'';}
   const officialRegistersEnabled=()=>document.querySelector('meta[name="dosije-official-registers"]')?.content==='1';
+  const opstinaDossierEnabled=()=>document.querySelector('meta[name="dosije-opstina-dosije"]')?.content==='1';
+  const opstinaDossierCode=hash=>/^#\/opstina\/([789][0-9]{4})$/.exec(hash)?.[1]||'';
+  const opstinaDossierTarget=hash=>hash==='#/opstina'?'index':opstinaDossierCode(hash);
   const publisherInArchive=id=>archiveEnabled()&&
     (document.querySelector('meta[name="dosije-archive-publisher-ids"]')?.content||'').split(' ').includes(id);
   function mediaFrequencyEnabled(){
@@ -207,6 +210,7 @@
     if(['osoba','subjekt'].includes(route)&&document.querySelector('meta[name="dosije-actor-chronology"]')?.content==='1')files.push('actor-chronology-scene.js');
     if(['osoba','subjekt','signali'].includes(route)&&affiliationSignalsEnabled())files.push('affiliation-signals.js');
     if(['subjekt','izbori','konkursi','opstina'].includes(route)&&officialRegistersEnabled()){files.push('official-registers.js');if(route==='izbori')files.push('municipality-geo-data.js');}
+    if(route==='opstina'&&opstinaDossierEnabled()&&opstinaDossierTarget(location.hash))files.push('opstina-dosije.js');
     if(route==='mediji')files.push('media-publisher.js');
     if(route==='mediji'&&mediaFrequencyEnabled())files.push('media-publisher-data.js');
     if((route==='arhiva'||route==='pretraga')&&archiveEnabled())files.push('archive-view.js');
@@ -564,6 +568,7 @@
         ['novo','Ново у издању','шта је додато од прошлог издања']]],
       ['novac','Новац и власт','јавни новац, имовина и избори',[
         ['novac','Новац','токови јавног новца и уговори'],['imovina','Имовина','пријављена имовина функционера'],['opstine','Општине','трагови по општинама'],
+        ...(opstinaDossierEnabled()?[['opstina','Досијеи општина','извори по званичној шифри општине']]:[]),
         ...(officialRegistersEnabled()?[['izbori','Избори 2026','збирни резултати РИК-а'],['konkursi','Јавни новац за медије','доделе на конкурсима 2015–2022']]:[]),
         ['revizija','Ревизија','налази ревизора']]],
       ['istrazi','Истражи','питај, склопи досије, затражи документ',[
@@ -5895,7 +5900,7 @@
     else if(route==='praznine'){content=directoryShell('Празнине и противречности','Месеци у којима корпус прати предмет а хронологија ћути, застали предмети, записи који се међусобно не слажу и најављени рокови без записа о исходу, са изворима и поузданошћу.','<a href="#/slucajevi">← Предмети</a>',gapsEnabled()&&window.DOSIJE_GAPS_VIEW?window.DOSIJE_GAPS_VIEW.renderIndex(location.hash,gapsContext()):'<p role="status">Празнине и противречности нису део овог издања.</p>');section='slucajevi';}
     else if(route==='rokovi'){content=directoryShell('Најаве и рокови','Датиране јавне најаве функционера и јавних тела о проверљивим исходима, са роком и исходом који су јавни извори касније забележили.','<a href="#/slucajevi">← Предмети</a>',promisesEnabled()&&window.DOSIJE_PROMISES_VIEW?window.DOSIJE_PROMISES_VIEW.renderIndex(location.hash,promiseContext()):'<p role="status">Најаве и рокови нису део овог издања.</p>');section='slucajevi';}
     else if(route==='konkursi'){content=directoryShell('Јавни новац за медије','Одлуке о додели средстава за медијске пројекте 2015–2022. Износи су номинални и не потврђују исплату.','<a href="#/mediji">← Медији</a>',officialRegistersEnabled()&&window.DOSIJE_OFFICIAL_REGISTERS?window.DOSIJE_OFFICIAL_REGISTERS.shell('grants'):'<p role="status">Званични регистри нису део овог издања.</p>');section='mediji';}
-    else if(route==='opstina'){content=directoryShell('Општине','Изборни резултат и јавни новац за медије, спојени званичном шифром општине.','<a href="#/izbori">Избори</a> · <a href="#/konkursi">Конкурси за медије</a>',officialRegistersEnabled()&&window.DOSIJE_OFFICIAL_REGISTERS?window.DOSIJE_OFFICIAL_REGISTERS.shell(id?'place':'places',id):'<p role="status">Званични регистри нису део овог издања.</p>');section='subjekti';}
+    else if(route==='opstina'){const oldRegisters=officialRegistersEnabled()&&window.DOSIJE_OFFICIAL_REGISTERS?window.DOSIJE_OFFICIAL_REGISTERS.shell(id?'place':'places',id):'<p role="status">Званични регистри нису део овог издања.</p>';const target=opstinaDossierTarget(location.hash);const dossier=opstinaDossierEnabled()&&target&&(target==='index'?!id:target===id)&&window.DOSIJE_OPSTINA_DOSIJE;content=directoryShell('Општине','Изборни резултат и јавни новац за медије, спојени званичном шифром општине.','<a href="#/opstina">Општине</a> · <a href="#/izbori">Избори</a> · <a href="#/konkursi">Конкурси за медије</a>',dossier?dossier.shell(target)+(officialRegistersEnabled()&&window.DOSIJE_OFFICIAL_REGISTERS?'<details><summary>Званични регистри: детаљи</summary>'+oldRegisters+'</details>':''):oldRegisters);section='subjekti';}
     else if(route==='izbori'){content=directoryShell('Избори','Званични резултати Републичке изборне комисије: по листама, општинама и бирачким местима.','<a href="#/subjekti">← Организације</a>',officialRegistersEnabled()&&window.DOSIJE_OFFICIAL_REGISTERS?window.DOSIJE_OFFICIAL_REGISTERS.shell():'<p role="status">Званични регистри нису део овог издања.</p>');section='subjekti';}
     else if(route==='pokrivenost'){content=directoryShell('Покривеност корпуса','Шта је у корпусу, где недостају записи и шта се променило између издања.','<a href="#/arhiva">← Архива</a>',corpusCoverageEnabled()&&window.DOSIJE_CORPUS_COVERAGE_VIEW?window.DOSIJE_CORPUS_COVERAGE_VIEW.shell():'<p role="status">Покривеност није део овог издања.</p>');section='arhiva';}
     else if(route==='mediji'&&id){
@@ -5938,6 +5943,7 @@
     if(route==='registar-imovine'&&id==='nelogicnosti')window.DOSIJE_ASSET_DECLARATIONS_VIEW?.mountList(app,{localize});
     if(route==='pokrivenost'&&corpusCoverageEnabled())window.DOSIJE_CORPUS_COVERAGE_VIEW?.bind(app);
     if(['subjekt','izbori','konkursi','opstina'].includes(route)&&officialRegistersEnabled())window.DOSIJE_OFFICIAL_REGISTERS?.bind(app);
+    if(route==='opstina'&&opstinaDossierEnabled()){const target=opstinaDossierTarget(location.hash);const node=app.querySelector('[data-opstina-dosije]');if(target&&(target==='index'?!id:target===id)&&node)window.DOSIJE_OPSTINA_DOSIJE?.load(node,target,{current:value=>opstinaDossierTarget(location.hash)===value}).then(ok=>{if(ok&&node.isConnected&&opstinaDossierTarget(location.hash)===target)localize(node);});}
     if((route==='mediji'||route==='slucaj')&&mediaFrequencyEnabled())window.DOSIJE_MEDIA_FREQUENCY_VIEW?.bindCaseCoverage?.(app,{caseId:route==='slucaj'?id:'',localize});
     if(route==='mediji'&&id)localize(app);
     if(route==='mediji'&&!id){window.DOSIJE_MEDIA_SCENE?.bind(document.querySelector('.media-lens'));if(mediaFrequencyEnabled())window.DOSIJE_MEDIA_FREQUENCY_VIEW?.bindMedia(app,{entities:E});localize(app);}
