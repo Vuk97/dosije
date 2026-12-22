@@ -18,9 +18,19 @@
     <p class="tz-lead">У предметима Досијеа постоје питања на која објављени извори не одговарају. За многа од њих постоји документ, а орган власти мора да одговори на захтев сваког грађанина. Изабери питање, допуни своје податке и пошаљи захтев органу.</p>
     <div class="tz-caution">
       <p><b>Ово је образац, а не правни савет.</b> Провери текст пре слања. Захтев значи да тражиш документ. Не значи да је неко прекршио закон.</p>
-      <p><b>Име и адреса остају само у овој страници прегледача.</b> Досије их не чува, не шаље и не уписује у адресу странице. Кад затвориш страницу, нестају.</p>
+      <p><b>Име и адреса остају само у овој страници прегледача.</b> Досије их не чува, не шаље и не уписује у адресу странице. Кад затвориш страницу, нестају. У списак „Моји захтеви“ улазе само орган, предмет, тражени документ и датуми, и то кад изабереш „Сачувај“.</p>
     </div>
     <noscript><p class="tz-caution">За састављање писма потребан је укључен JavaScript.</p></noscript>
+
+    <details id="moji" class="tm">
+      <summary id="tm-sum">Моји захтеви</summary>
+      <p><b>Списак остаје само у овом прегледачу.</b> Досије га не види и не прима. Ко користи исти прегледач, може да га прочита. Ако обришеш податке прегледача, нестаје, па повремено преузми копију.</p>
+      <p id="tm-empty">Још нема сачуваних захтева. Изабери документ, пошаљи писмо и у кораку 3 изабери „Сачувај у Моје захтеве“. Овде ће бити рок и следећи корак.</p>
+      <ol id="tm-list" class="tz-list"></ol>
+      <div id="tm-tools" class="tz-actions" hidden><button type="button" id="tm-ics">Сви рокови у календар (.ics)</button><button type="button" id="tm-backup" class="tz-second">Преузми копију (.json)</button><button type="button" id="tm-clear" class="tz-second">Обриши све</button></div>
+      <label class="tm-file">Врати списак из копије (.json)<input id="tm-file" type="file" accept=".json,application/json"></label>
+      <p id="tm-msg" role="status"></p>
+    </details>
 
     <section class="tz-filter" aria-label="Претрага и филтери">
       <label class="tz-wide">Претрага (ћирилица или латиница)<input id="tz-q" type="search" autocomplete="off" placeholder="на пример: метро, ugovor, Нови Сад"></label>
@@ -73,8 +83,14 @@
         <button type="button" id="tz-ics">Преузми подсетник (.ics)</button>
       </div>
       <p id="tz-deadline" role="status"></p>
+      <div class="tz-row">
+        <label>Дан када је захтев послат<input id="tm-sent" type="date" autocomplete="off"></label>
+        <button type="button" id="tm-save">Сачувај у Моје захтеве</button>
+      </div>
+      <p class="tz-muted">Чувају се орган, предмет, тражени документ и датуми, само у овом прегледачу. Име, адреса и контакт се не чувају.</p>
+      <p id="tm-saved" role="status"></p>
 
-      <h3>4. Ако орган ћути или одбије</h3>
+      <h3 id="tz-step4" tabindex="-1">4. Ако орган ћути или одбије</h3>
       <p id="tz-remedy"></p>
       <div class="tz-grid">
         <div class="tz-fields">
@@ -111,8 +127,10 @@
     </section>
   </main>
   <pre id="tz-print" aria-hidden="true"></pre>
+  <script src="pismo.js"></script>
   <script src="trazi-view.js"></script>
+  <script src="trazi-moji.js"></script>
   <script src="trazi-data.js"></script>
-  <script>window.DOSIJE_TRAZI_VIEW.mount(document, window.DOSIJE_TRAZI_DATA, window);</script>
+  <script>window.DOSIJE_TRAZI_MOJI.mount(document, window.DOSIJE_TRAZI_DATA, window, window.DOSIJE_TRAZI_VIEW.mount(document, window.DOSIJE_TRAZI_DATA, window));</script>
 </body>
 </html>

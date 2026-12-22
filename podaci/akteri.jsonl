@@ -81,10 +81,10 @@
 {"id":"dragan-solak","ime":"Dragan Šolak","predmeti":["adria-news-control-transition-2026"],"vrsta":"person"}
 {"id":"dragan-stevanovic","ime":"Драган Стевановић","predmeti":["pkb-asset-privatization"],"vrsta":"person"}
 {"id":"dragan-trivan","ime":"Драган Триван","predmeti":["protekta-ds-donation-treasury-contracts"],"vrsta":"person"}
-{"id":"dragan-vucicevic","ime":"Драган Ј. Вучићевић","predmeti":["informer-dojcinovic-civil-judgment"],"vrsta":"person"}
+{"id":"dragan-vucicevic","ime":"Драган Ј. Вучићевић","predmeti":["informer-dojcinovic-civil-judgment","vucicevic-informer-panic-disorder-detention-2026"],"vrsta":"person"}
 {"id":"dragoljub-simonovic","ime":"Драгољуб Симоновић","predmeti":["attack-milan-jovanovic"],"vrsta":"person"}
 {"id":"dragoljub-vucicevic","ime":"Драгољуб Вучићевић","predmeti":["galenika1-procurement"],"vrsta":"person"}
-{"id":"dri","ime":"Државна ревизорска институција Србије","predmeti":["belgrade-university-financial-audit-and-rector-election","crveni-krst-bulatovic-budget-spending","krusevac-toplana-coal-procurement","krusik","secondary-school-procurement-audit","srbijagas-gasification-audit"],"vrsta":"institution"}
+{"id":"dri","ime":"Државна ревизорска институција Србије","predmeti":["belgrade-university-financial-audit-and-rector-election","crveni-krst-bulatovic-budget-spending","krusevac-toplana-coal-procurement","krusik","msk-kikinda-rally-payments-indictment-2026","secondary-school-procurement-audit","srbijagas-gasification-audit"],"vrsta":"institution"}
 {"id":"dusan-antonic","ime":"Душан Антонић","predmeti":["agrobanka-credit-proceedings"],"vrsta":"person"}
 {"id":"dusan-bajatovic","ime":"Душан Бајатовић","predmeti":["srbijagas-gasification-audit"],"vrsta":"person"}
 {"id":"dusan-borovica","ime":"Душан Боровица","predmeti":["rbv-borovica-loans"],"vrsta":"person"}
@@ -99,7 +99,7 @@
 {"id":"evon-invest-trade-corp","ime":"Evon Invest & Trade Corp.","predmeti":["mali-children-school-fees-offshore-payments"],"vrsta":"company"}
 {"id":"expo-2027-company","ime":"ЕКСПО 2027 д.о.о.","predmeti":["expo-procurement-disclosure"],"vrsta":"company"}
 {"id":"firefly-productions","ime":"FIREFLY PRODUCTIONS DOO BEOGRAD-PALILULA","predmeti":[],"vrsta":"company"}
-{"id":"first-basic-prosecutor-belgrade","ime":"Прво основно јавно тужилаштво у Београду","predmeti":["hotel-jugoslavija-site-construction-without-permit-2026","threat-attack-marko-dragoslavic"],"vrsta":"institution"}
+{"id":"first-basic-prosecutor-belgrade","ime":"Прво основно јавно тужилаштво у Београду","predmeti":["government-garage-abuse-investigation-2026","hotel-jugoslavija-site-construction-without-permit-2026","threat-attack-marko-dragoslavic"],"vrsta":"institution"}
 {"id":"fk-novi-pazar","ime":"Фудбалски клуб Нови Пазар","predmeti":["novi-pazar-stadium-procurement"],"vrsta":"institution"}
 {"id":"fon","ime":"Факултет организационих наука Универзитета у Београду","predmeti":["mali-doctorate-academic-integrity"],"vrsta":"institution"}
 {"id":"future-media-services","ime":"Future Media Services","predmeti":["telekom-premier-league-rights-2021"],"vrsta":"company"}
@@ -163,6 +163,7 @@
 {"id":"marija-lukic","ime":"Марија Лукић","predmeti":["brus-jelicic-lukic-proceeding"],"vrsta":"person"}
 {"id":"marinika-tepic","ime":"Тепић Мариника","predmeti":["jagodina-markovic-allegations","serbia-parliamentary-election-2026"],"vrsta":"person"}
 {"id":"marko-dragoslavic","ime":"Марко Драгосављевић","predmeti":["threat-attack-marko-dragoslavic"],"vrsta":"person"}
+{"id":"marko-kricak","ime":"Марко Кричак","predmeti":["government-garage-abuse-investigation-2026"],"vrsta":"person"}
 {"id":"marko-miskovic","ime":"Марко Мишковић","predmeti":["miskovic-tax-evasion"],"vrsta":"person"}
 {"id":"meho-mahmutovic","ime":"Мехо Махмутовић","predmeti":["novi-pazar-stadium-procurement"],"vrsta":"person"}
 {"id":"mgsi","ime":"Министарство грађевинарства, саобраћаја и инфраструктуре","predmeti":["belgrade-metro-direct-contracting","hotel-jugoslavija-site-construction-without-permit-2026","morava-corridor-cost-and-contract-disclosure","roads-opened-before-completion-and-use-permit"],"vrsta":"institution"}
@@ -183,6 +184,7 @@
 {"id":"milos-knezevic","ime":"Милош Кнежевић","predmeti":["iv-department-nargile-proceeding"],"vrsta":"person"}
 {"id":"milos-tofilovic","ime":"Милош Тофиловић","predmeti":["jovanjica"],"vrsta":"person"}
 {"id":"milos-vesovic","ime":"Милош Вешовић","predmeti":["iv-department-nargile-proceeding"],"vrsta":"person"}
+{"id":"milos-vucevic","ime":"Милош Вучевић","predmeti":["vucevic-novi-sad-expropriation-arrests-2026"],"vrsta":"person"}
 {"id":"milutin-jelicic","ime":"Милутин Јеличић","predmeti":["brus-jelicic-lukic-proceeding"],"vrsta":"person"}
 {"id":"mini-hydro-investments","ime":"Мини Хидро Инвестментс д.о.о. Београд (Вождовац)","predmeti":["petrovic-post-ems-hydro-approval"],"vrsta":"company"}
 {"id":"ministarstvo-finansija","ime":"Министарство финансија","predmeti":["postanska-stedionica-liquidity-bond-buyback-2026","protekta-ds-donation-treasury-contracts"],"vrsta":"institution"}
@@ -200,6 +202,7 @@
 {"id":"mobtel","ime":"Мобтел","predmeti":["karic-mobtel-parallel-proceedings"],"vrsta":"company"}
 {"id":"mondo-inc","ime":"Мондо инц. д.о.о.","predmeti":["telekom-wireless-media-2018-agreement"],"vrsta":"company"}
 {"id":"mp-1402","ime":"Несторовић Бранимир","predmeti":["izbori-za-predsednika-republike-2026"],"vrsta":"person"}
+{"id":"msk-kikinda","ime":"Метанолско-сирћетни комплекс Кикинда","predmeti":["msk-kikinda-rally-payments-indictment-2026"],"vrsta":"organization"}
 {"id":"mtel-podgorica","ime":"MTEL d.o.o. Podgorica","predmeti":[],"vrsta":"company"}
 {"id":"narodna-banka-srbije","ime":"Народна банка Србије","predmeti":[],"vrsta":"institution"}
 {"id":"national-assembly-serbia","ime":"Народна скупштина Републике Србије","predmeti":["smena-vlasti-2026"],"vrsta":"institution"}
@@ -240,7 +243,7 @@
 {"id":"platform-progress-rs","ime":"Progress.rs","predmeti":["progress-ocisti-claims-2026"],"vrsta":"platform"}
 {"id":"platform-twitter","ime":"Твитер","predmeti":["meta-serbia-cib-takedown-2022-2023","serbia-twitter-removal-8558-2020","sns-castle-network-2019-2020"],"vrsta":"platform"}
 {"id":"platform-youtube","ime":"Јутјуб","predmeti":["meta-serbia-cib-takedown-2022-2023"],"vrsta":"platform"}
-{"id":"police-ministry","ime":"Министарство унутрашњих послова Републике Србије","predmeti":["2022-vote-buying-reports","bac-pio-fund-temporary-contracts-2026","baric-prva-iskra-eksplozije-2026","bia-hybrid-threats-centre-surveillance-claims-2026"],"vrsta":"institution"}
+{"id":"police-ministry","ime":"Министарство унутрашњих послова Републике Србије","predmeti":["2022-vote-buying-reports","bac-pio-fund-temporary-contracts-2026","baric-prva-iskra-eksplozije-2026","bia-hybrid-threats-centre-surveillance-claims-2026","government-garage-abuse-investigation-2026"],"vrsta":"institution"}
 {"id":"policija-beograd","ime":"Полицијска управа за град Београд","predmeti":["savamala"],"vrsta":"institution"}
 {"id":"policija-republike-srpske","ime":"Полиција Републике Српске","predmeti":["republika-srpska-support-vucic-election-2026"],"vrsta":"institution"}
 {"id":"power-china","ime":"Пауер Констракшн Корпорејшн оф Чајна","predmeti":["belgrade-metro-direct-contracting"],"vrsta":"company"}
@@ -254,7 +257,8 @@
 {"id":"privatization-agency-serbia","ime":"Агенција за приватизацију Републике Србије","predmeti":["vrsacki-vinogradi-guan-nan-sale"],"vrsta":"institution"}
 {"id":"promont-group","ime":"„Promont Group“ д. о. о., Нови Сад","predmeti":["srbijagas-gasification-audit"],"vrsta":"company"}
 {"id":"protekta-grup","ime":"Протекта груп","predmeti":["protekta-ds-donation-treasury-contracts"],"vrsta":"company"}
-{"id":"prvi-osnovni-sud-u-beogradu","ime":"Први основни суд у Београду","predmeti":["mitrovic-fatal-traffic-collision"],"vrsta":"institution"}
+{"id":"provincial-government-vojvodina","ime":"Влада АП Војводине / Извршно веће АП Војводине","predmeti":["vuletic-provincial-housing-grants-2026"],"vrsta":"institution"}
+{"id":"prvi-osnovni-sud-u-beogradu","ime":"Први основни суд у Београду","predmeti":["government-garage-abuse-investigation-2026","mitrovic-fatal-traffic-collision"],"vrsta":"institution"}
 {"id":"putevi-srbije","ime":"Јавно предузеће „Путеви Србије“","predmeti":["ib22-raska-novi-pazar-contract-2022","novi-pazar-bypass-procurement-2021"],"vrsta":"institution"}
 {"id":"radenko-kecojevic","ime":"Раденко Кецојевић","predmeti":["drumska-mafija-toll-fraud"],"vrsta":"person"}
 {"id":"radoica-milosavljevic","ime":"Радоица Милосављевић","predmeti":["sns-belgrade-headquarters-property-gift"],"vrsta":"person"}
@@ -272,6 +276,7 @@
 {"id":"reri","ime":"Регулаторни институт за обновљиву енергију и животну средину (РЕРИ)","predmeti":["jadar-environmental-assessment-scope"],"vrsta":"institution"}
 {"id":"rfzo","ime":"Републички фонд за здравствено осигурање","predmeti":["covid-secret-medical-equipment-contract","covid-ventilator-intermediary-transaction"],"vrsta":"institution"}
 {"id":"rio-tinto","ime":"Rio Tinto plc","predmeti":["jadar-environmental-assessment-scope"],"vrsta":"company"}
+{"id":"rodoljub-roncevic","ime":"Родољуб Рончевић","predmeti":["zabela-prison-warden-voting-bribery-2026"],"vrsta":"person"}
 {"id":"rtb-bor","ime":"Рударско-топионичарски басен Бор","predmeti":["zijin-rtb-bor-control-investment"],"vrsta":"company"}
 {"id":"ruska-stranka","ime":"Руска странка","predmeti":["2024-campaign-finance-reporting"],"vrsta":"party"}
 {"id":"sartid","ime":"Сартид а.д. Смедерево","predmeti":["sartid-bankruptcy-sale"],"vrsta":"company"}
@@ -340,7 +345,7 @@
 {"id":"vinci-airports","ime":"„Ванси ерпортс“","predmeti":["belgrade-airport-concession-disclosure"],"vrsta":"company"}
 {"id":"vjt-belgrade","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-kostolac-industrial-railway"],"vrsta":"institution"}
 {"id":"vjt-beograd","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-procurement-grcic","hotel-jugoslavija-site-construction-without-permit-2026","sapic-trieste-villa-asset-report","sound-device-15-march-2025-investigation-echr","vjt-beograd-supreme-prosecutor-commission-2026"],"vrsta":"institution"}
-{"id":"vjt-kraljevo","ime":"Више јавно тужилаштво у Краљеву","predmeti":["jagodina-markovic-allegations"],"vrsta":"institution"}
+{"id":"vjt-kraljevo","ime":"Више јавно тужилаштво у Краљеву","predmeti":["jagodina-markovic-allegations","zabela-prison-warden-voting-bribery-2026"],"vrsta":"institution"}
 {"id":"vjt-nis","ime":"Више јавно тужилаштво у Нишу","predmeti":["leskovac-dubocica-road-procurement-2026","zijin-mining-procurement-bribery"],"vrsta":"institution"}
 {"id":"vlada","ime":"Влада Републике Србије","predmeti":["belgrade-airport-concession-disclosure","expo-procurement-disclosure","generalstab-cultural-status-trial","sound-device-15-march-2025-investigation-echr","vinca-waste-plant-environmental-review","vucic-pardons-student-attacks-echr"],"vrsta":"institution"}
 {"id":"vladan-zagradanin","ime":"Владан Заграђанин","predmeti":["kofer-simic-zagradanin"],"vrsta":"person"}

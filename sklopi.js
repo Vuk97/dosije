@@ -72,7 +72,7 @@
       const url = `${base}sklopi.html#${code}`;
       el('sk-link').value = url;
       el('sk-linknote').textContent = [inLink && Object.keys(own.notes).length ? `Веза садржи ваших бележака: ${Object.keys(own.notes).length}.` : '', url.length > 2000 ? `Веза има ${url.length} знакова; неки програми за поруке секу дугачке везе.` : ''].filter(Boolean).join(' ');
-      el('sk-iframe').value = X.iframe(base, state);
+      el('sk-iframe').value = X.iframe(base, state, win.DOSIJE_PISMO?.script);
     }
     function compute() {
       dossier = C.assemble(withNotes(), data.shards, { izdanje: index.izdanje, datum: index.datum, base, veza: `${base}sklopi.html#${C.encode(state)}`, linkNotes });
@@ -83,10 +83,11 @@
       el('sk-filter').hidden = !some;
       el('sk-share').hidden = !some;
       el('sk-last').hidden = some || !mine.last;
+      if (el('sk-go')) el('sk-go').hidden = !some;
       el('sk-od').value = state.od; el('sk-do').value = state.do; el('sk-samo').checked = state.samo;
       el('sk-pr').checked = state.pr; el('sk-pr-box').hidden = !state.s.some(x => x.k === 'p');
       el('sk-kinds').innerHTML = Object.entries(C.KINDS).map(([k, name]) => `<label class="sk-check"><input type="checkbox" data-kind="${k}"${state.v.includes(k) ? ' checked' : ''}> ${name}</label>`).join('');
-      if (!some) { dossier = null; el('izlaz').innerHTML = ''; say('Почните претрагом. Предмет можете да додате са свим учесницима.'); return; }
+      if (!some) { dossier = null; linkNotes = {}; el('izlaz').innerHTML = ''; say('Почните претрагом. Предмет можете да додате са свим учесницима.'); return; }
       compute();
       el('izlaz').innerHTML = X.render(dossier, { live: true });
       drawShare();
@@ -94,8 +95,9 @@
       if (focus) { const target = doc.querySelector(focus) || el('sk-hronologija'); if (target && target.focus) target.focus(); }
     }
     function writeAddress() {
-      written = C.encode(state);
-      if (state.s.length) { mine.last = written; save(); }
+      if (state.s.length) { mine.last = C.encode(state); save(); }
+      // Notes that came with the address stay in it, so a reload does not lose them. The reader's own never enter it here.
+      written = C.encode({ ...state, notes: linkNotes }, { notes: true });
       try { win.history.replaceState(null, '', written ? '#' + written : win.location.pathname + (win.location.search || '')); } catch { /* the page works without it */ }
     }
     async function update(focus) {
@@ -135,7 +137,7 @@
     function forExport() { return { ...dossier, veza: el('sk-notes').checked ? el('sk-link').value : dossier.veza }; }
     function download(as) {
       const [make, type] = MAKE[as];
-      const url = win.URL.createObjectURL(new win.Blob([make(forExport())], { type: `${type};charset=utf-8` }));
+      const url = win.URL.createObjectURL(new win.Blob([as === 'md' || as === 'html' ? inScript(make(forExport())) : make(forExport())], { type: `${type};charset=utf-8` }));
       const link = doc.createElement('a');
       link.href = url;
       link.download = `dosije-${state.s.slice(0, 3).map(x => x.id.slice(0, 40)).join('_')}-${String(index.izdanje).replace(/[^a-z0-9-]/gi, '')}.${as}`;
@@ -143,7 +145,9 @@
       win.setTimeout(() => win.URL.revokeObjectURL(url), 2000);
       say('Датотека је припремљена.');
     }
-    const printable = () => { if (dossier) { compute(); el('sk-print').innerHTML = X.render(forExport()).replace(/ id="/g, ' data-id="'); } };
+    /* Readable files follow the reader's script; CSV and JSON are data and stay as recorded. */
+    const inScript = text => (win.DOSIJE_PISMO?.script === 'lat' ? win.DOSIJE_PISMO.text(text).replace('<html lang="sr-Cyrl">', '<html lang="sr-Latn">') : text);
+    const printable = () => { if (dossier) { compute(); el('sk-print').innerHTML = X.render(forExport()).replace(/ id="/g, ' data-id="'); win.DOSIJE_PISMO?.apply(); } };
 
     async function act(t) {
       const { act: what, id, k } = t.dataset;
@@ -224,7 +228,8 @@
       el('sklopi').addEventListener('click', onClick);
       el('sklopi').addEventListener('change', onChange);
       el('sk-filter').addEventListener('submit', onFilter);
-      el('sk-skip').addEventListener('click', e => { e.preventDefault(); el('izlaz').focus(); });
+      for (const x of [el('sk-skip'), el('sk-go')]) x?.addEventListener('click', e => { e.preventDefault(); el('izlaz').scrollIntoView?.(); el('izlaz').focus(); });
+      win.addEventListener('dosije-pismo', () => { if (dossier) drawShare(); });
       win.addEventListener('hashchange', fromAddress);
       win.addEventListener('beforeprint', printable);
       win.addEventListener('afterprint', () => { el('sk-print').innerHTML = ''; });

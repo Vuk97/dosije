@@ -7,6 +7,7 @@
   <meta name="description" content="Питај Досије: питање обичним речима, одговор израчунат из јавних записа, са датумом, нивоом и извором.">
   <title>Питај | Досије</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="pitaj-data/osnova.json" as="fetch" type="application/json" crossorigin>
   <link rel="stylesheet" href="pitaj-view.css">
 </head>
 <body class="pitaj-body">
@@ -30,6 +31,9 @@
     <section id="pitaj-primeri" class="pitaj-examples" aria-label="Примери питања"></section>
     <noscript><p>За ову страницу је потребан JavaScript. Исти записи су на <a href="index.html">почетној страни</a>.</p></noscript>
   </main>
+  <script src="pismo.js"></script>
+  <script src="vlast-engine.js"></script>
+  <script src="izbori-27.js"></script>
   <script src="pitaj-engine.js"></script>
   <script src="pitaj-view.js"></script>
 </body>

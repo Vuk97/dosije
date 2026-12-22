@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002904.xml</id>
+ <title>Досије: Дарија Кисић (Тепавчевић)</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5002904.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5002904" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/4e84be87</id>
+  <title>Нов извор: Одлука о избору Владе, 26. октобар 2022.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/61d5f4f9</id>
+  <title>Функција или улога: Министарка за рад, запошљавање, борачка и социјална питања у Влади изабраној 28. октобра 2020. (до 2022-10-26)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/3cee0fc5</id>
+  <title>Нов извор: Одлука о избору Владе, 28. октобар 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/1117632d</id>
+  <title>Функција или улога: В.Д. Директора / Фонд за науку Р. Србије. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум: 2025-10-31. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/fae0bcbb</id>
+  <title>Функција или улога: Председник управног одбора / Институт за примену нуклеарне енергије "Инеп". Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум: 2025-06-12. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/d2423077</id>
+  <title>Функција или улога: Одборник / Скупштина градске општине Звездара. Именовао: Непосредно од грађана.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум: 2024-07-10. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/236c4b97</id>
+  <title>Функција или улога: В.Д. Директора / Институт за вирусологију, вакцине и серуме "Торлак". Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум: 2024-05-16. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/b203a268</id>
+  <title>Функција или улога: Министар / Министарство за бригу о породици и демографију. Именовао: Народна скупштина Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум: 2022-10-26. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5002904/47c0eac0</id>
+  <title>Нов извор: Имовина и функције: Darija Kisić (Tepavčević)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5002904-darija-kisic-tepavcevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

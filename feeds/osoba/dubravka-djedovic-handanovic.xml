@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/dubravka-djedovic-handanovic.xml</id>
  <title>Досије: Дубравка Ђедовић Хандановић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-21T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dubravka-djedovic-handanovic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dubravka-djedovic-handanovic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/c7609790</id>
+  <title>Нов извор: Одлука о избору Владе, 2. мај 2024.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.media.srbija.gov.rs/medsrp/dokumenti/odluka-o-izboru-vlade020524_cyr.pdf" />
+  <summary type="text">Датум: 2024-05-02. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/ec13fa8b</id>
+  <title>Функција или улога: Министарка рударства и енергетике у Влади изабраној 26. октобра 2022; нова Влада изабрана је 2. маја 2024. (до 2024-05-02)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/4e84be87</id>
+  <title>Нов извор: Одлука о избору Владе, 26. октобар 2022.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/e8720022</id>
   <title>Чланак у архиви: Posle izbora pojačane provere imovine funkcionera: Pod lupom Šapić, Vesić i Đedović Handanović</title>
@@ -337,26 +358,5 @@
   <updated>2025-09-29T00:00:00Z</updated>
   <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/422333/programeri-i-dalje-medju-najplacenijim-delatnostima-prosecna-plata-premasila-300000-dinara" />
   <summary type="text">Датум: 2025-09-29. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/d8da3e2f</id>
-  <title>Чланак у архиви: Šta se sprema Petrohemiji: Disciplinuje li ministarka Đedović NIS ili ne čitaju iste agende</title>
-  <updated>2025-07-31T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/biznis/sta-se-sprema-petrohemiji-disciplinuje-li-ministarka-djedovic-nis-ili-ne-citaju-iste-agende/" />
-  <summary type="text">Датум: 2025-07-31. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/61f254cf</id>
-  <title>Чланак у архиви: Evropska komisija u izveštaju navela: Svako drugo preduzeće u Srbiji ima problem s korupcijom</title>
-  <updated>2025-07-09T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/414891/evropska-komisija-u-izvestaju-navela-svako-drugo-preduzece-u-srbiji-ima-problem-s-korupcijom" />
-  <summary type="text">Датум: 2025-07-09. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/de70b4e1</id>
-  <title>Чланак у архиви: Proizvodi iz Srbije ponovo na Kosovu: Uvoz za 116 odsto veći nego prošle godine</title>
-  <updated>2025-07-06T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/414623/proizvodi-iz-srbije-ponovo-na-kosovu-uvoz-za-116-odsto-veci-nego-prosle-godine" />
-  <summary type="text">Датум: 2025-07-06. Извор: 021-newsroom.</summary>
  </entry>
 </feed>

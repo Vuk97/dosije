@@ -10,6 +10,13 @@
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/b1dca609</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Шапићу је одређено задржавање до 48 сати због сумње да Агенцији није пријавио сву имовину и приходе или је дао лажне податке. Биће приведен на…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-22. Извор: N1.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/026a9a39</id>
   <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Дисциплински тужилац предложио је Дисциплинској комисији Високог савета тужилаштва поступак против Ненада Стефановића и шест т…</title>
   <updated>2026-12-22T00:00:00Z</updated>
@@ -351,12 +358,5 @@
   <updated>2026-11-20T00:00:00Z</updated>
   <link rel="alternate" href="https://radar.nova.rs/politika/novi-odnos-snaga-tuzilastvo/" />
   <summary type="text">Датум: 2026-11-20. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/3bd812af</id>
-  <title>Чланак у архиви: MUP povodom Vulina u avionu: Gledali smo mu pasoš, ne i kofer</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/mup-povodom-vulina-u-avionu-gledali-smo-mu-pasos-ne-i-kofer/" />
-  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
  </entry>
 </feed>

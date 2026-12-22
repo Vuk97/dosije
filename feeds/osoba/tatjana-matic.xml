@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/tatjana-matic.xml</id>
+ <title>Досије: Татјана Матић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/tatjana-matic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/tatjana-matic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tatjana-matic/4e84be87</id>
+  <title>Нов извор: Одлука о избору Владе, 26. октобар 2022.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tatjana-matic/8699b4d3</id>
+  <title>Функција или улога: Министарка трговине, туризма и телекомуникација у Влади изабраној 28. октобра 2020. (до 2022-10-26)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tatjana-matic/3cee0fc5</id>
+  <title>Нов извор: Одлука о избору Владе, 28. октобар 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+</feed>

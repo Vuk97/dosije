@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vulin.xml</id>
  <title>Досије: Александар Вулин</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vulin.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-vulin" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/273a7d36</id>
+  <title>Нов извор: Одлука о избору Владе, 29. јун 2017.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/5_3.pdf" />
+  <summary type="text">Датум: 2017-06-29. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/d38720c7</id>
+  <title>Нов извор: Одлука о избору Владе, 11. август 2016.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2016-08-11. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/f69ec148</id>
+  <title>Функција или улога: Министар за рад, запошљавање, борачка и социјална питања; изабран 27. априла 2014. и 11. августа 2016. (до 2017-06-29)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/e5a01be2</id>
+  <title>Нов извор: Прва посебна седница 2014: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/dcb0e550</id>
   <title>Догађај у повезаном предмету: Александар Вулин: одлука OFAC-а: Према РСЕ, који преноси саопштење Управе граничне полиције, Вулин је 3. новембра 2026. отпутовао у Москву; авион је враћен ради поновне безбедносне провере јед…</title>
@@ -330,33 +358,5 @@
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22194-aleksandar-vulin" />
   <summary type="text">Датум: 2025-05-15. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/a7045503</id>
-  <title>Функција или улога: Потпредседник Владе / Влада Републике Србије. Именовао: Народна скупштина Републике Србије.</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/22194-aleksandar-vulin" />
-  <summary type="text">Датум: 2024-05-02. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/b12a85b3</id>
-  <title>Нов извор: Hronologija slučaja „tetka iz Kanade“</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.krik.rs/hronologija-slucaja-tetka-iz-kanade/" />
-  <summary type="text">Датум: 2018-05-10. Извор: KRIK.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/ac35f647</id>
-  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: КРИК у хронологији наводи да су поступци обустављени. Завршне одлуке нису независно прочитане у овој интеграцији.</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=7" />
-  <summary type="text">Датум: 2018-05-10. Извор: KRIK.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vulin/937d47d6</id>
-  <title>Нов извор: Uprava: Zatamnjena transakcija nije u vezi s Vulinom</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.krik.rs/uprava-zatamnjena-transakcija-nije-u-vezi-s-vulinom/" />
-  <summary type="text">Датум: 2018-01-14. Извор: KRIK.</summary>
  </entry>
 </feed>

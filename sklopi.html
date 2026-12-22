@@ -7,6 +7,7 @@
   <meta name="description" content="Склопи досије: изаберите људе, организације и предмете и добијте једну хронологију, забележене везе, отворена питања и нумерисане изворе.">
   <title>Склопи досије | Досије</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="sklopi-podaci/indeks.json" as="fetch" type="application/json" crossorigin>
   <link rel="stylesheet" href="sklopi.css">
 </head>
 <body class="sk-body">
@@ -27,6 +28,7 @@
       <h2 class="sk-h">Изабрано</h2>
       <ul id="sk-chips" class="sk-chips"></ul>
       <p id="sk-status" class="sk-status" role="status" aria-live="polite">Учитавање…</p>
+      <p id="sk-go" class="sk-go" hidden><a href="#izlaz">Пређи на досије</a></p>
       <form id="sk-filter" class="sk-filter" aria-label="Филтер хронологије" hidden>
         <label>Од <input id="sk-od" type="text" inputmode="numeric" placeholder="2019 или 2019-05-01" autocomplete="off"></label>
         <label>До <input id="sk-do" type="text" inputmode="numeric" placeholder="2026" autocomplete="off"></label>
@@ -54,6 +56,7 @@
   </main>
   <div id="sk-print" class="sk-print"></div>
   <noscript><p class="sk-main">За склапање досијеа потребан је JavaScript. Предмети и профили су доступни на <a href="index.html">почетној страници</a>.</p></noscript>
+  <script src="pismo.js"></script>
   <script src="sklopi-core.js"></script>
   <script src="sklopi-izvoz.js"></script>
   <script src="sklopi.js"></script>

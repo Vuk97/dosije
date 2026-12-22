@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/milorad-grcic.xml</id>
  <title>Досије: Милорад Грчић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milorad-grcic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milorad-grcic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/d9c169d9</id>
+  <title>Нов извор: Мирослав Томашевић именован за вршиоца дужности директора ЕПС-а</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://balkangreenenergynews.com/miroslav-tomasevic-appointed-as-acting-ceo-of-serbias-power-utility-eps" />
+  <summary type="text">Датум: 2022-03-03. Извор: Balkan Green Energy News.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/3f9f8c25</id>
+  <title>Нов извор: Милорад Грчић вршилац дужности директора ЕПС</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a143155-Milorad-Grcic-vrsilac-duznosti-direktora-EPS/" />
+  <summary type="text">Датум: 2016-03-15. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/8ad042e1</id>
+  <title>Функција или улога: Вршилац дужности директора ЕПС-а; оставку је поднео почетком 2022, а формално је остао до именовања наследника. (до 2022-03-03)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/biznis/a143155-Milorad-Grcic-vrsilac-duznosti-direktora-EPS/" />
+  <summary type="text">Датум: 2016-03. Извор: Н1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/milorad-grcic/891c281d</id>
   <title>Функција или улога: КРИК је објавио да истрага није окончана и да оптужница није подигнута.</title>

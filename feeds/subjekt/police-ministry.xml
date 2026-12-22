@@ -94,11 +94,32 @@
   <summary type="text">Датум: 2026-12-12. Извор: Радио Слободна Европа.</summary>
  </entry>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/aeafa219</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Објављено је да је Први основни суд у Београду продужио притвор за 30 дана за девет припадника МУП-а, наводи Глас јавности.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-03. Извор: Глас јавности.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/2902d089</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Кричак је саслушан због сумње на злостављање и мучење. Суд му је одредио притвор до 30 дана; жалба је дозвољена, наводи Нова.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/636d32dd</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Инспекција МУП-а нашла је експлозив изнад дозвољене количине, наводи БИРН према неименованим изворима. Начелник у МУП-у навео је решење са 31 меро…</title>
   <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=3" />
   <summary type="text">Датум: 2025-10. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/ad000b1c</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Према тужилаштву, од 22.30 до 1.00 сат наредног дана више особа је злостављано у гаражи Владе у Немањиној улици. То је навод из…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-08-14. Извор: N1.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/6a19dd10</id>
@@ -336,27 +357,6 @@
   <title>Нов извор: Имовина и функције: Danilo Stevandić</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022272-danilo-stevandic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/2845c9ff</id>
-  <title>Нов извор: Имовина и функције: Ivan Siler</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007696-ivan-siler" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/25d13f38</id>
-  <title>Нов извор: Имовина и функције: Rade Cvijović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/43854-rade-cvijovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/145f906f</id>
-  <title>Нов извор: Имовина и функције: Milan Radivojević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51063-milan-radivojevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

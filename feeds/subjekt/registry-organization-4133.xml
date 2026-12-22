@@ -3,12 +3,96 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml</id>
  <title>Досије: Више јавно тужилаштво у Новом Саду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-20T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4133" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f7b56e6d</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Вучевић је саслушан у Посебном одељењу за сузбијање корупције. Изнео је одбрану и није одговарао на питања тужиоца, рекао је б…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-22. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/5cb79715</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Више јавно тужилаштво у Новом Саду саопштило је да је ухапшено девет особа, међу њима Милош Вучевић. Сумња се на трговину утиц…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-12-21. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/60068c9a</id>
+  <title>Догађај у повезаном предмету: МСК Кикинда: оптужница због исплата запосленима за одлазак на политичке скупове: Више јавно тужилаштво у Новом Саду саопштило је да је подигло оптужницу и поново предложило притвор за двоје од троје окривљених.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/msk-kikinda-rally-payments-indictment-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-15. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/ba8266a9</id>
+  <title>Догађај у повезаном предмету: Инђија: притвор и оставка председника општине због набавки у ЈП „Инђија пут“: Објављено је да је Гашић из притвора поднео оставку на место председника општине. Званични разлози нису наведени.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-mayor-road-marking-procurement-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-07. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/ae271f4c</id>
+  <title>Догађај у повезаном предмету: Покрајински секретаријат за социјалну политику: истрага о доделама новца породицама: Објављено је да је истрага проширена на 109 предмета у укупном износу од 139,9 милиона динара. За нове наводе тужилаштво пом…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vuletic-provincial-housing-grants-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-01. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/c94fa366</id>
+  <title>Догађај у повезаном предмету: Нови Сад: оптужни акт против бившег начелника за привреду због 129 пројеката удружења: Тужилаштво је саопштило да је поднело оптужни акт за 129 дела несавесног рада у служби. Штету процењује на 85,31 милион ди…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-associations-projects-negligence-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-25. Извор: Инсајдер, према ФоНету.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a738436e</id>
+  <title>Догађај у повезаном предмету: МСК Кикинда: оптужница због исплата запосленима за одлазак на политичке скупове: Тужилаштво је саопштило хапшење председника и двоје чланова извршног одбора. Одређено им је задржавање до 48 сати.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/msk-kikinda-rally-payments-indictment-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-25. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/979e3a69</id>
+  <title>Догађај у повезаном предмету: Покрајински секретаријат за социјалну политику: истрага о доделама новца породицама: Вулетић је Покрајинској влади поднео оставку. То је постало познато 2. децембра из материјала за седницу Скупштине Војводине…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vuletic-provincial-housing-grants-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-18. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/50abbfb2</id>
+  <title>Догађај у повезаном предмету: МСК Кикинда: оптужница због исплата запосленима за одлазак на политичке скупове: Државна ревизорска институција доставила је извештај на основу ког је тужилаштво поступало, наводи Политика према саопштењу тужи…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/msk-kikinda-rally-payments-indictment-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-10. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/531c18a7</id>
+  <title>Догађај у повезаном предмету: Инђија: притвор и оставка председника општине због набавки у ЈП „Инђија пут“: Ухапшени су Марко Гашић, директор ЈП „Инђија пут“ и још четири особе. Гашићу и директору је потом одређен притвор до 30 дана, навод…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-mayor-road-marking-procurement-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-08. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/81e5119f</id>
+  <title>Догађај у повезаном предмету: Покрајински секретаријат за социјалну политику: истрага о доделама новца породицама: Вулетић и председница комисије ухапшени су по налогу Посебног одељења за сузбијање корупције. Касније им је одређен притвор…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vuletic-provincial-housing-grants-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-05. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/8993dc24</id>
+  <title>Догађај у повезаном предмету: Нови Сад: оптужни акт против бившег начелника за привреду због 129 пројеката удружења: Тужилаштво је саопштило хапшење тадашњег начелника Градске управе за привреду.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-associations-projects-negligence-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: Инсајдер, према ФоНету.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/a097f8e9</id>
   <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према саопштењу ВЈТ у Новом Саду које преносе Еуроњуз Србија и N1, тужилаштво сумња да је ангажована особа уме…</title>
@@ -274,89 +358,5 @@
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5647-zoran-jakovljevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/977bf3e9</id>
-  <title>Нов извор: Имовина и функције: Ksenija Dajanović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3707-ksenija-dajanovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/806baf33</id>
-  <title>Нов извор: Имовина и функције: Zoran Vucelja</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9112-zoran-vucelja" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/464b1c13</id>
-  <title>Нов извор: Имовина и функције: Jelena Stojaković Mustakas</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5620-jelena-stojakovic-mustakas" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3c3f33e4</id>
-  <title>Нов извор: Имовина и функције: Aleksandar Amidžić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4503-aleksandar-amidzic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/3ab9ae6f</id>
-  <title>Нов извор: Имовина и функције: Mioljub Babić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7266-mioljub-babic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/0de5d9b8</id>
-  <title>Чланак у архиви: Vučić je upravljao svim većim projektima</title>
-  <updated>2026-10-17T00:00:00Z</updated>
-  <link rel="alternate" href="https://radar.nova.rs/drustvo/vladan-kuzmanovic-intervju-studentska-lista/" />
-  <summary type="text">Датум: 2026-10-17. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/fe0e02ed</id>
-  <title>Чланак у архиви: Hapšenje zbog pranja novca</title>
-  <updated>2026-09-15T00:00:00Z</updated>
-  <link rel="alternate" href="https://fonet.rs/drustvo/hronika/36884400/hapsenje-zbog-pranja-novca-.html" />
-  <summary type="text">Датум: 2026-09-15. Извор: fonet.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/68bcf9b6</id>
-  <title>Чланак у архиви: NUNS: Avgust – Nekažnjivost podstiče nasilje – Institucije nemoćne pred napadima na novinare</title>
-  <updated>2026-09-04T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cenzolovka.rs/pritisci-i-napadi/nuns-avgust-nekaznjivost-podstice-nasilje-institucije-nemocne-pred-napadima-na-novinare/" />
-  <summary type="text">Датум: 2026-09-04. Извор: cenzolovka.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/841cbfc6</id>
-  <title>Чланак у архиви: FAMa: Sloboda za Mariju Vasić i sve pritvorene aktiviste - Autonomija</title>
-  <updated>2025-03-18T00:00:00Z</updated>
-  <link rel="alternate" href="https://autonomija.info/fama-sloboda-za-mariju-vasic-i-sve-pritvorene-aktiviste/" />
-  <summary type="text">Датум: 2025-03-18. Извор: autonomija-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/5653ffb0</id>
-  <title>Чланак у архиви: CINS Info kviz #60 - 7.2.2025. - Centar za istraživačko novinarstvo Srbije</title>
-  <updated>2025-02-06T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-60-7-2-2025/" />
-  <summary type="text">Датум: 2025-02-06. Извор: cins-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/b1800625</id>
-  <title>Чланак у архиви: Stigli zvanični toksikološki nalazi! Sinovi para koji je skočio sa solitera u NS su ubijeni, otkriveno i kako</title>
-  <updated>2024-08-08T00:00:00Z</updated>
-  <link rel="alternate" href="https://mondo.rs/Info/Crna-hronika/a1962730/otkriveno-kako-su-umrli-decaci-para-koji-je-skocio-sa-zgrade-u-novom-sadu.html" />
-  <summary type="text">Датум: 2024-08-08. Извор: mondo.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/7cafa81d</id>
-  <title>Чланак у архиви: Borba protiv korupcije: Spektakl pred kamerama, muk u sudnicama - Centar za istraživačko novinarstvo Srbije</title>
-  <updated>2016-06-02T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/borba-protiv-korupcije-spektakl-pred-kamerama-muk-u-sudnicama/" />
-  <summary type="text">Датум: 2016-06-02. Извор: cins-newsroom.</summary>
  </entry>
 </feed>

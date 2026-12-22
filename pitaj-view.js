@@ -54,6 +54,7 @@
     const clear = (node) => { while (node.firstChild) node.removeChild(node.firstChild); };
     const out = (href, text) => h('a', /^https?:/.test(href) ? {href, text, target: '_blank', rel: 'noopener noreferrer'} : {href, text});
     let turn = 0, choice = -1, items = [];
+    const script = (text) => (win.DOSIJE_PISMO ? win.DOSIJE_PISMO.text(text) : text);      // the reader's Latin or Cyrillic
 
     function sources(record) {
       if (!record.sources.length) return null;
@@ -113,7 +114,7 @@
         const said = h('span', {cls: 'pitaj-muted', role: 'status'});
         const copy = h('button', {type: 'button', text: 'Копирај одговор са изворима', on: {click: async () => {
           const now = new Date(), text = citation(a, link(a.q, picks), `${now.getDate()}. ${now.getMonth() + 1}. ${now.getFullYear()}.`);
-          said.textContent = (await toClipboard(text)) ? 'Копирано, са издањем и везом.' : 'Копирање није успело. Означите текст ручно.';
+          said.textContent = (await toClipboard(script(text))) ? 'Копирано, са издањем и везом.' : 'Копирање није успело. Означите текст ручно.';
         }}});
         card.appendChild(h('div', {cls: 'pitaj-actions'}, copy, said));
       }
@@ -139,7 +140,7 @@
     async function show(q, picks, focus) {
       const mine = turn += 1;
       hide();
-      input.value = q;
+      input.value = script(q);
       doc.title = q ? `${q} | Питај Досије` : 'Питај | Досије';
       if (!q) { drawEmpty(); return; }
       box.setAttribute('aria-busy', 'true');
@@ -192,7 +193,17 @@
       if (!/^[a-z]+(-[a-z0-9]+)?\.json$/.test(name)) return Promise.reject(new Error('Непознат део индекса'));
       return win.fetch(`pitaj-data/${name}`, {credentials: 'same-origin'}).then((r) => { if (!r.ok) throw new Error(`Део индекса ${name} није учитан`); return r.json(); });
     };
-    return mount(win, win.DOSIJE_PITAJ.createEngine({load}));
+    // „Власт на дан": the same records must answer here, or two pages of one site contradict each other
+    let table = null;
+    const board = () => {
+      if (!win.VlastEngine) return Promise.resolve(null);
+      table = table || win.fetch('vlast-data/osnova.json', {credentials: 'same-origin'}).then((r) => { if (!r.ok) throw new Error('Табла није учитана'); return r.json(); })
+        .then((data) => ({E: win.VlastEngine, base: win.VlastEngine.prepare(data)})).catch((error) => { table = null; throw error; });
+      return table;
+    };
+    // the election silence is read from the clock of izbori-27.js; without that file nobody is shown as a candidate
+    const silent = win.DOSIJE_IZBORI27 ? win.DOSIJE_IZBORI27.serverClock(win).silent : async () => true;
+    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent}));
   }
   return {mount, boot, readAddress, writeAddress, citation};
 });

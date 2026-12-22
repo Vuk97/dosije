@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/prvi-osnovni-sud-u-beogradu.xml</id>
  <title>Досије: Први основни суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-19T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/prvi-osnovni-sud-u-beogradu.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/prvi-osnovni-sud-u-beogradu" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/prvi-osnovni-sud-u-beogradu/aeafa219</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Објављено је да је Први основни суд у Београду продужио притвор за 30 дана за девет припадника МУП-а, наводи Глас јавности.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-03. Извор: Глас јавности.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/prvi-osnovni-sud-u-beogradu/2902d089</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Кричак је саслушан због сумње на злостављање и мучење. Суд му је одредио притвор до 30 дана; жалба је дозвољена, наводи Нова.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/prvi-osnovni-sud-u-beogradu/ad000b1c</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Према тужилаштву, од 22.30 до 1.00 сат наредног дана више особа је злостављано у гаражи Владе у Немањиној улици. То је навод из…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-08-14. Извор: N1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/prvi-osnovni-sud-u-beogradu/f08ee4cc</id>
   <title>Чланак у архиви: Miljan Hofman optužen za pokušaj iznude novca u Tržnom centru Galerija</title>

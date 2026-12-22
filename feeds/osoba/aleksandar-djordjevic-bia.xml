@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-djordjevic-bia.xml</id>
+ <title>Досије: Александар Ђорђевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-djordjevic-bia.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-djordjevic-bia" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-djordjevic-bia/8e401e72</id>
+  <title>Нов извор: Ко је све био на челу БИА</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/story/Info/Srbija/378455/Poslednji-Gasic-i-Vulin-a-sad-i-Orlic-Ko-je-sve-bio-na-celu-BIA.html" />
+  <summary type="text">Датум: 2024-06-13. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-djordjevic-bia/d1882503</id>
+  <title>Функција или улога: Директор Безбедносно-информативне агенције. (до 2017-05-29)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://bia.gov.rs/en/museum/leadership-history" />
+  <summary type="text">Датум: 2013-10-25. Извор: Безбедносно-информативна агенција.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-djordjevic-bia/2712af2e</id>
+  <title>Нов извор: Руководство кроз историју</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://bia.gov.rs/en/museum/leadership-history" />
+  <summary type="text">Датум није наведен. Извор: Безбедносно-информативна агенција.</summary>
+ </entry>
+</feed>

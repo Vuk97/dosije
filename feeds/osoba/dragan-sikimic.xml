@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-sikimic.xml</id>
+ <title>Досије: Драган Сикимић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-sikimic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-sikimic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sikimic/7c03c047</id>
+  <title>Функција или улога: Одбор Агенције за борбу против корупције изабрао га је за директора; мандат траје пет година.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/180259/dragan-sikimic-novi-direktor-agencije-za-borbu-protiv-korupcije" />
+  <summary type="text">Датум: 2018-01-17. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-sikimic/65d76fef</id>
+  <title>Нов извор: Драган Сикимић нови директор Агенције за борбу против корупције</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/info/srbija/180259/dragan-sikimic-novi-direktor-agencije-za-borbu-protiv-korupcije" />
+  <summary type="text">Датум: 2018-01-17. Извор: 021.</summary>
+ </entry>
+</feed>

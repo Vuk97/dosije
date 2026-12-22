@@ -52,6 +52,20 @@
   <summary type="text">Датум: 2026-12-12. Извор: Политика.</summary>
  </entry>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ana-brnabic/b880a77f</id>
+  <title>Нов извор: Синиша Мали преузео дужност министра финансија</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/128262/sinisa-mali-takes-over-duty-of-finance-minister.php" />
+  <summary type="text">Датум: 2018-05-29. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ana-brnabic/f328d890</id>
+  <title>Функција или улога: Као председница Владе била је вршилац дужности министра финансија до преузимања дужности Синише Малог. (до 2018-05-29)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/128262/sinisa-mali-takes-over-duty-of-finance-minister.php" />
+  <summary type="text">Датум: 2018-05-16. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ana-brnabic/3bb0d733</id>
   <title>Функција или улога: Изабрана за председницу Народне скупштине у 14. сазиву. Мандат тог сазива престао је 17. новембра 2026. потврђивањем посланичких мандата новог сазива. Александ…</title>
   <updated>2026-12-15T00:00:00Z</updated>
@@ -344,19 +358,5 @@
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://informer.rs/politika/vesti/1171845/djordje-vukadinovic-nova-vlast-studnetska-lista" />
   <summary type="text">Датум: 2026-11-21. Извор: informer-online.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ana-brnabic/dfe8ac6b</id>
-  <title>Чланак у архиви: СНС се обратила међународним институцијама због одлука Студентске листе у Скупштини</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804939/sns-se-obratila-medunarodnim-institucijama-zbog-odluka-studentske-liste-u-skupstini" />
-  <summary type="text">Датум: 2026-11-21. Извор: politika-newspaper.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ana-brnabic/dc48ed9a</id>
-  <title>Чланак у архиви: SNS pisala međunarodnim institucijama: Studentska lista nedemokratski preuzima pozicije u parlamentu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.novosti.rs/vesti/politika/1673430/ana-brnabic-sns-studenska-lista" />
-  <summary type="text">Датум: 2026-11-21. Извор: novosti-newspaper.</summary>
  </entry>
 </feed>

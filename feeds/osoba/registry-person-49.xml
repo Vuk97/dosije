@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-49.xml</id>
  <title>Досије: Зоран Пашалић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-26T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-49.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-49" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/88966c89</id>
+  <title>Функција или улога: Народна скупштина га је изабрала за Заштитника грађана.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://theioi.org/ioi-news/current-news/new-ombudsman-appointed-4" />
+  <summary type="text">Датум: 2017-07-20. Извор: Међународни институт омбудсмана.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/58c073c0</id>
+  <title>Нов извор: Изабран нови Заштитник грађана Србије</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://theioi.org/ioi-news/current-news/new-ombudsman-appointed-4" />
+  <summary type="text">Датум није наведен. Извор: Међународни институт омбудсмана.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-49/5502d654</id>
   <title>Функција или улога: Заштитник грађана / Заштитник грађана. Именовао: Народна скупштина Републике Србије.</title>

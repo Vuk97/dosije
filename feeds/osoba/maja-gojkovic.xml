@@ -3,12 +3,54 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/maja-gojkovic.xml</id>
  <title>Досије: Маја Гојковић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-23T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/maja-gojkovic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/maja-gojkovic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/8128bb3c</id>
+  <title>Нов извор: Ко је све био председник Скупштине Србије</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/story/Info/Srbija/369403/Ko-je-sve-bio-predsedik-Skupstine-Srbije-Nikolic-pet-dana-Stefanovic-sa-aferama-Maja-Gojkovic.html" />
+  <summary type="text">Датум: 2024. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/4e84be87</id>
+  <title>Нов извор: Одлука о избору Владе, 26. октобар 2022.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/a2d33e23</id>
+  <title>Функција или улога: Потпредседница Владе и министарка културе и информисања у Влади изабраној 28. октобра 2020. (до 2022-10-26)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/3cee0fc5</id>
+  <title>Нов извор: Одлука о избору Владе, 28. октобар 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/ef3673d8</id>
+  <title>Функција или улога: Председница Народне скупштине у два сазива; изабрана 23. априла 2014, а за октобар 2020. извор наводи наследника. (до 2020-10)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_(Constituting)_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_.21057.537.html" />
+  <summary type="text">Датум: 2014-04-23. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/921128b5</id>
+  <title>Нов извор: Прва седница Народне скупштине 2014: избор председнице</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_(Constituting)_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_.21057.537.html" />
+  <summary type="text">Датум: 2014-04-23. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/maja-gojkovic/53b7d0e6</id>
   <title>Чланак у архиви: ŠTEDNJA, OTKAZI, ZAPOŠLJAVANJE... Zašto su bivši radnici podneli krivičnu prijavu protiv vrha Pokrajinske vlade</title>

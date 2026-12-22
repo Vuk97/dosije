@@ -36,19 +36,7 @@
   }
   const writeAddress = (day, other) => `?dan=${day}${other ? `&uporedi=${other}` : ''}`;
 
-  /* The date as the record gives it: the narrowest record that holds the edge of the term. */
-  function edge(t, which) {
-    const w = which === 'a' ? t.a : t.b;
-    if (!w) return '';
-    if (w[0] === w[1]) return E.srDate(w[0]);
-    if (which === 'a' ? t.ad : t.bd) return `${E.srDate(w[0])} или ${E.srDate(w[1])}`;
-    const exact = [w[0].slice(0, 7), w[0].slice(0, 4)].find((v) => { const s = E.spanOf(v); return s[0] === w[0] && s[1] === w[1]; });
-    return exact ? E.srDate(exact) : `између ${E.srDate(w[0])} и ${E.srDate(w[1])}`;
-  }
-  function period(t) {
-    if (t.seen) return `забележено само: ${t.seen.map((w) => E.srDate(w[0] === w[1] ? w[0] : w[0].slice(0, 4))).join(', ')}`;
-    return t.b ? `од ${edge(t, 'a')} до ${edge(t, 'b')}` : `од ${edge(t, 'a').replace(/\.$/, '')}, престанак није забележен`;
-  }
+  const { edge, period } = E;
   function reason(base, h) {
     const t = h.t;
     switch (h.why) {
@@ -70,7 +58,8 @@
   const isLast = (h) => h.why === 'posle-snimka' || h.why === 'posle-vlade';
   const tagOf = (h) => (isLast(h) ? LAST_KNOWN : TAG[h.s]);
   function acting(t, day) {
-    if (!t.v || !t.a) return '';
+    if (!t.v) return '';
+    if (!t.a) return STATE[t.v];      // known only for single days or years: acting all the same, length unknown
     const so = E.daysBetween(t.a[1], day) + 1;
     const rough = t.a[0] !== t.a[1] ? 'најмање ' : '';
     if (so < 1) return STATE[t.v];
@@ -201,7 +190,8 @@
       doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
       win.setTimeout(() => win.URL.revokeObjectURL(url), 1000);
     }
-    async function copy(text, done, box) {
+    async function copy(cyrillic, done, box) {
+      const text = win.DOSIJE_PISMO ? win.DOSIJE_PISMO.text(cyrillic) : cyrillic;
       try { await win.navigator.clipboard.writeText(text); say(done); } catch (_) {
         const area = el('textarea', { class: 'vl-copy', readonly: true, 'aria-label': 'Текст за копирање' });
         area.value = text; clear(box).appendChild(area); area.focus(); area.select(); say('Означи и копирај текст испод.');
@@ -344,5 +334,5 @@
     return load();
   }
 
-  return { mount, readAddress, writeAddress, longDate, length, edge, period, reason, tagOf, tally, stateText, csv, cite, asText };
+  return { mount, readAddress, writeAddress, longDate, length, edge, period, reason, acting, tagOf, tally, stateText, csv, cite, asText };
 }));

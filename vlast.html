@@ -7,6 +7,7 @@
   <meta name="description" content="Власт на дан: изабери било који дан од 2000. и види ко је тада држао кључне јавне функције, са периодом, извором и границама записа.">
   <title>Власт на дан | Досије</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="vlast-data/osnova.json" as="fetch" type="application/json" crossorigin>
   <link rel="stylesheet" href="vlast-view.css">
 </head>
 <body class="vl-body">
@@ -36,6 +37,7 @@
     <section id="vl-o" aria-label="Покривеност и правила"></section>
     <noscript><p>За ову страницу је потребан JavaScript. Функције по годинама су на <a href="index.html#/godine">страни Године моћи</a>.</p></noscript>
   </main>
+  <script src="pismo.js"></script>
   <script src="vlast-engine.js"></script>
   <script src="vlast-view.js"></script>
 </body>

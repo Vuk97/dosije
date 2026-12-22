@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/mladen-nenadic.xml</id>
+ <title>Досије: Младен Ненадић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/mladen-nenadic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/mladen-nenadic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/86b25993</id>
+  <title>Функција или улога: Време га наводи као тужиоца за организовани криминал.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ko-je-mladen-nenadic-tuzilac-koji-se-odmetnuo-od-drzave/" />
+  <summary type="text">Датум: 2025-08-01. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/6cfeb7f4</id>
+  <title>Нов извор: Ко је Младен Ненадић</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vesti/ko-je-mladen-nenadic-tuzilac-koji-se-odmetnuo-od-drzave/" />
+  <summary type="text">Датум: 2025-08-01. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/f6503500</id>
+  <title>Нов извор: Младен Ненадић поново изабран за тужиоца за организовани криминал</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mladen-nenadic-ponovo-izabran-za-tuzioca-za-organizovani-kriminal/" />
+  <summary type="text">Датум: 2021-12-23. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/0f8cdf14</id>
+  <title>Функција или улога: Поново је изабран за тужиоца за организовани криминал на шест година.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/mladen-nenadic-ponovo-izabran-za-tuzioca-za-organizovani-kriminal/" />
+  <summary type="text">Датум: 2021-12-23. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/3e3412e2</id>
+  <title>Функција или улога: На чело Тужилаштва за организовани криминал дошао је 1. јануара 2016; Скупштина га је изабрала 21. децембра 2015. (до 2021-12-23)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a119932-Mladen-Nenadic-novi-tuzilac-za-organizovani-kriminal/" />
+  <summary type="text">Датум: 2016-01-01. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/mladen-nenadic/d55bad27</id>
+  <title>Нов извор: Младен Ненадић нови тужилац за организовани криминал</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a119932-Mladen-Nenadic-novi-tuzilac-za-organizovani-kriminal/" />
+  <summary type="text">Датум: 2015-12-21. Извор: Н1.</summary>
+ </entry>
+</feed>

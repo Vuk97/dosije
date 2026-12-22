@@ -1,19 +1,19 @@
 {
- "baseSha": "e42504631c7d0434116435f904e94d03ee7f9c66",
+ "baseSha": "4645335efe60fca51e431c5c3bbdf1b5aa84b888",
  "brojevi": {
-  "akteri": 369,
-  "izvori": 610,
-  "predmeti": 168,
-  "signali": 31,
-  "tackePredmeta": 696,
+  "akteri": 374,
+  "izvori": 637,
+  "predmeti": 176,
+  "signali": 34,
+  "tackePredmeta": 722,
   "veze": 153
  },
  "fajlovi": {
   "akteri.jsonl": {
-   "bajtova": 55716,
+   "bajtova": 56782,
    "opis": "Актери који се јављају у предметима или у везама са извором.",
-   "redova": 369,
-   "sha256": "bce2ce53f687d8a916fe00ed0db29ee7b4783d10e4992182820a6436a5e52f1f"
+   "redova": 374,
+   "sha256": "ee1725b8ba320074be248488bba20a1fea6c6545335be6f44acce1c8a744f1b6"
   },
   "arhiva-meta.json": {
    "bajtova": 188,
@@ -22,22 +22,22 @@
    "sha256": "8211983c2ea7d07c8a52b4f52db98c41f331949ac5624018e4e5945062715d6a"
   },
   "dogadjaji-predmeta.jsonl": {
-   "bajtova": 282492,
+   "bajtova": 293137,
    "opis": "Датиране тачке предмета, са описом редакције и изворима.",
-   "redova": 696,
-   "sha256": "5dc771acd16433d855765f6535510f557bb25edb34cf32527faf2e73bb6318be"
+   "redova": 722,
+   "sha256": "14e6a877e648f2b16628fdf88a2a1ff9a95c5de413d797b44fc592a8d5c81c9e"
   },
   "izvori.jsonl": {
-   "bajtova": 187166,
+   "bajtova": 196143,
    "opis": "Извори на које се позивају предмети и везе: наслов, издавач, датум, линк.",
-   "redova": 610,
-   "sha256": "5deae6e72e23d4f7d09ffd3f4626885562cdd39a5200fffdd378cb7094b2a8aa"
+   "redova": 637,
+   "sha256": "ad9d916b9f38053d5f239cad3c0ff70627f88eb525f755e375cd5f39689dd0f5"
   },
   "predmeti.jsonl": {
-   "bajtova": 90802,
+   "bajtova": 95813,
    "opis": "Предмети: назив, статус, област и распон датираних тачака.",
-   "redova": 168,
-   "sha256": "305cc973b3622394eadae7b518159c611be463f9108ae58268464d35cc45ef8a"
+   "redova": 176,
+   "sha256": "bbb7ac439fa2747aae2f692e41f76ec4f5860b3c0ad94a888de22b8ed6f21089"
   },
   "sema.json": {
    "bajtova": 5088,
@@ -46,16 +46,16 @@
    "sha256": "44c98ed667ba9fa3a52aa1aac5d9b2e2bfdf50e4aa7c87e620912f9afd7ff4a0"
   },
   "signali.jsonl": {
-   "bajtova": 23244,
+   "bajtova": 25156,
    "opis": "Често заједничко помињање у корпусу (јак и средњи сигнал). Траг, не доказ везе.",
-   "redova": 31,
-   "sha256": "9c2a4f04a37f3ab5466ae80b63537bd64cb3e8805f4a8e843c0cdae41a1a5489"
+   "redova": 34,
+   "sha256": "ef8764d12421a98c4d7214d34ef8880e3b7f28cc522b73773b864126bfdc28b7"
   },
   "ucesnici.jsonl": {
-   "bajtova": 89489,
+   "bajtova": 91730,
    "opis": "Учесници предмета и њихова улога у предмету.",
-   "redova": 479,
-   "sha256": "a0f8580c908137db84ee68c664dfd51ada77e9191ada8591cc7f3ace5a937716"
+   "redova": 490,
+   "sha256": "612eb90b7fafffd31f58fdb6f981acae666e94ae286561c631a1e4f3c03d1f41"
   },
   "veze.jsonl": {
    "bajtova": 36627,
@@ -64,7 +64,7 @@
    "sha256": "042f16d4af88fbeba8187257348a3c4418084a6e83a7e293f7c73abef656da71"
   }
  },
- "izdanje": "e4250463",
+ "izdanje": "4645335e",
  "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
  "prethodnoIzdanje": null
 }

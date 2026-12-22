@@ -57,11 +57,18 @@
   }
   const archiveQuestion = () => typeof document !== 'undefined' && document.querySelector?.('meta[name="dosije-archive"]')?.content === '1'
     ? '<a href="#/arhiva"><b aria-hidden="true">05</b><span><strong>Шта је објављено о томе?</strong><small>Претражи архиву чланака по актеру, медију и години</small></span><i aria-hidden="true">↗</i></a>' : '';
+  // Three short ways in. scripts/checks.d/91-trazi.sh checks that every address leads somewhere.
+  const PATHS = [
+    ['Новинар', [['sklopi.html?predmet=novi-sad','Хронологија и актери предмета Нови Сад'],['trazi.html?predmet=generalstab-cultural-status-trial','Захтеви за документа у предмету Генералштаб'],['pitaj.html?q='+encodeURIComponent('Које функције је имао Синиша Мали'),'Које функције је имао Синиша Мали?']]],
+    ['Истраживач', [['#/podaci','Преузми скупове података'],['vlast.html?dan=2014-06-01&uporedi=2024-06-01','Упореди власт 2014. и 2024. године'],['lupa.html','Провери обрасце у јавним записима']]],
+    ['Грађанин', [['#/opstine','Пронађи своју општину'],['pitaj.html?q='+encodeURIComponent('Ко је био министар здравља 2023?'),'Ко је био министар здравља 2023?'],['trazi.html','Затражи документ од органа']]]
+  ];
+  const paths = () => `<div class="world-paths">${PATHS.map(([who,links]) => `<div class="world-path"><h3>${who}</h3><ul>${links.map(([href,text]) => `<li><a href="${esc(href)}">${esc(text)}</a></li>`).join('')}</ul></div>`).join('')}</div>`;
   // What a reader can do, on both the first paint and the full home page.
   function actions() {
     const items = [['pitaj.html','Питај','Одговор на питање постављено обичним речима, са изворима'],['sklopi.html','Склопи досије','Људи, фирме и предмети у једној хронологији'],
       ['trazi.html','Затражи документ','Готов захтев органу за оно што не знамо'],['vlast.html','Власт на дан','Ко је држао кључне функције тог дана'],['lupa.html','Лупа','Истраживачки алати над јавним записима']];
-    return `<section class="world-actions" aria-labelledby="world-actions-title"><h2 id="world-actions-title">Уради нешто са записом</h2><form class="world-ask" action="pitaj.html" method="get" role="search"><label for="world-ask-q">Постави питање</label><div><input id="world-ask-q" name="q" type="text" autocomplete="off" maxlength="200" placeholder="Ко је био министар одбране 2019?" required><button type="submit">Питај</button></div></form><ul>${items.map(([href,name,text]) => `<li><a href="${href}"><strong>${name}</strong><span>${text}</span></a></li>`).join('')}</ul><p class="world-vote"><a href="izbori-27.html">Председнички избори 27. децембра: како се гласа ↗</a></p></section>`;
+    return `<section class="world-actions" aria-labelledby="world-actions-title"><h2 id="world-actions-title">Уради нешто са записом</h2><form class="world-ask" action="pitaj.html" method="get" role="search"><label for="world-ask-q">Постави питање</label><div><input id="world-ask-q" name="q" type="text" autocomplete="off" maxlength="200" placeholder="Ко је био министар одбране 2019?" required><button type="submit">Питај</button></div></form><ul>${items.map(([href,name,text]) => `<li><a href="${href}"><strong>${name}</strong><span>${text}</span></a></li>`).join('')}</ul>${paths()}<p class="world-vote"><a href="izbori-27.html">Председнички избори 27. децембра: како се гласа ↗</a></p></section>`;
   }
   function model(data) { return modelForView(data, false); }
   function render(data, mapHTML) {
@@ -99,5 +106,5 @@
     const fallback=document.createElement('span');fallback.className='world-person-fallback';fallback.setAttribute('aria-hidden','true');
     fallback.textContent=image.dataset.name.trim().split(/\s+/).slice(0,2).map(part=>part[0]).join('');image.replaceWith(fallback);
   },true);
-  window.DOSIJE_HOME_WORLD = {render, model, renderFirst};
+  window.DOSIJE_HOME_WORLD = {render, model, renderFirst, paths:PATHS};
 })();

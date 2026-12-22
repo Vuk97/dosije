@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-antic.xml</id>
+ <title>Досије: Александар Антић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-antic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-antic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-antic/3cee0fc5</id>
+  <title>Нов извор: Одлука о избору Владе, 28. октобар 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-antic/273a7d36</id>
+  <title>Нов извор: Одлука о избору Владе, 29. јун 2017.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/5_3.pdf" />
+  <summary type="text">Датум: 2017-06-29. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-antic/d38720c7</id>
+  <title>Нов извор: Одлука о избору Владе, 11. август 2016.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2016-08-11. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-antic/e5a01be2</id>
+  <title>Нов извор: Прва посебна седница 2014: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-antic/b3b136d8</id>
+  <title>Функција или улога: Министар рударства и енергетике; изабран 27. априла 2014, 11. августа 2016. и 29. јуна 2017. (до 2020-10-28)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>

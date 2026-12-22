@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/rodoljub-roncevic.xml</id>
+ <title>Досије: Родољуб Рончевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/rodoljub-roncevic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/rodoljub-roncevic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/93714d2f</id>
+  <title>Нов извор: Управнику Забеле Родољубу Рончевићу продужен притвор</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/upravnik-zabela-rodoljub-roncevic-produzen-pritvor" />
+  <summary type="text">Датум: 2026-12-08. Извор: N1, према Данасу.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/67e249cb</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: N1 је, према Данасу, објавио да је притвор продужен до 30 дана. Дан одлуке није наведен.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-08. Извор: N1, према Данасу.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/18abe74e</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: Попортал је објавио да је Виши суд у Краљеву управнику одредио притвор. Дан одлуке није наведен.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-09. Извор: Попортал.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/8876f91d</id>
+  <title>Нов извор: Ухапшен директор КПЗ Забела, терети се за давање мита у вези са гласањем на изборима</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/hronika/6078059/uhapsen-direktor-kpz-zabela-tereti-se-za-davanje-mita-u-vezi-sa-glasanjem-na-izborima.html" />
+  <summary type="text">Датум: 2026-11-06. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/2287c477</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: Ухапшен је управник Родољуб Рончевић. Терети се за давање мита у вези са гласањем и злоупотребу службеног положаја, наводи РТС. Одређено ј…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-06. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/eb95f969</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: Полиција је ушла у завод Забела и претресла га, наводе РТС и N1.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-04. Извор: РТС.</summary>
+ </entry>
+</feed>

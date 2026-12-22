@@ -58,9 +58,10 @@
     for (const r of rows) {
       const rate = w => (starts(r.key, w) || starts(loose(r.key), loose(w)) ? 0 : w.length > 2 && r.key.includes(w) ? 1 : w.length > 2 && starts(r.more, w) ? 2 : 9);
       const worst = Math.max(...words.map(rate));
-      if (worst < 9) scored.push([worst === 0 && r.key.startsWith(words.join(' ')) ? -1 : worst, r]);
+      if (worst < 9) scored.push([worst ? worst : loose(fold(r.ime)) === loose(words.join(' ')) ? -2 : r.key.startsWith(words.join(' ')) ? -1 : 0, r]);
     }
-    // Order is by quality of the match, then by name: never by number of cases.
+    // Order is by quality of the match, then by name: never by number of cases. A whole name comes before a longer name
+    // that starts with it, so „Ивица Дачић" is the person and not the electoral list named after him.
     return scored.sort((a, b) => a[0] - b[0] || byText(a[1].key, b[1].key) || byText(a[1].id, b[1].id)).slice(0, limit).map(x => x[1]);
   }
 

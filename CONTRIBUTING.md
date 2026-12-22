@@ -7,6 +7,7 @@
 - **Исправка или демант.** Наведите страницу или запис, шта оспоравате и извор са тачним местом. [Образац за исправку](https://github.com/Vuk97/dosije/issues/new?template=ispravka.md).
 - **Нови јавни извор.** Документ, одлука, регистар или новинарски текст који допуњује случај. [Образац за нови извор](https://github.com/Vuk97/dosije/issues/new?template=novi-izvor.md).
 - **Одговор на отворено питање.** [Образац за одговор](https://github.com/Vuk97/dosije/issues/new?template=odgovor-na-pitanje.md).
+- **Одговор органа на захтев за информације.** Документ који је орган доставио, без личних података. [Образац за одговор на захтев](https://github.com/Vuk97/dosije/issues/new?template=odgovor-na-zahtev.md).
 - **Алгоритам или нови скуп података.** [Образац за предлог](https://github.com/Vuk97/dosije/issues/new?template=algoritam-ili-konektor.md).
 
 ## Шта не постављати

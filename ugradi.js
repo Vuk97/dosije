@@ -17,7 +17,7 @@
     const row = r => `<li><small>${esc(r.oznaka)} · ${esc(r.najava ? 'најављено, исход није забележен' : r.vrsta)} · ${esc(r.nivo)}${r.provera ? ` · ${esc(r.provera)}` : ''}</small><br>${esc(r.tekst)}<br><small>Извор: ${r.br.map(n => a(d.izvori[n - 1].url, d.izvori[n - 1].izdavac || d.izvori[n - 1].naslov)).join(', ')}</small></li>`;
     return `<h1>${a(one ? one.url : link, d.predmeti.map(x => x.ime).join(' · '))}</h1>${status}` +
       `${last.length ? `<h2>Последњи записи (${last.length} од ${dated.length})</h2><ol>${last.map(row).join('')}</ol>` : '<p>Нема датираних записа.</p>'}` +
-      `<p class="ug-c">${esc(d.napomena)}</p><p><small>${d.nedostaje.length ? 'Део података није учитан. ' : ''}${d.sakriveno.length ? `Сакривених ставки, по избору онога ко је уградио: ${d.sakriveno.length}. ` : ''}${d.filteri.length ? `Избор: ${esc(d.filteri.join('; '))}. ` : ''}Издање ${esc(d.izdanje)} од ${esc(C.parseDate(d.datum)?.o || d.datum)}</small> ${a(link, 'Цео досије са изворима')}</p>`;
+      `<p class="ug-c">${esc(d.napomena)}</p><p><small>${d.nedostaje.length ? 'Део података није учитан. ' : ''}${d.sakriveno.length ? `Сакривених ставки, по избору онога ко је уградио: ${d.sakriveno.length}. ` : ''}${d.filteri.length ? `Избор: ${esc(d.filteri.join('; ').replace(/\.$/, ''))}. ` : ''}Издање ${esc(d.izdanje)} од ${esc(C.parseDate(d.datum)?.o || d.datum)}</small> ${a(link, 'Цео досије са изворима')}</p>`;
   }
 
   async function mount(win) {

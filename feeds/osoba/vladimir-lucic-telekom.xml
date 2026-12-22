@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/vladimir-lucic-telekom.xml</id>
+ <title>Досије: Владимир Лучић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/vladimir-lucic-telekom.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/vladimir-lucic-telekom" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-lucic-telekom/ff2e1279</id>
+  <title>Нов извор: Лучић о плановима Телекома Србија за 2026.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/en/news/business/lucic-years-focus-developing-5g-network-and-expanding-operations-us-20-1-2026" />
+  <summary type="text">Датум: 2026-01-20. Извор: Косово онлајн.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-lucic-telekom/3308d200</id>
+  <title>Функција или улога: Косово онлајн га наводи као генералног директора Телекома Србија.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.kosovo-online.com/en/news/business/lucic-years-focus-developing-5g-network-and-expanding-operations-us-20-1-2026" />
+  <summary type="text">Датум: 2026-01-20. Извор: Косово онлајн.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-lucic-telekom/5cd35d02</id>
+  <title>Нов извор: Владимир Лучић именован за генералног директора Телекома Србија</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://mts.rs/About-Telekom/Media-center/a90521-Vladimir-Lucic-is-newly-appointed-CEO-of-Telekom-Srbija.html" />
+  <summary type="text">Датум: 2020-12-16. Извор: Телеком Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/vladimir-lucic-telekom/2d34d6aa</id>
+  <title>Функција или улога: Именован је за генералног директора Телекома Србија; компанија је то објавила 16. децембра 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://mts.rs/About-Telekom/Media-center/a90521-Vladimir-Lucic-is-newly-appointed-CEO-of-Telekom-Srbija.html" />
+  <summary type="text">Датум: 2020-12. Извор: Телеком Србија.</summary>
+ </entry>
+</feed>

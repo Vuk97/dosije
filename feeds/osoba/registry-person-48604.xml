@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-48604.xml</id>
  <title>Досије: Марко Гашић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-11T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-48604.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-48604" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/ba8266a9</id>
+  <title>Догађај у повезаном предмету: Инђија: притвор и оставка председника општине због набавки у ЈП „Инђија пут“: Објављено је да је Гашић из притвора поднео оставку на место председника општине. Званични разлози нису наведени.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-mayor-road-marking-procurement-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-07. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/531c18a7</id>
+  <title>Догађај у повезаном предмету: Инђија: притвор и оставка председника општине због набавки у ЈП „Инђија пут“: Ухапшени су Марко Гашић, директор ЈП „Инђија пут“ и још четири особе. Гашићу и директору је потом одређен притвор до 30 дана, навод…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-mayor-road-marking-procurement-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-08. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-48604/943cc995</id>
   <title>Чланак у архиви: NOVOSADSKI SUD DONEO ODLUKE: Jednom osumnjičenom pritvor, ostalima zabrana kontakta sa svedocima</title>

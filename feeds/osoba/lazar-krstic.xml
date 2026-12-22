@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/lazar-krstic.xml</id>
+ <title>Досије: Лазар Крстић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/lazar-krstic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/lazar-krstic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/lazar-krstic/e2326196</id>
+  <title>Нов извор: Вујовић нови министар финансија</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.telegraf.rs/vesti/politika/1179272-vujovic-novi-ministar-finansija" />
+  <summary type="text">Датум: 2014-08-04. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/lazar-krstic/e5a01be2</id>
+  <title>Нов извор: Прва посебна седница 2014: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/lazar-krstic/f73229b3</id>
+  <title>Нов извор: Шеста посебна седница 2013: избор чланова Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Sixth_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2013.19409.537.html" />
+  <summary type="text">Датум: 2013-09-02. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/lazar-krstic/aed47911</id>
+  <title>Функција или улога: Министар финансија; изабран 2. септембра 2013. и поново 27. априла 2014, а оставку је поднео у јулу 2014. (до 2014-07)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Sixth_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2013.19409.537.html" />
+  <summary type="text">Датум: 2013-09-02. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>

@@ -94,6 +94,19 @@
 .world-actions li span{opacity:.8;font-size:.92rem;line-height:1.4}
 .world-vote{margin:1.2rem 0 0}
 .world-vote a{color:inherit}
+.world-paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem 1.6rem;margin:1.4rem 0 0}
+.world-paths h3{margin:0;font-size:1.05rem;color:var(--world-gold)}
+.world-actions .world-paths ul{display:block;margin:.3rem 0 0}
+.world-actions .world-paths li a{display:block;height:auto;padding:.65rem 0;border:0;border-bottom:1px solid rgba(188,222,196,.25);line-height:1.4;text-decoration:underline;text-underline-offset:3px}
+/* Narrow screens: hero text, then the tools, then the numbered starting points. */
+@media(max-width:800px){
+  .home-world{display:flex;flex-direction:column}
+  .world-hero{display:contents}
+  .world-hero-copy{order:-4;padding:clamp(2rem,5vw,5rem);background:inherit}
+  .home-world>.world-actions{order:-3}
+  .world-hero-console{order:-2;align-self:stretch;margin:clamp(1.5rem,4vw,3rem) clamp(1rem,5vw,5rem) 0}
+  .world-hero-foot{order:-1;margin:0;padding:1rem clamp(1rem,5vw,5rem) 2rem}
+}
 
 @media (max-width:640px) {
   html.home-preview-font {--sans:system-ui,sans-serif;--serif:system-ui,sans-serif;}

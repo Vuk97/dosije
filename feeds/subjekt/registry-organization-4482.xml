@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4482.xml</id>
  <title>Досије: Град Нови Сад</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-20T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4482.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4482" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4482/f7b56e6d</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Вучевић је саслушан у Посебном одељењу за сузбијање корупције. Изнео је одбрану и није одговарао на питања тужиоца, рекао је б…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-22. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4482/5cb79715</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Више јавно тужилаштво у Новом Саду саопштило је да је ухапшено девет особа, међу њима Милош Вучевић. Сумња се на трговину утиц…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-12-21. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4482/c94fa366</id>
+  <title>Догађај у повезаном предмету: Нови Сад: оптужни акт против бившег начелника за привреду због 129 пројеката удружења: Тужилаштво је саопштило да је поднело оптужни акт за 129 дела несавесног рада у служби. Штету процењује на 85,31 милион ди…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-associations-projects-negligence-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-25. Извор: Инсајдер, према ФоНету.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4482/8993dc24</id>
+  <title>Догађај у повезаном предмету: Нови Сад: оптужни акт против бившег начелника за привреду због 129 пројеката удружења: Тужилаштво је саопштило хапшење тадашњег начелника Градске управе за привреду.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-associations-projects-negligence-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-28. Извор: Инсајдер, према ФоНету.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4482/9364b9f9</id>
   <title>Чланак у архиви: Fotograf Pavel Surovi iz Kisača predstavlja Srbiju na izložbi u Kini</title>

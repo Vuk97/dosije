@@ -17,7 +17,7 @@
   const title = d => d.predmeti.map(x => x.ime).join(' · ') || TITLE;
   const lead = d => `Издање ${d.izdanje} од ${C.parseDate(d.datum)?.o || d.datum}`;
   const limits = d => [
-    ...(d.filteri.length ? [`Укључен је избор: ${d.filteri.join('; ')}.`] : []),
+    ...(d.filteri.length ? [stop(`Укључен је избор: ${d.filteri.join('; ')}`)] : []),
     ...(d.sakriveno.length ? [`Сакривених ставки, по избору читаоца: ${d.sakriveno.length}.`] : []),
     ...(d.nestalo ? [`Ставки из везе које више не постоје у овом издању: ${d.nestalo}.`] : []),
     ...(d.nedostaje.length ? [`Непотпуно: део података није учитан (датотека: ${d.nedostaje.length}). Освежите страницу.`] : []),
@@ -129,9 +129,9 @@
   }
 
   /* ---- code for a newsroom's page ---- */
-  function iframe(base, state) {
+  function iframe(base, state, pismo = 'cyr') {
     const only = state.s.length === 1 && state.s[0].k === 'p';
-    const url = `${base}ugradi.html?` + (only ? `predmet=${state.s[0].id}` : C.encode(state));
+    const url = `${base}ugradi.html?` + (only ? `predmet=${state.s[0].id}` : C.encode(state)) + (pismo === 'lat' ? '&pismo=lat' : '');
     return `<iframe src="${esc(url)}" title="Досије" width="100%" height="520" loading="lazy" referrerpolicy="no-referrer" style="border:1px solid #789786;border-radius:8px"></iframe>`;
   }
 

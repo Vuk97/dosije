@@ -52,7 +52,15 @@
 .tz-law { margin-top: 2.5rem; max-width: 80ch; }
 .tz-law li { margin: .4rem 0; }
 .tz :focus-visible, .tz-bar :focus-visible { outline: 3px solid #ffda91; outline-offset: 2px; }
-#lista:focus, #pismo:focus { outline: none; }
+.tm { margin: 1.2rem 0; padding: .3rem 1rem; border: 1px solid #789786; border-radius: 10px; background: #12312f; }
+.tm > summary { min-height: 44px; padding: .55rem 0; font: 800 1.25rem/1.4 Georgia, serif; cursor: pointer; }
+.tm-next { font-weight: 700; color: #ffe2ab; }
+.tm-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: .7rem 1rem; align-items: end; margin: .7rem 0; }
+.tm-answer { margin: .7rem 0; padding: 0 .9rem; border-left: 4px solid #f1c77f; background: #1c4440; border-radius: 0 6px 6px 0; }
+.tm-answer summary { min-height: 44px; padding: .6rem 0; font-weight: 800; cursor: pointer; }
+.tm-answer .tz-ask { margin-bottom: .8rem; }
+.tm-file { max-width: 26rem; margin: 1rem 0 .4rem; }
+#lista:focus, #pismo:focus, #tz-step4:focus { outline: none; }
 #tz-print { display: none; }
 @media (max-width: 800px) { .tz-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .tz-composer { margin-inline: -.4rem; padding: .8rem; } .tz-actions button { flex: 1 1 45%; } }

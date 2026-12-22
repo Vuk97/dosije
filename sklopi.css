@@ -19,6 +19,7 @@
 .sk-main button{min-height:36px;padding:.3rem .75rem;border:1px solid #f1c77f;border-radius:6px;background:#153634;color:#f1c77f;font:inherit;font-weight:700;cursor:pointer}
 .sk-main button:hover{background:#28574b}
 .sk-main button:disabled{opacity:.55;cursor:default}
+.sk-go{display:none}
 .sk-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
 .sk-hits{display:grid;gap:.3rem;margin:.4rem 0;padding:0;list-style:none;max-height:24rem;overflow:auto}
 .sk-hits button{width:100%;text-align:left;border-color:#54766b;color:#eef1df;font-weight:400}
@@ -73,3 +74,5 @@
   .sk-print .sk-who,.sk-print .sk-muted,.sk-print .sk-url{color:#333}
   .sk-print h2,.sk-print h3{break-after:avoid}
 }
+/* one column: the dossier is far below the tools, so offer the way down */
+@media screen and (max-width:1079px){.sk-go:not([hidden]){display:block}}

@@ -132,6 +132,10 @@
 {"akter":"higher-court-belgrade","predmet":"generalstab-cultural-status-trial","uloga":"Суд пред којим се води поступак."}
 {"akter":"acas-organ-3301","predmet":"generalstab-cultural-status-trial","uloga":"Министарство чија је секретарка окривљена и које је, према БИРН-у, припремило предлоге одлука за Владу."}
 {"akter":"vlada","predmet":"generalstab-cultural-status-trial","uloga":"Донела одлуке од 14. новембра 2024. о укидању својства културног добра."}
+{"akter":"marko-kricak","predmet":"government-garage-abuse-investigation-2026","uloga":"Бивши командант јединице, наводи N1; начелник Управе криминалистичке полиције, наводи Б92."}
+{"akter":"first-basic-prosecutor-belgrade","predmet":"government-garage-abuse-investigation-2026","uloga":"Води истрагу."}
+{"akter":"prvi-osnovni-sud-u-beogradu","predmet":"government-garage-abuse-investigation-2026","uloga":"Одредио и продужио притвор осумњиченима."}
+{"akter":"police-ministry","predmet":"government-garage-abuse-investigation-2026","uloga":"Осумњичени су припадници њене Јединице за заштиту одређених личности и објеката."}
 {"akter":"b92","predmet":"h1n1-vaccine-procurement-and-b92-judgment","uloga":"Подносилац представке; суд је утврдио повреду права на слободу изражавања"}
 {"akter":"tomica-milosavljevic","predmet":"h1n1-vaccine-procurement-and-b92-judgment","uloga":"Тадашњи министар наведен у контексту извештаја о набавци; није овим предметом утврђена кривица"}
 {"akter":"zoran-pavlovic-vaccine-official","predmet":"h1n1-vaccine-procurement-and-b92-judgment","uloga":"Бивша помоћница министра и тужиља у домаћем спору, идентитет заштићен у извору"}
@@ -249,6 +253,8 @@
 {"akter":"milan-radoicic","predmet":"mreza-veselinovic","uloga":"субјект именован у саопштењу"}
 {"akter":"company-inkop-doo-cuprija","predmet":"mreza-veselinovic","uloga":"субјект именован у саопштењу"}
 {"akter":"company-garac-inzenjering-ood","predmet":"mreza-veselinovic","uloga":"субјект именован у саопштењу"}
+{"akter":"msk-kikinda","predmet":"msk-kikinda-rally-payments-indictment-2026","uloga":"Државно предузеће чије је руководство оптужено; према тужилаштву, оштећено."}
+{"akter":"dri","predmet":"msk-kikinda-rally-payments-indictment-2026","uloga":"Њен извештај од 10. новембра тужилаштво наводи као један од основа поступања."}
 {"akter":"national-savings-bank","predmet":"national-savings-zop","uloga":"Банка која је добила послове и користила простор ЗОП-а"}
 {"akter":"mladjan-dinkic","predmet":"national-savings-zop","uloga":"Тадашњи гувернер и лице против кога је истрага обустављена"}
 {"akter":"tok","predmet":"national-savings-zop","uloga":"Тужилаштво за организовани криминал које је спровело и обуставило истрагу"}
@@ -459,13 +465,18 @@
 {"akter":"privatization-agency-serbia","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Спровела надметање."}
 {"akter":"serbia-government","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Наложила поништавање."}
 {"akter":"vladislav-nestorovic","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Извор наводне улоге."}
+{"akter":"milos-vucevic","predmet":"vucevic-novi-sad-expropriation-arrests-2026","uloga":"Бивши градоначелник Новог Сада; тужилаштво сумња да је подстакао друго лице да утиче на градске службенике."}
 {"akter":"aleksandar-vucic","predmet":"vucic-pardons-student-attacks-echr","uloga":"Као председник Републике донео одлуке о помиловању."}
 {"akter":"vlada","predmet":"vucic-pardons-student-attacks-echr","uloga":"Тужена страна пред Европским судом; треба да се изјасни до 14. јануара 2027."}
+{"akter":"dragan-vucicevic","predmet":"vucicevic-informer-panic-disorder-detention-2026","uloga":"Главни уредник и власник Информера, наводи Б92."}
+{"akter":"provincial-government-vojvodina","predmet":"vuletic-provincial-housing-grants-2026","uloga":"Њој је поднета оставка; оштећен је, према тужилаштву, покрајински буџет."}
 {"akter":"aleksandar-vulin","predmet":"vulin-sankcije","uloga":"субјект именован у саопштењу"}
 {"akter":"slobodan-tesic","predmet":"vulin-sankcije","uloga":"субјект именован у саопштењу"}
 {"akter":"aleksandar-vulin","predmet":"vulin-stan-finansiranje","uloga":"функционер чије је порекло новца проверавано, према извештавању"}
 {"akter":"acas","predmet":"vulin-stan-finansiranje","uloga":"Агенција чији извештај описује КРИК"}
 {"akter":"tok","predmet":"vulin-stan-finansiranje","uloga":"тужилаштво чије поступање описује КРИК"}
+{"akter":"rodoljub-roncevic","predmet":"zabela-prison-warden-voting-bribery-2026","uloga":"Управник завода у време хапшења."}
+{"akter":"vjt-kraljevo","predmet":"zabela-prison-warden-voting-bribery-2026","uloga":"Води поступак."}
 {"akter":"zijin-copper","predmet":"zijin-bor-air-pollution-oversight","uloga":"Компанија предмет надзора."}
 {"akter":"ministry-environment","predmet":"zijin-bor-air-pollution-oversight","uloga":"Покренуло је поступак због загађења ваздуха."}
 {"akter":"zijin-copper","predmet":"zijin-cerovo-2-land-and-permit","uloga":"Власник рудника Церово 2 и компанија повезана са почетком радова."}

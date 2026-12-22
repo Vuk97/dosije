@@ -4,7 +4,7 @@
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
-  else api.start(root);
+  else { root.DOSIJE_IZBORI27 = api; api.start(root); }
 })(typeof window === 'undefined' ? globalThis : window, function () {
   'use strict';
   // Absolute instants with the Belgrade offset, so the visitor's time zone does not matter.
@@ -72,48 +72,67 @@
   const SILENT_LINE = 'Траје изборна тишина, до недеље 27. децембра у 20.00. Ова страна сада приказује само податке о гласању. Остали делови враћају се после затварања бирачких места.';
   const BEFORE_LINE = 'Изборна тишина почиње у петак 25. децембра у 00.00 и траје до недеље 27. децембра у 20.00. Тада ова страна приказује само податке о гласању.';
   const AFTER_LINE = 'Бирачка места су затворена 27. децембра у 20.00 и изборна тишина је завршена. Резултате објављује Републичка изборна комисија.';
+  const UNSURE_LINE = 'Тачно време сада не може да се провери, па ова страна приказује само податке о гласању. Освежите страну кад имате везу.';
   const line = ms => isSilent(ms) ? SILENT_LINE : ms < windows[0].from ? BEFORE_LINE : AFTER_LINE;
+
+  /* One clock for every page that must respect the silence (this page and pitaj.html). */
+  function serverClock(win) {
+    const state = { offset: 0, slack: 1000, sure: false };
+    const now = () => win.Date.now() + state.offset;
+    // The Date header is cut to whole seconds and is a little old when it arrives: the silence starts early by that much, never late.
+    const quiet = () => isSilent(now()) || isSilent(now() + state.slack);
+    // The visitor's clock can be wrong. The server's own Date header corrects it when it can be read.
+    async function sync() {
+      try {
+        const sent = win.Date.now();
+        const r = await win.fetch('izbori-27.html', { method: 'HEAD', cache: 'no-store' });
+        const server = Date.parse(r.headers.get('date') || '');
+        if (Number.isFinite(server)) { state.offset = server - win.Date.now(); state.slack = 1000 + Math.max(0, win.Date.now() - sent); state.sure = true; }
+      } catch { /* offline: keep what is known */ }
+    }
+    // Without the server's time the answer is „silent": show less, never more.
+    const silent = async () => { if (!state.sure) await sync(); return !state.sure || quiet(); };
+    return { now, quiet, sync, silent, state };
+  }
 
   function start(win) {
     const doc = win.document;
     const box = doc.getElementById('iz-more');
     const status = doc.getElementById('iz-status');
     if (!box || !status) return null;
-    let offset = 0, data = null, timer = 0, ready = null;
-    const now = () => win.Date.now() + offset;
-    // The visitor's clock can be wrong. The server's own Date header corrects it when it can be read.
-    async function clock() {
-      try {
-        const r = await win.fetch('izbori-27.html', { method: 'HEAD', cache: 'no-store' });
-        const server = Date.parse(r.headers.get('date') || '');
-        if (Number.isFinite(server)) offset = server - win.Date.now();
-      } catch { /* offline or a local file: keep the visitor's clock */ }
-    }
+    let data = null, timer = 0, ready = null;
+    const { now, quiet, sync, state } = serverClock(win);
     async function draw() {
       win.clearTimeout(timer);
-      const ms = now();
-      status.textContent = line(ms);
-      if (isSilent(ms)) { box.replaceChildren(); data = null; }
+      // Without the server's time a wrong device clock would show the candidates during the silence: show less instead.
+      if (!state.sure) {
+        status.textContent = UNSURE_LINE;
+        box.replaceChildren(); data = null;
+        timer = win.setTimeout(again, 60000);
+        return;
+      }
+      status.textContent = quiet() ? SILENT_LINE : line(now());
+      if (quiet()) { box.replaceChildren(); data = null; }
       else if (!data) {
         try {
           const r = await win.fetch(DATA);
           if (!r.ok) throw new Error(String(r.status));
           const got = await r.json();
           // The silence may have started while the data was on its way.
-          if (!isSilent(now())) { data = got; box.innerHTML = more(got); }
+          if (!quiet()) { data = got; box.innerHTML = more(got); }
         } catch {
           box.innerHTML = '<p class="iz-notice">Остали делови стране нису учитани. Освежите страну.</p>';
         }
       }
       const next = nextChange(now());
-      if (next !== null) timer = win.setTimeout(draw, Math.max(50, Math.min(next - now(), 60000)));
+      if (next !== null) timer = win.setTimeout(draw, Math.max(250, Math.min(next - now() - state.slack, 60000)));
     }
-    const again = () => { ready = clock().then(draw); return ready; };
-    doc.addEventListener('visibilitychange', () => { if (!doc.hidden) { if (isSilent(now())) box.replaceChildren(); again(); } });
+    const again = () => { ready = sync().then(draw); return ready; };
+    doc.addEventListener('visibilitychange', () => { if (!doc.hidden) { if (quiet()) box.replaceChildren(); again(); } });
     win.addEventListener('pageshow', e => { if (e.persisted) { box.replaceChildren(); data = null; again(); } });
     again();
     return { settled: () => ready };
   }
 
-  return { SILENCE, isSilent, nextChange, line, more, start };
+  return { SILENCE, isSilent, nextChange, line, more, serverClock, start };
 });

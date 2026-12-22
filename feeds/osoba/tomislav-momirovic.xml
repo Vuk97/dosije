@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/tomislav-momirovic.xml</id>
  <title>Досије: Томислав Момировић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/tomislav-momirovic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/tomislav-momirovic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-momirovic/4e84be87</id>
+  <title>Нов извор: Одлука о избору Владе, 26. октобар 2022.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-momirovic/3cee0fc5</id>
+  <title>Нов извор: Одлука о избору Владе, 28. октобар 2020.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-momirovic/0b6a1afc</id>
+  <title>Функција или улога: Министар грађевинарства, саобраћаја и инфраструктуре у Влади изабраној 28. октобра 2020. (до 2022-10-26)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-momirovic/8fbad181</id>
   <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Према РСЕ, од 17. новембра 2026. блокирани су рачуни кинеског подизвођача CCECC Balkan на прузи Нови Сад – мађарска граница, по привременој мери Пореске управе…</title>

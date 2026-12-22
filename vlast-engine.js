@@ -29,6 +29,19 @@
     return p.length === 3 ? `${+p[2]}. ${+p[1]}. ${p[0]}.` : p.length === 2 ? `${+p[1]}. ${p[0]}.` : `${p[0]}.`;
   };
   const startOf = (t) => t.a || t.seen[0];
+  /* The date as the record gives it: the narrowest record that holds the edge of the term. */
+  function edge(t, which) {
+    const w = which === 'a' ? t.a : t.b;
+    if (!w) return '';
+    if (w[0] === w[1]) return srDate(w[0]);
+    if (which === 'a' ? t.ad : t.bd) return `${srDate(w[0])} или ${srDate(w[1])}`;
+    const exact = [w[0].slice(0, 7), w[0].slice(0, 4)].find((v) => { const s = spanOf(v); return s[0] === w[0] && s[1] === w[1]; });
+    return exact ? srDate(exact) : `између ${srDate(w[0])} и ${srDate(w[1])}`;
+  }
+  function period(t) {
+    if (t.seen) return `забележено само: ${t.seen.map((w) => srDate(w[0] === w[1] ? w[0] : w[0].slice(0, 4))).join(', ')}`;
+    return t.b ? `од ${edge(t, 'a')} до ${edge(t, 'b')}` : `од ${edge(t, 'a').replace(/\.$/, '')}, престанак није забележен`;
+  }
 
   function prepare(base) {
     const cabinetPost = new Set(base.posts.filter((p) => p[1] === 'vlada' || p[0] === 'potpredsednik-vlade' || p[0] === 'predsednik-vlade').map((p) => p[0]));
@@ -203,5 +216,5 @@
     return { from, to: base.edition, days: total, posts: out };
   }
 
-  return { MIN, isDay, addDays, addYears, daysBetween, spanOf, srDate, startOf, prepare, status, postOn, board, compare, changes, eventsAround, coverage };
+  return { MIN, isDay, addDays, addYears, daysBetween, spanOf, srDate, startOf, edge, period, prepare, status, postOn, board, compare, changes, eventsAround, coverage };
 }));

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/tomislav-nikolic.xml</id>
+ <title>Досије: Томислав Николић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-22T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/tomislav-nikolic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/tomislav-nikolic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-nikolic/aaa640e9</id>
+  <title>Нов извор: До поднева премијер, од поднева председник државе</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/a252818-Do-podneva-premijer-od-podneva-predsednik-drzave/" />
+  <summary type="text">Датум: 2017-05-31. Извор: Н1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-nikolic/d973b4a2</id>
+  <title>Нов извор: Томислав Николић преузео дужност председника</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/86017/tomislav-nikolic-assumes-presidential-duties.php" />
+  <summary type="text">Датум: 2012-05-31. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/tomislav-nikolic/a091edc4</id>
+  <title>Функција или улога: Председник Републике Србије; заклетву је положио 31. маја 2012, а дужност је 31. маја 2017. предао Александру Вучићу. (до 2017-05-31)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/86017/tomislav-nikolic-assumes-presidential-duties.php" />
+  <summary type="text">Датум: 2012-05-31. Извор: Влада Републике Србије.</summary>
+ </entry>
+</feed>

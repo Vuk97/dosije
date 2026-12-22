@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-vucicevic.xml</id>
  <title>Досије: Драган Ј. Вучићевић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-vucicevic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-vucicevic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/2b3e4e1d</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Тужилаштво је испитало четворо оштећених као сведоке. Браниоци кажу да искази не садрже датуме ни речи и поново траже укидање притв…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-10. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/df8e304b</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Б92 је објавио да је Други основни суд у Београду одбио све три жалбе одбране на притвор.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-04. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/aeddc022</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Одређен му је притвор до 30 дана, наводе Новости. Тужилаштво је притвор предложило због опасности од понављања дела, наводи N1.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-27. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/20bcf907</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Вучићевић је приведен код редакције Информера, наводи Б92. На саслушању је негирао дела, наводи N1.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-25. Извор: Б92.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/a07492af</id>
   <title>Догађај у повезаном предмету: Коначна грађанска пресуда због објављених тврдњи о уреднику КРИК-а: Апелациони суд је одбио жалбу као неосновану и потврдио првостепену пресуду.</title>

@@ -1,5 +1,6 @@
 /* Затражи документ: претрага питања и састављање писма. Све ради у прегледачу; ништа се не шаље,
-   не чува и не уписује у адресу осим ознаке захтева (z) или предмета (predmet).
+   не чува и не уписује у адресу осим ознаке захтева (z) или предмета (predmet). Списак послатих
+   захтева, који читалац сам чува, ради у trazi-moji.js.
    Правни основ текстова: docs/metod/zatrazi-dokument.md. */
 (function (root, factory) {
   const api = factory();
@@ -58,18 +59,19 @@
     out.push(cur);
     return out.join('\r\n ');
   }
-  /* All-day event on the last day of the deadline, with an alarm the day before. No personal data. */
-  function ics(options) {
-    const last = addDays(options.from, options.days);
-    if (!last) return '';
+  /* All-day events on the last day of each deadline, with an alarm the day before. No personal data. */
+  function calendar(events) {
     const text = (v) => String(v).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
     const day = (iso) => iso.replace(/-/g, '');
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Dosije//Zatrazi dokument//SR', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-      `UID:${options.id}-${day(last)}@dosije`, `DTSTAMP:${day(options.from)}T000000Z`, `DTSTART;VALUE=DATE:${day(last)}`,
-      `DTEND;VALUE=DATE:${day(addDays(last, 1))}`, `SUMMARY:${text(options.summary)}`, `DESCRIPTION:${text(options.description)}`,
-      'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${text(options.summary)}`, 'TRIGGER:-P1D', 'END:VALARM',
-      'END:VEVENT', 'END:VCALENDAR', ''].map(foldLine).join('\r\n');
+    const good = events.filter((e) => addDays(e.last, 0) && addDays(e.stamp, 0));
+    if (!good.length) return '';
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Dosije//Zatrazi dokument//SR', 'CALSCALE:GREGORIAN',
+      ...good.flatMap((e) => ['BEGIN:VEVENT', `UID:${e.id}-${day(e.last)}@dosije`, `DTSTAMP:${day(e.stamp)}T000000Z`, `DTSTART;VALUE=DATE:${day(e.last)}`,
+        `DTEND;VALUE=DATE:${day(addDays(e.last, 1))}`, `SUMMARY:${text(e.summary)}`, `DESCRIPTION:${text(e.description)}`,
+        'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${text(e.summary)}`, 'TRIGGER:-P1D', 'END:VALARM', 'END:VEVENT']),
+      'END:VCALENDAR', ''].map(foldLine).join('\r\n');
   }
+  const ics = (o) => calendar([{ id: o.id, last: addDays(o.from, o.days), stamp: o.from, summary: o.summary, description: o.description }]);
   function rtf(text) {
     let body = '';
     const s = String(text);
@@ -366,8 +368,8 @@
       free(start.predmet);
       text('tz-count', 'За овај предмет нема готовог захтева. Испод можеш да напишеш свој.');
     } else if (start.predmet && !data.cases[start.predmet]) text('tz-count', 'Тај предмет није у списку. Испод су сва питања.');
-    return { state, letters, open, free, act };
+    return { state, letters, open, free, act, save, person, remedy };
   }
 
-  return { mount, select, params, fold, addDays, srDate, ics, rtf, requestLetter, secondLetter, remedyOf, askText, about, item, LETTERS, REMEDY, NOTES };
+  return { mount, select, params, fold, plural, esc, addDays, srDate, ics, calendar, rtf, requestLetter, secondLetter, remedyOf, askText, about, item, LETTERS, REMEDY, NOTES };
 });
