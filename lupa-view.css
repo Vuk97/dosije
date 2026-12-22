@@ -1,6 +1,6 @@
 /* Лупа: истраживачки алати. Самосталан изглед у бојама Досијеа. */
 .lupa-body { margin: 0; background: #0f2a2b; color: #eef1df; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
-.lupa-bar { display: flex; align-items: center; gap: 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
+.lupa-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
 .lupa-bar a { color: #eaf5e5; font-weight: 800; text-decoration: none; }
 .lupa-bar .lupa-brand { font: 900 1.7rem/1 Georgia, serif; letter-spacing: -.07em; color: #fff; }
 .lupa-bar .lupa-brand b { color: #e58d62; }

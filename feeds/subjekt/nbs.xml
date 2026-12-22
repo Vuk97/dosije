@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/nbs.xml</id>
  <title>Досије: Народна банка Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/nbs.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/nbs" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/961be561</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Агенција за осигурање депозита, стечајни управник банке, позвала је консултантске куће да понуде израду студије о трансферним ценама и пореског бил…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-04. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/b6aa3a10</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: ТОК је саопштио да су ухапшене још три особе због сумње на помагање у злоупотреби положаја одговорног лица; одређено им је задржавање до 48 сати, н…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/nbs/dc82f594</id>
   <title>Догађај у повезаном предмету: Поштанска штедионица: превремени откуп државних обвезница ради ликвидности државне банке: Према НИН-у и Вечерњим новостима, банка је осудила нове позиве на подизање новца и затражила од надлежних органа да исп…</title>

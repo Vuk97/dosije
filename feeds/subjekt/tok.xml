@@ -3,17 +3,171 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/tok.xml</id>
  <title>Досије: Тужилаштво за организовани криминал</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/tok.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/tok" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/1fc26060</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са читањем писане документације, према НС Репортеру и РТ Балкану.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=12" />
+  <summary type="text">Датум: 2027-01-14. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/01019f27</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар унутрашњих послова у техничком мандату Ивица Дачић изјавио је за К1 да је потврђено 20 погинулих. Уз ранијих 16, једна особа је преминула…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=15" />
+  <summary type="text">Датум: 2026-12-22. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/9d4d6b77</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Представник београдске Управе за ванредне ситуације саопштио је да је ванредна ситуација и даље на снази и да је улазак у црвену зону забрањен, чи…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=14" />
+  <summary type="text">Датум: 2026-12-21. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/74f312ab</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Рочиште је одложено јер је бранилац троје окривљених морао да оде у Нови Сад због хапшења другог клијента, наводе НС Репортер и РТ Балкан.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/cff121fd</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У разговору за ФоНет, објављеном 20. децембра, тужилац Стаменковић је рекао да је радна претпоставка ЈТОК-а тешко дело против опште сигурности и д…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=13" />
+  <summary type="text">Датум: 2026-12-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/942219ab</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Савет за националну безбедност закључио је да се у истрагу укључе међународни стручњаци, на захтев тужилаштва. Тужилац ВЈТ-а Бранко Стаменковић на…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-19. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/17e5f21d</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Јавни тужилац за организовани криминал почео је увиђај у фабрици, са Војском и МУП-ом. Изузети су сервери и рачунари са снимцима сигурносних камер…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-17. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/e6abc4c5</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: МУП је саопштио да је пожар у Блоку А угашен. Омогућен је улазак у део Барича, наводи N1.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-16. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/be0b0d88</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Спорно је ко је одговарао за складиштење. Министарство одбране тврди да је фабрика користила 59 одсто расположивог простора и да пресељење није од…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-16. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/b9e07157</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар одбране у техничком мандату Братислав Гашић саслушан је на захтев ЈТОК-а. Он каже да је то било у својству грађанина; тужилаштво није нав…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-16. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/0419564e</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Директор фабрике дао је изјаву полицији по налогу ЈТОК-а. Јавно је рекао да је у фабрици било више експлозива од дозвољеног и да као директор снос…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-15. Извор: Српске.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/6917be79</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Скупштински Одбор за културу и информисање изгласао је покретање иницијативе да престане да важи посебан закон о комплексу Генералштаба, наводи 021.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-14. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/d9c0e817</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Врховно јавно тужилаштво саопштило је да ће за поступање бити овлашћено Јавно тужилаштво за организовани криминал и да ће се размотрити да ли пост…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-12. Извор: УНА.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/7457031a</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Влада је на ванредној седници прогласила тродневну жалост, 13, 14. и 15. децембра.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-12. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/361f8cab</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Низ експлозија у фабрици почео је око 3.38. Тог дана званичници су саопштили најмање 11 погинулих и више од 1.770 повређених, наводи РСЕ. Наређена…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-12. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/961be561</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Агенција за осигурање депозита, стечајни управник банке, позвала је консултантске куће да понуде израду студије о трансферним ценама и пореског бил…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-04. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/026a9a39</id>
+  <title>Догађај у повезаном предмету: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду: Дисциплински тужилац предложио је Дисциплинској комисији Високог савета тужилаштва поступак против Ненада Стефановића и шест т…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-04. Извор: РТВ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/b6aa3a10</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: ТОК је саопштио да су ухапшене још три особе због сумње на помагање у злоупотреби положаја одговорног лица; одређено им је задржавање до 48 сати, н…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/636d32dd</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Инспекција МУП-а нашла је експлозив изнад дозвољене количине, наводи БИРН према неименованим изворима. Начелник у МУП-у навео је решење са 31 меро…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2025-10. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/6a19dd10</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Станоје Биочанин последњи пут је именован за директора фабрике, према Данасу, који наводи да се у јавности као директор помиње од 2002.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2012-09-01. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/dc8c7869</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У експлозији у фабрици погинула су три радника, а три су повређена, наводе Време и НС Репортер.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2006-05-29. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/dfd0f3f7</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У несрећи у фабрици погинула су два радника, наводи Време. НС Репортер је описује као пожар.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=0" />
+  <summary type="text">Датум: 1996-06-21. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/fdbd86e9</id>
   <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=10" />
   <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
  </entry>
  <entry>
@@ -204,159 +358,5 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=5" />
   <summary type="text">Датум: 2017-10-19. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/4244054f</id>
-  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, тужитељки ТОК-а је у јуну 2017. стигао полицијски извештај; полиција није разговарала с Вулином ни с наведеном зајмодавком. Тужилаштво је потом о…</title>
-  <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=3" />
-  <summary type="text">Датум: 2017-06. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/b00e50f0</id>
-  <title>Догађај у повезаном предмету: Вулинов стан: порекло финансирања и поступци: Према КРИК-у, Агенција за борбу против корупције је у децембру 2015. пријавила Вулина Тужилаштву за организовани криминал, јер није могао да објасни порекло но…</title>
-  <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vulin-stan-finansiranje?dogadjaj=2" />
-  <summary type="text">Датум: 2015-12. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/a9df7f0a</id>
-  <title>Чланак у архиви: Zorana Mihajlović se vratila u SNS uz zagrljaj i poneku suzu - a pre nekoliko godina pričala da vladaju strahom</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/zorana-mihajlovic-se-vratila-u-sns/" />
-  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/7954b7f7</id>
-  <title>Чланак у архиви: Radonjić Živkov: Namena Generalštaba mora biti javna, pripada građanima koji su ga odbranili</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/radonjic-zivkov-namena-generalstaba-mora-biti-javna-pripada-gradjanima-koji-su-ga-odbranili/" />
-  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/45d5f524</id>
-  <title>Чланак у архиви: GENERALŠTAB: Nastavljeno suđenje Selakoviću i ostalima, tužilaštvo izvodi pisane dokaze</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://nsreporter.rs/2026/11/generalstab-nastavljeno-sudjenje-selakovicu-i-ostalima-tuzilastvo-izvodi-pisane-dokaze/" />
-  <summary type="text">Датум: 2026-11-23. Извор: nsreporter-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/09eb54d0</id>
-  <title>Чланак у архиви: Ispred Specijalnog suda pred ročište za Generalštab okupljene pristalice i bivše i sadašnje vlasti: Aplauzi i negodovanje</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/ispred-specijalnog-suda-pred-rociste-za-generalstab-okupljene-i-pristalice-bivseg-rezima-i-gradjani-aplauzi-i-negodovanje/" />
-  <summary type="text">Датум: 2026-11-23. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/f1a20351</id>
-  <title>Чланак у архиви: Pred šesto ročište o Generalštabu: Da li će Vučić postati deo optužnice</title>
-  <updated>2026-11-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/pred-sesto-rociste-o-generalstabu-da-li-cevucic-postati-deo-optuznice/" />
-  <summary type="text">Датум: 2026-11-22. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/4714f4b6</id>
-  <title>Чланак у архиви: Poslovi gasifikacije vredni 131 milion evra dodeljeni bez tendera, kazna za kršenje zakona – nepunih 800.000 dinara (VIDEO)</title>
-  <updated>2026-11-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/teme/poslovi-gasifikacije-vredni-131-milion-evra-dodeljeni-bez-tendera-kazna-za-krsenje-zakona-nepunih-800000-dinara-video" />
-  <summary type="text">Датум: 2026-11-22. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/eea1929d</id>
-  <title>Чланак у архиви: Srbija do 15. januara treba da se izjasni o „zvučnom topu“</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/srbija-evropski-sud-za-ljudska-prava-zvucni-top-vladica-ilic/" />
-  <summary type="text">Датум: 2026-11-21. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/e589b289</id>
-  <title>Чланак у архиви: Formirani krivični i disciplinski predmeti povodom izveštaja o radu VJT-a u Beogradu: Koji su mogući ishodi?</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/teme/formirani-krivicni-i-disciplinski-predmeti-povodom-izvestaja-o-radu-vjt-a-u-beogradu-koji-su-moguci-ishodi" />
-  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/c3437cbf</id>
-  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o zvučnom topu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-zvucnom-topu/" />
-  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/9883b9fc</id>
-  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15.januara da se izjasni o slučaju zvučni top</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-posle-izbora-/33889138.html" />
-  <summary type="text">Датум: 2026-11-21. Извор: rfe-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/65003662</id>
-  <title>Чланак у архиви: Evropski sud traži izjašnjenje Srbije o "zvučnom topu": Pravnik ukazao na propuste u istrazi i odgovornost institucija</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://una.rs/vesti/drustvo/evropski-sud-trazi-izjasnjenje-srbije-o-zvucnom-topu-pravnik-ukazao-na-propuste-u-istrazi-i-odgovornost-institucija" />
-  <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/6352dcdb</id>
-  <title>Чланак у архиви: Vladica Ilić (BCLJP): Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o zvučnom topu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/prenosimo/vladica-ilic-bcljp-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-zvucnom-topu" />
-  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/21ce51d7</id>
-  <title>Чланак у архиви: Ilić: Sud u Strazburu Srbiji dao rok da se izjasni o zvučnom topu, bez kazne za policijsku torturu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://politika.telegraf.rs/4437136-ilic-sud-u-strazburu-srbiji-dao-rok-da-se-izjasni-o-zvucnom-topu-bez-kazne-za-policijsku-torturu" />
-  <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/0120b572</id>
-  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o slučaju "zvučni top"</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462058/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-slucaju-zvucni-top" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/d441b118</id>
-  <title>Чланак у архиви: JTOK FORMIRALO PREDMET PROTIV TUŽIOCA GORANA ILIĆA: "Sad su druga vremena, svi su ti okrenuli leđa"</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.novosti.rs/hronika/hapsenja-i-istraga/1673150/jtok-formiralo-predmet-protiv-tuzioca-gorana-ilica-sad-druga-vremena-svi-okrenuli-ledja" />
-  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/b22aad73</id>
-  <title>Чланак у архиви: Šta Šešelj zna o ubistvu Ivanovića</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/sta-seselj-zna-o-ubistvu-ivanovica-trajkovic-objavila-prijavu-iz-2022/" />
-  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/af6cd502</id>
-  <title>Чланак у архиви: "Skloni se, to je najbolje za tebe": JTOK formirao predmet po prijavi Nenada Stefanovića protiv Gorana Ilića</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/skloni-se-to-je-najbolje-za-tebe-jtok-formirao-predmet-po-prijavi-nenada-stefanovica-protiv-gorana-ilica" />
-  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/82d69826</id>
-  <title>Чланак у архиви: Formiran predmet protiv tužioca Gorana Ilića po prijavi Nenada Stefanovića</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130004/krivicna-prijava-protiv-gorana-ilica-stigla-u-tuzilastvo-za-organizovani-kriminal" />
-  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/4638d5a7</id>
-  <title>Чланак у архиви: ODBAČENA BEOGRADSKA OPTUŽNICA ZA NADSTREŠNICU: Apelacioni sud doneo konačnu odluku</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.novosti.rs/hronika/sudjenja/1673177/pala-nadstresnica-urusila-nadstresnica-pad-nadstresnice-zeleznicka-stanica-novi-sad-najnovije-vesti-optuznica-apelacioni-sud" />
-  <summary type="text">Датум: 2026-11-20. Извор: novosti-newspaper.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/tok/1a92fa27</id>
-  <title>Чланак у архиви: Na jučerašnjem suđenju za ubistvo dvogodišnje Danke: Optuženi izneli nove tvrdnje o događajima nakon nestanka devojčice</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129938/sta-su-optuzeni-juce-rekli-na-sudenju-za-ubistvo-danke-ilic" />
-  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
  </entry>
 </feed>

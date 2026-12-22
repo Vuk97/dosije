@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4099.xml</id>
  <title>Досије: Привредни суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4099.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4099" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/961be561</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Агенција за осигурање депозита, стечајни управник банке, позвала је консултантске куће да понуде израду студије о трансферним ценама и пореског бил…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-04. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/b6aa3a10</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: ТОК је саопштио да су ухапшене још три особе због сумње на помагање у злоупотреби положаја одговорног лица; одређено им је задржавање до 48 сати, н…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-11-26. Извор: Радио Слободна Европа.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/9c7e8e89</id>
   <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Привредни суд у Београду покренуо је ликвидацију АЛТА лизинга, а за ликвидационог управника одређена је Агенција за осигурање депозита.</title>
@@ -343,20 +357,6 @@
   <title>Нов извор: Имовина и функције: Ljiljana Čolić</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57422-ljiljana-colic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/ae7a78e8</id>
-  <title>Нов извор: Имовина и функције: Olga Đurađević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57424-olga-djuradjevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/ab7a742f</id>
-  <title>Нов извор: Имовина и функције: Dragana Ivanović Miletić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57429-dragana-ivanovic-miletic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

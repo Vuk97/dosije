@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Власт на дан: изабери било који дан од 2000. и види ко је тада држао кључне јавне функције, са периодом, извором и границама записа.">
+  <title>Власт на дан | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="vlast-view.css">
+</head>
+<body class="vl-body">
+  <a class="vl-skip" href="#vl-tabla">Пређи на таблу</a>
+  <header class="vl-bar"><a class="vl-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sklopi.html">Склопи досије</a><a href="trazi.html">Затражи документ</a><a href="vlast.html" aria-current="page">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="vl">
+    <p class="vl-kicker">Временска машина</p>
+    <h1>Власт на дан</h1>
+    <p class="vl-lead">Изабери дан и види ко је тада држао кључне функције. Свако име долази из забележеног мандата са извором. Где записа нема, то пише. Функција у неком тренутку није доказ одговорности.</p>
+    <form id="vl-forma" class="vl-form" action="vlast.html" method="get">
+      <div class="vl-fields">
+        <div class="vl-field"><label for="vl-dan">Дан</label><input id="vl-dan" name="dan" type="date" min="2000-01-01" required></div>
+        <div class="vl-field"><label for="vl-drugi">Упореди са даном (није обавезно)</label><input id="vl-drugi" name="uporedi" type="date" min="2000-01-01"></div>
+        <button type="submit">Прикажи</button>
+        <button type="button" id="vl-bez" hidden>Без поређења</button>
+      </div>
+      <div class="vl-slide">
+        <button type="button" id="vl-pre" title="Претходни дан са забележеном променом">‹ Претходна промена</button>
+        <div class="vl-range"><label for="vl-mesec">Месец: <output id="vl-mesec-ime" for="vl-mesec"></output></label><input id="vl-mesec" type="range" min="0" max="1" step="1"></div>
+        <button type="button" id="vl-posle" title="Следећи дан са забележеном променом">Следећа промена ›</button>
+      </div>
+      <div id="vl-prekretnice" class="vl-turns" role="group" aria-label="Преломни дани"></div>
+    </form>
+    <p id="vl-poruka" class="vl-message" role="status" aria-live="polite">Учитавање записа…</p>
+    <section id="vl-tabla" tabindex="-1" aria-label="Табла функција"></section>
+    <section id="vl-tada" aria-label="Шта се тада дешавало"></section>
+    <section id="vl-o" aria-label="Покривеност и правила"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Функције по годинама су на <a href="index.html#/godine">страни Године моћи</a>.</p></noscript>
+  </main>
+  <script src="vlast-engine.js"></script>
+  <script src="vlast-view.js"></script>
+</body>
+</html>

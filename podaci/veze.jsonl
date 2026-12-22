@@ -37,6 +37,8 @@
 {"id":"r-31","izvori":["s-dd29fcb2a"],"ka":"platform-twitter","od":"srpska-napredna-stranka","opis":"платформска активност коју Мета приписује мрежи повезаној са запосленима СНС-а","period":"2022-Q4","vrsta":"attributed"}
 {"id":"r-32","izvori":["s-dd29fcb2a"],"ka":"platform-youtube","od":"srpska-napredna-stranka","opis":"платформска активност коју Мета приписује мрежи повезаној са запосленима СНС-а","period":"2022-Q4","vrsta":"attributed"}
 {"id":"r-33","izvori":["s-dd29fcb2a"],"ka":"platform-local-news","od":"srpska-napredna-stranka","opis":"медијска активност коју Мета приписује мрежи повезаној са запосленима СНС-а","period":"2022-Q4","vrsta":"attributed"}
+{"id":"r-343","izvori":["s-1a42c81ff"],"ka":"pg-162","od":"mp-1402","opis":"члан посланичке групе","period":"чланство забележено 2026-10-24; почетак и крај нису утврђени","vrsta":"documented"}
+{"id":"r-344","izvori":["s-224fbc00e"],"ka":"skupstina","od":"mp-1402","opis":"народни посланик","period":"чланство забележено 2026-10-24; почетак и крај нису утврђени","vrsta":"documented"}
 {"id":"r-35","izvori":["s-edb5da470"],"ka":"gim-company","od":"branko-stefanovic","opis":"наведен као правни саветник","period":"мај-јун 2018.","vrsta":"documented"}
 {"id":"r-36","izvori":["s-edb5da470"],"ka":"krusik-company","od":"branko-stefanovic","opis":"посетио као представник ГИМ-а","period":"мај 2017.","vrsta":"documented"}
 {"id":"r-37","izvori":["s-d01697396"],"ka":"krusik-company","od":"gim-company","opis":"комисионар за извоз производа Крушика","period":"2017-2018.","vrsta":"documented"}
@@ -119,6 +121,9 @@
 {"id":"r-783","izvori":["s-d0c538f49"],"ka":"serbian-progressive-party","od":"nebojsa-stefanovic","opis":"кандидат за председника Народне скупштине","period":"2012-07-23","vrsta":"documented"}
 {"id":"r-784","izvori":["s-b86f2b87d","s-8f24e3b76"],"ka":"vlada","od":"nebojsa-stefanovic","opis":"потпредседник Владе и министар унутрашњих послова","period":"наведено 2017-06-28 и 2017-11-07","vrsta":"documented"}
 {"id":"r-785","izvori":["s-8f24e3b76"],"ka":"national-security-council-serbia","od":"nebojsa-stefanovic","opis":"секретар","period":"именован 2017-11-07","vrsta":"documented"}
+{"id":"r-786","izvori":["s-08bbeddde"],"ka":"serbian-progressive-party","od":"zorana-mihajlovic","opis":"чланица; потпредседница странке","period":"чланство од 2009; потпредседница од 2012, према биографији из 2014","vrsta":"documented"}
+{"id":"r-787","izvori":["s-08bbeddde","s-8dba019ab"],"ka":"vlada","od":"zorana-mihajlovic","opis":"министарка; потпредседница Владе","period":"министарка енергетике од 2012; функције документоване и у 2014. и 2021.","vrsta":"documented"}
+{"id":"r-788","izvori":["s-08bbeddde","s-8dba019ab"],"ka":"ministry-energy-serbia","od":"zorana-mihajlovic","opis":"министарка","period":"од 2012; министарка рударства и енергетике 2021.","vrsta":"documented"}
 {"id":"r-789","izvori":["s-6ea070f1b"],"ka":"beograd-na-vodi","od":"vlada","opis":"основала за реализацију пројекта","period":"оснивање пројекта","vrsta":"documented"}
 {"id":"r-790","izvori":["s-a909a77de"],"ka":"beograd-na-vodi","od":"belgrade-waterfront-capital","opis":"држи пријављени удео од 68 одсто","period":"према извештају из 2016. године","vrsta":"documented"}
 {"id":"r-791","izvori":["s-6ea070f1b"],"ka":"beograd-na-vodi","od":"serbia-property-directorate","opis":"дала јавну зграду у закуп на коришћење","period":"од септембра 2014. године","vrsta":"documented"}

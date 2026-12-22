@@ -628,6 +628,10 @@
     const amountHost = append(area, 'div');
     const supplementHost = append(area, 'div');
 
+    const archiveOutletLabel = (value) => value === 'Produkcija'
+      ? 'Ознака „Produkcija“ — продукција без наведеног медија'
+      : value || 'Празно поље за медиј';
+
     function showRows(rows) {
       rowsHost.textContent = '';
       if (state.open < 0) return;
@@ -641,7 +645,7 @@
       const listBody = append(list, 'tbody');
       for (const row of mine.slice(0, 300)) {
         const line = append(listBody, 'tr');
-        append(line, 'td', String(row[1])); append(line, 'td', detail.bodies[row[0]][0]); append(line, 'td', detail.outlets[row[3]][0]);
+        append(line, 'td', String(row[1])); append(line, 'td', detail.bodies[row[0]][0]); append(line, 'td', archiveOutletLabel(detail.outlets[row[3]][0]));
         append(line, 'td', row[6]); append(line, 'td', detail.themes[row[4]]); append(line, 'td', number(grantAmount(detail, row)));
       }
     }
@@ -650,7 +654,7 @@
       const recipients = grantRecipients(detail, rows);
       exact.textContent = '';
       if (state.applicant || state.outlet) {
-        exact.append(state.applicant ? `Само подносилац: ${state.applicant}. ` : `Само медиј: ${state.outlet}. `);
+        exact.append(state.applicant ? `Само подносилац: ${state.applicant}. ` : state.outlet === 'Produkcija' ? 'Само ознака поља за медиј: Produkcija. ' : `Само медиј: ${state.outlet}. `);
         const clear = append(exact, 'button', 'прикажи све');
         clear.type = 'button'; clear.dataset.officialClear = '1';
       }

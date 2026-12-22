@@ -134,7 +134,7 @@
       const html = render(m);
       const current = root.querySelector('.home-world > .world-hero');
       if (!html || !current || root.querySelector('[data-home-corpus]')) return;
-      current.insertAdjacentHTML('afterend', html);
+      (root.querySelector('.home-world > .world-actions') || current).insertAdjacentHTML('afterend', html);
     });
   }
   window.DOSIJE_HOME_CORPUS = {model, render, mount};

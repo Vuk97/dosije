@@ -733,3 +733,8 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .lupa-traces ul{margin:0;padding-left:18px}
 .lupa-traces li{margin:4px 0}
 .lupa-traces small{display:block;opacity:.75}
+
+.action-jump{display:flex;flex-wrap:wrap;gap:.6rem;margin:.6rem 0}
+.action-jump a{padding:.6rem .9rem;min-height:40px;box-sizing:border-box;border:1px solid currentColor;border-radius:3px;color:#dcebd8;background:#16342f;text-decoration:none;font-weight:600}
+.action-jump a:hover{background:#21483f}
+.action-jump a:focus-visible{outline:3px solid #f0c96a;outline-offset:2px}

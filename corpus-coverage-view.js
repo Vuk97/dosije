@@ -24,7 +24,8 @@
     const numbers = (n, delta) => (n === null ? '—' : fmt.format(n)) +
       (prev && year !== 'unknown' ? ' <small>(' + (delta === null ? '—' : signed(delta)) + ')</small>' : '');
     const rows = sources.map(source => {
-      const at = archiveSources.findIndex(row => row[0] === source);
+      const at = archiveSources.findIndex(row => Array.isArray(row) && row[0] === source
+        && Number.isSafeInteger(row[1]) && row[1] >= 0);
       const label = at >= 0
         ? '<a href="#/arhiva?medij=' + at + '">' + esc(source) + '</a>'
         : esc(source);
@@ -63,6 +64,22 @@
     return '<section data-corpus-coverage aria-live="polite"><p>Покривеност се учитава…</p></section>';
   };
 
+  function optionalArchiveSources(index) {
+    if (index?.version !== 1 || !Number.isSafeInteger(index.total) || index.total < 0
+        || !Array.isArray(index.years) || !Array.isArray(index.actors)
+        || !Array.isArray(index.kinds) || !Array.isArray(index.sources)) return [];
+    const seen = new Set();
+    let total = 0;
+    for (const entry of index.years) {
+      if (typeof entry?.year !== 'string' || !/^[0-9]{4}$/.test(entry.year)
+          || !Number.isSafeInteger(entry.count) || entry.count < 0 || seen.has(entry.year)) return [];
+      seen.add(entry.year);
+      total += entry.count;
+      if (!Number.isSafeInteger(total) || total > index.total) return [];
+    }
+    return total === index.total ? index.sources : [];
+  }
+
   async function bind(app) {
     const target = app.querySelector('[data-corpus-coverage]');
     if (!target) return;
@@ -78,7 +95,7 @@
       if (!target.isConnected) return;
       if (data.version !== 1 || !data.counts?.live || !data.counts?.stored) throw new Error('Invalid coverage data');
       const show = (year, refocus) => {
-        target.innerHTML = render(data, year, archive?.sources);
+        target.innerHTML = render(data, year, optionalArchiveSources(archive));
         if (refocus) target.querySelector('select').focus();
       };
       target.addEventListener('change', event => {

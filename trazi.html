@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Затражи документ: готови захтеви за приступ информацијама од јавног значаја, за оно што у предметима Досијеа још није познато.">
+  <title>Затражи документ | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="trazi-view.css">
+</head>
+<body class="tz-body">
+  <a class="tz-skip" href="#lista">Пређи на списак питања</a>
+  <header class="tz-bar"><a class="tz-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="pitaj.html">Питај</a><a href="sklopi.html">Склопи досије</a><a href="trazi.html" aria-current="page">Затражи документ</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="tz" id="trazi">
+    <p class="tz-kicker">Затражи документ</p>
+    <h1>Што се не зна, може да се затражи</h1>
+    <p class="tz-lead">У предметима Досијеа постоје питања на која објављени извори не одговарају. За многа од њих постоји документ, а орган власти мора да одговори на захтев сваког грађанина. Изабери питање, допуни своје податке и пошаљи захтев органу.</p>
+    <div class="tz-caution">
+      <p><b>Ово је образац, а не правни савет.</b> Провери текст пре слања. Захтев значи да тражиш документ. Не значи да је неко прекршио закон.</p>
+      <p><b>Име и адреса остају само у овој страници прегледача.</b> Досије их не чува, не шаље и не уписује у адресу странице. Кад затвориш страницу, нестају.</p>
+    </div>
+    <noscript><p class="tz-caution">За састављање писма потребан је укључен JavaScript.</p></noscript>
+
+    <section class="tz-filter" aria-label="Претрага и филтери">
+      <label class="tz-wide">Претрага (ћирилица или латиница)<input id="tz-q" type="search" autocomplete="off" placeholder="на пример: метро, ugovor, Нови Сад"></label>
+      <label>Орган<select id="tz-organ"><option value="">сви органи</option></select></label>
+      <label>Тема<select id="tz-tema"><option value="">све теме</option></select></label>
+      <label>Врста документа<select id="tz-vrsta"><option value="">све врсте</option></select></label>
+      <label class="tz-wide">Предмет<select id="tz-predmet"><option value="">сви предмети</option></select></label>
+      <button type="button" id="tz-reset" class="tz-second">Поништи филтере</button>
+      <button type="button" id="tz-free">Напиши свој захтев</button>
+    </section>
+    <p id="tz-count" class="tz-count" role="status">Учитавање питања…</p>
+    <ol id="lista" class="tz-list" tabindex="-1"></ol>
+    <button type="button" id="tz-more" class="tz-second" hidden>Прикажи још</button>
+
+    <section id="pismo" class="tz-composer" tabindex="-1" aria-labelledby="tz-title" hidden>
+      <h2 id="tz-title">Захтев</h2>
+      <div id="tz-about"></div>
+      <div class="tz-grid">
+        <div class="tz-fields">
+          <h3>1. Допуни податке</h3>
+          <div id="tz-freebox" hidden>
+            <label>Предмет на који се захтев односи (није обавезно)<select id="tz-f-case"><option value="">без предмета</option></select></label>
+          </div>
+          <label>Орган коме се обраћаш<input id="tz-f-body" list="tz-bodies" autocomplete="off"><datalist id="tz-bodies"></datalist></label>
+          <label id="tz-remedybox" hidden>Ако орган не одговори или одбије<select id="tz-f-remedy"><option value="zalba">жалба Поверенику (већина органа)</option><option value="spor">управни спор (Скупштина, председник, Влада, Врховни суд, Уставни суд, НБС, Врховно јавно тужилаштво)</option></select></label>
+          <label>Шта тражиш<textarea id="tz-f-ask" rows="6"></textarea></label>
+          <label>Период<input id="tz-f-period" autocomplete="off"></label>
+          <label>Име и презиме<input id="tz-f-name" autocomplete="off"></label>
+          <label>Адреса<input id="tz-f-address" autocomplete="off"></label>
+          <label>Е-пошта или телефон (није обавезно)<input id="tz-f-contact" autocomplete="off"></label>
+          <label>Место<input id="tz-f-place" autocomplete="off"></label>
+          <label>Датум<input id="tz-f-date" type="date" autocomplete="off"></label>
+          <label>Како желиш одговор<select id="tz-f-way"><option value="eposta">копија електронском поштом</option><option value="posta">копија поштом на адресу</option><option value="uvid">увид у просторијама органа</option></select></label>
+          <p class="tz-muted">Закон тражи назив органа, твоје име и адресу и што прецизнији опис информације. Разлог не мораш да наведеш.</p>
+        </div>
+        <div class="tz-letter">
+          <h3>2. Прочитај и преузми писмо</h3>
+          <label for="tz-text">Текст захтева. Може слободно да се мења.</label>
+          <textarea id="tz-text" rows="26" spellcheck="true"></textarea>
+          <p id="tz-edited" class="tz-muted" hidden>Текст је ручно измењен. Поља са стране га више не мењају. <button type="button" id="tz-restore" class="tz-second">Врати текст из поља</button></p>
+          <div class="tz-actions" data-letter="1"><button type="button" data-do="copy">Копирај</button><button type="button" data-do="print">Штампај</button><button type="button" data-do="txt">Преузми .txt</button><button type="button" data-do="rtf">Преузми за Word (.rtf)</button></div>
+          <p id="tz-done" class="tz-muted" role="status"></p>
+        </div>
+      </div>
+
+      <h3>3. Пошаљи и забележи рок</h3>
+      <p>Адресу, е-пошту и име овлашћеног лица нађи у документу „Информатор о раду“ на званичном сајту органа. Сачувај доказ о слању: повратницу, печат пријема или послату поруку.</p>
+      <div class="tz-row">
+        <label>Дан када је орган примио захтев<input id="tz-sent" type="date" autocomplete="off"></label>
+        <button type="button" id="tz-ics">Преузми подсетник (.ics)</button>
+      </div>
+      <p id="tz-deadline" role="status"></p>
+
+      <h3>4. Ако орган ћути или одбије</h3>
+      <p id="tz-remedy"></p>
+      <div class="tz-grid">
+        <div class="tz-fields">
+          <label>Шта се догодило<select id="tz-s-kind"></select></label>
+          <label>Дан када је захтев предат<input id="tz-s-sent" type="date" autocomplete="off"></label>
+          <label>Број одлуке или одговора органа<input id="tz-s-number" autocomplete="off"></label>
+          <label>Дан када је одлука примљена<input id="tz-s-got" type="date" autocomplete="off"></label>
+          <label>Дан накнадног захтева (само за тужбу због ћутања)<input id="tz-s-again" type="date" autocomplete="off"></label>
+          <label>Твој одговор на разлоге органа<textarea id="tz-s-why" rows="4"></textarea></label>
+          <p id="tz-s-deadline" role="status"></p>
+        </div>
+        <div class="tz-letter">
+          <label for="tz-text2">Текст другог писма. Може слободно да се мења.</label>
+          <textarea id="tz-text2" rows="24" spellcheck="true"></textarea>
+          <p id="tz-edited2" class="tz-muted" hidden>Текст је ручно измењен. <button type="button" id="tz-restore2" class="tz-second">Врати текст из поља</button></p>
+          <div class="tz-actions" data-letter="2"><button type="button" data-do="copy">Копирај</button><button type="button" data-do="print">Штампај</button><button type="button" data-do="txt">Преузми .txt</button><button type="button" data-do="rtf">Преузми за Word (.rtf)</button></div>
+          <p id="tz-done2" class="tz-muted" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tz-law" aria-labelledby="tz-lawh">
+      <h2 id="tz-lawh">Шта каже закон</h2>
+      <ul>
+        <li><b>Ко може да тражи:</b> свако. Захтев садржи назив органа, име и адресу тражиоца и што прецизнији опис информације. Разлог се не наводи (члан 15).</li>
+        <li><b>Рок:</b> 15 дана од дана када орган прими захтев. Ако орган због оправданих разлога не може да га испуни, мора у року од 7 дана од пријема да то јави и одреди нови рок, највише 40 дана од пријема (члан 16).</li>
+        <li><b>Рок од 48 сати:</b> кад је информација важна за заштиту живота или слободе неког лица, или за здравље становништва и животну средину (члан 16).</li>
+        <li><b>Трошкови:</b> увид је бесплатан. Копија и слање могу да се наплате само у висини нужних трошкова. Изузети су новинари, удружења за заштиту људских права и сви који траже податке о угрожавању здравља и животне средине (члан 17).</li>
+        <li><b>Шта орган може да ускрати:</b> на пример податке чије би објављивање омело кривични поступак, тајне податке, пословну тајну или приватност другог лица. Мора да образложи одлуку и да достави остатак документа који може да се издвоји (чланови 9, 12, 14 и 16).</li>
+        <li><b>Жалба:</b> Поверенику у року од 15 дана од пријема одлуке. Жалба је могућа и кад орган не одговори у року (члан 22).</li>
+        <li><b>Без жалбе:</b> против одлука Народне скупштине, председника Републике, Владе, Врховног суда, Уставног суда, Народне банке Србије и Врховног јавног тужиоца покреће се управни спор (члан 22), у року од 30 дана (Закон о управним споровима, члан 18).</li>
+      </ul>
+      <p class="tz-muted">Прочитано 22. децембра 2026: <a href="https://po.pk.sud.rs/documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%83%D0%BF%D1%83%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%BE%D0%B4%20%D1%98%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%20%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D1%98%D0%B0_%20120_2004-5,%2054_2007-3,%20104_2009-25,%2036_2010-10,105_2021-8.pdf" rel="noopener">Закон о слободном приступу информацијама од јавног значаја</a>, <a href="https://mgsi.gov.rs/sites/default/files/ZAKON%20O%20UPRAVNIM%20SPOROVIMA.pdf" rel="noopener">Закон о управним споровима</a>, <a href="https://poverenik.rs/en/access-to-information/citizens/" rel="noopener">упутство Повереника</a>. Прописи могу да се промене. Провери важећи текст.</p>
+    </section>
+  </main>
+  <pre id="tz-print" aria-hidden="true"></pre>
+  <script src="trazi-view.js"></script>
+  <script src="trazi-data.js"></script>
+  <script>window.DOSIJE_TRAZI_VIEW.mount(document, window.DOSIJE_TRAZI_DATA, window);</script>
+</body>
+</html>

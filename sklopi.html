@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Склопи досије: изаберите људе, организације и предмете и добијте једну хронологију, забележене везе, отворена питања и нумерисане изворе.">
+  <title>Склопи досије | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="sklopi.css">
+</head>
+<body class="sk-body">
+  <a class="sk-skip" href="#izlaz" id="sk-skip">Пређи на досије</a>
+  <header class="sk-bar"><a class="sk-brand" href="index.html">Досије<b>.</b></a><a href="pitaj.html">Питај</a><a href="sklopi.html" aria-current="page">Склопи досије</a><a href="trazi.html">Затражи документ</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></header>
+  <main class="sk-main" id="sklopi">
+    <section class="sk-tools" aria-labelledby="sk-uvod">
+      <p class="sk-kicker">За новинаре и истраживаче</p>
+      <h1 id="sk-uvod">Склопи досије</h1>
+      <p>Изаберите до 12 људи, организација и предмета. Добијате једну хронологију, оно што их по записима спаја, отворена питања и нумерисане изворе.</p>
+      <div class="sk-search">
+        <label for="sk-q">Име, организација или предмет <small>(ћирилица, латиница или без квачица)</small></label>
+        <input id="sk-q" type="search" autocomplete="off" spellcheck="false" aria-controls="sk-hits">
+        <ul id="sk-hits" class="sk-hits"></ul>
+      </div>
+      <p class="sk-actions"><button type="button" data-act="radni-sto">Увези из радног стола</button> <button type="button" data-act="poslednji" id="sk-last" hidden>Настави последњи избор</button></p>
+      <div id="sk-uvoz"></div>
+      <h2 class="sk-h">Изабрано</h2>
+      <ul id="sk-chips" class="sk-chips"></ul>
+      <p id="sk-status" class="sk-status" role="status" aria-live="polite">Учитавање…</p>
+      <form id="sk-filter" class="sk-filter" aria-label="Филтер хронологије" hidden>
+        <label>Од <input id="sk-od" type="text" inputmode="numeric" placeholder="2019 или 2019-05-01" autocomplete="off"></label>
+        <label>До <input id="sk-do" type="text" inputmode="numeric" placeholder="2026" autocomplete="off"></label>
+        <fieldset><legend>Врсте записа</legend><span id="sk-kinds"></span></fieldset>
+        <label class="sk-check"><input id="sk-samo" type="checkbox"> Само записи који изричито наводе изабране</label>
+        <label class="sk-check" id="sk-pr-box"><input id="sk-pr" type="checkbox"> Догађаји само из предмета које сам изабрао/ла, без осталих предмета изабраних учесника</label>
+        <button type="submit">Примени период</button>
+      </form>
+      <details id="sk-share" class="sk-share" hidden>
+        <summary>Подели, извези или угради</summary>
+        <label class="sk-check"><input id="sk-notes" type="checkbox"> Укључи моје белешке у везу. Тада свако ко има везу може да их прочита.</label>
+        <label for="sk-link">Веза до овог избора</label>
+        <input id="sk-link" type="text" readonly>
+        <p id="sk-linknote" class="sk-muted"></p>
+        <p class="sk-actions"><button type="button" data-act="kopiraj" data-from="sk-link">Копирај везу</button></p>
+        <p class="sk-actions"><button type="button" data-act="stampa">Штампај или сачувај PDF</button> <button type="button" data-act="izvoz" data-as="md">Markdown</button> <button type="button" data-act="izvoz" data-as="html">HTML</button> <button type="button" data-act="izvoz" data-as="csv">CSV хронологије</button> <button type="button" data-act="izvoz" data-as="json">JSON</button></p>
+        <p class="sk-muted">Извезене датотеке садрже ваше белешке, означене као ваше.</p>
+        <label for="sk-iframe">Код за уградњу на сајт редакције <small>(без ваших бележака)</small></label>
+        <textarea id="sk-iframe" rows="4" readonly></textarea>
+        <p class="sk-actions"><button type="button" data-act="kopiraj" data-from="sk-iframe">Копирај код</button></p>
+      </details>
+      <p class="sk-muted">Белешке и избор остају у овом прегледачу. Досије их не шаље никуда.</p>
+    </section>
+    <div id="izlaz" class="sk-out" tabindex="-1"></div>
+  </main>
+  <div id="sk-print" class="sk-print"></div>
+  <noscript><p class="sk-main">За склапање досијеа потребан је JavaScript. Предмети и профили су доступни на <a href="index.html">почетној страници</a>.</p></noscript>
+  <script src="sklopi-core.js"></script>
+  <script src="sklopi-izvoz.js"></script>
+  <script src="sklopi.js"></script>
+</body>
+</html>

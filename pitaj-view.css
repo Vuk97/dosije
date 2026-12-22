@@ -1,0 +1,70 @@
+/* Питај Досије: самосталан изглед у бојама Досијеа, исти основ као Лупа. */
+.pitaj-body { margin: 0; background: #0f2a2b; color: #eef1df; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.pitaj-skip { position: absolute; left: -999px; top: 0; z-index: 5; padding: .6rem 1rem; background: #f1c77f; color: #10292a; }
+.pitaj-skip:focus { left: 0; }
+.pitaj-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
+.pitaj-bar nav { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.pitaj-bar a { display: inline-flex; align-items: center; min-height: 40px; color: #eaf5e5; font-weight: 800; text-decoration: none; }
+.pitaj-bar nav a[aria-current="page"] { color: #f1c77f; text-decoration: underline; text-underline-offset: .3em; }
+.pitaj-bar .pitaj-brand { font: 900 1.7rem/1 Georgia, serif; letter-spacing: -.07em; color: #fff; }
+.pitaj-bar .pitaj-brand b { color: #e58d62; }
+.pitaj { max-width: 1080px; margin: 0 auto; padding: 1.25rem 1rem 4rem; overflow-wrap: anywhere; }
+.pitaj a { color: #f1c77f; }
+.pitaj :focus-visible, .pitaj-bar :focus-visible { outline: 3px solid #f1c77f; outline-offset: 2px; }
+.pitaj-kicker { margin: 0 0 .3rem; color: #f1c77f; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.pitaj h1 { margin: 0; font: 900 clamp(1.8rem, 5vw, 3rem)/1.08 Georgia, serif; letter-spacing: -.03em; overflow-wrap: normal; }
+.pitaj-lead { max-width: 72ch; color: #d6e2d2; }
+.pitaj-muted { color: #c4d4c5; font-size: .9rem; }
+.pitaj-form { margin: 1.2rem 0; }
+.pitaj-form label { display: block; margin-bottom: .3rem; color: #c4d4c5; font-size: .9rem; }
+.pitaj-row { display: flex; gap: .6rem; }
+.pitaj-field { position: relative; flex: 1 1 auto; min-width: 0; }
+.pitaj-form input { box-sizing: border-box; width: 100%; min-height: 52px; padding: .6rem .9rem; border: 1px solid #8aa89a; border-radius: 8px; background: #0c2223; color: #eef1df; font: inherit; font-size: 1.08rem; }
+.pitaj-form input::placeholder { color: #9fb5a8; }
+.pitaj button { min-height: 44px; padding: .45rem 1rem; border: 1px solid #f1c77f; border-radius: 8px; background: transparent; color: #f1c77f; font: inherit; font-weight: 700; cursor: pointer; }
+.pitaj button:hover { background: #28574b; }
+.pitaj-form button[type="submit"] { background: #f1c77f; color: #10292a; font-weight: 800; }
+.pitaj-suggest { position: absolute; z-index: 4; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: .25rem; list-style: none; border: 1px solid #8aa89a; border-radius: 8px; background: #143433; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.pitaj-suggest li { padding: .6rem .7rem; border-radius: 6px; cursor: pointer; }
+.pitaj-suggest li[aria-selected="true"], .pitaj-suggest li:hover { background: #28574b; }
+.pitaj-card { padding: 1.1rem 1.1rem 1.3rem; border: 1px solid #54766b; border-left: 5px solid #f1c77f; border-radius: 8px; background: #143433; }
+.pitaj-card.izbor { border-left-color: #8fc6d6; }
+.pitaj-card.pregled { border-left-color: #8fc6d6; }
+.pitaj-card.nema, .pitaj-card.odbijeno { border-left-color: #e58d62; }
+.pitaj-tag { margin: 0 0 .3rem; color: #c4d4c5; font-size: .82rem; font-weight: 700; }
+.pitaj-sentence { margin: 0 0 .9rem; font: 700 clamp(1.1rem, 2.6vw, 1.4rem)/1.4 Georgia, serif; }
+.pitaj-card h2 { margin: 1.4rem 0 .4rem; font-size: 1.05rem; }
+.pitaj-card ul, .pitaj-card ol { margin: .3rem 0; padding-left: 1.2rem; }
+.pitaj-records { display: grid; gap: .7rem; padding: 0 !important; list-style: none; }
+.pitaj-records > li { padding: .7rem .85rem; border: 1px solid #3f6259; border-radius: 8px; background: #102c2c; }
+.pitaj-records p { margin: .15rem 0; }
+.pitaj-date { color: #f1c77f; font-weight: 800; }
+.pitaj-level { display: inline-block; margin-top: .2rem; padding: .05rem .5rem; border: 1px solid #69877a; border-radius: 999px; color: #d6e2d2; font-size: .8rem; }
+.pitaj-src { color: #c4d4c5; font-size: .88rem; }
+.pitaj-options { display: grid; gap: .5rem; margin: .6rem 0; padding: 0 !important; list-style: none; }
+.pitaj .pitaj-options button { display: block; width: 100%; text-align: left; border-color: #8fc6d6; color: #eef1df; }
+.pitaj-options span { display: block; color: #c4d4c5; font-size: .85rem; font-weight: 400; }
+.pitaj-facts { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: .35rem 1rem; margin: .6rem 0; }
+.pitaj-facts dt { color: #c4d4c5; font-weight: 700; }
+.pitaj-facts dd { margin: 0; }
+.pitaj-table { overflow-x: auto; }
+.pitaj-table table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+.pitaj-table caption { padding: .4rem 0; text-align: left; font-weight: 700; }
+.pitaj-table th, .pitaj-table td { padding: .4rem .5rem; border-bottom: 1px solid #3c5f57; text-align: left; vertical-align: top; }
+.pitaj-table td:not(:first-child), .pitaj-table th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.pitaj-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1.2rem; }
+.pitaj-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 0; }
+.pitaj-tools a { display: inline-flex; align-items: center; min-height: 44px; padding: .3rem .9rem; border: 1px solid #f1c77f; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.pitaj-tools a:hover { background: #28574b; }
+.pitaj-examples ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0; padding: 0; list-style: none; }
+.pitaj-examples a { display: inline-flex; align-items: center; min-height: 40px; padding: .25rem .8rem; border: 1px solid #69877a; border-radius: 20px; text-decoration: none; }
+.pitaj-examples a:hover { background: #28574b; }
+.pitaj-examples h2 { margin-top: 1.8rem; font-size: 1.05rem; }
+@media (max-width: 520px) {
+  .pitaj-row { flex-direction: column; }
+  .pitaj-facts { grid-template-columns: 1fr; gap: 0; }
+  .pitaj-facts dd { margin-bottom: .6rem; }
+  .pitaj-bar { padding: .5rem 1rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .pitaj button, .pitaj-examples a { transition: background .15s; } }
+@media print { .pitaj-bar, .pitaj-form, .pitaj-examples, .pitaj-actions, .pitaj-tools { display: none; } .pitaj-body { background: #fff; color: #000; } .pitaj-card, .pitaj-records > li { background: #fff; color: #000; } .pitaj a, .pitaj-date, .pitaj-level, .pitaj-src { color: #000; } }

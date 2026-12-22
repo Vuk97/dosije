@@ -3,17 +3,38 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml</id>
  <title>Досије: Виши суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/higher-court-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/1fc26060</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са читањем писане документације, према НС Репортеру и РТ Балкану.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=12" />
+  <summary type="text">Датум: 2027-01-14. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/74f312ab</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Рочиште је одложено јер је бранилац троје окривљених морао да оде у Нови Сад због хапшења другог клијента, наводе НС Репортер и РТ Балкан.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/6917be79</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Скупштински Одбор за културу и информисање изгласао је покретање иницијативе да престане да важи посебан закон о комплексу Генералштаба, наводи 021.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-14. Извор: 021.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/fdbd86e9</id>
   <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=10" />
   <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
  </entry>
  <entry>
@@ -337,26 +358,5 @@
   <updated>2026-11-20T00:00:00Z</updated>
   <link rel="alternate" href="https://insajder.net/prenosimo/granicna-policija-o-radoicicu-i-putovanju-vulina-popovica-i-bajatovica-za-moskvu" />
   <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/d90db2ff</id>
-  <title>Чланак у архиви: Penzionisanja u vrhu vojske: Zašto su potrebne suštinske promene</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/461844/penzionisanja-u-vrhu-vojske-zasto-su-potrebne-sustinske-promene" />
-  <summary type="text">Датум: 2026-11-20. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/c14e0cf2</id>
-  <title>Чланак у архиви: Hteli da ubiju Luku Bojovića: Apelacija potvrdila presudu - evo na koliko su osuđeni!</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://informer.rs/hronika/vesti/1171775/luka-bojovic-presuda-osudjeni" />
-  <summary type="text">Датум: 2026-11-20. Извор: informer-online.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/bb9722b5</id>
-  <title>Чланак у архиви: Milan Radoičić dobio zabranu ulaska u BiH</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/784533/milan-radoicic-zabrana-ulaska-bih" />
-  <summary type="text">Датум: 2026-11-20. Извор: republika-newsroom.</summary>
  </entry>
 </feed>

@@ -1,0 +1,38 @@
+/* Пред гласање 27. децембра: изглед у бојама Досијеа, као Лупа. */
+.iz-body { margin: 0; background: #0f2a2b; color: #eef1df; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.iz-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
+.iz-bar nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.iz-bar a { display: inline-flex; align-items: center; min-height: 32px; color: #eaf5e5; font-weight: 800; text-decoration: none; }
+.iz-bar .iz-brand { font: 900 1.7rem/1 Georgia, serif; letter-spacing: -.07em; color: #fff; }
+.iz-bar .iz-brand b { color: #e58d62; }
+.iz { max-width: 1080px; margin: 0 auto; padding: 1.25rem 1rem 4rem; overflow-wrap: anywhere; }
+.iz a { color: #f1c77f; }
+.iz-body a:focus-visible { outline: 3px solid #f1c77f; outline-offset: 2px; border-radius: 3px; }
+.iz h1 { margin: 0; font: 900 clamp(2rem, 6vw, 3.4rem)/1.05 Georgia, serif; letter-spacing: -.03em; }
+.iz h2 { margin: 2.2rem 0 .6rem; font: 800 clamp(1.4rem, 3.5vw, 2rem)/1.15 Georgia, serif; }
+.iz h3 { margin: 1.2rem 0 .3rem; font-size: 1.1rem; }
+.iz h4 { margin: 1rem 0 .25rem; font-size: .92rem; color: #c4d4c5; }
+.iz p, .iz-two li, .iz section > ul { max-width: 75ch; }
+.iz p { margin: .4rem 0; }
+.iz ul { margin: .2rem 0; padding-left: 1.2rem; }
+.iz li { margin: .3rem 0; }
+.iz-kicker { color: #f1c77f; font-weight: 800; }
+.iz-lead { font-size: 1.1rem; }
+.iz-notice { padding: .7rem .9rem; border: 1px solid #f1c77f; background: #1c4440; border-radius: 6px; }
+.iz-muted { color: #c4d4c5; font-size: .92rem; }
+.iz-src { color: #c4d4c5; font-size: .86rem; }
+.iz-facts, .iz-missing { margin: .4rem 0; }
+.iz-facts > div, .iz-missing > div { padding: .45rem 0; border-bottom: 1px solid #3c5f57; }
+.iz-facts dt, .iz-missing dt { font-weight: 800; }
+.iz-facts dd, .iz-missing dd { margin: 0; }
+.iz-missing { font-size: .92rem; }
+.iz-cards { display: grid; gap: 1rem; }
+.iz-card { padding: .3rem 1rem 1rem; border: 1px solid #54766b; border-radius: 8px; background: #153634; }
+.iz-card > h3 { font: 800 1.5rem/1.2 Georgia, serif; }
+.iz-no { display: inline-grid; place-items: center; width: 1.9rem; height: 1.9rem; margin-right: .3rem; border: 1px solid #c4d4c5; border-radius: 50%; font: 800 1rem/1 system-ui, sans-serif; }
+.iz-open { padding-left: 1.4rem; }
+.iz-open li { margin: 0 0 1.1rem; }
+@media (min-width: 800px) {
+  .iz-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .iz-facts > div, .iz-missing > div { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; }
+}

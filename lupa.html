@@ -10,30 +10,33 @@
   <link rel="stylesheet" href="lupa-view.css">
 </head>
 <body class="lupa-body">
-  <header class="lupa-bar"><a class="lupa-brand" href="index.html">Досије<b>.</b></a><a href="index.html">Почетна</a><a href="lupa.html" aria-current="page">Лупа</a></header>
+  <header class="lupa-bar"><a class="lupa-brand" href="index.html">Досије<b>.</b></a><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sklopi.html">Склопи досије</a><a href="trazi.html">Затражи документ</a><a href="vlast.html">Власт на дан</a><a href="lupa.html" aria-current="page">Лупа</a></header>
   <main id="lupa"><section class="lupa"><p>Учитавање трагова…</p></section></main>
   <script src="lupa-view.js"></script>
   <script src="lupa-data.js"></script>
   <script>
     (function () {
-      // Трагови сваког алата су у свом фајлу (lupa-parts/<алат>.js); приказ чека да сви стигну.
-      var data = window.DOSIJE_LUPA_DATA, ids = (data && Array.isArray(data.parts)) ? data.parts : [], left = ids.length;
-      function mount() {
-        var parts = window.DOSIJE_LUPA_PARTS || {};
-        if (data && Array.isArray(data.tools)) {
-          data.tools.forEach(function (tool) { if (Array.isArray(parts[tool.id])) tool.findings = parts[tool.id]; });
-          delete data.parts;
-        }
-        window.DOSIJE_LUPA_VIEW.mount(document.getElementById('lupa'), data, window);
+      const data = window.DOSIJE_LUPA_DATA;
+      const ids = new Set(Array.isArray(data?.parts) ? data.parts : []);
+      const flights = new Map();
+      function loadPart(id) {
+        if (!ids.has(id) || !/^[a-z0-9]+$/.test(id)) return Promise.resolve(null);
+        if (flights.has(id)) return flights.get(id);
+        const flight = new Promise(resolve => {
+          const script = document.createElement('script');
+          script.src = 'lupa-parts/' + id + '.js';
+          script.onload = () => {
+            const rows = window.DOSIJE_LUPA_PARTS?.[id];
+            resolve(Array.isArray(rows) ? rows : null);
+          };
+          script.onerror = () => resolve(null);
+          document.body.appendChild(script);
+        });
+        flights.set(id, flight);
+        return flight;
       }
-      if (!left) return mount();
-      ids.forEach(function (id) {
-        if (!/^[a-z0-9]+$/.test(id)) { if (--left === 0) mount(); return; }
-        var script = document.createElement('script');
-        script.src = 'lupa-parts/' + id + '.js';
-        script.onload = script.onerror = function () { if (--left === 0) mount(); };
-        document.body.appendChild(script);
-      });
+      window.DOSIJE_LUPA_VIEW.mount(document.getElementById('lupa'), data, window,
+        Array.isArray(data?.parts) ? loadPart : null);
     })();
   </script>
 </body>

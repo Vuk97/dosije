@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/expo-procurement-disclosure.xml</id>
  <title>Досије: Набавке за ЕКСПО 2027 и објављивање података о извођачима</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/expo-procurement-disclosure.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/expo-procurement-disclosure/eee35bf4</id>
+  <title>Нов догађај у предмету: Скупштински Одбор за културу и информисање одржао је прво јавно слушање о Експу 2027. Председник Одбора за финансије Дејан Шошкић рекао је да се у јавности пом…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-17. Извор: УНА.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/expo-procurement-disclosure/f64ce167</id>
+  <title>Стање предмета: Истраживачко извештавање и праћење набавки</title>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure" />
+  <summary type="text">Датум: 2026-12-17.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/expo-procurement-disclosure/95e4ce78</id>
   <title>Нов догађај у предмету: Према Форбс Србија, Путеви Србије су навели да им је налог за путоказе ка ЕКСПО-у издат 30. јануара 2026, без тендера, а њихов део посла вреди 23,8 милиона дин…</title>
@@ -85,12 +99,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=0" />
   <summary type="text">Датум: 2024-02-06. Извор: Ministry of Finance of the Republic of Serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/expo-procurement-disclosure/2964ba3c</id>
-  <title>Стање предмета: Истраживачко извештавање и праћење набавки</title>
-  <updated>2026-08-11T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure" />
-  <summary type="text">Датум: 2026-08-11.</summary>
  </entry>
 </feed>

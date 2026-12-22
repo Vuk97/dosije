@@ -3,17 +3,45 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/generalstab-cultural-status-trial.xml</id>
  <title>Досије: Генералштаб: суђење због укидања статуса културног добра</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/generalstab-cultural-status-trial.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/1fc26060</id>
+  <title>Нов догађај у предмету: Заказан наставак суђења са читањем писане документације, према НС Репортеру и РТ Балкану.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=12" />
+  <summary type="text">Датум: 2027-01-14. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/74f312ab</id>
+  <title>Нов догађај у предмету: Рочиште је одложено јер је бранилац троје окривљених морао да оде у Нови Сад због хапшења другог клијента, наводе НС Репортер и РТ Балкан.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/6917be79</id>
+  <title>Нов догађај у предмету: Скупштински Одбор за културу и информисање изгласао је покретање иницијативе да престане да важи посебан закон о комплексу Генералштаба, наводи 021.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-14. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/5d434736</id>
+  <title>Стање предмета: Суђење у току: рочиште од 21. децембра 2026. одложено, наставак заказан за 14. јануар 2027.</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial" />
+  <summary type="text">Датум: 2026-12-21.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/fdbd86e9</id>
   <title>Нов догађај у предмету: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=10" />
   <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
  </entry>
  <entry>
@@ -78,12 +106,5 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=0" />
   <summary type="text">Датум: 2024-05. Извор: БИРН.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/generalstab-cultural-status-trial/166f5767</id>
-  <title>Стање предмета: Суђење у току: шесто рочиште одржано 23. новембра 2026, наставак заказан за 21. децембар 2026.</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial" />
-  <summary type="text">Датум: 2026-11-23.</summary>
  </entry>
 </feed>

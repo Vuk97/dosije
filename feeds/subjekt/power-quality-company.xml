@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/power-quality-company.xml</id>
  <title>Досије: Пауер Квалити Компани</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/power-quality-company.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/power-quality-company" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/power-quality-company/eee35bf4</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Скупштински Одбор за културу и информисање одржао је прво јавно слушање о Експу 2027. Председник Одбора за финансије Дејан Шошкић рекао је да се у јав…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-17. Извор: УНА.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/power-quality-company/95e4ce78</id>
   <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Према Форбс Србија, Путеви Србије су навели да им је налог за путоказе ка ЕКСПО-у издат 30. јануара 2026, без тендера, а њихов део посла вреди 23,8 ми…</title>

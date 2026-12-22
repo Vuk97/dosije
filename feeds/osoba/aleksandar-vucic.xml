@@ -3,12 +3,54 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vucic.xml</id>
  <title>Досије: Александар Вучић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-vucic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-vucic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/42bffbb7</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Скупштина је саопштила да Чупић за 21. децембар сазива правнике на консултације о вршењу дужности председника Републике после 27. децембра. Ус…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=17" />
+  <summary type="text">Датум: 2026-12-20. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/24fed272</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Истекао је законски рок за буџет за 2027, који није усвојен. Од 1. јануара примењује се привремено финансирање: три месеца, уз могућност проду…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=16" />
+  <summary type="text">Датум: 2026-12-20. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/cad2d70f</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: У „Службеном гласнику” број 129 објављена су решења о престанку дужности, међу њима директора „Србијавода” и в.д. генералног директора „Железн…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=15" />
+  <summary type="text">Датум: 2026-12-18. Извор: Необилтен.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/a4b1cd4c</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Чупић је рекао да се нада да ће 23. децембра имати име мандатара. Према њему, прво се доноси закон о министарствима, а потом се гласа о Влади.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=13" />
+  <summary type="text">Датум: 2026-12-16. Извор: Дневник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/9b8f3d25</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Студентски покрет усвојио је нов поступак избора кандидата за мандатара, а одлука се очекује до поноћи 22. децембра, објавио је N1 према неиме…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=14" />
+  <summary type="text">Датум: 2026-12-16. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/28d3336a</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Посланица Студентске листе Сања Фриц рекла је за Нову да је прихватила предлог студената да буде кандидат за мандатара, да је једно од четири…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-12. Извор: Политика.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/f194da5b</id>
   <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Рок у ком Влада Србије, према Времену, треба Европском суду да достави изјашњење о представци.</title>
@@ -316,47 +358,5 @@
   <updated>2026-12-12T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vienna-voter-registration-2026?dogadjaj=3" />
   <summary type="text">Датум: 2026-11-26. Извор: Министарство државне управе и локалне самоуправе.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/938af290</id>
-  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Скупштина је усвојила измену закона којом се утврђује јавни интерес за експропријацију ради пројекта Београд на води. Предлог за експропријацију подноси…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=7" />
-  <summary type="text">Датум: 2026-08-31. Извор: Народна скупштина Републике Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/b47644e9</id>
-  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство је решењем 003147312 2026 утврдило да за описану реконструкцију Старог железничког моста за пешачко-бициклистичку намену није потребна проц…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=6" />
-  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/4ddabeaa</id>
-  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Министарство заштите животне средине одлучило је да за реконструкцију обалоутврде десне обале Саве, коју је тражио Београд на води д.о.о., није потребна…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=5" />
-  <summary type="text">Датум: 2026-08-04. Извор: Министарство заштите животне средине.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/08ad8b23</id>
-  <title>Догађај у повезаном предмету: СНС: поклон пословног простора у Старом Меркатору: Одлука конзорцијума од 20. новембра 2017, коју је објавио ЦИНС, одобрава поклањање простора СНС-у и предвиђа каснији уговор о поклону. Одлука не показује да ј…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sns-belgrade-headquarters-property-gift?dogadjaj=6" />
-  <summary type="text">Датум: 2017-11-20. Извор: ЦИНС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/7df9a5e7</id>
-  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: РГЗ је одговорио Заштитнику грађана да је решење о парцели 450 КО Савски венац послато 1. јуна, без повратнице. Завод наводи да у својој провери није нашао неп…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=2" />
-  <summary type="text">Датум: 2017-06-14. Извор: Републички геодетски завод.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-vucic/37df2a94</id>
-  <title>Догађај у повезаном предмету: Београд на води и надзор над јавном имовином у Савамали: Заштитник грађана објавио је налаз о пропустима при брисању два објекта у Савамали из катастарске евиденције и упутио препоруке Републичком геодетском з…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-waterfront-public-property?dogadjaj=2" />
-  <summary type="text">Датум: 2017-05-18. Извор: Заштитник грађана.</summary>
  </entry>
 </feed>

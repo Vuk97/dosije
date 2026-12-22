@@ -15,6 +15,7 @@ Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja 
 | [Učestalost po mediju](ucestalost-po-mediju.md) | udeo analiziranih članaka jednog medija u mesecu koji pominju aktera |
 | [Govornik izjave](govornik-izjave.md) | kome rečenica pripisuje izjavu i koga pominje |
 | [Funkcija u vremenu](funkcija-u-vremenu.md) | ko je bio na rukovodećoj javnoj funkciji na datum događaja predmeta |
+| [Vlast na dan](vlast-na-dan.md) | ko je prema zapisima držao ključnu funkciju na izabrani dan, sa preciznošću, prazninama i protivrečnostima |
 | [Živa hronologija](ziva-hronologija.md) | jedna vremenska osa predmeta, poslednji korak organa i dani bez pomaka |
 | [Ponovljena vest](ponovljena-vest.md) | kako se ista vest iz više medija prikazuje kao jedna stavka |
 | [Mere misije](mere-misije.md) | deset mera M1–M10 iz `scripts/mission_metrics.py` |

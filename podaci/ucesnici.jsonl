@@ -49,6 +49,12 @@
 {"akter":"police-ministry","predmet":"bac-pio-fund-temporary-contracts-2026","uloga":"Служба за борбу против корупције Управе криминалистичке полиције извршила је хапшења и објавила процену штете."}
 {"akter":"milan-radoicic","predmet":"banjska-kosovo-proceedings","uloga":"Оптужени на Косову; оптужница га означава као вођу групе. Није био међу тројицом којима је изречена првостепена пресуда 2026."}
 {"akter":"milan-radoicic","predmet":"banjska-serbia-investigation","uloga":"Осумњичени у истрази Вишег јавног тужилаштва у Београду; оптужница није подигнута, а Виши суд је 17. новембра 2026. одредио притвор и расписао потерницу."}
+{"akter":"tok","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Тужилаштво које води поступак, по овлашћењу Врховног јавног тужилаштва"}
+{"akter":"serbian-ministry-defence","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Министарство које издаје дозволе за производњу наоружања и војне опреме; оспорава наводе директора о складиштењу"}
+{"akter":"police-ministry","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Министарство чија је инспекција, према БИРН-у, пре експлозија упозорила на опасност"}
+{"akter":"bratislav-gasic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Министар одбране у техничком мандату; саслушан 16. децембра на захтев ЈТОК-а, према сопственој изјави у својству грађанина"}
+{"akter":"ivica-dacic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"По службеној дужности: министар унутрашњих послова у техничком мандату, саопштавао број погинулих"}
+{"akter":"aleksandar-cupic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Председник Народне скупштине; сазвао седницу Савета за националну безбедност 19. децембра"}
 {"akter":"vinci-airports","predmet":"belgrade-airport-concession-disclosure","uloga":"Концесионар за управљање и развој аеродромске инфраструктуре."}
 {"akter":"vlada","predmet":"belgrade-airport-concession-disclosure","uloga":"Јавни уговарач који је најављивао објављивање уговора."}
 {"akter":"infrastructure-railways-serbia","predmet":"belgrade-budapest-railway-chinese-financing","uloga":"Српска страна комерцијалног уговора"}
@@ -148,6 +154,11 @@
 {"akter":"milan-isakov","predmet":"iv-department-nargile-proceeding","uloga":"Оптужени полицијски инспектор"}
 {"akter":"milos-knezevic","predmet":"iv-department-nargile-proceeding","uloga":"Оптужени полицијски инспектор"}
 {"akter":"milos-vesovic","predmet":"iv-department-nargile-proceeding","uloga":"Оптужени полицијски инспектор"}
+{"akter":"bogoljub-karic","predmet":"izbori-za-predsednika-republike-2026","uloga":"Кандидат за председника Републике, редни број 1; предлагач Покрет Снага Србије – БК"}
+{"akter":"ivica-dacic","predmet":"izbori-za-predsednika-republike-2026","uloga":"Кандидат за председника Републике, редни број 2; предлагач коалиција СПС, Јединствена Србија и Зелени Србије"}
+{"akter":"zorana-mihajlovic","predmet":"izbori-za-predsednika-republike-2026","uloga":"Одустала од проглашене кандидатуре, што је РИК констатовао 11. децембра 2026."}
+{"akter":"mp-1402","predmet":"izbori-za-predsednika-republike-2026","uloga":"Предложени кандидат чију кандидатуру РИК није прогласио 11. децембра 2026."}
+{"akter":"aleksandar-cupic","predmet":"izbori-za-predsednika-republike-2026","uloga":"Председник Народне скупштине, расписао изборе 26. новембра 2026."}
 {"akter":"yugoimport-sdpr","predmet":"izvoz-oruzja-moratorijum-2025-izrael","uloga":"Државно предузеће за трговину наоружањем; према РСЕ, међу кључним купцима наводи Израел"}
 {"akter":"aleksandar-vucic","predmet":"izvoz-oruzja-moratorijum-2025-izrael","uloga":"Према РСЕ, као председник Републике дао је упутства за мораторијум на извоз у јуну 2025"}
 {"akter":"rio-tinto","predmet":"jadar-environmental-assessment-scope","uloga":"Подносилац захтева за утврђивање обима студије."}
@@ -174,7 +185,7 @@
 {"akter":"sasa-drecun","predmet":"jovanjica","uloga":"Поступајући тужилац; предмет Митићевих оптужби, без налаза о кривици"}
 {"akter":"aleksandar-vucic","predmet":"jovanjica","uloga":"Председник Србије који је јавно коментарисао случај и Колувију"}
 {"akter":"aleksandar-vulin","predmet":"jovanjica","uloga":"Тадашњи министар за рад који је 2015. учествовао на званичном догађају на имању; тај догађај сам по себи не доказује умешаност"}
-{"akter":"bogoljub-karic","predmet":"karic-mobtel-parallel-proceedings","uloga":"предмет два одвојена поступка; један окончан због застарелости, друга истрага обустављена"}
+{"akter":"bogoljub-karic","predmet":"karic-mobtel-parallel-proceedings","uloga":"Против њега су вођена два поступка, оба обустављена 2016: један због застарелости, пре него што је суд потврдио оптужницу, други пошто вештачење није утврдило противправну корист"}
 {"akter":"mobtel","predmet":"karic-mobtel-parallel-proceedings","uloga":"компанија обухваћена оба поступка"}
 {"akter":"bk-trade","predmet":"karic-mobtel-parallel-proceedings","uloga":"суоснивач Мобтела и давалац улога опреме разматраног у обустављеној истрази"}
 {"akter":"dejan-simic","predmet":"kofer-simic-zagradanin","uloga":"Бивши вицегувернер НБС."}

@@ -1,0 +1,64 @@
+/* Затражи документ. Самосталан изглед у бојама Досијеа, исти као Лупа. */
+.tz-body { margin: 0; background: #0f2a2b; color: #eef1df; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.tz-body *, .tz-body *::before { box-sizing: border-box; }
+.tz-body [hidden] { display: none !important; }
+.tz-skip { position: absolute; left: -999px; }
+.tz-skip:focus { left: 1rem; top: .5rem; z-index: 5; padding: .5rem .8rem; background: #f1c77f; color: #10292a; }
+.tz-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
+.tz-bar nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.tz-bar a { display: inline-flex; align-items: center; min-height: 44px; color: #eaf5e5; font-weight: 800; text-decoration: none; }
+.tz-bar nav a[aria-current] { color: #f1c77f; text-decoration: underline; text-underline-offset: 5px; }
+.tz-bar .tz-brand { font: 900 1.7rem/1 Georgia, serif; letter-spacing: -.07em; color: #fff; }
+.tz-bar .tz-brand b { color: #e58d62; }
+.tz { max-width: 1180px; margin: 0 auto; padding: 1.25rem 1rem 4rem; }
+.tz a { color: #f1c77f; overflow-wrap: anywhere; }
+.tz h1 { margin: 0; font: 900 clamp(1.9rem, 5.5vw, 3.2rem)/1.05 Georgia, serif; letter-spacing: -.03em; }
+.tz h2 { margin: .5rem 0; font: 800 clamp(1.35rem, 3.4vw, 1.9rem)/1.2 Georgia, serif; overflow-wrap: anywhere; }
+.tz h3 { margin: 1.2rem 0 .5rem; font-size: 1.08rem; }
+.tz-kicker { margin: 0 0 .3rem; color: #f1c77f; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.tz-lead { max-width: 72ch; font-size: 1.06rem; }
+.tz-caution { margin: 1rem 0; padding: .5rem .9rem; border-left: 4px solid #f1c77f; background: #1c4440; border-radius: 0 6px 6px 0; }
+.tz-caution p { margin: .35rem 0; }
+.tz-muted { color: #c4d4c5; font-size: .9rem; }
+.tz-count { font-weight: 700; }
+.tz-filter { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem 1rem; margin: 1.4rem 0 .4rem; }
+.tz label { display: grid; gap: .2rem; color: #d5e2d2; font-size: .86rem; }
+.tz-filter label { flex: 1 1 200px; min-width: 0; }
+.tz-filter .tz-wide { flex: 1 1 100%; }
+.tz input, .tz select, .tz textarea { width: 100%; min-width: 0; min-height: 44px; padding: .5rem .6rem; border: 1px solid #69877a; border-radius: 6px; background: #0c2223; color: #eef1df; font: inherit; font-size: 1rem; }
+.tz textarea { resize: vertical; line-height: 1.5; }
+.tz input[type="date"] { color-scheme: dark; }
+.tz button { min-height: 44px; padding: .45rem .95rem; border: 1px solid #f1c77f; border-radius: 6px; background: #f1c77f; color: #10292a; font: inherit; font-weight: 800; cursor: pointer; }
+.tz button.tz-second { background: transparent; color: #f1c77f; }
+.tz-list { display: grid; gap: .8rem; margin: .6rem 0 1rem; padding: 0; list-style: none; }
+.tz-item { padding: .9rem 1rem; border: 1px solid #54766b; border-left: 5px solid #f1c77f; border-radius: 8px; background: #153634; }
+.tz-item.tz-on { outline: 2px solid #f1c77f; }
+.tz-item h3 { margin: 0 0 .3rem; font-size: 1.05rem; line-height: 1.35; overflow-wrap: anywhere; }
+.tz-item p { margin: .3rem 0; }
+.tz-meta { display: flex; flex-wrap: wrap; gap: .3rem .5rem; color: #c4d4c5; font-size: .84rem; }
+.tz-meta span { padding: .1rem .5rem; border-radius: 4px; background: #0c2223; }
+.tz-ask { display: inline-flex; align-items: center; min-height: 44px; margin-top: .4rem; padding: .4rem 1rem; border-radius: 6px; background: #f1c77f; font-weight: 800; text-decoration: none; }
+.tz a.tz-ask { color: #10292a; }
+.tz-composer { margin-top: 2rem; padding: 1rem; border: 1px solid #789786; border-radius: 10px; background: #12312f; }
+.tz-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.4rem; }
+.tz-fields, .tz-letter { display: grid; gap: .7rem; align-content: start; min-width: 0; }
+.tz-letter textarea { background: #f7f5ea; color: #14211f; font-family: Georgia, "Times New Roman", serif; }
+.tz-letter textarea::selection { background: #f1c77f; }
+.tz-actions, .tz-row { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem; }
+.tz-about { margin: .4rem 0 1rem; }
+.tz-about dt { color: #c4d4c5; font-size: .8rem; font-weight: 700; }
+.tz-about dd { margin: 0 0 .55rem; overflow-wrap: anywhere; }
+.tz-warn { margin: .2rem 0; padding-left: 1.2rem; }
+.tz-law { margin-top: 2.5rem; max-width: 80ch; }
+.tz-law li { margin: .4rem 0; }
+.tz :focus-visible, .tz-bar :focus-visible { outline: 3px solid #ffda91; outline-offset: 2px; }
+#lista:focus, #pismo:focus { outline: none; }
+#tz-print { display: none; }
+@media (max-width: 800px) { .tz-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .tz-composer { margin-inline: -.4rem; padding: .8rem; } .tz-actions button { flex: 1 1 45%; } }
+@media (prefers-reduced-motion: no-preference) { .tz-item { transition: outline-color .15s; } }
+@media print {
+  .tz-body { background: #fff; }
+  .tz-body > :not(#tz-print) { display: none !important; }
+  #tz-print { display: block; margin: 0; color: #000; font: 12pt/1.5 Georgia, "Times New Roman", serif; white-space: pre-wrap; }
+}

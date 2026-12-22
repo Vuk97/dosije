@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/vjt-beograd-supreme-prosecutor-commission-2026.xml</id>
  <title>Досије: Извештај комисије Врховног јавног тужилаштва о Вишем јавном тужилаштву у Београду</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/vjt-beograd-supreme-prosecutor-commission-2026.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/vjt-beograd-supreme-prosecutor-commission-2026/026a9a39</id>
+  <title>Нов догађај у предмету: Дисциплински тужилац предложио је Дисциплинској комисији Високог савета тужилаштва поступак против Ненада Стефановића и шест тужилаца. ВЈТ у Београду назвао је…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-04. Извор: РТВ.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/vjt-beograd-supreme-prosecutor-commission-2026/6edbad12</id>
   <title>Нов догађај у предмету: Према Инсајдеру, Стефановић је поднео кривичну пријаву против председника комисије и дисциплинску пријаву против једног њеног члана, а дисциплински тужилац Сав…</title>
@@ -45,10 +52,10 @@
   <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/vjt-beograd-supreme-prosecutor-commission-2026/4dfd0efb</id>
-  <title>Стање предмета: ТОК је формирао предмет; дисциплински тужилац Високог савета тужилаштва разматра извештај.</title>
-  <updated>2026-11-21T00:00:00Z</updated>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/vjt-beograd-supreme-prosecutor-commission-2026/73c613d5</id>
+  <title>Стање предмета: ТОК је формирао предмет; дисциплински тужилац предложио је поступак против главног тужиоца и шест тужилаца</title>
+  <updated>2026-12-04T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vjt-beograd-supreme-prosecutor-commission-2026" />
-  <summary type="text">Датум: 2026-11-21.</summary>
+  <summary type="text">Датум: 2026-12-04.</summary>
  </entry>
 </feed>

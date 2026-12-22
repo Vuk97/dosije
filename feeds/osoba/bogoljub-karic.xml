@@ -3,12 +3,124 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/bogoljub-karic.xml</id>
  <title>Досије: Богољуб Карић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bogoljub-karic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bogoljub-karic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/82420535</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Дан гласања на изборима за председника Републике. Бирачка места су отворена од 7 до 20 часова.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-27. Извор: Службени гласник Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/6a8be37f</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одлучио да се штампа 6.448.062 гласачка листића, колико је утврђено бирача. Штампање је почело 13. децембра.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-12. Извор: Дневник.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/e2579aed</id>
+  <title>Нов извор: Утврђен редослед кандидата за председника Србије на гласачком листићу</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html" />
+  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/69a6c713</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одбио да прогласи кандидатуру Бранимира Несторовића. Утврђено је 4.877 правно ваљаних изјава бирача, а закон тражи најмање…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/683c2212</id>
+  <title>Нов извор: Жребом утврђен редослед кандидата: Број један Карић, број два Дачић, под три Саичић</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/zrebom-utvrdjen-redosled-kandidata-broj-jedan-karic-broj-dva-dacic-pod-tri-saicic_1765470.html" />
+  <summary type="text">Датум: 2026-12-11. Извор: РТВ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/3f83fc4e</id>
+  <title>Функција или улога: На листи кандидата за председника Републике, за изборе 27. децембра 2026, налази се под редним бројем 1. Предлагач: Покрет Снага Србије – БК.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html" />
+  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/2c07d7a6</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је утврдио листу кандидата, а редослед је одређен жребом: 1. Богољуб Карић, 2. Ивица Дачић, 3. Радомир Саичић.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/75824804</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Богољуба Карића, на предлог политичке странке Покрет Снага Србије – БК, уз 10.505 правно ваљаних изја…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-07. Извор: Политика.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/e3001930</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Ивице Дачића, на предлог коалиције „Ивица Дачић – Нема предаје, живела Србија” (СПС, Јединствена Срби…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-06. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/a5cb4d2d</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Радомира Саичића, на предлог групе грађана „Студенти поново побеђују”, уз 61.855 правно ваљаних изјав…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-02. Извор: РТВ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/bb25726a</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Студентски покрет, који је образовао групу грађана „Студенти поново побеђују”, саопштио је на конференцији за новинаре да је њен к…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-27. Извор: РТВ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/156821f5</id>
+  <title>Функција или улога: Кандидат на изборима за председника Републике, на предлог групе грађана: 568.691 глас (18,23% бирача који су гласали) у првом кругу.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/predsednik/2004/izbori%20predsednik%202004.pdf" />
+  <summary type="text">Датум: 2004-06-13. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/3a5709ac</id>
+  <title>Функција или улога: Министар без портфеља у Влади Републике Србије. Време наводи да је изабран 20. октобра и да је поднео оставку новембра 1999, а информативна служба његове стран…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/karici-bogoljub-i-braca-2/" />
+  <summary type="text">Датум: 1998-10-20. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/73602d03</id>
+  <title>Нов извор: Карић је био министар пет месеци (писмо информативне службе Покрета „Снага Србије”)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/posta/karic-je-bio-ministar-pet-meseci/" />
+  <summary type="text">Датум није наведен. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/509675ab</id>
+  <title>Нов извор: Избори за председника Републике 2004: документа и резултати</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/predsednik/2004/izbori%20predsednik%202004.pdf" />
+  <summary type="text">Датум није наведен. Извор: Републичка изборна комисија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/4cee2a6f</id>
+  <title>Нов извор: Лик и дело: Карићи, Богољуб и браћа</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vreme.com/vreme/karici-bogoljub-i-braca-2/" />
+  <summary type="text">Датум није наведен. Извор: Време.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/71eab5b4</id>
   <title>Догађај у повезаном предмету: Поступци против Богољуба Карића у вези са Мобтелом: Према ЦИНС-у, за Карићем је расписана потерница; две недеље касније покренута је друга истрага о наводно увећаној вредности улога БК Трејда у Мобтелу.</title>
@@ -22,6 +134,13 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/karic-mobtel-parallel-proceedings?dogadjaj=0" />
   <summary type="text">Датум: 2006-01-17. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/cdcfd1f0</id>
+  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Председник Скупштине Александар Чупић расписао је изборе за председника Републике за 27. децембар 2026.</title>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bogoljub-karic/8107f1e7</id>

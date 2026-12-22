@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/vlada.xml</id>
  <title>Досије: Влада Републике Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vlada.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vlada" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/1fc26060</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са читањем писане документације, према НС Репортеру и РТ Балкану.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=12" />
+  <summary type="text">Датум: 2027-01-14. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/74f312ab</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Рочиште је одложено јер је бранилац троје окривљених морао да оде у Нови Сад због хапшења другог клијента, наводе НС Репортер и РТ Балкан.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/eee35bf4</id>
+  <title>Догађај у повезаном предмету: Набавке за ЕКСПО 2027 и објављивање података о извођачима: Скупштински Одбор за културу и информисање одржао је прво јавно слушање о Експу 2027. Председник Одбора за финансије Дејан Шошкић рекао је да се у јав…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/expo-procurement-disclosure?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-17. Извор: УНА.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/6917be79</id>
+  <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Скупштински Одбор за културу и информисање изгласао је покретање иницијативе да престане да важи посебан закон о комплексу Генералштаба, наводи 021.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-14. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/f194da5b</id>
   <title>Догађај у повезаном предмету: „Звучни топ“ 15. марта 2025: обустављена истрага, налаз комисије и представка пред Европским судом: Рок у ком Влада Србије, према Времену, треба Европском суду да достави изјашњење о представци.</title>
@@ -27,7 +55,7 @@
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/fdbd86e9</id>
   <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са извођењем писаних доказа, према НС Репортеру.</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=9" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/generalstab-cultural-status-trial?dogadjaj=10" />
   <summary type="text">Датум: 2026-12-21. Извор: НС Репортер.</summary>
  </entry>
  <entry>
@@ -330,33 +358,5 @@
   <updated>2026-11-11T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
   <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/d5398198</id>
-  <title>Чланак у архиви: Studentska lista: Nova vlada Srbije će hitno predstaviti mere za stabilizaciju Idea marketa</title>
-  <updated>2026-11-10T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/vesti/studentska-lista-nova-vlada-srbije-ce-hitno-predstaviti-mere-za-stabilizaciju-idea-marketa/" />
-  <summary type="text">Датум: 2026-11-10. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/086d4138</id>
-  <title>Чланак у архиви: Afera „Zastava servis” godinama potresa Kragujevac</title>
-  <updated>2026-11-10T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/slucaj-zastava-servis-afera-koja-godinama-potresa-kragujevac/" />
-  <summary type="text">Датум: 2026-11-10. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/6bf60cda</id>
-  <title>Чланак у архиви: Univerzitet u Severnoj Mitrovici odbacuje optužbe nastavnika za politički uticaj</title>
-  <updated>2026-11-05T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/kosovo-univerzitet-severna-mitrovica-politicki-uticaj/33891626.html" />
-  <summary type="text">Датум: 2026-11-05. Извор: rfe-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vlada/5359a21b</id>
-  <title>Чланак у архиви: Uhapšen komandant SAJ-a Igor Žmirić - KRIK</title>
-  <updated>2026-11-04T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.krik.rs/uhapsen-komandant-saj-a-igor-zmiric/" />
-  <summary type="text">Датум: 2026-11-04. Извор: krik-newsroom.</summary>
  </entry>
 </feed>

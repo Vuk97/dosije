@@ -1,0 +1,12 @@
+/* Лагани приказ за уградњу. */
+body{margin:0;background:#0f2a2b;color:#eef1df;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.ug{padding:.9rem 1rem;overflow-wrap:anywhere}
+.ug a{color:#f1c77f}
+.ug a:focus-visible{outline:3px solid #ffda91;outline-offset:2px}
+.ug h1{margin:0 0 .3rem;font:800 1.35rem/1.2 Georgia,serif}
+.ug h2{margin:.9rem 0 .3rem;font-size:.95rem}
+.ug ol{margin:0;padding:0;list-style:none}
+.ug li{margin:0 0 .6rem;padding:.35rem .7rem;border-left:3px solid #69877a;background:#153634}
+.ug small{color:#c4d4c5}
+.ug .ug-c{margin:.7rem 0;padding:.4rem .7rem;border-left:4px solid #f1c77f;background:#1c4440;font-size:.88rem}
+@media print{body{background:#fff;color:#111}.ug a,.ug small{color:#111}.ug li,.ug .ug-c{background:none}}

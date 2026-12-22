@@ -36,7 +36,11 @@
   }
   const dayOf = date => Math.floor(Date.parse(String(date).slice(0, 10) + 'T00:00:00Z') / 864e5);
   function groupReprints(entries, rowOf = entry => entry) {
-    const order = entries.map((_, i) => i).sort((a, b) => String(rowOf(entries[a])[0]).localeCompare(String(rowOf(entries[b])[0])) || a - b);
+    const order = entries.map((_, i) => i).sort((a, b) => {
+      const left = rowOf(entries[a]), right = rowOf(entries[b]);
+      return String(left[0]).localeCompare(String(right[0])) ||
+        (left[3] < right[3] ? -1 : left[3] > right[3] ? 1 : 0) || a - b;
+    });
     const open = new Map(), groups = [];
     for (const i of order) {
       const row = rowOf(entries[i]), key = titleKey(row[2]), day = dayOf(row[0]);
@@ -89,17 +93,17 @@
   }
 
   function params() {
-    const query = location.hash.split('?')[1] || '';
+    const at = location.hash.indexOf('?');
+    const query = at < 0 ? '' : location.hash.slice(at + 1);
     const p = new URLSearchParams(query);
-    return { q: p.get('q') || '', akter: p.get('akter') || '', medij: p.get('medij') || '', godina: p.get('godina') || '', vrsta: p.get('vrsta') || '' };
+    const keys = ['q', 'akter', 'medij', 'godina', 'vrsta'];
+    let heldQuery = keys.some(key => new Set(p.getAll(key)).size > 1);
+    try { decodeURIComponent(query); } catch (_) { heldQuery = true; }
+    return { ...Object.fromEntries(keys.map(key => [key, p.get(key) || ''])), heldQuery,
+      scope: {predmet:p.getAll('predmet'), mesec:p.getAll('mesec')} };
   }
   const caseIdPattern = /^[A-Za-z0-9][A-Za-z0-9_-]{0,179}$/;
   const monthPattern = /^(?!0000)[0-9]{4}-(?:0[1-9]|1[0-2])$/;
-
-  function scopeParams() {
-    const p = new URLSearchParams(location.hash.split('?')[1] || '');
-    return {predmet:p.getAll('predmet'), mesec:p.getAll('mesec')};
-  }
 
   function loadCaseUrls(values) {
     if (values.length !== 1 || !caseIdPattern.test(values[0])) return Promise.resolve(null);
@@ -170,8 +174,9 @@
     const more = view.querySelector('[data-archive-more]');
     let shown = PAGE, matches = [];
     const scopeNote = view.querySelector('[data-archive-scope]');
-    let scope = scopeParams();
-    Promise.all([load(), loadCaseUrls(scope.predmet)]).then(([{ index, rows }, caseUrls]) => {
+    const p = params();
+    let {scope, heldQuery} = p;
+    Promise.all([load(), heldQuery ? Promise.resolve(null) : loadCaseUrls(scope.predmet)]).then(([{ index, rows }, caseUrls]) => {
       if (caseUrls?.size) {
         const archiveUrls = new Set(rows.map(({row}) => row[3]));
         if ([...caseUrls].some(url => !archiveUrls.has(url))) caseUrls = null;
@@ -186,7 +191,9 @@
       form.godina.insertAdjacentHTML('beforeend', index.years.map(y => `<option value="${esc(y.year)}">${esc(y.year)} (${y.count})</option>`).join(''));
       form.vrsta.insertAdjacentHTML('beforeend', index.kinds.map(k => `<option value="${esc(k)}">${esc(KIND_LABELS[k] || k)}</option>`).join(''));
       const actorAt = new Map(index.actors.map(([id], i) => [id, i]));
-      const p = params();
+      const kindAvailable = value => !value || index.kinds.includes(value);
+      if (!kindAvailable(p.vrsta)) form.vrsta.insertAdjacentHTML('beforeend',
+        `<option value="${esc(p.vrsta)}">Врста није у овом издању</option>`);
       const yearAvailable = value => !value || index.years.some(entry => entry.year === value);
       // A native select clears an unlisted deep link to its empty/all option.
       // Keep that selection visible instead of silently broadening the result.
@@ -220,12 +227,12 @@
         const actorIndex = actorId ? actorAt.get(actorId) : -1;
         const source = sourceSelection(form.medij.value,index.sources);
         const year = form.godina.value, kind = form.vrsta.value;
-        matches = actorId === null || source === null || !yearAvailable(year) ? [] : state.rows.filter(({ row, key }) =>
+        matches = heldQuery || actorId === null || source === null || !yearAvailable(year) || !kindAvailable(kind) ? [] : state.rows.filter(({ row, key }) =>
           (actorIndex < 0 || row[4].includes(actorIndex)) && (source < 0 || row[1] === source)
           && (!year || row[0].startsWith(year)) && (!kind || row[5].includes(kind))
           && matchesScope(row) && words.every(word => key.includes(word)));
         shown = PAGE;
-        if (write) setParams({ q: form.q.value.trim(), akter: actorId ?? routeActor, medij: form.medij.value, godina: year, vrsta: kind }, scope);
+        if (write && !heldQuery) setParams({ q: form.q.value.trim(), akter: actorId ?? routeActor, medij: form.medij.value, godina: year, vrsta: kind }, scope);
         draw();
         return true;
       }
@@ -260,7 +267,7 @@
         if (actorFilter() === null) count.textContent = 'Тај актер није у архиви. Изаберите име са списка.';
         if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
         const groups = groupReprints(matches, entry => entry.row);
-        if (groups.length < matches.length && /чланака/.test(count.textContent)) count.textContent += ` Независних објава: ${groups.length.toLocaleString('sr-RS')}; остало су пренете вести.`;
+        if (groups.length < matches.length && /чланака/.test(count.textContent)) count.textContent += ` Група наслова: ${groups.length.toLocaleString('sr-RS')}.`;
         list.innerHTML = groups.slice(0, shown).map(({ lead, reprints }) => {
           const [date, sourceAt, title, url, actorIdx, kinds] = lead.row;
           const actors = actorIdx.slice(0, 6).map(i => {
@@ -271,10 +278,11 @@
           const labels = kinds.map(k => `<span class="archive-kind">${esc(KIND_LABELS[k] || k)}</span>`).join('');
           return `<li class="archive-row"><div class="archive-meta"><time datetime="${esc(date)}">${esc(date)}</time> · ${esc(index.sources[sourceAt][0])}</div>
             <a class="archive-title" href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(title)}</a>
-            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div>${reprints.length ? `<details class="archive-reprints"><summary>Први објавио ${esc(index.sources[sourceAt][0])}; пренето у још ${reprints.length.toLocaleString('sr-RS')} ${reprints.length % 10 === 1 && reprints.length % 100 !== 11 ? 'запису' : 'записа'}</summary><ul>${reprints.map(({ row: r }) => `<li><time datetime="${esc(r[0])}">${esc(r[0])}</time> · ${esc(index.sources[r[1]][0])} · <a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer nofollow">${esc(r[2])}</a></li>`).join('')}</ul></details>` : ''}</li>`;
+            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div>${reprints.length ? `<details class="archive-reprints"><summary>Слични наслови у архиви: још ${reprints.length.toLocaleString('sr-RS')}</summary><ul>${reprints.map(({ row: r }) => `<li><time datetime="${esc(r[0])}">${esc(r[0])}</time> · ${esc(index.sources[r[1]][0])} · <a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer nofollow">${esc(r[2])}</a></li>`).join('')}</ul></details>` : ''}</li>`;
         }).join('') || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
         more.hidden = groups.length <= shown;
         explainScope();
+        if (heldQuery) count.textContent = 'Неисправни филтери у вези; обришите избор да наставите.';
       }
       let timer;
       function acceptActorEdit(event) {
@@ -286,6 +294,7 @@
       form.addEventListener('reset', () => {
         clearTimeout(timer);
         routeActor = '';
+        heldQuery = false;
         scope = {predmet:[], mesec:[]};
         setTimeout(apply, 0);
       });

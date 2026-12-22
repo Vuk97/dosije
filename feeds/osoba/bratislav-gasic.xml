@@ -3,12 +3,124 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml</id>
  <title>Досије: Братислав Гашић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-14T00:00:00Z</updated>
+ <updated>2026-12-22T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bratislav-gasic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/01019f27</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар унутрашњих послова у техничком мандату Ивица Дачић изјавио је за К1 да је потврђено 20 погинулих. Уз ранијих 16, једна особа је преминула…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=15" />
+  <summary type="text">Датум: 2026-12-22. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/9d4d6b77</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Представник београдске Управе за ванредне ситуације саопштио је да је ванредна ситуација и даље на снази и да је улазак у црвену зону забрањен, чи…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=14" />
+  <summary type="text">Датум: 2026-12-21. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/cff121fd</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У разговору за ФоНет, објављеном 20. децембра, тужилац Стаменковић је рекао да је радна претпоставка ЈТОК-а тешко дело против опште сигурности и д…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=13" />
+  <summary type="text">Датум: 2026-12-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/942219ab</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Савет за националну безбедност закључио је да се у истрагу укључе међународни стручњаци, на захтев тужилаштва. Тужилац ВЈТ-а Бранко Стаменковић на…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-19. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/17e5f21d</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Јавни тужилац за организовани криминал почео је увиђај у фабрици, са Војском и МУП-ом. Изузети су сервери и рачунари са снимцима сигурносних камер…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-17. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/e6abc4c5</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: МУП је саопштио да је пожар у Блоку А угашен. Омогућен је улазак у део Барича, наводи N1.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-16. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/be0b0d88</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Спорно је ко је одговарао за складиштење. Министарство одбране тврди да је фабрика користила 59 одсто расположивог простора и да пресељење није од…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-16. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b9e07157</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар одбране у техничком мандату Братислав Гашић саслушан је на захтев ЈТОК-а. Он каже да је то било у својству грађанина; тужилаштво није нав…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-16. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/0419564e</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Директор фабрике дао је изјаву полицији по налогу ЈТОК-а. Јавно је рекао да је у фабрици било више експлозива од дозвољеног и да као директор снос…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-15. Извор: Српске.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/d9c0e817</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Врховно јавно тужилаштво саопштило је да ће за поступање бити овлашћено Јавно тужилаштво за организовани криминал и да ће се размотрити да ли пост…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-12. Извор: УНА.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/7457031a</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Влада је на ванредној седници прогласила тродневну жалост, 13, 14. и 15. децембра.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-12. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/361f8cab</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Низ експлозија у фабрици почео је око 3.38. Тог дана званичници су саопштили најмање 11 погинулих и више од 1.770 повређених, наводи РСЕ. Наређена…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-12. Извор: Радио Слободна Европа.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/636d32dd</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Инспекција МУП-а нашла је експлозив изнад дозвољене количине, наводи БИРН према неименованим изворима. Начелник у МУП-у навео је решење са 31 меро…</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2025-10. Извор: БИРН.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/6a19dd10</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Станоје Биочанин последњи пут је именован за директора фабрике, према Данасу, који наводи да се у јавности као директор помиње од 2002.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2012-09-01. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/dc8c7869</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У експлозији у фабрици погинула су три радника, а три су повређена, наводе Време и НС Репортер.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2006-05-29. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/dfd0f3f7</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У несрећи у фабрици погинула су два радника, наводи Време. НС Репортер је описује као пожар.</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=0" />
+  <summary type="text">Датум: 1996-06-21. Извор: Време.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/eba519f5</id>
   <title>Функција или улога: Министар / Министарство одбране. Именовао: Народна скупштина Републике Србије. (до 2025-04)</title>
@@ -246,117 +358,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=16" />
   <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/d2bbc485</id>
-  <title>Нов извор: Суђење „Јовањица“: „Предраг Колувија је штићена индиректна личност обе службе“</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.krik.rs/sudjenje-jovanjica-predrag-koluvija-je-sticena-indirektna-licnost-obe-sluzbe/" />
-  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/50724814</id>
-  <title>Догађај у повезаном предмету: Јовањица: КРИК је известио да је тужилац на суђењу представио поруке из групе „Савет за безбедност“ као доказе тужилаштва о покушају утицаја на медије и истрагу. Одбрана…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=15" />
-  <summary type="text">Датум: 2026-09-24. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/dc95bd26</id>
-  <title>Догађај у повезаном предмету: Јовањица: Пред судом су изведене преписке из групе „Савет за безбедност“. Тужилаштво их тумачи као доказ о праћењу акције и покушају утицаја на медије и истрагу; одбрана…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=14" />
-  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/1c2e48de</id>
-  <title>Нов извор: Jovanjica: „Vojne službe i BIA mogu da stopiraju medije i istragu“ – šta je pisalo u tajnoj grupi</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/jovanjica-koluvija-policija-bia-tajna-grupa/" />
-  <summary type="text">Датум: 2026-09-23. Извор: BIRN Srbija.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b800a628</id>
-  <title>Нов извор: Određen pritvor napadaču na policajca ispred kuće inspektora Mitića</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.krik.rs/odredjen-pritvor-napadacu-na-policajca-ispred-kuce-inspektora-mitica/" />
-  <summary type="text">Датум: 2025-04-30. Извор: KRIK.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/baf38e92</id>
-  <title>Догађај у повезаном предмету: Јовањица: КРИК је известио да је притвор до 30 дана одређен мушкарцу осумњиченом за напад на полицајца испред куће Митића. Извор не утврђује везу осумњиченог или инциден…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=12" />
-  <summary type="text">Датум: 2025-04-29. Извор: KRIK.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/67094e6e</id>
-  <title>Догађај у повезаном предмету: Јовањица: Одржано је прво рочиште након спајања поступака у јулу. Суђење је настављено читањем оптужнице у предмету „Јовањица 2“. Оптужбе да су полицајци и припадници БИ…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=11" />
-  <summary type="text">Датум: 2024-09-18. Извор: КРИК.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/0140448c</id>
-  <title>Догађај у повезаном предмету: Јовањица: Суд је спојио поступке Јовањица 1 и 2 у јединствено суђење.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=10" />
-  <summary type="text">Датум: 2024-07. Извор: IZLAZ.com.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/b2be1e1d</id>
-  <title>Нов извор: Pet odgovora o smeni dvojice policajaca u Srbiji i slučaju 'Jovanjica'</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovanjica-srbija-slobodan-milenkovic-dusan-mitic/32570859.html" />
-  <summary type="text">Датум: 2023-08-31. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/bc37c02f</id>
-  <title>Догађај у повезаном предмету: Јовањица: РСЕ је известио да су Миленковић и Митић распоређени ван својих претходних дужности у одељењу за борбу против дроге, десетак дана пре најављеног Миленковићевог…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=8" />
-  <summary type="text">Датум: 2023-08. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/e6530424</id>
-  <title>Догађај у повезаном предмету: Јовањица: Митић је као сведок оптужио тужиоца Дрецуна за притисак и опструкцију истраге. БИРН је навео да се поступак Дрецуна нашао под лупом након сведочења.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=7" />
-  <summary type="text">Датум: 2023-06. Извор: BIRN Srbija.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/5e84b979</id>
-  <title>Нов извор: Neobjavljeni iskaz Slobodana Milenkovića o pritiscima da se Jovanjica zataška</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/neobjavljeni-iskaz-slobodana-milenkovica-o-pritiscima-da-se-jovanjica-zataska/" />
-  <summary type="text">Датум: 2022-10-20. Извор: N1, preneto istraživanje BIRN-a.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/25e769fe</id>
-  <title>Догађај у повезаном предмету: Јовањица: БИРН је објавио делове Миленковићевог истражног исказа из марта 2020: он је приписао официру ВОА Саши Вујисићу тврдњу да је реч о заједничком пројекту ВОА и БИ…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=6" />
-  <summary type="text">Датум: 2022-10-20. Извор: N1, preneto istraživanje BIRN-a.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ca4f82f1</id>
-  <title>Нов извор: Pacijenti koji se leče marihuanom krive vlasti u Srbiji za diskriminaciju</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/srbija-marihuana-jovanjica/31512118.html" />
-  <summary type="text">Датум: 2021-10-15. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/ce1bb24b</id>
-  <title>Догађај у повезаном предмету: Јовањица: Вучић је у телевизијском наступу коментарисао Колувијин кућни притвор, указао да није оптужен за убиство и рекао да Колувија пориче да је имао канабис; наредно…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=5" />
-  <summary type="text">Датум: 2021-10-02. Извор: Radio Slobodna Evropa.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/beecf64a</id>
-  <title>Догађај у повезаном предмету: Јовањица: Председник Вучић је рекао да је држава решила аферу хапшењем одговорних и оспорио опис случаја као афере.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=4" />
-  <summary type="text">Датум: 2021-02-21. Извор: Radio Slobodna Evropa.</summary>
  </entry>
 </feed>
