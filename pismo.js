@@ -35,6 +35,7 @@
   // On a phone the button sits beside the site's name, so the bar does not grow by a row.
   const CSS = 'body>header .pismo{margin-left:auto;min-height:40px;min-width:48px;padding:.2rem .7rem;border:1px solid #789786;border-radius:6px;background:transparent;color:#eaf5e5;font-family:inherit;font-size:.9rem;font-weight:800;line-height:1;cursor:pointer}'
     + 'body>header .pismo:focus-visible{outline:3px solid #ffda91;outline-offset:2px}'
+    + '@media(min-width:761px){body>header>nav{flex:1 1 0;min-width:0;font-size:.95rem}}'
     + '@media(max-width:760px){body>header>*{order:2}body>header>a:first-child{order:0}body>header>.pismo{order:1}body>header::after{content:"";order:1;flex-basis:100%}}';
   const SKIP = 'script,style,textarea,input,[translate="no"]';
 

@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/serbia-government.xml</id>
  <title>Досије: Влада Републике Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/serbia-government.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/serbia-government" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-government/6dfbd7eb</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Тврдња о избору Шошкића потиче из једног извора: Курир, од кога су је преузели Mondo и Ало, позива се на неименованог саговорника. Ниједан име…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=19" />
+  <summary type="text">Датум: 2026-12-23. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-government/2179ddcc</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Mondo и Ало објавили су, према студентима које не именују, да је избор Студентске листе за мандатара Дејан Шошкић. Званична објава није нађена…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=18" />
+  <summary type="text">Датум: 2026-12-23. Извор: Mondo.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/serbia-government/42bffbb7</id>
   <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Скупштина је саопштила да Чупић за 21. децембар сазива правнике на консултације о вршењу дужности председника Републике после 27. децембра. Ус…</title>

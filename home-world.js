@@ -66,8 +66,10 @@
   const paths = () => `<div class="world-paths">${PATHS.map(([who,links]) => `<div class="world-path"><h3>${who}</h3><ul>${links.map(([href,text]) => `<li><a href="${esc(href)}">${esc(text)}</a></li>`).join('')}</ul></div>`).join('')}</div>`;
   // What a reader can do, on both the first paint and the full home page.
   function actions() {
-    const items = [['pitaj.html','Питај','Одговор на питање постављено обичним речима, са изворима'],['sklopi.html','Склопи досије','Људи, фирме и предмети у једној хронологији'],
-      ['trazi.html','Затражи документ','Готов захтев органу за оно што не знамо'],['vlast.html','Власт на дан','Ко је држао кључне функције тог дана'],['lupa.html','Лупа','Истраживачки алати над јавним записима']];
+    const items = [['pitaj.html','Питај','Одговор на питање постављено обичним речима, са изворима'],['prica.html','Предмет за два минута','Сваки предмет у неколико картица, са извором уз сваку'],['rentgen.html','Рентген чланка','Налепи вест и види шта запис каже о свима у њој'],
+      ['nadlezni.html','Ко је надлежан','Који орган мора да поступи, у ком року и шта да му напишеш'],['trazi.html','Затражи документ','Готов захтев органу за оно што не знамо'],
+      ['prati-novac.html','Прати новац','Сваки забележен траг јавног новца, са извором'],['posle-promene.html','Шта се померило','Који предмети имају нов корак после избора, а који стоје'],
+      ['sklopi.html','Склопи досије','Људи, фирме и предмети у једној хронологији'],['vlast.html','Власт на дан','Ко је држао кључне функције тог дана'],['lupa.html','Лупа','Истраживачки алати над јавним записима']];
     return `<section class="world-actions" aria-labelledby="world-actions-title"><h2 id="world-actions-title">Уради нешто са записом</h2><form class="world-ask" action="pitaj.html" method="get" role="search"><label for="world-ask-q">Постави питање</label><div><input id="world-ask-q" name="q" type="text" autocomplete="off" maxlength="200" placeholder="Ко је био министар одбране 2019?" required><button type="submit">Питај</button></div></form><ul>${items.map(([href,name,text]) => `<li><a href="${href}"><strong>${name}</strong><span>${text}</span></a></li>`).join('')}</ul>${paths()}<p class="world-vote"><a href="izbori-27.html">Председнички избори 27. децембра: како се гласа ↗</a></p></section>`;
   }
   function model(data) { return modelForView(data, false); }

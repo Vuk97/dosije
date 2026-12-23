@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-9192.xml</id>
+ <title>Досије: Владимир Ребић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-9192.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-9192" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9192/8d43ea09</id>
+  <title>Нов извор: Именован в. д. директора полиције: полиција била без директора три године</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/story/Info/Srbija/402741/Imenovan-vd-direktora-policije.html" />
+  <summary type="text">Датум: 2025-02-27. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9192/669fc440</id>
+  <title>Функција или улога: Мандат директора полиције је истекао; пријава наводи 19. децембар 2021, а Данас децембар 2021. Место директора било је празно до 27. фебруара 2025, када је Вла…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9192-vladimir-rebic" />
+  <summary type="text">Датум: 2021-12-19. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9192/9816a1d4</id>
+  <title>Нов извор: Како ради српска полиција кад већ годину дана нема директора</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.danas.rs/bbc-news-serbian/srbija-i-bezbednost-kako-radi-srpska-policija-kad-vec-godinu-dana-nema-direktora/" />
+  <summary type="text">Датум није наведен. Извор: Данас / BBC на српском.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-9192/907f501b</id>
+  <title>Нов извор: Имовина и функције: Vladimir Rebić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9192-vladimir-rebic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

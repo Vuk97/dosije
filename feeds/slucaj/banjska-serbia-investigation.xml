@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/banjska-serbia-investigation.xml</id>
  <title>Досије: Бањска: кривична истрага против Милана Радоичића у Србији</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/banjska-serbia-investigation.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/e405639a</id>
+  <title>Нов догађај у предмету: Кривично веће Вишег суда у Београду одбило је жалбу Радоичићевог браниоца на решење о притвору и потерници, па је притвор коначан, објавио је Б92 3. децембра.…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-03. Извор: B92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/42a34b6e</id>
+  <title>Нов догађај у предмету: Решење Вишег суда у Београду о притвору Радоичићу постало је правноснажно почетком децембра, објавио је N1 текст КоССева. Тачан дан није наведен.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12. Извор: N1 (КоССев).</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/991dbb18</id>
   <title>Нов догађај у предмету: Виши суд у Београду донео је 17. новембра 2026. решење о притвору и расписивању потернице за Радоичићем, што је суд потврдио РСЕ; БИРН је известио о истој одлу…</title>
@@ -38,11 +52,11 @@
   <summary type="text">Датум: 2026-09-30. Извор: БИРН.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/66220157</id>
-  <title>Стање предмета: Истрага траје без оптужнице; Виши суд 17. новембра 2026. одредио притвор и расписао потерницу</title>
-  <updated>2026-11-17T00:00:00Z</updated>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/0cf7878d</id>
+  <title>Стање предмета: Истрага траје без оптужнице; Виши суд 17. новембра 2026. одредио притвор и расписао потерницу; жалба браниоца одбијена је, објављено 3. децембра</title>
+  <updated>2026-12-03T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation" />
-  <summary type="text">Датум: 2026-11-17.</summary>
+  <summary type="text">Датум: 2026-12-03.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/banjska-serbia-investigation/40b2170f</id>

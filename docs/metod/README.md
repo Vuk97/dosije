@@ -16,6 +16,10 @@ Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja 
 | [Govornik izjave](govornik-izjave.md) | kome rečenica pripisuje izjavu i koga pominje |
 | [Funkcija u vremenu](funkcija-u-vremenu.md) | ko je bio na rukovodećoj javnoj funkciji na datum događaja predmeta |
 | [Vlast na dan](vlast-na-dan.md) | ko je prema zapisima držao ključnu funkciju na izabrani dan, sa preciznošću, prazninama i protivrečnostima |
+| [Šta se pomerilo](posle-promene.md) | koji predmeti imaju nov korak organa posle izbora 25. oktobra 2026, koji stoje i koliko dana, bez zaključka o uzroku |
+| [Predmet za dva minuta](predmet-za-dva-minuta.md) | kako pravila od zapisa jednog predmeta prave nekoliko kartica, bez skraćivanja rečenica i bez jezičkog modela |
+| [Rentgen članka](rentgen.md) | koga i šta iz zapisa pominje nalepljeni tekst, i šta zapis o njima ima a tekst ne pominje |
+| [Ko je nadležan](ko-je-nadlezan.md) | koji organ mora da postupi u konkretnom problemu, po kom zakonu i u kom roku, sa izvorom svake tvrdnje |
 | [Živa hronologija](ziva-hronologija.md) | jedna vremenska osa predmeta, poslednji korak organa i dani bez pomaka |
 | [Ponovljena vest](ponovljena-vest.md) | kako se ista vest iz više medija prikazuje kao jedna stavka |
 | [Mere misije](mere-misije.md) | deset mera M1–M10 iz `scripts/mission_metrics.py` |

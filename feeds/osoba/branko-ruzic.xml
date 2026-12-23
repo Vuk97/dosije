@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/branko-ruzic.xml</id>
  <title>Досије: Бранко Ружић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/branko-ruzic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/branko-ruzic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/376756af</id>
+  <title>Нов извор: Славица Ђукић Дејановић изабрана за министарку просвете</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/slavica-djukic-dejanovic-izabrana-u-skupstini-srbije-za-ministra-prosvete/" />
+  <summary type="text">Датум: 2023-07-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/d2441454</id>
+  <title>Нов извор: Шта се дешава са избором новог министра: две недеље од оставке Ружића</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/sta-se-desava-s-izborom-novog-ministra-dve-nedelje-od-ostavke-ruzica/" />
+  <summary type="text">Датум: 2023-05-21. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/b2c25b74</id>
+  <title>Функција или улога: Министар просвете у Влади изабраној 26. октобра 2022. Оставку је поднео 7. маја 2023, али је Скупштина до 21. маја није констатовала, па је према Н1 и даље оба…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/2_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2022-10-26. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/9b4eca07</id>
   <title>Нов извор: Бранко Ружић, министар просвете, поднео оставку</title>
@@ -31,8 +52,15 @@
   <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/361055eb</id>
-  <title>Функција или улога: Министар просвете; изабран 28. октобра 2020. и 26. октобра 2022, а оставку је поднео 7. маја 2023. (до 2023-05)</title>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/306c71d1</id>
+  <title>Функција или улога: Министар просвете; изабран 28. октобра 2020, а поново 26. октобра 2022. (до 2022-10-26)</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
+  <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/branko-ruzic/2e2d7cde</id>
+  <title>Функција или улога: Први потпредседник Владе у Влади изабраној 28. октобра 2020. (до 2022-10-26)</title>
   <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://otvoreniparlament.rs/uploads/akta/1_Odluka%20o%20izboru%20Vlade.pdf" />
   <summary type="text">Датум: 2020-10-28. Извор: Отворени парламент (акт Народне скупштине).</summary>

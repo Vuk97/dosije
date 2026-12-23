@@ -146,6 +146,8 @@
   function patternContext(){return {entityHref:id=>E.has(id)?entityRoute(E.get(id)):'',caseHref:id=>C.has(id)?'#/slucaj/'+encodeURIComponent(id):'',eventText:(caseId,index)=>C.get(caseId)?.events?.[index]?.text||''};}
   function patternSection(scope){return patternsReady()?window.DOSIJE_PATTERNS_VIEW.section(window.DOSIJE_PATTERNS_DATA,scope,patternContext()):'';}
   const officialRegistersEnabled=()=>document.querySelector('meta[name="dosije-official-registers"]')?.content==='1';
+  const brojkeEnabled=()=>document.querySelector('meta[name="dosije-brojke"]')?.content==='1';
+  const brojkeRoute=()=>brojkeEnabled()&&location.hash==='#/brojke';
   const opstinaDossierEnabled=()=>document.querySelector('meta[name="dosije-opstina-dosije"]')?.content==='1';
   const opstinaDossierCode=hash=>/^#\/opstina\/([789][0-9]{4})$/.exec(hash)?.[1]||'';
   const opstinaDossierTarget=hash=>hash==='#/opstina'?'index':opstinaDossierCode(hash);
@@ -170,6 +172,9 @@
     const id=routeRecordId(route,rawId,new URLSearchParams(location.hash.split('?')[1]||'').get('source-reference')==='encoded');
     return E.has(id)?id:null;
   }
+  const ugovoriEnabled=()=>document.querySelector('meta[name="dosije-ugovori"]')?.content==='1';
+  function ugovoriRouteId(route){if(!ugovoriEnabled()||location.hash.includes('?trag=')||!['slucaj','subjekt'].includes(route))return null;const [actual,rawId,...extra]=location.hash.replace(/^#\/?/,'').split('?')[0].split('/');if(actual!==route||extra.length)return null;const id=routeRecordId(route,rawId,new URLSearchParams(location.hash.split('?')[1]||'').get('source-reference')==='encoded');return route==='slucaj'?C.has(id)?id:null:['company','organization','institution'].includes(E.get(id)?.type)?id:null;}
+  function ugovoriSection(route,id){if(id!==ugovoriRouteId(route)||!id)return '';return (route==='slucaj'?window.DOSIJE_UGOVORI_VIEW?.renderCase(id):window.DOSIJE_UGOVORI_VIEW?.renderActor(id))||'';}
   function loadViewAssets(route){
     if(route==='revizija'){
       const cohort=auditCohortView(location.hash);
@@ -202,6 +207,7 @@
         files.push('analysis-signals.js');
     }
     if(route==='slucaj')files.push('case-timeline-view.js','case-gaps.js');
+    if(['slucaj','subjekt'].includes(route)&&document.querySelector?.('meta[name="dosije-ugovori"]')?.content==='1'&&ugovoriRouteId(route))files.push('ugovori-view.js','ugovori-data.js');
     if(route==='registar-imovine'&&/^#\/registar-imovine\/(person|nelogicnosti)(\/|$)/.test(location.hash))files.push('asset-declarations-view.js','asset-question-reviews.js','asset-articles.js');
     if(route==='slucaj'&&document.querySelector('meta[name="dosije-office-at-time"]')?.content==='1')files.push('scene-office-at-time.js','office-at-time-data.js');
     if(['mediji','osoba','subjekt','slucaj'].includes(route)&&mediaFrequencyEnabled())
@@ -221,6 +227,7 @@
     if(['praznine','slucaj','osoba','subjekt'].includes(route)&&gapsEnabled())files.push('gaps-view.js','gaps-data.js');
     if(['rokovi','osoba','subjekt','slucaj'].includes(route)&&promisesEnabled())files.push('promises-view.js','promises-data.js');
     if(route==='pokrivenost'&&corpusCoverageEnabled())files.push('corpus-coverage-view.js');
+    if(route==='brojke'&&brojkeRoute())files.push('brojke-view.js');
     files.forEach(filename=>{if(viewAssets.has(filename))return;viewAssets.set(filename,'loading');const script=document.createElement('script');if(/^sepa-data(?:-part-[0-9]+)?\.js$/.test(filename))script.async=false;script.src=filename;script.onload=()=>{if(filename==='analysis-signals.js'&&window.DOSIJE_SIGNALS?.signals){const signals=window.DOSIJE_SIGNALS.signals;window.DOSIJE_SIGNALS.signals=signals.filter(s=>!(s.method==='corpus-pattern-detector'&&s.label?.startsWith('TEMPORAL_SEQUENCE:')&&!s.corpusEvidence));}viewAssets.set(filename,'ready');script.remove();if(!corpusAtlasEntry(location.hash))render(false);};script.onerror=()=>{viewAssets.set(filename,'failed');script.remove();if(!corpusAtlasEntry(location.hash)){toast('Додатни подаци нису учитани. Освежите страницу.');render(false);}};document.head.append(script);});
     return files.some(name=>viewAssets.get(name)==='loading');
   }
@@ -532,8 +539,10 @@
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){const g=document.querySelector('.qnav-group[open]');if(g){g.open=false;g.querySelector('summary').focus();}}});
   let qnavOpen=null;
   // Standalone pages that turn records into something a reader can use: an answer, a dossier, a request.
-  const actionTools=[['pitaj.html','Питај Досије','постави питање обичним речима и добиј одговор са изворима'],['sklopi.html','Склопи досије','споји људе, фирме и предмете у једну хронологију за дељење и штампу'],
-    ['trazi.html','Затражи документ','готов захтев органу за оно што још не знамо'],['vlast.html','Власт на дан','ко је држао кључне функције било ког дана од 2000. године']];
+  const actionTools=[['pitaj.html','Питај Досије','постави питање обичним речима и добиј одговор са изворима'],['prica.html','Предмет за два минута','сваки предмет у неколико картица: шта је било, ко је у причи и шта не знамо'],['sklopi.html','Склопи досије','споји људе, фирме и предмете у једну хронологију за дељење и штампу'],
+    ['trazi.html','Затражи документ','готов захтев органу за оно што још не знамо'],['vlast.html','Власт на дан','ко је држао кључне функције било ког дана од 2000. године'],
+    ['rentgen.html','Рентген чланка','налепи вест и види шта јавни запис каже о људима, установама и предметима у њој'],['nadlezni.html','Ко је надлежан','опиши проблем и види који орган мора да поступи, у ком року и шта да му напишеш'],
+    ['prati-novac.html','Прати новац','упиши фирму, медиј или општину и види сваки забележен траг јавног новца'],['posle-promene.html','Шта се померило','који предмети имају нов корак после избора 25. октобра 2026, а који стоје']];
   // Ready requests per case (trazi-cases.json), fetched once. Without the file the plain link stays.
   let traziCounts=null,traziAsked=false;
   function traziLinkText(id){
@@ -550,7 +559,7 @@
       document.querySelectorAll('[data-trazi-case]').forEach(link=>{link.textContent=traziLinkText(link.dataset.traziCase);localize(link);});
     }).catch(()=>{});
   }
-  function actionLinksHTML(kind,id){if(kind==='case')loadTraziCounts();const q=encodeURIComponent(id);return `<p class="archive-jump action-jump"><a href="sklopi.html?${kind==='case'?'predmet='+q:'s=a.'+q}">Склопи досије од овог ${kind==='case'?'предмета':'записа'} →</a>${kind==='case'?` <a href="trazi.html?predmet=${q}" data-trazi-case="${esc(id)}">${traziLinkText(id)}</a>`:''}</p>`;}
+  function actionLinksHTML(kind,id){if(kind==='case')loadTraziCounts();const q=encodeURIComponent(id);return `<p class="archive-jump action-jump"><a href="sklopi.html?${kind==='case'?'predmet='+q:'s=a.'+q}">Склопи досије од овог ${kind==='case'?'предмета':'записа'} →</a>${kind==='case'?` <a href="trazi.html?predmet=${q}" data-trazi-case="${esc(id)}">${traziLinkText(id)}</a> <a href="prica.html?predmet=${q}">Предмет за два минута →</a>`:''}</p>`;}
   document.addEventListener("toggle",event=>{const g=event.target;if(!g.classList?.contains('qnav-group'))return;if(!g.open){if(qnavOpen===g.dataset.qnav&&g.isConnected)qnavOpen=null;return;}qnavOpen=g.dataset.qnav;document.querySelectorAll('.qnav-group[open]').forEach(o=>{if(o!==g)o.open=false;});g.querySelectorAll('[data-optional-page]').forEach(item=>{if(item.dataset.checked)return;item.dataset.checked='1';fetch(item.dataset.optionalPage,{method:'HEAD'}).then(r=>{if(r.ok)item.hidden=false;}).catch(()=>{});});},true);
   document.addEventListener('click',event=>{const more=document.querySelector('.global-more');if(more?.open&&!more.contains(event.target))more.open=false;});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){const more=document.querySelector('.global-more[open]');if(more){more.open=false;more.querySelector('summary').focus();}}});
@@ -570,6 +579,7 @@
         ['novac','Новац','токови јавног новца и уговори'],['imovina','Имовина','пријављена имовина функционера'],['opstine','Општине','трагови по општинама'],
         ...(opstinaDossierEnabled()?[['opstina','Досијеи општина','извори по званичној шифри општине']]:[]),
         ...(officialRegistersEnabled()?[['izbori','Избори 2026','збирни резултати РИК-а'],['konkursi','Јавни новац за медије','доделе на конкурсима 2015–2022']]:[]),
+        ...(brojkeEnabled()?[['brojke','Бројке','званичне статистичке серије и извори']]:[]),
         ['revizija','Ревизија','налази ревизора']]],
       ['istrazi','Истражи','питај, склопи досије, затражи документ',[
         ['trag','Прати траг','од имена до предмета, извора и веза'],['veza','Како су повезани','путања између два актера, корак по корак'],['signali','Питања','истраживачки трагови из корпуса'],
@@ -5848,19 +5858,33 @@
     const buttons=[...app.querySelectorAll('button[data-scene-event][aria-pressed="true"]')].filter(b=>b.dataset.sceneEvent===String(intent.eventIndex));
     if(buttons.length===1)buttons[0].focus();
   }
+  let pendingSliceHash=null;
   let pendingSliceRoute=false;
   function render(scroll=true) {
     if(routeSlice&&!activeSliceRoute()){
+      if(pendingSliceHash!==location.hash||!pendingSliceRoute){
+        pendingSliceHash=location.hash;
+        if(!routeSlice.interactivePerson||!app.querySelector('[data-person-route-pending]')){
+          app.innerHTML=shell('<p role="status" data-slice-route-pending>Учитавање…</p>','');
+          localize(app);
+        }
+        document.title=tr('Учитавање…')+' | '+tr('Досије');
+      }
       if(!pendingSliceRoute){
         pendingSliceRoute=true;
         hydrateRouteSlice().then(ok=>{
           pendingSliceRoute=false;
           if(ok||activeSliceRoute())render(scroll);
-          else app.innerHTML=shell('<p role="status">Учитавање није успело.</p><button type="button" data-action="retry-slice-route">Покушајте поново</button>','');
+          else{
+            app.innerHTML=shell('<p role="status">Учитавање није успело.</p><button type="button" data-action="retry-slice-route">Покушајте поново</button>','');
+            localize(app);
+            document.title=tr('Учитавање није успело.')+' | '+tr('Досије');
+          }
         });
       }
       return;
     }
+    pendingSliceHash=null;
     const parts=location.hash.replace(/^#\/?/,'').split('?')[0].split('/');const [route,rawId]=parts;const id=routeRecordId(route,rawId,new URLSearchParams(location.hash.split('?')[1]||'').get('source-reference')==='encoded');let content,section=route||'';const networkRouteScope=networkScopeForRender(route,location.hash);
     if(route!=='opstine')syncMunicipalityScene('');
     document.documentElement.classList.toggle('scene-mode',!route||route==='nalazi'||route==='istrazivanje'||route==='izvori'||route==='mreza'||route==='mediji'||(route==='imovina'&&!id)||route==='signali'||route==='hronologija'||route==='novac'||route==='ljudi'||route==='subjekti'||route==='slucajevi'||route==='opstine'||((route==='osoba'||route==='subjekt')&&E.has(id))||(route==='slucaj'&&C.has(id)));
@@ -5871,8 +5895,8 @@
     else if(route==='slucajevi')content=casesPage()+(conclusionsEnabled()?'<p class="archive-jump"><a href="#/zakljucci">Закључци из доказа у свим предметима →</a></p>':'')+(gapsEnabled()?'<p class="archive-jump"><a href="#/praznine">Празнине и противречности у хронологијама →</a></p>':'');
     else if(route==='doprinesi')content=doprinesiPage();
     else if(route==='subjekti')content=entityPageList();
-    else if((route==='osoba'||route==='subjekt')&&E.has(id)){content=(id.startsWith('registry-')?'':actionLinksHTML('entity',id))+withProfileBrief(profilePage(E.get(id)),id)+(archiveEnabled()?`<p class="archive-jump"><a href="#/arhiva?akter=${encodeURIComponent(id)}">Сви чланци о овом актеру у архиви →</a></p>`:'')+(tiesTimelineEnabled()?`<p class="archive-jump"><a href="#/veze-kroz-vreme/${encodeURIComponent(id)}">Везе кроз време: везе, предмети и наслови по годинама →</a></p>`:'')+(window.DOSIJE_ACTOR_CHRONOLOGY?.render(id)||'')+(affiliationSignalsEnabled()?(window.DOSIJE_AFFILIATION_SIGNALS?.render(id)||''):'')+(route==='subjekt'&&officialRegistersEnabled()?(window.DOSIJE_OFFICIAL_REGISTERS?.render(id)||''):'')+patternSection({akter:id})+gapsSection('entity',id)+(promisesEnabled()?(window.DOSIJE_PROMISES_VIEW?.renderActor(id,promiseContext())||''):'')+(mediaFrequencyEnabled()?(window.DOSIJE_MEDIA_FREQUENCY_VIEW?.renderActor({entityId:id})||''):'');section=route==='osoba'?'ljudi':'subjekti';}
-    else if(route==='slucaj'&&C.has(id)){content=actionLinksHTML('case',id)+casePage(C.get(id))+(conclusionsEnabled()?(window.DOSIJE_CONCLUSIONS_VIEW?.renderCase(id)||''):'')+gapsSection('case',id)+(window.DosijeOfficeAtTime?.render(C.get(id),S)?.outerHTML||'')+patternSection({predmet:id})+(promisesEnabled()?(window.DOSIJE_PROMISES_VIEW?.renderCase(id,promiseContext())||''):'')+(mediaFrequencyEnabled()?(window.DOSIJE_MEDIA_FREQUENCY_VIEW?.renderCaseCoverage?.({caseId:id})||''):'');section='slucajevi';}
+    else if((route==='osoba'||route==='subjekt')&&E.has(id)){content=(id.startsWith('registry-')?'':actionLinksHTML('entity',id))+withProfileBrief(profilePage(E.get(id)),id)+(archiveEnabled()?`<p class="archive-jump"><a href="#/arhiva?akter=${encodeURIComponent(id)}">Сви чланци о овом актеру у архиви →</a></p>`:'')+(tiesTimelineEnabled()?`<p class="archive-jump"><a href="#/veze-kroz-vreme/${encodeURIComponent(id)}">Везе кроз време: везе, предмети и наслови по годинама →</a></p>`:'')+(window.DOSIJE_ACTOR_CHRONOLOGY?.render(id)||'')+(affiliationSignalsEnabled()?(window.DOSIJE_AFFILIATION_SIGNALS?.render(id)||''):'')+(route==='subjekt'&&officialRegistersEnabled()?(window.DOSIJE_OFFICIAL_REGISTERS?.render(id)||''):'')+patternSection({akter:id})+gapsSection('entity',id)+(promisesEnabled()?(window.DOSIJE_PROMISES_VIEW?.renderActor(id,promiseContext())||''):'')+(mediaFrequencyEnabled()?(window.DOSIJE_MEDIA_FREQUENCY_VIEW?.renderActor({entityId:id})||''):'')+ugovoriSection(route,id);section=route==='osoba'?'ljudi':'subjekti';}
+    else if(route==='slucaj'&&C.has(id)){content=actionLinksHTML('case',id)+casePage(C.get(id))+(conclusionsEnabled()?(window.DOSIJE_CONCLUSIONS_VIEW?.renderCase(id)||''):'')+gapsSection('case',id)+(window.DosijeOfficeAtTime?.render(C.get(id),S)?.outerHTML||'')+patternSection({predmet:id})+(promisesEnabled()?(window.DOSIJE_PROMISES_VIEW?.renderCase(id,promiseContext())||''):'')+(mediaFrequencyEnabled()?(window.DOSIJE_MEDIA_FREQUENCY_VIEW?.renderCaseCoverage?.({caseId:id})||''):'')+ugovoriSection(route,id);section='slucajevi';}
     else if(route==='opstine')content=directoryShell('Општински трагови','Потражи место које се помиње у називу установе и провери функцију, период и извор.', '',`<div id="municipality-explorer" aria-live="polite"><p>${D.registryGraph?.revision?'Учитава се претрага места у регистарским функцијама…':'Чека се проширени регистар функција…'}</p></div>`);
     else if(route==='mreza'){content=(networkRouteScope.invalid?'<p role="status">Временски избор из адресе није препознат. Приказана су сва раздобља; изаберите исправан период за претрагу.</p>':'')+graphPage(networkRouteScope.actor);}
     else if(route==='nalazi')content=findingsPage();
@@ -5885,6 +5909,7 @@
     else if(route==='pretraga')content=searchPage();
     else if(route==='novo')content=editionUpdatePage(id);
     else if(route==='podaci')content=datasetsPage();
+    else if(route==='brojke')content=brojkeRoute()&&window.DOSIJE_BROJKE?window.DOSIJE_BROJKE.render():'<p role="status">Бројке нису доступне на овој адреси.</p>';
     else if(route==='radni-sto')content=workspacePage()+'<p class="prose"><a class="text-link" href="#/novo/praceni">Ново у издању: праћени актери и предмети прво →</a></p>';
     else if(route==='trag')content='<div id="investigation-workspace-view"><p role="status">Истраживачки сто није учитан. Освежите страницу.</p></div>';
     else if(route==='istrazivanje')content=researchPage();
@@ -5942,6 +5967,7 @@
     if(route==='slucaj'&&id)window.DOSIJE_CASE_TIMELINE_VIEW?.mount(app,{caseId:id,localize,after:doc=>{const G=window.DOSIJE_CASE_GAPS,c=D.cases.find(x=>x.id===id);return G&&c?G.render(G.find(c,doc,{sources:D.sources})):'';}});
     if(route==='registar-imovine'&&id==='nelogicnosti')window.DOSIJE_ASSET_DECLARATIONS_VIEW?.mountList(app,{localize});
     if(route==='pokrivenost'&&corpusCoverageEnabled())window.DOSIJE_CORPUS_COVERAGE_VIEW?.bind(app);
+    if(route==='brojke'&&brojkeRoute()){const host=app.querySelector('[data-brojke-root]');const current=()=>brojkeRoute()&&host?.isConnected&&app.querySelector('[data-brojke-root]')===host;if(host&&current())window.DOSIJE_BROJKE?.mount(host,{current}).then(()=>{if(current())localize(host);});}
     if(['subjekt','izbori','konkursi','opstina'].includes(route)&&officialRegistersEnabled())window.DOSIJE_OFFICIAL_REGISTERS?.bind(app);
     if(route==='opstina'&&opstinaDossierEnabled()){const target=opstinaDossierTarget(location.hash);const node=app.querySelector('[data-opstina-dosije]');if(target&&(target==='index'?!id:target===id)&&node)window.DOSIJE_OPSTINA_DOSIJE?.load(node,target,{current:value=>opstinaDossierTarget(location.hash)===value}).then(ok=>{if(ok&&node.isConnected&&opstinaDossierTarget(location.hash)===target)localize(node);});}
     if((route==='mediji'||route==='slucaj')&&mediaFrequencyEnabled())window.DOSIJE_MEDIA_FREQUENCY_VIEW?.bindCaseCoverage?.(app,{caseId:route==='slucaj'?id:'',localize});
@@ -5950,7 +5976,7 @@
     if(route==='istrazivanje'){const localReviewLink=['localhost','127.0.0.1','::1','[::1]'].includes(location.hostname)?'<a class="button secondary" href="/research-review-index">Локални преглед целог реда</a>':'';if(typeof corpusAtlasEntry!=='function'||!corpusAtlasEntry(location.hash))document.getElementById('main').insertAdjacentHTML('afterbegin',`<div class="research-links"><a class="button" href="#/istrazivanje?view=korpus">${esc(tr('Претражи јавне метаподатке корпуса'))}</a><a class="button secondary" href="#/tragovi">Нова мрежа истраживачких трагова</a><a class="button secondary" href="#/signali">Методе, празнине и провере</a>${location.hash==='#/istrazivanje'||location.hash==='#/istrazivanje?view=korpus'?'<a class="button secondary" href="./atlas.html#/istrazivanje?view=korpus-mapa">'+tr('Мапа јавног корпуса')+'</a>':''}${localReviewLink}</div>`);}
     if(route==='o-projektu')app.querySelectorAll('[data-optional-page]').forEach(item=>fetch(item.dataset.optionalPage,{method:'HEAD'}).then(response=>{if(response.ok)item.hidden=false;}).catch(()=>{}));
     if(route==='zasluge')document.querySelector('.prose')?.insertAdjacentHTML('beforeend',`<h2>Знакови институција и компанија.</h2>${(D.logoCredits||[]).map(logo=>`<article class="source-card"><img class="entity-symbol" src="${logo.file}" alt=""><div><h3>${logo.entityIds.filter(id=>E.has(id)).map(id=>esc(E.get(id).name)).join(' / ')}</h3><a class="timeline-source" href="${esc(safeUrl(logo.sourceUrl))}" target="_blank" rel="noopener noreferrer">Званични извор знака ${icon('external',11)}</a></div></article>`).join('')}`);
-    const title=C.get(id)?.title||E.get(id)?.name||({'podaci':'Подаци','ljudi':'Људи','slucajevi':'Случајеви','subjekti':'Фирме и институције','mreza':'Мрежа веза','hronologija':'Хронологија','godine':'Године моћи','veza':'Како су повезани','izvori':'Извори','radni-sto':'Мој радни сто','novo':'Ново у издању','trag':'Истраживачки сто','nalazi':'Сумње и налази','opstine':'Општински трагови','registar':'Јединствени регистар','revizija':'Препоруке ДРИ','o-projektu':'О пројекту','metodologija':'Методологија','pravno':'Правна напомена','doprinesi':'Допринеси','uporedi':'Упоредни преглед'}[route])||'Јавност има право да зна.';
+    const title=C.get(id)?.title||E.get(id)?.name||({'podaci':'Подаци','brojke':'Бројке','ljudi':'Људи','slucajevi':'Случајеви','subjekti':'Фирме и институције','mreza':'Мрежа веза','hronologija':'Хронологија','godine':'Године моћи','veza':'Како су повезани','izvori':'Извори','radni-sto':'Мој радни сто','novo':'Ново у издању','trag':'Истраживачки сто','nalazi':'Сумње и налази','opstine':'Општински трагови','registar':'Јединствени регистар','revizija':'Препоруке ДРИ','o-projektu':'О пројекту','metodologija':'Методологија','pravno':'Правна напомена','doprinesi':'Допринеси','uporedi':'Упоредни преглед'}[route])||'Јавност има право да зна.';
     if(route==='obrasci'){const focus=window.DOSIJE_PATTERNS_VIEW?.params(location.hash).obrazac;if(focus)setTimeout(()=>document.getElementById(focus)?.scrollIntoView?.({block:'start'}),0);}
     document.title=tr(title)+' | '+tr('Досије');if(scroll)window.scrollTo(0,0);focusReviewedSearchResults();focusSourceEventReference();if(route==='mediji'&&id)window.DOSIJE_MEDIA_PUBLISHER_VIEW?.restoreMonthReturn?.(app);window.DOSSIER_INVESTIGATION_PAGE?.decorateDetails(app,D,location.hash);
   }

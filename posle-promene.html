@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Шта се померило после избора 25. октобра 2026: који предмети имају нов корак органа, који стоје, ко је поступио и ко је сада на функцији, са изворима.">
+  <title>Шта се померило | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="posle-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="posle-promene-view.css">
+</head>
+<body class="pp-body">
+  <a class="pp-skip" href="#pp-spisak">Пређи на предмете</a>
+  <header class="pp-bar"><a class="pp-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="rentgen.html">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html" aria-current="page">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="pp">
+    <p class="pp-kicker">После избора 25. октобра 2026.</p>
+    <h1>Шта се померило</h1>
+    <p class="pp-lead">За сваки предмет у Досијеу: последњи корак органа пре избора, сваки корак после њих и колико дана је прошло. Корак после смене власти није доказ да га је смена изазвала, а хапшење није пресуда.</p>
+    <div id="pp-zbir" class="pp-tiles" role="group" aria-label="Стање предмета"></div>
+    <form id="pp-forma" class="pp-form" action="posle-promene.html" method="get">
+      <div id="pp-prikaz" class="pp-chips" role="group" aria-label="Шта да се прикаже"></div>
+      <div class="pp-fields">
+        <div class="pp-field"><label for="pp-organ">Орган који је поступио после избора</label><select id="pp-organ" name="organ"></select></div>
+        <div class="pp-field"><label for="pp-mesto">Општина или град предмета</label><select id="pp-mesto" name="mesto"></select></div>
+        <button type="button" id="pp-ponisti">Поништи</button>
+      </div>
+    </form>
+    <section id="pp-spisak" tabindex="-1" aria-label="Предмети">
+      <p id="pp-poruka" class="pp-message" role="status" aria-live="polite">Учитавање предмета…</p>
+      <div class="pp-actions"><button type="button" id="pp-podeli">Копирај везу ка овом приказу</button><button type="button" id="pp-csv">Преузми табелу (CSV)</button></div>
+      <ol id="pp-lista" class="pp-list"></ol>
+      <button type="button" id="pp-jos" hidden>Прикажи још</button>
+    </section>
+    <section id="pp-nedelje" aria-label="Кораци по недељама"></section>
+    <section id="pp-najduze" aria-label="Најдуже без новог корака"></section>
+    <section id="pp-funkcije" aria-label="Ко је сада на функцији"></section>
+    <section id="pp-rokovi" aria-label="Најављени рокови"></section>
+    <section id="pp-pravila" aria-label="Како је рачунато"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="posle-promene-view.js"></script>
+</body>
+</html>

@@ -3,12 +3,54 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-231.xml</id>
  <title>Досије: Славица Ђукић Дејановић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-26T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-231.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-231" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/a92e3224</id>
+  <title>Функција или улога: Министарка здравља у Влади изабраној 27. јула 2012. (до 2014-04-27)</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Second_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2012.15614.537.html" />
+  <summary type="text">Датум: 2012-07-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/880cf647</id>
+  <title>Функција или улога: Вршила је дужност председника Републике од почетка априла 2012. до 31. маја 2012, када је Томислав Николић положио заклетву. (до 2012-05-31)</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/slavica-djukic-dejanovic-biografija/" />
+  <summary type="text">Датум: 2012-04. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/7c61ddd0</id>
+  <title>Нов извор: Биографија будуће министарке просвете</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://n1info.rs/vesti/slavica-djukic-dejanovic-biografija/" />
+  <summary type="text">Датум није наведен. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/e5a01be2</id>
+  <title>Нов извор: Прва посебна седница 2014: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/First_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2014.21117.537.html" />
+  <summary type="text">Датум: 2014-04-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/e58b86b8</id>
+  <title>Нов извор: Друга посебна седница 2012: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Second_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2012.15614.537.html" />
+  <summary type="text">Датум: 2012-07-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/d973b4a2</id>
+  <title>Нов извор: Томислав Николић преузео дужност председника</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/86017/tomislav-nikolic-assumes-presidential-duties.php" />
+  <summary type="text">Датум: 2012-05-31. Извор: Влада Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-231/b8a28e26</id>
   <title>Функција или улога: Министар / Министарство просвете. Именовао: Народна скупштина Републике Србије.</title>

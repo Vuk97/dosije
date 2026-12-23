@@ -70,3 +70,4 @@
   .tz-body > :not(#tz-print) { display: none !important; }
   #tz-print { display: block; margin: 0; color: #000; font: 12pt/1.5 Georgia, "Times New Roman", serif; white-space: pre-wrap; }
 }
+@media (max-width: 640px) { .tz-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .tz-bar nav a { flex: none; white-space: nowrap; } }

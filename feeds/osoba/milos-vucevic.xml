@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/milos-vucevic.xml</id>
  <title>Досије: Милош Вучевић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milos-vucevic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milos-vucevic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milos-vucevic/744735fe</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Тужилаштво, које је притвор предложило за свих девет осумњичених и по више основа, најавило је жалбу јер суд није прихватио св…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-22. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milos-vucevic/0dde7bda</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Судија за претходни поступак Вишег суда у Новом Саду одредио је Вучевићу притвор до 30 дана, због могућности утицаја на сведок…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-22. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/milos-vucevic/f7b56e6d</id>
   <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Вучевић је саслушан у Посебном одељењу за сузбијање корупције. Изнео је одбрану и није одговарао на питања тужиоца, рекао је б…</title>
@@ -344,19 +358,5 @@
   <updated>2026-11-05T00:00:00Z</updated>
   <link rel="alternate" href="https://nsreporter.rs/2026/11/ostre-kritike-na-racun-rem-a-vucevic-ocenio-da-desavanja-u-regulatornom-telu-lice-na-rijaliti-i-gasenje-demokratije/" />
   <summary type="text">Датум: 2026-11-05. Извор: nsreporter-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/milos-vucevic/3b9e92ba</id>
-  <title>Чланак у архиви: Aleksandar, hrabri opozicionar</title>
-  <updated>2026-11-05T00:00:00Z</updated>
-  <link rel="alternate" href="https://radar.nova.rs/drustvo/odbrana-informera-i-druge-price/" />
-  <summary type="text">Датум: 2026-11-05. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/milos-vucevic/13eccc5d</id>
-  <title>Чланак у архиви: REM kaznio TV Informer sedmodnevnom zabranom emitovanja emisije „Prve info“, odluka došla posle pritisaka, protesta i Vučićevićevog nastupa</title>
-  <updated>2026-11-04T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.masina.rs/rem-kaznio-tv-informer-sedmodnevnom-zabranom-emitovanja-emisije-prve-info-odluka-dosla-posle-pritisaka-protesta-i-vucicevicevog-nastupa/" />
-  <summary type="text">Датум: 2026-11-04. Извор: masina-newsroom.</summary>
  </entry>
 </feed>

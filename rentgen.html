@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Рентген чланка: налепи било који текст и види шта јавни запис каже о људима, установама, предметима и општинама у њему. Текст не напушта твој прегледач.">
+  <title>Рентген чланка | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="rentgen-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="rentgen-view.css">
+</head>
+<body class="rg-body">
+  <a class="rg-skip" href="#rg-nalaz">Пређи на налаз</a>
+  <header class="rg-bar"><a class="rg-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="rentgen.html" aria-current="page">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="rg">
+    <p class="rg-kicker">Читај уз запис</p>
+    <h1>Рентген чланка</h1>
+    <p class="rg-lead">Налепи вест или било који текст. Страна обележи људе, установе, предмете и општине које Досије познаје и покаже шта о њима пише у јавном запису, са извором.</p>
+    <p class="rg-safe"><b>Текст остаје код тебе.</b> Чита се само у твом прегледачу. Не шаље се, не чува се и није део адресе ове стране.</p>
+    <form id="rg-forma" class="rg-form">
+      <label for="rg-tekst">Текст чланка, ћирилицом или латиницом</label>
+      <textarea id="rg-tekst" rows="8" maxlength="60000" spellcheck="false" autocomplete="off" placeholder="Налепи текст овде"></textarea>
+      <div class="rg-row">
+        <button type="submit" class="rg-main">Прочитај</button>
+        <button type="button" id="rg-obrisi">Обриши текст</button>
+        <div class="rg-field"><label for="rg-dan">Датум чланка</label><input id="rg-dan" type="date" min="2000-01-01"></div>
+      </div>
+      <p id="rg-dan-kako" class="rg-muted">Датум се чита из текста. Можеш да га промениш.</p>
+      <div class="rg-ex" role="group" aria-label="Примери"><span>Пробај на примеру:</span><button type="button" data-primer="0">Оптужница после пада надстрешнице</button><button type="button" data-primer="1">Истрага о набавкама ЕПС-а</button></div>
+    </form>
+    <p id="rg-poruka" class="rg-message" role="status" aria-live="polite">Учитавање записа…</p>
+    <section id="rg-nalaz" tabindex="-1" aria-label="Налаз" hidden></section>
+    <section id="rg-alatka" class="rg-tool" aria-labelledby="rg-alatka-n">
+      <h2 id="rg-alatka-n">Дугме за читање вести</h2>
+      <p>Превуци ово дугме на траку са обележивачима. Кад читаш вест на било ком сајту, кликни на њега. Отвориће се ова страна са текстом који је означен, а ако ништа није означено, са текстом чланка.</p>
+      <p><a id="rg-dugme" class="rg-drag" href="#rg-alatka">Рентген чланка</a> <button type="button" id="rg-dugme-kopiraj">Копирај код дугмета</button></p>
+      <p class="rg-muted">Текст путује у делу адресе иза знака #, који прегледач никада не шаље серверу. Страна га одмах уклони из адресе. На телефону: направи обележивач било које стране, па уместо адресе налепи копирани код.</p>
+    </section>
+    <section class="rg-notes" aria-labelledby="rg-pravila">
+      <h2 id="rg-pravila">Како препознаје и шта не зна</h2>
+      <ul>
+        <li>Обележава само људе са уређеним профилом, установе и фирме из записа, предмете и општине. Остала имена остају необележена, и то не значи ништа о тим људима.</li>
+        <li>Исто име није иста особа. Кад име носи више људи, страна то каже и не приказује податке док не потврдиш о коме је реч.</li>
+        <li>Само презиме рачуна се тек кад је у тексту и пуно име, или кад је у Досијеу један познат носилац ретког презимена. И тада може да погреши.</li>
+        <li>Потписи аутора и фотографа се прескачу.</li>
+        <li>Функција, веза или улога у предмету није доказ кривице ни одговорности. Страна не оцењује да ли је чланак тачан.</li>
+        <li>Кандидатуре за председника Републике овде се не приказују.</li>
+      </ul>
+    </section>
+    <noscript><p>За ову страну је потребан JavaScript. Претрага записа је на <a href="index.html">почетној страни</a>.</p></noscript>
+  </main>
+  <aside id="rg-karta" class="rg-sheet" role="dialog" aria-label="Картица" tabindex="-1" hidden></aside>
+  <div id="rg-stampa" hidden></div>
+  <script src="pismo.js"></script>
+  <script src="vlast-engine.js"></script>
+  <script src="rentgen-engine.js"></script>
+  <script src="rentgen-view.js"></script>
+</body>
+</html>

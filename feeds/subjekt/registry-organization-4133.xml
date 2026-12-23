@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml</id>
  <title>Досије: Више јавно тужилаштво у Новом Саду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4133" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/744735fe</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Тужилаштво, које је притвор предложило за свих девет осумњичених и по више основа, најавило је жалбу јер суд није прихватио св…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-22. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/0dde7bda</id>
+  <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Судија за претходни поступак Вишег суда у Новом Саду одредио је Вучевићу притвор до 30 дана, због могућности утицаја на сведок…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucevic-novi-sad-expropriation-arrests-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-22. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/721973c2</id>
+  <title>Догађај у повезаном предмету: ДИФ Нови Сад: истрага против декана и бившег декана због прихода од закупа простора: Судија за претходни поступак Вишег суда у Новом Саду укинуо је притвор Патрику Дриду, јер су разлози за притвор престали. Др…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dif-novi-sad-dean-abuse-of-office-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-02. Извор: B92.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f7b56e6d</id>
   <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Вучевић је саслушан у Посебном одељењу за сузбијање корупције. Изнео је одбрану и није одговарао на питања тужиоца, рекао је б…</title>
@@ -336,27 +357,6 @@
   <title>Нов извор: Имовина и функције: Mirjana Vujičić</title>
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8641-mirjana-vujicic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e4bf44e8</id>
-  <title>Нов извор: Имовина и функције: Ksenija Bašić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8639-ksenija-basic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/d486ce62</id>
-  <title>Нов извор: Имовина и функције: Miroslav Rakić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/21777-miroslav-rakic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/cb506aa0</id>
-  <title>Нов извор: Имовина и функције: Zoran Jakovljević</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5647-zoran-jakovljevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

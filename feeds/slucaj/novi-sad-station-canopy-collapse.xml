@@ -3,31 +3,45 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/novi-sad-station-canopy-collapse.xml</id>
  <title>Досије: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/novi-sad-station-canopy-collapse.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-station-canopy-collapse/86d73747</id>
+  <title>Нов догађај у предмету: Апелациони суд у Новом Саду је на седници већа 15. јуна 2026, по жалби тужилаштва, преиначио одлуку Вишег суда и потврдио оптужницу за шесторо окривљених за ко…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=5" />
+  <summary type="text">Датум: 2026-06-15. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-station-canopy-collapse/da6de266</id>
+  <title>Нов догађај у предмету: После јунске одлуке Апелационог суда судиће се свих 13 првобитно окривљених, објавио је N1 14. јула.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=4" />
+  <summary type="text">Датум: 2026-06. Извор: N1.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-station-canopy-collapse/9598486e</id>
   <title>Нов догађај у предмету: Према НС Репортеру, виши судови у Београду и Новом Саду објавили су податке о помиловању укупно 23 лица, међу којима нема оптужених у овом предмету; Министарст…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=8" />
   <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-station-canopy-collapse/44f2aec0</id>
   <title>Нов догађај у предмету: НС Репортер је почетком новембра 2026. пренео да је Апелациони суд у Новом Саду преиначио одлуку Вишег суда и потврдио оптужницу против свих 13 лица, а да бран…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=5" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=7" />
   <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/novi-sad-station-canopy-collapse/6f752106</id>
   <title>Нов догађај у предмету: Према саопштењу Врховног суда које је пренео НС Репортер, Виши суд у Новом Саду доставио је 6. октобра 2026. списе Врховном суду ради одлучивања о захтевима од…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=4" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=6" />
   <summary type="text">Датум: 2026-10-06. Извор: НС Репортер.</summary>
  </entry>
  <entry>

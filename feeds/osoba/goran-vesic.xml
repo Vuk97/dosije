@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/goran-vesic.xml</id>
  <title>Досије: Горан Весић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/goran-vesic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/goran-vesic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/86d73747</id>
+  <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: Апелациони суд у Новом Саду је на седници већа 15. јуна 2026, по жалби тужилаштва, преиначио одлуку Вишег суда и потврдио оптужницу за ше…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=5" />
+  <summary type="text">Датум: 2026-06-15. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/da6de266</id>
+  <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: После јунске одлуке Апелационог суда судиће се свих 13 првобитно окривљених, објавио је N1 14. јула.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=4" />
+  <summary type="text">Датум: 2026-06. Извор: N1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/8fbad181</id>
   <title>Догађај у повезаном предмету: Нови Сад: траговима јавног новца: Према РСЕ, од 17. новембра 2026. блокирани су рачуни кинеског подизвођача CCECC Balkan на прузи Нови Сад – мађарска граница, по привременој мери Пореске управе…</title>
@@ -27,21 +41,21 @@
   <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/9598486e</id>
   <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: Према НС Репортеру, виши судови у Београду и Новом Саду објавили су податке о помиловању укупно 23 лица, међу којима нема оптужених у ово…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=8" />
   <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/44f2aec0</id>
   <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: НС Репортер је почетком новембра 2026. пренео да је Апелациони суд у Новом Саду преиначио одлуку Вишег суда и потврдио оптужницу против с…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=5" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=7" />
   <summary type="text">Датум: 2026-11. Извор: НС Репортер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/6f752106</id>
   <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: Према саопштењу Врховног суда које је пренео НС Репортер, Виши суд у Новом Саду доставио је 6. октобра 2026. списе Врховном суду ради одл…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=4" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=6" />
   <summary type="text">Датум: 2026-10-06. Извор: НС Репортер.</summary>
  </entry>
  <entry>
@@ -344,19 +358,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad?dogadjaj=0" />
   <summary type="text">Датум: 2025-02-12. Извор: Јавно тужилаштво за организовани криминал.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/2072db14</id>
-  <title>Нов извор: Саопштење за јавност, 12. фебруар 2025.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.tok.jt.rs/html_tok/saopstenja/saopstenje_20250212_lat.pdf" />
-  <summary type="text">Датум: 2025-02-12. Извор: Јавно тужилаштво за организовани криминал.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/goran-vesic/53ee55ff</id>
-  <title>Нов извор: Јавно доступна листа саопштења Јавног тужилаштва за организовани криминал</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://tok.jt.rs/html_tok/saopstenja_lat.htm" />
-  <summary type="text">Датум није наведен. Извор: Јавно тужилаштво за организовани криминал.</summary>
  </entry>
 </feed>

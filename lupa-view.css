@@ -71,3 +71,7 @@
 .lupa-overview-hits{display:grid;gap:.35rem;margin:.6rem 0 1rem;padding:0;list-style:none}
 .lupa-overview-hits li{display:flex;flex-wrap:wrap;gap:.5rem;align-items:baseline;padding:.45rem .7rem;border-left:4px solid #f1c77f;background:#153634;border-radius:4px}
 .lupa-overview-hits span{color:#c4d4c5;font-variant-numeric:tabular-nums}
+.lupa-bar nav { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.lupa-bar nav a { display: inline-flex; align-items: center; min-height: 40px; }
+.lupa-bar nav a[aria-current="page"] { color: #f1c77f; text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 640px) { .lupa-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .lupa-bar nav a { flex: none; white-space: nowrap; } }

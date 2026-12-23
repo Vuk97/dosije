@@ -3,17 +3,38 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/smederevo-landfill-arrests-waste-emergency-2026.xml</id>
  <title>Досије: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/smederevo-landfill-arrests-waste-emergency-2026.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/1c5479aa</id>
+  <title>Нов догађај у предмету: Градоначелница Јасмина Војиновић поднела је неопозиву оставку из личних разлога, објавиле су Новости према сазнањима медија. Одлука Скупштине града о оставци н…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-11. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/202ef1c7</id>
+  <title>Нов догађај у предмету: Основно јавно тужилаштво у Смедереву саопштило је да је поднело оптужни предлог против градоначелнице, начелнице Градске управе и в.д. директора ЈКП-а. За град…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-07. Извор: B92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/21bfb339</id>
+  <title>Нов догађај у предмету: Виши суд у Смедереву одредио је притвор до 30 дана градоначелници, начелници Градске управе и директору ЈКП-а, објавиле су Новости 14. новембра. Дан одлуке ниј…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/e2955269</id>
   <title>Нов догађај у предмету: Према N1, Градски штаб за ванредне ситуације прогласио је ванредну ситуацију због опасности од заразних болести, јер се комунални отпад није могао сакупљати ни…</title>
   <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=3" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=4" />
   <summary type="text">Датум: 2026-11-18. Извор: N1.</summary>
  </entry>
  <entry>
@@ -38,10 +59,10 @@
   <summary type="text">Датум: 2026-10. Извор: N1.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/96c2de14</id>
-  <title>Стање предмета: Предистражни поступак против градоначелнице и још двоје функционера; оптужнице нема. Ванредна ситуација на снази.</title>
-  <updated>2026-11-23T00:00:00Z</updated>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/0e77d822</id>
+  <title>Стање предмета: Поднет оптужни предлог против градоначелнице и још двоје функционера, саопштено 7. децембра 2026. Одлука суда није нађена.</title>
+  <updated>2026-12-11T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026" />
-  <summary type="text">Датум: 2026-11-23.</summary>
+  <summary type="text">Датум: 2026-12-11.</summary>
  </entry>
 </feed>

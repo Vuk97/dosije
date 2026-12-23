@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Ко је надлежан: опиши проблем обичним речима и види који орган мора да поступи, по ком закону, у ком року и шта кад ћути.">
+  <title>Ко је надлежан | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="nadlezni-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="nadlezni-view.css">
+</head>
+<body class="nd-body">
+  <a class="nd-skip" href="#nd-glavno">Пређи на садржај</a>
+  <header class="nd-bar"><a class="nd-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="rentgen.html">Рентген чланка</a><a href="nadlezni.html" aria-current="page">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="nd" id="nd-glavno" tabindex="-1">
+    <p class="nd-kicker">Од питања до поступка</p>
+    <h1>Ко је надлежан</h1>
+    <p class="nd-lead">Опиши проблем својим речима. Видећеш који орган мора да поступи, по ком закону, у ком року, шта да напишеш и шта кад орган ћути.</p>
+    <p class="nd-caution"><b>Ово је обавештење, а не правни савет.</b> Кад је у опасности нечији живот, прво зови 192 (полиција), 193 (ватрогасци) или 194 (хитна помоћ).</p>
+    <form id="nd-forma" class="nd-form" role="search" action="nadlezni.html" method="get">
+      <label for="nd-q">Шта се догодило?</label>
+      <div class="nd-row"><input id="nd-q" name="q" type="search" autocomplete="off" placeholder="на пример: дивља депонија, sud kasni, тражи мито"><button type="submit">Нађи</button></div>
+      <div id="nd-oblasti" class="nd-areas" role="group" aria-label="Области"></div>
+    </form>
+    <p id="nd-poruka" class="nd-message" role="status" aria-live="polite">Учитавање…</p>
+    <ul id="nd-lista" class="nd-grid"></ul>
+    <article id="nd-kartica" tabindex="-1" aria-live="off" hidden></article>
+    <section id="nd-o" class="nd-about" aria-label="Одакле су подаци"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Готови захтеви за документе су на страни <a href="trazi.html">Затражи документ</a>.</p></noscript>
+  </main>
+  <pre id="nd-print" aria-hidden="true"></pre>
+  <script src="pismo.js"></script>
+  <script src="nadlezni-engine.js"></script>
+  <script src="nadlezni-view.js"></script>
+</body>
+</html>

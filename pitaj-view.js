@@ -8,7 +8,7 @@
   const PUBLIC = 'https://vuk97.github.io/dosije/pitaj.html';
   const FIRST = 12;
   const TYPES = {funkcija: 'Ко је био на функцији', 'funkcije-osobe': 'Функције једне особе', predmet: 'Стање предмета', dogadjaji: 'Шта се десило', veza: 'Веза између два актера',
-    'predmeti-aktera': 'Предмети у којима се актер појављује', krivica: 'Поступци и исходи, без пресуђивања', mediji: 'Новац са медијских конкурса', izbori: 'Избори 2026', broj: 'Бројање', 'ko-je': 'Ко је то'};
+    'predmeti-aktera': 'Предмети у којима се актер појављује', krivica: 'Поступци и исходи, без пресуђивања', mediji: 'Новац са медијских конкурса', izbori: 'Избори 2026', novac: 'Износ из записа', vlasnistvo: 'Ко је власник', mesto: 'Шта сајт има о месту', broj: 'Бројање', 'ko-je': 'Ко је то'};
   const STATUS = {odgovor: 'Одговор из записа', izbor: 'Потребан је ваш избор', pregled: 'Питање није прочитано у целини, ово је преглед', nema: 'У записима нема', odbijeno: 'Без одговора'};
   const PICK = /^([a-z0-9]{2,12}):([A-Za-z0-9:_ -]{1,120})$/;
 
@@ -53,7 +53,7 @@
     };
     const clear = (node) => { while (node.firstChild) node.removeChild(node.firstChild); };
     const out = (href, text) => h('a', /^https?:/.test(href) ? {href, text, target: '_blank', rel: 'noopener noreferrer'} : {href, text});
-    let turn = 0, choice = -1, items = [];
+    let turn = 0, choice = -1, items = [], last = null, joined = '';
     const script = (text) => (win.DOSIJE_PISMO ? win.DOSIJE_PISMO.text(text) : text);      // the reader's Latin or Cyrillic
 
     function sources(record) {
@@ -90,26 +90,49 @@
     const table = (t) => h('div', {cls: 'pitaj-table', tabindex: '0', role: 'region', 'aria-label': t.title}, h('table', {}, h('caption', {text: t.title}),
       h('thead', {}, h('tr', {}, t.head.map((x) => h('th', {scope: 'col', text: x})))), h('tbody', {}, t.rows.map((r) => h('tr', {}, r.map((x) => h('td', {text: x})))))));
 
+    const block = (b, box2) => { box2.appendChild(h('h2', {text: b.title})); box2.appendChild(h('ul', {cls: 'pitaj-records'}, b.items.map((x) => h('li', {}, h('p', {}, x.href ? out(x.href, x.text) : x.text), x.note ? h('p', {cls: 'pitaj-muted', text: x.note}) : null)))); };
+    const caseTitle = (a) => { const d = engine.info(), row = d && d.c.find((c) => c[0] === a.key.case); return row ? `„${row[1]}"` : ''; };
     function link(q, picks) {
       const loc = win.location || {};
       return `${/^https?:/.test(loc.href || '') ? String(loc.href).split(/[?#]/)[0] : PUBLIC}${writeAddress(q, picks)}`;
     }
     function draw(a, picks) {
       clear(box);
-      const card = h('article', {cls: `pitaj-card ${a.status}`});
+      let card = h('article', {cls: `pitaj-card ${a.status}`});
       card.appendChild(h('p', {cls: 'pitaj-tag', text: [STATUS[a.status], TYPES[a.type]].filter(Boolean).join(' · ')}));
-      card.appendChild(h('p', {cls: 'pitaj-sentence', text: a.sentence}));
+      if (joined === a.q) card.appendChild(h('p', {cls: 'pitaj-muted', text: 'Прочитано као наставак претходног питања; цело питање је у пољу изнад.'}));
+      // ten seconds: one sentence, its sources, what must be said beside it; everything else is folded
+      card.appendChild(h('p', {cls: 'pitaj-sentence', text: a.lead || a.sentence}));
+      const main = card, urls = new Set(), front = a.records.flatMap((r) => r.sources).filter((x) => x.url && !urls.has(x.url) && urls.add(x.url)).slice(0, 3);
+      if (front.length) card.appendChild(sources({sources: front}));
+      if (a.context) card.appendChild(h('p', {cls: 'pitaj-muted', text: a.context}));
+      if (a.note) card.appendChild(h('p', {cls: 'pitaj-note', text: a.note}));
+      const chips = (title, list, cls) => list.length && main.appendChild(h('div', {cls: 'pitaj-next'}, h('p', {cls: 'pitaj-muted', text: title}), h('ul', {cls: cls || 'pitaj-chips'}, list.map((o) => h('li', {}, h('button', {type: 'button', text: o.text, on: {click: () => (o.follow ? ask(o.follow) : go(o.q, {}, true))}}))))));
       const options = () => a.options.length && card.appendChild(h('ul', {cls: 'pitaj-options'}, a.options.map((o) => h('li', {}, h('button', {type: 'button', on: {click: () => go(o.q, o.pick, true)}}, o.text, o.hint ? h('span', {text: o.hint}) : null)))));
       if (a.status !== 'pregled' && !a.blocks) options();
+      if (a.offers && a.offers.length) chips('Ово сајт уме да каже:', a.offers, 'pitaj-options');
+      if (a.blocks && /^(mesto)$/.test(a.type)) a.blocks.forEach((b) => block(b, card));
+      if (/^(odbijeno|nema|pregled)$/.test(a.status) && a.offers) {
+        const ready = (a.actions || []).find((l) => /^trazi\.html/.test(l.href));
+        card.appendChild(h('p', {cls: 'pitaj-tools'}, h('a', {href: ready ? ready.href : 'trazi.html', text: 'Затражи документ од органа'})));
+      } else if (a.actions && a.actions.length) card.appendChild(h('p', {cls: 'pitaj-tools'}, a.actions.map((l) => h('a', {href: l.href, text: l.text}))));
+      const next = [...(a.next || [])];
+      if (a.type === 'funkcija' && a.status === 'odgovor' && a.key.names && a.key.names.length === 1) next.push({text: 'А пре тога?', follow: 'а пре тога'}, {text: 'А после?', follow: 'а после тога'});
+      else if (a.key && a.key.case && a.status === 'odgovor') next.push({text: 'Шта се још не зна?', follow: 'шта се не зна'}, ...(a.type === 'novac' ? [] : [{text: 'Ко је све уписан?', q: `Ко је све учесник: ${caseTitle(a)}`}]));
+      if (a.status === 'odgovor') chips('Даље:', next.slice(0, 4));
+      const fold = h('details', {cls: 'pitaj-fold'}, h('summary', {text: a.records.length ? `Цео одговор (${a.total || a.records.length} ${(a.total || a.records.length) % 10 === 1 && (a.total || a.records.length) % 100 !== 11 ? 'запис' : 'записа'}), како је израчунато и шта недостаје` : 'Како је израчунато и шта недостаје'}));
+      card = fold;
+      if (a.lead && a.lead !== a.sentence) card.appendChild(h('p', {text: a.sentence}));
       if (a.facts) { const dl = h('dl', {cls: 'pitaj-facts'}); for (const [k, v] of a.facts) { dl.appendChild(h('dt', {text: k})); dl.appendChild(h('dd', {text: v})); } card.appendChild(dl); }
-      if (a.actions && a.actions.length) card.appendChild(h('p', {cls: 'pitaj-tools'}, a.actions.map((l) => h('a', {href: l.href, text: l.text}))));
-      for (const b of a.blocks || []) { card.appendChild(h('h2', {text: b.title})); card.appendChild(h('ul', {cls: 'pitaj-records'}, b.items.map((x) => h('li', {}, h('p', {}, x.href ? out(x.href, x.text) : x.text), x.note ? h('p', {cls: 'pitaj-muted', text: x.note}) : null)))); }
+      if (a.type !== 'mesto') for (const b of a.blocks || []) block(b, card);
       for (const t of a.tables || []) card.appendChild(table(t));
       if (a.status === 'pregled' || a.blocks) options();
       if (a.records.length) records(a).forEach((n) => card.appendChild(n));
       if (a.how.length) { card.appendChild(h('h2', {text: 'Како је израчунато'})); card.appendChild(h('ul', {}, a.how.map((x) => h('li', {text: x})))); }
       if (a.gaps.length) { card.appendChild(h('h2', {text: 'Шта подаци не покривају'})); card.appendChild(h('ul', {}, a.gaps.map((x) => h('li', {text: x})))); }
       if (a.links.length) { card.appendChild(h('h2', {text: a.status === 'odbijeno' ? 'Најближе странице' : 'Даље на сајту'})); card.appendChild(h('ul', {}, a.links.map((l) => h('li', {}, out(l.href, l.text))))); }
+      main.appendChild(fold);
+      card = main;
       if (a.status === 'odgovor' || a.status === 'nema' || a.status === 'pregled') {
         const said = h('span', {cls: 'pitaj-muted', role: 'status'});
         const copy = h('button', {type: 'button', text: 'Копирај одговор са изворима', on: {click: async () => {
@@ -144,13 +167,20 @@
       doc.title = q ? `${q} | Питај Досије` : 'Питај | Досије';
       if (!q) { drawEmpty(); return; }
       box.setAttribute('aria-busy', 'true');
-      try { const a = await engine.ask(q, picks); if (mine !== turn) return; if (a.status === 'prazno') drawEmpty(); else draw(a, picks); if (focus && box.focus) box.focus({preventScroll: false}); } catch (error) { if (mine === turn) drawError(q, picks); if (win.console && win.console.error) win.console.error(error); }
+      try { const a = await engine.ask(q, picks); if (mine !== turn) return; if (a.status === 'prazno') { last = null; drawEmpty(); } else { draw(a, picks); last = {q: a.q, key: a.key, at: a.at, type: a.type}; } if (focus && box.focus) box.focus({preventScroll: false}); } catch (error) { if (mine === turn) drawError(q, picks); if (win.console && win.console.error) win.console.error(error); }
       if (mine === turn) box.setAttribute('aria-busy', 'false');
     }
     function go(q, picks, focus) {
       const address = writeAddress(q, picks);
       try { if (win.history && win.history.pushState) win.history.pushState(null, '', q ? address : 'pitaj.html'); } catch (_) { /* file:// */ }
       return show(q, picks || {}, focus);
+    }
+    /* A typed question may lean on the answer above it („а пре тога?"); then the whole question goes into the field and the address. */
+    async function ask(q) {
+      let whole = '';
+      try { whole = last && engine.follow ? await engine.follow(q, last) : ''; } catch (error) { if (win.console && win.console.error) win.console.error(error); }
+      joined = whole;
+      return go(whole || q, {}, true);
     }
     // ---- suggestions ----
     function hide() { items = []; choice = -1; if (list) { clear(list); list.hidden = true; } input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); }
@@ -175,7 +205,7 @@
     input.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowDown') { e.preventDefault(); move(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); } else if (e.key === 'Escape' && items.length) { e.preventDefault(); hide(); } else if (e.key === 'Enter' && choice >= 0) { e.preventDefault(); go(items[choice], {}, true); }
     });
-    form.addEventListener('submit', (e) => { e.preventDefault(); go(input.value.trim(), {}, true); });
+    form.addEventListener('submit', (e) => { e.preventDefault(); return ask(input.value.trim()); });
     if (win.addEventListener) win.addEventListener('popstate', () => { const a = readAddress(win.location.search); show(a.q, a.picks); });
     if (examples) {
       examples.appendChild(h('h2', {text: 'Примери'}));
@@ -185,7 +215,7 @@
     const first = readAddress(win.location && win.location.search);
     // the index is needed for suggestions too, so load it before the first question
     const ready = engine.init().then(() => show(first.q, first.picks), () => drawError(first.q, first.picks));
-    return {ready, go, show, suggest, move};
+    return {ready, go, ask, show, suggest, move};
   }
   function boot(win) {
     if (!win || !win.document || !win.DOSIJE_PITAJ || !win.fetch) return null;
@@ -203,7 +233,21 @@
     };
     // the election silence is read from the clock of izbori-27.js; without that file nobody is shown as a candidate
     const silent = win.DOSIJE_IZBORI27 ? win.DOSIJE_IZBORI27.serverClock(win).silent : async () => true;
-    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent}));
+    // the direct kinds of questions: at once for a shared question, otherwise when the reader touches the field
+    let extra = null;
+    const kinds = () => {
+      extra = extra || new Promise((resolve, reject) => {
+        const s = win.document.createElement('script');
+        s.src = 'pitaj-vrste.js';
+        s.onload = () => (win.DOSIJE_PITAJ_VRSTE ? resolve(win.DOSIJE_PITAJ_VRSTE) : reject(new Error('Врсте питања нису учитане')));
+        s.onerror = () => { extra = null; reject(new Error('Врсте питања нису учитане')); };
+        win.document.head.appendChild(s);
+      });
+      return extra;
+    };
+    const quietly = () => { kinds().catch(() => null); }, field = win.document.getElementById('pitaj-polje');
+    if (/[?&]q=./.test(win.location.search || '')) quietly(); else if (field) field.addEventListener('focus', quietly);
+    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent, kinds}));
   }
   return {mount, boot, readAddress, writeAddress, citation};
 });

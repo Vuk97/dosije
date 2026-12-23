@@ -68,3 +68,13 @@
 }
 @media (prefers-reduced-motion: no-preference) { .pitaj button, .pitaj-examples a { transition: background .15s; } }
 @media print { .pitaj-bar, .pitaj-form, .pitaj-examples, .pitaj-actions, .pitaj-tools { display: none; } .pitaj-body { background: #fff; color: #000; } .pitaj-card, .pitaj-records > li { background: #fff; color: #000; } .pitaj a, .pitaj-date, .pitaj-level, .pitaj-src { color: #000; } }
+.pitaj-note { margin: .2rem 0 .8rem; padding: .5rem .75rem; border-left: 3px solid #e58d62; background: #102c2c; color: #f3e3cf; font-size: .95rem; }
+.pitaj-next { margin: .8rem 0; }
+.pitaj-next > p { margin: 0 0 .3rem; }
+.pitaj-card .pitaj-chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.pitaj-chips button { text-align: left; }
+.pitaj-fold { margin: 1rem 0; border-top: 1px solid #3f6259; }
+.pitaj-fold > summary { display: flex; align-items: center; min-height: 44px; color: #f1c77f; font-weight: 700; cursor: pointer; }
+.pitaj-fold > summary::before { content: "▸"; margin-right: .5rem; }
+.pitaj-fold[open] > summary::before { content: "▾"; }
+@media (max-width: 640px) { .pitaj-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .pitaj-bar nav a { flex: none; white-space: nowrap; } }

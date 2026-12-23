@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Предмет за два минута: сваки предмет Досијеа у неколико картица. Шта је било, ко је у причи, докле су институције стигле и шта не знамо, са извором уз сваку картицу.">
+  <title>Предмет за два минута | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="prica-view.css">
+</head>
+<body class="pr-body">
+  <a class="pr-skip" href="#pr-prica">Пређи на садржај</a>
+  <header class="pr-bar"><a class="pr-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html" aria-current="page">Предмет за два минута</a><a href="rentgen.html">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a></nav></header>
+  <main class="pr">
+    <section id="pr-ulaz" class="pr-entry" hidden>
+      <p class="pr-kicker">Кратко и са извором</p>
+      <h1>Предмет за два минута</h1>
+      <p class="pr-lead">Изабери предмет и прелистај га: шта је било, ко је у причи, докле су институције стигле и шта не знамо. Реченице су из записа, а извор је уз сваку картицу.</p>
+      <form id="pr-trazi" class="pr-form" role="search" action="prica.html" method="get">
+        <label for="pr-q">Нађи предмет по називу, месту или имену</label>
+        <input id="pr-q" name="q" type="search" autocomplete="off" maxlength="80">
+      </form>
+      <p id="pr-broj" class="pr-muted" role="status" aria-live="polite"></p>
+      <ul id="pr-nadjeno" class="pr-list"></ul>
+      <div id="pr-police"></div>
+    </section>
+    <section id="pr-prica" tabindex="-1" aria-label="Прича о предмету"></section>
+    <p id="pr-poruka" class="pr-message" role="status" aria-live="polite">Учитавање…</p>
+    <noscript><p>За ову страницу је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <dialog id="pr-slika" aria-labelledby="pr-slika-naslov"></dialog>
+  <script src="pismo.js"></script>
+  <script src="izbori-27.js"></script>
+  <script src="prica-view.js"></script>
+</body>
+</html>

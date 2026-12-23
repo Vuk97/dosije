@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/milan-radoicic.xml</id>
  <title>Досије: Милан Радоичић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-23T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/milan-radoicic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/milan-radoicic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/e405639a</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Кривично веће Вишег суда у Београду одбило је жалбу Радоичићевог браниоца на решење о притвору и потерници, па је притвор коначан, објавио је Б92 3. д…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-03. Извор: B92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/42a34b6e</id>
+  <title>Догађај у повезаном предмету: Бањска: кривична истрага против Милана Радоичића у Србији: Решење Вишег суда у Београду о притвору Радоичићу постало је правноснажно почетком децембра, објавио је N1 текст КоССева. Тачан дан није наведен.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/banjska-serbia-investigation?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12. Извор: N1 (КоССев).</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/milan-radoicic/d24bfa8f</id>
   <title>Догађај у повезаном предмету: Бањска: поступак Специјалног тужилаштва Косова: Према РСЕ и БИРН-у, Виши суд у Београду одредио је притвор и расписао потерницу за Радоичићем, јер се 15. новембра није јавио у полицијску станицу; раније је,…</title>

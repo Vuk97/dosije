@@ -102,3 +102,4 @@
 }
 @media (prefers-reduced-motion: no-preference) { .vl button { transition: background .15s; } }
 @media print { .vl-bar, .vl-form, .vl-actions { display: none; } .vl-body, .vl-card, .vl-bucket { background: #fff; color: #000; } .vl a, .vl h3, .vl-post, .vl-why, .vl-side, .vl-muted, .vl-lead { color: #000; } }
+@media (max-width: 640px) { .vl-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .vl-bar nav a { flex: none; white-space: nowrap; } }

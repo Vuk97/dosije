@@ -76,3 +76,7 @@
 }
 /* one column: the dossier is far below the tools, so offer the way down */
 @media screen and (max-width:1079px){.sk-go:not([hidden]){display:block}}
+.sk-bar nav { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.sk-bar nav a { display: inline-flex; align-items: center; min-height: 40px; }
+.sk-bar nav a[aria-current="page"] { color: #f1c77f; text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 640px) { .sk-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .sk-bar nav a { flex: none; white-space: nowrap; } }

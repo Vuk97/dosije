@@ -36,3 +36,4 @@
   .iz-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .iz-facts > div, .iz-missing > div { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; }
 }
+@media (max-width: 640px) { .iz-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .iz-bar nav a { flex: none; white-space: nowrap; } }

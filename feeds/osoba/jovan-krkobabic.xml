@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/jovan-krkobabic.xml</id>
+ <title>Досије: Јован Кркобабић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-23T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/jovan-krkobabic.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/jovan-krkobabic" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jovan-krkobabic/11851877</id>
+  <title>Нов извор: Комеморативни скуп поводом смрти Јована Кркобабића</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Commemorative_Gathering_on_the_Death_of_Jovan_Krkobabic.21078.537.html" />
+  <summary type="text">Датум: 2014-04-24. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jovan-krkobabic/48fffe76</id>
+  <title>Функција или улога: Потпредседник Владе и министар рада, запошљавања и социјалне политике у Влади изабраној 27. јула 2012; Скупштина је 24. априла 2014. одржала комеморативни скуп…</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Second_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2012.15614.537.html" />
+  <summary type="text">Датум: 2012-07-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/jovan-krkobabic/e58b86b8</id>
+  <title>Нов извор: Друга посебна седница 2012: избор Владе и заклетва</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.parlament.gov.rs/Second_Special_Sitting_of_the_National_Assembly_of_the_Republic_of_Serbia_in_2012.15614.537.html" />
+  <summary type="text">Датум: 2012-07-27. Извор: Народна скупштина Републике Србије.</summary>
+ </entry>
+</feed>
