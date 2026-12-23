@@ -10,10 +10,10 @@
   const ACTS = [
     [/^(zapalj\w*|zapali\w*)$/, /zapalj|palje|zapali|pozar/], [/^potpis\w*$/, /potpis/], [/^(uhaps\w*|uapsen\w*|hapsen\w*|hapsil\w*|priveden\w*|priveli)$/, /uhaps|hapsen|priveden|pritvor|zadrzavanj/], [/^pritvor\w*$/, /pritvor/],
     [/^(poginu\w*|umr\w*|strada\w*|nastrada\w*|preminu\w*|ubijen\w*|ubil[aio]|ubio|ubistv\w*)$/, /poginu|preminu|usmrt|ubijen|ubistv|udario/],
-    [/^(srus\w*|pal[aeo]|pao|pad|pada|rusen\w*|urus\w*)$/, /srusi|srusen|urusi|urusav|\bpad\b|rusenj/], [/^(osudj\w*|presud\w*|kaznjen\w*)$/, /osudi|osudjen|presud|kaznjen|kaznu/],
+    [/^(srus\w*|rusi|ruse|rusil\w*|pal[aeo]|pao|pad|pada|rusen\w*|urus\w*)$/, /srusi|srusen|urusi|urusav|\bpad\b|rusenj/], [/^(osudj\w*|presud\w*|kaznjen\w*)$/, /osudi|osudjen|presud|kaznjen|kaznu/],
     [/^optuz\w*$/, /optuz|okrivlj/], [/^(poce\w*|krenul\w*|zapoc\w*)$/, /\bpoce|zapoc/], [/^(zatvoren\w*|ugasen\w*|oduzet\w*)$/, /zatvoren|oduze|ugas|brisan/],
-    [/^raski\w*$/, /raskin|raskid/], [/^otvoren\w*$/, /otvor/], [/^(eksplo\w*)$/, /eksploz/], [/^(ukinut\w*|ponisten\w*|obustavlj\w*)$/, /ukinu|ponist|obustav/],
-    [/^(prodat\w*|prodal\w*|prodao|prodaj\w*|privatiz\w*)$/, /prod|privatiz|kupi|stic/], [/^(kuplj\w*|kupi\w*|kupovin\w*)$/, /kupi|kuplj|kupov|ugovor|ponud|stek|stic/], [/^(pusten\w*|oslobodj\w*)$/, /pusten|oslob/],
+    [/^raski\w*$/, /raskin|raskid/], [/^(odluci[ol]\w*|odlucen\w*)$/, /odluk|odluci|nalozi|naredi/], [/^(data|dat|dato|dodeljen\w*)$/, /dodel|dodelj|koncesi|potpis/], [/^stecaj\w*$/, /stecaj/], [/^sankcij\w*$/, /sankci|ofac/], [/^otvoren\w*$/, /otvor/], [/^(eksplo\w*)$/, /eksploz/], [/^(ukinut\w*|ponisten\w*|obustavlj\w*)$/, /ukinu|ponist|obustav/],
+    [/^(prodat\w*|prodal\w*|prodao|prodaj\w*|privatiz\w*)$/, /prod|privatiz|kupi|stic|kupac|ponudjac/], [/^(kuplj\w*|kupi\w*|kupovin\w*)$/, /kupi|kuplj|kupov|ugovor|ponud|stek|stic/], [/^(pusten\w*|oslobodj\w*)$/, /pusten|oslob/],
     [/^(smenjen\w*|razresen\w*|ostavk\w*)$/, /smenj|razres|ostavk/], [/^(objavlj\w*)$/, /objav/], [/^(usvoj\w*|donet\w*)$/, /usvoj|donet|donel/], [/^(propal\w*|propa[ol]\w*|bankrot\w*)$/, /stecaj|dozvol/], [/^(plati\w*|placal\w*|dao|dala|dali|dalo|finansir\w*)$/, /plati|plac|uplat|isplat|finans|odobri|dodeli|zajam|\bdala?\b|donacij/], [/^(odobri\w*|izda[ol]\w*)$/, /odobri|izda/], [/^(oduze[ol]\w*|oduzela)$/, /oduze/], [/^(ukinu[ol]\w*|ponisti[ol]\w*|obustavi[ol]\w*)$/, /ukinu|ponist|obustav/], [/^(oslobodi[ol]\w*)$/, /oslob/], [/^(done[ol]\w*|odluci[ol]\w*)$/, /\bdone[ol]|donet|odluk/], [/^(naredi\w*|nalozi\w*)$/, /nared|nalog|nalozi/], [/^(izbij\w*|izbil\w*|otkriv\w*)$/, /objav|otkri/],
   ];
   const WHY_ACTS = /^(uhaps\w*|uapsen\w*|hapsen\w*|priveden\w*|pritvor\w*|osudj\w*|optuz\w*|kaznjen\w*|smenjen\w*|razresen\w*|oduzet\w*|zatvoren\w*|raski\w*|ukinut\w*|ponisten\w*|obustavlj\w*|osumnjic\w*|sudi|sude)$/;
@@ -94,7 +94,7 @@
       const c = best.c;
       s.how.push(`Предмет: ${c.title}`, m.how || 'Одговор је реченица из записа, без измене');
       const others = rows.filter((r) => r !== best);
-      return x.answer(s, type, 'odgovor', `${lead} (${inCase(c)}.)`, {lead, note: m.note || '', context: `Из записа: ${c.title}. ${c.status}`, records: [best, ...others].slice(0, 12).map((r) => r.rec), total: others.length + 1, actions: x.caseActions(c),
+      return x.answer(s, type, 'odgovor', lead.includes(inCase(c)) ? lead : `${lead} (${inCase(c)}.)`, {lead, note: m.note || '', context: `Из записа: ${c.title}. ${c.status}`, records: [best, ...others].slice(0, 12).map((r) => r.rec), total: others.length + 1, actions: x.caseActions(c),
         gaps: [...(m.gaps || []), 'Реченица је преузета из записа. Каснији кораци могу да недостају.', ...s.notes], links: [{text: 'Цео предмет, са свим тачкама и учесницима', href: x.caseHref(c.id)}], key: Object.assign({case: c.id, date: best.d}, m.key || {})});
     }
     function silentRecord(s, type, c, sentence, more) {
@@ -119,7 +119,7 @@
 
     // ---------- the kinds ----------
     async function money(s, text) {
-      if (!/\b(koliko|kolik\w*|cen[aeu]|iznos\w*)\b/.test(text) || /\b(konkurs\w*|glas\w*|izlaznost|predmet\w*|slucaj\w*|afer\w*|dogadjaj\w*|tack\w*|puta|dugo|dete|dece|star\w*|plat[aeu]|medij\w*)\b/.test(text)) return null;
+      if (!/\b(koliko|kolik\w*|cen[aeu]|iznos\w*)\b/.test(text) || (/\bkome\b/.test(text) && !/\bkoliko\b/.test(text)) || /\b(konkurs\w*|glas\w*|izlaznost|predmet\w*|slucaj\w*|afer\w*|dogadjaj\w*|tack\w*|puta|dugo|dete|dece|star\w*|plat[aeu]|medij\w*)\b/.test(text)) return null;
       const people = /\b(poginu\w*|mrtv\w*|zrtav\w*|zrtv\w*|strada\w*|nastrada\w*)\b/.test(text), held = /\b(uhaps\w*|hapsen\w*|osumnjic\w*|optuzen\w*|osudjen[aio]?)\b/.test(text) && !/\b(godin\w*|mesec\w*|na koliko)\b/.test(text) && !/\bosudjena?\b/.test(text), term = /\b(godina|godine|kazn\w*|zatvor\w*|robij\w*|meseci)\b/.test(text) || /\bosudj\w* .*\bna koliko\b|\bna koliko .*\bosudj|\bkoliko (je )?(\w+ )?osudjen[a]?\b|\bkoliko (je )?dobi/.test(text) && /\bosudj/.test(text);
       if (!people && !held && !term && !MONEY_ASK.test(text)) return null;
       const noise = people ? /^(poginu\w*|mrtv\w*|zrt\w*|strada\w*|nastrada\w*|ljud\w*|osob\w*|koliko)$/ : held ? /^(uhaps\w*|hapsen\w*|osumnjic\w*|optuzen\w*|osudjen\w*|ljud\w*|osob\w*|koliko)$/ : term ? /^(koliko|kolik\w*|godin\w*|mesec\w*|kazn\w*|zatvor\w*|robij\w*|dobi\w*|osudj\w*|presud\w*)$/ : PAY;
@@ -147,6 +147,10 @@
         return last ? told(s, 'dogadjaji', last, rows, {how: 'Последња тачка у запису која наводи број', note: held ? CARE : ''}) : null;
       }
       const rows = await find(t, (l) => MONEY.test(l.text), hint);
+      if (!rows.length && t.c && /\bdobi\w*\b/.test(text)) {      // „колико је добио": in a criminal case that is the sentence
+        const years = await find(t, (l) => YEARS.test(l.text), hint), last = newest(years) || years[0];
+        if (last) return told(s, 'krivica', last, years, {note: `Стање предмета: ${last.c.status.replace(/[.\s]+$/, '')}. ${CARE}`, how: 'Реченица из записа која помиње висину казне'});
+      }
       if (!rows.length) return t.c ? silentRecord(s, 'novac', t.c, `Запис о предмету „${t.c.title}" не наводи износ.`) : null;
       if (!t.c && t.e && t.e.kind === 'p' && rows.length && new Set(rows.map((r) => r.c.id)).size > 1) return null;      // sums from several cases of one person must not read as money that person got
       const kind = SUMS.find((v) => s.t.some((w) => v.ask.test(w.w)));
@@ -165,9 +169,11 @@
       const t = await topic(s, list, 'dogadjaji') || await topic(s, strip(s, /^(kad|kada|datum\w*|dana|dan)$/), 'dogadjaji');
       if (!t) return null;
       if (t.ask) return t.ask;
-      const rows = (await find(t, (l) => l.d && act.told.test(flat(l.text)), list, {summary: false})).sort((a, b) => (lo(a.d) < lo(b.d) ? -1 : 1));
+      // words of the case's own title say nothing about which of its lines is meant; a line that only announces or asks for the act is not its day
+      const lone1 = t.c || (t.list && t.list.length === 1 && t.list[0]), sudden = /^(srus|pal|pao|pad|rusen|urus|poginu|umr|strada|nastrada|preminu|ubij|ubi|eksplo|zapal)/.test(act.tok.w), said = lone1 && !sudden ? list.filter((v) => !lone1.vocab.some((w) => sameWord(v.w, w))) : list;
+      const rows = (await find(t, (l) => l.d && act.told.test(flat(l.text)) && !/\b(najavlj\w*|iako|obecav\w*|zahtev\w*|predlo\w*) (\w+ ){0,8}(raski|ukid|smen|razres|oduz)/.test(flat(l.text)), said, {summary: false})).sort((a, b) => (lo(a.d) < lo(b.d) ? -1 : 1));
       // „убијен" in a line about a verdict is not the day of the murder
-      const right = COURT.test(act.tok.w) || /^(potpis|raski|ukin|ponist|obustav|uhaps|uapsen|hapsen|priv|pritvor|pusten|oslob|poce|krenul|zapoc|objav|usvoj|donet)/.test(act.tok.w) ? rows : rows.filter((r) => !COURT.test(flat(split(r.text)[0])));
+      const right = COURT.test(act.tok.w) || /^(potpis|raski|ukin|ponist|obustav|uhaps|uapsen|hapsen|priv|pritvor|pusten|oslob|poce|krenul|zapoc|objav|usvoj|donet|stecaj|sankcij)/.test(act.tok.w) ? rows : rows.filter((r) => !COURT.test(flat(split(r.text)[0])));
       const lone = t.c || (t.list && t.list.length === 1 && t.list[0]);
       if (!right.length) return lone ? only(s, lone, `Датум који тражите (${x.quoted([act.tok])}) није издвојен у запису.`) : null;
       rows.splice(0, rows.length, ...right);
@@ -176,12 +182,19 @@
       const once = /^(srus|pal|pao|pad|rusen|urus|poginu|umr|strada|nastrada|preminu|ubij|ubi|eksplo|zapal)/.test(act.tok.w);
       const max = Math.max(...rows.map((r) => r.fit)), fit = rows.filter((r) => r.fit === max && !r.ahead), best = fit[0] || rows[0];
       if (once && best.order > 1 && !words(best.text).slice(0, 8).some((w) => act.told.test(w))) return only(s, best.c, `Датум који тражите (${x.quoted([act.tok])}) није издвојен у запису.`);
+      // „кад су купљени и пошто": the second half of the question gets its own line
+      const also = async () => {
+        if (!/\b(posto|koliko|cen[aeu]|par[ae])\b/.test(text)) return '';
+        const sub = x.start('koliko kostalo', {}); sub.whole = best.c;
+        const m = await money(Object.assign(copy(sub), {how: [], notes: []}), 'koliko kostalo');
+        return m && m.status === 'odgovor' ? `Износ по запису: ${m.lead}` : '';
+      };
       if (new Set(rows.map((r) => r.c.id)).size > 1 && t.e) s.notes.push('Иста радња стоји у више предмета са тим именом; испод су све тачке.');
-      return told(s, 'dogadjaji', best, rows, {how: `Прва тачка у запису која помиње ту радњу${rows.length > 1 ? `; таквих је ${rows.length}` : ''}`, gaps: rows.length > 1 ? [`У запису је ${count(rows.length, 'тачка', 'тачке', 'тачака')} о истој радњи, од ${showDate(rows[0].d)} до ${showDate(rows[rows.length - 1].d)}. Наведена је она која највише одговара питању.`] : []});
+      return told(s, 'dogadjaji', best, rows, {how: `Прва тачка у запису која помиње ту радњу${rows.length > 1 ? `; таквих је ${rows.length}` : ''}`, note: await also(), gaps: rows.length > 1 ? [`У запису је ${count(rows.length, 'тачка', 'тачке', 'тачака')} о истој радњи, од ${showDate(rows[0].d)} до ${showDate(rows[rows.length - 1].d)}. Наведена је она која највише одговара питању.`] : []});
     }
     const CHARGE = /сумњ|сумњич|терети|терете|за дело|за дела/i;
     async function withCharge(r) {
-      const {sum} = await lines(r.c), next = sum[sum.findIndex((v) => v.text === r.text) + 1];
+      const {sum} = await lines(r.c), at = sum.findIndex((v) => v.text === r.text), next = [sum[at + 1], sum[at + 2]].find((v) => v && CHARGE.test(v.text));
       const text = CHARGE.test(r.text) ? r.text : next && CHARGE.test(next.text) ? `${r.text} ${next.text}` : '';
       return text ? Object.assign(r, {text, rec: Object.assign({}, r.rec, {text})}) : null;
     }
@@ -235,7 +248,7 @@
     async function whoDid(s, text) {
       if (!/^(a )?(ko|kome|koga|od koga|kom)\b/.test(text) || s.t.some((t) => x.isTitle(t.w)) || /\b(konkurs\w*|glas\w*)\b/.test(text)) return null;
       const crime = s.t.find((t) => /^(zapali\w*|srusi\w*|napa[ol]\w*|preti[ol]\w*|ukra[ol]\w*|pretuk\w*|opljack\w*)$/.test(t.w));
-      const act = crime ? {tok: crime} : actOf(s.t.filter((t) => /^(kupi\w*|plati\w*|placal\w*|dao|dala|dali|dalo|prodal\w*|prodat\w*|prodao|potpis\w*|odobri\w*|izda[ol]\w*|naredi\w*|nalozi\w*|raski\w*|zatvori\w*|objavi\w*|oduze[ol]\w*|ukinu[ol]\w*|ponisti[ol]\w*|obustavi[ol]\w*|oslobodi[ol]\w*|done[ol]\w*|odluci[ol]\w*)$/.test(t.w)));
+      const act = crime ? {tok: crime} : actOf(s.t.filter((t) => /^(kupi\w*|plati\w*|placal\w*|dao|dala|dali|dalo|prodal\w*|prodat\w*|prodao|potpis\w*|odobri\w*|izda[ol]\w*|naredi\w*|nalozi\w*|raski\w*|zatvori\w*|objavi\w*|oduze[ol]\w*|ukinu[ol]\w*|ponisti[ol]\w*|obustavi[ol]\w*|oslobodi[ol]\w*|done[ol]\w*|odluci[ol]\w*|data|dat|dato|dodeljen\w*)$/.test(t.w)));
       if (!act) return null;
       const list = strip(s, /^(ko|odluk\w*|vise|nije|bude|presud\w*|sve|par[ae]|nov[ac]\w*|sin\w*|dec\w*|kuc[aeu])$/).filter((t) => t !== act.tok), r = list.length ? await topic(s, list, 'predmet') : null;
       const pool = r && (r.c ? [r.c] : r.near || r.list);
@@ -243,6 +256,8 @@
       if (crime) return pool.length === 1 ? x.answerCase(s, pool[0], '', true) : null;
       const rows = await find(r.c ? {c: r.c} : {near: pool}, (l) => act.told.test(flat(l.text)), list);
       if (!rows.length) return null;
+      // the other side of the deal usually stands in the title: a line that names it says more than one about an attempt that failed
+      rows.forEach((l) => { const w = words(l.text); if ([...l.c.proper].some((v) => v.length > 3 && !/^srbij/.test(v) && !s.t.some((q) => sameWord(q.w, v)) && w.some((z) => sameWord(z, v)))) l.fit += 1; if (/неуспел|вратил[аоеи]? /i.test(l.text)) l.fit -= 1; if (/^(Извори|Сајт|Ово|То) /.test(l.text)) l.fit -= 2; });
       return told(s, 'predmet', top(rows), rows, {how: `Реченица из записа која говори о тој радњи (${x.quoted([act.tok])})`});
     }
     /* „Ко гради метро": the participants whose recorded role is that of the contractor. */
@@ -308,7 +323,7 @@
       return x.answer(s, 'predmeti-aktera', row ? 'odgovor' : 'nema', row ? lead : `${lead} То не значи да се то име не помиње у изворима.`, {lead, note: row ? 'Улога је опис из записа и није оцена кривице.' : 'То не значи да се то име не помиње у изворима.', records: row ? rec : [], total: row ? 1 : 0, gaps: ['Рачуна се само уписана улога.'], links: [{text: 'Цео предмет', href: x.caseHref(c.id)}, {text: `Профил: ${e.name}`, href: x.actorHref(e)}], key: {person: e.id, case: c.id, cases: row ? [c.id] : []}});
     }
     async function owner(s, text) {
-      if (/\b(predmet\w*|slucaj\w*|afer\w*|stan\w*|kuc[aeu])\b/.test(text)) return null;
+      if (/\b(predmet\w*|slucaj\w*|afer\w*|stan\w*|kuc[aeu]|zasto|zbog)\b/.test(text)) return null;
       if (/\b(drzi|stoji|iza)\b/.test(text) && !/^ko (stvarno )?(drzi|stoji iza|je iza)\b/.test(text)) return null;
       if (!s.t.some((t) => OWN.test(t.w)) && !/^(koje )?firme /.test(text)) return null;
       const V = await x.load('vlasnistvo.json'), ents = x.entities(), core = strip(s, OWN).filter((t) => !FIRM.test(t.w)), full = strip(s, OWN);
@@ -525,6 +540,7 @@
       if (!/^(a )?ko (je|vodi|direktor)\b/.test(text)) return null;
       const named = (w) => { const e = x.entities().find((v) => v.kind !== 'p' && v.aliases.some((a) => a.length === 1 && w.length > 1 && same(w, a[0]))); return e ? words(e.name.replace(/\(.*$/, '')).filter((v) => v.length > 2).map((v) => ({w: v})) : null; };
       const own = strip(s, /^(vodi|vodio|celu|direktor|celnik|glavn\w*|sada|sad|danas|trenutn\w*)$/), led = /^(a )?ko (je )?(na celu|vodi|direktor|celnik)\b/.test(text), past = /\bko je (bio|bila)\b|\bbivs/.test(text);
+      if (!led && own.filter((t) => !x.isTitle(t.w)).every((t) => /^(sud\w{0,2}|opstin\w*|grad\w{0,2}|odbor\w*|uprav\w*|firm\w*|kompanij\w*|bank\w*|fakultet\w*|ustanov\w*|savet\w*|komisij\w*|strank\w*|tuzilastv\w*)$/.test(t.w))) return null;      // „председник суда": there are many
       const title = led ? [] : s.t.filter((t) => /^direktor/.test(t.w));
       const find1 = (list) => (list.length < (led ? 1 : 2) || list.some((t) => /^\d/.test(t.w)) ? [] : x.entities().filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && (past || !/бивш/i.test(e.role.split(/[;,]/)[0])) && (!led || /^(Генерални |В\. ?д\. |Вршилац дужности )?(директор|председни|начелни|гувернер|управни)/i.test(e.role)) && list.every((t) => words(e.role).some((w) => sameWord(t.w, w)))));
       let list = [...title, ...own], hit = find1(list);
@@ -558,6 +574,11 @@
       const n = await nickname(s);
       if (n) return n;
       if (x.opinionOrPrivate(s) && !/\bzasto\b|\bzbog\b/.test(text)) return programme(s, text);
+      // „где је сад Момировић": the offices on record with their days, not the cases of that day
+      if (/\bgde (je|radi)\b/.test(text) && s.t.length < 8) {
+        const sub = copy(s, s.t.filter((t) => !/^(gde|je|radi|sad|sada|danas|trenutno|e|a|ovaj|onaj|taj)$/.test(t.w))), f = x.findActors(sub, {people: true, others: false});
+        if (f.length === 1 && f[0].ents.length === 1 && !f[0].partial && !sub.t.some((t) => !t.used && !STOP.has(t.w))) return x.first(`funkcije ${f[0].ents[0].name}`, picks);
+      }
       for (const kind of [programme, twoOutlets, unknown, howLong, before, officeWhen, owner, money, ahead, when, why, custody, people, builder, whoDid, tie, news, town]) {
         const a = await kind(Object.assign(copy(s), {how: [], notes: []}), text);
         if (a) return a;
@@ -567,6 +588,272 @@
     const rescue = (question, picks) => { const s = x.start(question, picks); return byRole(s, phrase(s)); };
 
     // ---------- when nothing fits: three questions that the record does answer ----------
+    // ---------- the looser reading ----------
+    /* Runs only when the strict readings gave up. It weighs the evidence of every kind of question at once (the words that ask, the case,
+       the person, the office, the time) and then asks one of the strict kinds above, so the answer is still a line of the record.
+       It may leave out only words that surely are not a name, and it says which words it left out. */
+    const SLANG = [
+      [[/^(dosa[ol]|dosla|dolazi)$/, /^(na|umesto)$/, /^(mesto|celo|poziciju|funkciju)$/], 'posle'], [[/^(nasledi\w*|naslednik\w*|zameni[ol]\w*)$/], 'posle'], [[/^(dosa[ol]|dosla)$/, /^(umesto|iza)$/], 'posle'], [[/^umesto$/], 'posle'], [[/^prethodi\w*$/], 'pre'],
+      [[/^(bese|bejase|bjese|bi)$/], 'bio'], [[/^posto$/, /^(je|su|ce|nas|smo|bi)$/], 'koliko kostalo'], [[/^(posto)$/, /^(avion\w*|kupljen\w*|prodat\w*|zgrad\w*)$/], 'koliko kostalo $2'], [[/^kolk([aeiou]|og|om|im)$/], 'koliko'], [[/^(kosto|kostase|kostace|izadj\w*|izasl[aoi]|izaslo|kostalu)$/], 'kostalo'], [[/^(cifr\w*|suma|sumu|svot\w*)$/], 'koliko iznos'],
+      [[/^(lova|love|lovu|kint[aeu]|kesa?|parice|parica|soma|somova)$/], 'novca'], [[/^tviter\w*$/], 'twitter'], [[/^fejsbuk\w*$/], 'meta'], [[/^tramba[jy]\w*$/], 'tramvaja'], [[/^(kok[aeu]|koks\w*)$/], 'kokaina'], [[/^(trav[aeu]|vutr[aeu])$/], 'kanabisa'],
+      [[/^crn\w*$/, /^list\w*$/], 'sankcije'], [[/^(amerikanc\w*|amerikanci|amerik\w*|ofac\w*)$/], 'sankcije'], [[/^(prepisa\w*|prepisiv\w*|plagir\w*)$/], 'plagijat'], [[/^(pandur\w*|murij\w*)$/], 'policije'], [[/^(bajbok\w*|apsan\w*|cuz[ai]|cork\w*)$/], 'zatvoru'], [[/^(prive[ol]\w*|privod\w*|pokupi[ol]\w*|strpa[ol]\w*|zatvorise)$/], 'uhapsen'], [[/^(hapse|hapsili|uhapsili|uhapsise|pohaps\w*)$/], 'uhapsen'],
+      [[/^zbog$/, /^(cega|cije|kog|koje|kojeg)$/, /^(razlog\w*|greh\w*)$/], 'zasto'], [[/^(zbog|radi)$/, /^(cega|kog|koga)$/], 'zasto'], [[/^(sto|kako|sta)$/, /^(je|su|mu|ga|ih|joj)$/, /^(uhapsen\w*|uhapsili|hapsili|hapsen\w*|prive\w*|osudi\w*|smeni\w*|smenjen\w*|zatvori\w*)$/], 'zasto $2 $3'], [[/^(razlog\w*)$/], 'zasto'], [[/^za$/, /^(sta|sto)$/, /^(se|ih|ga|je|su)$/, /^(teret\w*|optuz\w*|sumnjic\w*|osumnjic\w*|okrivlj\w*)$/], 'zasto osumnjicen'], [[/^za$/, /^(sta|sto)$/, /^(teret\w*|optuz\w*|osumnjic\w*)$/], 'zasto osumnjicen'], [[/^(teret\w*|optuz\w*|osumnjic\w*)$/, /^za$/, /^(sta|sto)$/], 'zasto osumnjicen'],
+      [[/^dobi[ol]\w*$/, /^(posao|poslove|ugovor|tender)$/], 'potpisao ugovor'], [[/^(duzn\w*|duguj\w*)$/], 'dug'], [[/^(upravlja|rukovodi|komanduje|gazduje)$/], 'vodi'], [[/^(ranije|prethodno|nekad)$/], 'funkcije'], [[/^kako$/, /^se$/, /^(zove|zvao|zvala)$/], 'umesan'], [[/^(sta|sto)$/, /^je$/, /^(sa|s)$/, /^tim$/], 'sta je sa'], [[/^pazarsk\w*$/], 'pazar'], [[/^parlament\w*$/], 'skupstine'], [[/^(faks|faksa|faksu|faksevi)$/], 'fakultet'], [[/^(zidj?in\w*|zidzin\w*|zidijin\w*|cicin\w*)$/], 'zijin'], [[/^(kinesk\w*|kinez\w*)$/], 'kinesko'],
+      [[/^(sta|sto)$/, /^(sve )?fali$/], 'sta se ne zna'], [[/^(nerasvetljen\w*|neizvesn\w*|sporn\w*|nedoreceno|nejasn\w*)$/], 'nepoznato'], [[/^(jos|sve)$/, /^ne$/, /^(znamo|zna|pise)$/], 'ne zna'], [[/^(stigli|stiglo|doslo|dosli|dogura\w*|zapel\w*|staloo?)$/], 'stiglo'],
+      [[/^(pogodb\w*|dil|dila)$/], 'ugovor'], [[/^(napadnut\w*|napali|tukl[aio]|pretuk\w*|prebi\w*)$/], 'napad'], [[/^(srusi[ol]\w*|obrusi\w*|strovali\w*)$/], 'pala'], [[/^(otis[ol]\w*|ode|odose|pokrenut|otvoren|poceo)$/, /^(u)$/, /^stecaj\w*$/], 'stecaj'], [[/^(ukinu\w*|uze[ol]\w*|skinu\w*)$/, /^dozvol\w*$/], 'oduzeo dozvolu'], [[/^propa[ol]\w*$/], 'propala'],
+    ];
+    const FILLER = /^(ej|e|ee|brate|bre|ma|pa|ajde|ajd|daj|dajte|aman|molim|hvala|cao|zdravo|pozdrav|alo|halo|druze|drugari|ljudi|jbg|bogati|covece|znas|znate|znaju|znam|pricaj\w*|prica|pricu|ispricaj\w*|objasni\w*|cujem|cuo|cula|cuh|mislim|valjda|mozda|ono|onaj|oni|one|ona|on|neki|nesto|bilo|sta|tad|tada|tadasnj\w*|onda|ime|imena|zove|zovu|imenom|prezime|sad|sada|trenutno|danas|uopste|stvarno|bas|samo|malo|brzo|hitno|tem[aeiu]|konkretno|nego|ipak|opet|vec|ce|lik|lika|tip|covek\w*|coek|gospodin\w*|gospodj\w*|nas|nam|nama|vama|mi|ti|mene|meni|zanima|interesuj\w*|pitam|pitanj\w*|hoc\w*|hteo|htela|zelim|treba|mogu|moze\w*|mozes|bude|budu|sam|smo|si|ste|nije|nisu|kao|ali|jer|dok|gde|kako|kakv\w*|tamo|ovde|tu|cel[aiou]\w*|citav\w*|sav|sva|svim\w*|svih|nekad|nedavno|skoro|ovih|dana|desava\w*|zbiva\w*|desi\w*|dogodi\w*|dogadj\w*|radi|rad[ei]|uradi\w*|povodom|oko|preko|protiv|slucaj\w*|slucaj|afer\w*|predmet\w*|skandal\w*|situacij\w*|stvar\w*|u|na|za|sa|o|od|do|iz|i|a|se|je|su|li|da|ga|ih|joj|mu|jos|sve|svi|to|taj|ta|te|toj|tom|tim|ovaj|ova|ovo|srbij\w*|drzav[aeiu]|nas(a|e|i|u|em|oj|ih|im)?|poznat\w*|cuven\w*|famozn\w*|cuveni|onu|fotelj\w*|stolic\w*|presto\w*|ljud\w*|lezi|sedi|sede|sede[ol]\w*|stoji|cami|nalaz\w*|kaze|kazu|kazal\w*|tvrd[ei]|izjavi\w*|rekao|rekli|onog|onom|onoj|onim|jedan|jedn\w*|ode|odose|ide|idu|islo|odlazi|prvo|kraj\w*|najzad|konacno|mest[aou]|pozicij\w*|funkcij\w*)$/;
+    /* Words the reader must not drop: they change who or what is asked. */
+    const HEAVY = /^(ne|nije|nisu|zamenik\w*|zamenic\w*|pomocni\w*|savetni\w*|sekretar\w*|sef\w*|drzavn\w*|bivs\w*|prvi|prva|poslednj\w*|najv\w*|najm\w*|najb\w*|vise|manje|osim|sem|bez|umesto|pre|posle|nakon|izmedju|protiv|ostavk\w*|koalicij\w*|opozicij\w*|otac|sin\w*|brat\w*|cerk\w*|zena|zene|supru\w*|kum\w*|plat[aeu]|penzij\w*|imovin\w*|kandidat\w*|izbor\w*|glas\w*)$/;
+    const VERB = /(ao|eo|io|uo|ala|ela|ila|ula|alo|ilo|ulo|elo|ali|eli|ili|uli|ale|ile|ati|iti|eti|uti|aju|uju|emo|imo|amo|ite|ete|ate|uje|ose|ase|ise|en|eni|ena|eno|ene)$/;
+    const INTENTS = [
+      ['nepoznato', /^(nepoznat\w*|nerazjasnjen\w*)$/, 3], ['sledece', /^(sledec\w*|naredn\w*|zakazan\w*|rocist\w*)$/, 3], ['kazna', /^(kazn\w*|kaznjen\w*|robij\w*)$/, 3], ['kazna', /^(zatvor\w*)$/, 1],
+      ['zasto', /^(zasto)$/, 4], ['novac', /^(iznos\w*|poskup\w*|cen[aeu]|kosta\w*|kostal\w*|novca|novac|par[ae]|evra|evrica|dinara|dolara|milion\w*|milijard\w*|stet[aeu]|vred\w*|dug|duga|dugov\w*)$/, 2], ['kad', /^(kad|kada|datum\w*|otkad|dokad)$/, 2],
+      ['vlasnik', /^(vlasni\w*|gazd\w*|vlasnistv\w*|cij[iaeu]|poseduj\w*)$/, 3], ['ucesnici', /^(umesan\w*|upleten\w*|ukljucen\w*|povezan\w*|ucesni\w*|akter\w*|osumnjicen\w*)$/, 2],
+      ['ishod', /^(osudj\w*|osudi\w*|krivac|krivc\w*|kriv[aio]?|ubio|ubil\w*|ubic\w*|presud\w*|optuzen\w*|sudjen\w*|sudj\w*|sud[ei]|gotov\w*|zavrs\w*|pravosnaz\w*|pravnosnaz\w*|odgovara\w*|odgovor\w*|nadjen\w*|ishod\w*|epilog\w*|optuznic\w*|istrag\w*)$/, 2],
+      ['stanje', /^(novo|novosti|najnovij\w*|dokle|stiglo|status|stanj\w*|desava\w*|zbiva\w*|desi\w*|dogodi\w*|slucaj\w*|afer\w*|predmet\w*|skandal\w*|nesto|pricaj\w*|sta)$/, 1],
+    ];
+    /* What people call a case when they do not use any word of its title. Every entry needs all its patterns. */
+    const NICKCASE = [
+      ['serbia-france-rafale-purchase', /\bavion\w*\b/, /\b(francusk\w*|francuz\w*|borben\w*)\b/], ['military-helicopter-2015', /\bhelikopter\w*\b/, /\b(beb\w*|pa[ol]\w*|pad\w*|srus\w*|poginu\w*|vojn\w*)\b/], ['novi-sad', /\bnadstresni\w*\b/, /\b(novca|novac|par[ae]|korupcij\w*|finansijsk\w*|provizij\w*)\b/],
+      ['24-stana', /\bstan\w*\b/, /\b(bugarsk\w*|malom?|mali|sinis\w*|24)\b/], ['sapic-trieste-villa-asset-report', /\b(vil[aeiou]m?|kuc\w*|nekretnin\w*)\b/, /\b(trst\w*|italij\w*|sapic\w*)\b/], ['sapic-bodily-injury-charge-2026', /\bsapic\w*\b/, /\b(tuk\w*|udari\w*|pretuk\w*|napad\w*|samar\w*|odbornic\w*|povred\w*|tuc\w*)\b/],
+      ['vulin-stan-finansiranje', /\bvulin\w*\b/, /\b(stan|stana|stanu|stanom|tetk\w*)\b/], ['vulin-sankcije', /\bvulin\w*\b/, /\b(sankcij\w*)\b/], ['mreza-veselinovic', /\b(veselinovic\w*|radoicic\w*)\b/, /\bsankcij\w*\b/], ['serbia-twitter-removal-8558-2020', /\b(twitter\w*|tvit\w*)\b/], ['meta-serbia-cib-takedown-2022-2023', /\bmeta\b/, /\b(nalog\w*|bot\w*|mrez\w*)\b/],
+      ['sound-device-15-march-2025-investigation-echr', /\b(zvucn\w*|sonicn\w*)\b/, /\b(top\w*|oruzj\w*|udar\w*)\b/], ['tabakovic-doctorate-plagiarism-report', /\b(guverner\w*|tabakovic\w*|jorgovank\w*)\b/, /\b(doktor\w*|disertacij\w*|plagijat)\b/], ['mali-doctorate-academic-integrity', /\b(mali|malog|malom|sinis\w*|ministr\w* finansija)\b/, /\b(doktor\w*|disertacij\w*|plagijat|diplom\w*)\b/],
+      ['mitrovic-fatal-traffic-collision', /\bmitrovic\w*\b/, /\b(pregazi\w*|udari\w*|poginu\w*|usmrti\w*|saobracaj\w*|gazi\w*|sin|sina|mladj\w*|devojk\w*|aleksandar)\b/], ['pink-tax-deferrals-2021', /\b(pink\w*|mitrovic\w*)\b/, /\b(porez\w*|poresk\w*)\b/], ['pink-aofi-export-loans', /\bpink\w*\b/, /\b(aofi|kredit\w*|zajm\w*|zaj[ao]m\w*)\b/],
+      ['doljevac-crash', /\bbabic\w*\b/, /\b(ramp\w*|naplatn\w*|sudar\w*|nesrec\w*|udes\w*|poginu\w*)\b/], ['covid-ventilator-intermediary-transaction', /\b(respirator\w*|ventilator\w*)\b/], ['jovina-gimnazija-director-court-orders', /\bjovin\w*\b/, /\b(gimnazij\w*|direktor\w*|skol\w*)\b/], ['smederevo-landfill-arrests-waste-emergency-2026', /\bsmederev\w*\b/, /\b(deponij\w*|smec\w*|otpad\w*|gradonacelni\w*)\b/],
+      ['leskovac-dubocica-road-procurement-2026', /\bleskov\w*\b/, /\b(uhapsen\w*|hapsenj\w*|put|puta|stadion\w*|nabavk\w*|saobracajnic\w*)\b/], ['generalstab-cultural-status-trial', /\b(generalstab\w*|kusner\w*|kushner\w*)\b/], ['krusevac-gasic-family-contracts', /\bgasic\w*\b/, /\b(krusev\w*|firm\w*|porodic\w*|ugovor\w*|zen[aeiu]|sin\w*)\b/], ['belgrade-gsp-tram-procurement-2023-2025', /\btramvaj\w*\b/],
+      ['belgrade-airport-concession-disclosure', /\b(vansi\w*|vinci\w*|vinc\w*)\b/], ['belgrade-airport-concession-disclosure', /\baerodrom\w*\b/, /\b(koncesij\w*|francuz\w*|beograd\w*|bg|tesl\w*)\b/], ['telekom-premier-league-rights-2021', /\b(premijer|premier)\b/, /\blig\w*\b/], ['saric-cocaine-conviction', /\bsaric\w*\b/, /\b(kokain\w*|ton\w*|osudj\w*|robij\w*)\b/], ['brus-jelicic-lukic-proceeding', /\b(marij\w* lukic|jutk\w*)\b/],
+      ['belgrade-budapest-railway-chinese-financing', /\bprug\w*\b/, /\bkinesko\b/], ['vucic-pardons-student-attacks-echr', /\bpomilova\w*\b/], ['andrej-vucic-asomakum-identity-and-fictitious-firms', /\bandrej\w*\b/, /\b(firm\w*|asomakum\w*)\b/], ['novi-pazar-bypass-procurement-2021', /\bobilaznic\w*\b/, /\bpazar\w*\b/], ['vrsacki-vinogradi-guan-nan-sale', /\bvinograd\w*\b/], ['mali-children-school-fees-offshore-payments', /\bskolarin\w*\b/],
+      ['smena-vlasti-2026', /\b(vecin\w*|mandatar\w*|nov\w* vlad\w*|novu vladu)\b/], ['alta-banka-license-revocation-2026', /\balta\w*\b/, /\bban\w*\b/], ['djindjic-assassination-zemun-group', /\bdjindjic\w*\b/, /\b(ubi\w*|sudjen\w*|osudj\w*|atentat\w*|zemun\w*)\b/], ['novi-sad-station-canopy-collapse', /\bnadstresni\w*\b/], ['busplus-ticketing-contract', /\bbas ?plus\w*\b/], ['rem-campaign-broadcaster-measures-2026', /\brem\b/, /\b(televizij\w*|kampanj\w*|kazn\w*|mer[aeu])\b/],
+    ];
+    const LEXICON = 'ministar gradonacelnik predsednik predsednica premijer direktor guverner opstina skupstina vlada policije zdravlja prosvete finansija pravde energetike gradjevine poljoprivrede kulture odbrane uhapsen uhapsena uhapsili osudjen osudjena optuzen optuzena optuznica presuda sudjenje istraga tuzilastvo pritvor zatvor kazna ugovor nabavka tender kredit vlasnik novosti poslednje nepoznato sledece rociste koliko kostalo milion milijarda'.split(' ');
+    const distance = (a, b) => { let row = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i += 1) { const next = [i]; for (let j = 1; j <= b.length; j += 1) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); row = next; } return row[b.length]; };
+    let common = null;
+    function lexicon() {
+      if (common) return common;
+      const plainWords = new Set(LEXICON), proper = new Set();
+      for (const c of x.caseList()) { for (const w of [...c.vocab, ...c.rare]) if (!c.proper.has(w)) plainWords.add(w); c.proper.forEach((w) => proper.add(w)); }
+      for (const o of x.offices()) o.w.forEach((w) => plainWords.add(w));
+      common = {plain: [...plainWords].filter((w) => w.length > 3 && !x.isName(w)), proper: [...proper].filter((w) => w.length > 4), offices: new Set(x.offices().flatMap((o) => o.w))};
+      return common;
+    }
+    const memo = (f) => { const m = new Map(); return (w) => { if (!m.has(w)) { if (m.size > 5000) m.clear(); m.set(w, f(w)); } return m.get(w); }; };
+    const inPlain = memo((w) => lexicon().plain.some((v) => sameWord(w, v)));
+    const known = memo((w) => NICKCASE.some(([, ...res]) => res.some((re) => re.test(w))) || STOP.has(w) || FILLER.test(w) || HEAVY.test(w) || /^\d/.test(w) || x.isMonth(w) || x.isTitle(w) || x.isName(w) || x.isPlace(w) || INTENTS.some(([, re]) => re.test(w)) || !!actOf([{w}]) || OWN.test(w) || inPlain(w) || lexicon().proper.some((v) => sameWord(w, v)) || x.entities().some((e) => e.kind !== 'p' && e.aliases.some((a) => a.some((v) => same(w, v)))));
+    /* One wrong letter in a short word, two in a long one, and only when a single known word is that near. Never a personal name. */
+    const mend = memo(mended);
+    function mended(w) {
+      if (w.length < 5 || known(w)) return '';
+      const far = w.length >= 8 ? 2 : 1;
+      let bestD = far + 1, hit = [];
+      for (const v of [...lexicon().plain, ...lexicon().proper.filter((v2) => !x.isName(v2))]) {
+        if (Math.abs(v.length - w.length) > far || v[0] !== w[0] || v.length < 5) continue;
+        const d = distance(w, v);
+        if (d < bestD) { bestD = d; hit = [v]; } else if (d === bestD && !hit.some((h) => sameWord(h, v))) hit.push(v);
+      }
+      return hit.length === 1 && bestD <= far && !(VERB.test(w) && !LEXICON.includes(hit[0])) ? hit[0] : '';
+    }
+    /* A word nobody knows may be a surname from the register: only one that is not there may be left out. */
+    const stranger = async (t) => !known(t.w) && (await x.findRegister([t])).length > 0;
+    const droppable = (w) => !x.isName(w) && !x.isPlace(w) && !HEAVY.test(w) && (FILLER.test(w) || VERB.test(w) || inPlain(w));
+    function reading(question, picks) {
+      const s = x.start(question, picks);
+      s.t = x.rewrite(x.rewrite(s.t, SLANG), SLANG);
+      if (s.t.length > 3 && /^(posle|nakon|dalje|kasnije)$/.test(s.t[s.t.length - 1].w)) s.t.pop();      // „шта је било после": what followed is the state of the case
+      const fixed = [];
+      for (const t of s.t) {
+        const she = /^(.{4,}c)k(a|e|u|om|oj)$/.exec(t.w);      // „Брнабићка"
+        if (she && !known(t.w) && x.isName(she[1])) { t.w = she[1]; continue; }
+        const v = mend(t.w); if (v) { fixed.push(`„${t.raw}" као „${v}"`); t.w = v; } }
+      return {s, fixed, text: phrase(s)};
+    }
+    function intentOf(s, text) {
+      const score = {};
+      for (const [name, re, n] of INTENTS) if (s.t.some((t) => re.test(t.w))) score[name] = Math.max(score[name] || 0, 0) + n;
+      if (/\b(ne zna|ne znamo|nije poznat\w*|nije jasno|ne pise)\b/.test(text)) score.nepoznato = 6;
+      if (/\bkoliko\b/.test(text)) { if (/\b(plati\w*|placen\w*|kredit\w*|dobi\w*|dal[aoi]|dao|potros\w*)\b/.test(text)) score.novac = (score.novac || 0) + 1; if (score.novac) score.novac += 3; else if (/\b(godin\w*|mesec\w*|zatvor\w*|dobi\w*)\b/.test(text)) score.kazna = 5; else if (/\b(poginu\w*|mrtv\w*|zrta\w*|strada\w*|uhapsen\w*|osumnjic\w*)\b/.test(text)) score.novac = 5; else score.broj = 6; }
+      if (/\bkoliko\b/.test(text) && /\b(godin\w*|zatvor\w*|robij\w*)\b/.test(text)) score.kazna = 9;
+      if (/\bkad\w*\b/.test(text) && /\b(sudjenj\w*|rocist\w*)\b/.test(text) && /\b(sledec\w*|naredn\w*|opet|nastav\w*|zakazan\w*)\b/.test(text)) score.sledece = 7;
+      if (/^(a )?(ko|kome|koga|kom)\b/.test(text) && !score.ishod && !score.vlasnik && !score.ucesnici && actOf(s.t)) score.radnja = 4;
+      if (score.novac && !/\b(koliko|iznos|cena|cenu)\b/.test(text) && /\b(ko|kome|koga|kako|zasto)\b/.test(text)) delete score.novac;      // „коме иду паре" is not „колико"
+      if (/\b(kako|gde)\b/.test(text) && !Object.keys(score).some((k) => k !== 'stanje')) score.broj = 1.5;
+      const list = Object.entries(score).sort((a, b) => b[1] - a[1]);
+      return list.length ? list[0][0] : 'stanje';
+    }
+    /* The case meant by the words, or null. {c, dropped} or {list} when a few cases of the same subject remain. */
+    function looseCase(s, text) {
+      const near = (w) => FILLER.test(w) || STOP.has(w) || INTENTS.some(([, re]) => re.test(w)) || x.isTitle(w) || /^\d/.test(w);
+      const content = s.t.filter((t) => !near(t.w));
+      const nick = NICKCASE.find(([, ...res]) => res.every((re) => re.test(text))), hitNick = nick && x.caseList().find((c) => c.id === nick[0]);
+      const all = content.length ? x.scoreCases(content) : [];
+      const left = (c, except) => content.filter((t) => !c.vocab.some((v) => !STOP.has(v) && sameWord(t.w, v)) && !c.wide.some((v) => !STOP.has(v) && sameWord(t.w, v)) && !c.rare.some((v) => sameWord(t.w, v)) && !(except || []).some((re) => re.test(t.w)));
+      if (hitNick) return {c: hitNick, dropped: left(hitNick, nick.slice(1)), nick: true};
+      const act = actOf(content), core = all.filter((r) => r.sharp || (r.firm && r.hit.length > 1));
+      if (!core.length) return null;
+      // „новинар", „град" stand in many titles and point to none of them; „Никола Тесла" is a person, not the airport named after him
+      const inTitles = (w) => x.caseList().filter((c) => c.vocab.some((v) => !STOP.has(v) && sameWord(w, v))).length;
+      const top = core[0], pointed = (r) => r.hit.some((t) => r.c.proper.size && [...r.c.proper].some((v) => sameWord(t.w, v)) && inTitles(t.w) < 6) || r.slip.length;
+      const people = x.findActors(copy(s), {people: true, others: false});
+      if (!pointed(top) || (!people.length && top.hit.length > 1 && top.hit.every((t, i, all1) => x.isName(t.w) || (all1[i - 1] && x.isName(all1[i - 1].w)) || (all1[i + 1] && x.isName(all1[i + 1].w))))) return null;
+      const rivals = core.filter((r) => r !== top && r.core * 1.25 >= top.core && r.hit.length >= top.hit.length);
+      const drop = top.missing.filter((t) => !(act && act.tok === t));
+      if (!rivals.length) return {c: top.c, dropped: [...drop, ...top.soft]};
+      // every case with all these words in its title, or none: „о томе су два предмета" must be the whole truth
+      const words1 = top.hit.map((t) => t.w), whole = x.caseList().filter((c) => words1.every((w) => c.vocab.some((v) => sameWord(w, v)))), body = x.findActors(copy(s), {people: true, others: true});
+      return whole.length > 1 && whole.length < 4 && [top, ...rivals].every((r) => whole.includes(r.c)) && !body.some((f) => f.span.some((v) => words1.includes(v.w))) ? {list: whole, dropped: drop} : null;
+    }
+    async function oneCase(s, c, intent, text, own) {
+      const go = async (kind, canon) => { const sub = x.start(canon, s.picks); sub.whole = c; return kind(Object.assign(copy(sub), {how: [], notes: []}), phrase(sub)); };
+      const raw = s.t.filter((t) => !FILLER.test(t.w)).map((t) => t.w), rest = raw.join(' '), act = actOf(s.t), told1 = act && act.tok.w;
+      if (intent === 'nepoznato') return go(unknown, `sta se ne zna ${rest}`);
+      if (intent === 'sledece') return go(ahead, `kad je sledece rociste ${rest}`);
+      if (intent === 'kazna') return go(money, `kolika je kazna ${raw.filter((w) => !/^koliko$/.test(w)).join(' ')}`);
+      if (intent === 'novac' && /\bdobi\w*\b/.test(text) && !/\b(novca|novac|par[ae]|evra|dinara)\b/.test(text)) { const a = await go(money, `kolika je kazna ${raw.filter((w) => !/^(koliko|dobi\w*)$/.test(w)).join(' ')}`); if (a && a.status === 'odgovor' && a.type === 'krivica') return a; }
+      if (intent === 'novac') return go(money, `koliko ${raw.filter((w) => !/^koliko$/.test(w)).join(' ')}${MONEY_ASK.test(text) ? '' : ' kostalo'}`);
+      if (intent === 'zasto') return go(why, `zasto je ${told1 && WHY_ACTS.test(told1) ? '' : 'osumnjicen '}${raw.filter((w) => w !== 'zasto').join(' ')}`);
+      if (intent === 'kad' && told1) return go(when, `kad je ${raw.filter((w) => !/^kada?$/.test(w)).join(' ')}`);
+      if (intent === 'radnja') return go(whoDid, `ko je ${raw.filter((w) => w !== 'ko').join(' ')}`);
+      if (intent === 'ucesnici') { const {body} = await lines(c); return body ? go(people, `ko je umesan ${words(c.title).join(' ')}`) : null; }
+      if (intent === 'ishod' || intent === 'stanje') return x.answerCase(own(), c, '', intent === 'ishod');
+      return null;
+    }
+    /* „Ко је осуђен за убиство Ћурувије": two or three cases of one subject are told side by side, so nothing has to be guessed. */
+    async function sideBySide(s, list, guilt) {
+      const records = [];
+      for (const c of list) { const {st, ev} = await lines(c), last = newest(ev); records.push(st.rec); if (last) records.push(last.rec); }
+      const lead = `${guilt ? 'Сајт не утврђује кривицу. ' : ''}О томе су ${count(list.length, 'предмет', 'предмета', 'предмета')}. ${list.map((c) => `„${c.title}": ${c.status.replace(/[.\s]+$/, '')}${c.asOf ? ` (стање на дан ${showDate(c.asOf)})` : ''}`).join('. ')}.`.replace(/\.\)\./g, '.).');
+      s.how.push(`Предмети: ${list.map((c) => c.title).join('; ')}`);
+      return x.answer(s, 'predmet', 'odgovor', lead, {lead, records, total: records.length, gaps: ['Оптужница, истрага и притвор нису пресуда. Првостепена пресуда није коначна.', 'Стање важи за дан који је уписан.'], links: list.map((c) => ({text: `Предмет: ${c.title}`, href: x.caseHref(c.id)})), key: {cases: list.map((c) => c.id)}});
+    }
+    /* A title or the name of a body, a time or an event, and before or after whom: put into the one order that the strict reader knows. */
+    async function looseOffice(s, text, tell, which) {
+      const T = s.t.map((t) => Object.assign({}, t)), BODY = [[/^(polici\w*|mup\w*)$/, 'ministar policije'], [/^(bia|bie|biu)$/, 'direktor bia'], [/^(skupstin\w*|parlament\w*)$/, 'predsednik skupstine'], [/^(vlad[aeiu]|vladom)$/, 'premijer']];
+      const has1 = T.some((t) => x.isTitle(t.w)), led = /\b(vodi\w*|celu|sef\w*|drzi|drzao|bio|posle|pre|glavn\w*|celnik\w*|ko)\b/.test(text), body = !has1 && led && BODY.find(([re]) => T.some((t) => re.test(t.w)));
+      if (!has1 && !body || T.some((t) => HEAVY.test(t.w) && !/^(pre|posle|nakon|poslednj\w*|vise)$/.test(t.w) && !(body && /^sef(a|u|om|ic\w)?$/.test(t.w)))) return null;
+      // the event clause stays whole: „кад је пала надстрешница"
+      const k = T.findIndex((t, i) => /^(kad|kada|tokom)$/.test(t.w) || (/^(vreme|trenutku|doba|vremenu)$/.test(t.w) && i > 0));
+      let clause = [], head = T;
+      if (k >= 0 && !/^(od|do)$/.test(T[k - 1]?.w || '')) {
+        const stop = T.findIndex((t, i) => i > k && (/^(ko|koji|koja)$/.test(t.w) || x.isTitle(t.w)) && i > k + 1), end = stop > 0 ? stop : T.length;
+        clause = T.slice(k, end); head = [...T.slice(0, /^(u|za)$/.test(T[k - 1]?.w || '') ? k - 1 : k), ...T.slice(end)];
+      }
+      const event = clause.length && clause.some((t) => /^savamal/.test(t.w)) && !actOf(clause) ? 'kad je bilo rusenje savamala' : '';
+      const day = {t: head.map((t) => Object.assign({}, t, {used: false})), q: s.q, picks: {}, how: [], notes: []}, time = x.readTime(day), when1 = day.t.filter((t) => t.used).map((t) => t.w).join(' ');
+      const free = day.t.filter((t) => !t.used), side = free.findIndex((t) => /^(pre|posle|nakon)$/.test(t.w));
+      const title = has1 ? free.filter((t) => x.isTitle(t.w)) : [];
+      if (has1 && !title.length || title.length > 1) return null;
+      const off = lexicon().offices, inOffice = (t) => !x.isTitle(t.w) && !(STOP.has(t.w) && !/^srbij/.test(t.w)) && ([...off].some((v) => v.length > 2 && sameWord(t.w, v)) || x.isPlace(t.w)), after = side >= 0 ? free.slice(side + 1) : [];
+      const who = after.filter((t) => x.isName(t.w) && !inOffice(t)), named = free.filter((t) => !after.includes(t) && x.isName(t.w) && !inOffice(t));
+      const parts = free.filter((t) => !who.includes(t) && inOffice(t) && !/^(ministarstv\w*)$/.test(t.w) && !(body && body[0].test(t.w)));
+      const gone = free.filter((t) => ![...title, ...who, ...named, ...parts].includes(t) && t !== free[side] && !(body && body[0].test(t.w)) && !STOP.has(t.w));
+      gone.filter((t) => !droppable(t.w) && !HEAVY.test(t.w) && !/^(kad|kada|otkad|dokad|celu|vlasti|vodio|vodila|vodi|drzao|drzi|glavn\w*|celnik\w*|sef\w*)$/.test(t.w)).forEach((t) => { gone.splice(gone.indexOf(t), 1); named.push(t); });      // perhaps the holder's own name: checked against the answer below
+      // a noun that is not chatter („казна", „остavка") may be the very thing asked, so the holder alone would not be an answer
+      const idle = (w) => FILLER.test(w) || (VERB.test(w) && !inPlain(w) && !actOf([{w}]) && !INTENTS.some(([, re]) => re.test(w)));
+      if (!gone.every((t) => idle(t.w) || /^(kad|kada|otkad|dokad|celu|vlasti|vodio|vodila|vodi|drzao|drzi|glavn\w*|celnik\w*|sef\w*)$/.test(t.w)) || side >= 0 && !who.length || side >= 0 && (clause.length || time)) return null;
+      const was = clause.length || time || side >= 0 || /\b(bio|bila|bile|bili|vodio|vodila|drzao)\b/.test(text) ? 'je bio' : 'je';
+      if (which) { if (parts.length || !clause.length) return null; }      // „председник" with a day or an event is the head of state, and the answer says so
+      const role = which ? 'predsednik republike' : body ? body[1] : `${title[0].w} ${parts.map((t) => t.w).join(' ')}`, tail = side >= 0 ? `${free[side].w} ${who.map((t) => t.w).join(' ')}` : clause.length ? event || clause.map((t) => t.w).join(' ') : when1;
+      const canon = `ko ${was} ${role} ${tail}`.replace(/ +/g, ' ').trim();
+      let a = await x.again(canon, s.picks);
+      // „ко је гувернер и од кад": the term on record may be the third in a row, so the whole time in the office is told
+      if (a.type === 'funkcija' && a.status === 'odgovor' && !named.length && (a.key.names || []).length === 1 && /\b(od kad|od kada|otkad)\b/.test(text)) {
+        const b = await x.again(`koliko dugo je ${a.key.names[0]} ${role}`, s.picks);
+        if (b.status !== 'odgovor') return null;
+        a = b;
+        return tell(a, gone.filter((t) => !/^(kad|kada|otkad)$/.test(t.w)), canon);
+      }
+      if (a.type !== 'funkcija' || !(a.status === 'odgovor' || a.status === 'izbor')) return null;
+      // „откад је Мацут премијер": the holder named in the question must be the one the record gives
+      if (named.length && !(a.status === 'odgovor' && (a.key.names || []).some((n) => named.every((t) => words(n).some((w) => same(t.w, w)))))) return null;
+      if (which && a.status === 'odgovor') a.note = `„Председник" је прочитано као председник Републике. ${a.note || ''}`.trim();
+      return tell(a, gone, canon);
+    }
+    async function loosely(question, picks, prior) {
+      if (/^(tisina|privatno|procena|predugo|prazno|samo-ime)$/.test(prior.type)) return null;
+      if (Object.keys(picks || {}).length) return null;
+      const R = reading(question, picks), {s, fixed} = R, text = R.text;
+      if (!s.t.length || s.t.length > 22 || x.opinionOrPrivate({t: s.t.filter((t) => !/^(zasto|sin|sina|zena|zene|ce)$/.test(t.w))})) return null;
+      // namesakes and offices: the reader chooses. Only a case named by other words may still be told
+      const doubt = prior.status === 'izbor' && prior.type !== 'predmet' && !/^Не знам шта значи/.test(prior.sentence), which = /^Председника има више/.test(prior.sentence);
+      const intent = intentOf(s, text);
+      const tell = (a, dropped, canon) => {
+        const list = (dropped || []).filter((t) => !FILLER.test(t.w) && !STOP.has(t.w) && !/^(kad|kada|otkad|dokad|posto)$/.test(t.w) && !(a.type !== 'predmet' && a.type !== 'funkcija' && INTENTS.some(([, re]) => re.test(t.w))));
+        a.q = question;
+        if (canon) a.how.unshift(`Питање је прочитано као: „${canon}"`);
+        if (fixed.length) a.how.unshift(`Прочитано ${fixed.join(', ')}`);
+        const told2 = list.length ? `Из питања нису узете у обзир речи: ${x.quoted(list)}.` : '';
+        if (told2 || fixed.length) a.note = [a.note, fixed.length ? `Прочитано ${fixed.join(', ')}.` : '', told2].filter(Boolean).join(' ');
+        return a;
+      };
+      const good = (a) => a && (a.status === 'odgovor' || a.status === 'nema');
+      const office = doubt && !which ? null : await looseOffice(s, text, tell, which);
+      if (office) return office;
+      // the same question without the chatter
+      const kept = s.t.filter((t) => !FILLER.test(t.w) || /^(ko|kad|kada|sta|gde|zasto|koliko|je|su|li|se|ne|u|na|za|o|od|do|sa|i|iz|funkcij\w*|pozicij\w*)$/.test(t.w)), bare = kept.map((t) => t.w).join(' ');
+      if (doubt && which) return null;
+      if (!doubt && bare !== phrase(x.start(question, picks)) && kept.some((t) => !STOP.has(t.w))) {
+        const a = await x.again(bare, picks);
+        if (good(a) && a.status === 'odgovor') return tell(a, [], bare);
+      }
+      if (/\b(19|20)\d\d\b/.test(text) ) return null;
+      const titled = s.t.some((t) => x.isTitle(t.w)), asksHolder = titled && /\bko\b/.test(text);
+      const own = () => { const r = x.start(question, picks); r.how = []; return r; };
+      const topic1 = looseCase(s, text), people1 = x.findActors(copy(s), {people: true, others: false});
+      const alien = (c, t) => !(c && people1.some((f) => f.span.some((v) => v.at === t.at) && f.ents.some((e) => c.people.some(([n]) => n === e.i)))) && !droppable(t.w);
+      // a word nobody knows beside a surname may be the first name of somebody else
+      const beside1 = (t) => { const i = s.t.findIndex((v) => v.at === t.at); return !known(t.w) && [s.t[i - 1], s.t[i + 1]].some((v) => v && x.isName(v.w)); };
+      const clean = async (c, list) => { for (const t of list) if (alien(c, t) && (beside1(t) || x.isName(t.w) || x.isPlace(t.w) || HEAVY.test(t.w) || await stranger(t))) return false; return true; };
+      // two people of that surname: the case must be named by some other word, and the surname must belong to it
+      const telling = topic1 && topic1.c && s.t.some((t) => t.w.length > 4 && !x.isName(t.w) && !STOP.has(t.w) && !FILLER.test(t.w) && !actOf([t]) && !INTENTS.some(([, re]) => re.test(t.w)) && topic1.c.vocab.some((v) => sameWord(t.w, v) || v.slice(0, 7) === t.w.slice(0, 7)));
+      const settled = topic1 && topic1.c && (!doubt || (prior.type !== 'krivica' && telling && topic1.nick && x.findActors(copy(s), {people: true, others: false}).every((f) => f.ents.some((e) => topic1.c.people.some(([n]) => n === e.i) || topic1.c.vocab.includes(e.n[e.n.length - 1])))));
+      if (settled && !asksHolder && await clean(topic1.c, topic1.dropped)) {
+        const c = topic1.c, extra = topic1.dropped.filter((t) => !FILLER.test(t.w));
+        // a bare list of words asks for the case itself; what was left out is named under the answer
+        const listed = !/\b(ko|kad|kada|gde|kako|kojim?|koliko|zasto|sta (?!je sa|sa|je bilo))\b/.test(text) && !extra.some((t) => VERB.test(t.w) && !inPlain(t.w)) && extra.length < 3;
+        if (intent === 'stanje' && extra.length && !listed) {
+          // something particular is asked: the line that holds those words, or an overview that says it is only that
+          const rows = await find({c}, (l) => !l.ahead && extra.every((t) => words(l.text).some((w) => sameWord(t.w, w))), extra), line = newest(rows) || rows[0];
+          if (line && (extra.length > 1 || rows.length === 1)) return tell(told(own(), 'predmet', line, rows, {how: `Реченица из записа која садржи ${x.quoted(extra)}`}), []);
+          if (!people1.length || doubt) return prior.status === 'pregled' ? null : tell(await x.answerCase(own(), c, 'На то питање немам одговор у записима.'), extra);
+        }
+        const own1 = people1.length === 1 && people1[0].ents.length === 1 && !people1[0].partial && c.people.some(([n]) => n === people1[0].ents[0].i) ? people1[0].ents[0] : null;
+        if (own1 && intent === 'ishod' && !/\b(ubi\w*|ubistv\w*)\b/.test(text)) return tell(await x.answerCasesOf(own(), own1, true), topic1.dropped);
+        const a = intent === 'stanje' && extra.length && !listed ? null : await oneCase(s, c, intent, text, own);
+        if (good(a)) return tell(a, topic1.dropped);
+        if (prior.status !== 'pregled' && !doubt && !people1.length) return tell(await x.answerCase(own(), c, 'На то питање немам одговор у записима.'), topic1.dropped);
+      } else if (doubt) return null;
+      else if (topic1 && topic1.list && topic1.dropped.length && !topic1.dropped.some((t) => alien(null, t))) {
+        // „шта је рекао Европски суд о Савамали": one line of those cases holds all the other words
+        const extra = topic1.dropped.filter((t) => !FILLER.test(t.w) && !(VERB.test(t.w) && !inPlain(t.w))), rows = extra.length > 1 ? await find({near: topic1.list}, (l) => !l.ahead && extra.every((t) => words(l.text).some((w) => sameWord(t.w, w))), extra) : [], line = newest(rows) || rows[0];
+        if (line) return tell(told(own(), 'predmet', line, rows, {how: `Реченица из записа која садржи ${x.quoted(extra)}`}), topic1.dropped.filter((t) => !extra.includes(t)));
+        if (/^(ishod|stanje)$/.test(intent) && extra.every((t) => VERB.test(t.w)) && s.t.length > 2) return tell(await sideBySide(own(), topic1.list, intent === 'ishod'), topic1.dropped);
+      }
+      else if (topic1 && topic1.list && /^(ishod|stanje)$/.test(intent) && /\b(ko|sta|je|su|dokle|ima|novosti)\b/.test(text) && s.t.length > 2 && !topic1.dropped.some((t) => alien(null, t))) return tell(await sideBySide(own(), topic1.list, intent === 'ishod'), topic1.dropped);
+      // a person and nothing more: who it is, the offices, the cases
+      if (people1.length === 1 && people1[0].ents.length === 1 && !people1[0].partial) {
+        const e = people1[0].ents[0], span = people1[0].span.map((t) => t.at), left = s.t.filter((t) => !span.includes(t.at) && !STOP.has(t.w) && !FILLER.test(t.w) && !(/^(ishod|stanje)$/.test(intent) && INTENTS.some(([n, re]) => n === intent && re.test(t.w))));
+        if (titled && /\b(kad|kada|otkad|dokad)\b/.test(text) && left.every((t) => x.isTitle(t.w) || droppable(t.w) || /^(kad|kada|otkad|dokad)$/.test(t.w))) { const a = await x.again(`od kad je ${e.name} ${left.find((t) => x.isTitle(t.w)).w}`, picks); if (good(a)) return tell(a, []); const b = await x.again(`funkcije ${e.name}`, picks); if (good(b)) return tell(b, []); }
+        const beside = left.filter((t) => Math.abs(s.t.findIndex((v) => v.at === t.at) - s.t.findIndex((v) => v.at === span[0])) <= 1 && !droppable(t.w));
+        if (beside.length || left.some((t) => x.isName(t.w))) return null;
+        if (/\b(funkcij\w*|mest[ou]|pozicij\w*|radi\w*|gde je|dokad|otkad)\b/.test(text) && left.every((t) => droppable(t.w) || /^(pre|posle|nakon|toga)$/.test(t.w) || (known(t.w) && !x.isName(t.w) && !x.isPlace(t.w) && !HEAVY.test(t.w)))) {
+          const a = await x.again(`funkcije ${e.name}`, picks);
+          if (good(a)) return tell(a, left);
+        }
+        if (/\b(zatvor\w*|pritvor\w*)\b/.test(text) && left.every((t) => /^(zatvor\w*|pritvor\w*)$/.test(t.w) || droppable(t.w))) { const a = await x.again(`da li je ${e.name} u pritvoru`, picks); return tell(good(a) ? a : await x.answerCasesOf(own(), e, true), []); }
+        if (intent === 'kazna' || (intent === 'novac' && /\bdobi\w*\b/.test(text))) { const rest = left.filter((t) => !/^(kazn\w*|koju|kolik\w*|koliko|dobi\w*|godin\w*|robij\w*|zatvor\w*)$/.test(t.w)); if (!rest.length) { const a = await x.again(`kolika je kazna ${e.name}`, picks); if (good(a)) return tell(a, []); } }
+        if (!left.length && intent === 'ishod') return tell(await x.answerCasesOf(own(), e, true), left);
+        if (!left.length && intent === 'stanje') return tell(await x.answerWho(own(), {actor: e}), left);
+        // a line of the person's own cases that holds every remaining word
+        const need = left.filter((t) => !INTENTS.some(([, re]) => re.test(t.w)) && !(VERB.test(t.w) && !inPlain(t.w)));
+        if (need.length && /^(stanje|ishod|kad|zasto)$/.test(intent)) {
+          const rows = await find({e, list: x.casesOf(e)}, (l) => !l.ahead && need.every((t) => words(l.text).some((w) => sameWord(t.w, w))) && need.some((t) => close(e, new RegExp(`^${t.w.slice(0, Math.max(4, t.w.length - 2))}`), l.text)), need, {state: false});
+          const line = newest(rows) || rows[0];
+          if (line) return tell(told(own(), 'krivica', line, rows, {note: CARE, how: `Реченица из записа о особи ${e.name} која садржи речи из питања`}), left.filter((t) => !need.includes(t)));
+        }
+      }
+      return null;
+    }
+
     async function offers(question, a) {
       const s = x.start(question, {}), list = s.t.filter((t) => !STOP.has(t.w) && t.w.length > 2), out = [];
       const add = (text, q) => { if (out.length < 3 && q !== question && !out.some((o) => o.q === q)) out.push({text, q}); };
@@ -627,6 +914,6 @@
       if (c) return `${plain || 'докле је стигао'} „${c.title}"`;
       return '';
     }
-    return {ask, rescue, offers, follow};
+    return {ask, rescue, offers, follow, loosely};
   };
 });

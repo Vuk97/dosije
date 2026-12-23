@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 26365,
+ "files": 26366,
  "sharePages": 5184,
  "casePages": 176,
  "subjectPages": 3562,
@@ -33,8 +33,8 @@
   "linked": 12,
   "kept": 3004
  },
- "pitajFiles": 79,
- "pitajBytes": 4137236,
+ "pitajFiles": 80,
+ "pitajBytes": 4210304,
  "mediaFrequencyFiles": 2,
  "mediaLensFiles": 2,
  "corpusCoverageFiles": 1,
@@ -51,7 +51,7 @@
  "novacBytes": 1496969,
  "traziFiles": 6,
  "traziBytes": 399154,
- "copiedMB": 772.0,
+ "copiedMB": 772.1,
  "totalMB": 953.5,
  "paths": [
   "accessibility.css",
@@ -19431,6 +19431,7 @@
   "people-filter.js",
   "pismo.js",
   "pitaj-data/funkcije.json",
+  "pitaj-data/imenjaci.json",
   "pitaj-data/izbori.json",
   "pitaj-data/konkursi.json",
   "pitaj-data/lica-a.json",
