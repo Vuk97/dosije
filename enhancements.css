@@ -272,6 +272,9 @@
   .story-scenes{grid-template-columns:1fr}
   .story-head-side{align-items:flex-start}
 }
+@media(max-width:560px){
+  #war-map.wm-full .wm-full-close{width:40px;height:40px}
+}
 @media(prefers-reduced-motion:reduce){
   .home-map-canvas *{transition:none!important;animation:none!important}
 }
@@ -534,7 +537,7 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .qnav-panel a:hover,.qnav-panel a:focus-visible,.qnav-panel a[aria-current="page"]{border-color:#e2b04a;background:#ffffff0d}
 .qnav-panel strong{font-size:15px}
 .qnav-panel span{font-size:13px;opacity:.75;line-height:1.35}
-@media (max-width:760px){.qnav-spacer{display:none}.qnav-panel{left:.5rem;right:.5rem}.qnav>a,.qnav>button,.qnav-group>summary{padding:.55rem .5rem;font-size:12px}}
+@media (max-width:760px){.qnav-spacer{display:none}.qnav-panel{left:.5rem;right:.5rem}.qnav>a,.qnav>button,.qnav-group>summary{padding:.55rem .5rem;font-size:12px;min-height:40px;min-width:40px}.qnav-group>summary span{font-size:12px}.qnav-panel a{min-height:40px;min-width:40px}}
 
 /* Године моћи (#/godine) */
 .years-ribbon{display:flex;gap:2px;align-items:flex-end;overflow-x:auto;padding:.5rem 0 .75rem;min-height:96px;border-bottom:1px solid rgba(127,127,127,.3);margin-bottom:.5rem}
@@ -738,3 +741,18 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .action-jump a{padding:.6rem .9rem;min-height:40px;box-sizing:border-box;border:1px solid currentColor;border-radius:3px;color:#dcebd8;background:#16342f;text-decoration:none;font-weight:600}
 .action-jump a:hover{background:#21483f}
 .action-jump a:focus-visible{outline:3px solid #f0c96a;outline-offset:2px}
+
+/* Submitted search page only: preserve desktop and modal Find. */
+@media(max-width:560px){
+  #search-page-form #search-page-input{font-size:14px;min-height:40px}
+  #main:has(#search-page-form) .search-filter a{font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+  #main:has(#search-page-form) .ranked-search .search-result small,
+  #main:has(#search-page-form) .public-navigation-search-result small,
+  #main:has(#search-page-form) .ranked-search .search-section-title,
+  #main:has(#search-page-form) .search-notice{font-size:14px}
+}
+
+/* Municipal dossier detail: source/date annotations stay readable at 360px. */
+@media(max-width:560px){
+  #main [data-opstina-dosije] > section[aria-label="Досије општине"] small{font-size:14px}
+}

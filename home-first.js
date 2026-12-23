@@ -7,11 +7,17 @@
   const container = document.getElementById('app');
   const isHome = () => !location.hash || location.hash === '#' || location.hash === '#/';
   let appPromise;
+  let lightAssets = [];
   let searchRequested = false;
 
   const hex = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
   const entryRoute = () => location.hash.match(/^#\/((?:slucaj|subjekt|osoba)\/[a-zA-Z0-9][a-zA-Z0-9._~-]*)$/)?.[1];
-  const hasWorkbench = () => localStorage.getItem('dosije.workspace.v1');
+  // A stored choice of script alone is not a workbench: nothing saved can be missing from a slice.
+  const hasWorkbench = () => {
+    const raw = localStorage.getItem('dosije.workspace.v1');
+    try { const value = JSON.parse(raw); return !!raw && !(value.version === 1 && value.saved.length === 0 && value.drafts.length === 0); }
+    catch { return !!raw; }
+  };
   const count = value => Number.isSafeInteger(value) && value >= 0;
   const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const immutable = path => typeof path === 'string' && /^route-slices\/([a-f0-9]{64})\.json(?:\.gz)?$/.exec(path);
@@ -103,8 +109,17 @@
         return load(true);
       }
     }
+    const light = !route && window.DOSIJE_LIGHT, snapshot = light && await light.snapshot(location.hash);
+    if (snapshot) {
+      window.DOSIJE_DATA = snapshot.data;
+      window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
+      light.postpone(lightAssets);
+      return load(true);
+    }
     return load(false);
   }
+
+  if (window.DOSIJE_LIGHT) window.DOSIJE_LIGHT.record = initialRouteSnapshot;
 
   function restoreHomePreviewStyles() {
     const placeholders = [...document.head.querySelectorAll('template[data-home-preview-style]')];
@@ -123,6 +138,7 @@
     // Dynamic classic scripts default to async. Setting async=false before insertion
     // preserves dependency order while letting browsers fetch the files in parallel.
     const assets = [...scripts.content.querySelectorAll('script[src]')];
+    lightAssets = assets;
     const load = scoped => Promise.all(assets.filter(inert=>!scoped || !/^(data-core|data-relations)\.js$/.test(inert.getAttribute('src'))).map(inert => new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.async = false;

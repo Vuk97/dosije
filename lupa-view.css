@@ -75,3 +75,8 @@
 .lupa-bar nav a { display: inline-flex; align-items: center; min-height: 40px; }
 .lupa-bar nav a[aria-current="page"] { color: #f1c77f; text-decoration: underline; text-underline-offset: .3em; }
 @media (max-width: 640px) { .lupa-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .lupa-bar nav a { flex: none; white-space: nowrap; } }
+
+@media (max-width: 560px) {
+  .lupa-facts dt,
+  .lupa-card-levels dt { font-size: .875rem; }
+}

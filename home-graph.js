@@ -17,7 +17,7 @@
   const LIST_LINKS = { people:['#/ljudi','Све особе у бази'], media:['#/mediji','Медији и утицај'], 'media-sector':['#/mediji','Медији и утицај'] };
   let cache = null, waiting = false;
   const isHome = () => HOME_HASHES.includes(location.hash);
-  const ready = () => !!(window.DOSIJE_DATA && Array.isArray(window.DOSIJE_DATA.entities) && window.DOSIJE_TERRITORIES);
+  const ready = () => !window.DOSIJE_ROUTE_SLICE?.light && !!(window.DOSIJE_DATA && Array.isArray(window.DOSIJE_DATA.entities) && window.DOSIJE_TERRITORIES);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const plural = (n, f) => n % 10 === 1 && n % 100 !== 11 ? f[0] : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? f[1] : f[2];
   const osoba = n => plural(n, ['особа','особе','особа']);

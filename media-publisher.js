@@ -46,12 +46,13 @@
     return {months,findings,comparison,monthsWithPeers};
   }
 
+  const exactName=(id,name)=>'<span translate="no" data-exact-source-id="'+esc(key(id)?id:'')+'">'+esc(name)+'</span>';
   const link=id=>`#/mediji/${encodeURIComponent(id)}`;
   function roster(snapshot, ownership=[]) {
     const names = new Map(ownership.filter(e=>key(e.id)).map(e=>[e.id,e.name]));
     if(snapshot?.scope===scope)for(const [id,name] of Object.entries(snapshot.publishers||{}))if(key(id)&&!names.has(id))names.set(id,name);
     const entries=[...names].sort((a,b)=>String(a[1]).localeCompare(String(b[1]),'sr'));
-    return entries.length?`<details class="media-index"><summary>Досијеи медија</summary><ul class="publisher-directory">${entries.map(([id,name])=>`<li><a href="${link(id)}">${esc(name)}</a></li>`).join('')}</ul></details>`:'';
+    return entries.length?`<details class="media-index"><summary>Досијеи медија</summary><ul class="publisher-directory">${entries.map(([id,name])=>`<li><a href="${link(id)}">${exactName(id,name)}</a></li>`).join('')}</ul></details>`:'';
   }
   function render(id,{snapshot,frequency,frequencyView,ownership=[],cases,entities,archiveEnabled=false}={}) {
     const owner=ownership.find(row=>row.id===id);
@@ -63,19 +64,19 @@
       try {
         const url=new URL(source?.url);
         if(!['https:','http:'].includes(url.protocol)||url.username||url.password)return '';
-        return `<a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${esc(source.publisher||source.title||'Извор')} ↗</a>`;
+        return `<a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${source.publisher||source.title?exactName(source.id,source.publisher||source.title):'Извор'} ↗</a>`;
       } catch {return '';}
     };
     const ownershipRows=(owner?.chains||[]).flatMap(chain=>chain.steps.map(step=>{
       const cited=(step.sources||[]).map(src).filter(Boolean);
-      return cited.length&&step.ownerName&&step.toName?`<li>${esc(step.ownerName)} → ${esc(step.toName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
+      return cited.length&&step.ownerName&&step.toName?`<li>${exactName(step.ownerId,step.ownerName)} → ${exactName(step.toId,step.toName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
     })).filter(Boolean);
     const coverage=data?.months.size?`<p>${data.months.size} месеци са датираним чланцима у обрађеном узорку; остали месеци су непознати.</p><details><summary>Чланци у узорку по месецима</summary>${archiveEnabled?'<p>Јавна архива је засебан избор и не мора обухватити све чланке у обрађеном узорку.</p>':''}<ul>${[...data.months].sort(([a],[b])=>b.localeCompare(a)).map(([month,total])=>`<li>${esc(month)} · ${fmt.format(total)}${archiveEnabled?` · <a data-publisher-month-archive href="#/arhiva?medij=${encodeURIComponent(id)}&amp;mesec=${encodeURIComponent(month)}">Јавна архива: ${esc(month)}</a>`:''}</li>`).join('')}</ul></details>`:'<p>Број обрађених чланака по месецу није доступан за овај медиј у овом издању.</p>';
     const frequencyMonths=data?.months.size&&frequencyView?.publisherRows?[...data.months.keys()].sort().reverse().map(month=>{
       const result=frequencyView.publisherRows(id,month,frequency);
       if(!result)return '';
       const rows=result.rows.filter(row=>entities?.get(row.actorId)?.name).map(row=>
-        `<li>${esc(entities.get(row.actorId).name)} · ${fmt.format(row.mentions)} / ${fmt.format(result.total)} (${fmt.format(100*row.mentions/result.total)}%)</li>`);
+        `<li>${['company','media','platform','institution'].includes(entities.get(row.actorId).type)?exactName(row.actorId,entities.get(row.actorId).name):esc(entities.get(row.actorId).name)} · ${fmt.format(row.mentions)} / ${fmt.format(result.total)} (${fmt.format(100*row.mentions/result.total)}%)</li>`);
       return `<details><summary>${esc(month)} · ${fmt.format(result.total)} чланака</summary>${rows.length?`<ul>${rows.join('')}</ul>`:'<p>Нема препознатих помена у овом узорку.</p>'}</details>`;
     }).join(''):'';
     const caseTitle=caseId=>cases?.get(caseId)?.title||'';
@@ -83,8 +84,8 @@
     const linked=[...(data?.findings||[])].filter(([c])=>caseTitle(c)).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
     const positives=linked.map(([c,count])=>`<li>${caseLink(c)} · ${fmt.format(count)} повезаних чланака</li>`);
     const relative=[...(data?.comparison||[])].filter(([c])=>caseTitle(c)).sort((a,b)=>a[0].localeCompare(b[0])).map(([c,months])=>
-      `<li>${caseLink(c)}<ul>${[...months].sort(([a],[b])=>b.localeCompare(a)).map(([month,{total,peers}])=>`<li>${esc(month)}: нема повезаног извора у узорку; ${fmt.format(total)} чланака по медију · ${peers.map(peer=>`<a href="${link(peer.id)}">${esc(snapshot.publishers[peer.id]||peer.id)}</a> (${fmt.format(peer.count)})`).join(' · ')}</li>`).join('')}</ul></li>`);
-    return {heading,html:`<p><a href="#/mediji">Сви медији</a>${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Чланци овог медија у архиви</a>`:''}</p>
+      `<li>${caseLink(c)}<ul>${[...months].sort(([a],[b])=>b.localeCompare(a)).map(([month,{total,peers}])=>`<li>${esc(month)}: нема повезаног извора у узорку; ${fmt.format(total)} чланака по медију · ${peers.map(peer=>`<a href="${link(peer.id)}">${snapshot.publishers[peer.id]?exactName(peer.id,snapshot.publishers[peer.id]):esc(peer.id)}</a> (${fmt.format(peer.count)})`).join(' · ')}</li>`).join('')}</ul></li>`);
+    return {heading,headingHtml:exactName(id,heading),html:`<p><a href="#/mediji">Сви медији</a>${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Чланци овог медија у архиви</a>`:''}</p>
       <h2>Власништво према изворима</h2>${ownershipRows.length?`<ul>${[...new Set(ownershipRows)].join('')}</ul>`:'<p>Власничка веза са проверљивим извором није унета за овај идентификатор.</p>'}
       <h2>Обрађени чланци</h2>${coverage}
       <h2>Учесталост помена у обрађеном узорку</h2><p>Механички препознати помени су сигнали ниске поузданости. Удео је број чланака са поменом подељен бројем обрађених датираних чланака тог месеца.</p>

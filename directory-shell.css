@@ -42,12 +42,13 @@ html.scene-mode #main.wrap { max-width: none; width: 100%; padding: 0 1rem; }
 .global-shell :focus-visible { outline: 3px solid #ffda91; outline-offset: -3px; }
 @media (max-width: 570px) {
   .global-top, .global-navigation { padding-left: .75rem; padding-right: .75rem; }
-  .global-top { min-height: 52px; gap: .5rem; }
+  .global-top { min-height: 52px; gap: .5rem; flex-wrap: wrap; }
   .global-brand { font-size: 1.7rem; }
-  .global-actions { gap: .25rem; }
-  .global-actions button, .global-workspace { padding: .4rem; font-size: .7rem; }
-  .global-links a, .global-links button { min-height: 44px; padding: .5rem .55rem; font-size: .7rem; }
-  .global-more summary { min-height: 44px; padding: .5rem .65rem; }
+  .global-actions { gap: .25rem; flex-wrap: wrap; min-width: 0; max-width: 100%; }
+  .global-actions button, .global-workspace { padding: .4rem; font-size: 12px; min-height: 40px; min-width: 40px; }
+  .global-workspace { white-space: normal; overflow-wrap: anywhere; }
+  .global-links a, .global-links button { min-height: 44px; min-width: 40px; padding: .5rem .55rem; font-size: 12px; }
+  .global-more summary { min-height: 44px; min-width: 40px; padding: .5rem .65rem; font-size: 12px; }
 }
 @media (max-width: 350px) { .global-search span { display: none; } }
 html.scene-mode #main.wrap:has(> .page-header) {

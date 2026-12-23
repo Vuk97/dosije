@@ -53,7 +53,9 @@
         .sort((a,b) => a.sortDate.localeCompare(b.sortDate) || a.index-b.index).map(({event})=>event);
       return {item, events};
     }).filter(x => x.events.length).sort((a,b) => b.events.length - a.events.length || a.item.id.localeCompare(b.item.id));
-    return {people, cases, sources, entityCount:entities.size, relationCount:(data.relations || []).length, caseCount:(data.cases || []).length};
+    // On the small home data the totals of the whole edition come with the slice.
+    const whole = typeof window !== 'undefined' && data === window.DOSIJE_DATA && window.DOSIJE_ROUTE_SLICE?.light ? window.DOSIJE_ROUTE_SLICE.totals : null;
+    return {people, cases, sources, entityCount:whole?.entities ?? entities.size, relationCount:whole?.relations ?? (data.relations || []).length, caseCount:(data.cases || []).length};
   }
   const archiveQuestion = () => typeof document !== 'undefined' && document.querySelector?.('meta[name="dosije-archive"]')?.content === '1'
     ? '<a href="#/arhiva"><b aria-hidden="true">05</b><span><strong>Шта је објављено о томе?</strong><small>Претражи архиву чланака по актеру, медију и години</small></span><i aria-hidden="true">↗</i></a>' : '';

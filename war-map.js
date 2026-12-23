@@ -735,7 +735,7 @@
   }
 
   const isHome = () => HOME_HASHES.includes(location.hash || '');
-  const ready = () => !!(window.DOSIJE_DATA && Array.isArray(window.DOSIJE_DATA.entities) && window.DOSIJE_TERRITORIES);
+  const ready = () => !window.DOSIJE_ROUTE_SLICE?.light && !!(window.DOSIJE_DATA && Array.isArray(window.DOSIJE_DATA.entities) && window.DOSIJE_TERRITORIES);
 
   function insert() {
     const main = document.querySelector('main#main');
