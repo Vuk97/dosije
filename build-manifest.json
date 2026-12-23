@@ -1,6 +1,6 @@
 {
  "site": "https://vuk97.github.io/dosije/",
- "files": 26366,
+ "files": 26367,
  "sharePages": 5184,
  "casePages": 176,
  "subjectPages": 3562,
@@ -19090,6 +19090,7 @@
   "izbori-27.css",
   "izbori-27.html",
   "izbori-27.js",
+  "izborna-tisina.js",
   "kzk-comparison.css",
   "legacy-candidate-paths.js",
   "light-scope.js",
