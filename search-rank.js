@@ -115,7 +115,11 @@
       for (const id of new Set(c.participants.map(p => p?.id).filter(x => typeof x === 'string'))) inCases.set(id, (inCases.get(id) || 0) + 1);
     }
     for (const r of relations) for (const id of [r?.from, r?.to]) if (typeof id === 'string') linked.set(id, (linked.get(id) || 0) + 1);
-    const rows = [];
+    // The small search data (light-scope.js) carries the counts instead of the relations.
+    if (!relations.length && data?.linkTotals instanceof Map) for (const [id, n] of data.linkTotals) linked.set(id, n);
+    const rows = [], known = new Map();
+    // The register repeats the same functions and bodies thousands of times: each is folded once.
+    const once = value => { let key = known.get(value); if (key === undefined) known.set(value, key = fold(value)); return key; };
     for (const e of entities) {
       if (typeof e?.id !== 'string' || !e.id.trim() || count.get(e.id) !== 1) continue;
       const title = text(e.name);
@@ -123,8 +127,8 @@
       const person = e.type === 'person';
       // Only what matching needs is computed here; weights and labels wait for a hit.
       rows.push({
-        group: person ? 'person' : 'organization', id: e.id, title, name: fold(title), image: e.image ? String(e.image) : '',
-        hay: fold(text(e.role) + ' ' + (typeof e.registrySearchText === 'string' ? e.registrySearchText : '') + ' ' + (Array.isArray(e.aliases) ? e.aliases.join(' ') : '')),
+        group: person ? 'person' : 'organization', id: e.id, title, name: e.findParts ? once(title) : fold(title), image: e.image ? String(e.image) : '',
+        hay: e.findParts?.length ? [...e.findParts.slice(0, 4), ...e.findParts].map(once).join(' ') : fold(text(e.role) + ' ' + (typeof e.registrySearchText === 'string' ? e.registrySearchText : '') + ' ' + (Array.isArray(e.aliases) ? e.aliases.join(' ') : '')),
         description: text(e.role), kind: text(e.type), record: e, ready: false,
       });
     }
@@ -142,8 +146,8 @@
       const title = text(s.title), publisher = text(s.publisher);
       const published = yearOf(s.publishedAt);
       rows.push({
-        group: 'source', id: s.id, title, name: fold(title), image: '',
-        hay: fold(publisher + ' ' + s.id), description: publisher, kind: text(s.kind),
+        group: 'source', id: s.id, title, name: s.findName ? 'imovina i funkcije ' + once(s.findName) : fold(title), image: '',
+        hay: s.findName ? 'imovina funkcionera ' + s.id.replace(/-/g, ' ') : fold(publisher + ' ' + s.id), description: publisher, kind: text(s.kind),
         weight: (s.kind === 'document' ? 30 : 0) + (s.kind === 'lead' ? -50 : 0) + recency(published || 0) / 2,
         published, date: text(s.publishedAt),
       });

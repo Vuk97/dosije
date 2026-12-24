@@ -68,6 +68,11 @@
   }
 
   async function initialRouteSnapshot(route) {
+    if (window.DOSIJE_LIGHT?.profileOf?.('#/' + route)) { // a person or an organisation has a small record of its own
+      const record = await window.DOSIJE_LIGHT.snapshot('#/' + route);
+      if (record) window.DOSIJE_LIGHT.postpone(lightAssets);
+      return record;
+    }
     try {
       if (hasWorkbench() || !globalThis.crypto?.subtle) return null;
       const [version,index] = await Promise.all([json('data-version.json'),json('route-slices/index.json')]);
@@ -141,6 +146,7 @@
     const assets = [...scripts.content.querySelectorAll('script[src]')];
     lightAssets = assets;
     const compactIntegrity=Boolean(document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content);
+    if (!compactIntegrity) window.DOSIJE_LIGHT?.warm?.(assets);
     const load = scoped => Promise.all(assets.filter(inert=>!scoped || !/^(data-core|data-relations)\.js$/.test(inert.getAttribute('src'))).map(inert => new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.async = false;

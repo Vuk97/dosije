@@ -1,0 +1,37 @@
+# Dosije
+
+> Javni pregled predmeta, osoba, subjekata i opština u Srbiji, sa navodima i upućivanjem na izvore.
+
+Mašinski format v1. Javno izdanje: aadafe2a35787d6afcacc2d6a149d265ad2c1290. Datum izdanja: 2026-10-24.
+
+## Podaci
+
+- [Uputstvo za javne podatke](podaci/v1/README.html): polja, obuhvat i način citiranja.
+- [Indeks zapisa](podaci/v1/indeks.json): putanje do JSON zapisa i javnih stranica.
+- [Licenca javnih metapodataka](podaci/LICENSE.txt): CC BY 4.0 za izvedene metapodatke; naslovi i linkovi članaka i dokumenata ostaju vlasništvo izdavača.
+- [Metodologija](./#/metodologija): kako su navodi i izvori predstavljeni.
+- [Ispravke i izvori](./#/doprinesi): prijava greške ili dodatnog izvora.
+
+Broj izvezenih zapisa: osoba=458, predmet=175, subjekt=5012, opstina=202.
+
+U indeksu je path relativna putanja prema podaci/v1/ (gde je indeks.json), page je puna adresa javne stranice, a sha256 sažetak tačnih bajtova JSON zapisa. Oznaka editionDate je datum izdanja, ne datum izvora.
+
+Svaki zapis ima tabelu sources; claims[].sourceRefs i opcioni profileSourceRefs su celobrojni indeksi od nule u toj tabeli, ne identifikatori ili nivoi navoda. Izvorni redosled i ponavljanja se čuvaju: [2,0,2] znači sources[2], sources[0], sources[2]. Koristite istu tabelu konkretnog zapisa; ne spajajte različite izvore samo po imenu ili id.
+
+## Obuhvat opštinskih zapisa
+
+sections[role].coverage je odvojena napomena o pregledu za tačnu šifru. scope=STAGED_REVIEWED_PROJECTION_ONLY znači samo zadržanu pregledanu projekciju, ne potpunu pretragu. basis=TYPED_REGISTER_ROWS upućuje na zadržani registar po šifri, a REVIEWED_PLACE_GRAPH na pregledanu vezu šifre i mesta u objavljenom grafu.
+
+result=QUALIFIED_ROWS znači da postoje kvalifikovani redovi, ne da je obuhvat potpun. NO_TYPED_ROW znači da nema reda sa šifrom u zadržanom registru, ne nulu; TYPED_ROW_NO_QUALIFIED_ROWS znači da šifra postoji, ali nema kvalifikovanog reda. NO_REVIEWED_PLACE_LINK znači da pregledana veza šifre i mesta nije ustanovljena; NO_QUALIFIED_ROWS znači da veza postoji, ali nema kvalifikovanih redova u zadržanom grafu. Nijedno nije dokaz odsustva podataka ili aktivnosti.
+
+coverage.sources su neposredni metapodaci izvora koji svedoče o obuhvatu pregleda, ne sourceRefs i ne potvrda pojedinačnog navoda. Prazna, izostavljena ili null napomena ne dokazuje da je sve pregledano. Opcioni coverage.publicationStatus može razlikovati PARTIAL_ELECTION_EXCLUSION ili ELECTION_CONTENT_EXCLUDED od ishoda pregleda.
+
+## Ograničenja
+
+Navod, veza, uloga u predmetu i prisustvo u skupu nisu dokaz krivice, prekršaja ili odgovornosti. Pročitajte izvor i kontekst na stranici. Nivo navoda nije sudska odluka. Ne izvodite identitet ili vezu iz jednakih imena.
+
+Nepoznato, izostavljeno i nula nisu isto. Prazna lista nije dokaz da drugih zapisa nema. Datumi, uloge i statusi su onakvi kako su objavljeni; ne pretpostavljajte da još važe. Navedeni brojevi su brojevi izvezenih zapisa, a ne potpuni registri Srbije.
+
+Kada važi pravilo izborne tišine, sadržaj obuhvaćen tim pravilom izostavlja se iz mašinskog izdanja. Izostanak zapisa ne znači da izvor ili događaj ne postoji. Broj stavki zadržanih prema pravilu izborne tišine u ovom izdanju: 22. Zabeleženo izostavljanje posebnog izbornog predmeta: da.
+
+Samo javni metapodaci; bez privatnog korpusa i punih tekstova članaka. Za citat koristite izvor navoda, njegovu adresu, javnu stranicu i oznaku izdanja.

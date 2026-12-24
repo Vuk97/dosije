@@ -33,7 +33,9 @@
     const table=`<table class="datasets-table"><thead><tr><th scope="col">Фајл</th><th scope="col">Шта садржи</th><th scope="col">Редова</th><th scope="col">Величина</th><th scope="col">SHA-256</th></tr></thead><tbody>${
       data.rows.map(r=>`<tr><td><a href="podaci/${esc(r.name)}" download>${esc(r.name)}</a></td><td>${esc(r.description)}</td><td>${r.rows===null?'':number(r.rows)}</td><td>${esc(size(r.bytes))}</td><td><code title="${esc(r.sha256)}">${esc(r.sha256.slice(0,12))}…</code></td></tr>`).join('')}</tbody></table>`;
     const edition=esc(data.edition||'без ознаке');
-    return `<section class="datasets"><p class="datasets-edition">Издање ${edition}${data.previous?` · претходно ${esc(data.previous)}`:''}</p>${stats?`<ul class="datasets-stats">${stats}</ul>`:''}
+    const machineData=root.document?.querySelector?.('meta[name="dosije-machine-data-v1"]')?.content==='1'
+      ? '<section class="saved-section" aria-label="Машински читљиви подаци"><h2>Машински читљиви подаци (v1).</h2><p>Записи јавног издања са изворима, статусом и ограничењима. <a href="podaci/v1/README.html">Упутство и шема</a> · <a href="podaci/v1/indeks.json">Индекс (JSON)</a>.</p></section>' : '';
+    return machineData+`<section class="datasets"><p class="datasets-edition">Издање ${edition}${data.previous?` · претходно ${esc(data.previous)}`:''}</p>${stats?`<ul class="datasets-stats">${stats}</ul>`:''}
       <p class="datasets-note">Без текста чланака и без личних података приватних лица. Особа се јавља само као учесник са улогом у предмету; записи само из регистара не улазе.</p>
       ${table}
       <h3>Провера и шема</h3><p>Сваки ред прати <a href="podaci/sema.json">шему</a>. Хешеви свих фајлова су у <a href="podaci/SHA256SUMS">SHA256SUMS</a>, а бројеви и хешеви у <a href="podaci/izdanje.json">манифесту издања</a>. Провера: <code>sha256sum -c SHA256SUMS</code>.</p>

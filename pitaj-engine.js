@@ -11,6 +11,7 @@
 
   /* The direct kinds of questions are a file of their own, fetched with the first question and not with the page. */
   const KINDS = typeof module === 'object' && module.exports ? async () => require('./pitaj-vrste.js') : null;
+  const NEAREST = typeof module === 'object' && module.exports ? async () => require('./pitaj-zapis.js') : null;
   // ---------- text ----------
   const CYR = 'абвгдђежзијклљмнњопрстћуфхцчџш';
   const LAT = ['a', 'b', 'v', 'g', 'd', 'dj', 'e', 'z', 'z', 'i', 'j', 'k', 'l', 'lj', 'm', 'n', 'nj', 'o', 'p', 'r', 's', 't', 'c', 'u', 'f', 'h', 'c', 'c', 'dz', 's'];
@@ -69,7 +70,7 @@
     if (d === 0) return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
     return d === 1 ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
   }
-  const typo = (typed, stored, least = 5) => !!stored && typed.length >= least && stored.length >= least && [...forms(typed)].some((f) => f.length >= least - 1 && f.length >= typed.length - 2 && oneOff(f, stored));
+  const typo = (typed, stored, least = 5) => !!stored && typed.length >= least && stored.length >= least && [...forms(typed)].some((f) => f.length >= least - 1 && f.length >= typed.length - 2 && f[0] === stored[0] && oneOff(f, stored));      // the first letter is never the wrong one: „Ужицу" is not „Ружић"
 
   /* Spellings that people mix: „Djukic/Dukic", „Vuchich", „Zezel". Used only when nothing matched exactly. */
   const loose = (w) => w.replace(/dj/g, 'd').replace(/ch/g, 'c').replace(/sh/g, 's').replace(/zh/g, 'z').replace(/lj/g, 'l').replace(/nj/g, 'n').replace(/w/g, 'v').replace(/y/g, 'i').replace(/x/g, 'ks').replace(/(.)\1/g, '$1');
@@ -412,6 +413,7 @@
     function besidePlace(t, i) {
       return D.places.some((p) => { const n = words(p[1]).filter((w) => !/^(gradska|opstina)$/.test(w)); return n.length > 1 && n.some((w, k) => same(t[i].w, w) && ((t[i + 1] && n[k + 1] && same(t[i + 1].w, n[k + 1])) || (t[i - 1] && n[k - 1] && same(t[i - 1].w, n[k - 1])))); });
     }
+    const isTown = (w) => D.places.some((p) => words(p[1]).some((v) => v.length > 3 && !surnames.has(v) && sameWord(w, v)));
     const inTown = (t, i) => /^(u|iz)$/.test(t[i - 1]?.w || '') && [...forms(t[i].w)].some((f) => placeWords.has(f) || D.places.some((p) => words(p[1]).length === 1 && words(p[1])[0] === f));      // „у Лесковцу" is a town
     /* Curated actors in the unused words, longest match first. */
     /* An unidentified participant known only by a nickname („Долар") is never the reading of a sum or of a misspelt word. */
@@ -440,13 +442,20 @@
         if (!list.length) continue;
         const surname = list[0].last === true;
         const seen = new Set();
-        const ents = best(list).filter((e) => !seen.has(e.id) && seen.add(e.id));
+        const ents = lettered(span, best(list).filter((e) => !seen.has(e.id) && seen.add(e.id)));
         eat(span);
         // two words of a three-part name may be another person: the reader confirms
         const partial = !surname && ents.length === 1 && ents[0].kind === 'p' && len < ents[0].n.length && !ents[0].aliases.some((a) => a.length === len && a.every((w, k) => same(span[k].w, w)));
         found.push({i, len, span, ents, surname, partial});
       }
       return found.sort((a, b) => a.i - b.i);
+    }
+    /* „Шарић" and „Сарић" look the same only to somebody who types without the marks; with them the reader has already chosen. */
+    function lettered(span, ents) {
+      if (ents.length < 2 || !span.some((x) => /[а-шђјљњћџšđčćž]/i.test(x.raw))) return ents;
+      const cyr = (v) => String(v).toLowerCase().replace(/dž/g, 'џ').replace(/lj/g, 'љ').replace(/nj/g, 'њ').replace(/[a-zšđčćž]/g, (c) => ({a: 'а', b: 'б', v: 'в', g: 'г', d: 'д', 'đ': 'ђ', e: 'е', 'ž': 'ж', z: 'з', i: 'и', j: 'ј', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о', p: 'п', r: 'р', s: 'с', t: 'т', 'ć': 'ћ', u: 'у', f: 'ф', h: 'х', c: 'ц', 'č': 'ч', 'š': 'ш'}[c] || c));
+      const fits = (e) => span.every((x) => { const w = cyr(x.raw); return cyr(e.name).split(/[\s-]+/).some((v) => { const n = Math.min(w.length, v.length) - (w.length === v.length ? 0 : 1); return n > 1 && w.slice(0, n) === v.slice(0, n); }); });
+      const left = ents.filter(fits); return left.length ? left : ents;
     }
     /* Second pass with one wrong letter; only for words nothing else explained. */
     function findTypos(s) {
@@ -458,7 +467,7 @@
         if (list.length) { eat([t[i], t[i + 1]]); found.push({i, len: 2, span: [t[i], t[i + 1]], ents: list, typo: true}); }
       }
       t.forEach((x, i) => {
-        if (x.used || STOP.has(x.w) || x.w.length < 5 || inTown(t, i) || besideFirstName(t, i) || besidePlace(t, i)) return;
+        if (x.used || STOP.has(x.w) || x.w.length < 5 || isTown(x.w) || inTown(t, i) || besideFirstName(t, i) || besidePlace(t, i)) return;
         let list = entities.filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && e.n.length >= 2 && alike(x.w, e.n[e.n.length - 1]));
         if (!list.length) list = entities.filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && e.n.length >= 2 && typo(x.w, e.n[e.n.length - 1]));
         list = list.filter((e) => !NAMELESS(e));
@@ -742,7 +751,10 @@
     function neighbour(s, head, F, side, who) {
       const mine = (r) => (who.actor ? r[0] === who.actor.id : String(r[1]) === String(who.register.id));
       const name = who.actor ? who.actor.name : who.register.name, all = officeRows(head, null).filter((x) => !x.only && x.from).sort((a, b) => (lo(a.from) < lo(b.from) ? -1 : 1));
-      const own = all.filter((x) => mine(x.r));
+      // somebody who held the office twice has a „before" and an „after" for each time; the last time that has one is meant, and it is said
+      const times = all.reduce((list, x, i) => { if (mine(x.r)) { if (i && mine(all[i - 1].r) && list.length) list[list.length - 1].push(x); else list.push([x]); } return list; }, []);
+      const own = (side === 'posle' && times.length > 1 && !times[times.length - 1][times[times.length - 1].length - 1].to ? times[times.length - 2] : times[times.length - 1]) || [];
+      const twice = times.length > 1 ? ` Та особа је на функцији била више пута; рачунат је мандат који почиње ${showDate(own[0].from)}` : '';
       s.how.push(`Функција: ${head.label}`, `Питање: ко је био ${side === 'pre' ? 'пре' : 'после'} особе ${name}`);
       const key = {office: head.key, names: []}, gaps = [...OFFICE_GAPS];
       if (!own.length || !head.one) return answer(s, 'funkcija', 'nema', `У записима ${name} нема мандат са датумом на функцији „${head.label}", па не могу да кажем ко је био ${side === 'pre' ? 'пре' : 'после'}.`, {gaps, key});
@@ -753,8 +765,8 @@
       const hole = side === 'pre' ? !x.to || days(edge) - days(hi(x.to)) > 45 : !edge || days(lo(x.from)) - days(edge) > 45;
       const list = [x, ...own], records = list.map((o) => officeRecord(o, head, F));
       const links = list.filter((o, i) => o.r[0] && list.findIndex((v) => v.r[0] === o.r[0]) === i).map((o) => ({text: `Профил: ${o.name}`, href: actorHref(entities.find((e) => e.id === o.r[0]))}));
-      if (hole) return answer(s, 'funkcija', 'nema', `Између записа постоји празнина, па не тврдим ко је био непосредно ${side === 'pre' ? 'пре' : 'после'} особе ${name}. Најближи запис за функцију „${head.label}": ${x.name} (${period(x)}).`, {gaps, key, records, total: records.length, links});
-      return answer(s, 'funkcija', 'odgovor', `${cap(head.label)}, ${side === 'pre' ? 'пре' : 'после'} особе ${name}: ${x.name} (${period(x)}).`, {gaps, key: Object.assign(key, {names: [x.name]}), records, total: records.length, links});
+      if (hole) return answer(s, 'funkcija', 'nema', `Између записа постоји празнина, па не тврдим ко је био непосредно ${side === 'pre' ? 'пре' : 'после'} особе ${name}. Најближи запис за функцију „${head.label}": ${x.name} (${period(x)}).${twice}`, {gaps, key, records, total: records.length, links});
+      return answer(s, 'funkcija', 'odgovor', `${cap(head.label)}, ${side === 'pre' ? 'пре' : 'после'} особе ${name}: ${x.name} (${period(x)}).${twice}`, {gaps, key: Object.assign(key, {names: [x.name]}), records, total: records.length, links});
     }
     function holders(s, head, F, extra) {
       let guessed = false;
@@ -1555,10 +1567,16 @@
       const said = phrase(start(question, {})), place = /^(a |e )?gde\b(?! (je )?(stig|dosl|zapel))/.test(said), doer = /^(a |e )?ko (je|ga|su|ih) (\w+ )?(smeni\w*|imenova\w*|postavi\w*|izabra\w*|naredi\w*|dozvoli\w*|odobri\w*|potpisa\w*|finansira\w*)\b/.test(said) || /^(a |e )?ko (je|su) (sad\w* |bio |bila )?(predsedni\w*|direktor\w*|minist\w*|gradonacelni\w*)\b/.test(said), sum = /\bkoliko\b/.test(said);
       const dayless = (v) => (v.type === 'predmet' && v.status === 'odgovor' && v.key.asOf !== undefined && (place || doer || sum || !/\b(sudjenj|rocist|izbor|presud)/.test(said) && /^(a |e )?(kad|kada)\b|\b(kad|kada)( je| su)?( to)?( bil[aoi]| bio)?$/.test(said))
         ? Object.assign(v, {type: 'pregled', status: 'pregled', sentence: `${NO_ANSWER([])} ${v.sentence}`, lead: `${place ? 'То место' : doer ? 'Име које тражите' : sum ? 'Тај број' : 'Тај датум'} није издвојен${place || doer ? 'о' : ''} у запису. ${v.lead || v.sentence}`}) : v);
+      const quiet = options.quiet && VOTING.test(said), sharp = quiet ? null : await kinds.exactly(question, picks);
+      if (sharp) { delete sharp.done; if (sharp.status !== 'odgovor') sharp.offers = sharp.status === 'izbor' ? sharp.offers : await kinds.offers(question, sharp); return sharp; }
       let a = dayless(await read(question, picks));
       // the strict readings gave up: weigh the evidence once more, more loosely; the vote stays out of it
       const gaveUp = a.status === 'pregled' || a.status === 'izbor' || a.status === 'odbijeno' && /^(nerazumljivo|nejasno)$/.test(a.type);
       if (gaveUp && !VOTING.test(phrase(start(question, picks))) && !a.links.some((l) => l.href === VOTING_PAGE.href)) a = dayless((await kinds.loosely(question, picks, a)) || a);
+      // the nearest sentences of the record, or „да ли мислите на…"; if that file does not load, the answer above stands
+      const nearest = options.nearest || NEAREST;
+      if (nearest) { try { if (!near) near = (await nearest())(helpers); a = await near.improve(question, picks, a); } catch (error) { if (typeof console !== 'undefined') console.error(error); } }
+      if (!quiet) { a = await kinds.checked(question, picks, a); delete a.done; }
       // never a bare „no": the three nearest things the record does answer, except about the vote and private life
       if (/^(odbijeno|nema|pregled)$/.test(a.status) && !/^(tisina|privatno|predugo)$/.test(a.type) && !a.links.some((l) => l.href === VOTING_PAGE.href)) a.offers = await kinds.offers(question, a);
       return a;
@@ -1575,17 +1593,19 @@
       if (!gaveUp || /\b(glasov[aei]|izlaznost)\b/.test(phrase(start(question, picks)))) return first;      // a list that is not on record must not become a person with the same surname
       return (await kinds.rescue(question, picks)) || noNumber((await secondReading(question, picks, first)) || first);
     }
-    let kinds = null;
+    let kinds = null, near = null;
     const helpers = {STOP, VOTING_PAGE, LEVELS, base, words, sameWord, same, showDate, lo, hi, plainDay, number, count, plural, cap, start, readTime, findActors, findOffice, clearCase, scoreCases, casesOf, caseFile, eventRecord, caseHref, actorHref, caseActions,
       pick, quoted, answer, refuse, landmark, choosePerson, answerWho, answerCase, answerCasesOf, answerEvents, personOffices, officeRecord, period, load, first: firstReading, again: (q, p) => read(q, p), D: () => D, entities: () => entities, caseList: () => caseList, offices: () => offices,
       rewrite, isName: (w) => [...forms(w)].some((f) => given.has(f) || surnames.has(f) || (f !== w && f.length > 1 && w.length < 7 && given.has(`${f}a`))), isPlace: (w) => [...forms(w)].some((f) => placeWords.has(f)),
-      findRegister, isTitle: (w) => Object.values(TITLES).some((re) => re.test(w)), isMonth: (w) => monthOf(w) > 0, isVote: (c) => VOTE_CASE.test(c.title), opinionOrPrivate: (s) => s.t.some((t) => OPINION.test(t.w) || PRIVATE.test(t.w))};
+      findRegister, isTitle: (w) => Object.values(TITLES).some((re) => re.test(w)), isMonth: (w) => monthOf(w) > 0, isVote: (c) => VOTE_CASE.test(c.title), opinionOrPrivate: (s) => s.t.some((t, i) => OPINION.test(t.w) && !(t.w === 'gori' && /^crn/.test(s.t[i - 1]?.w || '')) || PRIVATE.test(t.w))};
     async function firstReading(question, picks) {
       await init();
       const s = start(question, picks);
       if (!s.t.length) return answer(s, 'prazno', 'prazno', '');
       if (s.q.length > 300) return refuse(s, 'predugo', 'Питање је предугачко. Скратите га на једну реченицу.');
-      const opinion = s.t.filter((x) => OPINION.test(x.w));
+      // a word of a case title that stands whole in the question („културног добра") is a name there, not an opinion
+      const raw = ` ${words(question).join(' ')} `, titled = caseList.find((c) => c.aliases[0].length > 3 && raw.includes(` ${c.aliases[0].join(' ')} `));
+      const opinion = s.t.filter((x, i) => OPINION.test(x.w) && !(x.w === 'gori' && /^crn/.test(s.t[i - 1]?.w || '')) && !(titled && titled.aliases[0].includes(x.w)));
       const age = /\bkoliko (\w+ ){0,2}godina (\w+ )?ima\b|\bkoliko ima (\w+ )?godina\b|\bkoliko je (\w+ )?star[ai]?\b/.test(phrase(s));
       const personal = age ? s.t.filter((x) => /^(godin\w*|star[ai]?)$/.test(x.w)) : s.t.filter((x) => PRIVATE.test(x.w) && !(/^porodic/.test(x.w) && s.t.some((y) => TITLES.ministar.test(y.w) || /^ministarstv/.test(y.w))));
       const text = phrase(s);
@@ -1916,7 +1936,7 @@
       for (const {c} of hits.slice(0, 3)) add(`Докле је стигао предмет „${c.title}"?`);
       return out;
     }
-    return {init, ask, suggest, EXAMPLES, info: () => D, follow: async (question, prev) => { await init(); if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers); return kinds.follow(question, prev); }};
+    return {init, ask, suggest, EXAMPLES, info: () => D, follow: async (question, prev) => { await init(); if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers); const nearest = options.nearest || NEAREST; if (nearest && !near) { try { near = (await nearest())(helpers); } catch (_) { /* the older rule below still works */ } } return (near && await near.carry(question, prev).catch(() => '')) || kinds.follow(question, prev); }};
   }
 
   return {createEngine, words, forms, same, sameWord, typo, foldWord, showDate, LEVELS};

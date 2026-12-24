@@ -1,0 +1,23 @@
+{
+  "id": "./dzep.html",
+  "name": "Досије у џепу",
+  "short_name": "Досије",
+  "description": "Предмети, праћење промена и пет питања дана, и без интернета.",
+  "lang": "sr-Cyrl",
+  "start_url": "./dzep.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#173a34",
+  "theme_color": "#173a34",
+  "categories": ["news", "education"],
+  "icons": [
+    { "src": "assets/dzep/ikona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/dzep/ikona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/dzep/ikona-maska-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Питања дана", "url": "./dzep.html#pitanja" },
+    { "name": "Пратим", "url": "./dzep.html#pratim" },
+    { "name": "Предмети", "url": "./dzep.html#predmeti" }
+  ]
+}

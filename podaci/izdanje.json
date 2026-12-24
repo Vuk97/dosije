@@ -1,5 +1,5 @@
 {
- "baseSha": "22cf72e0c4687513b7ebb59635f4cdaca9bf530e",
+ "baseSha": "aadafe2a35787d6afcacc2d6a149d265ad2c1290",
  "brojevi": {
   "akteri": 374,
   "izvori": 677,
@@ -64,7 +64,7 @@
    "sha256": "042f16d4af88fbeba8187257348a3c4418084a6e83a7e293f7c73abef656da71"
   }
  },
- "izdanje": "22cf72e0",
+ "izdanje": "aadafe2a",
  "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
  "prethodnoIzdanje": null
 }

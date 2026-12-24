@@ -6,6 +6,16 @@
     ['cases','Предмети'],['procurement','Јавне набавке'],['articles','Чланци']
   ];
   const UNKNOWN = 'немамо податак';
+  const ABSENCE_REASON = 'NO_SOURCE_ROWS_IN_STAGED_SECTIONS';
+  const EMPTY_COVERAGE = 'У овом издању немамо доступне изворне записе за ову шифру. То не значи да извори или подаци не постоје.';
+  const ABSENT_SECTION = Object.freeze({
+    election:'о изборима за народне посланике 2026. године',
+    grants:'о медијским конкурсима',
+    offices:'о јавним функцијама',
+    cases:'о предметима повезаним са општином',
+    procurement:'о јавним набавкама',
+    articles:'о чланцима повезаним са општином'
+  });
   const STYLE = 'display:block;box-sizing:border-box;max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:break-word;';
   const esc = value => String(value ?? UNKNOWN).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeURL = value => {
@@ -53,8 +63,40 @@
     procurement(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0">${r.procurementId?`Набавка ${esc(r.procurementId)}`:`<a href="${caseHref(r.caseId)||'#/slucajevi'}">Отвори предмет</a>`} · ${esc(day(r.date))}<br><small>${r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
     articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}</li>`).join('')}</ul>`); },
   };
-  function summary(sections) {
-    const e = usable(sections.election?.rows), g = usable(sections.grants?.rows), o = usable(sections.offices?.rows), t = sections.election?.totals || {}, out = [];
+  const COVERAGE_NOTES = Object.freeze({
+    TYPED_REGISTER_ROWS:Object.freeze({
+      NO_TYPED_ROW:'У прегледаном обиму задржаног регистра нема уписа са овом званичном шифром.',
+      TYPED_ROW_NO_QUALIFIED_ROWS:'Задржани регистар садржи упис за ову шифру, али ниједан ред није квалификован за приказ уз извор и датум.'
+    }),
+    REVIEWED_PLACE_GRAPH:Object.freeze({
+      NO_REVIEWED_PLACE_LINK:'У прегледаним записима графа нема потврђене везе са овом званичном шифром.',
+      NO_QUALIFIED_ROWS:'У прегледаним записима графа ниједан повезани запис за ову шифру није квалификован за приказ уз извор и датум.'
+    })
+  });
+  function coverageNote(key, coverage) {
+    if (!coverage || typeof coverage!=='object' || Array.isArray(coverage) || !Array.isArray(coverage.sources) ||
+        typeof coverage.basis!=='string' || typeof coverage.result!=='string' || !Object.hasOwn(COVERAGE_NOTES,coverage.basis)) return '';
+    const expectedBasis=['election','grants'].includes(key)?'TYPED_REGISTER_ROWS':
+      ['offices','cases'].includes(key)?'REVIEWED_PLACE_GRAPH':null;
+    if (coverage.basis!==expectedBasis || !Object.hasOwn(COVERAGE_NOTES[coverage.basis],coverage.result)) return '';
+    const refs=key==='election'
+      ? [...new Set(coverage.sources.map(ref=>{
+          const link=cite(ref);
+          if (!link) return '';
+          const role=ref.dateKind==='archive capture'?'Архивирани извоз резултата: ':
+            ref.dateKind==='archive capture of list names'?'Архивирани запис назива листа: ':'';
+          return role+link;
+        }).filter(Boolean))].join('; ')
+      : citations(coverage.sources);
+    const explanation=key==='election'&&coverage.result==='NO_TYPED_ROW'
+      ? 'У задржаном изводу РИК-а нема реда за ову званичну шифру. То није податак о нула бирача или гласова.'
+      : key==='election'&&coverage.result==='TYPED_ROW_NO_QUALIFIED_ROWS'
+        ? 'У овом приказу нема квалификованих изборних редова са извором и датумом. Резултат није утврђен.'
+        : COVERAGE_NOTES[coverage.basis][coverage.result];
+    return `<p><small>${explanation} То се односи само на овај преглед, не на све могуће изворе.${refs?` Прегледани извор: ${refs}`:''}</small></p>`;
+  }
+  function summary(sections, qualified) {
+    const e = qualified.election, g = qualified.grants, o = qualified.offices, t = e.length ? sections.election.totals || {} : {}, out = [];
     if (e.length) { const top = [...e].sort((a,b)=>(b.votes||0)-(a.votes||0))[0]; out.push(`Највише гласова 25. октобра 2026: ${esc(top.label)} (${num(top.votes)})`); }
     if (t.registered) out.push(`излазност ${(100*t.appeared/t.registered).toFixed(1).replace('.',',')}%`);
     if (g.length) out.push(`${num(g.reduce((n,r)=>n+(r.rsd||0),0))} РСД додељено медијима на конкурсима ${esc(g[0].year)}–${esc(g[g.length-1].year)}`);
@@ -65,18 +107,30 @@
     if (!codeOK(code) || !data || data.version!==1 || data.code!==code || typeof data.name!=='string' ||
         !data.sections || Object.keys(data.sections).length!==SECTIONS.length ||
         SECTIONS.some(([key]) => !Object.hasOwn(data.sections,key))) throw new Error('Invalid municipal dossier identity');
-    let html=`<section style="${STYLE}" aria-label="Досије општине"><h2 style="${STYLE}">${esc(data.name)}</h2>${summary(data.sections)}`;
-    for (const [key,label] of SECTIONS) {
+    const qualified = {};
+    for (const [key] of SECTIONS) {
       const s = data.sections[key];
       if (!s || !['DATA','UNKNOWN'].includes(s.status) || !Array.isArray(s.rows)) throw new Error('Invalid municipal dossier section');
-      const rows = s.status==='DATA' ? usable(s.rows) : [];
-      html += `<section style="${STYLE}margin:2rem 0" data-opstina-section="${key}"><h3>${label}</h3>`;
+      qualified[key] = s.status==='DATA' ? usable(s.rows) : [];
+    }
+    const empty = SECTIONS.every(([key])=>!qualified[key].length);
+    let html=`<section style="${STYLE}" aria-label="Досије општине"><h2 style="${STYLE}">${esc(data.name)}</h2>${empty?`<p><strong>0/6 одељака са доступним изворним записима.</strong> ${EMPTY_COVERAGE}</p>`:''}${summary(data.sections,qualified)}`;
+    for (const [key,label] of SECTIONS) {
+      const s = data.sections[key], rows = qualified[key];
+      const heading=key==='election'&&!rows.length?'Избори за народне посланике 2026.':label;
+      html += `<section style="${STYLE}margin:2rem 0" data-opstina-section="${key}"><h3>${heading}</h3>`;
       if (rows.length) {
         html += DRAW[key](rows, s);
         const recipients = key==='grants' ? usable(s.recipients) : [];
         if (recipients.length) html += `<h4>Прегледани примаоци</h4>${more('Прикажи све примаоце', recipients, 5, part => table(['Година','Прималац','Износ, РСД'], part.map(r=>[esc(r.year ?? r.date), esc(r.recipient ?? UNKNOWN), num(r.rsd)])))}${s.recipientNote?`<p><small>${esc(s.recipientNote)}</small></p>`:''}`;
         if (s.note) html += `<p style="${STYLE}"><small>${esc(s.note)}</small></p>`;
-      } else { html += `<p>${UNKNOWN}</p>`; }
+      } else {
+        const held=s.status==='DATA'&&s.rows.length;
+        html += held
+          ? `<p>У овом издању ${UNKNOWN} ${ABSENT_SECTION[key]} који може да се прикаже уз употребљив извор и датум.</p>`
+          : `<p>У овом издању ${UNKNOWN} ${ABSENT_SECTION[key]} са наведеним извором и датумом.</p>`;
+        if (s.status==='UNKNOWN') html += coverageNote(key,s.coverage);
+      }
       html += '</section>';
     }
     return html+`<p><small>Званична шифра: ${esc(code)}</small></p></section>`;
@@ -85,14 +139,24 @@
     if (!data || data.version!==1 || !Array.isArray(data.municipalities)) throw new Error('Invalid municipality directory');
     const seen=new Set();
     const keys=new Map(SECTIONS);
+    const coreKeys=['election','grants','offices','cases'];
+    const groups={twoOrMore:0,one:0,none:0};
     const rows=data.municipalities.map(row=>{
       if (!row || !codeOK(row.code) || seen.has(row.code) || typeof row.name!=='string' || !row.name.trim() ||
           !Array.isArray(row.knownSections) || row.knownSections.some(k=>!keys.has(k)) ||
           new Set(row.knownSections).size!==row.knownSections.length) throw new Error('Invalid municipality directory row');
+      const empty = !row.knownSections.length;
+      if ((Object.hasOwn(row,'status') || Object.hasOwn(row,'absenceReason')) &&
+          (!empty || row.status!=='UNKNOWN' || row.absenceReason!==ABSENCE_REASON)) throw new Error('Invalid municipality directory row');
       seen.add(row.code);
-      return `<li style="${STYLE}padding:.5rem 0;border-top:1px solid #aaa"><a href="#/opstina/${esc(row.code)}">${esc(row.name)}</a> · ${esc(row.code)} · ${row.knownSections.length}/6 одељака са подацима<div>${row.knownSections.map(k=>esc(keys.get(k))).join(' · ')||UNKNOWN}</div></li>`;
+      const coreCount=coreKeys.filter(key=>row.knownSections.includes(key)).length;
+      groups[coreCount>=2?'twoOrMore':coreCount===1?'one':'none']++;
+      const coverage=empty
+        ? `<strong>${EMPTY_COVERAGE}</strong><div>Без доступних изворних записа: ${SECTIONS.map(([key,label])=>esc(key==='election'?'Избори за народне посланике 2026.':label)).join(' · ')}</div>`
+        : row.knownSections.map(k=>esc(keys.get(k))).join(' · ');
+      return `<li style="${STYLE}padding:.5rem 0;border-top:1px solid #aaa"><a href="#/opstina/${esc(row.code)}">${esc(row.name)}</a> · ${esc(row.code)} · ${row.knownSections.length}/6 одељака са подацима<div>${coverage}</div></li>`;
     });
-    return `<section style="${STYLE}" aria-label="Досијеи општина"><h2>Досијеи општина</h2><p>${rows.length} досијеа по званичним шифрама. Број одељака показује доступне изворне записе, не потпуност података.</p><ul style="${STYLE}list-style:none;padding-left:0">${rows.join('')}</ul></section>`;
+    return `<section style="${STYLE}" aria-label="Досијеи општина"><h2>Досијеи општина</h2><p>${rows.length} досијеа по званичним шифрама. Број одељака показује доступне изворне записе, не потпуност података.</p><p>Покривеност четири основна одељка у задржаном пресеку (избори за народне посланике, медијски конкурси, јавне функције, предмети): најмање два: <strong>${groups.twoOrMore}</strong>; један: <strong>${groups.one}</strong>; ниједан: <strong>${groups.none}</strong>. Ово није потпуна претрага свих могућих извора.</p><ul style="${STYLE}list-style:none;padding-left:0">${rows.join('')}</ul></section>`;
   }
   const targetOK=value=>value==='index'||codeOK(value);
   const exactHash=value=>value==='index'?'#/opstina':`#/opstina/${value}`;

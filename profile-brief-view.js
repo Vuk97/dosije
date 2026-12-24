@@ -11,8 +11,9 @@
   // Lines shown before "Још у кратком прегледу": the rest stays one click away.
   const SHOWN = {funkcije: 3, predmeti: 4};
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[ch]);
-  const data = () => {
-    const payload = global.DOSIJE_PROFILE_BRIEF;
+  // A small profile record (light-scope.js) carries the brief of its own actor; the comparison reads the whole file.
+  const data = own => {
+    const payload = own || global.DOSIJE_PROFILE_BRIEF;
     return payload && payload.version === 1 && payload.actors && typeof payload.actors === 'object' ? payload : null;
   };
   const actorOf = (payload, id) => (ID.test(String(id || '')) && Object.hasOwn(payload.actors, id) ? payload.actors[id] : null);
@@ -104,7 +105,7 @@
       + `<label><span>Упореди са</span>${picker(payload, id, 'b', '')}</label><button type="submit">Упореди</button></form>`;
   }
   function renderProfile(id) {
-    const payload = data();
+    const payload = data(global.DOSIJE_DATA?.brief);
     const actor = payload && actorOf(payload, id);
     if (!actor || !Array.isArray(actor.lines) || !actor.lines.length) return '';
     ensureStyle();

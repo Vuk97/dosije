@@ -9,6 +9,7 @@
   const FIRST = 12;
   const TYPES = {funkcija: 'Ко је био на функцији', 'funkcije-osobe': 'Функције једне особе', predmet: 'Стање предмета', dogadjaji: 'Шта се десило', veza: 'Веза између два актера',
     'predmeti-aktera': 'Предмети у којима се актер појављује', krivica: 'Поступци и исходи, без пресуђивања', mediji: 'Новац са медијских конкурса', izbori: 'Избори 2026', novac: 'Износ из записа', vlasnistvo: 'Ко је власник', mesto: 'Шта сајт има о месту', broj: 'Бројање', 'ko-je': 'Ко је то'};
+  const NEAREST = 'Најближе што запис каже', UNSURE = 'Нисам сигуран', TURNS = 6;
   const STATUS = {odgovor: 'Одговор из записа', izbor: 'Потребан је ваш избор', pregled: 'Питање није прочитано у целини, ово је преглед', nema: 'У записима нема', odbijeno: 'Без одговора'};
   const PICK = /^([a-z0-9]{2,12}):([A-Za-z0-9:_ -]{1,120})$/;
 
@@ -17,12 +18,14 @@
     let q = '', raw = '';
     try { const p = new URLSearchParams(search || ''); q = (p.get('q') || '').slice(0, 300); raw = (p.get('izbor') || '').slice(0, 600); } catch (_) { return {q: '', picks: {}}; }
     const picks = {};
+    let pre = [];      // the earlier questions of the same conversation, oldest first
+    try { pre = new URLSearchParams(search || '').getAll('pre').slice(-TURNS).map((v) => v.slice(0, 300).trim()).filter(Boolean); } catch (_) { pre = []; }
     for (const part of raw.split(';')) { const m = PICK.exec(part); if (m) picks[m[1]] = m[2]; }
-    return {q: q.trim(), picks};
+    return Object.assign({q: q.trim(), picks}, pre.length ? {pre} : {});
   }
-  function writeAddress(q, picks) {
+  function writeAddress(q, picks, pre) {
     const list = Object.entries(picks || {}).map(([k, v]) => `${k}:${v}`).filter((x) => PICK.test(x));
-    return `?q=${encodeURIComponent(q)}${list.length ? `&izbor=${encodeURIComponent(list.join(';'))}` : ''}`;
+    return `?q=${encodeURIComponent(q)}${list.length ? `&izbor=${encodeURIComponent(list.join(';'))}` : ''}${(pre || []).slice(-TURNS).map((v) => `&pre=${encodeURIComponent(v)}`).join('')}`;
   }
   const day = (iso) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || ''); return m ? `${+m[3]}. ${+m[2]}. ${m[1]}.` : ''; };
   /* Plain text for the copy button: answer, how it was read, first records, edition and link. */
@@ -53,7 +56,32 @@
     };
     const clear = (node) => { while (node.firstChild) node.removeChild(node.firstChild); };
     const out = (href, text) => h('a', /^https?:/.test(href) ? {href, text, target: '_blank', rel: 'noopener noreferrer'} : {href, text});
-    let turn = 0, choice = -1, items = [], last = null, joined = '';
+    let turn = 0, choice = -1, items = [], last = null, joined = '', typed = '';
+    /* The conversation: earlier questions with the first sentence of their answers. It lives on the page and in the address, nowhere else. */
+    let talk = [], now = null;
+    const thread = doc.createElement('section');
+    thread.setAttribute('class', 'pitaj-nit'); thread.setAttribute('aria-label', 'Разговор до сада'); thread.hidden = true;
+    if (box.parentNode && box.parentNode.insertBefore) box.parentNode.insertBefore(thread, box);
+    const asked = () => talk.map((t) => t.q);
+    const brief = (a) => ({q: a.q, said: a.najblize ? `${NEAREST}: ${a.lead}` : a.nesiguran || a.status === 'izbor' ? 'Тражен је избор, одговор није дат.' : a.lead || a.sentence, src: a.records.flatMap((r) => r.sources).filter((s) => s.url)[0] || null});
+    function drawTalk() {
+      clear(thread); thread.hidden = !talk.length; if (!talk.length) return;
+      const said = h('span', {cls: 'pitaj-muted', role: 'status'});
+      thread.appendChild(h('h2', {text: 'Разговор до сада'}));
+      thread.appendChild(h('ol', {}, talk.map((t) => h('li', {}, h('a', {href: `pitaj.html${writeAddress(t.q)}`, text: t.q, on: {click: (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return; e.preventDefault(); go(t.q, {}, true); }}}),
+        h('p', {text: t.said.length > 320 ? `${t.said.slice(0, 317).replace(/\s+\S*$/, '')}…` : t.said}), t.src ? sources({sources: [t.src]}) : null))));
+      thread.appendChild(h('p', {cls: 'pitaj-actions'},
+        h('button', {type: 'button', text: 'Копирај везу до разговора', on: {click: async () => { said.textContent = now && (await toClipboard(link(now.q, now.picks, asked()))) ? 'Веза је копирана.' : 'Копирање није успело. Веза је у адреси странице.'; }}}),
+        h('button', {type: 'button', text: 'Обриши разговор', on: {click: () => { talk = []; last = null; now = null; drawTalk(); go('', {}); if (input.focus) input.focus(); }}}), said));
+    }
+    /* A shared address holds only the questions; the answers are read again from the records of today. */
+    async function recall(pre) {
+      const out = [];
+      for (const q of pre || []) { const a = await engine.ask(q, {}); if (a.status !== 'prazno') { out.push(brief(a)); keep(a); } }
+      talk = out; drawTalk();
+    }
+    // a question that got no answer does not change what the conversation is about
+    const keep = (a) => { if (!last || a.status !== 'odbijeno' || a.key.case || a.key.person || a.key.office) last = {q: a.q, key: a.key, at: a.at, type: a.type}; };
     const script = (text) => (win.DOSIJE_PISMO ? win.DOSIJE_PISMO.text(text) : text);      // the reader's Latin or Cyrillic
 
     function sources(record) {
@@ -92,25 +120,27 @@
 
     const block = (b, box2) => { box2.appendChild(h('h2', {text: b.title})); box2.appendChild(h('ul', {cls: 'pitaj-records'}, b.items.map((x) => h('li', {}, h('p', {}, x.href ? out(x.href, x.text) : x.text), x.note ? h('p', {cls: 'pitaj-muted', text: x.note}) : null)))); };
     const caseTitle = (a) => { const d = engine.info(), row = d && d.c.find((c) => c[0] === a.key.case); return row ? `„${row[1]}"` : ''; };
-    function link(q, picks) {
+    function link(q, picks, pre) {
       const loc = win.location || {};
-      return `${/^https?:/.test(loc.href || '') ? String(loc.href).split(/[?#]/)[0] : PUBLIC}${writeAddress(q, picks)}`;
+      return `${/^https?:/.test(loc.href || '') ? String(loc.href).split(/[?#]/)[0] : PUBLIC}${writeAddress(q, picks, pre)}`;
     }
     function draw(a, picks) {
       clear(box);
       let card = h('article', {cls: `pitaj-card ${a.status}`});
-      card.appendChild(h('p', {cls: 'pitaj-tag', text: [STATUS[a.status], TYPES[a.type]].filter(Boolean).join(' · ')}));
-      if (joined === a.q) card.appendChild(h('p', {cls: 'pitaj-muted', text: 'Прочитано као наставак претходног питања; цело питање је у пољу изнад.'}));
+      card.appendChild(h('p', {cls: 'pitaj-tag', text: (a.najblize ? [NEAREST, 'реченице из записа, без измене'] : a.nesiguran ? [UNSURE, 'потребан је ваш избор'] : [STATUS[a.status], TYPES[a.type]]).filter(Boolean).join(' · ')}));
+      if (joined && joined === a.q) card.appendChild(h('p', {cls: 'pitaj-muted', text: `Прочитано као наставак разговора: ${typed && typed !== a.q ? `„${typed}" је постало „${a.q}"` : `„${a.q}"`}`}));
       // ten seconds: one sentence, its sources, what must be said beside it; everything else is folded
       card.appendChild(h('p', {cls: 'pitaj-sentence', text: a.lead || a.sentence}));
-      const main = card, urls = new Set(), front = a.records.flatMap((r) => r.sources).filter((x) => x.url && !urls.has(x.url) && urls.add(x.url)).slice(0, 3);
+      // the other sentences of the record stand in full view, each with its own date and source
+      if (a.najblize && a.records.length > 1) card.appendChild(h('ul', {cls: 'pitaj-records'}, a.records.slice(1).map(record)));
+      const main = card, urls = new Set(), front = (a.najblize ? a.records.slice(0, 1) : a.records).flatMap((r) => r.sources).filter((x) => x.url && !urls.has(x.url) && urls.add(x.url)).slice(0, 3);
       if (front.length) card.appendChild(sources({sources: front}));
       if (a.context) card.appendChild(h('p', {cls: 'pitaj-muted', text: a.context}));
       if (a.note) card.appendChild(h('p', {cls: 'pitaj-note', text: a.note}));
       const chips = (title, list, cls) => list.length && main.appendChild(h('div', {cls: 'pitaj-next'}, h('p', {cls: 'pitaj-muted', text: title}), h('ul', {cls: cls || 'pitaj-chips'}, list.map((o) => h('li', {}, h('button', {type: 'button', text: o.text, on: {click: () => (o.follow ? ask(o.follow) : go(o.q, {}, true))}}))))));
       const options = () => a.options.length && card.appendChild(h('ul', {cls: 'pitaj-options'}, a.options.map((o) => h('li', {}, h('button', {type: 'button', on: {click: () => go(o.q, o.pick, true)}}, o.text, o.hint ? h('span', {text: o.hint}) : null)))));
       if (a.status !== 'pregled' && !a.blocks) options();
-      if (a.offers && a.offers.length) chips('Ово сајт уме да каже:', a.offers, 'pitaj-options');
+      if (a.offers && a.offers.length && !a.nesiguran) chips('Ово сајт уме да каже:', a.offers, 'pitaj-options');
       if (a.blocks && /^(mesto)$/.test(a.type)) a.blocks.forEach((b) => block(b, card));
       if (/^(odbijeno|nema|pregled)$/.test(a.status) && a.offers) {
         const ready = (a.actions || []).find((l) => /^trazi\.html/.test(l.href));
@@ -167,11 +197,14 @@
       doc.title = q ? `${q} | Питај Досије` : 'Питај | Досије';
       if (!q) { drawEmpty(); return; }
       box.setAttribute('aria-busy', 'true');
-      try { const a = await engine.ask(q, picks); if (mine !== turn) return; if (a.status === 'prazno') { last = null; drawEmpty(); } else { draw(a, picks); last = {q: a.q, key: a.key, at: a.at, type: a.type}; } if (focus && box.focus) box.focus({preventScroll: false}); } catch (error) { if (mine === turn) drawError(q, picks); if (win.console && win.console.error) win.console.error(error); }
+      try { const a = await engine.ask(q, picks); if (mine !== turn) return; if (a.status === 'prazno') { last = null; drawEmpty(); } else { draw(a, picks); keep(a); now = Object.assign(brief(a), {picks: picks || {}}); } if (focus && box.focus) box.focus({preventScroll: false}); } catch (error) { if (mine === turn) drawError(q, picks); if (win.console && win.console.error) win.console.error(error); }
       if (mine === turn) box.setAttribute('aria-busy', 'false');
     }
     function go(q, picks, focus) {
-      const address = writeAddress(q, picks);
+      if (now && now.q && now.q !== q && q) talk = [...talk.filter((t) => t.q !== now.q && t.q !== q), now].slice(-TURNS);
+      else talk = talk.filter((t) => t.q !== q);
+      drawTalk();
+      const address = writeAddress(q, picks, asked());
       try { if (win.history && win.history.pushState) win.history.pushState(null, '', q ? address : 'pitaj.html'); } catch (_) { /* file:// */ }
       return show(q, picks || {}, focus);
     }
@@ -179,7 +212,7 @@
     async function ask(q) {
       let whole = '';
       try { whole = last && engine.follow ? await engine.follow(q, last) : ''; } catch (error) { if (win.console && win.console.error) win.console.error(error); }
-      joined = whole;
+      joined = whole; typed = q;
       return go(whole || q, {}, true);
     }
     // ---- suggestions ----
@@ -206,7 +239,7 @@
       if (e.key === 'ArrowDown') { e.preventDefault(); move(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); } else if (e.key === 'Escape' && items.length) { e.preventDefault(); hide(); } else if (e.key === 'Enter' && choice >= 0) { e.preventDefault(); go(items[choice], {}, true); }
     });
     form.addEventListener('submit', (e) => { e.preventDefault(); return ask(input.value.trim()); });
-    if (win.addEventListener) win.addEventListener('popstate', () => { const a = readAddress(win.location.search); show(a.q, a.picks); });
+    if (win.addEventListener) win.addEventListener('popstate', () => { const a = readAddress(win.location.search); now = null; last = null; recall(a.pre).then(() => show(a.q, a.picks)); });
     if (examples) {
       examples.appendChild(h('h2', {text: 'Примери'}));
       examples.appendChild(h('ul', {}, engine.EXAMPLES.map((q) => h('li', {}, h('a', {href: `pitaj.html${writeAddress(q)}`, text: q, on: {click: (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return; e.preventDefault(); go(q, {}, true); }}})))));
@@ -214,7 +247,7 @@
     }
     const first = readAddress(win.location && win.location.search);
     // the index is needed for suggestions too, so load it before the first question
-    const ready = engine.init().then(() => show(first.q, first.picks), () => drawError(first.q, first.picks));
+    const ready = engine.init().then(() => recall(first.pre).then(() => show(first.q, first.picks)), () => drawError(first.q, first.picks));
     return {ready, go, ask, show, suggest, move};
   }
   function boot(win) {
@@ -245,9 +278,18 @@
       });
       return extra;
     };
-    const quietly = () => { kinds().catch(() => null); }, field = win.document.getElementById('pitaj-polje');
+    let sentences = null;
+    const nearest = () => {
+      sentences = sentences || new Promise((resolve, reject) => {
+        const s = win.document.createElement('script'), fail = () => { sentences = null; reject(new Error('Део за најближе реченице није учитан')); };
+        s.src = 'pitaj-zapis.js'; s.onload = () => (win.DOSIJE_PITAJ_ZAPIS ? resolve(win.DOSIJE_PITAJ_ZAPIS) : fail()); s.onerror = fail;
+        win.document.head.appendChild(s);
+      });
+      return sentences;
+    };
+    const quietly = () => { nearest().catch(() => null); kinds().catch(() => null); }, field = win.document.getElementById('pitaj-polje');
     if (/[?&]q=./.test(win.location.search || '')) quietly(); else if (field) field.addEventListener('focus', quietly);
-    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent, kinds}));
+    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent, kinds, nearest}));
   }
   return {mount, boot, readAddress, writeAddress, citation};
 });

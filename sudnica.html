@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head><script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Судница: докле је стигао сваки предмет у Досијеу, од пријаве до правоснажне пресуде, када је забележен последњи корак и колико трају поступци, са изворима.">
+  <title>Судница | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="sudnica-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="sudnica-view.css">
+</head>
+<body class="sd-body">
+  <a class="sd-skip" href="#sd-spisak">Пређи на предмете</a>
+  <header class="sd-bar"><a class="sd-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="sudnica.html" aria-current="page">Судница</a><a href="rentgen.html">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a><a href="dzep.html">Досије у џепу</a></nav></header>
+  <main class="sd">
+    <p class="sd-kicker">Од пријаве до правоснажне пресуде</p>
+    <h1>Судница</h1>
+    <p id="sd-zbir" class="sd-lead">Докле је стигао сваки предмет у Досијеу, када је забележен последњи корак и колико трају поступци.</p>
+    <p class="sd-muted">Дани се броје од последњег корака у нашем запису. Орган је могао да уради и нешто што није објављено или што још нисмо забележили. Оптужба није пресуда, а првостепена пресуда није коначна.</p>
+    <div id="sd-prikaz" class="sd-chips" role="group" aria-label="Шта да се прикаже"></div>
+    <div id="sd-staza" class="sd-ladder" role="group" aria-label="Докле су предмети стигли"></div>
+    <form id="sd-forma" class="sd-form" role="search" action="sudnica.html" method="get">
+      <div class="sd-field"><label for="sd-q">Нађи предмет</label><input id="sd-q" name="q" type="search" autocomplete="off" maxlength="80"></div>
+      <div class="sd-field"><label for="sd-organ">Код ког је органа</label><select id="sd-organ" name="organ"></select></div>
+      <div class="sd-field"><label for="sd-mesto">Општина или град</label><select id="sd-mesto" name="mesto"></select></div>
+      <div class="sd-field"><label for="sd-tema">Тема</label><select id="sd-tema" name="tema"></select></div>
+      <button type="button" id="sd-ponisti">Поништи</button>
+    </form>
+    <section id="sd-spisak" tabindex="-1" aria-label="Предмети">
+      <div class="sd-actions"><p id="sd-poruka" class="sd-message" role="status" aria-live="polite">Учитавање предмета…</p><button type="button" id="sd-veza" class="sd-soft">Копирај везу ка овом приказу</button></div>
+      <div id="sd-tabla"></div>
+    </section>
+    <section id="sd-pravila" aria-label="Како је рађено"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <dialog id="sd-predmet" aria-labelledby="sd-predmet-naslov"></dialog>
+  <dialog id="sd-slika" aria-labelledby="sd-slika-naslov"></dialog>
+  <script src="pismo.js"></script>
+  <script src="sudnica-view.js"></script>
+</body>
+</html>

@@ -18,6 +18,8 @@ Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja 
 | [Vlast na dan](vlast-na-dan.md) | ko je prema zapisima držao ključnu funkciju na izabrani dan, sa preciznošću, prazninama i protivrečnostima |
 | [Šta se pomerilo](posle-promene.md) | koji predmeti imaju nov korak organa posle izbora 25. oktobra 2026, koji stoje i koliko dana, bez zaključka o uzroku |
 | [Predmet za dva minuta](predmet-za-dva-minuta.md) | kako pravila od zapisa jednog predmeta prave nekoliko kartica, bez skraćivanja rečenica i bez jezičkog modela |
+| [Sudnica](sudnica.md) | kako je utvrđena faza svakog postupka, kako se broje dani od poslednjeg zabeleženog koraka i iz kojih predmeta je računato trajanje |
+| [Dosije na engleskom](english.md) | kako se predmeti prevode rečenicu po rečenicu, šta se poredi i kako stranica kaže da prevod kasni |
 | [Rentgen članka](rentgen.md) | koga i šta iz zapisa pominje nalepljeni tekst, i šta zapis o njima ima a tekst ne pominje |
 | [Ko je nadležan](ko-je-nadlezan.md) | koji organ mora da postupi u konkretnom problemu, po kom zakonu i u kom roku, sa izvorom svake tvrdnje |
 | [Živa hronologija](ziva-hronologija.md) | jedna vremenska osa predmeta, poslednji korak organa i dani bez pomaka |

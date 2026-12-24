@@ -77,6 +77,7 @@
       const nextE=new Map(next.entities.map(e=>[e.id,e])),nextC=new Map(),nextS=new Map(next.sources.map(s=>[s.id,s]));
       next.cases.forEach(c=>{nextC.set(c.id,c);nextE.set(c.id,{id:c.id,type:'case',name:c.title,role:c.status.label,bio:c.summary,sourceIds:c.sourceIds,timeline:c.events});});
       if(!force&&(document.hidden||document.querySelector('dialog[open]')))return false;
+      for(const key of Object.keys(D))if(!Object.hasOwn(next,key))delete D[key];
       Object.assign(D,next);actorMetricsIndex=null;atlasModelCache={revision:null,model:null};registryAssetIndexCache={revision:null,index:null};E.clear();C.clear();S.clear();
       for(const [id,record] of nextE)E.set(id,record);for(const [id,record] of nextC)C.set(id,record);for(const [id,record] of nextS)S.set(id,record);
       for(const record of registryEnrichments.values())installRegistryGraph(record);
@@ -108,8 +109,8 @@
   async function leaveRouteSlice(){
     const light=window.DOSIJE_LIGHT,at=location.hash;
     if(light){
-      const record=at.match(/^#\/((?:slucaj|subjekt|osoba)\/[a-zA-Z0-9][a-zA-Z0-9._~-]*)$/)?.[1];
-      const [snapshot]=await Promise.all([record?light.record?.(record):light.snapshot(at),record?light.rest():null]);
+      const record=light.profileOf?.(at)?null:at.match(/^#\/((?:slucaj|subjekt|osoba)\/[a-zA-Z0-9][a-zA-Z0-9._~-]*)$/)?.[1];
+      const [snapshot]=await Promise.all([record?light.record?.(record):light.snapshot(at),record?light.rest():light.need?.(at)]);
       if(at!==location.hash&&!activeSliceRoute())return leaveRouteSlice();
       if(!routeSlice)return true;
       if(snapshot){installSlice(snapshot);return true;}
@@ -279,6 +280,7 @@
       for(const full of ['corpus-candidates.js','corpus-mentions-data.js']){const idx=files.indexOf(full);if(idx>=0)files.splice(idx,1);}
       files.push(profileAsset);
     }
+    if(route==='mreza'&&lightNetwork()){const part=profileCorpusAsset(networkCenter());files.splice(0,files.length,...(part?[part]:[]),'comention-data.js');}
     if(route==='istrazivanje'&&new URLSearchParams(location.hash.split('?')[1]||'').get('view')==='korpus')
       files.push('scene-corpus-workbench.js','corpus-workbench-adapter.js');
     if(['osoba','subjekt'].includes(route)&&document.querySelector('meta[name="dosije-speech-available"][content="1"]'))files.push('speech-profile.js','speech-data.js');
@@ -313,6 +315,7 @@
     if(['rokovi','osoba','subjekt','slucaj'].includes(route)&&promisesEnabled())files.push('promises-view.js','promises-data.js');
     if(route==='pokrivenost'&&corpusCoverageEnabled())files.push('corpus-coverage-view.js');
     if(route==='brojke'&&brojkeRoute())files.push('brojke-view.js');
+    if(typeof D!=='undefined'&&D.brief&&files.includes('profile-brief-data.js'))files.splice(files.indexOf('profile-brief-data.js'),1); // a small profile record brings its own brief
     files.forEach(filename=>{if(viewAssets.has(filename))return;viewAssets.set(filename,'loading');const script=document.createElement('script');if(/^sepa-data(?:-part-[0-9]+)?\.js$/.test(filename))script.async=false;script.src=filename;script.onload=()=>{if(filename==='analysis-signals.js'&&window.DOSIJE_SIGNALS?.signals){const signals=window.DOSIJE_SIGNALS.signals;window.DOSIJE_SIGNALS.signals=signals.filter(s=>!(s.method==='corpus-pattern-detector'&&s.label?.startsWith('TEMPORAL_SEQUENCE:')&&!s.corpusEvidence));}viewAssets.set(filename,'ready');script.remove();if(!corpusAtlasEntry(location.hash))render(false);};script.onerror=()=>{viewAssets.set(filename,'failed');script.remove();if(!corpusAtlasEntry(location.hash)){toast('Додатни подаци нису учитани. Освежите страницу.');render(false);}};document.head.append(script);});
     return files.some(name=>viewAssets.get(name)==='loading');
   }
@@ -624,10 +627,11 @@
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){const g=document.querySelector('.qnav-group[open]');if(g){g.open=false;g.querySelector('summary').focus();}}});
   let qnavOpen=null;
   // Standalone pages that turn records into something a reader can use: an answer, a dossier, a request.
-  const actionTools=[['pitaj.html','Питај Досије','постави питање обичним речима и добиј одговор са изворима'],['prica.html','Предмет за два минута','сваки предмет у неколико картица: шта је било, ко је у причи и шта не знамо'],['sklopi.html','Склопи досије','споји људе, фирме и предмете у једну хронологију за дељење и штампу'],
+  const actionTools=[['pitaj.html','Питај Досије','постави питање обичним речима и добиј одговор са изворима'],['prica.html','Предмет за два минута','сваки предмет у неколико картица: шта је било, ко је у причи и шта не знамо'],['sudnica.html','Судница','докле је стигао сваки предмет, од пријаве до правоснажне пресуде, и колико дуго нема новог корака'],['sklopi.html','Склопи досије','споји људе, фирме и предмете у једну хронологију за дељење и штампу'],
     ['trazi.html','Затражи документ','готов захтев органу за оно што још не знамо'],['vlast.html','Власт на дан','ко је држао кључне функције било ког дана од 2000. године'],
     ['rentgen.html','Рентген чланка','налепи вест и види шта јавни запис каже о људима, установама и предметима у њој'],['nadlezni.html','Ко је надлежан','опиши проблем и види који орган мора да поступи, у ком року и шта да му напишеш'],
-    ['prati-novac.html','Прати новац','упиши фирму, медиј или општину и види сваки забележен траг јавног новца'],['posle-promene.html','Шта се померило','који предмети имају нов корак после избора 25. октобра 2026, а који стоје']];
+    ['prati-novac.html','Прати новац','упиши фирму, медиј или општину и види сваки забележен траг јавног новца'],['posle-promene.html','Шта се померило','који предмети имају нов корак после избора 25. октобра 2026, а који стоје'],
+    ['dzep.html','Досије у џепу','предмети, праћење промена и пет питања дана на телефону, и без интернета']];
   // Ready requests per case (trazi-cases.json), fetched once. Without the file the plain link stays.
   let traziCounts=null,traziAsked=false;
   function traziLinkText(id){
@@ -1118,6 +1122,16 @@
     if(!scope.compare&&validNetworkYear(scope.year))return base+'?godina='+scope.year+(scope.unknown?'&nepoznato=1':'');
     return base;
   }
+  // On a small network the articles and questions come for the actor in the middle, not for everyone.
+  let networkNames=null,networkNamesFlight=null;
+  const lightNetwork=()=>['profile','network'].includes(routeSlice?.light);
+  const networkCenter=()=>networkDateRoute(location.hash)?.actor||({campaigns:'srpska-napredna-stranka',business:'slobodan-tesic'})[state.graphMode]||'aleksandar-vucic';
+  const wholeNetworkOptions=networkOptions;
+  networkOptions=function(){
+    const options=wholeNetworkOptions();if(!lightNetwork())return options;
+    const id=options.graph.central?.id;
+    return {...options,corpus:profileCorpusOptions(id).corpus,investigationHtml:id&&window.DOSIJE_INVESTIGATION_DIMENSIONS?.renderPanel({actorId:id,signals:D.signals||[],entities:E,cases:C,sources:S,year:state.graphYear})};
+  };
   let networkBorrowedTime=null;
   const networkTimeState=()=>({actor:state.graphFocus,year:state.graphYear,compare:state.graphCompare,before:state.graphBefore,after:state.graphAfter,unknown:state.graphUnknownPeriods});
   function applyNetworkTime(t){Object.assign(state,{graphYear:t.year,graphCompare:t.compare,graphBefore:t.before,graphAfter:t.after,graphUnknownPeriods:t.unknown});}
@@ -4891,7 +4905,8 @@
       const others=new Set((adj.get(n)||[]).map(f=>f.to));
       if(C.has(n)){for(const o of others)bump(o,2,'cases');continue;}
       if(E.get(n)?.type==='person'){bump(n,3,'rel');continue;}
-      if(others.size<=40)for(const o of others)if(E.get(o)?.type==='person')bump(o,1,'orgs');
+      // A small profile record brings these people with it: its own relations do not reach that far.
+      for(const o of D.sharedBodies?D.sharedBodies[n]||[]:others.size<=40?others:[])if(E.get(o)?.type==='person')bump(o,1,'orgs');
     }
     const top=[...score].filter(([,v])=>v>=2).sort((x,y)=>y[1]-x[1]||(E.get(y[0])?.type==='person')-(E.get(x[0])?.type==='person')||vezaName(x[0]).localeCompare(vezaName(y[0]),'sr')).slice(0,8);
     const plural=(n,one,few,many)=>n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many;
@@ -5074,6 +5089,7 @@
     root.querySelectorAll('.entity-card').forEach(card=>{const e=E.get(card.getAttribute('href')?.split('/').pop()),eyebrow=card.querySelector('.eyebrow');if(!e||!eyebrow)return;eyebrow.querySelector('svg')?.remove();if(!card.querySelector('img'))eyebrow.insertAdjacentHTML('afterbegin',`<img class="entity-symbol" src="${symbol(e)}" alt="">`);});
   }
   function enhanceGraphControls(){
+    if(routeSlice?.light==='network')app.querySelector('.network-filters')?.insertAdjacentHTML('beforebegin','<p class="network-small-note">Приказане су везе уређених записа. Везе једне особе или установе из регистра отвара избор имена. <button type="button" class="button secondary" data-action="whole-network">Учитај и цео регистар функција (велико преузимање)</button></p>');
     const layout=document.querySelector('.graph-layout');if(!layout)return;
     const focusSelect=document.getElementById('graph-focus'),current=E.get(state.graphFocus);
     if(focusSelect){
@@ -5594,6 +5610,19 @@
   }
   let explicitSearchRegistryLoad=null;
   let pendingSliceSearch=false;
+  let pendingSearchText='';
+  // On a light page the box opens over the small search rows; everything else, or a reader who asks for more, needs the whole graph.
+  function searchSmall(launcher){
+    if(!routeSlice?.light||pendingSliceSearch)return false;
+    pendingSliceSearch=true;
+    const at=location.hash,status=sliceIntentStatus(launcher||document.activeElement,'Учитавање претраге…');
+    window.DOSIJE_LIGHT.finder().then(found=>{
+      pendingSliceSearch=false;status.remove();
+      if(at!==location.hash)return;
+      if(found)openSearch(launcher,found);else searchModal(launcher);
+    });
+    return true;
+  }
   function searchModal(launcher){
     if(routeSlice){
       if(pendingSliceSearch)return;
@@ -5607,7 +5636,12 @@
       }).finally(()=>{pendingSliceSearch=false;});
       return;
     }
-    const opener=launcher||document.activeElement;const snapshot=findSnapshot(D),exact=createFindNumberResolver(D);const dialog=modal(`<div class="search-box">${icon('search',22)}<input id="global-search" type="search" aria-describedby="global-search-status" aria-controls="search-results" placeholder="Име, компанија, случај, година..." aria-label="Претрага имена, описа и метаподатака извора" autocomplete="off"><button data-action="close" aria-label="Затвори">${icon('close',18)}</button></div><h2 id="modal-title" class="sr-only">Претрага базе</h2><p id="global-search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="search-results" id="search-results">${searchResults('',snapshot)}</div><div class="search-foot">↑ ↓ бира резултат · Enter отвара · Ћирилица и латиница · Имена, описи и метаподаци извора, не пуни текстови или OCR. ${window.DOSIJE_FIND_DOCUMENT_NUMBER?.help||''} ${wholeRegistryPayload?'':'<button type="button" id="global-search-expand">Укључи цео регистар функција (велико преузимање)</button> · '} ${wholeRegistryPayload?'':'<span id="global-search-registry-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span>'} <a id="global-reviewed-search-link" href="#/izvori?reviewed=visual">Претражи јавне сажетке и ограничења прегледаних извора</a> · Esc за затварање</div>`,'search-dialog');const input=document.getElementById('global-search');findSession={dialog,input,snapshot,opener,exact,exactStatus:null};bindSearchKeys(dialog);if(snapshot.prepare&&typeof setTimeout==='function')setTimeout(()=>{if(findSession?.snapshot===snapshot)snapshot.prepare();},60);const expand=dialog.querySelector('#global-search-expand');expand?.addEventListener('click',expandGlobalSearch);updateGlobalSearchStatus();input.focus();if(expand&&explicitSearchRegistryLoad)updateGlobalSearchRegistry(findSession,expand,explicitSearchRegistryLoad);}
+    openSearch(launcher,D);
+  }
+  // `data` is the loaded graph, or on a light page the small search rows of the same people, organizations, cases and sources.
+  function openSearch(launcher,data){
+    const small=data!==D;
+    const opener=launcher||document.activeElement;const snapshot=findSnapshot(data),exact=createFindNumberResolver(data);const dialog=modal(`<div class="search-box">${icon('search',22)}<input id="global-search" type="search" aria-describedby="global-search-status" aria-controls="search-results" placeholder="Име, компанија, случај, година..." aria-label="Претрага имена, описа и метаподатака извора" autocomplete="off"><button data-action="close" aria-label="Затвори">${icon('close',18)}</button></div><h2 id="modal-title" class="sr-only">Претрага базе</h2><p id="global-search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="search-results" id="search-results">${searchResults('',snapshot)}</div><div class="search-foot">↑ ↓ бира резултат · Enter отвара · Ћирилица и латиница · Имена, описи и метаподаци извора, не пуни текстови или OCR. ${window.DOSIJE_FIND_DOCUMENT_NUMBER?.help||''} ${small?'<button type="button" id="global-search-whole">Тражи и по броју документа (велико преузимање)</button> · ':wholeRegistryPayload?'':'<button type="button" id="global-search-expand">Укључи цео регистар функција (велико преузимање)</button> · '} ${wholeRegistryPayload?'':'<span id="global-search-registry-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span>'} <a id="global-reviewed-search-link" href="#/izvori?reviewed=visual">Претражи јавне сажетке и ограничења прегледаних извора</a> · Esc за затварање</div>`,'search-dialog');const input=document.getElementById('global-search');findSession={dialog,input,snapshot,opener,exact,exactStatus:null};bindSearchKeys(dialog);if(snapshot.prepare&&typeof setTimeout==='function')setTimeout(()=>{if(findSession?.snapshot===snapshot)snapshot.prepare();},60);if(small)dialog.querySelector('#global-search-whole')?.addEventListener('click',()=>{const value=input.value;dialog.close();pendingSearchText=value;searchModal(opener);});if(pendingSearchText){input.value=pendingSearchText;pendingSearchText='';input.dispatchEvent(new Event('input',{bubbles:true}));}const expand=dialog.querySelector('#global-search-expand');expand?.addEventListener('click',expandGlobalSearch);updateGlobalSearchStatus();input.focus();if(expand&&explicitSearchRegistryLoad)updateGlobalSearchRegistry(findSession,expand,explicitSearchRegistryLoad);}
   function setGlobalSearchRegistryStatus(session,button,text){
     button.textContent=text;localize(button);
     const status=session.dialog.querySelector('#global-search-registry-status');
@@ -5804,7 +5838,9 @@
     if(publicNavigationFailure===scope){failed(true);return;}
     if(publicNavigationFailure!==null)publicNavigationFailure=null;
     if(!publicNavigationFlight){
-      const flight=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH.load(fetch,{marker}).then(index=>{
+      // The small search already holds people and organizations: only events, places, years and Lupa signs are missing.
+      const view=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH;
+      const flight=(D.signs?window.DOSIJE_LIGHT.signs(D.signs).then(view.create).catch(()=>view.load(fetch,{marker})):view.load(fetch,{marker})).then(index=>{
         if(index.revision!==revision){const error=Error('Search edition mismatch');if(marker!==null)error.code='DOSIJE_NAV_IMMUTABLE';throw error;}return index;
       });
       publicNavigationFlight=flight;
@@ -5822,7 +5858,7 @@
           details='<article class="public-navigation-search-detail" data-result-id="'+esc(selection[0])+'"><h3>'+esc(item.title)+'</h3><p data-original-source>'+esc(item.description)+'</p><p>Врста записа: '+(item.type==='municipality'?'Општина':'Траг Лупе')+'</p><p role="status">Пуни приказ није укључен у ово издање. Ово је проверен навигациони запис, не доказ кривице.</p><ul>'+item.sources.map(([title,publisher,url])=>'<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer"><span translate="no" data-exact-source-id>'+esc(title)+'</span></a> · <span translate="no" data-exact-source-id>'+esc(publisher)+'</span> · '+(item.captureDate?'Датум архивског снимка: '+esc(item.captureDate):'датум није доступан')+'</li>').join('')+'</ul></article>';
         }else details='<p role="status">Изабрани запис није једнозначно доступан у овом упиту.</p>';
       }
-      host.innerHTML='<h2>Тачни трагови и записи</h2>'+details+hits.map(r=>'<a class="public-navigation-search-result search-result" data-result-type="'+esc(r.type)+'" data-result-id="'+esc(r.id)+'" href="'+esc(r.href)+'"><div><strong>'+esc(r.title)+'</strong><small>'+esc(r.typeLabel)+' · '+esc(r.why)+(r.direct===false?' · Сажетак са извором; пуни приказ није у издању.':'')+'</small></div></a>').join('')+(!hits.length?'<p role="status">Нема прецизних навигационих погодака.</p>':'');
+      host.innerHTML='<h2>Тачни трагови и записи</h2>'+details+hits.map(r=>'<a class="public-navigation-search-result search-result" data-result-type="'+esc(r.type)+'" data-result-id="'+esc(r.id)+'" href="'+esc(r.href)+'"><div><strong>'+esc(r.title)+'</strong><small>'+esc(r.typeLabel)+' · '+esc(r.why)+(r.direct===false?' · Сажетак са извором; пуни приказ није у издању.':'')+'</small></div></a>').join('')+(!hits.length?'<p role="status">'+(D.signs?'Нема догађаја, општине ни трага Лупе под тим речима. Људи и организације су у списку испод.':'Нема прецизних навигационих погодака.')+'</p>':'');
       localize(host);
     }catch(error){if(current()){
       const immutable=marker!==null&&error?.code==='DOSIJE_NAV_IMMUTABLE';
@@ -5974,13 +6010,18 @@
     if(!routeSlice.light)return false;
     if(routeSlice.compactSearch&&name==='search-load-archive')return true;
     if(['close','add','save','export','delete-draft','inbox-draft'].includes(name)||name.startsWith('contribute')&&name!=='contribute-questions-more'||name.startsWith('follow-'))return true;
+    if(lightNetwork()&&(name.startsWith('zoom-')||['graph-next','graph-prev','graph-back','graph-all-years'].includes(name)))return true;
+    if(routeSlice.light==='network'&&name==='filter')return true;
+    if(routeSlice.light==='profile'&&['gcard-edge','load-declaration-items'].includes(name))return true;
     return routeSlice.light==='overview'&&['directory-prev','directory-next','filter'].includes(name);
   }
   const wholeDirectoryFields=new Set(['directory-search','directory-category','directory-party','directory-related-query','directory-related','directory-entity-category','directory-organization-facet']);
+  // One step from an actor is in its record; another step or one case needs everyone's ties.
+  const wholeNetworkFields=new Set(['graph-depth','graph-case','graph-kind']);
   const wholeDirectoryWaits=new Map();
   function wantWholeDirectory(event){
-    const field=event.target;
-    if(routeSlice?.light!=='directory'||!wholeDirectoryFields.has(field.id))return;
+    const field=event.target,ties=routeSlice?.light==='profile'&&wholeNetworkFields.has(field.id);
+    if(!ties&&(routeSlice?.light!=='directory'||!wholeDirectoryFields.has(field.id)))return;
     event.stopImmediatePropagation();
     if(wholeDirectoryWaits.has(field))return;
     const at=location.hash,type=event.type,control=field.closest('.directory-control')||field.parentElement;
@@ -5988,11 +6029,11 @@
     // The message stands under the field in use: on a phone the list itself is below the screen.
     let note=control.querySelector('[data-whole-directory]');
     if(!note){note=document.createElement('small');note.dataset.wholeDirectory='';note.setAttribute('role','status');control.append(note);}
-    note.textContent='Учитава се цео списак. На споријој вези то може да потраје…';localize(note);
+    note.textContent=(ties?'Учитава се цела мрежа.':'Учитава се цео списак.')+' На споријој вези то може да потраје…';localize(note);
     hydrateRouteSlice().then(async ok=>{
       wholeDirectoryWaits.delete(field);
       if(at!==location.hash||!field.isConnected)return;
-      if(!ok){note.textContent='Списак није учитан. Проверите везу и покушајте поново.';localize(note);return;}
+      if(!ok){note.textContent=(ties?'Мрежа':'Списак')+' није '+(ties?'учитана':'учитан')+'. Проверите везу и покушајте поново.';localize(note);return;}
       // The role of an institution is known only after the register of functions is joined.
       if(field.id==='directory-organization-facet'){state.organizationFacet=field.value;await refreshWholeRegistry(true);}
       note.remove();
@@ -6113,7 +6154,7 @@
         leavingSlice=!!globalThis.DOSIJE_LIGHT&&!(routeSlice.compactSearch&&compactSearchFailed);
         hydrateRouteSlice().then(ok=>{
           pendingSliceRoute=false;
-          if(ok||activeSliceRoute())render(scroll);
+          if(ok||activeSliceRoute()){if(scroll)globalThis.scrollTo?.(0,0);render(scroll);} // the next page may first wait for its own files
           else{
             app.innerHTML=shell('<p role="status">Учитавање није успело.</p><button type="button" data-action="retry-slice-route">Покушајте поново</button>','');
             localize(app);
@@ -6226,6 +6267,7 @@
     const action=event.target.closest('[data-action]');
     const summary=event.target.closest('details[data-case-details] > summary, details[data-profile-details] > summary');
     if(action?.dataset.action==='retry-slice-route'){event.preventDefault();event.stopImmediatePropagation();render();return;}
+    if(summary&&!action&&routeSlice.light==='profile')return; // the record holds the whole dossier
     if(action&&!summary&&lightAction(action.dataset.action))return;
     if(!summary&&(!action||['search','script'].includes(action.dataset.action)))return;
     event.preventDefault();event.stopImmediatePropagation();
@@ -6319,8 +6361,9 @@
     else if(action==='script'){workspace.script=workspace.script==='lat'?'cyr':'lat';persist();render(false);}
     else if(action==='save'){const i=workspace.saved.indexOf(id);if(i===-1){workspace.saved.push(id);if(FOLLOW)workspace.follow[id]=followEntryForNewFollow(id);}else{workspace.saved.splice(i,1);delete workspace.follow?.[id];}const ok=persist();render(false);if(ok)toast(i===-1?'Досије је сачуван на радном столу.':'Праћење је уклоњено.');document.querySelector(`[data-action="save"][data-id="${CSS.escape(id)}"]`)?.focus();}
     else if(action==='follow-seen'||action==='follow-seen-all')markFollowSeen(action==='follow-seen-all'?workspace.saved.slice():[id]);
-    else if(action==='search')searchModal(target);
+    else if(action==='search'){if(!searchSmall(target))searchModal(target);}
     else if(action==='whole-maps')render(false);
+    else if(action==='whole-network')render(false);
     else if(action==='path')pathModal();
     else if(action==='add')addSource(C.has(id)?id:'');
     else if(action==='contribute')openContribution(contributionSeedFrom(target));
@@ -6347,9 +6390,9 @@
   });
   document.addEventListener('keydown',event=>{
     if(event.target.id==='source-page-input'&&event.key==='Enter'){event.preventDefault();goSourcePage(event.target.value);return;}
-    if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'){event.preventDefault();if(document.querySelector('dialog[open]'))closeModal();else searchModal();}
+    if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'){event.preventDefault();if(document.querySelector('dialog[open]'))closeModal();else if(!searchSmall())searchModal();}
     // Пречица „/“ отвара претрагу кад корисник није у пољу за унос.
-    if(event.key==='/'&&!event.metaKey&&!event.ctrlKey&&!event.altKey&&!document.querySelector('dialog[open]')&&!/^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName||'')){event.preventDefault();searchModal();}
+    if(event.key==='/'&&!event.metaKey&&!event.ctrlKey&&!event.altKey&&!document.querySelector('dialog[open]')&&!/^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName||'')){event.preventDefault();if(!searchSmall())searchModal();}
     // Esc затвара панел насловне мапе кад дијалог није отворен.
     if(event.key==='Escape'&&!document.querySelector('dialog[open]')){
       if(state.homePanel&&document.getElementById('home-map')){state.homePanel=null;state.homePanelStack=[];refreshHomeMap();document.getElementById('home-map-canvas')?.focus();}
@@ -6359,7 +6402,9 @@
   document.addEventListener('input',event=>{
     if(event.target.id==='graph-focus-query'){
       const query=normalize(event.target.value.trim()),select=document.getElementById('graph-focus');
-      if(select){const entities=Array.isArray(D.entities)?D.entities:[],counts=new Map();for(const entity of entities){if(typeof entity?.id==='string'&&entity.id.trim())counts.set(entity.id,(counts.get(entity.id)||0)+1);}const matches=query.length>=2?entities.filter(e=>e&&counts.get(e.id)===1&&E.get(e.id)?.id===e.id&&!C.has(e.id)&&normalize(e.name||'').includes(query)).slice(0,50):[];select.innerHTML='<option value="">Изабери резултат или целу област</option>'+matches.map(e=>`<option value="${esc(e.id)}">${esc(e.name)} · ${esc(kindName(e.type))} · ${esc(e.id)}</option>`).join('');}
+      // A small network knows only the actors on it; names come from the search rows.
+      if(lightNetwork()&&!networkNames){if(query.length>=2&&!networkNamesFlight){const field=event.target;networkNamesFlight=window.DOSIJE_LIGHT.finder().then(found=>{networkNames=found?.entities||null;if(networkNames&&field.isConnected)field.dispatchEvent(new Event('input',{bubbles:true}));}).finally(()=>{networkNamesFlight=null;});if(select)select.innerHTML='<option value="">'+tr('Учитавају се имена…')+'</option>';}return;}
+      if(select){const small=lightNetwork(),entities=small?networkNames:Array.isArray(D.entities)?D.entities:[],counts=new Map();for(const entity of entities){if(typeof entity?.id==='string'&&entity.id.trim())counts.set(entity.id,(counts.get(entity.id)||0)+1);}const matches=query.length>=2?entities.filter(e=>e&&counts.get(e.id)===1&&(small||E.get(e.id)?.id===e.id)&&!C.has(e.id)&&normalize(e.name||'').includes(query)).slice(0,50):[];select.innerHTML='<option value="">Изабери резултат или целу област</option>'+matches.map(e=>`<option value="${esc(e.id)}">${esc(e.name)} · ${esc(kindName(e.type))} · ${esc(e.id)}</option>`).join('');}
       return;
     }
     if(event.target.id==='directory-related-query'){

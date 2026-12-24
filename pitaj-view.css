@@ -78,3 +78,10 @@
 .pitaj-fold > summary::before { content: "▸"; margin-right: .5rem; }
 .pitaj-fold[open] > summary::before { content: "▾"; }
 @media (max-width: 640px) { .pitaj-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .pitaj-bar nav a { flex: none; white-space: nowrap; } }
+.pitaj-nit { margin: 0 0 1rem; padding: .8rem 1rem 1rem; border: 1px solid #3f6259; border-radius: 8px; background: #102c2c; }
+.pitaj-nit[hidden] { display: none; }
+.pitaj-nit h2 { margin: 0 0 .4rem; font-size: 1.02rem; }
+.pitaj-nit ol { display: grid; gap: .55rem; margin: 0; padding-left: 1.4rem; }
+.pitaj-nit li > a { display: inline-block; padding: .25rem 0; font-weight: 700; }
+.pitaj-nit p { margin: .1rem 0; }
+.pitaj-nit .pitaj-actions { margin-top: .8rem; }
