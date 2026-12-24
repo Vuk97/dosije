@@ -367,7 +367,7 @@
         return x.answer(s, 'vlasnistvo', 'nema', who ? `У записима нема уписаног власништва за име ${e.name}.` : `У записима није уписано ко је власник: ${e.name}.`, {gaps: ['Списак садржи само власништво уписано на сајту са извором. Званични подаци су у АПР-у.'], links: [{text: `Профил: ${e.name}`, href: x.actorHref(e)}, ...x.casesOf(e).slice(0, 3).map((c) => ({text: `Предмет: ${c.title}`, href: x.caseHref(c.id)}))], key: {names: []}});
       }
       const r = x.clearCase(full);
-      if (r && r.c && r.full && r.sharp && !only2.length && !r.c.people.some(([n]) => V.r.some((v) => v[1] === n))) return silentRecord(s, 'vlasnistvo', r.c, `У записима није уписано ко је власник; о томе постоји ${inCase(r.c)}.`);
+      if (r && r.c && r.full && r.sharp && !only2.length && !r.c.people.some(([n]) => V.r.some((v) => v[1] === n))) return silentRecord(s, 'vlasnistvo', r.c, `Ко је власник није уписано као посебан податак; шта запис каже о власништву стоји у ${inCase(r.c).replace(/^предмет /, 'предмету ')}.`);
       return null;
     }
     // ---------- a town ----------

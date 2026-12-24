@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026.xml</id>
+ <title>Досије: Димитровград: хапшење 28 особа због осигурања запослених плаћеног из буџета</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-24T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/e4a34f4e</id>
+  <title>Нов догађај у предмету: Ана Брнабић, генерална секретарка СНС, оспорила је хапшења на мрежи Икс. Навела је да је за добровољно здравствено осигурање запослених спроведена јавна набавк…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-24. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/e184a81f</id>
+  <title>Стање предмета: Осумњиченима је 24. децембра 2026. одређено задржавање до 48 сати, следи саслушање у тужилаштву. Оптужнице нема.</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026" />
+  <summary type="text">Датум: 2026-12-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/a3ef498a</id>
+  <title>Нов догађај у предмету: По налогу Вишег јавног тужилаштва у Нишу ухапшено је 28 особа, међу њима председник општине Димитровград Владица Димитров. Сумња се на злоупотребу службеног по…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-24. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/a0ac966b</id>
+  <title>Нов догађај у предмету: Почетак периода за који тужилаштво сумња да је осигурање запослених незаконито плаћано из буџета. Период траје до 26. фебруара 2026, а тужилаштво наводи одлуке…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-11-15. Извор: Инсајдер.</summary>
+ </entry>
+</feed>

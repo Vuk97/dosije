@@ -346,7 +346,7 @@
 {"id":"vjt-belgrade","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-kostolac-industrial-railway"],"vrsta":"institution"}
 {"id":"vjt-beograd","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-procurement-grcic","hotel-jugoslavija-site-construction-without-permit-2026","sapic-trieste-villa-asset-report","sound-device-15-march-2025-investigation-echr","vjt-beograd-supreme-prosecutor-commission-2026"],"vrsta":"institution"}
 {"id":"vjt-kraljevo","ime":"Више јавно тужилаштво у Краљеву","predmeti":["jagodina-markovic-allegations","zabela-prison-warden-voting-bribery-2026"],"vrsta":"institution"}
-{"id":"vjt-nis","ime":"Више јавно тужилаштво у Нишу","predmeti":["leskovac-dubocica-road-procurement-2026","zijin-mining-procurement-bribery"],"vrsta":"institution"}
+{"id":"vjt-nis","ime":"Више јавно тужилаштво у Нишу","predmeti":["dimitrovgrad-employee-health-insurance-arrests-2026","leskovac-dubocica-road-procurement-2026","zijin-mining-procurement-bribery"],"vrsta":"institution"}
 {"id":"vlada","ime":"Влада Републике Србије","predmeti":["belgrade-airport-concession-disclosure","expo-procurement-disclosure","generalstab-cultural-status-trial","sound-device-15-march-2025-investigation-echr","vinca-waste-plant-environmental-review","vucic-pardons-student-attacks-echr"],"vrsta":"institution"}
 {"id":"vladan-zagradanin","ime":"Владан Заграђанин","predmeti":["kofer-simic-zagradanin"],"vrsta":"person"}
 {"id":"vladica-gavrilovic","ime":"Владица Гавриловић","predmeti":["tri-plus-local-funding"],"vrsta":"person"}

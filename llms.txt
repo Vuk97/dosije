@@ -2,7 +2,7 @@
 
 > Javni pregled predmeta, osoba, subjekata i opština u Srbiji, sa navodima i upućivanjem na izvore.
 
-Mašinski format v1. Javno izdanje: aadafe2a35787d6afcacc2d6a149d265ad2c1290. Datum izdanja: 2026-10-24.
+Mašinski format v1. Javno izdanje: c3b16a36cc751beb6f5946eadb608bc7845cff76. Datum izdanja: 2026-10-24.
 
 ## Podaci
 
@@ -12,7 +12,7 @@ Mašinski format v1. Javno izdanje: aadafe2a35787d6afcacc2d6a149d265ad2c1290. Da
 - [Metodologija](./#/metodologija): kako su navodi i izvori predstavljeni.
 - [Ispravke i izvori](./#/doprinesi): prijava greške ili dodatnog izvora.
 
-Broj izvezenih zapisa: osoba=458, predmet=175, subjekt=5012, opstina=202.
+Broj izvezenih zapisa: osoba=458, predmet=176, subjekt=5012, opstina=202.
 
 U indeksu je path relativna putanja prema podaci/v1/ (gde je indeks.json), page je puna adresa javne stranice, a sha256 sažetak tačnih bajtova JSON zapisa. Oznaka editionDate je datum izdanja, ne datum izvora.
 
