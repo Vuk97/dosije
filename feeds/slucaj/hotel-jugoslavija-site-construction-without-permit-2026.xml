@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/hotel-jugoslavija-site-construction-without-permit-2026.xml</id>
  <title>Досије: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/hotel-jugoslavija-site-construction-without-permit-2026.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/c20b1433</id>
+  <title>Нов догађај у предмету: Задржавање до 48 сати одређено је и трећем осумњиченом, који се вратио у земљу и јавио надлежнима. Компанија наводи да није био у бекству, већ на службеном пут…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-24. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/92f8eca6</id>
+  <title>Стање предмета: Предистражни поступак Трећег основног јавног тужилаштва у Београду; троје осумњичених задржано до 48 сати 23. и 24. децембра 2026. Оптужнице нема.</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026" />
+  <summary type="text">Датум: 2026-12-24.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/628f3f7a</id>
+  <title>Нов догађај у предмету: Треће основно јавно тужилаштво у Београду одредило је задржавање до 48 сати за два одговорна лица из две компаније, због сумње на грађење без грађевинске дозво…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: РТВ, према Танјугу.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/cc0935a6</id>
+  <title>Нов догађај у предмету: Апелационо јавно тужилаштво у Београду поништило је одлуку Вишег тужилаштва о измештању предмета; за поступање је надлежно Треће основно јавно тужилаштво, обја…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-26. Извор: Mondo.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/4a59f389</id>
   <title>Нов догађај у предмету: Према НС Репортеру, ВЈТ у Београду усвојило је и други захтев за изузеће, поднет 16. новембра, оценивши да начин на који је Треће ОЈТ обавештавало јавност указ…</title>
@@ -43,12 +71,5 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=0" />
   <summary type="text">Датум: 2025-11. Извор: Форбс Србија.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/17542ca8</id>
-  <title>Стање предмета: Предистражни поступак; предмет води Прво основно јавно тужилаштво у Београду. Оптужнице нема.</title>
-  <updated>2026-11-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026" />
-  <summary type="text">Датум: 2026-11-23.</summary>
  </entry>
 </feed>

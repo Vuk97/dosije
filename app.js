@@ -18,11 +18,40 @@
   let refreshFlight = null;
   let sliceHydration = null;
   let leavingSlice = false;
+  let compactSearchController=null,compactSearchResult=null,compactSearchHash=null,compactSearchFailed=false;
+  function retireCompactSearch(){
+    compactSearchController?.close();compactSearchController=null;compactSearchResult=null;compactSearchHash=null;
+  }
+  function syncCompactSearch(){
+    if(!routeSlice?.compactSearch||compactSearchFailed)return;
+    const session=window.DOSIJE_COMPACT_SEARCH_SESSION,revision=D.meta?.revision,stamp=routeSlice;
+    if(!compactSearchController){
+      const current=receipt=>routeSlice===stamp&&!compactSearchFailed&&receipt.hash===location.hash&&receipt.edition===D.meta?.revision;
+      const fallback=receipt=>{if(current(receipt)){compactSearchFailed=true;Promise.resolve().then(()=>render(false));}};
+      try{
+        compactSearchController=session.bind({rank:window.DOSIJE_SEARCH,
+          render:receipt=>{if(current(receipt)){compactSearchResult=receipt;render(false);}},
+          legacyFallback:fallback,normalHydrate:fallback,
+          loadArchive:async()=>{const view=window.DOSIJE_ARCHIVE_VIEW;if(!view?.load||!view?.loaded)throw Error('Archive unavailable');await view.load();const data=view.loaded();if(!Array.isArray(data?.rows))throw Error('Archive unavailable');return data;},
+          archiveStatus:status=>{if(status.state==='error'&&routeSlice===stamp){const button=app.querySelector('[data-action="search-load-archive"]');button?.removeAttribute('aria-disabled');if(button)button.textContent=tr('Покушајте поново');}}
+        });
+      }catch{compactSearchFailed=true;Promise.resolve().then(()=>render(false));return;}
+    }
+    if(compactSearchHash!==location.hash){compactSearchHash=location.hash;compactSearchResult=null;compactSearchController.enter(location.hash,revision);}
+  }
   async function performVisibleRefresh(force){
     if(!force&&(document.hidden||document.querySelector('dialog[open]')))return false;
     try{
       const versionResponse=await fetch('data-version.json',{cache:'no-store'});if(!versionResponse.ok)return false;
       const version=await versionResponse.json();
+      if(!force&&routeSlice?.compactSearch){
+        const valid=['revision','coreSha256','relationsSha256'].every(k=>typeof version[k]==='string'&&/^[a-f0-9]{64}$/.test(version[k]));
+        if(!valid||['revision','coreSha256','relationsSha256'].every(k=>version[k]===routeSlice[k]))return false;
+        const previous=routeSlice,at=location.hash,next=await window.DOSIJE_LIGHT.snapshot(at);
+        if(previous!==routeSlice||at!==location.hash||document.hidden||document.querySelector('dialog[open]'))return false;
+        if(next?.stamp.compactSearch&&['revision','coreSha256','relationsSha256'].every(k=>next.stamp[k]===version[k])){installSlice(next);render(false);return true;}
+        compactSearchFailed=true;render(false);return false;
+      }
       if(!force&&routeSlice?.light&&version.revision!==D.meta.revision){
         const next=await window.DOSIJE_LIGHT.snapshot(location.hash);
         if(!next||!activeSliceRoute()||document.querySelector('dialog[open]'))return false;
@@ -51,6 +80,7 @@
       Object.assign(D,next);actorMetricsIndex=null;atlasModelCache={revision:null,model:null};registryAssetIndexCache={revision:null,index:null};E.clear();C.clear();S.clear();
       for(const [id,record] of nextE)E.set(id,record);for(const [id,record] of nextC)C.set(id,record);for(const [id,record] of nextS)S.set(id,record);
       for(const record of registryEnrichments.values())installRegistryGraph(record);
+      if(routeSlice?.compactSearch){retireCompactSearch();compactSearchFailed=false;delete window.DOSIJE_COMPACT_SEARCH_SESSION;}
       if(wholeRegistryPayload)installWholeRegistryGraph(wholeRegistryPayload);
       routeSlice=null;
       delete window.DOSIJE_ROUTE_SLICE;
@@ -66,7 +96,7 @@
   function hydrateRouteSlice(){
     if(!routeSlice)return Promise.resolve(true);
     if(leavingSlice){leavingSlice=false;return leaveRouteSlice();}
-    if(!sliceHydration)sliceHydration=Promise.resolve(window.DOSIJE_LIGHT?.rest()).then(()=>refreshVisibleData(true)).then(ok=>{if(ok&&window.DOSIJE_LIGHT)forgetDerived();return ok;}).finally(()=>{sliceHydration=null;});
+    if(!sliceHydration)sliceHydration=Promise.resolve(window.DOSIJE_LIGHT?.rest()).then(()=>refreshVisibleData(true)).then(ok=>{if(ok&&window.DOSIJE_LIGHT)forgetDerived();return ok;}).catch(()=>false).finally(()=>{sliceHydration=null;});
     return sliceHydration;
   }
   // Models built from a slice carry the same edition mark as the whole graph, so they are dropped by hand.
@@ -86,9 +116,11 @@
     }
     return hydrateRouteSlice();
   }
-  function installSlice({data:next,stamp}){
-    window.DOSIJE_SOURCE_ADDITIONS?.apply(next);
-    window.DOSIJE_LOOP_FINDINGS?.apply(next);
+  function installSlice({data:next,stamp,session}){
+    if(stamp.compactSearch&&typeof session?.bind!=='function')throw Error('Compact search session missing');
+    if(routeSlice?.compactSearch){retireCompactSearch();delete window.DOSIJE_COMPACT_SEARCH_SESSION;compactSearchFailed=false;}
+    if(!stamp.compactSearch){window.DOSIJE_SOURCE_ADDITIONS?.apply(next);window.DOSIJE_LOOP_FINDINGS?.apply(next);}
+    else window.DOSIJE_COMPACT_SEARCH_SESSION=session;
     for(const key of Object.keys(D))if(!Object.hasOwn(next,key))delete D[key];
     Object.assign(D,next);forgetDerived();E.clear();C.clear();S.clear();
     for(const e of D.entities)E.set(e.id,e);for(const s of D.sources)S.set(s.id,s);
@@ -97,6 +129,7 @@
   }
   function activeSliceRoute(){
     if(!routeSlice)return false;
+    if(routeSlice.compactSearch&&compactSearchFailed)return false;
     if(routeSlice.light)return window.DOSIJE_LIGHT.covers(routeSlice,location.hash);
     const base='#/'+routeSlice.route;
     return location.hash===base || routeSlice.route.startsWith('slucaj/')&&location.hash.startsWith(base)&&/^\?dogadjaj=(?:0|[1-9][0-9]*)$/.test(location.hash.slice(base.length));
@@ -5730,6 +5763,10 @@
     return `<div class="ranked-search" data-total="${hits.length}">${notice}${parts}${all}${archiveNote}</div>`;
   }
   let publicNavigationFlight=null,publicNavigationRevision=null;
+  let publicNavigationMarker=null,publicNavigationFailure=null;
+  const publicNavigationTransportMarker=()=>document.querySelector?.('meta[name="dosije-public-navigation-search-gzip"]')?.content??null;
+  // Leaving the route is an explicit new navigation opportunity, even for ABA.
+  globalThis.addEventListener?.('hashchange',()=>{publicNavigationFailure=null;});
   const publicNavigationEnabled=()=>document.querySelector('meta[name="dosije-public-navigation-search"]')?.content==='1';
   const publicNavigationQueryLimit=200;
   const publicNavigationQueryNotice=()=>'<p role="status">Упит је предугачак. Највише 200 знакова за навигациону претрагу.</p>';
@@ -5741,18 +5778,34 @@
   }
   async function mountPublicNavigationSearch(){
     const host=document.getElementById('public-navigation-search-results'),hash=location.hash,revision=D.meta?.revision;
-    if(!host||hash.split('?')[0]!=='#/pretraga'||!host.dataset.query||!revision)return;
-    const query=host.dataset.query,params=new URLSearchParams(hash.split('?')[1]||'');
-    const current=()=>location.hash===hash&&document.getElementById('public-navigation-search-results')===host&&host.isConnected&&D.meta?.revision===revision;
+    if(!host||hash.split('?')[0]!=='#/pretraga'||!host.dataset.query||!revision||!publicNavigationEnabled())return;
+    const query=host.dataset.query,params=new URLSearchParams(hash.split('?')[1]||''),marker=publicNavigationTransportMarker(),scope=JSON.stringify([revision,marker,hash]);
+    const current=()=>location.hash===hash&&document.getElementById('public-navigation-search-results')===host&&host.isConnected&&D.meta?.revision===revision&&publicNavigationEnabled()&&publicNavigationTransportMarker()===marker;
+    const failed=retry=>{
+      if(!current())return;
+      host.innerHTML='<p role="status">Навигациона претрага није доступна; постојећа претрага остаје испод.</p>'+(retry?'<button type="button" class="button secondary" data-public-navigation-retry>Покушајте поново</button>':'');
+      localize(host);
+      if(retry)host.querySelector?.('[data-public-navigation-retry]')?.addEventListener('click',event=>{
+        event.preventDefault();event.stopPropagation();
+        if(current()&&publicNavigationFailure===scope){publicNavigationFailure=null;void mountPublicNavigationSearch();}
+      },{once:true});
+    };
     const rawQuery=params.get('q');
     if(typeof rawQuery!=='string'||rawQuery.length>publicNavigationQueryLimit){
       if(current()){host.innerHTML=publicNavigationQueryNotice();localize(host);}return;
     }
-    if(rawQuery.trim()!==query||!window.DOSIJE_PUBLIC_NAVIGATION_SEARCH)return;
-    if(publicNavigationRevision!==revision){publicNavigationRevision=revision;publicNavigationFlight=null;}
+    if(rawQuery.trim()!==query)return;
+    if(typeof window.DOSIJE_PUBLIC_NAVIGATION_SEARCH?.load!=='function'){
+      const state=typeof viewAssets!=='undefined'?viewAssets.get('public-navigation-search.js'):null;
+      if(state==='failed'||state==='ready')failed(false);
+      return;
+    }
+    if(publicNavigationRevision!==revision||publicNavigationMarker!==marker){publicNavigationRevision=revision;publicNavigationMarker=marker;publicNavigationFlight=null;publicNavigationFailure=null;}
+    if(publicNavigationFailure===scope){failed(true);return;}
+    if(publicNavigationFailure!==null)publicNavigationFailure=null;
     if(!publicNavigationFlight){
-      const flight=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH.load(fetch).then(index=>{
-        if(index.revision!==revision)throw Error('Search edition mismatch');return index;
+      const flight=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH.load(fetch,{marker}).then(index=>{
+        if(index.revision!==revision){const error=Error('Search edition mismatch');if(marker!==null)error.code='DOSIJE_NAV_IMMUTABLE';throw error;}return index;
       });
       publicNavigationFlight=flight;
       flight.catch(()=>{if(publicNavigationFlight===flight)publicNavigationFlight=null;});
@@ -5771,7 +5824,11 @@
       }
       host.innerHTML='<h2>Тачни трагови и записи</h2>'+details+hits.map(r=>'<a class="public-navigation-search-result search-result" data-result-type="'+esc(r.type)+'" data-result-id="'+esc(r.id)+'" href="'+esc(r.href)+'"><div><strong>'+esc(r.title)+'</strong><small>'+esc(r.typeLabel)+' · '+esc(r.why)+(r.direct===false?' · Сажетак са извором; пуни приказ није у издању.':'')+'</small></div></a>').join('')+(!hits.length?'<p role="status">Нема прецизних навигационих погодака.</p>':'');
       localize(host);
-    }catch{if(current()){host.innerHTML='<p role="status">Навигациона претрага није доступна; постојећа претрага остаје испод.</p>';localize(host);}}
+    }catch(error){if(current()){
+      const immutable=marker!==null&&error?.code==='DOSIJE_NAV_IMMUTABLE';
+      if(immutable)publicNavigationFailure=scope;
+      failed(immutable);
+    }}
   }
   function searchPage(){
     const params=new URLSearchParams(location.hash.split('?')[1]||''),rawQuery=params.get('q'),query=String(rawQuery||'').slice(0,200).trim();
@@ -5780,7 +5837,9 @@
     const header=pageHeader('ПРЕТРАГА',query?'Резултати за „'+esc(query)+'“':'Претрага базе','Рангирано: прво тачно и почетно поклапање имена, затим уређени записи са случајевима, изворима, везама и скорашњим догађајима пре голих регистарских редова. Ћирилица и латиница, са или без квачица. Додајте годину („Вучић 2019“) да видите догађаје из те године.');
     if(!window.DOSIJE_SEARCH)return header+form+publicNavigationSearchSection(query,only,rawQuery)+'<p role="status">Рангирана претрага није учитана. Освежите страницу.</p>';
     if(!query)return header+form+publicNavigationSearchSection(query,only,rawQuery)+'<p class="search-notice">Упишите име, назив, случај или кључну реч. Адреса ове странице се може поделити.</p>';
-    const index=rankedFindIndex(D),result={...window.DOSIJE_SEARCH.search(index,query),ranked:true,archive:index.archive};
+    const compact=routeSlice?.compactSearch;
+    if(compact&&(!compactSearchResult||compactSearchResult.hash!==location.hash||compactSearchResult.edition!==D.meta?.revision))return header+form+lupaSearchLink(query)+publicNavigationSearchSection(query,only,rawQuery)+'<p role="status" data-compact-rank-pending>Учитавање рангиране претраге…</p>';
+    const index=compact?{archive:compactSearchResult.indexArchive}:rankedFindIndex(D),result=compact?{...compactSearchResult.result,ranked:true,archive:index.archive}:{...window.DOSIJE_SEARCH.search(index,query),ranked:true,archive:index.archive};
     const counts=new Map();for(const hit of result.hits)counts.set(hit.group,(counts.get(hit.group)||0)+1);
     const filters=`<nav class="search-filter" aria-label="Врста записа"><a href="${esc(searchHref(query))}"${only?'':' aria-current="page"'}>Све <span>${result.hits.length}</span></a>${window.DOSIJE_SEARCH.SECTIONS.filter(([key])=>counts.get(key)).map(([key,label])=>`<a href="${esc(searchHref(query,key))}"${only===key?' aria-current="page"':''}>${esc(label)} <span>${counts.get(key)}</span></a>`).join('')}</nav>`;
     const archive=archiveEnabled()&&!index.archive?'<p class="search-notice"><button type="button" class="button secondary" data-action="search-load-archive">Укључи наслове из архиве чланака</button> Учитава јавну архиву (наслов, медиј, датум и линк).</p>':'';
@@ -5913,6 +5972,7 @@
   // What a list route can do with its own small data; every other action first loads the whole graph.
   function lightAction(name){
     if(!routeSlice.light)return false;
+    if(routeSlice.compactSearch&&name==='search-load-archive')return true;
     if(['close','add','save','export','delete-draft','inbox-draft'].includes(name)||name.startsWith('contribute')&&name!=='contribute-questions-more'||name.startsWith('follow-'))return true;
     return routeSlice.light==='overview'&&['directory-prev','directory-next','filter'].includes(name);
   }
@@ -6038,6 +6098,7 @@
   let pendingSliceRoute=false;
   function render(scroll=true) {
     if(routeSlice&&!activeSliceRoute()){
+      if(routeSlice.compactSearch)retireCompactSearch();
       if(pendingSliceHash!==location.hash||!pendingSliceRoute){
         pendingSliceHash=location.hash;
         if(!routeSlice.interactivePerson||!app.querySelector('[data-person-route-pending]')){
@@ -6049,7 +6110,7 @@
       }
       if(!pendingSliceRoute){
         pendingSliceRoute=true;
-        leavingSlice=!!globalThis.DOSIJE_LIGHT;
+        leavingSlice=!!globalThis.DOSIJE_LIGHT&&!(routeSlice.compactSearch&&compactSearchFailed);
         hydrateRouteSlice().then(ok=>{
           pendingSliceRoute=false;
           if(ok||activeSliceRoute())render(scroll);
@@ -6063,6 +6124,7 @@
       return;
     }
     pendingSliceHash=null;
+    if(routeSlice?.compactSearch)syncCompactSearch();
     const parts=location.hash.replace(/^#\/?/,'').split('?')[0].split('/');const [route,rawId]=parts;const id=routeRecordId(route,rawId,new URLSearchParams(location.hash.split('?')[1]||'').get('source-reference')==='encoded');let content,section=route||'';const networkRouteScope=networkScopeForRender(route,location.hash);
     if(route!=='opstine')syncMunicipalityScene('');
     document.documentElement.classList.toggle('scene-mode',!route||route==='nalazi'||route==='istrazivanje'||route==='izvori'||route==='mreza'||route==='mediji'||(route==='imovina'&&!id)||route==='signali'||route==='hronologija'||route==='novac'||route==='ljudi'||route==='subjekti'||route==='slucajevi'||route==='opstine'||((route==='osoba'||route==='subjekt')&&E.has(id))||(route==='slucaj'&&C.has(id)));
@@ -6232,6 +6294,7 @@
     const target=event.target.closest('[data-action]');if(!target){const link=event.target.closest('#overlay a'),href=link?.getAttribute('href');if(href?.startsWith('#/')){const dest=link.getAttribute('target');if(findSession&&(event.defaultPrevented||(event.button??0)!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||dest&&dest.toLowerCase()!=='_self'||link.getAttribute('download')!==null))return;closeModal({navigation:href!==location.hash});}return;}
     const action=target.dataset.action,id=target.dataset.id;
     if(action==='source-review-section'){event.preventDefault();focusSourceReviewSection(target);return;}
+    if(action==='search-load-archive'&&routeSlice?.compactSearch){target.setAttribute('aria-disabled','true');target.textContent=tr('Учитава се архива…');compactSearchController?.requestArchive();return;}
     if(action==='search-load-archive'){const view=window.DOSIJE_ARCHIVE_VIEW;if(!view?.load)return;target.setAttribute('aria-disabled','true');target.textContent=tr('Учитава се архива…');view.load().then(()=>{if(location.hash.startsWith('#/pretraga'))render(false);}).catch(()=>{target.removeAttribute('aria-disabled');target.textContent=tr('Архива није учитана. Покушајте поново.');});return;}
     if(action==='open-role-category'){state.personFilter=target.dataset.value;directoryPageNumber=0;location.hash='#/ljudi';}
     else if(action==='registry-connections-prev'||action==='registry-connections-next'){registryConnectionPages.set(id,Math.max(0,(registryConnectionPages.get(id)||0)+(action==='registry-connections-next'?1:-1)));render(false);}

@@ -62,7 +62,36 @@
     }
     return {entities, sources, relations};
   }
+  // Separate compact search admission; malformed and unsupported queries retain
+  // stock full ranking, never the partial list/overview slice.
+  function compactSearchRoute(hash){
+    const [route,raw,...extra]=String(hash).split('?');
+    if(route!=='#/pretraga'||extra.length)return false;
+    let p;try{if(/[\x00-\x1f\x7f]/.test(decodeURIComponent((raw||'').replace(/\+/g,' '))))return false;p=new URLSearchParams(raw||'');}catch{return false;}
+    const q=p.get('q')||'',kind=p.get('vrsta')||'';
+    return ![...p.keys()].some(k=>!['q','vrsta','pregled'].includes(k))&&!['q','vrsta','pregled'].some(k=>p.getAll(k).length>1)&&q.length<=200&&(!kind||['person','organization','case','archive','source'].includes(kind));
+  }
+  let searchEpoch=0;
+  addEventListener('hashchange',()=>{searchEpoch++;});
+  async function compactSearchSnapshot(hash){
+    const hasWorkbench=()=>{try{const raw=localStorage.getItem('dosije.workspace.v1'),value=JSON.parse(raw);return !!raw&&!(value.version===1&&value.saved.length===0&&value.drafts.length===0);}catch{return true;}};
+    const epoch=searchEpoch,current=()=>location.hash===hash&&searchEpoch===epoch&&!hasWorkbench();
+    const marker=document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content;
+    const factory=window.DOSIJE_COMPACT_SEARCH_FACTORY;
+    if(!compactSearchRoute(hash)||!current()||!/^[a-f0-9]{64}$/.test(marker||'')||typeof factory?.prepare!=='function')return null;
+    try{
+      const version=await json('data-version.json');
+      if(!current()||!same(version,version))return null;
+      const session=await factory.prepare({hash,marker,version,current});
+      const latest=await json('data-version.json');
+      if(!current()||!same(version,latest)||!same(version,session?.stamp)||session?.manifestSha256!==marker||typeof session.bind!=='function'||
+         session?.data?.meta?.revision!==version.revision||!['entities','cases','sources','relations'].every(k=>Array.isArray(session.data[k])&&!session.data[k].length))return null;
+      return {data:session.data,stamp:Object.freeze({...session.stamp,route:'pretraga',routes:['pretraga'],light:'search',compactSearch:true}),session};
+    }catch{return null;}
+  }
   async function snapshot(hash) {
+    if(routeOf(hash)==='pretraga')return compactSearchSnapshot(hash);
+
     try {
       if (!globalThis.crypto?.subtle || typeof DecompressionStream !== 'function') return null;
       const [version, index] = await Promise.all([json('data-version.json'), json(INDEX)]);
@@ -76,23 +105,27 @@
         revision: version.revision, people: slice.totals.people, caseCount: slice.totals.cases, totals: slice.totals})};
     } catch { return null; }
   }
-  function add(src) {
-    return new Promise(resolve => {
+  function add(src,integrity=null) {
+    return new Promise((resolve,reject) => {
       const script = document.createElement('script');
       script.async = false; script.src = src;
-      script.onload = script.onerror = resolve; // Same as the first load: a missing optional view does not stop the page.
+      if(integrity){script.integrity=integrity;script.crossOrigin='anonymous';}
+      script.onload=resolve;script.onerror=()=>{if(integrity){script.remove();reject(Error('Deferred required script unavailable'));}else resolve();};
       document.head.appendChild(script);
     });
   }
   window.DOSIJE_LIGHT = {
     snapshot, unpack, record: null,
-    covers: (stamp, hash) => !!stamp?.light && stamp.routes.includes(routeOf(hash)),
+    covers: (stamp, hash) => !!stamp?.light && (stamp.compactSearch?compactSearchRoute(hash):stamp.routes.includes(routeOf(hash))),
     // Called once, when the reader starts on a light route.
     postpone(scripts) {
       const late = item => LATER.test(item.getAttribute('src'));
-      waiting = scripts.filter(late).map(item => item.getAttribute('src'));
+      const pinned=Boolean(document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content);
+      waiting = scripts.filter(late).map(item => ({src:item.getAttribute('src'),integrity:pinned?item.getAttribute('integrity'):null}));
       scripts.splice(0, scripts.length, ...scripts.filter(item => !late(item)));
     },
-    rest: () => later ||= Promise.all(waiting.splice(0).map(add))
+    rest: () => later ||= (waiting.some(x=>x.integrity)?(async()=>{
+      while(waiting.length){const next=waiting[0];await add(next.src,next.integrity);waiting.shift();}
+    })().catch(error=>{later=null;throw error;}):Promise.all(waiting.splice(0).map(x=>add(x.src))))
   };
 })();

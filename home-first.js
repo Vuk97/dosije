@@ -113,6 +113,7 @@
     if (snapshot) {
       window.DOSIJE_DATA = snapshot.data;
       window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
+      if(snapshot.stamp.compactSearch)window.DOSIJE_COMPACT_SEARCH_SESSION=snapshot.session;
       light.postpone(lightAssets);
       return load(true);
     }
@@ -139,13 +140,17 @@
     // preserves dependency order while letting browsers fetch the files in parallel.
     const assets = [...scripts.content.querySelectorAll('script[src]')];
     lightAssets = assets;
+    const compactIntegrity=Boolean(document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content);
     const load = scoped => Promise.all(assets.filter(inert=>!scoped || !/^(data-core|data-relations)\.js$/.test(inert.getAttribute('src'))).map(inert => new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.async = false;
       script.src = inert.getAttribute('src');
+      const expected=compactIntegrity?inert.getAttribute('integrity'):null;
+      if(compactIntegrity&&/^(data-core|data-relations|search-rank|app)\.js$/.test(inert.getAttribute('src'))&&!/^sha256-[A-Za-z0-9+/]{43}=$/.test(expected||'')){reject(Error('Missing required script integrity'));return;}
+      if(expected){script.integrity=expected;script.crossOrigin='anonymous';}
       script.onload = resolve;
       script.onerror = () => {
-        if (/^(data-core|data-relations|app)\.js$/.test(inert.getAttribute('src'))) reject(new Error(script.src));
+        if (expected||/^(data-core|data-relations|app)\.js$/.test(inert.getAttribute('src'))) reject(new Error(script.src));
         else resolve(); // Keep original behavior for optional views whose assets are absent.
       };
       document.head.appendChild(script);

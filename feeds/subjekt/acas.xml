@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/acas.xml</id>
  <title>Досије: Агенција за спречавање корупције</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/acas.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/acas" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/13381b58</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Трећи основни суд у Београду одбио је предлог тужилаштва да се Шапићу одреди притвор до 30 дана. Брани се са слободе, уз забрану прилажења све…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/b1dca609</id>
   <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Шапићу је одређено задржавање до 48 сати због сумње да Агенцији није пријавио сву имовину и приходе или је дао лажне податке. Биће приведен на…</title>
@@ -351,12 +358,5 @@
   <updated>2026-11-16T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/vesti/jovana-joksimovic-napusta-tanjug-potvrdjeno-je-vremenu/" />
   <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/28bc5094</id>
-  <title>Чланак у архиви: OTKRIVAMO Direktorka Agencije za osiguranje depozita porodično povezana sa kreditima od 1,6 miliona evra u Alta banci: Sukob interesa ili ne?</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/otkrivamo-direktorka-agencije-za-osiguranje-depozita-porodicno-povezana-sa-kreditima-od-16-miliona-evra-u-alta-banci-sukob-interesa-ili-ne/" />
-  <summary type="text">Датум: 2026-11-16. Извор: forbes-serbia.</summary>
  </entry>
 </feed>

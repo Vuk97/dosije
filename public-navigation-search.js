@@ -175,26 +175,35 @@
     }
     return Object.freeze({revision:data.revision,size:rows.length,search,detail});
   }
-  async function load(fetcher=globalThis.fetch){
-    if(typeof fetcher!=='function')throw Error('Search projection fetch unavailable');
-    const response=await fetcher(ASSET);
-    if(!response.ok)throw Error('Public search projection unavailable');
-    const declared=Number(response.headers?.get?.('content-length')||0);
-    if(declared>MAX_BYTES)throw Error('Public search projection exceeds budget');
-    // Content-Length may be absent, compressed, or misleading. The decoded
-    // stream is the authority; never call an unbounded arrayBuffer fallback.
-    if(typeof response.body?.getReader!=='function')throw Error('Public search projection streaming unavailable');
-    const reader=response.body.getReader();
-    let size=0,raw=new Uint8Array(Number.isSafeInteger(declared)&&declared>0?declared:65536);
+  const GZIP_MARKER='dosije-public-navigation-search-gzip';
+  const immutableFailure=message=>Object.assign(new Error(message),{code:'DOSIJE_NAV_IMMUTABLE'});
+  const markerValue=()=>globalThis.document?.querySelector?.('meta[name="'+GZIP_MARKER+'"]')?.content;
+  function transportPin(marker){
+    const m=typeof marker==='string'&&/^([a-f0-9]{64}):([1-9][0-9]*):([a-f0-9]{64}):([1-9][0-9]*)$/.exec(marker);
+    if(!m)throw immutableFailure('Invalid public search gzip marker');
+    const gzipBytes=Number(m[2]),rawBytes=Number(m[4]);
+    if(!Number.isSafeInteger(gzipBytes)||gzipBytes<20||gzipBytes>MAX_BYTES||!Number.isSafeInteger(rawBytes)||rawBytes<1||rawBytes>MAX_BYTES)
+      throw immutableFailure('Public search gzip marker exceeds budget');
+    return {gzipSha256:m[1],gzipBytes,rawSha256:m[3],rawBytes};
+  }
+  const cancelled=signal=>{if(signal?.aborted)throw signal.reason||Error('Public search load aborted');};
+  async function readStream(body,limit,declared=0,signal,marked=false){
+    if(typeof body?.getReader!=='function')throw Error('Public search projection streaming unavailable');
+    const reader=body.getReader();
+    const stop=()=>{try{reader.cancel(signal?.reason).catch(()=>{});}catch{}};
+    signal?.addEventListener('abort',stop,{once:true});
+    let size=0,raw=new Uint8Array(Number.isSafeInteger(declared)&&declared>0?Math.min(declared,limit):Math.min(65536,limit));
     try{
       for(;;){
+        cancelled(signal);
         const {done,value}=await reader.read();
+        cancelled(signal);
         if(done)break;
         if(Object.prototype.toString.call(value)!=='[object Uint8Array]')throw Error('Invalid public search projection stream');
-        if(value.byteLength>MAX_BYTES-size)throw Error('Public search projection exceeds budget');
+        if(value.byteLength>limit-size)throw (marked?immutableFailure('Public search projection exceeds budget'):Error('Public search projection exceeds budget'));
         const needed=size+value.byteLength;
         if(needed>raw.length){
-          const grown=new Uint8Array(Math.min(MAX_BYTES,Math.max(needed,raw.length*2)));
+          const grown=new Uint8Array(Math.min(limit,Math.max(needed,raw.length*2)));
           grown.set(raw.subarray(0,size));raw=grown;
         }
         raw.set(value,size);size=needed;
@@ -202,8 +211,56 @@
     }catch(error){
       try{await reader.cancel();}catch{}
       throw error;
-    }finally{reader.releaseLock?.();}
-    return create(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw.subarray(0,size))));
+    }finally{signal?.removeEventListener('abort',stop);reader.releaseLock?.();}
+    return raw.subarray(0,size);
+  }
+  async function verified(raw,bytes,pin,signal){
+    cancelled(signal);
+    if(raw.length!==bytes)throw immutableFailure('Public search projection length differs');
+    if(!globalThis.crypto?.subtle)throw Error('Public search digest unavailable');
+    const actual=Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',raw)),b=>b.toString(16).padStart(2,'0')).join('');
+    cancelled(signal);
+    if(actual!==pin)throw immutableFailure('Public search projection digest differs');
+    return raw;
+  }
+  async function load(fetcher=globalThis.fetch,{signal=null,marker=markerValue()}={}){
+    if(typeof fetcher!=='function')throw Error('Search projection fetch unavailable');
+    cancelled(signal);
+    const parse=raw=>{try{return create(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw)));}catch(error){if(marker!=null&&!(error instanceof RangeError))throw immutableFailure(error.message);throw error;}};
+    if(marker==null){
+      // The unmarked stock path remains exactly one ordinary JSON fetch.
+      const response=signal?await fetcher(ASSET,{signal}):await fetcher(ASSET);
+      if(!response.ok)throw Error('Public search projection unavailable');
+      const declared=Number(response.headers?.get?.('content-length')||0);
+      if(declared>MAX_BYTES)throw Error('Public search projection exceeds budget');
+      return parse(await readStream(response.body,MAX_BYTES,declared,signal));
+    }
+    const pin=transportPin(marker),opts={cache:'no-store',mode:'same-origin',redirect:'error',...(signal?{signal}:{})};
+    if(!globalThis.crypto?.subtle)throw Error('Public search digest unavailable');
+    if(typeof globalThis.DecompressionStream!=='function'){
+      // Explicit capability fallback: never request gzip and JSON for one load.
+      const response=await fetcher(ASSET,opts);
+      if(!response.ok)throw Error('Public search projection unavailable');
+      return parse(await verified(await readStream(response.body,pin.rawBytes,0,signal,true),pin.rawBytes,pin.rawSha256,signal));
+    }
+    const response=await fetcher('public-navigation-search-index-'+pin.gzipSha256+'.json.gz',opts);
+    if(!response.ok)throw Error('Public search gzip projection unavailable');
+    // HTTP codings may describe the stored gzip itself or outer transfer
+    // encodings. Fetch exposes only the decoded HTTP body. Raw JSON proves
+    // the exact raw pin (not the original compressed octets); a remaining
+    // gzip carrier must prove its exact packed pin before one decode.
+    // Neither branch may issue a second request on corruption.
+    const encoding=(response.headers?.get?.('content-encoding')||'').trim().toLowerCase();
+    const codings=encoding?encoding.split(',').map(value=>value.trim()):[];
+    if(codings.some(value=>!['gzip','x-gzip','br','deflate','zstd','identity'].includes(value)))
+      throw Error('Unsupported public search HTTP content encoding');
+    const httpDecoded=codings.some(value=>value!=='identity');
+    const body=await readStream(response.body,httpDecoded?Math.max(pin.rawBytes,pin.gzipBytes):pin.gzipBytes,0,signal,true);
+    if(httpDecoded&&!(body[0]===0x1f&&body[1]===0x8b))
+      return parse(await verified(body,pin.rawBytes,pin.rawSha256,signal));
+    const packed=await verified(body,pin.gzipBytes,pin.gzipSha256,signal);
+    const raw=await readStream(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip')),pin.rawBytes,0,signal,true);
+    return parse(await verified(raw,pin.rawBytes,pin.rawSha256,signal));
   }
   return Object.freeze({ASSET,MAX_BYTES,MAX_QUERY,create,load});
 });

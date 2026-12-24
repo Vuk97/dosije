@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml</id>
  <title>Досије: Братислав Гашић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/bratislav-gasic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/bratislav-gasic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/f79190d3</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Шеф кабинета министра одбране, члан Надзорног одбора фабрике, позван је на информативни разговор у ЈТОК у својству грађанина, наводе Данас и Нова…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/01019f27</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар унутрашњих послова у техничком мандату Ивица Дачић изјавио је за К1 да је потврђено 20 погинулих. Уз ранијих 16, једна особа је преминула…</title>
@@ -350,13 +357,6 @@
   <title>Нов извор: Suđenje u postupku Jovanjica: Advokati pokušali da ospore autentičnost poruka iz aplikacije „Razgovor“</title>
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://izlaz.com/sudjenje-u-postupku-jovanjica-advokati-pokusali-da-ospore-autenticnost-poruka-iz-aplikacije-razgovor/" />
-  <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/bratislav-gasic/2e57213b</id>
-  <title>Догађај у повезаном предмету: Јовањица: Тужилаштво је представило додатне преписке, укључујући поруке Колувије са припадником БИА Радосављевићем. Одбрана је оспорила аутентичност и тумачење; суд је о…</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/jovanjica?dogadjaj=16" />
   <summary type="text">Датум: 2026-10-15. Извор: IZLAZ.com.</summary>
  </entry>
 </feed>

@@ -7,7 +7,7 @@
 {"id":"agrobanka","ime":"Пољопривредна банка Агробанка а.д. Београд","predmeti":["agrobanka-credit-proceedings"],"vrsta":"company"}
 {"id":"aik-banka","ime":"AIK BANKA a.d. Beograd","predmeti":[],"vrsta":"company"}
 {"id":"al-dahra-serbia","ime":"Ал Дахра Србија д.о.о. Ириг","predmeti":["pkb-asset-privatization"],"vrsta":"company"}
-{"id":"aleksandar-cupic","ime":"Александар Чупић","predmeti":["baric-prva-iskra-eksplozije-2026","izbori-za-predsednika-republike-2026","smena-vlasti-2026"],"vrsta":"person"}
+{"id":"aleksandar-cupic","ime":"Александар Чупић","predmeti":["baric-prva-iskra-eksplozije-2026","smena-vlasti-2026"],"vrsta":"person"}
 {"id":"aleksandar-jovicic","ime":"Александар Јовичић","predmeti":["palilula-jovicic-illegal-building-case"],"vrsta":"person"}
 {"id":"aleksandar-mitrovic","ime":"Александар Митровић","predmeti":["mitrovic-fatal-traffic-collision"],"vrsta":"person"}
 {"id":"aleksandar-obradovic","ime":"Александар Обрадовић","predmeti":["krusik"],"vrsta":"person"}
@@ -44,7 +44,7 @@
 {"id":"biljana-jovanovic","ime":"Биљана Јовановић","predmeti":["rbv-borovica-loans"],"vrsta":"person"}
 {"id":"bk-trade","ime":"БК Трејд Инк.","predmeti":["karic-mobtel-parallel-proceedings"],"vrsta":"company"}
 {"id":"bnz-higijenic","ime":"„BNZ-Higijenic“ д.о.о. Крушевац","predmeti":["krusevac-gasic-family-contracts"],"vrsta":"company"}
-{"id":"bogoljub-karic","ime":"Богољуб Карић","predmeti":["izbori-za-predsednika-republike-2026","karic-mobtel-parallel-proceedings"],"vrsta":"person"}
+{"id":"bogoljub-karic","ime":"Богољуб Карић","predmeti":["karic-mobtel-parallel-proceedings"],"vrsta":"person"}
 {"id":"bojana-savovic","ime":"Бојана Савовић","predmeti":["eps-kostolac-industrial-railway"],"vrsta":"person"}
 {"id":"branislav-radosavljevic","ime":"Бранислав Радосављевић","predmeti":["jovanjica"],"vrsta":"person"}
 {"id":"branko-stefanovic","ime":"Бранко Стефановић","predmeti":["krusik"],"vrsta":"person"}
@@ -136,7 +136,7 @@
 {"id":"ivan-devic","ime":"Иван Девић","predmeti":["zrenjanin-land-case"],"vrsta":"person"}
 {"id":"ivana-markovic","ime":"Ивана Марковић","predmeti":["harassment-ivana-markovic-nis-rally"],"vrsta":"person"}
 {"id":"ivanka-popovic","ime":"Иванка Поповић","predmeti":["belgrade-university-financial-audit-and-rector-election"],"vrsta":"person"}
-{"id":"ivica-dacic","ime":"Ивица Дачић","predmeti":["baric-prva-iskra-eksplozije-2026","izbori-za-predsednika-republike-2026","serbia-parliamentary-election-2026"],"vrsta":"person"}
+{"id":"ivica-dacic","ime":"Ивица Дачић","predmeti":["baric-prva-iskra-eksplozije-2026","serbia-parliamentary-election-2026"],"vrsta":"person"}
 {"id":"jelena-trivan","ime":"Јелена Триван","predmeti":["protekta-ds-donation-treasury-contracts"],"vrsta":"person"}
 {"id":"jorgovanka-tabakovic","ime":"Јоргованка Табаковић","predmeti":["tabakovic-doctorate-plagiarism-report"],"vrsta":"person"}
 {"id":"jovanjica-company","ime":"Јовањица","predmeti":["jovanjica"],"vrsta":"company"}
@@ -201,7 +201,7 @@
 {"id":"mobil-media","ime":"Мобил медиа д.о.о.","predmeti":[],"vrsta":"company"}
 {"id":"mobtel","ime":"Мобтел","predmeti":["karic-mobtel-parallel-proceedings"],"vrsta":"company"}
 {"id":"mondo-inc","ime":"Мондо инц. д.о.о.","predmeti":["telekom-wireless-media-2018-agreement"],"vrsta":"company"}
-{"id":"mp-1402","ime":"Несторовић Бранимир","predmeti":["izbori-za-predsednika-republike-2026"],"vrsta":"person"}
+{"id":"mp-1402","ime":"Несторовић Бранимир","predmeti":[],"vrsta":"person"}
 {"id":"msk-kikinda","ime":"Метанолско-сирћетни комплекс Кикинда","predmeti":["msk-kikinda-rally-payments-indictment-2026"],"vrsta":"organization"}
 {"id":"mtel-podgorica","ime":"MTEL d.o.o. Podgorica","predmeti":[],"vrsta":"company"}
 {"id":"narodna-banka-srbije","ime":"Народна банка Србије","predmeti":[],"vrsta":"institution"}
@@ -368,7 +368,7 @@
 {"id":"zoran-babic","ime":"Зоран Бабић","predmeti":["doljevac-crash"],"vrsta":"person"}
 {"id":"zoran-bastovanovic","ime":"Зоран Баштовановић","predmeti":["jovanjica"],"vrsta":"person"}
 {"id":"zoran-pavlovic-vaccine-official","ime":"З. П.","predmeti":["h1n1-vaccine-procurement-and-b92-judgment"],"vrsta":"person"}
-{"id":"zorana-mihajlovic","ime":"Зорана Михајловић","predmeti":["izbori-za-predsednika-republike-2026"],"vrsta":"person"}
+{"id":"zorana-mihajlovic","ime":"Зорана Михајловић","predmeti":[],"vrsta":"person"}
 {"id":"zrenjanin-city","ime":"Општина Зрењанин","predmeti":[],"vrsta":"institution"}
 {"id":"zvezdan-jovanovic","ime":"Звездан Јовановић","predmeti":["djindjic-assassination-zemun-group"],"vrsta":"person"}
 {"id":"zvonko-veselinovic","ime":"Звонко Веселиновић","predmeti":["andrej-vucic-sns-public-network-and-veselinovic-meetings","mreza-veselinovic"],"vrsta":"person"}

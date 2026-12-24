@@ -3,17 +3,38 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4510.xml</id>
  <title>Досије: Град Смедерево</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-23T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4510.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4510" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4510/ea068bf5</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Главни претрес против бивше градоначелнице и још двоје окривљених заказан је пред Основним судом у Смедереву, навод…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-30. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4510/69a38403</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Председник Скупштине града обавестио је одборнике о оставци градоначелнице, поднетој 11. децембра из притвора. Тиме…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-14. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4510/ba914ec1</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Ванпретресно веће Основног суда у Смедереву продужило је притвор до 30 дана за троје окривљених, због опасности од…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-08. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4510/1c5479aa</id>
   <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Градоначелница Јасмина Војиновић поднела је неопозиву оставку из личних разлога, објавиле су Новости према сазнањим…</title>
   <updated>2026-12-23T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=7" />
   <summary type="text">Датум: 2026-12-11. Извор: Новости.</summary>
  </entry>
  <entry>

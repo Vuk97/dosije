@@ -3,22 +3,29 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml</id>
  <title>Досије: Синиша Мали</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-23T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/sinisa-mali" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/b550cc9b</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: После консултација са посланичким групама Чупић је предложио посланика Студентске листе Дејана Шошкића за мандатара. Предлог је предала Студен…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=20" />
+  <summary type="text">Датум: 2026-12-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/6dfbd7eb</id>
-  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Тврдња о избору Шошкића потиче из једног извора: Курир, од кога су је преузели Mondo и Ало, позива се на неименованог саговорника. Ниједан име…</title>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Прва вест о избору Шошкића потицала је из једног извора: Курир, од кога су је преузели Mondo и Ало, позвао се на неименованог саговорника.</title>
   <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=19" />
   <summary type="text">Датум: 2026-12-23. Извор: Курир.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/2179ddcc</id>
-  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Mondo и Ало објавили су, према студентима које не именују, да је избор Студентске листе за мандатара Дејан Шошкић. Званична објава није нађена…</title>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Mondo и Ало објавили су током ноћи, према студентима које не именују, да је избор Студентске листе за мандатара Дејан Шошкић. Званична потврда…</title>
   <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=18" />
   <summary type="text">Датум: 2026-12-23. Извор: Mondo.</summary>
@@ -351,12 +358,5 @@
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://www.alo.rs/biz/novac/17064459/fic-potvrdio-kreditni-rejting-srbije-bb-sa-pozitivnim-izgledima.html" />
   <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/5f35a905</id>
-  <title>Чланак у архиви: Obradović i Radonjić reagovali na odgovor direktora EXPO: Jerinić čas jeste, čas nije nadležan</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/biznis/obradovic-i-radonjic-reagovali-na-odgovor-direktora-expo-jerinic-cas-jeste-cas-nije-nadlezan/" />
-  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
  </entry>
 </feed>

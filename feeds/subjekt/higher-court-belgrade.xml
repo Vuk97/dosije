@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml</id>
  <title>Досије: Виши суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/higher-court-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/13381b58</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Трећи основни суд у Београду одбио је предлог тужилаштва да се Шапићу одреди притвор до 30 дана. Брани се са слободе, уз забрану прилажења све…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/1fc26060</id>
   <title>Догађај у повезаном предмету: Генералштаб: суђење због укидања статуса културног добра: Заказан наставак суђења са читањем писане документације, према НС Репортеру и РТ Балкану.</title>
@@ -350,13 +357,6 @@
   <title>Чланак у архиви: Sutra ponovljeni izbori za nacionalne savete manjina na pet biračkih mesta u Subotici i Bujanovcu</title>
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://www.021.rs/info/srbija/462080/sutra-ponovljeni-izbori-za-nacionalne-savete-manjina-na-pet-birackih-mesta-u-subotici-i-bujanovcu" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/0120b572</id>
-  <title>Чланак у архиви: Ilić: Sud u Strazburu dao Srbiji rok do 15. januara da se izjasni o slučaju "zvučni top"</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462058/ilic-sud-u-strazburu-dao-srbiji-rok-do-15-januara-da-se-izjasni-o-slucaju-zvucni-top" />
   <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
  </entry>
 </feed>

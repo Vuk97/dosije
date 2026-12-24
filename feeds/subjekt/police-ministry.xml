@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml</id>
  <title>Досије: Министарство унутрашњих послова Републике Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/police-ministry" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/f79190d3</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Шеф кабинета министра одбране, члан Надзорног одбора фабрике, позван је на информативни разговор у ЈТОК у својству грађанина, наводе Данас и Нова…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/4c4b453c</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Виши суд у Новом Саду није одредио притвор за троје осумњичених, који је тражило тужилаштво. Двоје се брани са…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-24. Извор: Данас.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/01019f27</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар унутрашњих послова у техничком мандату Ивица Дачић изјавио је за К1 да је потврђено 20 погинулих. Уз ранијих 16, једна особа је преминула…</title>
@@ -343,20 +357,6 @@
   <title>Нов извор: Имовина и функције: Veselin Milić</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50715-veselin-milic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/42d50cf5</id>
-  <title>Нов извор: Имовина и функције: Stefan Milkić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040242-stefan-milkic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/3c4cea56</id>
-  <title>Нов извор: Имовина и функције: Danilo Stevandić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022272-danilo-stevandic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

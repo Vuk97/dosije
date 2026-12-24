@@ -3,31 +3,59 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/dragan-vucicevic.xml</id>
  <title>Досије: Драган Ј. Вучићевић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dragan-vucicevic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dragan-vucicevic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/49f9ca9d</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Истиче притвор од 30 дана, наводе Време и Ниш ТВ, који преноси Информер. Одлука о продужењу или укидању није била објављена у извор…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/0a64de18</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Последњи је дан да тужилац затражи продужење притвора Вучићевићу, који истиче 25. децембра, наводе Ниш ТВ и Прес. Вучићевић је дове…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: Ниш ТВ.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/6966ee5d</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: У одвојеном поступку Вучићевића је у Централном затвору саслушало Више јавно тужилаштво у Краљеву, због сумње да је изазивао мржњу…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-22. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/7d61cc4d</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Судија за претходни поступак Другог основног суда у Београду одредио је Вучићевићу притвор до 30 дана, због опасности од понављања…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-26. Извор: Данас.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/2b3e4e1d</id>
   <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Тужилаштво је испитало четворо оштећених као сведоке. Браниоци кажу да искази не садрже датуме ни речи и поново траже укидање притв…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=3" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=4" />
   <summary type="text">Датум: 2026-12-10. Извор: Новости.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/df8e304b</id>
   <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Б92 је објавио да је Други основни суд у Београду одбио све три жалбе одбране на притвор.</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=2" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=3" />
   <summary type="text">Датум: 2026-12-04. Извор: Б92.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dragan-vucicevic/aeddc022</id>
-  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Одређен му је притвор до 30 дана, наводе Новости. Тужилаштво је притвор предложило због опасности од понављања дела, наводи N1.</title>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Новости у тексту од 10. децембра као дан одређивања притвора наводе 27. новембар. Данас и РТВ одлуку су објавили 26. новембра увече…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=1" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=2" />
   <summary type="text">Датум: 2026-11-27. Извор: Новости.</summary>
  </entry>
  <entry>

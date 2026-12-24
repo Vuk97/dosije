@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4375.xml</id>
  <title>Досије: Општина Бач</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-20T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4375.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4375" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4375/4c4b453c</id>
+  <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Виши суд у Новом Саду није одредио притвор за троје осумњичених, који је тражило тужилаштво. Двоје се брани са…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/bac-pio-fund-temporary-contracts-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-24. Извор: Данас.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4375/a097f8e9</id>
   <title>Догађај у повезаном предмету: Фонд ПИО у Бачкој Паланци и Општина Бач: истрага о исплатама по уговорима о привременим пословима: Према саопштењу ВЈТ у Новом Саду које преносе Еуроњуз Србија и N1, тужилаштво сумња да је ангажована особа уме…</title>

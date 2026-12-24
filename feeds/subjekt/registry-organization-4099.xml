@@ -3,17 +3,24 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4099.xml</id>
  <title>Досије: Привредни суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4099.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4099" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/50c21490</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Виши суд у Београду продужио је за 30 дана притвор власнику банке и двојици запослених, због могућег утицаја на сведоке и понављања дела, а власник…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-01. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/961be561</id>
   <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Агенција за осигурање депозита, стечајни управник банке, позвала је консултантске куће да понуде израду студије о трансферним ценама и пореског бил…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=11" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=12" />
   <summary type="text">Датум: 2026-12-04. Извор: Политика.</summary>
  </entry>
  <entry>
@@ -350,13 +357,6 @@
   <title>Нов извор: Имовина и функције: Mirjana Milanović</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57434-mirjana-milanovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4099/b47a825a</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Čolić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/57422-ljiljana-colic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

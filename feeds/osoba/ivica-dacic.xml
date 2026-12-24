@@ -3,18 +3,18 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/ivica-dacic.xml</id>
  <title>Досије: Ивица Дачић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/ivica-dacic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/ivica-dacic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/82420535</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Дан гласања на изборима за председника Републике. Бирачка места су отворена од 7 до 20 часова.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=8" />
-  <summary type="text">Датум: 2026-12-27. Извор: Службени гласник Републике Србије.</summary>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/f79190d3</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Шеф кабинета министра одбране, члан Надзорног одбора фабрике, позван је на информативни разговор у ЈТОК у својству грађанина, наводе Данас и Нова…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/8011e3a4</id>
@@ -101,81 +101,11 @@
   <summary type="text">Датум: 2026-12-12. Извор: Влада Републике Србије.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/6a8be37f</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одлучио да се штампа 6.448.062 гласачка листића, колико је утврђено бирача. Штампање је почело 13. децембра.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=7" />
-  <summary type="text">Датум: 2026-12-12. Извор: Дневник.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/361f8cab</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Низ експлозија у фабрици почео је око 3.38. Тог дана званичници су саопштили најмање 11 погинулих и више од 1.770 повређених, наводи РСЕ. Наређена…</title>
   <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=4" />
   <summary type="text">Датум: 2026-12-12. Извор: Радио Слободна Европа.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/e2579aed</id>
-  <title>Нов извор: Утврђен редослед кандидата за председника Србије на гласачком листићу</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/69a6c713</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одбио да прогласи кандидатуру Бранимира Несторовића. Утврђено је 4.877 правно ваљаних изјава бирача, а закон тражи најмање…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=5" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/683c2212</id>
-  <title>Нов извор: Жребом утврђен редослед кандидата: Број један Карић, број два Дачић, под три Саичић</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/zrebom-utvrdjen-redosled-kandidata-broj-jedan-karic-broj-dva-dacic-pod-tri-saicic_1765470.html" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТВ.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/2c07d7a6</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је утврдио листу кандидата, а редослед је одређен жребом: 1. Богољуб Карић, 2. Ивица Дачић, 3. Радомир Саичић.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=6" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/01de6ee4</id>
-  <title>Функција или улога: На листи кандидата за председника Републике, за изборе 27. децембра 2026, налази се под редним бројем 2. Предлагач: коалиција „Ивица Дачић – Нема предаје, живе…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/75824804</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Богољуба Карића, на предлог политичке странке Покрет Снага Србије – БК, уз 10.505 правно ваљаних изја…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=4" />
-  <summary type="text">Датум: 2026-12-07. Извор: Политика.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/e3001930</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Ивице Дачића, на предлог коалиције „Ивица Дачић – Нема предаје, живела Србија” (СПС, Јединствена Срби…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=3" />
-  <summary type="text">Датум: 2026-12-06. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/a5cb4d2d</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Радомира Саичића, на предлог групе грађана „Студенти поново побеђују”, уз 61.855 правно ваљаних изјав…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=2" />
-  <summary type="text">Датум: 2026-12-02. Извор: РТВ.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/bb25726a</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Студентски покрет, који је образовао групу грађана „Студенти поново побеђују”, саопштио је на конференцији за новинаре да је њен к…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=1" />
-  <summary type="text">Датум: 2026-11-27. Извор: РТВ.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/636d32dd</id>
@@ -199,13 +129,6 @@
   <summary type="text">Датум: 2012-05-10. Извор: Влада Републике Србије.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/38faf35e</id>
-  <title>Функција или улога: Кандидат на изборима за председника Републике 2012, на предлог коалиције СПС, ПУПС и ЈС: 14,23% у првом кругу, треће место, према објави Владе од 10. маја 2012.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.srbija.gov.rs/vest/en/85712/rik-releases-final-results-of-presidential-parliamentary-elections.php" />
-  <summary type="text">Датум: 2012-05. Извор: Влада Републике Србије.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/dc8c7869</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У експлозији у фабрици погинула су три радника, а три су повређена, наводе Време и НС Репортер.</title>
   <updated>2026-12-22T00:00:00Z</updated>
@@ -213,32 +136,11 @@
   <summary type="text">Датум: 2006-05-29. Извор: Време.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/ad4a200b</id>
-  <title>Функција или улога: Кандидат на изборима за председника Републике, на предлог Социјалистичке партије Србије: 125.952 гласа (4,04% бирача који су гласали) у првом кругу.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/predsednik/2004/izbori%20predsednik%202004.pdf" />
-  <summary type="text">Датум: 2004-06-13. Извор: Републичка изборна комисија.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/dfd0f3f7</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У несрећи у фабрици погинула су два радника, наводи Време. НС Репортер је описује као пожар.</title>
   <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=0" />
   <summary type="text">Датум: 1996-06-21. Извор: Време.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/509675ab</id>
-  <title>Нов извор: Избори за председника Републике 2004: документа и резултати</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://arhiva.rik.parlament.gov.rs/doc/arhiva/predsednik/2004/izbori%20predsednik%202004.pdf" />
-  <summary type="text">Датум није наведен. Извор: Републичка изборна комисија.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/965fd9e5</id>
-  <title>Догађај у повезаном предмету: Парламентарни избори 2026: проверене листе и јавна документа: Према НС Репортеру, Народна скупштина је 19. новембра 2026. за председника изабрала Александра Чупића, кандидата Студентске листе: за њега је гласа…</title>
-  <updated>2026-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/serbia-parliamentary-election-2026?dogadjaj=12" />
-  <summary type="text">Датум: 2026-11-19. Извор: НС Репортер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/6d7d53a1</id>
@@ -262,25 +164,11 @@
   <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/cdcfd1f0</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Председник Скупштине Александар Чупић расписао је изборе за председника Републике за 27. децембар 2026.</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=0" />
-  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/0e43bd41</id>
   <title>Чланак у архиви: Posle pet godina ponovo u stranci (VIDEO)</title>
   <updated>2026-11-23T00:00:00Z</updated>
   <link rel="alternate" href="https://www.alo.rs/vesti/politika/17067291/posle-pet-godina-ponovo-u-stranci-video.html" />
   <summary type="text">Датум: 2026-11-23. Извор: alo-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/55a90bd3</id>
-  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/3b19bdf9</id>
@@ -318,13 +206,6 @@
   <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/ba845969</id>
-  <title>Чланак у архиви: Imena koja se pominju za predsednika Srbije</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/predsednicki-izbori-decembar-kandidati-studentska-lista-sns/" />
-  <summary type="text">Датум: 2026-11-20. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/79743075</id>
   <title>Чланак у архиви: Šestoro uhapšenih u međunarodnoj akciji protiv seksualnog zlostavljanja dece</title>
   <updated>2026-11-20T00:00:00Z</updated>
@@ -351,12 +232,5 @@
   <updated>2026-11-19T00:00:00Z</updated>
   <link rel="alternate" href="https://n1info.ba/regija/nema-vise-slobode-govora-samo-diktatura-brnabic-bijesna-zbog-opomena-u-skupstini-srbije-uslijedio-ostar-odgovor/" />
   <summary type="text">Датум: 2026-11-19. Извор: n1-bih.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/ivica-dacic/7fca0e52</id>
-  <title>Чланак у архиви: "Nisam ja, Dačić je": Vučić prozvao Dimovića da je iz "briselskog sindikata", on ga upitao ko je potpisao Briselski sporazum</title>
-  <updated>2026-11-19T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/nisam-ja-dacic-je-vucic-prozvao-dimovica-da-je-iz-briselskog-sindikata-on-ga-upitao-ko-je-potpisao-briselski-sporazum/" />
-  <summary type="text">Датум: 2026-11-19. Извор: n1-serbia.</summary>
  </entry>
 </feed>

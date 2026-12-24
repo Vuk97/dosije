@@ -75,7 +75,10 @@
       el('sk-iframe').value = X.iframe(base, state, win.DOSIJE_PISMO?.script);
     }
     function compute() {
-      dossier = C.assemble(withNotes(), data.shards, { izdanje: index.izdanje, datum: index.datum, base, veza: `${base}sklopi.html#${C.encode(state)}`, linkNotes });
+      // During the election silence (izborna-tisina.js) the text and the files are put together without the candidacies.
+      const still = win.DOSIJE_TISINA?.quiet?.();
+      const shards = still ? new Map([...data.shards].map(([name, shard]) => [name, win.DOSIJE_TISINA.without(shard)])) : data.shards;
+      dossier = C.assemble(withNotes(), shards, { izdanje: index.izdanje, datum: index.datum, base, veza: `${base}sklopi.html#${C.encode(state)}`, linkNotes });
     }
     function draw(focus) {
       drawChips();
@@ -105,6 +108,7 @@
       writeAddress();
       drawChips();
       if (C.needed(state, data.shards).length) { say('Учитавање записа…'); await data.ensure(state); }
+      await win.DOSIJE_TISINA?.ready?.();
       if (me === turn) draw(focus);
     }
     function add(list) {

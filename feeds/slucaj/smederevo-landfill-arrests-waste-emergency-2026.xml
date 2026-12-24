@@ -3,17 +3,38 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/smederevo-landfill-arrests-waste-emergency-2026.xml</id>
  <title>Досије: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-23T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/smederevo-landfill-arrests-waste-emergency-2026.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/1c5479aa</id>
-  <title>Нов догађај у предмету: Градоначелница Јасмина Војиновић поднела је неопозиву оставку из личних разлога, објавиле су Новости према сазнањима медија. Одлука Скупштине града о оставци н…</title>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/ea068bf5</id>
+  <title>Нов догађај у предмету: Главни претрес против бивше градоначелнице и још двоје окривљених заказан је пред Основним судом у Смедереву, наводе Новости.</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-30. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/69a38403</id>
+  <title>Нов догађај у предмету: Председник Скупштине града обавестио је одборнике о оставци градоначелнице, поднетој 11. децембра из притвора. Тиме је престала функција и њеном заменику и чла…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-14. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/ba914ec1</id>
+  <title>Нов догађај у предмету: Ванпретресно веће Основног суда у Смедереву продужило је притвор до 30 дана за троје окривљених, због опасности од понављања дела. Суд је нашао да оптужни пред…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-08. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/1c5479aa</id>
+  <title>Нов догађај у предмету: Градоначелница Јасмина Војиновић поднела је неопозиву оставку из личних разлога, објавиле су Новости према сазнањима медија.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=7" />
   <summary type="text">Датум: 2026-12-11. Извор: Новости.</summary>
  </entry>
  <entry>
@@ -29,6 +50,13 @@
   <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=3" />
   <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/0b77d369</id>
+  <title>Стање предмета: Оптужни предлог против бивше градоначелнице и још двоје функционера; притвор продужен 8. децембра 2026. до 30 дана. Претрес је заказан за 30. децембар. Пресуде…</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026" />
+  <summary type="text">Датум: 2026-12-14.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/e2955269</id>
@@ -57,12 +85,5 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=0" />
   <summary type="text">Датум: 2026-10. Извор: N1.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-landfill-arrests-waste-emergency-2026/0e77d822</id>
-  <title>Стање предмета: Поднет оптужни предлог против градоначелнице и још двоје функционера, саопштено 7. децембра 2026. Одлука суда није нађена.</title>
-  <updated>2026-12-11T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026" />
-  <summary type="text">Датум: 2026-12-11.</summary>
  </entry>
 </feed>

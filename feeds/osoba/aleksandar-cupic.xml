@@ -3,32 +3,39 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/aleksandar-cupic.xml</id>
  <title>Досије: Александар Чупић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-23T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/aleksandar-cupic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/aleksandar-cupic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/f79190d3</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Шеф кабинета министра одбране, члан Надзорног одбора фабрике, позван је на информативни разговор у ЈТОК у својству грађанина, наводе Данас и Нова…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
+  <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/b550cc9b</id>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: После консултација са посланичким групама Чупић је предложио посланика Студентске листе Дејана Шошкића за мандатара. Предлог је предала Студен…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=20" />
+  <summary type="text">Датум: 2026-12-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/6dfbd7eb</id>
-  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Тврдња о избору Шошкића потиче из једног извора: Курир, од кога су је преузели Mondo и Ало, позива се на неименованог саговорника. Ниједан име…</title>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Прва вест о избору Шошкића потицала је из једног извора: Курир, од кога су је преузели Mondo и Ало, позвао се на неименованог саговорника.</title>
   <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=19" />
   <summary type="text">Датум: 2026-12-23. Извор: Курир.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/2179ddcc</id>
-  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Mondo и Ало објавили су, према студентима које не именују, да је избор Студентске листе за мандатара Дејан Шошкић. Званична објава није нађена…</title>
+  <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Mondo и Ало објавили су током ноћи, према студентима које не именују, да је избор Студентске листе за мандатара Дејан Шошкић. Званична потврда…</title>
   <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=18" />
   <summary type="text">Датум: 2026-12-23. Извор: Mondo.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/82420535</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Дан гласања на изборима за председника Републике. Бирачка места су отворена од 7 до 20 часова.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=8" />
-  <summary type="text">Датум: 2026-12-27. Извор: Службени гласник Републике Србије.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/01019f27</id>
@@ -143,13 +150,6 @@
   <summary type="text">Датум: 2026-12-12. Извор: Влада Републике Србије.</summary>
  </entry>
  <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/6a8be37f</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одлучио да се штампа 6.448.062 гласачка листића, колико је утврђено бирача. Штампање је почело 13. децембра.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=7" />
-  <summary type="text">Датум: 2026-12-12. Извор: Дневник.</summary>
- </entry>
- <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/361f8cab</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Низ експлозија у фабрици почео је око 3.38. Тог дана званичници су саопштили најмање 11 погинулих и више од 1.770 повређених, наводи РСЕ. Наређена…</title>
   <updated>2026-12-22T00:00:00Z</updated>
@@ -162,48 +162,6 @@
   <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=12" />
   <summary type="text">Датум: 2026-12-12. Извор: Политика.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/69a6c713</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је одбио да прогласи кандидатуру Бранимира Несторовића. Утврђено је 4.877 правно ваљаних изјава бирача, а закон тражи најмање…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=5" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/2c07d7a6</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је утврдио листу кандидата, а редослед је одређен жребом: 1. Богољуб Карић, 2. Ивица Дачић, 3. Радомир Саичић.</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=6" />
-  <summary type="text">Датум: 2026-12-11. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/75824804</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Богољуба Карића, на предлог политичке странке Покрет Снага Србије – БК, уз 10.505 правно ваљаних изја…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=4" />
-  <summary type="text">Датум: 2026-12-07. Извор: Политика.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/e3001930</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Ивице Дачића, на предлог коалиције „Ивица Дачић – Нема предаје, живела Србија” (СПС, Јединствена Срби…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=3" />
-  <summary type="text">Датум: 2026-12-06. Извор: РТС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/a5cb4d2d</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: РИК је прогласио кандидатуру Радомира Саичића, на предлог групе грађана „Студенти поново побеђују”, уз 61.855 правно ваљаних изјав…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=2" />
-  <summary type="text">Датум: 2026-12-02. Извор: РТВ.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/bb25726a</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Студентски покрет, који је образовао групу грађана „Студенти поново побеђују”, саопштио је на конференцији за новинаре да је њен к…</title>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=1" />
-  <summary type="text">Датум: 2026-11-27. Извор: РТВ.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/636d32dd</id>
@@ -343,20 +301,6 @@
   <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: Чупић је као председник Скупштине потписао одлуку о расписивању избора за председника Републике; Министарство државне управе обавестило је бир…</title>
   <updated>2026-12-12T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smena-vlasti-2026?dogadjaj=11" />
-  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/cdcfd1f0</id>
-  <title>Догађај у повезаном предмету: Избори за председника Републике 27. децембра 2026: кандидатуре и одлуке РИК-а: Председник Скупштине Александар Чупић расписао је изборе за председника Републике за 27. децембар 2026.</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/izbori-za-predsednika-republike-2026?dogadjaj=0" />
-  <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/aleksandar-cupic/67792255</id>
-  <title>Функција или улога: Као председник Народне скупштине, позивајући се на члан 120. став 3. Устава, потписао је одлуку о расписивању избора за председника Републике. Ова одлука не ут…</title>
-  <updated>2026-12-12T00:00:00Z</updated>
-  <link rel="alternate" href="https://pravno-informacioni-sistem.rs/slglrsViewPdf/9589d6dd-5336-418b-bee7-31980f2d43a3?fromLink=true" />
   <summary type="text">Датум: 2026-11-26. Извор: Службени гласник Републике Србије.</summary>
  </entry>
 </feed>

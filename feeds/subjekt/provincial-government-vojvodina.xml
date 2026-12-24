@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/provincial-government-vojvodina.xml</id>
  <title>Досије: Влада АП Војводине / Извршно веће АП Војводине</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-24T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/provincial-government-vojvodina.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/provincial-government-vojvodina" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/provincial-government-vojvodina/a69a163c</id>
+  <title>Догађај у повезаном предмету: Покрајински секретаријат за социјалну политику: истрага о доделама новца породицама: Новости су објавиле да је Виши суд у Новом Саду Вулетићу и председници комисије продужио притвор до 4. јануара 2027. Дан одл…</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vuletic-provincial-housing-grants-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-09. Извор: Вечерње новости.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/provincial-government-vojvodina/ae271f4c</id>
   <title>Догађај у повезаном предмету: Покрајински секретаријат за социјалну политику: истрага о доделама новца породицама: Објављено је да је истрага проширена на 109 предмета у укупном износу од 139,9 милиона динара. За нове наводе тужилаштво пом…</title>
