@@ -3,24 +3,66 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml</id>
  <title>Досије: Треће основно јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9153" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/882513fd</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/80bce41e</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених саслушана су и негирала су дело. Треће основно јавно тужилаштво предложило је суду да…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-25. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/7ea6ed1a</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених треба да буду изведена пред тужиоца, навела је компанија у саопштењу које преноси Вре…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/5aa77552</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: N1 и Mondo у насловима пишу да Шапић остаје градоначелник „упркос оптужници”, а у тексту и да се сумњичи. Саопштење тужилаштва о оптужници ниј…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/d410f454</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Апелационо тужилаштво наложило је да се предлози за изузеће одбаце и предмет врати Трећем ОЈТ-у, објавила…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/15603a14</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Више јавно тужилаштво у Београду усвојило је захтев браниоца једног осумњиченог за изузеће свих тужилаца…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-04. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/c20b1433</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Задржавање до 48 сати одређено је и трећем осумњиченом, који се вратио у земљу и јавио надлежнима. Компан…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=9" />
   <summary type="text">Датум: 2026-12-24. Извор: Б92.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/628f3f7a</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Треће основно јавно тужилаштво у Београду одредило је задржавање до 48 сати за два одговорна лица из две…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=8" />
   <summary type="text">Датум: 2026-12-23. Извор: РТВ, према Танјугу.</summary>
  </entry>
  <entry>
@@ -316,47 +358,5 @@
   <updated>2026-11-11T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
   <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/376bcccf</id>
-  <title>Чланак у архиви: Nakon sastanka sa Vulinom, Lavrov poručio da Rusija ostaje posvećena svim sporazumima</title>
-  <updated>2026-11-11T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/vulin-lavrov-srbija-rusija-gas-/33895502.html" />
-  <summary type="text">Датум: 2026-11-11. Извор: rfe-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/fc043f72</id>
-  <title>Нов извор: Имовина и функције: Simonida Petrović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/54492-simonida-petrovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/f51e2c12</id>
-  <title>Нов извор: Имовина и функције: Jelena Savković</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41142-jelena-savkovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/f41e2a7f</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Dobrić Kovčić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41141-ljiljana-dobric-kovcic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ef71bf46</id>
-  <title>Нов извор: Имовина и функције: Dunja Ilić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014035-dunja-ilic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/ee71bdb3</id>
-  <title>Нов извор: Имовина и функције: Maja Delić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5014036-maja-delic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

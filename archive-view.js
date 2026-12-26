@@ -254,7 +254,19 @@
         ].filter(Boolean).join(' ');
         if (scopeError) count.textContent = scopeError;
       }
-      function draw() {
+      // Similar-title disclosure is not an identity join. Render only the
+      // actor indexes and kinds recorded for this exact article row.
+      function rowTags(row) {
+        const actorIdx = row[4], kinds = row[5];
+        const actors = actorIdx.slice(0, 6).map(i => {
+          const [id, name] = index.actors[i];
+          const href = route(id);
+          return href ? `<a class="archive-actor" href="${esc(href)}">${esc(name)}</a>` : `<span class="archive-actor">${esc(name)}</span>`;
+        }).join('');
+        const labels = kinds.map(k => `<span class="archive-kind">${esc(KIND_LABELS[k] || k)}</span>`).join('');
+        return `<div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div>`;
+      }
+      function draw(appendFrom = null) {
         const total = state.index.total;
         const census = state.index.corpusArticles;
         const censusAvailable = Number.isSafeInteger(census) && state.index.corpusCensusAvailable !== false &&
@@ -268,18 +280,15 @@
         if (sourceSelection(form.medij.value,index.sources)===null) count.textContent = 'Тај медиј није у овом издању архиве.';
         const groups = groupReprints(matches, entry => entry.row);
         if (groups.length < matches.length && /чланака/.test(count.textContent)) count.textContent += ` Група наслова: ${groups.length.toLocaleString('sr-RS')}.`;
-        list.innerHTML = groups.slice(0, shown).map(({ lead, reprints }) => {
-          const [date, sourceAt, title, url, actorIdx, kinds] = lead.row;
-          const actors = actorIdx.slice(0, 6).map(i => {
-            const [id, name] = index.actors[i];
-            const href = route(id);
-            return href ? `<a class="archive-actor" href="${esc(href)}">${esc(name)}</a>` : `<span class="archive-actor">${esc(name)}</span>`;
-          }).join('');
-          const labels = kinds.map(k => `<span class="archive-kind">${esc(KIND_LABELS[k] || k)}</span>`).join('');
+        const html = groups.slice(appendFrom ?? 0, shown).map(({ lead, reprints }) => {
+          const [date, sourceAt, title, url] = lead.row;
           return `<li class="archive-row"><div class="archive-meta"><time datetime="${esc(date)}">${esc(date)}</time> · ${esc(index.sources[sourceAt][0])}</div>
             <a class="archive-title" href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(title)}</a>
-            <div class="archive-tags">${actors}${actorIdx.length > 6 ? `<span class="archive-actor">+${actorIdx.length - 6}</span>` : ''}${labels}</div>${reprints.length ? `<details class="archive-reprints"><summary>Слични наслови у архиви: још ${reprints.length.toLocaleString('sr-RS')}</summary><ul>${reprints.map(({ row: r }) => `<li><time datetime="${esc(r[0])}">${esc(r[0])}</time> · ${esc(index.sources[r[1]][0])} · <a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer nofollow">${esc(r[2])}</a></li>`).join('')}</ul></details>` : ''}</li>`;
-        }).join('') || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
+            ${rowTags(lead.row)}${reprints.length ? `<details class="archive-reprints"><summary>Слични наслови у архиви: још ${reprints.length.toLocaleString('sr-RS')}</summary><ul>${reprints.map(({ row: r }) => `<li><time datetime="${esc(r[0])}">${esc(r[0])}</time> · ${esc(index.sources[r[1]][0])} · <a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer nofollow">${esc(r[2])}</a>${r[4].length || r[5].length ? rowTags(r) : ''}</li>`).join('')}</ul></details>` : ''}</li>`;
+        }).join('');
+        // Retain already disclosed reprints when showing the next lead groups.
+        if (appendFrom !== null) list.insertAdjacentHTML('beforeend', html);
+        else list.innerHTML = html || '<li class="archive-empty">Нема чланака за овај избор. То не значи да о томе ништа није објављено.</li>';
         more.hidden = groups.length <= shown;
         explainScope();
         if (heldQuery) count.textContent = 'Неисправни филтери у вези; обришите избор да наставите.';
@@ -298,7 +307,10 @@
         scope = {predmet:[], mesec:[]};
         setTimeout(apply, 0);
       });
-      more.addEventListener('click', () => { shown += PAGE; draw(); });
+      more.addEventListener('click', () => {
+        const first = shown; shown += PAGE; draw(first);
+        list.querySelectorAll('.archive-title')[first]?.focus();
+      });
       if (apply(false) === true) view.dataset.archiveReady = '1';
     }).catch(() => {
       count.textContent = 'Архива није део овог издања или није могла да се учита.';

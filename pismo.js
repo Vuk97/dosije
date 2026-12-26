@@ -2,7 +2,8 @@
    (dosije.workspace.v1, field „script", written by app.js); these pages follow it and offer the same
    LAT/ЋИР button. The records stay Cyrillic: only what is drawn is transliterated, and the original of
    every changed text is kept, so switching back restores it exactly. Addresses, form fields and
-   anything inside translate="no" are never touched. */
+   anything inside translate="no" are never touched.
+   It also closes the menu „Сви алати" (alati-nav.css), because it is the one script all these pages share. */
 ((root, factory) => {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -38,6 +39,20 @@
     + '@media(min-width:761px){body>header>nav{flex:1 1 0;min-width:0;font-size:.95rem}}'
     + '@media(max-width:760px){body>header>*{order:2}body>header>a:first-child{order:0}body>header>.pismo{order:1}body>header::after{content:"";order:1;flex-basis:100%}}';
   const SKIP = 'script,style,textarea,input,[translate="no"]';
+
+  /* The menu closes with Escape, with a press or a tab outside it, after a choice, and when the reader comes back to the page. */
+  function menu(win, bar) {
+    const doc = win.document, box = bar.querySelector('details.alati-svi'), row = bar.querySelector('nav');
+    const here = row && row.querySelector('[aria-current="page"]');
+    if (here && row.scrollWidth > row.clientWidth) row.scrollLeft = here.offsetLeft - row.offsetLeft - 24;
+    if (!box) return;
+    const away = (e) => { if (box.open && !box.contains(e.target)) box.open = false; };
+    doc.addEventListener('pointerdown', away);
+    doc.addEventListener('focusin', away);
+    doc.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.open) { box.open = false; box.querySelector('summary').focus(); } });
+    box.addEventListener('click', (e) => { if (e.target.closest('a')) box.open = false; });
+    win.addEventListener('pageshow', (e) => { if (e.persisted) box.open = false; });
+  }
 
   function mount(win) {
     const doc = win.document;
@@ -114,6 +129,7 @@
       doc.head.appendChild(style);
       button.addEventListener('click', () => set(now === 'lat' ? 'cyr' : 'lat'));
       bar.appendChild(button);
+      if (bar.querySelector && win.addEventListener) menu(win, bar);
     }
     apply();
     if (win.addEventListener) {

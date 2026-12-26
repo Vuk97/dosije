@@ -503,7 +503,7 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .home-now-case:hover,.home-now-case:focus-visible{background:rgba(127,127,127,.16)}
 .home-now-case strong{font:600 17px/1.25 var(--serif,Georgia,serif)}
 .home-now-case small{font-size:14px;line-height:1.45;opacity:.85}
-.home-now-date{font:600 12px var(--mono,monospace);letter-spacing:.06em;color:var(--accent,#b3261e)}
+.home-now-date{font:600 12px var(--mono,monospace);letter-spacing:.06em;color:inherit}
 .home-now-meta{font-size:12px;opacity:.65;margin-top:auto}
 .home-now-tools{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .home-now-tools a{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid rgba(127,127,127,.35);color:inherit;text-decoration:none;height:100%}
@@ -608,13 +608,13 @@ a.gmap-node:hover .gmap-name,a.gmap-node:focus .gmap-name{fill:var(--red)}
 .veza-step{display:flex;flex-direction:column}
 .veza-node{font-weight:600;font-size:1rem}
 .veza-node small{margin-left:.4rem;font-weight:400;opacity:.65}
-.veza-badge{font-size:.7rem;font-weight:600;padding:.05rem .4rem;border-radius:3px;background:rgba(255,255,255,.12)}
+.veza-badge{font-size:max(12px,.7rem);font-weight:600;padding:.05rem .4rem;border-radius:3px;background:rgba(255,255,255,.12)}
 .veza-badge.att{background:rgba(224,140,80,.25);color:#f2c09a}
 .veza-badge.doc{background:rgba(159,211,168,.2);color:#bfe6c5}
 .veza-badge.reg{background:rgba(140,170,230,.2);color:#c3d3f4}
 .veza-badge.case{background:rgba(201,166,74,.2);color:#e6d29a}
 .veza-more{font-size:.82rem;opacity:.75}
-.veza-suggest ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
+.veza-suggest ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(min(19rem,100%),1fr))}
 .veza-suggest li{padding:.7rem .9rem;border:1px solid rgba(255,255,255,.14);border-radius:5px;display:flex;flex-direction:column;gap:.25rem}
 .veza-suggest li span{font-size:.8rem;opacity:.75}
 section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;padding:.8rem 1rem;border:1px solid rgba(255,255,255,.12);border-radius:6px;background:rgba(0,0,0,.18)}
@@ -628,7 +628,7 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 @media (max-width:640px){section.veza-entry{margin:.6rem 1rem 1rem}}
 .case-ties{margin:1.2rem auto;max-width:76rem;padding:1.2rem 1.4rem;border:1px solid rgba(201,166,74,.3);border-radius:6px;background:rgba(0,0,0,.2)}
 .case-ties h3{margin:0 0 .3rem;font-size:1.15rem}
-.case-ties-grid{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(21rem,1fr))}
+.case-ties-grid{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(min(21rem,100%),1fr))}
 .case-tie{padding:.7rem .9rem;border:1px solid rgba(255,255,255,.12);border-radius:5px}
 .case-tie h4{margin:0 0 .4rem;font-size:.95rem}
 .case-tie ul{margin:0 0 .4rem;padding-left:1rem;font-size:.85rem;display:grid;gap:.25rem}
@@ -641,7 +641,7 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .vt-cells>a,.vt-cells>span{flex:1;min-width:0;height:16px;border-radius:2px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;text-decoration:none}
 .vt-cells>a.held{background:#c9a64a}
 .vt-cells>a.ev b{color:#9fd3a8;font-size:16px;line-height:1}
-.vt-axis .vt-cells>span{background:none;font-size:.65rem;opacity:.6;height:auto}
+.vt-axis .vt-cells>span{background:none;font-size:max(12px,.65rem);opacity:.6;height:auto}
 .vt-both{font-size:.85rem;margin:.7rem 0 .4rem}
 .vt-events{list-style:none;padding:0;margin:.4rem 0;display:grid;gap:.35rem;font-size:.85rem}
 .vt-events li{display:grid;grid-template-columns:5.5rem 1fr;column-gap:.6rem;align-items:baseline}
@@ -663,6 +663,7 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 .datasets-table td:nth-child(3),.datasets-table td:nth-child(4){white-space:nowrap}.datasets-stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
 .datasets-cite{font-family:ui-monospace,monospace;padding:.6rem .8rem;background:rgba(255,255,255,.06);border-radius:6px}.datasets-note{opacity:.85}
 @media (max-width:640px){.datasets-table{display:block;overflow-x:auto}}
+.datasets-table .datasets-hash summary{cursor:pointer;min-block-size:40px;padding-block:.4rem;white-space:normal;overflow-wrap:anywhere}.datasets-table .datasets-hash summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}.datasets-table .datasets-hash-value{display:block;max-inline-size:24ch;overflow-wrap:anywhere;white-space:normal}
 .datasets a{text-decoration:underline;text-underline-offset:2px}.datasets h3{margin-top:1.4rem}.datasets-table th,.datasets-table td{border-bottom-color:rgba(0,0,0,.12)}
 /* Live case timeline (case-timeline-view.js) */
 .case-live-timeline{margin:1.2rem 0;padding:1rem 1.1rem;border:1px solid rgba(214,230,214,.25);border-radius:10px;background:rgba(10,30,28,.55);color:#eef3ea;max-width:100%;box-sizing:border-box}
@@ -755,4 +756,84 @@ section.veza-entry,.veza-entry{margin:.6rem 2.9rem 1.2rem;font-size:.9rem;paddin
 /* Municipal dossier detail: source/date annotations stay readable at 360px. */
 @media(max-width:560px){
   #main [data-opstina-dosije] > section[aria-label="Досије општине"] small{font-size:14px}
+}
+
+/* Municipality explorer, municipal dossier and case lists: mobile-only reflow. */
+@media(max-width:560px){
+  #main #municipality-explorer :is(.municipality-explorer,.municipality-controls,.municipality-controls label,.municipality-results,.municipality-records,.municipality-record,.municipality-geo,.municipality-geo-side,.municipality-media){
+    min-width:0;max-width:100%;overflow-wrap:anywhere
+  }
+  #main #municipality-explorer :is(.municipality-controls,.municipality-geo){
+    grid-template-columns:minmax(0,1fr)
+  }
+  #main #municipality-explorer :is(.municipality-controls input,.municipality-controls select){
+    width:100%;max-width:100%;min-width:40px
+  }
+  #main #municipality-explorer :is(.municipality-pages,.municipality-results-head,.municipality-geo-layers,.municipality-geo-kinds){
+    flex-wrap:wrap
+  }
+  #main #municipality-explorer :is(.municipality-explorer>span,.municipality-controls label,.municipality-record small,.municipality-media small,.municipality-media-note,.municipality-geo-legend,.municipality-geo-credit,.municipality-geo-extra,.municipality-pages span){
+    font-size:14px
+  }
+  #main #municipality-explorer :is(button,select,input,summary){
+    min-height:40px;min-width:40px;max-width:100%;font-size:14px;white-space:normal;overflow-wrap:anywhere
+  }
+
+  #main [data-opstina-dosije] :is([data-opstina-section],details){
+    min-width:0;max-width:100%;overflow-wrap:anywhere
+  }
+  /* Keep the table's complete columns available in its own scroll region. */
+  #main [data-opstina-dosije] table{
+    display:block;max-width:100%;overflow-x:auto;font-size:14px
+  }
+  #main [data-opstina-dosije] th{
+    white-space:normal!important;overflow-wrap:anywhere
+  }
+  #main [data-opstina-dosije] summary{
+    min-height:40px!important;min-width:40px;white-space:normal;overflow-wrap:anywhere;font-size:14px
+  }
+  #main [data-opstina-dosije] > section[aria-label="Досијеи општина"] li>a,
+  #main [data-opstina-section="cases"] li>a:first-child{
+    display:inline-block;min-height:40px;min-width:40px;max-width:100%;overflow-wrap:anywhere
+  }
+
+  #main .cases-scene :is(.cases-board,.cases-file,.cases-file-head,.cases-file-status,.cases-file-timeline,.cases-file-bottom){
+    min-width:0;max-width:100%;overflow-wrap:anywhere
+  }
+  #main .cases-scene .cases-board{grid-template-columns:minmax(0,1fr)}
+  #main .cases-scene :is(.cases-file-meta,.cases-file-bottom){flex-wrap:wrap}
+  #main .cases-scene :is(.cases-file h3>a,.cases-file-timeline>summary,.cases-file-bottom>a),
+  #main .directory-shell:has(#directory-case-category) .live-pagination>button{
+    min-height:40px;min-width:40px;max-width:100%;white-space:normal;overflow-wrap:anywhere
+  }
+  #main .cases-scene :is(.cases-file h3>a,.cases-file-bottom>a){display:inline-flex;align-items:center}
+  #main .directory-shell:has(#directory-case-category) .live-pagination{
+    flex-wrap:wrap;min-width:0;max-width:100%
+  }
+  #main .directory-shell:has(#directory-case-category) .cases-list .case-row>div{
+    min-width:0;overflow-wrap:anywhere
+  }
+  #main .directory-shell:has(#directory-case-category) .cases-list .case-row-meta{flex-wrap:wrap}
+  #main .directory-shell:has(#directory-case-category) .cases-list :is(.case-row p,.case-row-meta,.case-row-meta span){font-size:14px}
+
+  /* Find dialogs live outside the main route shell; size only their controls. */
+  .search-dialog .search-box > button,
+  .search-dialog .search-foot > button,
+  .search-dialog button:is([data-find-preview-retry], [data-find-rank-retry]){
+    box-sizing:border-box;min-inline-size:40px;min-block-size:40px;max-inline-size:100%;
+    white-space:normal;overflow-wrap:anywhere;font-size:14px
+  }
+  .search-dialog .search-box > input{min-block-size:40px;min-inline-size:0;font-size:14px}
+  .search-dialog .search-foot{font-size:14px;overflow-wrap:anywhere}
+  .search-dialog .search-foot > a#global-reviewed-search-link,
+  .search-dialog .search-results a.search-more,
+  .search-dialog .search-results a.search-all{
+    box-sizing:border-box;min-inline-size:40px;min-block-size:40px;max-inline-size:100%;
+    white-space:normal;overflow-wrap:anywhere;font-size:14px
+  }
+  .search-dialog .search-foot > a#global-reviewed-search-link{display:inline-block}
+  .search-dialog .search-result small,
+  .search-dialog .search-section-title,
+  .search-dialog .search-namesakes-head,
+  .search-dialog .search-notice{font-size:14px;overflow-wrap:anywhere}
 }

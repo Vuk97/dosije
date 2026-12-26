@@ -8,10 +8,11 @@
   <title>Затражи документ | Досије</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="trazi-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
 </head>
 <body class="tz-body">
   <a class="tz-skip" href="#lista">Пређи на списак питања</a>
-  <header class="tz-bar"><a class="tz-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="sudnica.html">Судница</a><a href="rentgen.html">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html" aria-current="page">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a><a href="dzep.html">Досије у џепу</a></nav></header>
+  <header class="tz-bar"><a class="tz-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html" aria-current="page"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
   <main class="tz" id="trazi">
     <p class="tz-kicker">Затражи документ</p>
     <h1>Што се не зна, може да се затражи</h1>
@@ -128,6 +129,7 @@
   </main>
   <pre id="tz-print" aria-hidden="true"></pre>
   <script src="pismo.js"></script>
+  <script src="predaja.js"></script>
   <script src="trazi-view.js"></script>
   <script src="trazi-moji.js"></script>
   <script src="trazi-data.js"></script>

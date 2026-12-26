@@ -54,8 +54,8 @@
     const seen = new Map(), out = [];
     for (const c of data.cases) for (const s of c.k) {
       const key = s.a ? `${s.d}|${s.a}` : `${c.i}|${s.n}`;
-      if (seen.has(key)) seen.get(key).c.push(c);
-      else { const row = { s, c: [c] }; seen.set(key, row); out.push(row); }
+      if (seen.has(key)) { const row = seen.get(key); row.c.push(c); row.contexts.push({ c, s }); }
+      else { const row = { s, c: [c], contexts: [{ c, s }] }; seen.set(key, row); out.push(row); }
     }
     return out.sort((a, b) => (a.s.d < b.s.d ? -1 : a.s.d > b.s.d ? 1 : 0));
   }
@@ -128,7 +128,7 @@
         c.z === 'okoncano' ? el('p', { class: 'pp-muted' }, `Стање: ${c.l}`) : next(c));
     }
 
-    function draw(push) {
+    function draw(push, appendFrom = null) {
       const rows = choose(data, f);
       const address = writeAddress(f);
       if (push) win.history.replaceState(null, '', address);
@@ -136,7 +136,10 @@
       $('pp-organ').value = f.organ; $('pp-mesto').value = f.mesto;
       const label = VIEWS.find((v) => v[0] === f.prikaz)[1];
       $('pp-poruka').textContent = rows.length ? `${label}: ${rows.length} ${plural(rows.length, 'предмет', 'предмета', 'предмета')}` : `${label}: нема предмета за овај избор. Промени орган или место.`;
-      fill($('pp-lista'), rows.slice(0, shown).map(card));
+      const list = $('pp-lista');
+      // More must retain the reader's open disclosures and earlier card nodes.
+      if (appendFrom === null) fill(list, rows.slice(0, shown).map(card));
+      else list.append(...rows.slice(appendFrom, shown).map(card));
       $('pp-jos').hidden = rows.length <= shown;
       $('pp-jos').textContent = `Прикажи још (${Math.max(0, rows.length - shown)})`;
     }
@@ -144,7 +147,9 @@
 
     function calendar() {
       const w = weeks(data), top = Math.max(1, ...w.rows.map((r) => r.items.length));
-      const items = (list) => el('ul', { class: 'pp-steps' }, list.map((r) => el('li', {}, el('p', {}, r.c.map((c, n) => [n ? ' · ' : '', link(c)])), stepBody(r.s))));
+      // One calendar act still counts once, but each case retains its own
+      // recorded wording, date role and sources rather than borrowing another's.
+      const items = (list) => el('ul', { class: 'pp-steps' }, list.map((r) => el('li', {}, r.contexts.map(({ c, s }) => [el('p', {}, link(c)), stepBody(s)]))));
       const count = (n) => `${n} ${plural(n, 'корак', 'корака', 'корака')}`;
       const span = (r) => (r.from === r.to ? when(r.from) : r.from.slice(0, 7) === r.to.slice(0, 7) ? `${+r.from.slice(8)}–${+r.to.slice(8)}. ${MONTHS_OF[+r.to.slice(5, 7) - 1]}` : `${+r.from.slice(8)}. ${MONTHS_OF[+r.from.slice(5, 7) - 1]} – ${+r.to.slice(8)}. ${MONTHS_OF[+r.to.slice(5, 7) - 1]}`);
       fill($('pp-nedelje'), el('h2', {}, 'Кораци по недељама'),
@@ -200,7 +205,7 @@
       $('pp-mesto').addEventListener('change', (e) => set({ mesto: e.target.value, prikaz: e.target.value ? 'svi' : f.prikaz }));
       $('pp-forma').addEventListener('submit', (e) => e.preventDefault());
       on($('pp-ponisti'), () => set({ prikaz: 'pomera', organ: '', mesto: '' }));
-      on($('pp-jos'), () => { const at = shown; shown += PAGE * 2; draw(false); const a = $('pp-lista').children[at]; if (a) a.querySelector('a').focus(); });
+      on($('pp-jos'), () => { const at = shown; shown += PAGE * 2; draw(false, at); const a = $('pp-lista').children[at]; if (a) a.querySelector('a').focus(); });
       on($('pp-podeli'), async () => {
         const url = new URL(writeAddress(f), win.location.href).href, b = $('pp-podeli');
         try { await win.navigator.clipboard.writeText(url); b.textContent = 'Веза је копирана'; } catch (_) { win.prompt('Копирај везу:', url); }

@@ -2,7 +2,7 @@
 (function(root,factory){
   const api=factory();
   if(typeof module==='object'&&module.exports)module.exports=api;
-  else root.DOSIJE_PUBLIC_NAVIGATION_SEARCH=api;
+  else {root.DOSIJE_PUBLIC_NAVIGATION_SEARCH=api;api.installEarlyHost(root);}
 })(typeof globalThis==='object'?globalThis:this,function(){
   'use strict';
   const ASSET='public-navigation-search-index.json';
@@ -262,5 +262,232 @@
     const raw=await readStream(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip')),pin.rawBytes,0,signal,true);
     return parse(await verified(raw,pin.rawBytes,pin.rawSha256,signal));
   }
-  return Object.freeze({ASSET,MAX_BYTES,MAX_QUERY,create,load});
+  // Optional standalone landing Find. The generated stage alone installs the
+  // marker and live SRI-pinned module; marker-free stock has no new host or
+  // listeners. Light owns all data verification/fetch coalescing, and the
+  // ordinary application still owns its full ranking and explicit graph work.
+  function installEarlyHost(root=globalThis){
+    const doc=root.document,selector='meta[name="dosije-early-navigation"]';
+    if(!doc?.querySelector?.(selector)||root.DOSIJE_EARLY_NAV_HOST||!doc.createElement)return null;
+    let active=null,sequence=0,deferredIdle=null;
+    const observedHash=()=>root.location?.hash??'';
+    const home=hash=>hash===''||hash==='#'||hash==='#/';
+    const stamp=()=>{
+      const node=doc.querySelector(selector),marker=node?.content;
+      if(typeof marker!=='string')return null;
+      try{
+        const parsed=JSON.parse(marker);
+        if(!parsed||parsed.version!==1||typeof parsed.revision!=='string'||!/^[a-f0-9]{64}$/.test(parsed.revision)||
+          typeof parsed.gzipSha256!=='string'||!/^[a-f0-9]{64}$/.test(parsed.gzipSha256)||
+          parsed.path!=='route-slices/'+parsed.gzipSha256+'.json.gz')return null;
+        return {node,marker,revision:parsed.revision,path:parsed.path};
+      }catch{return null;}
+    };
+    const current=s=>active===s&&!s.closed&&observedHash()===s.hash&&doc.querySelector(selector)===s.markerNode&&s.markerNode.content===s.marker;
+    const scoped=(s,scope)=>current(s)&&scope&&scope.hash===s.hash&&scope.revision===s.revision&&scope.marker===s.marker;
+    const element=(tag,cls,text)=>{
+      const node=doc.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;
+    };
+    const releaseIdle=()=>{
+      const callback=deferredIdle;deferredIdle=null;
+      if(callback)callback();
+    };
+    function discard(s,{focus=false,resume=false}={}){
+      if(active!==s)return;
+      active=null;s.closed=true;s.previewEpoch++;s.observer?.disconnect();
+      // Close first (native dialog restores modal document state). On takeover
+      // the application, not the old launcher, owns the next focus target.
+      try{if(s.dialog.open)s.dialog.close();}catch{}
+      if(s.dialog.parentNode)s.dialog.parentNode.removeChild(s.dialog);
+      if(focus&&s.opener?.isConnected!==false)s.opener?.focus?.();
+      if(resume)releaseIdle();else deferredIdle=null;
+    }
+    const alive=s=>{if(current(s))return true;if(active===s)discard(s,{resume:true});return false;};
+    const scopeOf=s=>Object.freeze({hash:s.hash,revision:s.revision,marker:s.marker});
+    const focusOf=s=>{
+      const position=s.links.findIndex(link=>link===doc.activeElement||link.contains?.(doc.activeElement));
+      const hit=s.hits[position];return hit?Object.freeze({type:hit.type,id:hit.id,href:hit.href}):null;
+    };
+    const queryReceipt=s=>({scope:scopeOf(s),query:s.query,opener:s.opener,session:s.id,
+      lateRequested:s.lateRequested,explicitRegularSearch:s.explicitRegularSearch,fullRequested:false});
+    const verified=s=>{try{return !!s.receipt&&root.DOSIJE_LIGHT?.earlyNavigationVerified?.(s.receipt)===true;}catch{return false;}};
+    function readyReceipt(scope,transfer){
+      const s=active;
+      if(!s||!alive(s)||!scoped(s,scope)||!s.index)return null;
+      if(!verified(s)){previewFailure(s);return null;}
+      const receipt=Object.freeze({...queryReceipt(s),revision:s.revision,marker:s.marker,path:s.path,index:s.index,
+        orderedHits:s.hits,focus:focusOf(s)});
+      if(transfer)discard(s);
+      return receipt;
+    }
+    function pendingReceipt(scope,transfer){
+      const s=active;
+      if(!s||!alive(s)||!scoped(s,scope)||s.index)return null;
+      const receipt=Object.freeze({...queryReceipt(s),previewState:s.previewState});
+      if(transfer)discard(s);
+      return receipt;
+    }
+    // A normal ranked finder follows the first painted, non-empty early
+    // query (also if its bounded selection has zero hits). This is NOT the
+    // whole graph / document-number action. Explicit close in either frame
+    // cancels the intent; generated home-first rechecks current at opener.click.
+    function scheduleLate(s){
+      if(!current(s)||!s.index||!s.query.trim()||s.lateRequested||s.lateFailed)return;
+      const epoch=s.previewEpoch,query=s.query;
+      const guarded=()=>current(s)&&s.previewEpoch===epoch&&s.query===query&&!s.lateRequested&&!s.lateFailed;
+      const run=()=>{if(guarded())startLate(s,false);};
+      if(typeof root.requestAnimationFrame==='function')root.requestAnimationFrame(()=>{if(guarded())root.requestAnimationFrame(run);});
+      else if(typeof root.setTimeout==='function')root.setTimeout(run,0);
+      else Promise.resolve().then(run);
+    }
+    function lateStatus(s){
+      if(!current(s))return;
+      s.regular.disabled=s.lateRequested;
+      s.regular.textContent=s.lateFailed?'Понови отварање редовне претраге':'Отвори редовну претрагу';
+      s.lateStatus.textContent=s.lateRequested?'Учитавање редовне рангиране претраге… Рани избор остаје видљив.':
+        s.lateFailed?'Редовна претрага није доступна. Рани избор остаје ограничен; покушајте поново.':
+        'Редовни рангирани списак следи после брзог избора.';
+    }
+    function startLate(s,explicit){
+      if(!current(s)||s.lateRequested||s.lateFailed&&!explicit)return;
+      s.lateRequested=true;s.lateFailed=false;s.explicitRegularSearch=explicit;lateStatus(s);
+      const fail=()=>{if(!current(s))return;s.lateRequested=false;s.lateFailed=true;lateStatus(s);};
+      try{
+        const result=s.loadLegacy({scope:scopeOf(s),current:()=>current(s)});
+        if(result===false)fail();else if(result&&typeof result.then==='function')Promise.resolve(result).then(value=>{if(value===false)fail();},fail);
+      }catch{fail();}
+    }
+    function previewFailure(s){
+      if(!current(s))return;
+      s.index=null;s.receipt=null;s.previewEpoch++;s.previewState='error';s.hits=Object.freeze([]);s.links=[];s.results.replaceChildren();
+      s.status.textContent='Брзи навигациони избор није доступан. Отворите редовну претрагу или покушајте поново.';
+      s.retry.hidden=false;
+    }
+    function safeHit(hit,query){
+      if(!hit||typeof hit.type!=='string'||typeof hit.id!=='string'||typeof hit.title!=='string'||typeof hit.typeLabel!=='string'||typeof hit.why!=='string'||typeof hit.href!=='string')return false;
+      const target=href(hit.type,hit.id);
+      if(!target)return false;
+      if(hit.href===target)return true;
+      const parsed=parse(query);
+      return !!parsed&&hit.direct===false&&hit.canonicalHref===target&&hit.href==='#/pretraga?q='+enc(parsed.text)+'&pregled='+enc(hit.type+':'+hit.id);
+    }
+    function render(s){
+      if(!current(s))return;
+      s.previewEpoch++;s.links=[];s.hits=Object.freeze([]);s.results.replaceChildren();
+      if(s.previewState==='error'){previewFailure(s);return;}
+      if(!s.index){
+        s.status.textContent='Проверавамо ограничени јавни навигациони избор…';
+        return;
+      }
+      if(!verified(s)){previewFailure(s);return;}
+      const query=s.query;
+      if(!query.trim()){
+        s.status.textContent='Упишите име, назив, предмет, општину или годину.';
+        return;
+      }
+      let hits;
+      try{
+        hits=s.index.search(query,20);
+        if(!Array.isArray(hits)||hits.length>20||hits.some(hit=>!safeHit(hit,query)))throw Error('Invalid early navigation hits');
+      }catch{previewFailure(s);return;}
+      s.hits=Object.freeze(hits.map(hit=>Object.freeze({...hit})));
+      // Literal native rank order, type, why and exact canonical/summary link;
+      // no sorting, identity merging, inferred source or extra fetch here.
+      for(const hit of s.hits){
+        const link=element('a','public-navigation-search-result search-result');
+        link.setAttribute('href',hit.href);link.setAttribute('data-result-type',hit.type);link.setAttribute('data-result-id',hit.id);
+        const body=element('div'),title=element('strong','',hit.title),detail=element('small','',hit.typeLabel+' · '+hit.why+
+          (hit.direct===false?' · Сажетак са извором; пуни приказ није у издању.':''));
+        body.append(title,detail);link.append(body);s.results.append(link);s.links.push(link);
+      }
+      s.status.textContent=s.hits.length?'Ограничени навигациони избор ('+s.hits.length+'); није цео регистар нити рангирани списак.':
+        'У брзом избору нема погодака; ово није цео списак.';
+      scheduleLate(s);
+    }
+    function loadEarly(s){
+      if(!current(s))return;
+      const attempt=++s.attempt;s.previewState='pending';s.index=null;s.receipt=null;s.retry.hidden=true;render(s);
+      Promise.resolve().then(()=>{
+        if(!alive(s)||s.attempt!==attempt)return null;
+        return root.DOSIJE_LIGHT.earlyNavigation({hash:s.hash,revision:s.revision,current:()=>current(s)&&s.attempt===attempt});
+      }).then(receipt=>{
+        if(!alive(s)||s.attempt!==attempt)return;
+        if(!receipt||receipt.revision!==s.revision||receipt.marker!==s.marker||receipt.path!==s.path||
+          receipt.index?.revision!==s.revision||typeof receipt.index.search!=='function')throw Error('Early navigation receipt mismatch');
+        s.receipt=receipt;if(!verified(s))throw Error('Unverified early navigation receipt');
+        s.index=receipt.index;s.previewState='ready';s.retry.hidden=true;render(s);
+      }).catch(()=>{if(current(s)&&s.attempt===attempt)previewFailure(s);});
+    }
+    function open({opener,loadLegacy}={}){
+      if(active){
+        if(current(active)){active.input.focus();return true;}
+        discard(active);
+      }
+      const hash=observedHash(),pin=stamp();
+      if(!home(hash)||!pin||typeof root.DOSIJE_LIGHT?.earlyNavigation!=='function'||typeof root.DOSIJE_LIGHT?.earlyNavigationVerified!=='function'||typeof loadLegacy!=='function'||!doc.body)return false;
+      const dialog=element('dialog','modal search-dialog');
+      if(typeof dialog.showModal!=='function')return false;
+      const id='dosije-early-find-'+(++sequence),box=element('div','search-box'),title=element('h2','sr-only','Брза претрага јавних путоказа');
+      title.id=id+'-title';dialog.setAttribute('aria-labelledby',title.id);
+      const input=element('input');input.type='search';input.maxLength=MAX_QUERY;input.autocomplete='off';input.placeholder='Име, компанија, предмет, година…';
+      input.setAttribute('aria-label','Брза претрага јавних путоказа');input.setAttribute('aria-controls',id+'-results');input.setAttribute('aria-describedby',id+'-status');
+      const close=element('button','','Затвори');close.type='button';close.setAttribute('aria-label','Затвори претрагу');box.append(input,close);
+      const status=element('p','search-foot');status.id=id+'-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.setAttribute('aria-atomic','true');
+      const results=element('div','search-results');results.id=id+'-results';results.setAttribute('aria-label','Брзи навигациони избор');
+      const foot=element('div','search-foot'),boundary=element('p','','Цео регистар функција, потпуни списак догађаја и рангирана претрага још нису учитани. ↑ ↓ бира резултат · Enter отвара · Esc затвара.');
+      const late=element('p');late.setAttribute('role','status');late.setAttribute('aria-live','polite');
+      const regular=element('button','button secondary','Отвори редовну претрагу');regular.type='button';
+      const retry=element('button','button secondary','Понови брзи избор');retry.type='button';retry.hidden=true;
+      foot.append(boundary,late,regular,retry);dialog.append(title,box,status,results,foot);
+      const s={id,hash,revision:pin.revision,marker:pin.marker,path:pin.path,markerNode:pin.node,opener,loadLegacy,dialog,input,status,results,regular,retry,lateStatus:late,
+        query:'',previewState:'pending',index:null,receipt:null,hits:Object.freeze([]),links:[],attempt:0,previewEpoch:0,lateRequested:false,lateFailed:false,explicitRegularSearch:false,closed:false};
+      active=s;
+      const exit=()=>discard(s,{focus:true,resume:true});
+      close.addEventListener('click',exit);
+      dialog.addEventListener('cancel',event=>{event.preventDefault();exit();});
+      dialog.addEventListener('close',()=>{if(active===s)exit();});
+      input.addEventListener('input',()=>{if(current(s)){s.query=input.value;render(s);}});
+      retry.addEventListener('click',()=>{if(current(s))loadEarly(s);});
+      regular.addEventListener('click',()=>startLate(s,true));
+      dialog.addEventListener('keydown',event=>{
+        if(!current(s))return;
+        if(event.key==='Escape'){event.preventDefault();exit();return;}
+        const position=s.links.findIndex(link=>link===doc.activeElement||link.contains?.(doc.activeElement)),onInput=doc.activeElement===input;
+        if((event.key==='ArrowDown'||event.key==='ArrowUp')&&(onInput||position!==-1)&&s.links.length){
+          event.preventDefault();
+          if(event.key==='ArrowUp'&&position===0){input.focus();return;}
+          const next=onInput?(event.key==='ArrowDown'?0:s.links.length-1):Math.max(0,Math.min(s.links.length-1,position+(event.key==='ArrowDown'?1:-1)));
+          s.links[next].focus();
+        }else if(event.key==='Enter'&&onInput&&s.links.length){event.preventDefault();s.links[0].click();}
+      });
+      try{doc.body.append(dialog);dialog.showModal();input.focus();}
+      catch{discard(s);return false;}
+      lateStatus(s);
+      // Any mutation of this exact marker node (even content restored before
+      // the observer runs) invalidates the active session. Unrelated app
+      // scripts/head elements are not a marker mutation.
+      if(typeof root.MutationObserver==='function'&&doc.head){
+        s.observer=new root.MutationObserver(records=>{
+          if(active===s&&(!current(s)||records.some(record=>record.type==='attributes'&&record.target===s.markerNode||
+              record.type==='childList'&&Array.from(record.removedNodes||[]).some(node=>node===s.markerNode||node.contains?.(s.markerNode)))))
+            discard(s,{resume:true});
+        });
+        s.observer.observe(doc.head,{subtree:true,childList:true,attributes:true,attributeFilter:['content','name']});
+      }
+      loadEarly(s);return true;
+    }
+    // Hashchange/popstate invalidates even an ABA route transition that has
+    // returned to the original hash by the time an async result arrives.
+    const routeChanged=()=>{if(active)discard(active,{resume:true});};
+    root.addEventListener?.('hashchange',routeChanged);root.addEventListener?.('popstate',routeChanged);
+    root.DOSIJE_EARLY_FIND=Object.freeze({current:scope=>readyReceipt(scope,false),takeover:scope=>readyReceipt(scope,true),
+      pending:scope=>pendingReceipt(scope,false),takeoverPending:scope=>pendingReceipt(scope,true)});
+    root.DOSIJE_EARLY_NAV_HOST=Object.freeze({open,deferIdle(callback){
+      if(!active||!alive(active))return false;
+      if(typeof callback==='function'&&!deferredIdle)deferredIdle=callback;
+      return true;
+    }});
+    return root.DOSIJE_EARLY_NAV_HOST;
+  }
+  return Object.freeze({ASSET,MAX_BYTES,MAX_QUERY,create,load,installEarlyHost});
 });

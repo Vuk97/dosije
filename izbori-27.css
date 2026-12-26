@@ -1,5 +1,7 @@
 /* Пред гласање 27. децембра: изглед у бојама Досијеа, као Лупа. */
 .iz-body { margin: 0; background: #0f2a2b; color: #eef1df; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.iz-skip { position: absolute; left: -999px; top: 0; z-index: 5; padding: .6rem 1rem; background: #f1c77f; color: #10292a; }
+.iz-skip:focus { left: 0; }
 .iz-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; padding: .6rem 1.25rem; background: #173a37; border-bottom: 1px solid #789786; }
 .iz-bar nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
 .iz-bar a { display: inline-flex; align-items: center; min-height: 32px; color: #eaf5e5; font-weight: 800; text-decoration: none; }

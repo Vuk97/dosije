@@ -9,9 +9,30 @@
   let appPromise;
   let lightAssets = [];
   let searchRequested = false;
+  let earlySearchIntent = null, earlyRouteEpoch = 0;
+  const earlyCurrent = () => { try { return !earlySearchIntent || earlySearchIntent.current() === true; } catch { return false; } };
+  const earlyScopedFailure = () => Object.assign(Error('Early search scoped hydration unavailable'), {earlyScoped:true});
 
   const hex = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
   const entryRoute = () => location.hash.match(/^#\/((?:slucaj|subjekt|osoba)\/[a-zA-Z0-9][a-zA-Z0-9._~-]*)$/)?.[1];
+  // Exact emitted case and event addresses; no generic query normalization.
+  function caseEntry(hash) {
+    if (typeof window.DOSIJE_LIGHT?.caseOf === 'function') return window.DOSIJE_LIGHT.caseOf(hash);
+    const match = /^#\/(slucaj\/([a-zA-Z0-9][a-zA-Z0-9._~-]*))(?:\?(.*))?$/.exec(hash);
+    if (!match) return null;
+    const query = match[3];
+    if (query === undefined) return {route:match[1],id:match[2],ordinal:null,hash};
+    const ordinalQuery = /^dogadjaj=(0|[1-9][0-9]*)$/.exec(query);
+    const sourceQuery = /^source-reference=encoded(?:&dogadjaj=(0|[1-9][0-9]*)(?:&event-revision=([a-f0-9]{64}))?)?$/.exec(query);
+    if (!ordinalQuery && !sourceQuery) return null;
+    const value = ordinalQuery?.[1] ?? sourceQuery?.[1];
+    const ordinal = value === undefined ? null : Number(value);
+    if (ordinal !== null && !Number.isSafeInteger(ordinal)) return null;
+    return {route:match[1],id:match[2],ordinal,hash,...(sourceQuery?{sourceReference:true}:{}),
+      ...(sourceQuery?.[2]?{revision:sourceQuery[2]}:{})};
+  }
+  const currentEntry = (route, hash) => hash === location.hash &&
+    (route === entryRoute() || caseEntry(hash)?.route === route);
   // A stored choice of script alone is not a workbench: nothing saved can be missing from a slice.
   const hasWorkbench = () => {
     const raw = localStorage.getItem('dosije.workspace.v1');
@@ -67,22 +88,26 @@
       (matches[0].type === 'person' && !data.cases.some(row=>row?.id === id)));
   }
 
-  async function initialRouteSnapshot(route) {
+  async function initialRouteSnapshot(route, expectedHash=location.hash) {
+    if (!currentEntry(route, expectedHash)) return null;
+    const intent = caseEntry(expectedHash);
     if (window.DOSIJE_LIGHT?.profileOf?.('#/' + route)) { // a person or an organisation has a small record of its own
       const record = await window.DOSIJE_LIGHT.snapshot('#/' + route);
+      if (!currentEntry(route, expectedHash)) return null;
       if (record) window.DOSIJE_LIGHT.postpone(lightAssets);
       return record;
     }
     try {
-      if (hasWorkbench() || !globalThis.crypto?.subtle) return null;
+      if (blockingWorkbench(expectedHash) || !globalThis.crypto?.subtle) return null;
       const [version,index] = await Promise.all([json('data-version.json'),json('route-slices/index.json')]);
       const path = object(index?.entries) && Object.hasOwn(index.entries,route) ? index.entries[route] : null;
       const routeMatch = immutable(path), sharedMatch = immutable(index?.shared);
-      if (!routeMatch || !sharedMatch || route !== entryRoute() || index.revision !== version.revision ||
+      if (!routeMatch || !sharedMatch || !currentEntry(route, expectedHash) || index.revision !== version.revision ||
           ![version.revision,version.coreSha256,version.relationsSha256].every(hex)) return null;
       const [slice,shared] = await Promise.all([immutableJSON(path,routeMatch[1]),immutableJSON(index.shared,sharedMatch[1])]);
+      if (!currentEntry(route, expectedHash)) return null;
       const latest = await json('data-version.json');
-      if (route !== entryRoute() || hasWorkbench() || slice?.route !== route ||
+      if (!currentEntry(route, expectedHash) || blockingWorkbench(expectedHash) || slice?.route !== route ||
           ['revision','coreSha256','relationsSha256'].some(k=>latest[k] !== version[k]) ||
           slice.revision !== latest.revision || shared?.revision !== latest.revision ||
           ![shared.caseCount,shared.people].every(count) ||
@@ -98,30 +123,95 @@
       const rows = family === 'slucaj' ? data.cases : data.entities;
       if (rows.filter(row=>row?.id === id).length !== 1) return null;
       if (family === 'osoba' && !validRouteTarget(data, route)) return null;
+      // Preserve the bounded case even when the requested ordinal is absent;
+      // the route renderer can show the explicit absence without a full graph.
+      if (family === 'slucaj' && intent?.ordinal != null) {
+        const events = rows.find(row=>row.id===id).events;
+        if (!Array.isArray(events)) return null;
+      }
       return {data,stamp:Object.freeze({route,revision:latest.revision,coreSha256:latest.coreSha256,
         relationsSha256:latest.relationsSha256, people:slice.people??shared.people, caseCount:shared.caseCount,
         registryFooter:slice.registryFooter??shared.registryFooter})};
     } catch { return null; }
   }
 
+  function defaultRecordFamily(hash) {
+    if(!window.DOSIJE_LIGHT || !/^#\/(?:slucaj|osoba|subjekt)(?:[/?]|$)/.test(hash))return false;
+    return !(/^#\/osoba(?:[/?]|$)/.test(hash) && hex(document.querySelector?.('meta[name="dosije-interactive-person-index-sha256"]')?.content));
+  }
+  function storedWorkspaceHasGraphIntent(raw){
+    try{
+      const value=JSON.parse(raw||'null');
+      if(!value||typeof value!=='object'||Array.isArray(value)||value.version!==1||!Array.isArray(value.saved)||!Array.isArray(value.drafts)||
+        value.saved.length>1000||value.drafts.length>2000||!(value.saved.length||value.drafts.length))return false;
+      const storedId=id=>typeof id==='string'&&/^[A-Za-z0-9][A-Za-z0-9._~-]{0,199}$/.test(id);
+      const literalUrl=url=>{if(typeof url!=='string')return false;try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password;}catch{return false;}};
+      const validDraft=d=>d&&typeof d==='object'&&!Array.isArray(d)&&typeof d.id==='string'&&typeof d.title==='string'&&d.title.length>0&&d.title.length<=240&&
+        typeof d.publisher==='string'&&d.publisher.length<=200&&typeof d.note==='string'&&d.note.length<=6000&&literalUrl(d.url)&&
+        typeof d.caseId==='string'&&(!d.caseId||storedId(d.caseId))&&typeof d.createdAt==='string'&&
+        ['publishedAt','eventDate'].every(k=>typeof d[k]==='string'&&(d[k]===''||/^\d{4}-\d{2}-\d{2}$/.test(d[k])));
+      return value.saved.every(storedId)&&value.drafts.every(validDraft);
+    }catch{return false;}
+  }
+  function blockingWorkbench(hash) {
+    if(!defaultRecordFamily(hash))return hasWorkbench();
+    try{return storedWorkspaceHasGraphIntent(localStorage.getItem('dosije.workspace.v1'));}catch{return false;}
+  }
+  function defaultRecordRoute(hash) {
+    return defaultRecordFamily(hash)&&!blockingWorkbench(hash);
+  }
+  function holdDefaultRecord(hash) {
+    if(hash!==location.hash)return false;
+    const moveFocus=!!(document.activeElement&&container.contains?.(document.activeElement));
+    container.innerHTML='<main id="main" class="wrap" tabindex="-1"><h1>Запис није доступан</h1><p role="status" tabindex="-1" data-first-route-status>Учитавање није успело. Запис није проверен.</p><button type="button" data-first-route-retry>Покушајте поново</button></main>';
+    document.title='Учитавање није успело. | Досије';
+    if(moveFocus)container.querySelector('[data-first-route-status]')?.focus?.({preventScroll:true});
+    const retry=container.querySelector('[data-first-route-retry]');
+    retry?.addEventListener('click',()=>{
+      if(location.hash===hash&&container.querySelector('[data-first-route-retry]')===retry&&retry.isConnected!==false)loadApp();
+    });
+    // No app or graph script has been inserted. The exact current route may retry.
+    appPromise=null;
+    return false;
+  }
+
   async function loadScopedOrFull(load) {
+    if (!earlyCurrent()) throw earlyScopedFailure();
     const route = entryRoute();
-    if (route) {
-      const snapshot = await initialRouteSnapshot(route);
-      if (snapshot && route === entryRoute()) {
-        window.DOSIJE_DATA = snapshot.data;
-        window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
+    const at = location.hash, event = !route && caseEntry(at);
+    if (event) {
+      const eventSnapshot = await initialRouteSnapshot(event.route, at);
+      if (at !== location.hash) return loadScopedOrFull(load);
+      if (eventSnapshot) {
+        window.DOSIJE_DATA = eventSnapshot.data;
+        window.DOSIJE_ROUTE_SLICE = eventSnapshot.stamp;
+        if (window.DOSIJE_LIGHT?.caseOf?.(at)?.route===event.route) window.DOSIJE_LIGHT.postpone(lightAssets);
         return load(true);
       }
     }
-    const light = !route && window.DOSIJE_LIGHT, snapshot = light && await light.snapshot(location.hash);
+    if (route) {
+      const snapshot = await initialRouteSnapshot(route);
+      if (at !== location.hash) return loadScopedOrFull(load);
+      if (snapshot && route === entryRoute()) {
+        if (!earlyCurrent()) throw earlyScopedFailure();
+        window.DOSIJE_DATA = snapshot.data;
+        window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
+        if (window.DOSIJE_LIGHT?.caseOf?.(at)?.route===route) window.DOSIJE_LIGHT.postpone(lightAssets);
+        return load(true);
+      }
+    }
+    const light = !route && !event && window.DOSIJE_LIGHT, snapshot = light && await light.snapshot(location.hash);
+    if (at !== location.hash) return loadScopedOrFull(load);
     if (snapshot) {
+      if (!earlyCurrent()) throw earlyScopedFailure();
       window.DOSIJE_DATA = snapshot.data;
       window.DOSIJE_ROUTE_SLICE = snapshot.stamp;
       if(snapshot.stamp.compactSearch)window.DOSIJE_COMPACT_SEARCH_SESSION=snapshot.session;
       light.postpone(lightAssets);
       return load(true);
     }
+    if (defaultRecordRoute(at)) return holdDefaultRecord(at);
+    if (earlySearchIntent) throw earlyScopedFailure();
     return load(false);
   }
 
@@ -163,12 +253,17 @@
     })));
     appPromise = Promise.resolve().then(restoreHomePreviewStyles).then(()=>loadScopedOrFull(load)).then(() => {
       document.documentElement.classList.remove('home-preview-font');
-      if (searchRequested && isHome()) {
+      if (searchRequested && isHome() && earlyCurrent()) {
         const opener = container.querySelector('.world-search[data-action="search"]')
           || container.querySelector('button[data-action="search"]');
         opener?.click();
       }
-    }).catch(() => {
+    }).catch(error => {
+      if (earlySearchIntent) {
+        earlySearchIntent = null; searchRequested = false;
+        if (error?.earlyScoped) appPromise = null;
+        return false;
+      }
       const status = container.querySelector('[data-first-status]');
       if (status) status.textContent = 'Учитавање није успело. Освежите страницу и покушајте поново.';
       else container.textContent = 'Учитавање није успело. Освежите страницу и покушајте поново.';
@@ -176,7 +271,18 @@
     return appPromise;
   }
 
-  addEventListener('hashchange', () => { if (!isHome()) loadApp(); });
+  addEventListener('hashchange', () => {
+    const epoch=++earlyRouteEpoch,hash=location.hash;
+    if (isHome()) return;
+    const pending=appPromise;
+    const resume=()=>{
+      if(location.hash!==hash || earlyRouteEpoch!==epoch || appPromise)return;
+      if(hash.split('?')[0]==='#/pretraga')earlySearchIntent={current:()=>location.hash===hash && earlyRouteEpoch===epoch};
+      return loadApp();
+    };
+    if(earlySearchIntent && !earlyCurrent() && pending)pending.then(ok=>{if(ok===false)resume();});
+    else if(!pending)resume();
+  });
   const view = window.DOSIJE_FIRST_VIEW;
   const preview = isHome() && view && window.DOSIJE_HOME_WORLD?.renderFirst
     ? window.DOSIJE_HOME_WORLD.renderFirst(view) : '';
@@ -187,13 +293,40 @@
   }
   document.documentElement.classList.add('scene-mode');
   container.innerHTML = preview;
-  container.querySelector('[data-first-search]').addEventListener('click', () => {
+  const earlyHomeIntent = () => { const hash=location.hash,epoch=earlyRouteEpoch; return {current:()=>isHome() && location.hash===hash && earlyRouteEpoch===epoch}; };
+  const earlyLegacySearch = intent => {
+    const supplied=!!intent; intent=intent||earlyHomeIntent();
+    if (typeof intent.current !== 'function' || !intent.current()) return Promise.resolve(false);
+    earlySearchIntent = intent;
     searchRequested = true;
-    container.querySelector('[data-first-status]').textContent = 'Отварамо претрагу…';
-    loadApp();
+    const status = container.querySelector('[data-first-status]');
+    if (status) status.textContent = 'Отварамо претрагу…';
+    const pending=loadApp();
+    if (!supplied) pending.then(ok=>{ if(ok===false && intent.current()) { const target=container.querySelector('[data-first-status]'); if(target)target.textContent='Претрага није доступна. Покушајте поново.'; } });
+    return pending;
+  };
+  container.querySelector('[data-first-search]').addEventListener('click', event => {
+    try {
+      if (window.DOSIJE_EARLY_NAV_HOST?.open?.({opener:event.currentTarget,loadLegacy:earlyLegacySearch})) return;
+    } catch {}
+    earlyLegacySearch();
   });
   requestAnimationFrame(() => requestAnimationFrame(() => {
-    if (typeof requestIdleCallback === 'function') requestIdleCallback(loadApp, {timeout: 1200});
-    else setTimeout(loadApp, 0);
+    const earlyIdleLoad = () => {
+      if(!isHome())return loadApp();
+      const intent=earlyHomeIntent(),pending=appPromise;
+      if(earlySearchIntent && !earlyCurrent() && pending)return pending.then(ok=>{
+        if(ok===false && !appPromise && intent.current()){earlySearchIntent=intent;return loadApp();}
+        return ok;
+      });
+      if(!earlySearchIntent || !earlyCurrent())earlySearchIntent=intent;
+      return loadApp();
+    };
+    const earlyIdle = () => {
+      try { if (window.DOSIJE_EARLY_NAV_HOST?.deferIdle?.(earlyIdleLoad)) return; } catch {}
+      return earlyIdleLoad();
+    };
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(earlyIdle, {timeout: 1200});
+    else setTimeout(earlyIdle, 0);
   }));
 })();

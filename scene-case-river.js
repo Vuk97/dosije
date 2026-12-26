@@ -58,13 +58,18 @@
   function archiveURL(caseID, publisher, period) {
     return '#/arhiva?' + new URLSearchParams({predmet:caseID,medij:publisher,mesec:period});
   }
+  function publisherArchiveURL(caseID, publisher) {
+    // The existing archive route scopes by exact case URL membership and
+    // opaque publisher key. Omitting the month keeps all those verified links.
+    return '#/arhiva?' + new URLSearchParams({predmet:caseID,medij:publisher});
+  }
   function render(input, caseID, events) {
     const data = build(input, caseID, events);
     if (!data || !data.cells.size) return '';
     const header = data.months.map(m => '<th scope="col">'+esc(m)+'</th>').join('');
     const rows = [...data.publishers].map(([publisher,name]) => {
       const end = data.last.get(publisher);
-      return '<tr><th scope="row">'+esc(name)+(end ? '<br><small>Последњи уочен: '+esc(end)+'</small>' : '')+'</th>'+
+      return '<tr><th scope="row">'+esc(name)+(end ? '<br><small>Последњи уочен: '+esc(end)+'</small><br><a class="case-river-publisher-archive" href="'+esc(publisherArchiveURL(caseID,publisher))+'" aria-label="Проверено повезани чланци овог медија у архиви: '+esc(name)+'">Све везе у архиви</a>' : '')+'</th>'+
         data.months.map(m => {
           const c = data.cells.get(cellKey(publisher,m));
           if (!c) return '<td><span aria-label="Непознато">?</span></td>';

@@ -13,6 +13,16 @@
   ].join('|') + ')\\.js$');
   // The few of them that a profile and the network print with.
   const PROFILE = /^(?:scene-(?:cross-links|topic-evidence|appointment-chains|actor-research|network)|investigation-dimensions|topic-evidence|source-timeline-resolver|source-scope-caution)\.js$/;
+  // The case renderer eagerly shows its checklist, case research, reviewed
+  // source context and exact source notices. Keep their original dependencies
+  // (including every ordered data part); only unrelated LATER tools may wait.
+  const CASE = new RegExp('^(?:' + [
+    'data-source-additions', 'scene-sources', 'source-scope-caution', 'curated-question-bindings',
+    'source-review-data-part-[0-9]+', 'source-reviews', 'source-model-constants-part-[0-9]+',
+    'source-reviews-model', 'editorial-review-history(?:-data)?', 'scene-source-reviews', 'scene-case-research',
+    'scene-ns-kzz-development', 'scene-ns-admin-developments', 'scene-azotara-appeal-notice', 'scene-jovanovic-editorial-reading',
+    'scene-(?:ombudsman-forwarding-report|curuvija-kzz-source|kopernikus-uzp-source|vrsac-sale-notice|morava-commission-proposal-source|b92-execution-resolution-source|dri-audit-summary-source|dri-earlier-audit-citation|tirsova-agreement-reference|pcm-eligibility-reference|aers-opinion-reference|morava-corridor-legislative-reading|metro-protocol-predecessors|dri-post-audit-citation|dri-procurement-post-audit-conflict|expo-pavilion-procurement-reference|kzk-generalstab-reading-locator|mfin-accounting-opinion-locator|cins-novi-pazar-act-copy|ecs-registry-reference)'
+  ].join('|') + ')\\.js$');
   const texts = new Map();
   let later = null, waiting = [];
   // A shared address of the big map on the home page and the ties of a whole case need every record.
@@ -133,6 +143,32 @@
   // '#/osoba/ID' or '#/subjekt/ID', also as a search result writes it or with a filter of its ties, and the ties of the same actor, '#/mreza/ID', in any year.
   const profileOf = hash => /^#\/(?:(?:osoba|subjekt)\/([A-Za-z0-9][A-Za-z0-9._~-]*)(?:\?(?:source-reference=encoded|(?:&?(?:veza|vrsta|godina|nepoznato|broj)=[^&#]*)+))?|mreza\/(?!slucaj-)([A-Za-z0-9][A-Za-z0-9._~-]*)(?:\?[^#]*)?)$/
     .exec(String(hash || ''))?.slice(1).find(Boolean) || null;
+  // A case has its own sealed record. Recognize only literal entry links the
+  // reader emits, leaving unrelated queries to their existing full-route owner.
+  function caseOf(hash) {
+    if (typeof hash !== 'string') return null;
+    const base = /^#\/(slucaj\/([A-Za-z0-9][A-Za-z0-9._~-]*))(\?[^#]*)?$/.exec(hash);
+    if (!base) return null;
+    const [, route, id, query] = base;
+    let ordinal = null, revision, sourceReference;
+    if (query) {
+      const direct = /^\?dogadjaj=(0|[1-9][0-9]*)$/.exec(query);
+      const encoded = /^\?source-reference=encoded(?:&dogadjaj=(0|[1-9][0-9]*)(?:&event-revision=([a-f0-9]{64}))?)?$/.exec(query);
+      if (!direct && !encoded) return null;
+      if (encoded) {
+        sourceReference = true;
+        revision = encoded[2];
+      }
+      const literal = direct ? direct[1] : encoded[1];
+      if (literal !== undefined) {
+        ordinal = Number(literal);
+        if (!Number.isSafeInteger(ordinal)) return null;
+      }
+    }
+    return Object.freeze({route, id, ordinal, hash, ...(sourceReference ? {sourceReference} : {}), ...(revision ? {revision} : {})});
+  }
+  const lateFor = (src, hash) => LATER.test(src) && !(caseOf(hash) ? CASE.test(src) :
+    (Boolean(profileOf(hash)) || routeOf(hash) === 'mreza') && PROFILE.test(src));
   const total = value => ['entities', 'relations', 'cases', 'sources', 'people', 'organizations'].every(k => Number.isSafeInteger(value?.[k]));
   async function profileSnapshot(id, version, index) {
     const list = await sealed(index.profiles.list);
@@ -160,6 +196,110 @@
     return {data: {...core, relations: row.relations},
       stamp: Object.freeze({light: 'profile', route: 'profile', routes: [], profile: id, revision: version.revision, people: totals.people, caseCount: totals.cases, totals})};
   }
+  // Independent, opt-in early signs transport. The marker pins the exact
+  // existing signs member, not a second projection or a replacement ranking.
+  const earlyMarkerNode=()=>document.querySelector?.('meta[name="dosije-early-navigation"]')??null;
+  const earlyMarker=()=>earlyMarkerNode()?.content??null;
+  const earlyLimit=400000;
+  const earlyHex=v=>typeof v==='string'&&/^[a-f0-9]{64}$/.test(v);
+  const earlySize=(v,max)=>Number.isSafeInteger(v)&&v>0&&v<=max;
+  const earlyHash=async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),b=>b.toString(16).padStart(2,'0')).join('');
+  const earlySRI=hex=>'sha256-'+btoa(String.fromCharCode(...hex.match(/../g).map(x=>parseInt(x,16))));
+  function earlyPin(marker){
+    if(typeof marker!=='string'||marker.length>2048)return null;
+    try{
+      const p=JSON.parse(marker),keys=['version','revision','coreSha256','relationsSha256','versionSha256','versionBytes','path','gzipSha256','gzipBytes','rawSha256','rawBytes','navSha256','navBytes'];
+      if(!p||Object.keys(p).length!==keys.length||keys.some(k=>!Object.hasOwn(p,k))||p.version!==1||
+        !['revision','coreSha256','relationsSha256','versionSha256','gzipSha256','rawSha256','navSha256'].every(k=>earlyHex(p[k]))||
+        !earlySize(p.versionBytes,4096)||!earlySize(p.gzipBytes,earlyLimit)||!earlySize(p.rawBytes,LIMIT)||!earlySize(p.navBytes,100000)||
+        p.versionBytes+p.gzipBytes+p.navBytes>earlyLimit||p.path!=='route-slices/'+p.gzipSha256+'.json.gz')return null;
+      return p;
+    }catch{return null;}
+  }
+  const earlyModule=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH;
+  const earlyReceipts=new WeakMap();
+  function earlyNavigationAvailable(){
+    const p=earlyPin(earlyMarker()),tag=document.getElementById('dosije-early-navigation-module');
+    return !!(p&&typeof earlyModule?.create==='function'&&tag?.getAttribute('src')==='public-navigation-search.js'&&
+      tag.getAttribute('integrity')===earlySRI(p.navSha256)&&tag.getAttribute('crossorigin')==='anonymous');
+  }
+  function earlyNavigationVerified(receipt){
+    const own=receipt?.index&&earlyReceipts.get(receipt.index);
+    return !!(own&&earlyNavigationAvailable()&&own.node===earlyMarkerNode()&&own.marker===earlyMarker()&&own.marker===receipt.marker&&own.path===receipt.path&&own.revision===receipt.revision);
+  }
+  let earlyFlight=null;
+  const earlyCheck=flight=>{
+    if(!flight.scopes.some(live=>live()))flight.controller.abort();
+    if(flight.controller.signal.aborted)throw Error('Early search superseded');
+  };
+  addEventListener('hashchange',()=>{if(earlyFlight&&!earlyFlight.scopes.some(live=>live()))earlyFlight.controller.abort();});
+  async function earlyStream(body,cap,flight){
+    if(!body?.getReader)throw Error('Early search stream unavailable');
+    const reader=body.getReader(),chunks=[];let size=0,done=false;
+    const cancel=()=>{void reader.cancel().catch(()=>{});};flight.controller.signal.addEventListener('abort',cancel,{once:true});
+    try{
+      earlyCheck(flight);
+      for(;;){const part=await reader.read();earlyCheck(flight);if(part.done){done=true;break;}
+        if(!(part.value instanceof Uint8Array)||!part.value.byteLength||size+part.value.byteLength>cap)throw Error('Early search stream exceeds exact bound');
+        size+=part.value.byteLength;chunks.push(part.value);
+      }
+      const raw=new Uint8Array(size);let offset=0;for(const chunk of chunks){raw.set(chunk,offset);offset+=chunk.byteLength;}return raw;
+    }finally{flight.controller.signal.removeEventListener('abort',cancel);if(!done)cancel();reader.releaseLock();}
+  }
+  async function earlyVerified(raw,size,digest,flight){
+    earlyCheck(flight);if(raw.byteLength!==size||await earlyHash(raw)!==digest)throw Error('Early search exact pin differs');earlyCheck(flight);return raw;
+  }
+  async function earlyFetch(path,flight){
+    earlyCheck(flight);const response=await fetch(path,{cache:'no-store',mode:'same-origin',redirect:'error',signal:flight.controller.signal});
+    earlyCheck(flight);if(!response.ok)throw Error('Early search resource unavailable');return response;
+  }
+  async function earlyLoad(flight,p,marker){
+    const versionResponse=await earlyFetch('data-version.json',flight);
+    const versionRaw=await earlyVerified(await earlyStream(versionResponse.body,p.versionBytes,flight),p.versionBytes,p.versionSha256,flight);
+    const version=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(versionRaw));
+    if(!same(version,p))throw Error('Early search edition differs');
+    let rawText=texts.get(p.path);
+    if(rawText!==undefined){
+      // A previous stock sealed load is accepted only after the independent
+      // exact raw receipt (including size) also matches this marker.
+      await earlyVerified(new TextEncoder().encode(rawText),p.rawBytes,p.rawSha256,flight);
+    }else{
+      const response=await earlyFetch(p.path,flight),encoding=(response.headers?.get?.('content-encoding')||'').trim().toLowerCase();
+      const codings=encoding?encoding.split(',').map(v=>v.trim()):[];
+      if(codings.some(v=>!['gzip','x-gzip','br','deflate','zstd','identity'].includes(v)))throw Error('Early search encoding unsupported');
+      const decodedHTTP=codings.some(v=>v!=='identity');
+      const packed=await earlyStream(response.body,decodedHTTP?Math.max(p.rawBytes,p.gzipBytes):p.gzipBytes,flight);
+      let raw;
+      if(decodedHTTP&&!(packed[0]===31&&packed[1]===139))raw=await earlyVerified(packed,p.rawBytes,p.rawSha256,flight);
+      else{
+        await earlyVerified(packed,p.gzipBytes,p.gzipSha256,flight);
+        raw=await earlyVerified(await earlyStream(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip')),p.rawBytes,flight),p.rawBytes,p.rawSha256,flight);
+      }
+      rawText=new TextDecoder('utf-8',{fatal:true}).decode(raw);
+    }
+    earlyCheck(flight);
+    if(!earlyNavigationAvailable())throw Error('Early search module unavailable');
+    const index=earlyModule.create(JSON.parse(rawText));
+    if(index.revision!==p.revision)throw Error('Early search index edition differs');
+    earlyCheck(flight);if(earlyMarkerNode()!==flight.node||earlyMarker()!==marker)throw Error('Early search marker changed');
+    texts.set(p.path,rawText);if(texts.size>24)texts.delete(texts.keys().next().value);
+    const receipt=Object.freeze({index,revision:p.revision,path:p.path,marker});earlyReceipts.set(index,{...receipt,node:flight.node});return receipt;
+  }
+  async function earlyNavigation(scope){
+    const node=earlyMarkerNode(),marker=node?.content??null,p=earlyPin(marker),epoch=searchEpoch;
+    if(!p||!earlyNavigationAvailable()||!scope||typeof scope.hash!=='string'||typeof scope.current!=='function'||scope.revision!==p.revision||!globalThis.crypto?.subtle||typeof DecompressionStream!=='function'||typeof AbortController!=='function')return null;
+    const live=()=>{try{return scope.hash===location.hash&&epoch===searchEpoch&&earlyMarkerNode()===node&&earlyMarker()===marker&&scope.current()===true;}catch{return false;}};
+    if(!live())return null;
+    let flight=earlyFlight;
+    if(!flight||flight.marker!==marker||flight.node!==node||flight.controller.signal.aborted){
+      if(flight)flight.controller.abort();
+      flight={marker,node,controller:new AbortController(),scopes:[live]};earlyFlight=flight;
+      flight.promise=earlyLoad(flight,p,marker).finally(()=>{if(earlyFlight===flight)earlyFlight=null;});
+    }else flight.scopes.push(live);
+    try{const receipt=await flight.promise;return live()?receipt:null;}catch{return null;}
+    finally{flight.scopes=flight.scopes.filter(x=>x!==live);}
+  }
+
   const signs = async path => { const data = await sealed(path); if (!Array.isArray(data.rows)) throw new Error('signs'); return data; };
   // The search box of any page reads the same rows as '#/pretraga', without changing the page under it.
   async function finder() {
@@ -172,6 +312,13 @@
     if(routeOf(hash)==='pretraga'&&document.querySelector?.('meta[name="dosije-compact-search-experiment"]'))return compactSearchSnapshot(hash);
 
     try {
+      const entry = caseOf(hash);
+      if (entry) {
+        // The cold-shell record owner validates the sealed case, actual event
+        // ordinal and captured hash. Never fetch a second case projection here.
+        const record = window.DOSIJE_LIGHT?.record;
+        return typeof record === 'function' ? await record(entry.route, entry.hash) : null;
+      }
       if (!globalThis.crypto?.subtle || typeof DecompressionStream !== 'function') return null;
       const [version, index] = await Promise.all([json('data-version.json'), json(INDEX)]);
       const route = routeOf(hash), profile = profileOf(hash);
@@ -194,36 +341,52 @@
       document.head.appendChild(script);
     });
   }
+  // A required pinned deferred asset remains waiting until its verified
+  // insertion succeeds. Concurrent route/tool requests share that insertion.
+  const deferredFlights = new WeakMap();
+  function restoreDeferred(item) {
+    if (!waiting.includes(item)) return Promise.resolve();
+    if (deferredFlights.has(item)) return deferredFlights.get(item);
+    const flight = add(item.src, item.integrity).then(() => {
+      waiting = waiting.filter(row => row !== item);
+    }).finally(() => deferredFlights.delete(item));
+    deferredFlights.set(item, flight);
+    return flight;
+  }
   window.DOSIJE_LIGHT = {
-    snapshot, unpack, unpackFind, finder, signs, profileOf, record: null,
+    snapshot, unpack, unpackFind, finder, signs, earlyNavigation, earlyNavigationAvailable, earlyNavigationVerified, profileOf, caseOf, record: null,
     covers: (stamp, hash) => !!stamp?.light && (stamp.profile?profileOf(hash)===stamp.profile:stamp.compactSearch?compactSearchRoute(hash):stamp.routes.includes(routeOf(hash))),
     // The scripts of the first page can travel while the small data does.
     warm(scripts) {
-      const profile = Boolean(profileOf(location.hash)) || routeOf(location.hash) === 'mreza';
+      const hash = globalThis.location?.hash;
       for (const src of scripts.map(item => item.getAttribute('src'))) {
-        if (/^data-(?:core|relations)\.js$/.test(src) || LATER.test(src) && !(profile && PROFILE.test(src))) continue;
+        if (/^data-(?:core|relations)\.js$/.test(src) || lateFor(src, hash)) continue;
         const link = document.createElement('link');
         link.rel = 'preload'; link.as = 'script'; link.href = src;
         document.head.appendChild(link);
       }
     },
-    // Before a profile opens from a list: the few tools that the list left out.
+    // Before a case or profile opens from another light route, restore the
+    // tools its own complete first display requires, in their original order.
     need(hash) {
-      if (!profileOf(hash) && routeOf(hash) !== 'mreza') return null;
-      const now = waiting.filter(x => PROFILE.test(x.src));
-      waiting = waiting.filter(x => !PROFILE.test(x.src));
-      return Promise.all(now.map(x => add(x.src)));
+      if (!caseOf(hash) && !profileOf(hash) && routeOf(hash) !== 'mreza') return null;
+      const now = waiting.filter(x => !lateFor(x.src, hash));
+      if (now.some(x => x.integrity || deferredFlights.has(x))) return (async() => {
+        for (const next of now) await restoreDeferred(next);
+      })();
+      waiting = waiting.filter(x => lateFor(x.src, hash));
+      return Promise.all(now.map(x => add(x.src, x.integrity)));
     },
-    // Called once, when the reader starts on a light route.
+    // Called once, when the reader starts on a qualified light route.
     postpone(scripts) {
-      const profile = Boolean(profileOf(globalThis.location?.hash)) || routeOf(globalThis.location?.hash) === 'mreza';
-      const late = item => LATER.test(item.getAttribute('src')) && !(profile && PROFILE.test(item.getAttribute('src')));
+      const hash = globalThis.location?.hash;
+      const late = item => lateFor(item.getAttribute('src'), hash);
       const pinned=Boolean(document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content);
       waiting = scripts.filter(late).map(item => ({src:item.getAttribute('src'),integrity:pinned?item.getAttribute('integrity'):null}));
       scripts.splice(0, scripts.length, ...scripts.filter(item => !late(item)));
     },
-    rest: () => later ||= (waiting.some(x=>x.integrity)?(async()=>{
-      while(waiting.length){const next=waiting[0];await add(next.src,next.integrity);waiting.shift();}
+    rest: () => later ||= (waiting.some(x=>x.integrity || deferredFlights.has(x))?(async()=>{
+      while(waiting.length)await restoreDeferred(waiting[0]);
     })().catch(error=>{later=null;throw error;}):Promise.all(waiting.splice(0).map(x=>add(x.src))))
   };
 })();

@@ -1091,6 +1091,8 @@ function renderScopedArchiveRecord(r){
       add('Датум документа предлога, не потврђена објава или усвајање',r.sourceDate);
     if(known&&r.kind==='official-procurement-notice-bibliography'&&r.dateKind==='notice-dispatch-date-not-verified-publication')
       add('Датум отпремања обавештења, не потврђена објава',r.sourceDate);
+    if(known&&r.kind==='publisher-report-webpage-bibliography'&&r.dateKind==='publisher-webpage-displayed-date-not-verified-publication')
+      add('Датум приказан на страници издавача, не потврђена објава или датум извештаја',r.sourceDate);
     if(known&&['environmental-procedure-bibliography','consultation-document-bibliography'].includes(r.kind)&&r.dateKind==='website-notice-date-not-appeal-start')
       add('Датум обавештења на веб-страници, не утврђен почетак жалбеног рока',r.sourceDate);
     if(known&&r.kind==='institutional-statement'&&r.dateKind==='committee-meeting-date-not-publication-or-adoption')

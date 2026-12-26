@@ -15,6 +15,12 @@
     { "src": "assets/dzep/ikona-512.png", "sizes": "512x512", "type": "image/png" },
     { "src": "assets/dzep/ikona-maska-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
+  "share_target": {
+    "action": "./podela",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "title": "naslov", "text": "tekst", "url": "adresa" }
+  },
   "shortcuts": [
     { "name": "Питања дана", "url": "./dzep.html#pitanja" },
     { "name": "Пратим", "url": "./dzep.html#pratim" },

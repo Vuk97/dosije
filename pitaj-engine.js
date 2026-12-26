@@ -12,6 +12,8 @@
   /* The direct kinds of questions are a file of their own, fetched with the first question and not with the page. */
   const KINDS = typeof module === 'object' && module.exports ? async () => require('./pitaj-vrste.js') : null;
   const NEAREST = typeof module === 'object' && module.exports ? async () => require('./pitaj-zapis.js') : null;
+  const STEPS = typeof module === 'object' && module.exports ? async () => require('./pitaj-korak.js') : null;
+  const GATE = typeof module === 'object' && module.exports ? async () => require('./pitaj-sigurnost.js') : null;
   // ---------- text ----------
   const CYR = 'абвгдђежзијклљмнњопрстћуфхцчџш';
   const LAT = ['a', 'b', 'v', 'g', 'd', 'dj', 'e', 'z', 'z', 'i', 'j', 'k', 'l', 'lj', 'm', 'n', 'nj', 'o', 'p', 'r', 's', 't', 'c', 'u', 'f', 'h', 'c', 'c', 'dz', 's'];
@@ -466,8 +468,10 @@
         const list = entities.filter((e) => e.kind === 'p' && e.n.length >= 2 && [[a, b], [b, a]].some(([x, y]) => (same(x, e.n[0]) && typo(y, e.n[e.n.length - 1], 4)) || (typo(x, e.n[0], 4) && same(y, e.n[e.n.length - 1])) || (alike(x, e.n[0]) || same(x, e.n[0])) && (alike(y, e.n[e.n.length - 1]) || same(y, e.n[e.n.length - 1]))));
         if (list.length) { eat([t[i], t[i + 1]]); found.push({i, len: 2, span: [t[i], t[i + 1]], ents: list, typo: true}); }
       }
+      // a word that names a case („Барич") is not a surname with a wrong letter
+      const ofCase = (w) => caseList.some((c) => c.vocab.some((v) => v.length > 3 && sameWord(w, v)));
       t.forEach((x, i) => {
-        if (x.used || STOP.has(x.w) || x.w.length < 5 || isTown(x.w) || inTown(t, i) || besideFirstName(t, i) || besidePlace(t, i)) return;
+        if (x.used || STOP.has(x.w) || x.w.length < 5 || ofCase(x.w) || isTown(x.w) || inTown(t, i) || besideFirstName(t, i) || besidePlace(t, i)) return;
         let list = entities.filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && e.n.length >= 2 && alike(x.w, e.n[e.n.length - 1]));
         if (!list.length) list = entities.filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && e.n.length >= 2 && typo(x.w, e.n[e.n.length - 1]));
         list = list.filter((e) => !NAMELESS(e));
@@ -1047,6 +1051,16 @@
       const [date, text, ids, scheduled, level, , pos] = e;
       return {date: showDate(date), text, level: LEVELS[level], scheduled: !!scheduled, sources: pick(pool, ids), href: caseHref(c.id, pos), where: c.title};
     }
+    /* The latest dated point about the proceedings of a case (flag of build_pitaj.py). For one person: the latest that names that person or
+       nobody else of the accused; `other` is a later one that is only about somebody else. An event named first on the same day wins. */
+    const ON_TRIAL = /осумњич|оптуж|окривљ|осуђен|ухапш|притвор|терет|кажњен/i;
+    function lastStep(c, body, n) {
+      const today = plainDay(D.edition), all = body.ev.map((e, i) => ({e, i})).filter(({e}) => !e[3] && e[7] && lo(e[0]) <= today && !/кандида|председничк\S* избор|избор\S* за председника/i.test(e[1]));
+      const mine = (e) => n !== undefined && e[5].includes(n), order = (a, b) => hi(b.e[0]) - hi(a.e[0]) || (mine(b.e) ? 1 : 0) - (mine(a.e) ? 1 : 0) || b.i - a.i;
+      all.sort(order);
+      const accused = c.people.filter(([k, r]) => k !== n && ON_TRIAL.test(r)).map(([k]) => k), own = n === undefined ? all : all.filter(({e}) => mine(e) || !e[5].some((k) => accused.includes(k)));
+      return {step: own.length ? own[0].e : null, named: own.length > 0 && mine(own[0].e), other: all.length && own.length && hi(all[0].e[0]) > hi(own[0].e[0]) ? all[0].e : all.length && !own.length ? all[0].e : null};
+    }
     async function resolveCase(s, type, list) {
       const picked = s.picks.predmet && caseList.find((c) => c.id === s.picks.predmet);
       const typed = list || content(s).filter((x) => !CASE_WORDS.test(x.w));
@@ -1070,10 +1084,10 @@
     async function answerCase(s, c, partial, guilt) {
       const {body, s: pool} = await caseFile(c);
       const focus = focusOf(s.t.filter((x) => !c.proper.has(x.w)));
-      const past = body.ev.filter((e) => !e[3] && lo(e[0]) <= plainDay(D.edition)), last = past[past.length - 1];
+      const past = body.ev.filter((e) => !e[3] && lo(e[0]) <= plainDay(D.edition)), last = lastStep(c, body).step || past[past.length - 1];
       const ahead = body.ev.filter((e) => e[3] && hi(e[0]) >= plainDay(D.edition));
       s.how.push('Питање: стање предмета');
-      const sentence = `${c.title}: ${c.status}${/[.!?]$/.test(c.status) ? '' : '.'} Стање на дан ${showDate(c.asOf) || 'није уписано'}. ${last ? `Последња забележена тачка: ${showDate(last[0])}` : 'Нема датираних тачака.'}`;
+      const sentence = `${c.title}: ${c.status}${/[.!?]$/.test(c.status) ? '' : '.'} Стање на дан ${showDate(c.asOf) || 'није уписано'}. ${past.length ? `Последња забележена тачка: ${showDate(past[past.length - 1][0])}` : 'Нема датираних тачака.'}`;
       const about = focus ? past.filter((e) => focus.re.test(e[1])) : [];
       const words3 = focus && past.length && (about.length || !focus.re.test(`${c.status} ${c.title}`)) ? ` На реч „${focus.raw}" ${about.length ? `${plural(about.length, 'се односи', 'се односе', 'се односи')} ${count(about.length, 'тачка', 'тачке', 'тачака')}; последња је ${showDate(about[about.length - 1][0])}` : 'у датираним тачкама нема ничега; то не значи да се није десило.'}` : '';
       const chosen = [...new Set([...about.slice(-6).reverse(), ...past.slice(-6).reverse()])].slice(0, 9);
@@ -1082,8 +1096,8 @@
       // Who is guilty: say first that the site does not decide guilt, and what the recorded outcome is
       if (guilt) s.how.push('Питање о кривици: прочитано као „шта записи кажу о поступку и исходу"');
       const intro = partial ? `${partial} ` : guilt ? `Сајт не утврђује кривицу; то чини само правноснажна пресуда. ${cap(OUTCOME[c.outcome])}. ` : '';
-      return answer(s, partial ? 'pregled' : 'predmet', partial ? 'pregled' : 'odgovor', `${intro}${sentence}${words3 ? `${/\.$/.test(sentence) ? '' : '.'}${words3}` : ''}`, {lead: `${partial ? 'На то питање запис не одговара. Стање предмета ' : ''}${partial ? `„${c.title}"` : c.title}: ${c.status.replace(/[.\s]+$/, '')}${c.asOf ? ` (стање на дан ${showDate(c.asOf)})` : ''}.`, note: guilt ? `Сајт не утврђује кривицу; то чини само правноснажна пресуда. ${cap(OUTCOME[c.outcome])}.` : '',
-        records, total: body.ev.length, actions: caseActions(c), facts: [['Стање', c.status], ['На дан', showDate(c.asOf) || 'није уписано'], ['Последњи корак', last ? `${showDate(last[0])} ${last[1]}` : 'нема датираних тачака'], ...(ahead.length ? [['Заказано', ahead.map((e) => `${showDate(e[0])} ${e[1]}`).join(' ')]] : []), ['Правни исход', cap(OUTCOME[c.outcome])], ['Шта је непознато', body.unk || 'није посебно уписано']],
+      return answer(s, partial ? 'pregled' : 'predmet', partial ? 'pregled' : 'odgovor', `${intro}${sentence}${words3 ? `${/\.$/.test(sentence) ? '' : '.'}${words3}` : ''}`, {lead: `${partial ? 'Одговор на то питање нисам нашао у запису. Стање предмета ' : ''}${partial ? `„${c.title}"` : c.title}: ${c.status.replace(/[.\s]+$/, '')}${c.asOf ? ` (стање на дан ${showDate(c.asOf)})` : ''}.`, note: guilt ? `Сајт не утврђује кривицу; то чини само правноснажна пресуда. ${cap(OUTCOME[c.outcome])}.` : '',
+        records, total: body.ev.length, actions: caseActions(c), facts: [['Стање', c.status], ['На дан', showDate(c.asOf) || 'није уписано'], [last && last[7] ? 'Последњи запис о поступку' : 'Последњи запис', last ? `${showDate(last[0])} ${last[1]}` : 'нема датираних тачака'], ...(ahead.length ? [['Заказано', ahead.map((e) => `${showDate(e[0])} ${e[1]}`).join(' ')]] : []), ['Правни исход', cap(OUTCOME[c.outcome])], ['Шта је непознато', body.unk || 'није посебно уписано']],
         gaps: [NOT_VERDICT, 'Стање важи за дан који је уписан. Каснији кораци могу да недостају.', ...s.notes], links: [{text: 'Цео предмет, са свим тачкама и учесницима', href: caseHref(c.id)}, {text: 'Сви предмети', href: `${base}#/slucajevi`}], key: {case: c.id, outcome: c.outcome, asOf: c.asOf, last: last ? last[0] : ''}});
     }
     async function answerEvents(s, {c, who}) {
@@ -1209,7 +1223,7 @@
       if (titled.length) s.notes.push(titledNote(titled));
       const actions = [...actorActions([e]), ...list.filter((c) => c.requests).slice(0, 2).map((c) => ({text: `Затражи документ: ${c.title}`, href: askHref(c)}))];
       return answer(s, type, status, `${intro}${e.name} (${kindName[e.kind]}): ${e.role.replace(/[.\s]+$/, '')}. ${list.length ? `Има уписану улогу у ${count(list.length, 'предмету', 'предмета', 'предмета')} на сајту.` : 'Нема уписану улогу у предметима на сајту.'}`, {
-        lead: `${partial ? 'На то питање запис не одговара. ' : ''}${e.name}: ${e.role.replace(/[.\s]+$/, '')}.`,
+        lead: `${partial ? 'Одговор на то питање нисам нашао у запису. ' : ''}${e.name}: ${e.role.replace(/[.\s]+$/, '')}.`,
         records: rows.slice(0, 8).map((r) => r[1]), total: Math.min(8, rows.length), blocks, actions, gaps: ['Опис је онај који стоји на профилу и важи за време у ком је писан.', ...(list.length ? ['Улога у предмету није исто што и оптужба: може бити сведок, оштећени, орган или коментатор.'] : []), ...s.notes],
         links: [{text: `Профил: ${e.name}`, href: actorHref(e)}, ...titled.slice(0, 3).map((c) => ({text: `Предмет: ${c.title}`, href: caseHref(c.id)}))], options: options.map((o) => Object.assign({hint: '', pick: {}}, o)), key: {person: e.id, cases: list.map((c) => c.id)}});
     }
@@ -1560,13 +1574,47 @@
       return null;
     }
 
+    /* The step of the proceedings, the victim, a stretch of time, „нови министар": pitaj-korak.js looks first and, when everything else
+       gives up, once more with everyday words put into the words of the record. Without that file the older readings answer alone. */
+    let depth = 0;
+    /* The silence covers the vote, not every sentence with the word „glasanje": a question about a crime case („upravnik Zabele, mito,
+       glasanje") is read without that word. No candidate may stand in the question or anywhere in the answer; otherwise the old refusal stays. */
+    const ON_BALLOT = /дачић|карић|саичић|\bdacic|\bkaric|\bsaicic|кандида|\bkandid/i, CRIME = /\b(mit[aou]|podmi\w*|pritis\w*|uhaps\w*|optuz\w*|pritvor\w*|istrag\w*|osudj\w*|presud\w*|kupovin\w*|krivicn\w*|zatvor\w*)\b/;
+    async function besideTheVote(question) {
+      const said = words(question).join(' '); if (!VOTING.test(said) || !/\bglasanj/.test(said)) return null;
+      const rest = said.replace(/\b((u|na|za|oko|zbog|pred|posle|pre|tokom) )?glasanj\w*\b/g, ' ').replace(/ {2,}/g, ' ').trim();
+      if (VOTING.test(rest) || ON_BALLOT.test(rest) || !CRIME.test(rest) || /\b(izbor\w*|predsedni\w*|nedelj\w*|decemb\w*|glas\w*|ko|koga|kome)\b|\d/.test(rest) || rest.split(' ').filter((w) => w.length > 2 && !STOP.has(w)).length < 2) return null;
+      const a = await answerTo(rest, {}); if (a.status !== 'odgovor' || !a.key || !a.key.case) return null;
+      a.q = question; a.note = `${a.note ? `${a.note} ` : ''}Реч „гласање" није коришћена: траје изборна тишина.`;
+      return ON_BALLOT.test(JSON.stringify(a)) ? null : a;
+    }
     async function ask(question, picks) {
+      depth += 1;
+      try { const a = (options.quiet && depth === 1 && await besideTheVote(question)) || await answerTo(question, picks); return depth === 1 ? await sure(question, step && step.finish ? await step.finish(question, a) : a, picks) : a; } finally { depth -= 1; }
+    }
+    /* The last gate: does the shown answer cover what was asked (pitaj-sigurnost.js). If that file does not load, the answer stands as it is. */
+    async function sure(question, a, picks) {
+      const load1 = options.sure || GATE; if (!load1 || !(options.nearest || NEAREST)) return a;
+      try { if (!near) near = (await (options.nearest || NEAREST)())(helpers); if (!last) last = (await load1())(helpers, near); const b = await last.gate(question, a, picks); if (b.sigurnost && b.sigurnost.nivo !== 'puno' && !(b.offers && b.offers.length)) b.offers = await kinds.offers(question, b); return b; } catch (error) { if (typeof console !== 'undefined') console.error(error); return a; }
+    }
+    async function answerTo(question, picks) {
+      await init();
+      const steps = options.steps || STEPS;
+      if (steps && !step) { try { step = (await steps())(helpers); } catch (error) { if (typeof console !== 'undefined') console.error(error); } }
+      const vote = options.quiet && VOTING.test(phrase(start(question, {})));
+      if (!step || vote) return settle(question, picks);
+      if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers);
+      const sharp = await step.before(question, picks);
+      if (sharp) { if (/^(nema|pregled|odbijeno)$/.test(sharp.status) && !sharp.uputstvo && !sharp.offers) sharp.offers = await kinds.offers(question, sharp); return sharp; }
+      return step.after(question, picks, await settle(question, picks));
+    }
+    async function settle(question, picks) {
       await init();
       if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers);
       // „кад је било…" must not be answered by the state of a case as if that were the day
       const said = phrase(start(question, {})), place = /^(a |e )?gde\b(?! (je )?(stig|dosl|zapel))/.test(said), doer = /^(a |e )?ko (je|ga|su|ih) (\w+ )?(smeni\w*|imenova\w*|postavi\w*|izabra\w*|naredi\w*|dozvoli\w*|odobri\w*|potpisa\w*|finansira\w*)\b/.test(said) || /^(a |e )?ko (je|su) (sad\w* |bio |bila )?(predsedni\w*|direktor\w*|minist\w*|gradonacelni\w*)\b/.test(said), sum = /\bkoliko\b/.test(said);
       const dayless = (v) => (v.type === 'predmet' && v.status === 'odgovor' && v.key.asOf !== undefined && (place || doer || sum || !/\b(sudjenj|rocist|izbor|presud)/.test(said) && /^(a |e )?(kad|kada)\b|\b(kad|kada)( je| su)?( to)?( bil[aoi]| bio)?$/.test(said))
-        ? Object.assign(v, {type: 'pregled', status: 'pregled', sentence: `${NO_ANSWER([])} ${v.sentence}`, lead: `${place ? 'То место' : doer ? 'Име које тражите' : sum ? 'Тај број' : 'Тај датум'} није издвојен${place || doer ? 'о' : ''} у запису. ${v.lead || v.sentence}`}) : v);
+        ? Object.assign(v, {type: 'pregled', status: 'pregled', sentence: `${NO_ANSWER([])} ${v.sentence}`, lead: `${place ? 'То место' : doer ? 'Име које тражите' : sum ? 'Тај број' : 'Тај датум'} нисам нашао у запису. ${v.lead || v.sentence}`}) : v);
       const quiet = options.quiet && VOTING.test(said), sharp = quiet ? null : await kinds.exactly(question, picks);
       if (sharp) { delete sharp.done; if (sharp.status !== 'odgovor') sharp.offers = sharp.status === 'izbor' ? sharp.offers : await kinds.offers(question, sharp); return sharp; }
       let a = dayless(await read(question, picks));
@@ -1582,7 +1630,7 @@
       return a;
     }
     /* „Колико је …" must not be answered by the state of a case as if that were the number. */
-    const noNumber = (a) => (a.type === 'predmet' && a.status === 'odgovor' && /^(koliko|kolika|koliki|kolike)\b/.test(phrase(start(a.q, {}))) ? Object.assign(a, {type: 'pregled', status: 'pregled', sentence: `${NO_ANSWER([])} ${a.sentence}`, lead: `Тај број није издвојен у запису. ${a.lead || a.sentence}`}) : a);
+    const noNumber = (a) => (a.type === 'predmet' && a.status === 'odgovor' && /^(koliko|kolika|koliki|kolike)\b/.test(phrase(start(a.q, {}))) ? Object.assign(a, {type: 'pregled', status: 'pregled', sentence: `${NO_ANSWER([])} ${a.sentence}`, lead: `Тај број нисам нашао у запису. ${a.lead || a.sentence}`}) : a);
     async function read(question, picks) {
       const vote = options.quiet && VOTING.test(phrase(start(question, picks)));
       const direct = vote ? null : await kinds.ask(question, picks);
@@ -1593,9 +1641,9 @@
       if (!gaveUp || /\b(glasov[aei]|izlaznost)\b/.test(phrase(start(question, picks)))) return first;      // a list that is not on record must not become a person with the same surname
       return (await kinds.rescue(question, picks)) || noNumber((await secondReading(question, picks, first)) || first);
     }
-    let kinds = null, near = null;
-    const helpers = {STOP, VOTING_PAGE, LEVELS, base, words, sameWord, same, showDate, lo, hi, plainDay, number, count, plural, cap, start, readTime, findActors, findOffice, clearCase, scoreCases, casesOf, caseFile, eventRecord, caseHref, actorHref, caseActions,
-      pick, quoted, answer, refuse, landmark, choosePerson, answerWho, answerCase, answerCasesOf, answerEvents, personOffices, officeRecord, period, load, first: firstReading, again: (q, p) => read(q, p), D: () => D, entities: () => entities, caseList: () => caseList, offices: () => offices,
+    let kinds = null, near = null, step = null, last = null;
+    const helpers = {STOP, VOTING_PAGE, LEVELS, base, words, sameWord, same, showDate, lo, hi, plainDay, number, count, plural, cap, start, readTime, findActors, findOffice, clearCase, scoreCases, casesOf, caseFile, lastStep, eventRecord, caseHref, actorHref, caseActions,
+      pick, quoted, answer, refuse, landmark, choosePerson, answerWho, answerCase, answerCasesOf, answerEvents, personOffices, officeRecord, period, load, first: firstReading, again: (q, p) => read(q, p), settle: (q, p) => settle(q, p), settleAll: (q, p) => ask(q, p), plain: (w) => kinds.plain(w), typo, findTypos, D: () => D, entities: () => entities, caseList: () => caseList, offices: () => offices,
       rewrite, isName: (w) => [...forms(w)].some((f) => given.has(f) || surnames.has(f) || (f !== w && f.length > 1 && w.length < 7 && given.has(`${f}a`))), isPlace: (w) => [...forms(w)].some((f) => placeWords.has(f)),
       findRegister, isTitle: (w) => Object.values(TITLES).some((re) => re.test(w)), isMonth: (w) => monthOf(w) > 0, isVote: (c) => VOTE_CASE.test(c.title), opinionOrPrivate: (s) => s.t.some((t, i) => OPINION.test(t.w) && !(t.w === 'gori' && /^crn/.test(s.t[i - 1]?.w || '')) || PRIVATE.test(t.w))};
     async function firstReading(question, picks) {

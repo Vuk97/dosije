@@ -301,6 +301,6 @@
       return c ? `${plain} ${quote}` : of ? `${plain} ${of}` : '';
     }
     let process_debug = typeof process !== 'undefined' && process.env && process.env.PITAJ_DEBUG ? (o) => console.log('   ·', JSON.stringify(o)) : null;
-    return {improve, carry, index, sentences};
+    return {improve, carry, index, sentences, read, rank, hold, fresh, recordOf};
   };
 });

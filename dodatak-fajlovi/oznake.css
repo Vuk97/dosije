@@ -1,0 +1,6 @@
+/* The marks are painted over the text (CSS Custom Highlight API). The page's own markup is not changed. */
+::highlight(dosije-a) { text-decoration: underline solid #c2602f 2px; }
+::highlight(dosije-o) { text-decoration: underline dotted #2f8a78 2px; }
+::highlight(dosije-p) { text-decoration: underline double #b5862a 2px; }
+::highlight(dosije-m) { text-decoration: underline dashed #5b86b8 1px; }
+::highlight(dosije-q) { text-decoration: underline wavy #8c8c8c 1px; }

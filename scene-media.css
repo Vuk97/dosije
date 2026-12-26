@@ -16,3 +16,180 @@
     font-size: max(14px, .875rem);
   }
 }
+
+/* Keep media controls and source labels inside their own mobile cards. */
+@media (max-width: 560px) {
+  .media-lens,
+  .media-lens-controls,
+  .media-lens-grid,
+  .media-lens-card,
+  .media-calendar,
+  .media-calendar-heading,
+  .media-index,
+  .media-index-heading,
+  .media-index-grid,
+  .media-index-grid article,
+  .media-registry-card,
+  .media-coverage,
+  .media-coverage-body,
+  .media-coverage-grid,
+  .media-coverage-card {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .media-coverage { overflow: visible; }
+  .media-calendar-heading > div,
+  .media-index-heading > div,
+  .media-lens label,
+  .media-coverage-body label,
+  .media-lens-results > *,
+  .media-lens-actions > * {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .media-lens-controls,
+  .media-index-grid,
+  .media-coverage-grid { grid-template-columns: minmax(0, 1fr); }
+  .media-calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .media-coverage-card dl div { flex-wrap: wrap; }
+  .media-coverage-card :is(dt, dd) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .media-coverage-card dd { text-align: start; }
+  .media-lens header > span,
+  .media-lens-card-top,
+  .media-calendar-heading > div > span,
+  .media-index-heading > div > span,
+  .media-calendar-grid :is(strong, span, small),
+  .media-coverage > summary span {
+    font-size: max(12px, .75rem);
+    line-height: 1.4;
+  }
+  .media-lens :is(select, input),
+  .media-coverage-body :is(select, input),
+  #media-outlet {
+    box-sizing: border-box;
+    inline-size: 100%;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    min-block-size: 44px;
+    font-size: max(16px, 1rem);
+  }
+  .media-lens :is(button, summary),
+  .media-coverage :is(button, summary),
+  .media-measurements .measurement summary {
+    box-sizing: border-box;
+    min-inline-size: 40px;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: max(12px, .875rem);
+  }
+  .media-calendar-grid button { min-block-size: 96px; }
+  .media-lens-source a,
+  .media-index-grid a,
+  .media-registry-card a,
+  .media-coverage-body a,
+  .media-measurements .timeline-source {
+    box-sizing: border-box;
+    display: block;
+    min-inline-size: 40px;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+    padding-block: 6px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: max(12px, .875rem);
+  }
+  .media-lens-source small { font-size: max(12px, .8rem); }
+  .media-calendar-heading > button { flex-basis: 100%; }
+  .media-calendar-heading label,
+  .media-index-heading label { flex-basis: 100%; }
+  .media-outlets,
+  .media-measurements { grid-template-columns: minmax(0, 1fr); }
+  .influence-steps > div,
+  .media-outlets a,
+  .media-measurements .measurement,
+  .media-measurements .measurement-head > * {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .media-outlets a {
+    grid-template-columns: 42px minmax(0, 1fr);
+    min-block-size: 44px;
+  }
+  .influence-steps > div > span,
+  .influence-steps p,
+  .media-outlets span,
+  .media-measurements :is(.measurement-head > span, .eyebrow, .measurement-label, .measurement-qualitative, details),
+  .section-heading:has(+ .graph-context > #media-outlet) > .tiny {
+    font-size: max(12px, .75rem);
+  }
+  .graph-context:has(> #media-outlet) { flex-wrap: wrap; min-inline-size: 0; }
+  .graph-context:has(> #media-outlet) > :is(label, .scope-badge) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+    font-size: max(12px, .75rem);
+  }
+}
+
+/* The optional ownership archive uses older cards and an embedded timeline
+   stylesheet. Keep these rules scoped to that actual expandable media view. */
+@media (max-width: 560px) {
+  [data-media-details],
+  [data-media-details] .scene-archive-content,
+  [data-media-details] :is(.own-section, .own-grid, .own-card, .mcap-section, .mcap-grid, .mcap-media, .mcap-layer, .mcap-event-body) {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  [data-media-details] .own-grid,
+  [data-media-details] .mcap-section .mcap-grid,
+  [data-media-details] .mcap-event {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  [data-media-details] :is(.mcap-media summary, .mcap-badges, .mcap-layer summary, .own-card-head) {
+    flex-wrap: wrap;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+  [data-media-details] .mcap-badges { flex-shrink: 1; }
+  [data-media-details] .own-badge { white-space: normal; }
+  [data-media-details] :is(.own-summary, .own-badge, .own-role, .own-note, .own-step strong, .own-step small, .own-claim, .own-terminal, .own-terminal small, .own-fin, .own-fin summary, .mcap-badge, .mcap-count, .mcap-date small, .mcap-event-meta small, .mcap-claim, .own-section .tiny, .mcap-section .tiny, .own-section .scope-badge, .mcap-section .scope-badge) {
+    font-size: max(12px, .875rem);
+  }
+  [data-media-details] :is(.own-card-head h3, .mcap-media-name, .mcap-event-body, .mcap-date, .mcap-event-meta, .mcap-sources, .own-step, .own-terminal) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  [data-media-details] :is(.own-fin summary, .mcap-media summary, .mcap-gaps summary) {
+    box-sizing: border-box;
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    max-inline-size: 100%;
+  }
+  [data-media-details] :is(.own-card-head h3 a, .own-section .timeline-source, .mcap-section .timeline-source) {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    min-inline-size: 40px;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  [data-media-details] :is(.own-section .timeline-source, .mcap-section .timeline-source) {
+    font-size: max(12px, .875rem);
+  }
+}

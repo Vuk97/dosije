@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6876.xml</id>
  <title>Досије: Предшколска установа "8.септембар" Димитровград</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-6876.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-6876" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6876/bc2e2a17</id>
+  <title>Догађај у повезаном предмету: Димитровград: хапшење 28 особа због осигурања запослених плаћеног из буџета: После саслушања су 22 особе пуштене да се бране са слободе, потврдило је Више јавно тужилаштво у Нишу за РТС; 021 је раније истог да…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-25. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6876/5baf1854</id>
+  <title>Догађај у повезаном предмету: Димитровград: хапшење 28 особа због осигурања запослених плаћеног из буџета: Влада је објавила саопштење о хапшењу 28 особа: наводи износ од 11.360.357 динара, период од новембра 2023. до јула 2026. и најаву к…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-24. Извор: Влада Републике Србије.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-6876/e4a34f4e</id>
   <title>Догађај у повезаном предмету: Димитровград: хапшење 28 особа због осигурања запослених плаћеног из буџета: Ана Брнабић, генерална секретарка СНС, оспорила је хапшења на мрежи Икс. Навела је да је за добровољно здравствено осигурање запосле…</title>

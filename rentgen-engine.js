@@ -448,7 +448,7 @@
       const m = /^([aopm])\.(.+)$/.exec(item.trim());
       if (m && ID.test(m[2]) && map[m[1]].has(m[2]) && !seen.has(item) && ids.length < 60) { seen.add(item); ids.push({k: m[1], id: m[2]}); }
     }
-    return {ids, day: V.isDay(q.get('dan')) ? q.get('dan') : '', text: q.has('t') ? q.get('t').slice(0, MAX_TEXT) : '', url: /^https?:\/\//.test(q.get('u') || '') ? q.get('u').slice(0, 500) : ''};
+    return {ids, day: V.isDay(q.get('dan')) ? q.get('dan') : ''};
   }
   /* A shared address carries ids: they are shown as confirmed by whoever made the link. */
   const fromIds = (ids) => ({text: '', tokens: [], dates: [], amounts: [], flow: ' ', hits: ids.map((x, n) => ({k: x.k, id: x.id, ids: [x.id], from: n, to: n, unsure: '', others: 0}))});

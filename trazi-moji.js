@@ -147,6 +147,7 @@
     const put = (id, v) => { const el = $(id); if (el) el.value = v; };
     const text = (id, v) => { const el = $(id); if (el) el.textContent = v; };
     if (!app || !$('tm-list')) return null;
+    let backupRead = 0;
     const today = () => { const d = clock ? clock() : new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
     function load() {
       try { return unpack(win.localStorage.getItem(KEY)) || []; } catch (_) { return []; }
@@ -210,6 +211,7 @@
       if (el.getAttribute('data-do') === 'brisi') {
         if (!ask('Обрисати овај захтев са списка? Брисање не може да се опозове.')) return;
         if (!store(load().filter((r) => r.id !== rec.id))) return;
+        ++backupRead;
         show();
         text('tm-msg', 'Захтев је обрисан са списка.');
         const sum = $('tm-sum');
@@ -243,10 +245,12 @@
       text('tm-msg', 'Копија је преузета. У њој су захтеви са списка, без имена и адресе.');
     });
     on('tm-file', 'change', async (event) => {
+      const read = ++backupRead;
       const input = event.target, file = input.files && input.files[0];
       if (!file) return;
       let rows = null;
       try { if (file.size <= FILE_MAX) rows = unpack(await file.text()); } catch (_) { rows = null; }
+      if (read !== backupRead) return;
       input.value = '';
       if (!rows) { text('tm-msg', 'Ово није исправна копија списка. Ништа није промењено.'); return; }
       const merged = cleanAll([...load(), ...rows]);
@@ -257,10 +261,19 @@
     on('tm-clear', 'click', () => {
       if (!ask('Обрисати све сачуване захтеве из овог прегледача? Брисање не може да се опозове.')) return;
       if (!store([])) return;
+      ++backupRead;
       show();
       text('tm-msg', 'Све је обрисано из овог прегледача.');
     });
-    if (win.addEventListener) win.addEventListener('storage', (event) => { if (!event.key || event.key === KEY) show(); });
+    if (win.addEventListener) win.addEventListener('storage', (event) => {
+      if (!event.key || event.key === KEY) {
+        // Only a removal/clear of this local store revokes a pending explicit restore.
+        if (event.newValue === null) {
+          try { if (event.storageArea === win.localStorage) ++backupRead; } catch (_) { /* unavailable */ }
+        }
+        show();
+      }
+    });
 
     put('tm-sent', today());
     if (show().length || (win.location && win.location.hash === '#moji')) reveal();

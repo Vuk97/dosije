@@ -85,3 +85,12 @@
 .pitaj-nit li > a { display: inline-block; padding: .25rem 0; font-weight: 700; }
 .pitaj-nit p { margin: .1rem 0; }
 .pitaj-nit .pitaj-actions { margin-top: .8rem; }
+
+/* voice */
+.pitaj button.pitaj-glas[aria-pressed="true"] { background: #7a2f24; border-color: #7a2f24; color: #fff; }
+.pitaj-glas-pitanje { margin-top: .8rem; padding: .8rem 1rem; border: 1px solid #f1c77f; border-radius: 8px; }
+.pitaj-glas-pitanje .pitaj-actions { margin-top: .7rem; }
+.pitaj-glas-pitanje p { margin: 0; }
+.pitaj-glas-red { margin: .5rem 0 0; }
+.pitaj-glas-red:empty { display: none; }
+.pitaj button[hidden], .pitaj-glas-pitanje[hidden] { display: none; }

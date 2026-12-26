@@ -10,10 +10,11 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" href="rentgen-data/osnova.json" as="fetch" type="application/json" crossorigin>
   <link rel="stylesheet" href="rentgen-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
 </head>
 <body class="rg-body">
   <a class="rg-skip" href="#rg-nalaz">Пређи на налаз</a>
-  <header class="rg-bar"><a class="rg-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="prica.html">Предмет за два минута</a><a href="sudnica.html">Судница</a><a href="rentgen.html" aria-current="page">Рентген чланка</a><a href="nadlezni.html">Ко је надлежан</a><a href="trazi.html">Затражи документ</a><a href="prati-novac.html">Прати новац</a><a href="posle-promene.html">Шта се померило</a><a href="sklopi.html">Склопи досије</a><a href="vlast.html">Власт на дан</a><a href="lupa.html">Лупа</a><a href="dzep.html">Досије у џепу</a></nav></header>
+  <header class="rg-bar"><a class="rg-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html" aria-current="page"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
   <main class="rg">
     <p class="rg-kicker">Читај уз запис</p>
     <h1>Рентген чланка</h1>
@@ -30,13 +31,21 @@
       <p id="rg-dan-kako" class="rg-muted">Датум се чита из текста. Можеш да га промениш.</p>
       <div class="rg-ex" role="group" aria-label="Примери"><span>Пробај на примеру:</span><button type="button" data-primer="0">Оптужница после пада надстрешнице</button><button type="button" data-primer="1">Истрага о набавкама ЕПС-а</button></div>
     </form>
+    <section id="rg-stiglo" class="rg-arrived" tabindex="-1" aria-labelledby="rg-stiglo-n" hidden>
+      <h2 id="rg-stiglo-n">Стигао је текст</h2>
+      <p id="rg-stiglo-ko"></p>
+      <blockquote id="rg-stiglo-tekst" translate="no"></blockquote>
+      <div class="rg-row"><button type="button" id="rg-stiglo-da" class="rg-main">Прочитај</button><button type="button" id="rg-stiglo-ne">Одбаци</button></div>
+    </section>
     <p id="rg-poruka" class="rg-message" role="status" aria-live="polite">Учитавање записа…</p>
     <section id="rg-nalaz" tabindex="-1" aria-label="Налаз" hidden></section>
     <section id="rg-alatka" class="rg-tool" aria-labelledby="rg-alatka-n">
-      <h2 id="rg-alatka-n">Дугме за читање вести</h2>
-      <p>Превуци ово дугме на траку са обележивачима. Кад читаш вест на било ком сајту, кликни на њега. Отвориће се ова страна са текстом који је означен, а ако ништа није означено, са текстом чланка.</p>
+      <h2 id="rg-alatka-n">Читај вест на њеном сајту</h2>
+      <p>Додатак за прегледач подвуче препозната имена у самој вести и поред ње покаже шта о њима пише. <a href="dodatak.html">Додатак и упутство</a></p>
+      <h3>Дугме без инсталације</h3>
+      <p>Превуци ово дугме на траку са обележивачима. Кад читаш вест, кликни на њега. Отвориће се ова страна и показати текст који је стигао: означени део, а ако ништа није означено, цео чланак.</p>
       <p><a id="rg-dugme" class="rg-drag" href="#rg-alatka">Рентген чланка</a> <button type="button" id="rg-dugme-kopiraj">Копирај код дугмета</button></p>
-      <p class="rg-muted">Текст путује у делу адресе иза знака #, који прегледач никада не шаље серверу. Страна га одмах уклони из адресе. На телефону: направи обележивач било које стране, па уместо адресе налепи копирани код.</p>
+      <p class="rg-muted">Текст прелази само из једног прозора твог прегледача у други. Не иде у адресу и не шаље се серверу. Неки сајтови и прегледачи не дозвољавају оваква дугмад. Ако се ништа не деси, копирај текст и налепи га горе. Ако си раније превукао старо дугме, замени га овим.</p>
     </section>
     <section class="rg-notes" aria-labelledby="rg-pravila">
       <h2 id="rg-pravila">Како препознаје и шта не зна</h2>

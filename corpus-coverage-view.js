@@ -16,20 +16,37 @@
     return [...Array.from({length:end-start+1}, (_, i) => String(end-i)), 'unknown'];
   }
 
-  function render(data, year, archiveSources = []) {
-    const sources = [...new Set(channels.flatMap(([key]) => Object.keys(data.counts[key])))].sort();
+  const sourceKeys = data => [...new Set(channels.flatMap(([key]) => Object.keys(data.counts[key])))].sort();
+
+  function sourceHeader(source, year, archiveSources, archiveYears) {
+    const at = archiveSources.findIndex(row => Array.isArray(row) && row[0] === source
+      && Number.isSafeInteger(row[1]) && row[1] >= 0);
+    const label = at >= 0
+      ? '<a href="#/arhiva?medij=' + at + '">' + esc(source) + '</a>'
+      : esc(source);
+    // Separate archive margins do not establish joint matches; this is a filter.
+    let yearLink = '';
+    if (at >= 0 && source && source.trim() === source && !/[\u0000-\u001f\u007f]/.test(source) &&
+        year !== 'unknown' && archiveYears.some(row => row?.year === year) &&
+        archiveSources.filter(row => Array.isArray(row) && row[0] === source).length === 1) {
+      try {
+        yearLink = '<br><a class="coverage-archive-year" href="#/arhiva?medij=' +
+          esc(encodeURIComponent(source)) + '&amp;godina=' + esc(encodeURIComponent(year)) +
+          '">Филтер јавне архиве: ' + esc(year) + '</a>';
+      } catch (_) {}
+    }
+    return label + yearLink;
+  }
+
+  function render(data, year, archiveSources = [], archiveYears = []) {
+    const sources = sourceKeys(data);
     const choice = years(data);
     year = choice.includes(year) ? year : choice[0];
     const prev = data.previous;
     const numbers = (n, delta) => (n === null ? '—' : fmt.format(n)) +
       (prev && year !== 'unknown' ? ' <small>(' + (delta === null ? '—' : signed(delta)) + ')</small>' : '');
     const rows = sources.map(source => {
-      const at = archiveSources.findIndex(row => Array.isArray(row) && row[0] === source
-        && Number.isSafeInteger(row[1]) && row[1] >= 0);
-      const label = at >= 0
-        ? '<a href="#/arhiva?medij=' + at + '">' + esc(source) + '</a>'
-        : esc(source);
-      return '<tr><th scope="row">' + label + '</th>' + channels.map(([key]) =>
+      return '<tr><th scope="row">' + sourceHeader(source, year, archiveSources, archiveYears) + '</th>' + channels.map(([key]) =>
         '<td>' + numbers(value(data.counts[key], source, year), value(prev?.delta[key], source, year)) + '</td>').join('') + '</tr>';
     }).join('');
     const sealedRelease = /^[a-f0-9]{40}([a-f0-9]{24})?$/.test(prev?.publicSeal || '')
@@ -88,14 +105,18 @@
       if (!response.ok) throw new Error('Missing coverage data');
       return response.json();
     };
+    const core = load('corpus-coverage.json');
+    const companion = load('archive/index.json').catch(() => null);
+    const current = () => target.isConnected && app.querySelector('[data-corpus-coverage]') === target;
+    let data, selectedYear, archiveSources = [], archiveYears = [];
     try {
-      const [data, archive] = await Promise.all([
-        load('corpus-coverage.json'), load('archive/index.json').catch(() => null)
-      ]);
-      if (!target.isConnected) return;
+      data = await core;
+      if (!current()) return;
       if (data.version !== 1 || !data.counts?.live || !data.counts?.stored) throw new Error('Invalid coverage data');
+      const choice = years(data);
       const show = (year, refocus) => {
-        target.innerHTML = render(data, year, optionalArchiveSources(archive));
+        selectedYear = choice.includes(year) ? year : choice[0];
+        target.innerHTML = render(data, selectedYear, archiveSources, archiveYears);
         if (refocus) target.querySelector('select').focus();
       };
       target.addEventListener('change', event => {
@@ -103,8 +124,24 @@
       });
       show();
     } catch (_) {
-      if (target.isConnected) target.innerHTML = '<p>Покривеност тренутно није доступна.</p>';
+      if (current()) target.innerHTML = '<p>Покривеност тренутно није доступна.</p>';
+      return;
     }
+
+    // The archive is optional: render coverage first, then enrich only its
+    // source headers in place, without replacing the selected year or focus.
+    const archive = await companion;
+    if (!current()) return;
+    archiveSources = optionalArchiveSources(archive);
+    if (!archiveSources.length) return;
+    archiveYears = archive.years;
+    const sources = sourceKeys(data);
+    const headers = target.querySelectorAll('tbody th[scope="row"]');
+    if (headers.length !== sources.length) return;
+    sources.forEach((source, i) => {
+      const label = sourceHeader(source, selectedYear, archiveSources, archiveYears);
+      if (label !== esc(source)) headers[i].innerHTML = label;
+    });
   }
 
   const api = {shell, bind, render, years};

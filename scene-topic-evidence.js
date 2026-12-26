@@ -2,7 +2,7 @@
   'use strict';
   const escape = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const statuses = {POSTUPAK:'Процесни корак',ODGOVOR:'Одговор или став',NAVOD:'Приписани навод',ISHOD_PROVERE:'Исход провере у наведеном поступку',PRACENJE:'Праћење мера',STAV_FINANSIJERA:'Став финансијера'};
-  const dateKinds = {registration:'Датум регистрације',response:'Датум одговора',publication:'Датум објаве','action-plan-acceptance':'Прихватање плана мера','report-month':'Месец извештаја','document-update':'Ажурирање документа'};
+  const dateKinds = {registration:'Датум регистрације',response:'Датум одговора',publication:'Датум објаве',approval:'Датум одобрења','action-plan-acceptance':'Прихватање плана мера','report-month':'Месец извештаја','document-update':'Ажурирање документа'};
   function render(model) {
     if (!model || !Array.isArray(model.entries) || !model.entries.length) return '';
     const entries = model.entries;

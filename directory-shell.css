@@ -315,5 +315,132 @@ html.scene-mode #main.wrap:has(> .page-header) {
   .directory-controls { grid-template-columns: 1fr; }
   .directory-shell .directory-unit-link { min-height: 88px; }
   .directory-shell .directory-emblem { flex-basis: 54px; width: 54px; height: 54px; }
+
+
+  /* Directory cards and filters must fit their own track; mobile wrapping
+     exposes complete names/roles rather than cropping the shell or copy. */
+  .directory-shell {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow: visible;
+  }
+  .directory-shell-body,
+  .directory-shell-intro > div,
+  .directory-shell #directory-results,
+  .directory-shell .directory-scene,
+  .directory-shell .cases-scene {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-controls,
+  .directory-shell .directory-board,
+  .directory-shell .cases-board {
+    grid-template-columns: minmax(0, 1fr);
+    min-inline-size: 0;
+  }
+  .directory-shell .directory-control,
+  .directory-shell .field-search {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+  .directory-shell .directory-control > :is(span, label),
+  .directory-shell .directory-control-label,
+  .directory-shell .directory-shell-kicker,
+  .directory-shell .directory-results-bar,
+  .directory-shell .results-count,
+  .directory-shell .directory-scene-context,
+  .directory-shell .directory-unit-copy small,
+  .directory-shell .directory-unit-copy > span,
+  .directory-shell .directory-unit-context :is(summary, p, li, a),
+  .directory-shell .directory-scene-note,
+  .directory-shell .directory-pagination,
+  .directory-shell .live-pagination {
+    font-size: max(12px, .8rem);
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-controls :is(input, select, button),
+  .directory-shell .directory-reset,
+  .directory-shell :is(.directory-pagination, .live-pagination) button {
+    min-inline-size: 40px;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+    font-size: max(12px, .875rem);
+  }
+  .directory-shell .directory-controls button,
+  .directory-shell .directory-reset,
+  .directory-shell :is(.directory-pagination, .live-pagination) button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-scene-context,
+  .directory-shell .directory-results-bar,
+  .directory-shell .cases-file-meta,
+  .directory-shell .cases-file-bottom {
+    flex-wrap: wrap;
+  }
+  .directory-shell .directory-unit-link,
+  .directory-shell .directory-unit-copy,
+  .directory-shell .directory-unit-context,
+  .directory-shell .cases-file-head,
+  .directory-shell .cases-file-status,
+  .directory-shell .cases-file-timeline {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-unit-copy > span {
+    overflow: visible;
+    white-space: normal;
+  }
+  .directory-shell .directory-unit-context summary,
+  .directory-shell .cases-file-timeline summary {
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    align-content: center;
+  }
+  .directory-shell .cases-file-status {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .directory-shell .cases-file-meta > span,
+  .directory-shell .cases-file-bottom > :is(span, a),
+  .directory-shell .cases-file-status > :is(small, strong, span),
+  .directory-shell .cases-file-timeline :is(summary, small, p, a),
+  .directory-shell .cases-scene-note {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+    font-size: max(12px, .875rem);
+  }
+  .directory-shell .cases-file-bottom a {
+    display: inline-flex;
+    align-items: center;
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    max-inline-size: 100%;
+  }
+
+  /* The basic lists remain readable if the styled directory renderer is
+     unavailable. The same actual records and native links stay in flow. */
+  .directory-shell .people-grid.directory-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .directory-shell .directory-grid :is(.person-card, .entity-card),
+  .directory-shell .case-row > div {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-grid .person-card-head,
+  .directory-shell .case-row-meta {
+    flex-wrap: wrap;
+  }
+  .directory-shell .directory-grid :is(.portrait-tag, .person-role, .person-card-footer),
+  .directory-shell .directory-grid .entity-card p,
+  .directory-shell .case-row :is(p, .case-row-meta, .badge) {
+    font-size: max(12px, .8rem);
+    overflow-wrap: anywhere;
+  }
+  .directory-shell .directory-grid .bookmark-small {
+    min-inline-size: 40px;
+    min-block-size: 40px;
+  }
 }
 @media (prefers-reduced-motion: reduce) { .directory-shell * { transition: none !important; animation: none !important; } }

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head><script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Додатак за прегледач: док читаш вест, подвуче људе, установе, предмете и општине из јавног записа и поред покаже шта о њима пише. Текст не напушта твој прегледач.">
+  <title>Досије уз вест, додатак за прегледач | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="rentgen-view.css">
+  <link rel="stylesheet" href="dodatak-strana.css">
+  <link rel="stylesheet" href="dodatak-fajlovi/oznake.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="rg-body">
+  <a class="rg-skip" href="#dd-glavno">Пређи на садржај</a>
+  <header class="rg-bar"><a class="rg-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html" aria-current="page">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html" aria-current="page"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="rg" id="dd-glavno">
+    <p class="rg-kicker">Додатак за прегледач</p>
+    <h1>Досије уз вест</h1>
+    <p class="rg-lead">Читаш вест на било ком сајту и притиснеш дугме. Додатак подвуче људе, установе, фирме, предмете и општине које Досије познаје. Са стране покаже ко су, на којој су функцији били на дан вести и докле су стигли предмети, са изворима.</p>
+    <p class="rg-safe"><b>Чита само кад притиснеш дугме.</b> Види само ту једну страну. Цео запис је у самом додатку, па се ни текст ни адреса вести не шаљу никуда.</p>
+
+    <section aria-labelledby="dd-proba-n">
+      <h2 id="dd-proba-n">Пробај овде, без инсталације</h2>
+      <p>Чланак је састављен за пробу и није објављен ни у једном медију. Подаци о предмету у њему су из записа, а читалац који шаље слику је измишљен.</p>
+      <p><button type="button" id="dd-pokreni" class="rg-main" aria-controls="dd-list">Прочитај овај чланак</button></p>
+      <p id="dd-poruka" class="rg-message" role="status" aria-live="polite"></p>
+      <div class="dd-list" id="dd-list" lang="sr-Cyrl">
+        <p class="dd-ime" aria-hidden="true">Пробни лист</p>
+        <article id="dd-clanak">
+          <h3>Оптужница за тринаест лица</h3>
+          <p class="dd-dan"><time datetime="2025-09-17">17. септембар 2025.</time></p>
+          <p>Више јавно тужилаштво у Новом Саду подигло је измењену оптужницу против тринаест лица због пада надстрешнице на Железничкој станици. Међу окривљенима су некадашњи министар Горан Весић и Анита Димоски.</p>
+          <p>Надстрешница се срушила 1. новембра 2024. године и усмртила 16 особа. Оптужница је раније враћана на допуну истраге.</p>
+          <p>О потврђивању оптужнице одлучује суд. Кривица није утврђена ни Весићу ни осталима. Слику станице послао је читалац Милош Јовановић.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="dd-uzmi-n">
+      <h2 id="dd-uzmi-n">Преузми</h2>
+      <p><a class="dd-uzmi" href="dodatak-fajlovi/dosije-uz-vest.zip" download>Преузми додатак (324 kB)</a></p>
+      <p class="rg-muted">Запис од 26. децембра 2026. Ради на рачунару, у прегледачима Chrome, Edge, Brave (од издања 121) и Firefox (од издања 140). На телефону користи <a href="#dd-telefon">дугме „Подели“</a>.</p>
+      <p><b>Додатак још није у продавницама Chrome и Firefox.</b> То значи да га нико осим нас није прегледао, да га инсталираш ручно и да се сам не освежава. За новији запис преузми га поново. После 45 дана додатак сам каже да му је запис стар.</p>
+      <details><summary>Отисак фајла, за проверу (SHA-256)</summary><p class="dd-otisak" translate="no">acd007a6f3f765454e1397772a60d911ba6004543273e60dc4c4eb7028c174cb</p></details>
+
+      <h3>Chrome, Edge и Brave</h3>
+      <ol>
+        <li>Преузми фајл и распакуј га у фасциклу коју нећеш брисати.</li>
+        <li>У траку за адресу упиши <code translate="no">chrome://extensions</code> (у Edge-у <code translate="no">edge://extensions</code>).</li>
+        <li>Укључи режим за програмере (на енглеском: <span translate="no">Developer mode</span>).</li>
+        <li>Притисни дугме за учитавање распакованог додатка (<span translate="no">Load unpacked</span>) и изабери ту фасциклу.</li>
+        <li>Притисни слагалицу горе десно и закачи Досије, да ти дугме буде при руци.</li>
+      </ol>
+      <p class="rg-muted">Прегледач ће понекад подсетити да имаш додатак ван продавнице. То је тачно и очекивано.</p>
+      <h3>Firefox</h3>
+      <ol>
+        <li>Преузми фајл. Не мораш да га распакујеш.</li>
+        <li>У траку за адресу упиши <code translate="no">about:debugging#/runtime/this-firefox</code>.</li>
+        <li>Притисни дугме за учитавање привременог додатка (<span translate="no">Load Temporary Add-on</span>) и изабери преузети фајл.</li>
+      </ol>
+      <p class="rg-muted">Firefox га тако држи само док га не затвориш. После поновног покретања треба га учитати опет. За трајну инсталацију додатак мора прво да прође њихову проверу.</p>
+      <h3>Кад је инсталиран</h3>
+      <p>Отвори вест и притисни дугме Досијеа, или тастере Alt, Shift и D заједно. Ако додатак погрешно погоди чланак, означи текст мишем па притисни дугме. Други притисак све уклања.</p>
+    </section>
+
+    <section aria-labelledby="dd-vidi-n">
+      <h2 id="dd-vidi-n">Шта може да види, а шта не</h2>
+      <ul>
+        <li><b>Види</b> текст стране на којој притиснеш дугме, и то само тада. То важи и за стране на које си пријављен, па га немој притискати на пошти или у банци.</li>
+        <li><b>Не види</b> остале картице, историју, лозинке ни стране на којима га ниси притиснуо. Нема дозволу да чита сајтове сам од себе.</li>
+        <li><b>Не шаље ништа.</b> Не памти шта си читао. Мрежа се користи тек кад притиснеш везу ка Досијеу или извору.</li>
+        <li><b>Сајт може да примети</b> да је панел отворен и које речи су подвучене. Садржај панела не може да прочита.</li>
+        <li><b>Не ради</b> на странама самог прегледача, у продавници додатака и у PDF-у. Чланак иза претплате чита само колико је приказано.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="dd-dugme-n">
+      <h2 id="dd-dugme-n">Без инсталације: дугме на траци</h2>
+      <p>Превуци ово дугме на траку са обележивачима. На вести га притисни. Отвориће се Рентген чланка и показати шта је стигло, а чита тек кад потврдиш.</p>
+      <p><a id="dd-dugme" class="rg-drag" href="#dd-dugme-n">Рентген чланка</a></p>
+      <p class="rg-muted">Текст прелази из прозора у прозор на твом уређају, не кроз адресу. Неки сајтови и прегледачи забрањују оваква дугмад својим правилима безбедности. Тада се не деси ништа, или Рентген каже да текст није стигао. У том случају копирај текст и налепи га, или користи додатак.</p>
+    </section>
+
+    <section id="dd-telefon" aria-labelledby="dd-telefon-n">
+      <h2 id="dd-telefon-n">На телефону: дугме „Подели“</h2>
+      <ol>
+        <li>На Андроиду отвори <a href="dzep.html">Досије у џепу</a> у Chrome-у и стави га на почетни екран.</li>
+        <li>У вести означи текст, притисни „Подели“ и изабери Досије.</li>
+        <li>Отвориће се Рентген чланка са тим текстом.</li>
+      </ol>
+      <p class="rg-muted">Апликације медија често поделе само везу. Ова страна не може да прочита други сајт, па тада отвори чланак, копирај текст и налепи га. Ако си Досије раније ставио на почетни екран, дугме се појави кад телефон освежи апликацију, обично за дан или два. Ако обришеш податке прегледача, прво отвори Досије у џепу, па тек онда дели: док га не отвориш, телефон нема чиме да задржи текст на уређају. На iPhone-у веб-апликације не могу да примају текст из других: копирај га и налепи у <a href="rentgen.html">Рентген чланка</a>.</p>
+    </section>
+
+    <section class="rg-notes" aria-labelledby="dd-pravila">
+      <h2 id="dd-pravila">Како читати налаз</h2>
+      <ul>
+        <li>Исто име није иста особа. Кад више људи носи име, додатак то каже и не приказује податке док не потврдиш о коме је реч.</li>
+        <li>Функција, веза или улога у предмету није доказ кривице ни одговорности. Уз предмет стоји докле је стигао и датум.</li>
+        <li>„Ко још стоји у запису“ набраја кога Досије бележи уз исти предмет, а у чланку га није нашао. То није замерка аутору.</li>
+        <li>Ко није подвучен, о њему Досије можда само нема запис. Препознавање може и да погреши.</li>
+        <li>Током изборне тишине додатак прескаче учеснике председничких избора.</li>
+      </ul>
+    </section>
+    <noscript><p>За пробу на овој страни је потребан JavaScript. Преузимање ради и без њега.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="rentgen-view.js"></script>
+  <script src="dodatak-strana.js"></script>
+</body>
+</html>

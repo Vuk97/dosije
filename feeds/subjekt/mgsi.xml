@@ -3,24 +3,52 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml</id>
  <title>Досије: Министарство грађевинарства, саобраћаја и инфраструктуре</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/mgsi" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/80bce41e</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених саслушана су и негирала су дело. Треће основно јавно тужилаштво предложило је суду да…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-25. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/7ea6ed1a</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених треба да буду изведена пред тужиоца, навела је компанија у саопштењу које преноси Вре…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d410f454</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Апелационо тужилаштво наложило је да се предлози за изузеће одбаце и предмет врати Трећем ОЈТ-у, објавила…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/15603a14</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Више јавно тужилаштво у Београду усвојило је захтев браниоца једног осумњиченог за изузеће свих тужилаца…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-04. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/c20b1433</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Задржавање до 48 сати одређено је и трећем осумњиченом, који се вратио у земљу и јавио надлежнима. Компан…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=9" />
   <summary type="text">Датум: 2026-12-24. Извор: Б92.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/628f3f7a</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Треће основно јавно тужилаштво у Београду одредило је задржавање до 48 сати за два одговорна лица из две…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=8" />
   <summary type="text">Датум: 2026-12-23. Извор: РТВ, према Танјугу.</summary>
  </entry>
  <entry>
@@ -329,34 +357,6 @@
   <title>Нов извор: Имовина и функције: Isidora Burić</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5021589-isidora-buric" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/c5c57cd2</id>
-  <title>Нов извор: Имовина и функције: Tamara Delić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44453-tamara-delic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bc1e8c4d</id>
-  <title>Нов извор: Имовина и функције: Đorđe Milić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35997-djordje-milic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bb8174d5</id>
-  <title>Нов извор: Имовина и функције: Ljubiša Milanović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/39179-ljubisa-milanovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/bb1e8aba</id>
-  <title>Нов извор: Имовина и функције: Nena Tomović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35996-nena-tomovic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

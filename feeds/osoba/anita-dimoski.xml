@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/anita-dimoski.xml</id>
  <title>Досије: Анита Димоски</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-23T00:00:00Z</updated>
+ <updated>2026-12-25T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/anita-dimoski.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/anita-dimoski" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/anita-dimoski/2cf9ebb3</id>
+  <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: Врховни суд је саопштио одлуку у предмету Кзз 1262/26: захтеви бранилаца Весића и Димоски одбијени су у делу о повреди кривичног закона,…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/novi-sad-station-canopy-collapse?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-24. Извор: Врховни суд.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/anita-dimoski/86d73747</id>
   <title>Догађај у повезаном предмету: Кривични предмет пада надстрешнице на Железничкој станици у Новом Саду: Апелациони суд у Новом Саду је на седници већа 15. јуна 2026, по жалби тужилаштва, преиначио одлуку Вишег суда и потврдио оптужницу за ше…</title>

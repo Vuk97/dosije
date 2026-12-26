@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-40326.xml</id>
+ <title>Досије: Раде Баста</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-40326.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-40326" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/d9576110</id>
+  <title>Нов извор: Откривено: ево колико новца је Раде Баста приложио као јемство да би га пустили из затвора</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.b92.net/info/hronika/296109/otkriveno-evo-koliko-novca-je-rade-basta-prilozio-kao-jemstvo-da-bi-ga-pustili-iz-zatvora/vest" />
+  <summary type="text">Датум: 2026-12-23. Извор: Б92.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/08d37e14</id>
+  <title>Нов извор: Бившем министру Радету Басти укинут притвор, забрањено му да напушта Србију</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://nova.rs/vesti/hronika/bivsem-ministru-radetu-basti-ukinut-pritvor-zabranjeno-mu-da-napusta-srbiju" />
+  <summary type="text">Датум: 2026-12-23. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/96334ce8</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Виши суд у Београду укинуо је Басти притвор уз јемство, наводе Нова и N1. Не сме да напусти Србију и јавља се полицији сваког пр…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/ddc1af09</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Више јавно тужилаштво у Београду предложило је суду да Басти одреди притвор до 30 дана, због опасности од бекства и утицаја на с…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/94a5626a</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: МУП је саопштио хапшење Радета Басте и још седам особа, преноси Танјуг. Одређено им је задржавање до 48 сати. Баста се сумњичи з…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-11. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/e8efd24c</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Почетак периода за који тужилаштво сумња да је Баста, као директор „Београдских електрана“, донео десет одлука о донацијама без…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-11-27. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-40326/e2af12f3</id>
+  <title>Нов извор: Имовина и функције: Rade Basta</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40326-rade-basta" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

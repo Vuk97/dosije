@@ -12,9 +12,16 @@
 
   /* Shard loader: few requests at a time, each file once. A failed file is reported, not hidden. */
   function loader(fetchImpl, version) {
-    const shards = new Map();
-    const get = async p => {
-      try { const r = await fetchImpl(`${DIR}${p}?v=${encodeURIComponent(version)}`); shards.set(p, r.ok ? await r.json() : null); } catch { shards.set(p, null); }
+    const shards = new Map(), flights = new Map();
+    const get = p => {
+      // Another selection may already have settled this shard since this round was queued.
+      if (shards.has(p)) return Promise.resolve();
+      if (flights.has(p)) return flights.get(p);
+      const flight = Promise.resolve().then(async () => {
+        try { const r = await fetchImpl(`${DIR}${p}?v=${encodeURIComponent(version)}`); shards.set(p, r.ok ? await r.json() : null); } catch { shards.set(p, null); }
+      }).finally(() => { flights.delete(p); });
+      flights.set(p, flight);
+      return flight;
     };
     const ensure = async state => {
       for (let round = 0; round < 3; round++) {

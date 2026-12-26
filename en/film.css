@@ -1,0 +1,10 @@
+@import url("prica.css");
+#picture { display: block; width: min(100%,36rem); max-height: 70vh; aspect-ratio: auto; height: auto; object-fit: contain; margin: 1rem auto; background: #173a34; }
+#caption { min-height: 4rem; color: #173a34; background: white; padding: .75rem; border: 1px solid #c4d5cf; overflow-wrap: anywhere; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .8rem 0; }
+select { font: inherit; padding: .5rem; max-width: 100%; }
+input[type=range] { padding: 0; }
+#transcript article { background: white; border: 1px solid #c4d5cf; border-radius: .4rem; padding: .8rem; margin: .6rem 0; overflow-wrap: anywhere; }
+#transcript details { margin-top: .4rem; }
+#download { display: inline-block; padding: .65rem; border: 1px solid #14584c; border-radius: .3rem; }
+@media print { #picture,#caption,.controls,#seek,#visual-status,#file-status,#download { display: none !important; } }

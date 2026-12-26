@@ -40,7 +40,32 @@
   const citations = rows => [...new Set((Array.isArray(rows) ? rows : []).map(cite).filter(Boolean))].join('; ');
   // A row without a public source and a date is never shown.
   const usable = rows => (Array.isArray(rows) ? rows : []).filter(r => r && typeof r==='object' && typeof r.date==='string' && citations(r.sources));
-  const allSources = rows => `<p><small>Извор: ${citations(rows.flatMap(r=>r.sources))}</small></p>`;
+  // Grant row dates identify the award year, not a payment or the archive date.
+  // Keep the existing three columns: the row's own citation sits below its year.
+  const validGrantDate = value => {
+    if (typeof value!=='string' || !/^\d{4}(?:-\d{2}-\d{2})?$/.test(value) || value.slice(0,4)==='0000') return false;
+    if (value.length===4) return true;
+    const date=new Date(value+'T00:00:00Z');
+    return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10)===value;
+  };
+  const datedRefs = refs => (Array.isArray(refs)?refs:[]).filter(ref=>
+    ref && typeof ref.url==='string' && /^https?:\/\//i.test(ref.url) && !/[\x00-\x20\x7f]/.test(ref.url) &&
+    typeof ref.publisher==='string' && ref.publisher.trim() && validGrantDate(ref.date));
+  const grantCitations = refs => citations(datedRefs(refs));
+  const grantUsable = rows => usable(rows).filter(r=>validGrantDate(r.date) && grantCitations(r.sources));
+  const grantYear = r => esc(r.year ?? r.date)+
+    `<br><small>${r.dateKind==='award year, day unknown'?'Година доделе (дан није наведен): ': 'Датум записа: '}${esc(day(r.date))}<br>Извор: ${grantCitations(r.sources)}</small>`;
+  const electionCitations = refs => [...new Set(datedRefs(refs).map(ref=>{
+    const link=cite(ref);
+    if(!link)return '';
+    const role=ref.dateKind==='archive capture'?'Архивирани извоз резултата: ':
+      ref.dateKind==='archive capture of list names'?'Архивирани запис назива листа: ':'';
+    return role+link;
+  }).filter(Boolean))].join('; ');
+  const electionUsable = rows => usable(rows).filter(r=>validGrantDate(r.date) && electionCitations(r.sources));
+  const electionLabel = r => esc(r.label ?? UNKNOWN)+
+    `<br><small>${r.dateKind==='archive capture'?'Датум архивског снимка: ':'Датум записа: '}${esc(day(r.date))}<br>Извор: ${electionCitations(r.sources)}</small>`;
+  const allSources = rows => `<p><small>Извор: ${citations(datedRefs(rows.flatMap(r=>r.sources)))}</small></p>`;
   const CELL = 'padding:.4rem .5rem;border-top:1px solid rgba(160,190,170,.4);text-align:left;vertical-align:top;overflow-wrap:break-word;';
   const table = (heads, rows) => `<table style="width:100%;border-collapse:collapse;margin:.5rem 0"><thead><tr>${heads.map(h=>`<th scope="col" style="${CELL}white-space:nowrap">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td style="${CELL}${/^[\d.,]+%?$/.test(String(c))?'white-space:nowrap':''}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   const more = (label, all, shown, draw) => draw(all.slice(0,shown)) + (all.length>shown ? `<details><summary style="cursor:pointer;padding:.6rem 0;min-height:24px">${label} (још ${num(all.length-shown)})</summary>${draw(all.slice(shown))}</details>` : '');
@@ -51,9 +76,9 @@
       const valid = s.totals?.valid, t = s.totals || {};
       const sorted = [...rows].sort((a,b)=>(b.votes||0)-(a.votes||0));
       const line = t.registered ? `<p>Уписано ${num(t.registered)} бирача, гласало ${num(t.appeared)} (${(100*t.appeared/t.registered).toFixed(1).replace('.',',')}%), на ${num(t.stations)} бирачких места. Неважећих листића: ${num(t.invalid)}.</p>` : '';
-      return line + more('Прикажи све листе', sorted, 5, part => table(['Листа','Гласови','Удео'], part.map(r=>[esc(r.label ?? UNKNOWN), num(r.votes), valid ? (100*r.votes/valid).toFixed(1).replace('.',',')+'%' : UNKNOWN]))) + allSources(rows);
+      return line + more('Прикажи све листе', sorted, 5, part => table(['Листа','Гласови','Удео'], part.map(r=>[electionLabel(r), num(r.votes), valid ? (100*r.votes/valid).toFixed(1).replace('.',',')+'%' : UNKNOWN]))) + allSources(rows);
     },
-    grants(rows) { return table(['Година','Додела','Износ, РСД'], rows.map(r=>[esc(r.year ?? r.date), num(r.count), num(r.rsd)])) + allSources(rows); },
+    grants(rows) { return table(['Година','Архивски редови','Номинални износ, РСД'], rows.map(r=>[grantYear(r), num(r.count), num(r.rsd)])) + '<p><small>Архивски редови могу да се преклапају. Број редова није број јединствених додела, а номинални збир није потврда исплате.</small></p>'; },
     offices(rows) {
       const sorted = [...rows].sort((a,b)=>Number(Boolean(a.to))-Number(Boolean(b.to)) || String(b.from||'').localeCompare(String(a.from||'')));
       return more('Прикажи све уписе', sorted, 8, part => table(['Функционер','Функција и период','Извор'], part.map(r=>[esc(r.officeholder ?? UNKNOWN),
@@ -99,7 +124,7 @@
     const e = qualified.election, g = qualified.grants, o = qualified.offices, t = e.length ? sections.election.totals || {} : {}, out = [];
     if (e.length) { const top = [...e].sort((a,b)=>(b.votes||0)-(a.votes||0))[0]; out.push(`Највише гласова 25. октобра 2026: ${esc(top.label)} (${num(top.votes)})`); }
     if (t.registered) out.push(`излазност ${(100*t.appeared/t.registered).toFixed(1).replace('.',',')}%`);
-    if (g.length) out.push(`${num(g.reduce((n,r)=>n+(r.rsd||0),0))} РСД додељено медијима на конкурсима ${esc(g[0].year)}–${esc(g[g.length-1].year)}`);
+    if (g.length) out.push(`${num(g.reduce((n,r)=>n+(r.rsd||0),0))} РСД — номинални збир архивских редова о медијским конкурсима ${esc(g[0].year)}–${esc(g[g.length-1].year)}`);
     if (o.length) out.push(`${num(o.length)} уписа јавних функција`);
     return out.length ? `<ul style="padding-left:1.2rem">${out.map(x=>`<li>${x[0].toLocaleUpperCase('sr-RS')+x.slice(1)}</li>`).join('')}</ul>` : '';
   }
@@ -111,7 +136,7 @@
     for (const [key] of SECTIONS) {
       const s = data.sections[key];
       if (!s || !['DATA','UNKNOWN'].includes(s.status) || !Array.isArray(s.rows)) throw new Error('Invalid municipal dossier section');
-      qualified[key] = s.status==='DATA' ? usable(s.rows) : [];
+      qualified[key] = s.status==='DATA' ? (key==='grants'?grantUsable(s.rows):key==='election'?electionUsable(s.rows):usable(s.rows)) : [];
     }
     const empty = SECTIONS.every(([key])=>!qualified[key].length);
     let html=`<section style="${STYLE}" aria-label="Досије општине"><h2 style="${STYLE}">${esc(data.name)}</h2>${empty?`<p><strong>0/6 одељака са доступним изворним записима.</strong> ${EMPTY_COVERAGE}</p>`:''}${summary(data.sections,qualified)}`;
@@ -121,8 +146,8 @@
       html += `<section style="${STYLE}margin:2rem 0" data-opstina-section="${key}"><h3>${heading}</h3>`;
       if (rows.length) {
         html += DRAW[key](rows, s);
-        const recipients = key==='grants' ? usable(s.recipients) : [];
-        if (recipients.length) html += `<h4>Прегледани примаоци</h4>${more('Прикажи све примаоце', recipients, 5, part => table(['Година','Прималац','Износ, РСД'], part.map(r=>[esc(r.year ?? r.date), esc(r.recipient ?? UNKNOWN), num(r.rsd)])))}${s.recipientNote?`<p><small>${esc(s.recipientNote)}</small></p>`:''}`;
+        const recipients = key==='grants' ? grantUsable(s.recipients) : [];
+        if (recipients.length) html += `<h4>Прегледани примаоци</h4>${more('Прикажи све примаоце', recipients, 5, part => table(['Година','Прималац','Износ, РСД'], part.map(r=>[grantYear(r), esc(r.recipient ?? UNKNOWN), num(r.rsd)])))}${s.recipientNote?`<p><small>${esc(s.recipientNote)}</small></p>`:''}`;
         if (s.note) html += `<p style="${STYLE}"><small>${esc(s.note)}</small></p>`;
       } else {
         const held=s.status==='DATA'&&s.rows.length;
@@ -138,7 +163,7 @@
   function renderDirectory(data) {
     if (!data || data.version!==1 || !Array.isArray(data.municipalities)) throw new Error('Invalid municipality directory');
     const seen=new Set();
-    const keys=new Map(SECTIONS);
+    const keys=new Map(SECTIONS.map(([key,label])=>[key,key==='election'?'Избори за народне посланике 2026.':label]));
     const coreKeys=['election','grants','offices','cases'];
     const groups={twoOrMore:0,one:0,none:0};
     const rows=data.municipalities.map(row=>{
@@ -153,7 +178,7 @@
       groups[coreCount>=2?'twoOrMore':coreCount===1?'one':'none']++;
       const coverage=empty
         ? `<strong>${EMPTY_COVERAGE}</strong><div>Без доступних изворних записа: ${SECTIONS.map(([key,label])=>esc(key==='election'?'Избори за народне посланике 2026.':label)).join(' · ')}</div>`
-        : row.knownSections.map(k=>esc(keys.get(k))).join(' · ');
+        : `Доступни изворни записи: ${row.knownSections.map(k=>esc(keys.get(k))).join(' · ')}${row.knownSections.length<SECTIONS.length?`<div>У овом издању без доступних изворних записа: ${SECTIONS.filter(([key])=>!row.knownSections.includes(key)).map(([key])=>esc(keys.get(key))).join(' · ')}</div>`:''}`;
       return `<li style="${STYLE}padding:.5rem 0;border-top:1px solid #aaa"><a href="#/opstina/${esc(row.code)}">${esc(row.name)}</a> · ${esc(row.code)} · ${row.knownSections.length}/6 одељака са подацима<div>${coverage}</div></li>`;
     });
     return `<section style="${STYLE}" aria-label="Досијеи општина"><h2>Досијеи општина</h2><p>${rows.length} досијеа по званичним шифрама. Број одељака показује доступне изворне записе, не потпуност података.</p><p>Покривеност четири основна одељка у задржаном пресеку (избори за народне посланике, медијски конкурси, јавне функције, предмети): најмање два: <strong>${groups.twoOrMore}</strong>; један: <strong>${groups.one}</strong>; ниједан: <strong>${groups.none}</strong>. Ово није потпуна претрага свих могућих извора.</p><ul style="${STYLE}list-style:none;padding-left:0">${rows.join('')}</ul></section>`;

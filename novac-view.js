@@ -32,6 +32,10 @@
     return p.length === 3 ? `${+p[2]}. ${+p[1]}. ${p[0]}.` : p.length === 2 ? `${+p[1]}. ${p[0]}.` : `${p[0]}.`;
   };
   const percent = (x) => `${E.digits(x * 100, 0)}%`;
+  function auditParagraph(counts, asOf) {
+    if (!counts) return '';
+    return `<p>Државна ревизорска институција има ${counts[0]} ${E.plural(counts[0], 'препоруку', 'препоруке', 'препорука')} за ово тело у својој евиденцији; по ${counts[1]} је поступљено према статусу регистра (стање ${day(asOf)}). Препорука није исто што и налаз ревизије или износ. Наведени статус није независна потврда спровођења. <a href="index.html#/revizija">Препоруке ДРИ</a></p>`;
+  }
   const address = (key, year) => `?ko=${encodeURIComponent(key)}${year ? `&god=${year}` : ''}`;
 
   function readAddress(search) {
@@ -65,6 +69,7 @@
     const doc = win.document, $ = (id) => doc.getElementById(id);
     const host = $('nv-glavno'), say = $('nv-poruka'), input = $('nv-q'), list = $('nv-predlozi'), select = $('nv-organ');
     let book = null, G = null, waiting = null, current = null, shown = [], active = -1;
+    let routeGeneration = 0;
     const json = (name) => fetch(`novac-data/${name}.json`).then((r) => { if (!r.ok) throw new Error(name); return r.json(); });
     const full = () => (waiting = waiting || Promise.all([json('dodele'), json('zapisi')]).then(([grants, extra]) => { G = E.load(book, grants, extra); return G; }).catch((e) => { waiting = null; throw e; }));
     const titles = (rows) => {
@@ -163,13 +168,15 @@
       return `<h2 id="ne-zna-se">Шта база не зна</h2><ul class="nv-gaps">${items.map((x) => `<li>${x}</li>`).join('')}</ul>`;
     }
 
-    async function showActor(a, year) {
+    async function showActor(a, year, ownsRoute) {
       say.textContent = 'Учитавање записа…';
       await full();
+      if (!ownsRoute()) return;
       const all = E.rowsOf(G, a), records = E.recordsOf(G, a), more = G.extra.more[a.n] || {};
       if (year && !E.byYear(G, all).some((y) => y[0] === year)) year = 0;
       const picked = (year ? all.filter((i) => E.yearOf(G, i) === year) : all).sort((x, y) => E.yearOf(G, y) - E.yearOf(G, x) || G.grants.a[y] - G.grants.a[x]);
       if (a.type === 'r' && picked.length) await titles(picked);
+      if (!ownsRoute()) return;
       const owners = ownersHtml(a), held = E.reach(G, a.n), graph = !/^(mb|ime|medij|opstina|pokrajinski)-/.test(a.key);
       const alias = Object.entries(book.base.alias).find(([, to]) => to === a.key);
       const profile = graph ? a.key : alias ? alias[0] : '';
@@ -178,7 +185,7 @@
       if (all.length) kinds.push(grantFlow(a, all, owners));
       if (records.some((r) => r.a)) kinds.push(recordFlows(a, records, all.length ? null : owners));
       if (!kinds.length && owners.length) kinds.push(`<div class="nv-owners alone"><h3>Власници и руководиоци у запису</h3><ul>${owners.join('')}</ul></div>`);
-      const dri = more.d ? `<p>Државна ревизорска институција има ${more.d[0]} ${E.plural(more.d[0], 'препоруку', 'препоруке', 'препорука')} за ово тело у својој евиденцији; по ${more.d[1]} је поступљено (стање ${day(G.extra.auditAsOf)}). Препорука је налаз ревизије, не износ. <a href="index.html#/revizija">Препоруке ДРИ</a></p>` : '';
+      const dri = auditParagraph(more.d, G.extra.auditAsOf);
       host.innerHTML = `<article class="nv-actor">
         <p class="nv-type">${esc(a.trader ? 'предузетник, подносилац на конкурсима' : TYPE[a.type])}${a.number ? `, матични број ${esc(a.number)}` : ''}</p>
         <h2 class="nv-name" tabindex="-1">${esc(a.name)}</h2>${a.second && a.type !== 'o' && a.second !== a.name ? `<p class="nv-muted">У Досијеу: ${esc(a.second)}</p>` : ''}
@@ -204,11 +211,13 @@
       say.textContent = '';
     }
     function drawRows() {
-      const { a, picked, year, limit } = current, box = $('nv-dodele');
+      const model = current, generation = routeGeneration;
+      const { a, picked, year, limit } = model, box = $('nv-dodele');
       const part = picked.slice(0, limit);
       box.innerHTML = `${tableHtml(`Доделе ${year ? `у ${year}. години` : 'од новијих ка старијим'}: ${E.awards(picked.length)}, ${E.exact(E.total(G, picked), 'RSD')}`, 'Година', 'Назив пројекта', part.map((i) => grantRow(a, i)).join(''))}
         ${picked.length > limit ? `<p><button type="button" data-do="more">Прикажи још (${E.digits(picked.length - limit, 0)})</button></p>` : ''}`;
-      if (part.some((i) => titleOf(i) === null)) titles(part).then(() => { if (current && current.a === a && current.year === year && current.limit === limit) drawRows(); }).catch(() => { say.textContent = 'Називи пројеката нису учитани. Остали подаци су потпуни.'; });
+      const ownsRows = () => generation === routeGeneration && current === model && current.year === year && current.limit === limit;
+      if (part.some((i) => titleOf(i) === null)) titles(part).then(() => { if (ownsRows()) drawRows(); }).catch(() => { if (ownsRows()) say.textContent = 'Називи пројеката нису учитани. Остали подаци су потпуни.'; });
     }
     async function download() {
       const { a, records } = current, rows = E.rowsOf(G, a);
@@ -232,7 +241,7 @@
     }
 
     /* ---- first page ---- */
-    async function showFront() {
+    async function showFront(ownsRoute) {
       const f = book.base.front, A = book.actors;
       const go = (n) => `<a href="${address(A[n].key)}" data-go="${esc(A[n].key)}">${esc(A[n].name)}</a>`;
       const who = (n) => (A[n].trader ? 'један предузетник' : go(n));
@@ -262,6 +271,7 @@
       select.value = '';
       current = null;
       await full();
+      if (!ownsRoute()) return;
       const place = $('nv-ugovori');
       if (!place) return;
       const line = (r, currency) => { const x = r.a.find((v) => v[2] === currency); return `<li><b>${E.exact(x[1], currency)}</b> ${esc(r.t)}<small>${[(r.p || []).map(actorLink).join(', '), (r.r || []).map(actorLink).join(', ')].filter(Boolean).join(' → ')}; ${day(r.d)}; ${esc(x[3])}. Извор: ${cite(r)}</small></li>`; };
@@ -282,19 +292,21 @@
     const describe = (a) => [a.trader ? 'предузетник' : TYPE[a.type], a.awards ? `${E.awards(a.awards)}, ${E.short(a.sum)}` : '', a.records ? `${E.entries(a.records)} друге врсте` : ''].filter(Boolean).join('; ');
 
     async function route(focus) {
-      const now = readAddress(win.location.search);
+      // Only the latest route may commit an actor, title, result status or focus.
+      const generation = ++routeGeneration, ownsRoute = () => generation === routeGeneration;
+      const now = readAddress(win.location.search || (win.DOSIJE_PREDAJA ? win.DOSIJE_PREDAJA('prati-novac.html') : ''));
       try {
         close();
         if (now.key) {
           const a = book.find(now.key);
-          if (a) { input.value = ''; await showActor(a, now.year); } else showNothing(now.key);
+          if (a) { input.value = ''; await showActor(a, now.year, ownsRoute); } else showNothing(now.key);
         } else if (now.q.trim()) {
           input.value = now.q;
           const hits = E.search(book, now.q, 30);
-          if (hits.length === 1) await showActor(hits[0], 0); else if (hits.length) showMany(now.q, hits); else showNothing(now.q);
-        } else await showFront();
-        if (focus) { const head = host.querySelector('.nv-name, h2'); host.scrollIntoView({ block: 'start' }); if (head) { head.tabIndex = -1; head.focus({ preventScroll: true }); } }
-      } catch (error) { say.textContent = 'Записи нису учитани. Провери везу и покушај поново.'; }
+          if (hits.length === 1) await showActor(hits[0], 0, ownsRoute); else if (hits.length) showMany(now.q, hits); else showNothing(now.q);
+        } else await showFront(ownsRoute);
+        if (ownsRoute() && focus) { const head = host.querySelector('.nv-name, h2'); host.scrollIntoView({ block: 'start' }); if (head) { head.tabIndex = -1; head.focus({ preventScroll: true }); } }
+      } catch (error) { if (ownsRoute()) say.textContent = 'Записи нису учитани. Провери везу и покушај поново.'; }
     }
     const go = (url, focus = true) => { win.history.pushState(null, '', url); route(focus); };
 
@@ -343,7 +355,12 @@
       }
       const act = e.target.closest('[data-do]');
       if (!act) return;
-      if (act.dataset.do === 'half') { $('nv-pola').hidden = false; act.parentElement.remove(); }
+      if (act.dataset.do === 'half') {
+        const rows = $('nv-pola');
+        rows.hidden = false;
+        act.parentElement.remove();
+        rows.querySelector('a[href]')?.focus();
+      }
       if (act.dataset.do === 'more') { current.limit += 100; drawRows(); }
       if (act.dataset.do === 'print') win.print();
       if (act.dataset.do === 'csv') download().catch(() => { say.textContent = 'Табела није направљена. Покушај поново.'; });
@@ -360,5 +377,5 @@
       return route(false);
     }).catch(() => { say.textContent = 'Записи нису учитани. Провери везу и освежи страну.'; });
   }
-  return { mount, readAddress, flow };
+  return { mount, readAddress, flow, auditParagraph };
 }));

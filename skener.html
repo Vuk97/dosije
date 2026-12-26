@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head><script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Скенер докумената: отвори уговор, одлуку, решење или фотографију папира и види шта јавни запис зна о ономе што у њему пише. Документ остаје на твом уређају.">
+  <title>Скенер докумената | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="skener-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="sc-body">
+  <a class="sc-skip" href="#sc-nalaz">Пређи на налаз</a>
+  <header class="sc-bar"><a class="sc-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html" aria-current="page">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html" aria-current="page"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sc">
+    <p class="sc-kicker">Папир уз јавни запис</p>
+    <h1>Скенер докумената</h1>
+    <p class="sc-safe"><b>Документ остаје на твом уређају.</b> Чита се само у овом прегледачу. Не шаље се нигде, не чува се и није део адресе ове стране.</p>
+    <p class="sc-lead">Отвори уговор, одлуку о додели, решење, пресуду, одговор органа или страну буџета. Видећеш шта јавни запис зна о ономе што у документу пише, шта вреди проверити и коме да се обратиш.</p>
+    <form id="sc-forma" class="sc-form">
+      <div id="sc-spusti" class="sc-drop">
+        <label class="sc-main" for="sc-dat">Отвори документ</label>
+        <input id="sc-dat" class="sc-file" type="file" multiple accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,image/*">
+        <label class="sc-second" for="sc-kamera">Сликај папир</label>
+        <input id="sc-kamera" class="sc-file" type="file" accept="image/*" capture="environment">
+        <p class="sc-muted">PDF, Word (DOCX), обичан текст или слике страна. Можеш и да превучеш датотеку овде.</p>
+      </div>
+      <details class="sc-paste"><summary>Или налепи текст</summary>
+        <label for="sc-tekst">Текст документа, ћирилицом или латиницом</label>
+        <textarea id="sc-tekst" rows="7" spellcheck="false" autocomplete="off"></textarea>
+        <button type="submit">Прочитај текст</button>
+      </details>
+      <p class="sc-ex"><button type="button" id="sc-primer">Пробај на измишљеном уговору</button></p>
+    </form>
+    <p id="sc-poruka" class="sc-message" role="status" aria-live="polite"></p>
+    <section id="sc-pitanje" class="sc-ask" tabindex="-1" aria-label="Читање са слике" hidden></section>
+    <section id="sc-nalaz" tabindex="-1" aria-label="Налаз" hidden></section>
+    <section class="sc-notes" aria-labelledby="sc-pravila">
+      <h2 id="sc-pravila">Како чита и шта не зна</h2>
+      <ul>
+        <li>Чита по правилима, без вештачке интелигенције и без сервера. Зато може да прескочи нешто или да погрешно споји речи. Уз сваки налаз стоји место у документу, па провери сам.</li>
+        <li>„Вреди проверити“ су питања о рачуну и датумима. Уз свако стоји и обично објашњење. Документ без питања није тиме оверен као исправан.</li>
+        <li>Исто име није иста особа ни иста фирма. Најсигурније је поклапање по броју.</li>
+        <li>Помињање у запису, функција или улога у предмету није доказ кривице ни одговорности.</li>
+        <li>Слика мора да буде оштра, равна и осветљена. Са мутне слике страна не прави провере. И са добре слике нека цифра може да буде погрешна.</li>
+        <li>ЈМБГ, бројеви рачуна и личних исправа су сакривени тачкама. Ако је папир лоше сликан, неки број може да промакне, па прегледај извештај пре него што га некоме даш.</li>
+      </ul>
+    </section>
+    <noscript><p>За ову страну је потребан JavaScript. Претрага записа је на <a href="index.html">почетној страни</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="vlast-engine.js"></script>
+  <script src="rentgen-engine.js"></script>
+  <script src="novac-engine.js"></script>
+  <script src="skener-engine.js"></script>
+  <script src="skener-view.js"></script>
+</body>
+</html>

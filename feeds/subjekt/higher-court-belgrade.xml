@@ -3,12 +3,82 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml</id>
  <title>Досије: Виши суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/higher-court-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/fac52d63</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Виши суд у Београду продужио је притвор Кричку и још двоје окривљених најдуже 30 дана, због могућности да понове дело,…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/882513fd</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/d8a0f18e</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Објављено је да је Више јавно тужилаштво у Београду поднело оптужни предлог против троје полицијских руководилаца. За К…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-24. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/96334ce8</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Виши суд у Београду укинуо је Басти притвор уз јемство, наводе Нова и N1. Не сме да напусти Србију и јавља се полицији сваког пр…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/ddc1af09</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Више јавно тужилаштво у Београду предложило је суду да Басти одреди притвор до 30 дана, због опасности од бекства и утицаја на с…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/94a5626a</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: МУП је саопштио хапшење Радета Басте и још седам особа, преноси Танјуг. Одређено им је задржавање до 48 сати. Баста се сумњичи з…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-11. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/b89aa43d</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Кричак је ухапшен по налогу Вишег јавног тужилаштва у Београду, због сумње на злоупотребу положаја и злостављање и муче…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-01. Извор: Newsmax Balkans.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/513c10ff</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: У ресторану на Сењаку у Београду убијен је један човек, наводе Mondo и Нова. Оптужбе у овом предмету односе се на посту…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-05-12. Извор: Mondo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/e8efd24c</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Почетак периода за који тужилаштво сумња да је Баста, као директор „Београдских електрана“, донео десет одлука о донацијама без…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-11-27. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/5aa77552</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: N1 и Mondo у насловима пишу да Шапић остаје градоначелник „упркос оптужници”, а у тексту и да се сумњичи. Саопштење тужилаштва о оптужници ниј…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-24. Извор: N1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/13381b58</id>
   <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Трећи основни суд у Београду одбио је предлог тужилаштва да се Шапићу одреди притвор до 30 дана. Брани се са слободе, уз забрану прилажења све…</title>
@@ -287,76 +357,6 @@
   <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/3b87ad4a</id>
-  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-а: Sud utvrdio da je prijavio bitno drugačiju imovinu od one koju je kupio u Trstu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/aleksandar-sapic-spor-birn-sud-vila-trst/" />
-  <summary type="text">Датум: 2026-11-21. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/38037575</id>
-  <title>Чланак у архиви: Nemačka Generacija Z organizuje proteste po uzoru na srpske studente</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462084/nemacka-generacija-z-organizuje-proteste-po-uzoru-na-srpske-studente" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/3674d3fa</id>
-  <title>Чланак у архиви: Košta: Radujem se skorom sastanku sa Čupićem u Briselu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462037/kosta-radujem-se-skorom-sastanku-sa-cupicem-u-briselu" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/2a9120b6</id>
-  <title>Чланак у архиви: Popović imenovan za koordinatora borbe protiv "stranog mešanja u izbore" u pokretu Jedinstvene Rusije</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462038/popovic-imenovan-za-koordinatora-borbe-protiv-stranog-mesanja-u-izbore-u-pokretu-jedinstvene-rusije" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/218e65ad</id>
-  <title>Чланак у архиви: Šapić izgubio spor protiv BIRN-a zbog teksta o vili u Trstu, mora da plati i troškove suđenja</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462104/sapic-izgubio-spor-protiv-birn-a-zbog-teksta-o-vili-u-trstu-mora-da-plati-i-troskove-sudjenja" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/166248bf</id>
-  <title>Чланак у архиви: Šapićev advokat optužio tužioca da radi po diktatu pokreta Kreni-promeni</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462116/sapicev-advokat-optuzio-tuzioca-da-radi-po-diktatu-pokreta-kreni-promeni" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/14af6a74</id>
-  <title>Чланак у архиви: Lepa vest za početak dana: U Novom Sadu rođene 24 bebe</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462034/lepa-vest-za-pocetak-dana-u-novom-sadu-rodjene-24-bebe" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/14a4dd9f</id>
-  <title>Чланак у архиви: Brat Dine Vučinić dobio otkaz na Novosadskom sajmu, bez zvaničnog objašnjenja zašto</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/novi-sad/vesti/462086/brat-dine-vucinic-dobio-otkaz-na-novosadskom-sajmu-bez-zvanicnog-objasnjenja-zasto" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/103bf976</id>
-  <title>Чланак у архиви: Štimac: Blizu smo dogovora o vladi, poslanici Studentske liste kontrolisaće izvršnu vlast</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462047/stimac-blizu-smo-dogovora-o-vladi-poslanici-studentske-liste-kontrolisace-izvrsnu-vlast" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/0fe68db3</id>
-  <title>Чланак у архиви: Sutra ponovljeni izbori za nacionalne savete manjina na pet biračkih mesta u Subotici i Bujanovcu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462080/sutra-ponovljeni-izbori-za-nacionalne-savete-manjina-na-pet-birackih-mesta-u-subotici-i-bujanovcu" />
   <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
  </entry>
 </feed>

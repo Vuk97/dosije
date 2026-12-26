@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head><script src="../../izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Нађи особу, предмет, установу или општину у отвореним подацима Досијеа, прочитај шта пише и са ког извора и сачувај записе.">
+  <title>Преглед отворених података | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../skener-view.css">
+  <style>
+.op-form{display:grid;grid-template-columns:1fr minmax(11rem,15rem);gap:.8rem;margin:1rem 0}
+.op-form label{display:block;font-weight:700}
+.op-form input,.op-form select{box-sizing:border-box;width:100%;min-height:48px;margin-top:.25rem;padding:.4rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink);font:inherit}
+.op-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.6rem 0}
+.sc button:disabled{opacity:.5;cursor:default}
+.op-list{margin:.4rem 0;padding:0;list-style:none}
+.op-list>li{padding:.7rem 0;border-top:1px solid var(--thin)}
+.op-list p{margin:.15rem 0}
+.op-title{font:700 1.12rem/1.35 Georgia,serif}
+.op-links{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.1rem;margin-top:.4rem}
+.op-links label{display:inline-flex;align-items:center;gap:.5rem;min-height:44px}
+.op-links input{width:1.3rem;height:1.3rem;accent-color:var(--gold)}
+.op-box{margin:1rem 0;padding:.3rem 1rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.op-box h2{margin-top:.7rem}
+.op-src{margin:.2rem 0 .6rem;padding-left:1.3rem}
+.op-src li{margin:.4rem 0}
+#record-preview:focus-visible{outline:none}
+@media(max-width:36rem){.op-form{grid-template-columns:1fr}}
+  </style>
+  <link rel="stylesheet" href="../../alati-nav.css">
+</head>
+<body class="sc-body">
+  <a class="sc-skip" href="#query">Пређи на претрагу</a>
+  <header class="sc-bar"><a class="sc-brand" href="../../index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="../../index.html">Почетна</a><a href="../../pitaj.html">Питај</a><a href="../../sudnica.html">Судница</a><a href="../../skener.html">Скенер докумената</a><a href="../../dodatak.html">Досије уз вест</a><a href="../../film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="../../pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="../../sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="../../prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="../../vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="../../posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="../../lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="../../dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="../../skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="../../rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="../../nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="../../trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="../../sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="../../film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="../../novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="../../prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="../../sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="../../dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sc">
+    <p class="sc-kicker">Отворени подаци</p>
+    <h1>Нађи запис и сачувај га</h1>
+    <p class="sc-lead">Сви објављени записи Досијеа о људима, предметима, установама, фирмама и општинама. Отвори запис и види шта у њему пише и са ког извора, или га преузми као фајл за своје истраживање.</p>
+    <p id="edition" class="sc-muted" role="status">Учитавање списка записа…</p>
+    <div class="op-form">
+      <label for="query">Име или назив<input id="query" type="search" autocomplete="off" disabled></label>
+      <label for="kind">Врста записа<select id="kind" disabled><option value="all">Све врсте</option><option value="osoba">Људи</option><option value="predmet">Предмети</option><option value="subjekt">Установе и фирме</option><option value="opstina">Општине и градови</option></select></label>
+    </div>
+    <section id="record-preview" class="op-box" aria-label="Отворен запис" tabindex="-1" hidden>
+      <p class="op-row"><button id="close-preview" type="button">Затвори запис</button></p>
+      <p id="preview-status" class="sc-muted" role="status" aria-live="polite"></p>
+      <div id="preview-content"></div>
+    </section>
+    <p id="results-status" role="status" aria-live="polite"></p>
+    <ul id="results" class="op-list" aria-label="Нађени записи"></ul>
+    <div class="op-row" role="group" aria-label="Листање"><button id="previous" type="button" disabled>Претходна страна</button><span id="page-number"></span><button id="next" type="button" disabled>Следећа страна</button></div>
+    <section aria-labelledby="op-izbor" class="op-box">
+      <h2 id="op-izbor">Сачувај изабране записе</h2>
+      <p id="selection-count" role="status" tabindex="-1">Ниједан запис није изабран.</p>
+      <details id="selection-review" hidden>
+        <summary>Прегледај или уклони изабране записе</summary>
+        <ul id="selection-list" class="op-list" aria-label="Изабрани записи"></ul>
+      </details>
+      <div class="op-row"><button id="select-page" type="button" disabled>Изабери све са ове стране</button><button id="clear-selection" type="button" disabled>Поништи избор</button><button id="prepare-export" type="button" disabled>Припреми фајл</button></div>
+      <p id="export-status" role="status" aria-live="polite"></p>
+      <p class="op-row"><a id="download-data" class="sc-link" hidden download>Преузми записе</a> <a id="download-receipt" class="sc-link" hidden download>Преузми потврду о садржају</a></p>
+      <p class="sc-muted">Избор остаје док тражиш и листаш. Један запис се чува као JSON, више њих као NDJSON, по један запис у реду. Потврда служи за проверу да фајл нико није мењао.</p>
+    </section>
+    <noscript><p>За претрагу је потребан JavaScript. <a href="indeks.json">Отвори цео списак записа (JSON).</a></p></noscript>
+    <section class="sc-notes" aria-labelledby="op-pravila">
+      <h2 id="op-pravila">Шта треба знати</h2>
+      <ul>
+        <li>Запис, навод или веза нису доказ кривице. Ниво уз навод каже колико је потврђен, а извор је испод њега.</li>
+        <li>Исто име није иста особа. Претрага пореди само имена и називе, не спаја људе.</li>
+        <li>Ако нечега нема, то значи само да није забележено овде.</li>
+        <li>Оно што упишеш остаје у твом прегледачу. Страна извора се отвара тек кад кликнеш на њу.</li>
+      </ul>
+      <p>О подацима: <a href="../../index.html#/podaci">страна Отворени подаци</a>. За оне који праве програме: <a href="README.html">упутство и лиценца</a> и <a href="indeks.json">цео списак (JSON)</a>.</p>
+    </section>
+  </main>
+  <script src="../../pismo.js"></script>
+  <script type="module" src="catalog.mjs"></script>
+</body>
+</html>

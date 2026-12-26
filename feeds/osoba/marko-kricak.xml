@@ -3,12 +3,47 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/marko-kricak.xml</id>
  <title>Досије: Марко Кричак</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/marko-kricak.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/marko-kricak" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/fac52d63</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Виши суд у Београду продужио је притвор Кричку и још двоје окривљених најдуже 30 дана, због могућности да понове дело,…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/3f11a631</id>
+  <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: У одвојеном предмету о истрази убиства на Сењаку Виши суд у Београду продужио је Кричку притвор најдуже 30 дана, наводи Време.…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/government-garage-abuse-investigation-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/d8a0f18e</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Објављено је да је Више јавно тужилаштво у Београду поднело оптужни предлог против троје полицијских руководилаца. За К…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-24. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/b89aa43d</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Кричак је ухапшен по налогу Вишег јавног тужилаштва у Београду, због сумње на злоупотребу положаја и злостављање и муче…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-01. Извор: Newsmax Balkans.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/513c10ff</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: У ресторану на Сењаку у Београду убијен је један човек, наводе Mondo и Нова. Оптужбе у овом предмету односе се на посту…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-05-12. Извор: Mondo.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/marko-kricak/aeafa219</id>
   <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: Објављено је да је Први основни суд у Београду продужио притвор за 30 дана за девет припадника МУП-а, наводи Глас јавности.</title>

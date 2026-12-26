@@ -68,7 +68,7 @@
       `<ul class="sk-list">${d.funkcije.map(f => `<li><b>${esc(f.oznaka)}</b> ${esc(f.tekst)}<ul>${f.ko.map(k => `<li>${esc(k.ime)}: ${esc(k.funkcija)}, ${esc(k.period)} ${refs(k.br)}</li>`).join('')}</ul></li>`).join('')}</ul>` +
       (d.bezPerioda.length ? `<h3>Забележене функције без утврђеног периода</h3><ul class="sk-list">${d.bezPerioda.map(x => item(x, live, `${esc(x.ime)}: ${esc(stop(x.funkcija))} <small>${esc(x.period)}${x.provera ? `; ${esc(x.provera)}` : ''}</small> ${refs(x.br)}`, x.funkcija)).join('')}</ul>` : ''), TIME_NOTE) : '';
     const open = block('neznamo', 'Шта не знамо', d.neznamo.length ? `<ul class="sk-list">${d.neznamo.map(x => item(x, live, `<b>${a(x.url, x.ime)}</b>: ${esc(x.tekst)}${x.na ? ` <small>(стање на дан ${esc(x.na)})</small>` : ''} ${refs(x.br)}`, x.ime)).join('')}</ul>` : '<p>За овај избор нема забележених отворених питања. Додајте предмет да бисте их видели.</p>');
-    const biblio = block('izvori', 'Извори', `<ol class="sk-izvori">${d.izvori.map(x => `<li id="izvor-${x.n}" tabindex="-1">${x.izdavac ? `${esc(x.izdavac)}. ` : ''}${a(x.url, x.naslov)}. ${x.datum ? esc(C.parseDate(x.datum)?.o || x.datum) : 'Датум објаве није наведен.'}${x.provereno ? ` Проверено ${esc(C.parseDate(x.provereno)?.o || x.provereno)}` : ''} <span class="sk-url">${esc(x.url)}</span></li>`).join('')}</ol>`);
+    const biblio = block('izvori', 'Извори', `<ol class="sk-izvori">${d.izvori.map(x => `<li id="izvor-${x.n}" tabindex="-1">${x.izdavac ? `${esc(x.izdavac)}. ` : ''}${a(x.url, x.naslov)}. ${x.datum ? esc(C.parseDate(x.datum)?.o || x.datum) : 'Датум објаве није наведен.'}${x.provereno ? ` Проверено ${esc(C.parseDate(x.provereno)?.o || x.provereno)}` : ''} <span class="sk-url">${esc(x.url)}</span>${x.sourceId ? ` <span class="sk-source-id">ID записа извора: <code>${esc(x.sourceId)}</code></span>` : ''}</li>`).join('')}</ol>`);
     return `<article class="sk-doc">${head}${subjects}${time}${ties}${held}${open}${biblio}</article>`;
   }
 
@@ -106,7 +106,7 @@
     out.push('', '## Шта не знамо', '');
     if (!d.neznamo.length) out.push('За овај избор нема забележених отворених питања.');
     for (const x of d.neznamo) out.push(...mdItem(`${mdLink(x.url, x.ime)}: ${md(x.tekst)}${x.na ? ` (стање на дан ${md(x.na)})` : ''}${mdRefs(x.br)}`, x));
-    out.push('', '## Извори', '', ...d.izvori.map(x => `[^${x.n}]: ${x.izdavac ? `${md(x.izdavac)}. ` : ''}${mdLink(x.url, x.naslov)}. ${x.datum ? md(C.parseDate(x.datum)?.o || x.datum) : 'Датум објаве није наведен.'}${x.provereno ? ` Проверено ${md(C.parseDate(x.provereno)?.o || x.provereno)}` : ''}`), '');
+    out.push('', '## Извори', '', ...d.izvori.map(x => `[^${x.n}]: ${x.izdavac ? `${md(x.izdavac)}. ` : ''}${mdLink(x.url, x.naslov)}. ${x.datum ? md(C.parseDate(x.datum)?.o || x.datum) : 'Датум објаве није наведен.'}${x.provereno ? ` Проверено ${md(C.parseDate(x.provereno)?.o || x.provereno)}` : ''}${x.sourceId ? ` · ID записа извора: ${md(x.sourceId)}` : ''}`), '');
     return out.join('\n').replace(/\n{3,}/g, '\n\n');
   }
 

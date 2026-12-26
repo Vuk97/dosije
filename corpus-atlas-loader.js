@@ -10,12 +10,14 @@ function routeValue(hash){
     if(hash===route)return defaults;
     if(!params.getAll('view').includes('korpus-mapa')&&!new URLSearchParams(raw.split('?',1)[0]).getAll('view').includes('korpus-mapa')&&!hash.startsWith(route+'&'))return 0;
     if(!hash.startsWith(route+'&')||hash.length>320||/[?#]/.test(raw)||raw.split('&').some(part=>!part.includes('=')||part.startsWith('=')))return -1;
-    const keys=[...params.keys()], axis=params.get('axis'),q=params.get('q'),page=params.get('page');
-    if(keys.some(k=>!['view','axis','q','page'].includes(k)||params.getAll(k).length!==1)||
+    const keys=[...params.keys()], axis=params.get('axis'),q=params.get('q'),page=params.get('page'),theme=params.get('theme'),outlet=params.get('outlet');
+    if(keys.some(k=>!['view','axis','q','page','theme','outlet'].includes(k)||params.getAll(k).length!==1)||
        axis!==null&&!['theme','outlet','year','resources','publisher','date','topic','coverage'].includes(axis)||q!==null&&(q.length>96||/[\u0000-\u001f\u007f-\u009f]/.test(q))||
        page!==null&&!/^[1-9][0-9]{0,4}$/.test(page))return -1;
     if(axis==='coverage'&&(q!==null&&!/^[a-z0-9][a-z0-9_-]{0,119}$/.test(q)||page!==null&&page!=='1'))return -1;
-    return {axis:axis||'theme',q:q||'',page:page===null?1:Number(page)};
+    if((theme!==null||outlet!==null)&&(axis!=='outlet'||!theme||!outlet||
+       !/^[a-z0-9][a-z0-9_-]{0,119}$/.test(theme)||!/^[a-z0-9][a-z0-9_-]{0,119}$/.test(outlet)))return -1;
+    return {axis:axis||'theme',q:q||'',page:page===null?1:Number(page),...(theme!==null?{theme,outlet}:{})};
 }
 const parse=hash=>{const result=routeValue(hash);return result&&typeof result==='object'?result:null;};
 const classify=hash=>{const result=routeValue(hash);return typeof result==='object'?1:result;};
@@ -41,7 +43,7 @@ function load(){
       if(sum!==pin)throw Error('atlas data integrity');
       return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
     })();
-  promise=Promise.all([asset('script',{src:'scene-corpus-atlas.js',integrity:'sha256-K0oO2LBGGfDO9og8ABCGgCiLOn3T54Gjw+OJQlbPS2w='}),asset('link',{rel:'stylesheet',href:'scene-corpus-atlas.css',integrity:'sha256-DwuWxGhZ1pTDcjf644e8iB9cqW4Mgu8DDuMFpPmR0IQ='}),data])
+  promise=Promise.all([asset('script',{src:'scene-corpus-atlas.js',integrity:'sha256-ePcFdYUMs54J2oQwv03mh5lCg52MEijtOGNXKN/365A='}),asset('link',{rel:'stylesheet',href:'scene-corpus-atlas.css',integrity:'sha256-DwuWxGhZ1pTDcjf644e8iB9cqW4Mgu8DDuMFpPmR0IQ='}),data])
     .then(([, ,value])=>{if(w.DOSIJE_CORPUS_ATLAS?.route!==route)throw Error('atlas module');return value;});
   return promise;
 }

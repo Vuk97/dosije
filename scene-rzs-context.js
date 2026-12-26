@@ -1,12 +1,15 @@
 (function(root){'use strict';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Retrieval variant only: preserve source labels and exact series identity.
+const CYR=Object.freeze(Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш').map((c,i)=>[c,['a','b','v','g','d','đ','e','ž','z','i','j','k','l','lj','m','n','nj','o','p','r','s','t','ć','u','f','h','c','č','dž','š'][i]])));
+const folded=value=>Array.from(value.normalize('NFC').toLocaleLowerCase('sr'),c=>CYR[c]??c).join('').replace(/đ/g,'dj').normalize('NFD').replace(/[\u0301\u030c]/g,'');
 const finite=x=>typeof x==='number'&&Number.isFinite(x),fmt=x=>finite(x)?String(x):'непознато';
 function render({data=root.DOSIJE_RZS_DATA,hash=root.location?.hash||''}={}){
  if(data?.schema!=='dosije.rzs-native-annual-series.v1')return '';
  if(data.territoryScope!=='RS national'||data.periodScope!=='Annual as declared mes=00'||data.noHierarchySummation!==true||data.sepaCorrelationComputed!==false||data.automaticCaseEdgesAdded!==0||!Array.isArray(data.datasets))return '<p role="status">RZS приказ је задржан: обухват није разрешен.</p>';
  const params=new URLSearchParams(hash.split('?').slice(1).join('?')),id=params.get('rzs-dataset')||'',term=params.get('rzs-query')||'',seriesId=params.get('rzs-series')||'';
  const valid=['rzs-dataset','rzs-query','rzs-series'].every(k=>params.getAll(k).length<=1),datasets=data.datasets.filter(d=>data.datasets.filter(x=>x.datasetId===d.datasetId).length===1),d=valid?datasets.find(d=>d.datasetId===id):null;
- const normalize=x=>String(x).normalize('NFKC').toLowerCase(),series=Array.isArray(d?.series)?d.series:[],label=s=>Object.entries(s.labels||{}).map(([k,v])=>k+': '+v).join(' · '),identity=s=>JSON.stringify(s.seriesKey),matches=series.filter(s=>normalize(label(s)+' '+identity(s)).includes(normalize(term))),selected=valid?series.filter(s=>identity(s)===seriesId):[];
+ const normalize=x=>String(x).normalize('NFKC').toLowerCase(),series=Array.isArray(d?.series)?d.series:[],label=s=>Object.entries(s.labels||{}).map(([k,v])=>k+': '+v).join(' · '),identity=s=>JSON.stringify(s.seriesKey),variant=folded(term),matches=series.filter(s=>normalize(label(s)+' '+identity(s)).includes(normalize(term))||(variant&&Object.values(s.labels||{}).some(v=>typeof v==='string'&&folded(v).includes(variant)))),selected=valid?series.filter(s=>identity(s)===seriesId):[];
  const option=(v,t,current)=>'<option value="'+esc(v)+'"'+(v===current?' selected':'')+'>'+esc(t)+'</option>';
  const form='<form data-rzs-filter><label>Скуп RZS <select name="dataset">'+option('','Изаберите скуп',id)+datasets.map(d=>option(d.datasetId,d.title+' · '+d.datasetId,id)).join('')+'</select></label><label>Претрага изворних категорија <input name="query" value="'+esc(term)+'"></label><button type="submit">Пронађи серије</button></form>';
  let body='';

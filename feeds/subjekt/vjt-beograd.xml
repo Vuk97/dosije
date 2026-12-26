@@ -3,24 +3,122 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/vjt-beograd.xml</id>
  <title>Досије: Више јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vjt-beograd.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vjt-beograd" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/fac52d63</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Виши суд у Београду продужио је притвор Кричку и још двоје окривљених најдуже 30 дана, због могућности да понове дело,…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/882513fd</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/80bce41e</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених саслушана су и негирала су дело. Треће основно јавно тужилаштво предложило је суду да…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-25. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/d8a0f18e</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Објављено је да је Више јавно тужилаштво у Београду поднело оптужни предлог против троје полицијских руководилаца. За К…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-24. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/96334ce8</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Виши суд у Београду укинуо је Басти притвор уз јемство, наводе Нова и N1. Не сме да напусти Србију и јавља се полицији сваког пр…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/ddc1af09</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Више јавно тужилаштво у Београду предложило је суду да Басти одреди притвор до 30 дана, због опасности од бекства и утицаја на с…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/94a5626a</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: МУП је саопштио хапшење Радета Басте и још седам особа, преноси Танјуг. Одређено им је задржавање до 48 сати. Баста се сумњичи з…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-11. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/b89aa43d</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Кричак је ухапшен по налогу Вишег јавног тужилаштва у Београду, због сумње на злоупотребу положаја и злостављање и муче…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-01. Извор: Newsmax Balkans.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/513c10ff</id>
+  <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: У ресторану на Сењаку у Београду убијен је један човек, наводе Mondo и Нова. Оптужбе у овом предмету односе се на посту…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/senjak-police-officials-abuse-of-office-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-05-12. Извор: Mondo.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/e8efd24c</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Почетак периода за који тужилаштво сумња да је Баста, као директор „Београдских електрана“, донео десет одлука о донацијама без…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-11-27. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/7ea6ed1a</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених треба да буду изведена пред тужиоца, навела је компанија у саопштењу које преноси Вре…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/5aa77552</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: N1 и Mondo у насловима пишу да Шапић остаје градоначелник „упркос оптужници”, а у тексту и да се сумњичи. Саопштење тужилаштва о оптужници ниј…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-24. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/d410f454</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Апелационо тужилаштво наложило је да се предлози за изузеће одбаце и предмет врати Трећем ОЈТ-у, објавила…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/15603a14</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Више јавно тужилаштво у Београду усвојило је захтев браниоца једног осумњиченог за изузеће свих тужилаца…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-04. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/c20b1433</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Задржавање до 48 сати одређено је и трећем осумњиченом, који се вратио у земљу и јавио надлежнима. Компан…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=7" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=9" />
   <summary type="text">Датум: 2026-12-24. Извор: Б92.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/628f3f7a</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Треће основно јавно тужилаштво у Београду одредило је задржавање до 48 сати за два одговорна лица из две…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=6" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=8" />
   <summary type="text">Датум: 2026-12-23. Извор: РТВ, према Танјугу.</summary>
  </entry>
  <entry>
@@ -260,103 +358,5 @@
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://www.telegraf.rs/vesti/hronika/4437143-bacena-bomba-na-lokal-u-brace-jerkovic-kamere-snimile-napadaca" />
   <summary type="text">Датум: 2026-11-21. Извор: telegraf-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/6ffa8e8f</id>
-  <title>Чланак у архиви: VJT se neće žaliti na presudu Višeg suda kojom je obustavljen postupak protiv devetoro studenata</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/prenosimo/vjt-se-nece-zaliti-na-presudu-viseg-suda-kojom-je-obustavljen-postupak-protiv-devetoro-studenata" />
-  <summary type="text">Датум: 2026-11-21. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/648d1cfb</id>
-  <title>Чланак у архиви: Presuda: Šapić izgubio spor protiv BIRN-а, navodi novinara tačni</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/visi-sud-odbio-tuzbu-sapic-birn-vila-trst/" />
-  <summary type="text">Датум: 2026-11-21. Извор: birn-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/e7a7ac52</id>
-  <title>Чланак у архиви: Шапић под лупом тужилаштва: Пријава због имовине, оптужен и за напад на одборницу</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.politika.rs/scc/clanak/804606/sapic-pod-lupom-tuzilastva-prijava-zbog-imovine-optuzen-i-za-napad-na-odbornicu" />
-  <summary type="text">Датум: 2026-11-20. Извор: politika-newspaper.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/e675f114</id>
-  <title>Чланак у архиви: VJT: Agencija krivičnu prijavu protiv Šapića podnela još 2025, postupa Treće tužilaštvo u Beogradu</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/vjt-agencija-krivicnu-prijavu-protiv-sapica-podnela-jos-2025-postupa-trece-tuzilastvo-u-beogradu/" />
-  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/e36189bb</id>
-  <title>Чланак у архиви: Zastrašujuća mreža otkrivena u susjednoj zemlji: Spašeno devetero djece, uhapšeno šest predatora</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.ba/regija/zastrasujuca-mreza-otkrivena-u-susjednoj-zemlji-spaseno-devetero-djece-uhapseno-sest-predatora/" />
-  <summary type="text">Датум: 2026-11-20. Извор: n1-bih.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/c372933f</id>
-  <title>Чланак у архиви: Doneta presuda za ubistvo Noe Milivojev (18): Evo na koliko godina je osuđen Ognjen</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.alo.rs/hronika/crna-hronika/17063136/doneta-presuda-za-ubistvo-noe-milivojev-18-evo-na-koliko-godina-je-osudjen-ognjen-.html" />
-  <summary type="text">Датум: 2026-11-20. Извор: alo-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/b0b64e6f</id>
-  <title>Чланак у архиви: Tužilaštvo najavilo žalbu na presudu za ubistvo Noe Milivojev: Dabetić osuđen na 14 godina zatvora</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/tuzilastvo-najavilo-zalbu-na-presudu-za-ubistvo-noe-milivojev-dabetic-osuden-na-14-godina-zatvora" />
-  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/9b5f9b41</id>
-  <title>Чланак у архиви: Četrnaest godina zatvora za ubistvo transrodne osobe: Tužilaštvo najavilo žalbu, udruženje kritikuje presudu</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/prenosimo/cetrnaest-godina-zatvora-za-ubistvo-transrodne-osobe-tuzilastvo-najavilo-zalbu-udruzenje-kritikuje-presudu" />
-  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/8cc10d18</id>
-  <title>Чланак у архиви: "Pada zavesa poslednjeg čina drame odlazećeg režima": Kraj postupka VJT protiv studenata uhapšenih nakon vidovdanskog protesta</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/pada-zavesa-poslenjeg-cina-drame-odlazeceg-rezima-kraj-postupka-vjt-protiv-studenata-uhapsenih-na-vidovdan/" />
-  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/82d69826</id>
-  <title>Чланак у архиви: Formiran predmet protiv tužioca Gorana Ilića po prijavi Nenada Stefanovića</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/130004/krivicna-prijava-protiv-gorana-ilica-stigla-u-tuzilastvo-za-organizovani-kriminal" />
-  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/79743075</id>
-  <title>Чланак у архиви: Šestoro uhapšenih u međunarodnoj akciji protiv seksualnog zlostavljanja dece</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://insajder.net/prenosimo/sestoro-uhapsenih-u-medunarodnoj-akciji-protiv-seksualnog-zlostavljanja-dece" />
-  <summary type="text">Датум: 2026-11-20. Извор: insajder-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/78176622</id>
-  <title>Чланак у архиви: Stefanović najavio žalbu i zahtev za veću kaznu Ognjenu Dabetiću</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.nin.rs/drustvo/vesti/129953/tuzilastvo-nezadovoljno-presudom-za-ubistvo-trazi-vecu-kaznu-za-ognjena-dabetica" />
-  <summary type="text">Датум: 2026-11-20. Извор: nin-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/70dac977</id>
-  <title>Чланак у архиви: Izrečena presuda za ubistvo Noe Milivojev: Dabetić osuđen na 14 godina zatvora</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://una.rs/vesti/crna-hronika/izrecena-presuda-za-ubistvo-noe-milivojev-dabetic-osuden-na-14-godina-zatvora" />
-  <summary type="text">Датум: 2026-11-20. Извор: una-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-beograd/66dae3e9</id>
-  <title>Чланак у архиви: Viši sud osudio muškarca zbog ubistva transrodne devojke na 14 godina zatvora, tužilaštvo najavilo žalbu</title>
-  <updated>2026-11-20T00:00:00Z</updated>
-  <link rel="alternate" href="https://n1info.rs/vesti/visi-sud-osudio-muskarca-zbog-ubistva-transrodne-devojke-na-14-godina-zatvora-tuzilastvo-najavilo-zalbu/" />
-  <summary type="text">Датум: 2026-11-20. Извор: n1-serbia.</summary>
  </entry>
 </feed>

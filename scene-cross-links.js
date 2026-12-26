@@ -34,6 +34,7 @@
   const list = (items, empty, render) => items.length ? `<div class="cross-links-list">${items.slice(0, 3).map(render).join('')}${items.length > 3 ? `<details><summary>Још записа (${items.length - 3})</summary>${items.slice(3).map(render).join('')}</details>` : ''}</div>` : `<p class="cross-links-empty">${empty}</p>`;
 
   const corpusContexts = new Map();
+  let corpusGeneration = 0;
   const corpusNotice = 'Кандидати из локалног индекса, нису прегледани. Поклапање имена није потврда идентитета, учешћа у предмету или одговорности. За особе се користе вишеречна имена, а извори су издвојени пасуси чланака и проверена PDF тела.';
   const compatibleCorpus = (data, corpus) => corpus?.schemaVersion === 1 && ['SOURCE_PARAGRAPH_RECHECK', 'SOURCE_CONTENT_RECHECK'].includes(corpus.method) && corpus.dataRevision === data?.meta?.revision;
   const corpusRoute = entity => `#/${entity.type === 'person' ? 'osoba' : 'subjekt'}/${encodeURIComponent(entity.id)}`;
@@ -68,9 +69,9 @@
     if (!compatibleCorpus(data, corpus)) return '<section class="corpus-candidates"><h3>Документи за проверу</h3><p>Индекс припада другом извозу података и није приказан.</p></section>';
     const key = overview ? 'overview' : 'actor';
     const ids = overview ? Object.keys(corpus.documents).sort((a,b) => (corpus.documents[b].publishedAt || '').localeCompare(corpus.documents[a].publishedAt || '')) : corpus.byActor[entityId] || [];
-    const context = {ids, corpus, data, actorId:entityId, entities:new Map(data.entities.map(entity => [entity.id,entity])), cases:new Map(data.cases.map(row => [row.id,row])), limit:overview ? 10 : 3, query:''};
+    const context = {ids, corpus, data, actorId:entityId, generation:++corpusGeneration, entities:new Map(data.entities.map(entity => [entity.id,entity])), cases:new Map(data.cases.map(row => [row.id,row])), limit:overview ? 10 : 3, query:''};
     corpusContexts.set(key, context);
-    return `<section class="corpus-candidates" data-corpus-context="${key}" aria-label="Документи кандидати за преглед"><header><span>ЛОКАЛНИ КОРПУС / ЗА ПРОВЕРУ</span><h3>${overview ? 'Сачувани документи и кандидати' : 'Документи за проверу имена'} <span>${ids.length}</span></h3><p>${corpusNotice}</p></header>
+    return `<section class="corpus-candidates" data-corpus-context="${key}" data-corpus-generation="${context.generation}" aria-label="Документи кандидати за преглед"><header><span>ЛОКАЛНИ КОРПУС / ЗА ПРОВЕРУ</span><h3>${overview ? 'Сачувани документи и кандидати' : 'Документи за проверу имена'} <span>${ids.length}</span></h3><p>${corpusNotice}</p></header>
       ${overview ? `<p>${corpus.stats.indexedBodies} различитих тела · ${corpus.stats.sourceRecords} изворних записа. Кандидати су нађени у ${corpus.stats.bodiesWithArticleCandidates} тела са пасусима чланака${corpus.stats.bodiesWithPdfCandidates ? ` и ${corpus.stats.bodiesWithPdfCandidates} PDF тела` : ''}; остали нису потврда одсуства помена. Претрага обухвата изворне URL-ове и профиле кандидате, без објаве текста чланака.</p><label class="corpus-search">Претражи кандидате<input type="search" data-corpus-search placeholder="Име или извор" autocomplete="off"></label>` : '<p>Број означава документе кандидате, а не утврђена помињања ове особе или субјекта.</p>'}
       <div data-corpus-results>${corpusResults(context)}</div><p class="corpus-limit">${overview ? 'Ниједан кандидат није аутоматски додат у главни граф.' : '<a href="#/istrazivanje">Сви документи на истраживачком столу →</a>'} Потребни су провера идентитета, тачан пасус и независна оцена извора.</p></section>`;
   }
@@ -87,17 +88,27 @@
     const button = event.target.closest('[data-corpus-more]');
     if (!button) return;
     const section = button.closest('[data-corpus-context]'), context = corpusContexts.get(section?.dataset.corpusContext);
-    if (!context) return;
-    const shown = section.querySelectorAll('.corpus-candidate').length;
-    context.limit += 10;
-    section.querySelector('[data-corpus-results]').innerHTML = corpusResults(context);
-    section.querySelectorAll('.corpus-candidate')[shown]?.querySelector('h4')?.setAttribute('tabindex','-1');
-    section.querySelectorAll('.corpus-candidate')[shown]?.querySelector('h4')?.focus();
+    if (!context || section.dataset.corpusGeneration !== String(context.generation)) return;
+    const results = section.querySelector('[data-corpus-results]');
+    const list = results?.querySelector('.cross-links-list'), count = results?.querySelector('.corpus-result-count');
+    if (!list || !count) return;
+    const rows = corpusRows(context), shown = list.querySelectorAll('.corpus-candidate').length;
+    if (shown !== Math.min(context.limit, rows.length) || shown >= rows.length) return;
+    const limit = context.limit + 10, end = Math.min(limit, rows.length);
+    // Append only the newly revealed cards; keep open evidence disclosures,
+    // links, and the exact existing DOM nodes for the preceding candidates.
+    list.insertAdjacentHTML('beforeend', rows.slice(shown, end).map(id => corpusCard(context.corpus.documents[id], context)).join(''));
+    context.limit = limit;
+    count.textContent = `${rows.length} кандидата за преглед. Приказано ${end}.`;
+    if (end === rows.length) button.remove();
+    const heading = list.querySelectorAll('.corpus-candidate')[shown]?.querySelector('h4');
+    heading?.setAttribute('tabindex','-1');
+    heading?.focus();
   });
   document.addEventListener('input', event => {
     if (!event.target.matches('[data-corpus-search]')) return;
     const section = event.target.closest('[data-corpus-context]'), context = corpusContexts.get(section?.dataset.corpusContext);
-    if (!context) return;
+    if (!context || section.dataset.corpusGeneration !== String(context.generation)) return;
     context.query = event.target.value;
     context.limit = 10;
     section.querySelector('[data-corpus-results]').innerHTML = corpusResults(context);

@@ -29,8 +29,8 @@
   const YEARS = /(?:\d+|годину|две|три|четири|пет|шест|седам|осам|девет|десет)\s*(?:година|године|годину|месец[аи]?)\s+(?:затвор|робиј|кућн)|казн[а-яђјљњћџ]+ од (?:по )?\d+ (?:година|године|месец)|на \d+ (?:година|године|месец)|новчан[а-я]+ казн/i;
   const DEAD = /погину|страдал|усмрти|жрт|премину/i;
   const NUMBER = /\d|једн|двоје|двојиц|троје|тројиц|четвор|петор|шестор|седмор|десет|људи/i;
-  const PAY = /^(koliko|otis\w*|spisk\w*|kolik\w*|kost\w*|cen[aeu]|plac\w*|plati\w*|dao|dala|dali|dalo|dat[aoi]?|daje|daju|dobi\w*|dobij\w*|uze|uzeo|uzel[aio]|potros\w*|trosk\w*|novac\w*|novc\w*|par[aeu]|dinar\w*|evr\w*|dolar\w*|milion\w*|milijard\w*|iznos\w*|vred\w*|prodat\w*|prodal\w*|kuplj\w*|kupil\w*|stet\w*|dugu\w*|dug|zaduz\w*|kredit\w*|zaj\w*|pozajm\w*|drzav\w*|srbij\w*|srpsk\w*|ukupno|ukupn\w*|izgradnj\w*|ugovor\w*|od|za|javn\w*|budzet\w*|zarad\w*|para|pare|opstin\w*|gradov\w*|mora|treba)$/;
-  const MONEY_ASK = /\b(kosta\w*|kostal\w*|cen[aeu]|plac\w*|plati\w*|novac|novca|par[aeu]|dinara|evra|milion\w*|vred[ein]\w*|prodat\w*|kupljen\w*|stet[aeu]|kredit\w*|zajam|zajm\w*|potros\w*|iznos\w*|dobi\w*|uze[ol]\w*|uzela|dal[aio]|dao)\b/;
+  const PAY = /^(koliko|otis\w*|spisk\w*|kolik\w*|kost\w*|cen[aeu]|plac\w*|plati\w*|dao|dala|dali|dalo|dat[aoi]?|daje|daju|dobi\w*|dobij\w*|uze|uzeo|uzel[aio]|potros\w*|trosk\w*|novac\w*|novc\w*|par[aeu]|dinar\w*|evr\w*|dolar\w*|milion\w*|milijard\w*|podsticaj\w*|subvencij\w*|isplacen\w*|iznos\w*|vred\w*|prodat\w*|prodal\w*|kuplj\w*|kupil\w*|stet\w*|dugu\w*|dug|zaduz\w*|kredit\w*|zaj\w*|pozajm\w*|drzav\w*|srbij\w*|srpsk\w*|ukupno|ukupn\w*|izgradnj\w*|ugovor\w*|od|za|javn\w*|budzet\w*|zarad\w*|para|pare|opstin\w*|gradov\w*|mora|treba)$/;
+  const MONEY_ASK = /\b(podsticaj\w*|subvencij\w*|donacij\w*|kosta\w*|kostal\w*|cen[aeu]|plac\w*|plati\w*|novac|novca|par[aeu]|dinara|evra|milion\w*|vred[ein]\w*|prodat\w*|kupljen\w*|stet[aeu]|kredit\w*|zajam|zajm\w*|potros\w*|iznos\w*|dobi\w*|uze[ol]\w*|uzela|dal[aio]|dao)\b/;
   const GENERIC = /^(afer\w*|slucaj\w*|predmet\w*|skandal\w*|sta|sto|ima|imaju|novo|novosti|novost\w*|desav\w*|dogadj\w*|zbiv\w*|vezan\w*|vezi|grad\w{0,2}|opstin\w*|kakv\w*|koj[aeiu]|kojih|sve|svi|na|sajtu|o|u|iz|za|sa|se|je|su|ko|reci|mi|daj|spisak|lista|najnovij\w*|korupcij\w*|podac\w*|podatk\w*|info|informacij\w*|zna|interesuje|zanima|me|bilo|postoje|tu|jos)$/;
   const OWN = /^(drzi|iza|stoji|vlasni\w*|suvlasni\w*|gazd\w*|vlasnistv\w*|poseduj\w*|posedov\w*|cij[iaeu]|cijem|cijoj)$/;
   const FIRM = /^(firm\w*|kompanij\w*|preduzec\w*|televizij\w*|tv|novin\w*|medij\w*|stvarn\w*|prav[iaou]|zapravo|sve|sada|trenutn\w*|danas|list|lista|portal\w*|tabloid\w*)$/;
@@ -146,17 +146,20 @@
         const rows = await find(t, (l) => (people ? DEAD : word).test(l.text) && NUMBER.test(l.text.replace(/\d{1,2}\. (?:јануар|фебруар|март|април|мај|јун|јул|август|септембар|октобар|новембар|децембар)[а-я]* ?\d{0,4}/g, '')), hint, {summary: false, state: held}), last = newest(rows);
         return last ? told(s, 'dogadjaji', last, rows, {how: 'Последња тачка у запису која наводи број', note: held ? CARE : ''}) : null;
       }
-      const rows = await find(t, (l) => MONEY.test(l.text), hint);
+      // the sum must be told about that very firm or body: a case in which it only appears says nothing about its money
+      const key1 = t.e && t.e.kind !== 'p' && !t.c ? [...t.e.n, ...t.e.aliases.flat()].filter((w) => w.length > 3 && !x.isPlace(w)) : null, about1 = (l) => !key1 || !key1.length || words(`${l.text} ${l.c.title}`).some((w) => key1.some((k) => sameWord(k, w)));
+      const rows = (await find(t, (l) => MONEY.test(l.text), hint)).filter(about1);
       if (!rows.length && t.c && /\bdobi\w*\b/.test(text)) {      // „колико је добио": in a criminal case that is the sentence
         const years = await find(t, (l) => YEARS.test(l.text), hint), last = newest(years) || years[0];
         if (last) return told(s, 'krivica', last, years, {note: `Стање предмета: ${last.c.status.replace(/[.\s]+$/, '')}. ${CARE}`, how: 'Реченица из записа која помиње висину казне'});
       }
-      if (!rows.length) return t.c ? silentRecord(s, 'novac', t.c, `Запис о предмету „${t.c.title}" не наводи износ.`) : null;
+      if (!rows.length) return t.c ? silentRecord(s, 'novac', t.c, `У запису о предмету „${t.c.title}" нисам нашао износ.`) : null;
       if (!t.c && t.e && t.e.kind === 'p' && rows.length && new Set(rows.map((r) => r.c.id)).size > 1) return null;      // sums from several cases of one person must not read as money that person got
       const kind = SUMS.find((v) => s.t.some((w) => v.ask.test(w.w)));
       rows.forEach((r) => { if ((r.text.match(/\d[\d.,]*\s*(?:хиљад|милион|милијард)/g) || []).length > 1) r.fit += 1; if (!r.d) r.fit += 0.5; });      // a sentence that tells both sums says more
       if (kind) rows.forEach((r) => { r.kind = kind.told.test(r.text); r.fit += (r.kind ? 1.5 : 0) - (kind.not && kind.not.test(r.text) ? 2 : 0); });
-      if (kind && kind.must && !rows.some((r) => r.kind)) return t.c ? silentRecord(s, 'novac', t.c, `Запис о предмету „${t.c.title}" не наводи износ ${kind.name}. Други износи из записа су испод.`, {records: rows.slice(0, 8).map((r) => r.rec), total: Math.min(8, rows.length)}) : null;
+      if (kind && kind.must && !rows.some((r) => r.kind)) return t.c ? silentRecord(s, 'novac', t.c, `У запису о предмету „${t.c.title}" нисам нашао износ ${kind.name}. Други износи из записа су испод.`, {records: rows.slice(0, 8).map((r) => r.rec), total: Math.min(8, rows.length)}) : null;
+      if (/\bdugu(je|ju)\b|\bkoliko (\w+ ){0,3}dug\b/.test(text)) { const n = newest(rows.filter((r) => /дуг/i.test(r.text))); if (n) n.fit += 3; }
       const best = top(rows), cases = new Set(rows.map((r) => r.c.id)).size;
       return told(s, 'novac', best, rows.sort((a, b) => b.fit - a.fit || a.order - b.order), {note: rows.length > 1 ? `У запису има још ${count(rows.length - 1, 'реченица', 'реченице', 'реченица')} са износима; стоје у делу „Цео одговор".` : '', how: `Износ је преписан из записа; у ${cases > 1 ? 'тим предметима' : 'том предмету'} износи стоје у ${count(rows.length, 'реченици', 'реченице', 'реченица')}`, gaps: ['Износи из различитих тачака нису сабирани и могу да значе различите ствари: процену, понуду, уговор или исплату.']});
     }
@@ -175,13 +178,16 @@
       // „убијен" in a line about a verdict is not the day of the murder
       const right = COURT.test(act.tok.w) || /^(potpis|raski|ukin|ponist|obustav|uhaps|uapsen|hapsen|priv|pritvor|pusten|oslob|poce|krenul|zapoc|objav|usvoj|donet|stecaj|sankcij)/.test(act.tok.w) ? rows : rows.filter((r) => !COURT.test(flat(split(r.text)[0])));
       const lone = t.c || (t.list && t.list.length === 1 && t.list[0]);
-      if (!right.length) return lone ? only(s, lone, `Датум који тражите (${x.quoted([act.tok])}) није издвојен у запису.`) : null;
+      if (!right.length) return lone ? only(s, lone, `Датум који тражите (${x.quoted([act.tok])}) нисам нашао у запису.`) : null;
       rows.splice(0, rows.length, ...right);
       if (t.e && t.e.kind === 'p' && !t.c) { const near = rows.filter((r) => close(t.e, act.told, r.text)); if (near.length) rows.splice(0, rows.length, ...near); }
       // a collapse or a death is told by one of the first points of its case, or opens the line; a line that only mentions it later is not its day
       const once = /^(srus|pal|pao|pad|rusen|urus|poginu|umr|strada|nastrada|preminu|ubij|ubi|eksplo|zapal)/.test(act.tok.w);
-      const max = Math.max(...rows.map((r) => r.fit)), fit = rows.filter((r) => r.fit === max && !r.ahead), best = fit[0] || rows[0];
-      if (once && best.order > 1 && !words(best.text).slice(0, 8).some((w) => act.told.test(w))) return only(s, best.c, `Датум који тражите (${x.quoted([act.tok])}) није издвојен у запису.`);
+      // the same words may stand for two events years apart: without a year in the question the later one leads and the older is mentioned
+      const news = once ? rows.filter((r) => r.d.length === 8 && !r.ahead && /погину|усмрт|повређен|срушил|експлоз|експлодир|избил|пожар/i.test(r.text) && words(r.text).slice(0, 12).some((w) => act.told.test(w))) : [], fresh = news.filter((r) => +r.d.slice(0, 4) - +news[0].d.slice(0, 4) > 1), older = fresh.length && !/\b(19|20)\d\d\b|\b(prv\w* put|ranij\w*|stara|star\w* eksploz\w*)\b/.test(text) ? news[0] : null;
+      if (older) s.notes.push(`Истим речима записан је и ранији догађај, ${showDate(older.d)}`);
+      const max = Math.max(...rows.map((r) => r.fit)), fit = rows.filter((r) => r.fit === max && !r.ahead), best = older ? fresh[0] : fit[0] || rows[0];
+      if (once && best.order > 1 && !words(best.text).slice(0, 8).some((w) => act.told.test(w))) return only(s, best.c, `Датум који тражите (${x.quoted([act.tok])}) нисам нашао у запису.`);
       // „кад су купљени и пошто": the second half of the question gets its own line
       const also = async () => {
         if (!/\b(posto|koliko|cen[aeu]|par[ae])\b/.test(text)) return '';
@@ -190,7 +196,7 @@
         return m && m.status === 'odgovor' ? `Износ по запису: ${m.lead}` : '';
       };
       if (new Set(rows.map((r) => r.c.id)).size > 1 && t.e) s.notes.push('Иста радња стоји у више предмета са тим именом; испод су све тачке.');
-      return told(s, 'dogadjaji', best, rows, {how: `Прва тачка у запису која помиње ту радњу${rows.length > 1 ? `; таквих је ${rows.length}` : ''}`, note: await also(), gaps: rows.length > 1 ? [`У запису је ${count(rows.length, 'тачка', 'тачке', 'тачака')} о истој радњи, од ${showDate(rows[0].d)} до ${showDate(rows[rows.length - 1].d)}. Наведена је она која највише одговара питању.`] : []});
+      return told(s, 'dogadjaji', best, rows, {how: `Прва тачка у запису која помиње ту радњу${rows.length > 1 ? `; таквих је ${rows.length}` : ''}`, note: [older ? `Истим речима записан је и ранији догађај: ${dated(older)}` : '', await also()].filter(Boolean).join(' '), gaps: rows.length > 1 ? [`У запису је ${count(rows.length, 'тачка', 'тачке', 'тачака')} о истој радњи, од ${showDate(rows[0].d)} до ${showDate(rows[rows.length - 1].d)}. Наведена је она која највише одговара питању.`] : []});
     }
     const CHARGE = /сумњ|сумњич|терети|терете|за дело|за дела/i;
     async function withCharge(r) {
@@ -207,7 +213,7 @@
       const t = await topic(s, list, 'krivica');
       if (!t) return null;
       if (t.ask) return t.ask;
-      const both = await find(t, (l) => REASON.test(l.text) && act.told.test(flat(l.text)), list);
+      const held1 = text.search(/\b(u pritvor|pritvor|zatvor)/), other1 = text.search(/\b(istrag|uhaps|hapsen|optuz|osumnj|sud)/), ground = (l) => !(held1 >= 0 && (other1 < 0 || held1 < other1)) && /притвор\S*.{0,90}(због|опасност|могућност|бојазн)/i.test(l.text), both = await find(t, (l) => REASON.test(l.text) && !ground(l) && act.told.test(flat(l.text)), list);
       const held = /^(uhaps|uapsen|hapsen|priv|pritvor|optuz|osumnj|sudi|sude)/.test(tok.w);
       const one = t.e && t.e.kind === 'p' && !t.c ? t.e : null;
       if (one) {
@@ -219,11 +225,11 @@
           // the summary tells the arrest in one sentence and the suspicion in the next: both are quoted together
           if (caught && !charge.length) for (const r of acts.filter((v) => !v.d && taken(v))) { const line = await withCharge(r); if (line) { charge.push(line); break; } }
           const rows = charge.length ? charge : caught ? dated.filter(taken) : dated, best = rows.filter((r) => REASON.test(r.text)).pop() || rows[rows.length - 1] || (caught ? null : acts[0]);
-        return best ? told(s, 'krivica', best, acts, {note: CARE, how: 'Реченица из записа која говори о том поступку према тој особи'}) : acts.length || (t.list && t.list.length === 1) ? only(s, acts.length ? acts[0].c : t.list[0], 'Разлог није издвојен у једној реченици записа.') : null;
+        return best ? told(s, 'krivica', best, acts, {note: CARE, how: 'Реченица из записа која говори о том поступку према тој особи'}) : acts.length || (t.list && t.list.length === 1) ? only(s, acts.length ? acts[0].c : t.list[0], 'Разлог нисам нашао у запису.') : null;
       }
       if (t.c && /^(uhaps|uapsen|hapsen|hapsil|priv)/.test(tok.w)) for (const r of (await lines(t.c)).sum.filter((v) => /uhaps|hapsen|priveden/.test(flat(v.text)))) { const line = await withCharge(Object.assign(r, {fit: 0})); if (line) return told(s, 'krivica', line, [line, ...both], {note: CARE, how: 'Реченице из записа о хапшењу и о сумњи, како их наводе извори'}); }
-      const rows = both.length ? both : held && (await find(t, (l) => act.told.test(flat(l.text)), list)).length ? await find(t, (l) => REASON.test(l.text), list) : [];
-      if (!rows.length) return t.c ? only(s, t.c, 'Разлог није издвојен у једној реченици записа.') : null;
+      const rows = both.length ? both : held && (await find(t, (l) => act.told.test(flat(l.text)), list)).length ? await find(t, (l) => REASON.test(l.text) && !ground(l), list) : [];
+      if (!rows.length) return t.c ? only(s, t.c, 'Разлог нисам нашао у запису.') : null;
       return told(s, 'krivica', top(rows), rows, {note: CARE, how: 'Реченица из записа која наводи разлог поступка, како га наводе извори'});
     }
     /* „Да ли је Вучевић у затвору", „Вучићевић притвор": the last decision on custody of that person in the record, with its day. */
@@ -528,6 +534,9 @@
       const last = e.n[e.n.length - 1], rest = s.t.filter((t) => t !== tok), join = (list) => list.map((t) => t.raw).join(' ');
       if (rest.some((t) => same(t.w, last))) return x.again(join(rest), s.picks);
       const q = s.t.map((t) => (t === tok ? e.name : t.raw)).join(' ');
+      // another word of the question stands in that person's own record („брус"): the reviewed list of nicknames and the record point to one person
+      const near = rest.filter((t) => t.w.length > 3 && !CHARGES.test(t.w) && !STOP.has(t.w) && (words(e.role).some((w) => sameWord(t.w, w)) || x.casesOf(e).some((c) => [...c.vocab, ...c.wide].some((w) => sameWord(t.w, w)))));
+      if (near.length) { const a = await x.settleAll([...s.t.filter((t) => t !== tok && !near.includes(t)).map((t) => t.raw), e.name].join(' '), s.picks); if (a.status === 'odgovor') { const intro = `Надимак ${x.quoted([tok])} није у записима; прочитан је као ${e.name}, јер и реч ${x.quoted(near)} стоји у том запису.`; return Object.assign(a, {q: s.q, lead: `${intro} ${a.lead || a.sentence}`, sentence: `${intro} ${a.sentence}`}); } }
       return x.answer(s, 'ko-je', 'izbor', `Надимак ${x.quoted([tok])} није у записима. Мислите ли на ову особу?`, {options: [{text: e.name, hint: e.role, pick: {}, q}]});
     }
     /* Programmes and promises of candidates are not in the record, and the site recommends nobody. */
@@ -544,8 +553,9 @@
       const title = led ? [] : s.t.filter((t) => /^direktor/.test(t.w));
       const find1 = (list) => (list.length < (led ? 1 : 2) || list.some((t) => /^\d/.test(t.w)) ? [] : x.entities().filter((e) => e.kind === 'p' && !/^mp-/.test(e.id) && (past || !/бивш/i.test(e.role.split(/[;,]/)[0])) && (!led || /^(Генерални |В\. ?д\. |Вршилац дужности )?(директор|председни|начелни|гувернер|управни)/i.test(e.role)) && list.every((t) => words(e.role).some((w) => sameWord(t.w, w)))));
       let list = [...title, ...own], hit = find1(list);
-      if (!hit.length) { list = [...title, ...own.flatMap((t) => named(t.w) || [t])]; hit = find1(list); }
+      if (!hit.length) { list = [...title, ...own.flatMap((t) => (named(t.w) || [t]).filter((v) => !/^tuzilastv/.test(v.w) || !own.some((u) => /^tuzila[cs]|^tuzioc/.test(u.w))))]; hit = find1(list); }
       // the holder of the post, not somebody who works in it: the description opens with exactly these words
+      if (/\bglavn/.test(text)) hit = hit.filter((e) => /главн/i.test(e.role));      // „главни тужилац" is not any prosecutor
       const exact = hit.filter((e) => words(e.role.split(/[;,.]/)[0]).every((w) => STOP.has(w) || /^(glavn\w*|javn\w*|generaln\w*|bivs\w*|republik\w*|srbij\w*)$/.test(w) || list.some((t) => sameWord(t.w, w))));
       const opens = hit.filter((e) => { const w = words(e.role).slice(0, list.length + 1); return list.every((t) => w.some((v) => sameWord(t.w, v))); });
       if (exact.length) hit = exact; else if (opens.length) hit = opens;
@@ -578,6 +588,8 @@
       if (/\bgde (je|radi)\b/.test(text) && s.t.length < 8) {
         const sub = copy(s, s.t.filter((t) => !/^(gde|je|radi|sad|sada|danas|trenutno|e|a|ovaj|onaj|taj)$/.test(t.w))), f = x.findActors(sub, {people: true, others: false});
         if (f.length === 1 && f[0].ents.length === 1 && !f[0].partial && !sub.t.some((t) => !t.used && !STOP.has(t.w))) return x.first(`funkcije ${f[0].ents[0].name}`, picks);
+        // „где ради Јовановић": the verb, not the dative of the name Раде; several people with that name are offered as a choice
+        if (/\bgde radi\b/.test(text) && f.length === 1) return x.first(`ko je ${sub.t.map((t) => t.w).join(' ')}`, picks);
       }
       for (const kind of [programme, twoOutlets, unknown, howLong, before, officeWhen, owner, money, ahead, when, why, custody, people, builder, whoDid, tie, news, town]) {
         const a = await kind(Object.assign(copy(s), {how: [], notes: []}), text);
@@ -642,10 +654,10 @@
       a.records = a.records.filter((r) => !VOTED.test(r.text)); a.total = a.records.length;
       const SIDE = /сумња|осумњич|оптуж|окривљ|осуђен|терет|пријав|истра|притвор|ухапш|потерниц/i, party = list.filter((c) => SIDE.test(roleOf(c, e))), first = (party.length ? party : list)[0];
       const ended = (by ? list : mineOf(e)).filter((c) => c.outcome === 'CONVICTED_FINAL'), told2 = rows.filter((l) => party.includes(l.c) && !/поднео|поднела|подносилац|тужилац|судија|бранилац|оштећен|сведок/i.test(roleOf(l.c, e)) && FINAL_WORD.test(l.text) && /осу|казн|пресуд/i.test(l.text) && !/неправ|(није|нису|није била|није био|нису биле) прав|помилова/i.test(l.text)), fin = newest(told2);
-      const step = party.length ? newest(rows.filter((l) => l.c === first && PROCEEDING.test(l.text))) || newest(rows.filter((l) => l.c === first)) : null;
+      const {ev: dated1, body: body1} = await lines(first), last1 = party.length ? x.lastStep(first, body1, e.i).step : null, step = last1 ? dated1.find((l) => l.text === last1[1] && l.d === String(last1[0])) || null : null;
       const verdict = ended.length ? `у предмету „${ended[0].title}" уписана је правноснажна осуда, а улога у њему је: ${roleOf(ended[0], e)}` : fin ? `запис помиње правноснажну одлуку, ${dated(fin).replace(/[.\s]+$/, '')}` : `${by ? 'у том предмету' : 'у предметима на сајту'} правноснажна осуда није уписана`;
       const now = ended[0] === first ? `Стање предмета: ${trim(first.status)}` : `Улога у предмету „${first.title}": ${roleOf(first, e)}. Стање: ${trim(first.status)}`;
-      const lead = `${intro || ''}${e.name}: ${verdict}. ${now}.${step && step !== fin ? ` Последњи корак у запису, ${dated(step).replace(/[.\s]+$/, '')}.` : ''}${party.length ? '' : ' Поступци којих нема на сајту овде се не виде.'} ${ONLY_FINAL}`;
+      const lead = `${intro || ''}${e.name}: ${verdict}. ${now}.${step && step !== fin ? ` Последњи запис о поступку, ${dated(step).replace(/[.\s]+$/, '')}.` : ''}${party.length ? '' : ' Поступци којих нема на сајту овде се не виде.'} ${ONLY_FINAL}`;
       const more = party.filter((c) => c !== first).slice(0, 3);
       return done(Object.assign(a, {lead, sentence: `Сајт не утврђује кривицу; то чини само правноснажна пресуда. ${lead.replace(` ${ONLY_FINAL}`, '')}`, note: 'Сајт не утврђује кривицу. Улога у предмету може бити и сведок, оштећени или орган.', context: more.length ? `Други предмети: ${more.map((c) => `„${c.title}": ${trim(c.status)}`).join('. ')}.` : '',
         records: [...(fin ? [fin.rec] : []), ...(step && step !== fin ? [step.rec] : []), ...a.records.slice().sort((p, q) => (q.text.startsWith(first.title) ? 1 : 0) - (p.text.startsWith(first.title) ? 1 : 0))], total: (a.total || a.records.length) + (step ? 1 : 0) + (fin && fin !== step ? 1 : 0),
@@ -702,7 +714,7 @@
       for (const c of list) { const L = await lines(c), mine = [...L.ev.filter((l) => !l.ahead), ...L.sum].filter((l) => names1(w.e, l.text)); rows.push(...mine.filter((l) => YEARS.test(l.text) && /осу|казн|пресу/i.test(l.text) && !/траж|предлож|запрећен/i.test(l.text))); left.push(...mine.filter((l) => /изашао|изашла|пуштен|на слободи|отпушт|условни отпуст|условно отпу|издржа/i.test(l.text))); }
       if (!rows.length) { const a = await proceedings(s, w.e, odd, 'Запис не наводи казну затвора за ту особу. Ево шта запис има. '); a.status = 'nema'; return a; }
       const byDay = rows.slice().sort((p, q) => (FINAL_WORD.test(q.text) ? 1 : 0) - (FINAL_WORD.test(p.text) ? 1 : 0) || (q.d ? 1 : 0) - (p.d ? 1 : 0) || (lo(p.d || 0) < lo(q.d || 0) ? 1 : -1)), best = byDay[0], next = byDay.find((l) => l.c !== best.c), out = newest(left);
-      const tail = !free ? '' : out ? ` О изласку у запису: ${dated(out)}` : ' Да ли је на слободи, запис не каже.';
+      const tail = !free ? '' : out ? ` О изласку у запису: ${dated(out)}` : ' Да ли је на слободи, у запису нисам нашао.';
       const a = told(copy(s), 'krivica', best, byDay, {lead: `${dated(best)}${next ? ` У другом предмету, ${dated(next)}` : ''}${tail}`, note: `${FINAL_WORD.test(best.text) ? '' : 'Реченица не каже да је казна правноснажна. '}${ONLY_FINAL}`, gaps: free && !out ? ['Други део питања, о изласку на слободу, нема одговор у запису.'] : []});
       if (odd.length) { a.status = 'pregled'; a.gaps = [`Из питања нису узете у обзир речи: ${x.quoted(odd)}.`, ...a.gaps]; }
       if (free && out) a.records = [out.rec, ...a.records];
@@ -736,7 +748,7 @@
       for (const c of near.slice(0, 12)) { const L = await lines(c), all = [...L.ev.filter((l) => !l.ahead), ...L.sum], deals = all.filter((l) => DEAL.test(l.text)); if (!deals.length) continue; rows.push({c, deals, paid: all.filter((l) => MONEY.test(l.text) && (DEAL.test(l.text) || /цен|понуд|вредност/i.test(l.text)) && !/кредит|зајам/i.test(l.text)), n: holds(c) + (DEAL.test(c.title) ? 3 : 0) + core.filter((t) => !lead1.includes(t) && [...c.vocab, ...c.wide].some((v) => sameWord(t.w, v))).length + (deals.some((l) => MONEY.test(l.text)) ? 1 : 0)}); }
       rows.sort((a, b) => b.n - a.n); const top1 = rows[0]; if (!top1 || top1.n < 4 || rows[1] && rows[1].n >= top1.n) return null;
       const who = top1.deals.filter((l) => /купац|купи|преузе|преузи|стек|стиче|потписа|изабра/i.test(l.text) && !/неуспе|вратила|вратио/i.test(l.text)), buyer = newest(who.filter((l) => l !== top1.paid[0])) || who[0] || (top1.paid.length ? null : top1.deals[0]), price = top1.paid.slice().sort((a, b) => (b.d ? 1 : 0) - (a.d ? 1 : 0))[0];
-      const lead = price ? `${buyer && buyer !== price ? `${dated(buyer)} ` : ''}${dated(price)}` : `${dated(buyer)} Износ запис не наводи.`;
+      const lead = price ? `${buyer && buyer !== price ? `${dated(buyer)} ` : ''}${dated(price)}` : `${dated(buyer)} Износ нисам нашао у запису.`;
       return done(told(copy(s), 'novac', price || buyer, [...top1.paid, ...top1.deals], {lead: `${lead} (предмет „${top1.c.title}".)`, how: 'Од више предмета са тим именом само је овај о промени власника', note: 'Износ је онај из записа; не мора бити укупна цена.'}));
     }
     /* „Шта се променило после 25. октобра 2026": the offices that changed hands since that day, and what the record says is not done yet. */
@@ -779,7 +791,8 @@
       // a bare surname of several people, and a case that carries the first name of one of them: the reader chooses
       if (c && !Object.keys(picks || {}).length) for (const f of spans) if (f.surname && f.ents.length > 1) { const inside = f.ents.filter((e) => c.people.some(([n]) => n === e.i)), first = inside.length === 1 && inside[0].n[0]; if (first && f.ents.some((e) => e !== inside[0] && mineOf(e).length > mineOf(inside[0]).length) && words(c.title).some((w) => same(w, first)) && !s.t.some((t) => same(t.w, first))) return x.choosePerson(copy(s), 'lice', f, f.ents, 'predmeti-aktera'); }
       const at = new Set(spans.flatMap((f) => f.span.map((t) => t.at))), told1 = [a.lead, a.sentence, a.context, c && c.title, ...a.records.slice(0, 6).map((r) => `${r.text} ${r.note || ''} ${r.level || ''}`)].join(' '), have = [...new Set(words(told1))], line = have.join(' ');
-      const covered = (t) => have.some((v) => sameWord(t.w, v) || t.w.length > 5 && v.slice(0, 5) === t.w.slice(0, 5)) || [...ACTS, ...CLAIMS].some(([re, told3]) => re.test(t.w) && told3.test(line)) || c && [...c.vocab, ...c.proper].some((v) => sameWord(t.w, v));
+      const PAIRS = [[/^podrz/, /^podrs?k|^podrz/], [/^napa[ol]|^napad/, /^napad/], [/^kupi|^kupuj/, /^kup/], [/^uda(ri|ra)/, /^udar/], [/^pre(ti|tio|tila)/, /^pretnj/], [/^pomaga|^pomog/, /^pomo[cg]/], [/^potpisa/, /^potpis/]];      // the verb of the question, the noun of the record
+      const covered = (t) => PAIRS.some(([ask1, told0]) => ask1.test(t.w) && have.some((v) => told0.test(v))) || have.some((v) => sameWord(t.w, v) || t.w.length > 5 && v.slice(0, 5) === t.w.slice(0, 5)) || [...ACTS, ...CLAIMS].some(([re, told3]) => re.test(t.w) && told3.test(line)) || c && [...c.vocab, ...c.proper].some((v) => sameWord(t.w, v));
       const carry = s.t.filter((t) => !at.has(t.at) && t.w.length > 2 && !STOP.has(t.w) && !FILLER.test(t.w) && !NICK[t.w] && !TALKED.test(t.w) && !CHARGES.test(t.w) && !GUILTY.test(t.w) && !x.isName(t.w) && !x.isTitle(t.w) && !x.isMonth(t.w) && !/^\d/.test(t.w) && !INTENTS.some(([, re]) => re.test(t.w)) && !/^(postoj\w*|nesto|po?dignut\w*)$/.test(t.w) && !(a.type === 'krivica' && actOf([t])));
       const lost = carry.filter((t) => !covered(t)), accused = spans.length > 0 && lost.some((t) => CLAIMS.some(([re]) => re.test(t.w)) && !(c && carry.length - lost.length > 1));
       if (!lost.length || !accused && !(YESNO.test(text) && lost.length > carry.length - lost.length)) return a;
@@ -1055,8 +1068,13 @@
       return null;
     }
 
+    const INSULT = /\b(lopov\w*|kradljiv\w*|bitang\w*|budal\w*|idiot\w*|kreten\w*|dzukel\w*|gad|gadov\w*|djubre\w*|kriminalac|kriminalc\w*|izdajni\w*|mafijas\w*|prevarant\w*|lazov\w*|korumpiran\w*|najkorumpiran\w*|ludak\w*|glup\w*|djubra\w*|ustas\w*|fasist\w*)\b/;
     async function offers(question, a) {
       const s = x.start(question, {}), list = s.t.filter((t) => !STOP.has(t.w) && t.w.length > 2), out = [];
+      // an opinion, an insult or „како да…" is about nobody in particular: a case or a person underneath would read as the answer to it.
+      // Only what the question itself names, and only when it asks what will happen, may stand there.
+      const loose = a.uputstvo || a.type === 'procena' && !/\b(hoce|ce|cemo|bice|kad)\b/.test(s.t.map((t) => t.w).join(' ')) || /^(privatno|savet)$/.test(a.type) || a.type === 'nejasno' && /^(a |e )?(kako|gde|kome) (da|mogu|mozemo|se|cu|bih|prijav\w*)\b/.test(words(question).join(' ')) || INSULT.test(s.t.map((t) => t.w).join(' ')) && !/^(odgovor|nema)$/.test(a.status);
+      if (loose) list.length = 0;
       const add = (text, q) => { if (out.length < 3 && q !== question && !out.some((o) => o.q === q)) out.push({text, q}); };
       if (list.length) {
         const own = a.key && a.key.case && x.caseList().find((c) => c.id === a.key.case);
@@ -1115,6 +1133,8 @@
       if (c) return `${plain || 'докле је стигао'} „${c.title}"`;
       return '';
     }
-    return {exactly, checked, ask, rescue, offers, follow, loosely};
+    /* A word that carries no subject of its own: a filler, a verb, a word of a question. */
+    const plain = (w) => FILLER.test(w) || VERB.test(w) || HEAVY.test(w) || INTENTS.some(([, re]) => re.test(w)) || /^(kak(av|v\w*)|zbiva\w*|desava\w*)$/.test(w);
+    return {exactly, checked, ask, rescue, offers, follow, loosely, plain};
   };
 });

@@ -120,7 +120,7 @@
 {"id":"gradska-toplana-krusevac","ime":"Јавно комунално предузеће „Градска топлана“ Крушевац","predmeti":["krusevac-toplana-coal-procurement"],"vrsta":"institution"}
 {"id":"guan-nan-doo-belgrade","ime":"Guan Nan d.o.o. Beograd","predmeti":["vrsacki-vinogradi-guan-nan-sale"],"vrsta":"company"}
 {"id":"happy-tv","ime":"Хепи ТВ д.о.о. Београд","predmeti":["happy-tv-official-and-claimed-control"],"vrsta":"company"}
-{"id":"higher-court-belgrade","ime":"Виши суд у Београду","predmeti":["generalstab-cultural-status-trial","sapic-trieste-villa-asset-report","threats-ana-lalic-hegedis"],"vrsta":"institution"}
+{"id":"higher-court-belgrade","ime":"Виши суд у Београду","predmeti":["basta-beogradske-elektrane-donations-2026","generalstab-cultural-status-trial","sapic-trieste-villa-asset-report","senjak-police-officials-abuse-of-office-2026","threats-ana-lalic-hegedis"],"vrsta":"institution"}
 {"id":"higher-court-smederevo","ime":"Виши суд у Смедереву","predmeti":["indeks-kragujevac-law-faculty"],"vrsta":"institution"}
 {"id":"hip-azotara","ime":"ХИП Азотара Панчево","predmeti":["azotara-fertilizer-sales"],"vrsta":"company"}
 {"id":"hotel-prag","ime":"Hotelsko ugostiteljsko i turističko preduzeće Prag a.d. Beograd","predmeti":[],"vrsta":"company"}
@@ -163,7 +163,7 @@
 {"id":"marija-lukic","ime":"Марија Лукић","predmeti":["brus-jelicic-lukic-proceeding"],"vrsta":"person"}
 {"id":"marinika-tepic","ime":"Тепић Мариника","predmeti":["jagodina-markovic-allegations","serbia-parliamentary-election-2026"],"vrsta":"person"}
 {"id":"marko-dragoslavic","ime":"Марко Драгосављевић","predmeti":["threat-attack-marko-dragoslavic"],"vrsta":"person"}
-{"id":"marko-kricak","ime":"Марко Кричак","predmeti":["government-garage-abuse-investigation-2026"],"vrsta":"person"}
+{"id":"marko-kricak","ime":"Марко Кричак","predmeti":["government-garage-abuse-investigation-2026","senjak-police-officials-abuse-of-office-2026"],"vrsta":"person"}
 {"id":"marko-miskovic","ime":"Марко Мишковић","predmeti":["miskovic-tax-evasion"],"vrsta":"person"}
 {"id":"meho-mahmutovic","ime":"Мехо Махмутовић","predmeti":["novi-pazar-stadium-procurement"],"vrsta":"person"}
 {"id":"mgsi","ime":"Министарство грађевинарства, саобраћаја и инфраструктуре","predmeti":["belgrade-metro-direct-contracting","hotel-jugoslavija-site-construction-without-permit-2026","morava-corridor-cost-and-contract-disclosure","roads-opened-before-completion-and-use-permit"],"vrsta":"institution"}
@@ -341,10 +341,11 @@
 {"id":"veliko-gradiste-municipality","ime":"Општина Велико Градиште","predmeti":["veliko-gradiste-biomass-land-lease"],"vrsta":"institution"}
 {"id":"veljko-belivuk","ime":"Вељко Беливук","predmeti":["belivuk-group-trial","belivuk-political-protection-allegations"],"vrsta":"person"}
 {"id":"verica-barac","ime":"Верица Бараћ","predmeti":["sartid-bankruptcy-sale"],"vrsta":"person"}
+{"id":"veselin-milic","ime":"Веселин Милић","predmeti":["senjak-police-officials-abuse-of-office-2026"],"vrsta":"person"}
 {"id":"veterinarski-zavod-zemun","ime":"Ветеринарски завод Земун а.д.","predmeti":["veterinarski-zavod-privatization"],"vrsta":"company"}
 {"id":"vinci-airports","ime":"„Ванси ерпортс“","predmeti":["belgrade-airport-concession-disclosure"],"vrsta":"company"}
 {"id":"vjt-belgrade","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-kostolac-industrial-railway"],"vrsta":"institution"}
-{"id":"vjt-beograd","ime":"Више јавно тужилаштво у Београду","predmeti":["eps-procurement-grcic","hotel-jugoslavija-site-construction-without-permit-2026","sapic-trieste-villa-asset-report","sound-device-15-march-2025-investigation-echr","vjt-beograd-supreme-prosecutor-commission-2026"],"vrsta":"institution"}
+{"id":"vjt-beograd","ime":"Више јавно тужилаштво у Београду","predmeti":["basta-beogradske-elektrane-donations-2026","eps-procurement-grcic","hotel-jugoslavija-site-construction-without-permit-2026","sapic-trieste-villa-asset-report","senjak-police-officials-abuse-of-office-2026","sound-device-15-march-2025-investigation-echr","vjt-beograd-supreme-prosecutor-commission-2026"],"vrsta":"institution"}
 {"id":"vjt-kraljevo","ime":"Више јавно тужилаштво у Краљеву","predmeti":["jagodina-markovic-allegations","zabela-prison-warden-voting-bribery-2026"],"vrsta":"institution"}
 {"id":"vjt-nis","ime":"Више јавно тужилаштво у Нишу","predmeti":["dimitrovgrad-employee-health-insurance-arrests-2026","leskovac-dubocica-road-procurement-2026","zijin-mining-procurement-bribery"],"vrsta":"institution"}
 {"id":"vlada","ime":"Влада Републике Србије","predmeti":["belgrade-airport-concession-disclosure","expo-procurement-disclosure","generalstab-cultural-status-trial","sound-device-15-march-2025-investigation-echr","vinca-waste-plant-environmental-review","vucic-pardons-student-attacks-echr"],"vrsta":"institution"}

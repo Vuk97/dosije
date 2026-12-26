@@ -166,9 +166,13 @@
     function mediaList() {
       const entry = media?.areas?.[area];
       const items = (entry?.items || []).filter(item => !mediaKind || item[1].includes(mediaKind));
+      const total = mediaKind ? entry?.kinds?.[mediaKind] : entry?.n;
+      const available = Number.isInteger(total) && total > 0;
+      const shown = `${items.length} приказаних${available ? ` од ${total.toLocaleString('sr-RS')} у задржаном индексу` : ''}`;
+      const empty = available ? `У задржаном индексу има реченица${mediaKind ? ' ове врсте' : ''}, али ниједна није у приказу најновијих реченица за изабрано место.` : `У задржаном индексу нема реченица${mediaKind ? ' ове врсте' : ''} за изабрано место.`;
       const outlet = id => String(id || '').replace(/-(newsroom|newspaper|magazine|portal)$/, '').replace(/-/g, ' ');
       const safeUrl = url => /^https?:\/\//.test(url || '') ? url : '';
-      return `<section class="municipality-media" aria-label="Реченице из чланака"><div class="municipality-results-head"><h3>Шта чланци кажу: ${escape(areaName(area))}</h3><span>${items.length} најновијих${entry && entry.n > items.length ? ` од ${entry.n.toLocaleString('sr-RS')}` : ''}</span></div>${items.length ? `<ol>${items.map(([date, kinds, sentence, title, url, source]) => `<li><p>${sentence ? escape(sentence) : `<em>${escape(title || 'Чланак')}</em>`}</p><small>${escape(date || 'датум није наведен')} · ${kinds.map(kind => `<span class="municipality-kind">${escape(KIND_LABELS[kind] || kind)}</span>`).join(' ')} · ${safeUrl(url) ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(outlet(source))} ↗</a>` : escape(outlet(source))}</small></li>`).join('')}</ol>` : '<p>Нема реченица ове врсте за изабрано место.</p>'}<p class="municipality-media-note">Реченица је траг за отварање чланка. Помен места или имена не потврђује догађај, идентитет ни одговорност. Датум је датум објаве.</p></section>`;
+      return `<section class="municipality-media" aria-label="Реченице из чланака"><div class="municipality-results-head"><h3>Шта чланци кажу: ${escape(areaName(area))}</h3><span>${shown}</span></div>${items.length ? `<ol>${items.map(([date, kinds, sentence, title, url, source]) => `<li><p>${sentence ? escape(sentence) : `<em>${escape(title || 'Чланак')}</em>`}</p><small>${escape(date || 'датум није наведен')} · ${kinds.map(kind => `<span class="municipality-kind">${escape(KIND_LABELS[kind] || kind)}</span>`).join(' ')} · ${safeUrl(url) ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(outlet(source))} ↗</a>` : escape(outlet(source))}</small></li>`).join('')}</ol>` : `<p>${empty}</p>`}<p class="municipality-media-note">У приказу је највише 40 најновијих реченица по месту, пре филтрирања по врсти. Реченица је траг за отварање чланка. Помен места или имена не потврђује догађај, идентитет ни одговорност. Датум је датум објаве.</p></section>`;
     }
     function render() {
       if (disposed) return;

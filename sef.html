@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Сеф за доказе: очисти слике од скривених података, покриј делове, опиши порекло и закључај датотеке пре него што их даш новинару, адвокату или органу. Све се ради у твом прегледачу.">
+  <title>Сеф за доказе | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="sef.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="sf-body">
+  <a class="sf-skip" href="#sf-dodaj">Пређи на додавање датотека</a>
+  <header class="sf-bar"><a class="sf-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html" aria-current="page"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sf">
+    <p class="sf-kicker">Пре него што предаш</p>
+    <h1>Сеф за доказе</h1>
+    <p class="sf-lead">Имаш фотографије или документа о злоупотреби власти? Овде можеш да видиш шта датотеке одају о теби, да направиш чисте копије, запишеш како су настале и закључаш их пре него што их даш новинару, адвокату или органу.</p>
+    <p class="sf-safe"><b>Све остаје на твом уређају.</b> Ова страна ништа не шаље и не чува. Досије не прима датотеке и не може да их види.</p>
+    <p class="sf-warn"><b>Не ради ово на службеном уређају ни преко службене мреже.</b> Послодавац може да види шта се на њима отвара и копира. Прочитај и <a href="#sf-granice">од чега ова страна не може да заштити</a>.</p>
+
+    <section id="sf-dodaj" tabindex="-1" aria-labelledby="sf-dodaj-n">
+      <h2 id="sf-dodaj-n">1. Додај датотеке</h2>
+      <div class="sf-drop" id="sf-drop"><button type="button" class="sf-main" id="sf-biraj">Изабери датотеке</button><input class="sf-file" id="sf-ulaz" type="file" multiple tabindex="-1" aria-hidden="true" autocomplete="off"><p>или их превуци овде. Слике, PDF, Word, звук или било шта друго, до 100 MB по датотеци.</p></div>
+      <p id="sf-poruka" class="sf-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="sf-pregled" tabindex="-1" aria-labelledby="sf-pregled-n" hidden>
+      <h2 id="sf-pregled-n">2. Погледај шта одају и очисти их</h2>
+      <p>Оригинале сачувај непромењене. Они вреде више од копије ако неко буде проверавао порекло.</p>
+      <div id="sf-stavke"></div>
+    </section>
+
+    <section id="sf-dnevnik" aria-labelledby="sf-dnevnik-n" hidden>
+      <h2 id="sf-dnevnik-n">3. Дневник</h2>
+      <p>За сваки оригинал и чисту копију: отисак, величина, време и твоја белешка.</p>
+      <p class="sf-muted" id="sf-otisak"></p>
+      <p class="sf-muted">У дневнику су и имена оригинала. Прочитај га пре него што га неком даш.</p>
+      <button type="button" id="sf-dnevnik-txt">Преузми дневник (.txt)</button>
+    </section>
+
+    <section id="sf-paket" aria-labelledby="sf-paket-n" hidden>
+      <h2 id="sf-paket-n">4. Закључај у једну датотеку</h2>
+      <p>Добићеш један HTML документ. Прималац га отвара у прегледачу, без интернета, и уписује лозинку. Имена датотека су такође закључана. На пакету не пише да је направљен овде.</p>
+      <h3>Шта иде у пакет</h3>
+      <p class="sf-muted">Оригинали нису изабрани, јер у њима могу да остану подаци о теби. Додај их само ако их прималац тражи и ако знаш шта у њима пише.</p>
+      <div id="sf-izbor"></div>
+      <h3>Лозинка</h3>
+      <div class="sf-row"><button type="button" id="sf-predlozi">Предложи лозинку</button><button type="button" id="sf-svoja">Имам своју</button></div>
+      <div id="sf-lozinka-blok" hidden><label for="sf-lozinka" id="sf-lozinka-n">Лозинка</label><input id="sf-lozinka" class="sf-phrase" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><p id="sf-lozinka-kako" class="sf-muted"></p></div>
+      <p class="sf-warn"><b>Изгубљену лозинку нико не може да врати.</b> Ни ти, ни прималац, ни Досије. Препиши је на папир. Примаоцу је реци другим путем: уживо или телефоном, никад у истој поруци са пакетом.</p>
+      <button type="button" class="sf-main" id="sf-zakljucaj">Закључај и преузми</button>
+      <p id="sf-paket-poruka" class="sf-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="sf-dalje-n">
+      <h2 id="sf-dalje-n">Коме даље</h2>
+      <p>Одлука је твоја. Досије никог не препоручује и не прослеђује датотеке. Испод је оно што о органима већ пише на страни <a href="nadlezni.html">Ко је надлежан</a>, са чланом закона и извором. То није правни савет.</p>
+      <details id="sf-dalje"><summary>Пријава корупције и узбуњивање</summary><div id="sf-dalje-sadrzaj"><p>Учитавање…</p></div></details>
+      <p>За новинаре и адвокате немамо списак. Пре слања их питај како примају осетљиве датотеке и ко им још има приступ.</p>
+    </section>
+
+    <section id="sf-granice" tabindex="-1" aria-labelledby="sf-granice-n">
+      <h2 id="sf-granice-n">Од чега ова страна не може да заштити</h2>
+      <ul class="sf-list">
+        <li><b>Од примаоца.</b> Ко отвори пакет, може да сачува, проследи или објави све из њега.</li>
+        <li><b>Од уређаја који неко надгледа.</b> Службени рачунар, туђ телефон или заражен уређај виде и датотеке и лозинку.</li>
+        <li><b>Од трагова у мрежи.</b> Види се да је овај сајт посећен: у историји прегледача, код послодавца и код интернет провајдера. Види се и коме шаљеш пакет.</li>
+        <li><b>Од онога што се види или чита.</b> Одраз, рукопис, поглед са прозора, број предмета или реченица коју је видело мало људи могу да одају извор. Чишћење то не мења.</li>
+        <li><b>Од трагова штампе и апарата.</b> Неки штампачи у боји оставе ситне жуте тачке из којих се чита штампач и време. Сензор апарата оставља фин траг који се може упоредити са другим сликама истог телефона.</li>
+        <li><b>Од евиденције на послу.</b> Системи често бележе ко је документ отворио, одштампао или копирао.</li>
+        <li><b>Од копија на другим местима.</b> Телефон може сам да шаље слике у облак, а преузете датотеке остају у фасцикли за преузимања.</li>
+      </ul>
+      <p>Зато страна не обећава ни анонимност ни заштиту. Ако ти прети опасност, прво разговарај са адвокатом, уживо.</p>
+    </section>
+    <noscript><p>За ову страну је потребан JavaScript, јер се све ради у твом прегледачу.</p></noscript>
+    <div class="sf-bar-clear" id="sf-traka" hidden><p id="sf-broj"></p><button type="button" id="sf-obrisi">Обриши све</button></div>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="sef-engine.js"></script>
+  <script src="sef-view.js"></script>
+</body>
+</html>

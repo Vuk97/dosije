@@ -47,8 +47,19 @@
     const counts = Object.fromEntries(KINDS.map(k => [k, doc.points.filter(p => p.kind === k).length]));
     const step = doc.lastStep;
     const stepUrl = step && safeUrl(step.sourceUrl);
+    // The summary deliberately has no separate publisher field. Resolve it
+    // only from the unique existing point with the exact complete step tuple.
+    const stepMatches = stepUrl && step.level === 'FACT'
+      ? doc.points.filter(p => ['date', 'label', 'level', 'sourceUrl'].every(k => p[k] === step[k])) : [];
+    const stepPoint = stepMatches.length === 1 ? stepMatches[0] : null;
+    const stepName = stepPoint && stepPoint.datePrecision === 'day' && Array.isArray(stepPoint.eventKinds)
+      && !stepPoint.eventKinds.includes('scheduled')
+      && (stepPoint.kind === 'institutional' || (stepPoint.kind === 'documented' && stepPoint.eventKinds.includes('institution')))
+      && typeof stepPoint.sourceName === 'string' && stepPoint.sourceName.trim() && stepPoint.sourceName !== 'Извор'
+      ? stepPoint.sourceName : '';
+    const stepSource = stepName ? `извор: <span translate="no" data-exact-source-id>${esc(stepName)}</span> ↗` : 'извор ↗';
     const head = step
-      ? `<p class="clt-last"><b>Последњи познати корак органа:</b> ${esc(date(step.date))}, ${esc(step.label)}${stepUrl ? `, <a href="${esc(stepUrl)}" target="_blank" rel="noopener noreferrer">извор ↗</a>` : ''}.</p>` +
+      ? `<p class="clt-last"><b>Последњи познати корак органа:</b> ${esc(date(step.date))}, ${esc(step.label)}${stepUrl ? `, <a href="${esc(stepUrl)}" target="_blank" rel="noopener noreferrer">${stepSource}</a>` : ''}.</p>` +
         (Number.isInteger(doc.daysSinceLastStep) ? `<p class="clt-days"><strong>${esc(doc.daysSinceLastStep)}</strong> ${plural(doc.daysSinceLastStep, 'дан', 'дана', 'дана')} без помака у записима, до ${esc(date(doc.asOf))}</p>` : '')
       : '<p class="clt-last">Нема забележеног корака органа.</p>';
     const filters = KINDS.filter(k => counts[k]).map(k =>
@@ -66,7 +77,7 @@
       '<p class="clt-note">Дани без помака рачунају се од последњег корака који извори у Досијеу бележе. То није доказ да органи нису поступали.</p>' +
       `<ul class="clt-legend">${legend}</ul>` +
       (filters ? `<fieldset class="clt-filter"><legend>Прикажи на оси</legend>${filters}</fieldset>` : '') +
-      `<div class="clt-body">${axis}</div>${undated}</section>`;
+      `<div class="clt-body">${axis}</div>${doc.points.length ? '<p class="clt-note clt-filter-empty" role="status" hidden>Нема датираних тачака за изабране врсте.</p>' : ''}${undated}</section>`;
   }
 
   function error() {
@@ -75,9 +86,29 @@
   }
 
   function bindFilter(section) {
-    section.querySelectorAll('[data-clt-kind]').forEach(box => box.addEventListener('change', () => {
-      section.querySelectorAll(`.clt-point[data-kind="${box.dataset.cltKind}"]`).forEach(li => { li.hidden = !box.checked; });
-    }));
+    const boxes = [...section.querySelectorAll('[data-clt-kind]')];
+    const update = () => {
+      const kinds = new Set(boxes.filter(box => box.checked).map(box => box.dataset.cltKind));
+      let visible = 0;
+      section.querySelectorAll('.clt-point').forEach(li => {
+        li.hidden = !kinds.has(li.dataset.kind);
+        if (!li.hidden) visible++;
+      });
+      const older = section.querySelector('.clt-older');
+      if (older) {
+        const count = [...older.querySelectorAll('.clt-point')].filter(li => !li.hidden).length;
+        older.hidden = count === 0;
+        const summary = older.querySelector('summary');
+        // Keep the current script/localized label; only the displayed count changes.
+        summary.textContent = summary.textContent.replace(/\(\d+\)$/u, `(${count})`);
+      }
+      section.querySelectorAll('.clt-axis').forEach(axis => {
+        axis.hidden = ![...axis.querySelectorAll('.clt-point')].some(li => !li.hidden);
+      });
+      const empty = section.querySelector('.clt-filter-empty');
+      if (empty) empty.hidden = visible !== 0;
+    };
+    boxes.forEach(box => box.addEventListener('change', update));
   }
 
   /* optional html after the timeline (e.g. case gaps); a failing hook never hides the timeline */

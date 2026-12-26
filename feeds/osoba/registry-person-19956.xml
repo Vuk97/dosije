@@ -3,17 +3,24 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-19956.xml</id>
  <title>Досије: Јасмина Војиновић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-25T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-19956.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-19956" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/3135ba7c</id>
+  <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Објављено је да је главни претрес заказан за 30. децембар: Новости наводе саопштење Основног суда у Смедереву, а SD…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-15. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-19956/ea068bf5</id>
   <title>Догађај у повезаном предмету: Смедерево: хапшење градоначелнице због депоније код Радинца и ванредна ситуација због отпада: Главни претрес против бивше градоначелнице и још двоје окривљених заказан је пред Основним судом у Смедереву, навод…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=9" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-landfill-arrests-waste-emergency-2026?dogadjaj=10" />
   <summary type="text">Датум: 2026-12-30. Извор: Вечерње новости.</summary>
  </entry>
  <entry>

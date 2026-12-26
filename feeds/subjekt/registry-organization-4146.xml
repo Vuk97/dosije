@@ -3,15 +3,43 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4146.xml</id>
  <title>Досије: Друго основно јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4146.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4146" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/4307e7c7</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Заказано је рочиште о предлогу краљевачког тужилаштва да се Вучићевићу одреди притвор у одвојеном поступку, наводи N1.</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=11" />
+  <summary type="text">Датум: 2026-12-29. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/80b5b822</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: N1 је објавио да је Више јавно тужилаштво у Краљеву у свом, одвојеном поступку затражило притвор за Вучићевића. Дан предлога није н…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=10" />
+  <summary type="text">Датум: 2026-12-26. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/f721267f</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Веће Другог основног суда у Београду продужило је Вучићевићу притвор до 30 дана, због опасности од понављања дела, наводе 021, Б92…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-25. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/5e527bdb</id>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Одбрана тврди да је притвор истекао у 10 часова, пре него што је постојало писмено решење, и да је одлука затвору саопштена усмено,…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=9" />
+  <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/49f9ca9d</id>
-  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Истиче притвор од 30 дана, наводе Време и Ниш ТВ, који преноси Информер. Одлука о продужењу или укидању није била објављена у извор…</title>
+  <title>Догађај у повезаном предмету: Драган Ј. Вучићевић: притвор због сумње на изазивање панике и ометање правде: Дан за који су Време и Ниш ТВ, који преноси Информер, навели да истиче првобитни притвор од 30 дана. Суд је тог дана притвор продуж…</title>
   <updated>2026-12-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vucicevic-informer-panic-disorder-detention-2026?dogadjaj=7" />
   <summary type="text">Датум: 2026-12-25. Извор: Време.</summary>
@@ -329,34 +357,6 @@
   <title>Нов извор: Имовина и функције: Darko Đurović</title>
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8712-darko-djurovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/6149dbfa</id>
-  <title>Нов извор: Имовина и функције: Jelena Stojanović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8725-jelena-stojanovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/6049da67</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Devrnja</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8726-ljiljana-devrnja" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/5c4c12b2</id>
-  <title>Нов извор: Имовина и функције: Ivana Dvornik Mihajlović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8718-ivana-dvornik-mihajlovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4146/202a0518</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Milanović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/7043-ljiljana-milanovic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

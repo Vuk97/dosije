@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/basta-beogradske-elektrane-donations-2026.xml</id>
+ <title>Досије: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-26T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/basta-beogradske-elektrane-donations-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/basta-beogradske-elektrane-donations-2026/96334ce8</id>
+  <title>Нов догађај у предмету: Виши суд у Београду укинуо је Басти притвор уз јемство, наводе Нова и N1. Не сме да напусти Србију и јавља се полицији сваког првог понедељка у месецу. Јемство…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/basta-beogradske-elektrane-donations-2026/ddc1af09</id>
+  <title>Нов догађај у предмету: Више јавно тужилаштво у Београду предложило је суду да Басти одреди притвор до 30 дана, због опасности од бекства и утицаја на сведоке, наводе Новости. Притвор…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/basta-beogradske-elektrane-donations-2026/94a5626a</id>
+  <title>Нов догађај у предмету: МУП је саопштио хапшење Радета Басте и још седам особа, преноси Танјуг. Одређено им је задржавање до 48 сати. Баста се сумњичи за злоупотребу службеног положај…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-11. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/basta-beogradske-elektrane-donations-2026/e8efd24c</id>
+  <title>Нов догађај у предмету: Почетак периода за који тужилаштво сумња да је Баста, као директор „Београдских електрана“, донео десет одлука о донацијама без законског основа, укупно 14,1 м…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-11-27. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/basta-beogradske-elektrane-donations-2026/4d4d39c5</id>
+  <title>Стање предмета: Басти је притвор укинут 18. децембра 2026. уз јемство; забрањено му је да напушта Србију. Оптужница није нађена.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026" />
+  <summary type="text">Датум: 2026-12-23.</summary>
+ </entry>
+</feed>

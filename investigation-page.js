@@ -134,7 +134,7 @@
     let copying=false;
     async function copy(){
       if(!steps.length||copying||destroyed)return false;
-      const snapshot=steps;
+      const snapshot=steps, focused=doc.activeElement;
       copying=true;
       let result;
       try{result=await root.DosijeTrailNav.copy(root,index,snapshot,{});}
@@ -144,7 +144,9 @@
       const manual=result==='manual'&&index.shareUrl(snapshot,root.location.href);
       shareInput.hidden=!manual;shareLabel.hidden=!manual;
       if(manual){
-        shareInput.value=manual;shareInput.focus();shareInput.select();
+        shareInput.value=manual;
+        // A denied clipboard request may finish after the reader moves to another control.
+        if(doc.activeElement===focused){shareInput.focus();shareInput.select();}
       }
       notify.textContent=result==='copied'?'Веза је копирана.':manual?'Копирајте везу из поља.':'Линк није могао да се копира.';
       if(typeof localize==='function')localize(notify);

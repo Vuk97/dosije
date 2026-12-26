@@ -20,12 +20,16 @@
     const sources = new Map(data.sources.map(source => [source.id, source]));
     const roles = data.relations.filter(r => r.id?.startsWith('registry-role-') && r.metadata?.relationshipType === 'APPOINTMENT');
     const authorities = [...new Set(roles.map(r => r.metadata.appointingAuthorityName).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'sr'));
+    // Missing field is a separate retrieval option, never an authority name.
+    const missing = roles.filter(r => r.metadata.appointingAuthorityName == null || r.metadata.appointingAuthorityName === '');
+    let missingAuthority = '__missing_authority__';
+    while (authorities.includes(missingAuthority)) missingAuthority += '_';
     const now = new Date();
     const today = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
     let day = options.day || today, authority = '', result, error = '', pages = {withinRecordedBounds:0, uncertain:0};
     const pageSize = 12;
     function calculate() {
-      try { result = window.DosijeOfficeDimensions.select(roles, day, authority || null); error = ''; }
+      try { result = authority === missingAuthority ? window.DosijeOfficeDimensions.select(missing, day, null) : window.DosijeOfficeDimensions.select(roles, day, authority || null); error = ''; }
       catch { result = {withinRecordedBounds:[], uncertain:[]}; error = 'Унеси исправан датум.'; }
     }
     function record(r) {
@@ -41,7 +45,7 @@
       return `<section class="office-group"><h3>${title} · ${rows.length.toLocaleString('sr-RS')}</h3><p>${explanation}</p>${slice.length ? `<div class="office-list">${slice.map(record).join('')}</div><div class="office-pagination"><button type="button" data-office-page="${key}" data-step="-1" ${pages[key] === 0 ? 'disabled' : ''}>Претходна страна</button><span>Страна ${pages[key]+1} / ${totalPages}</span><button type="button" data-office-page="${key}" data-step="1" ${pages[key] >= totalPages-1 ? 'disabled' : ''}>Следећа страна</button></div>` : '<p>Нема записа у овом избору.</p>'}</section>`;
     }
     function render() {
-      root.innerHTML = `<section class="office-explorer" aria-label="Функције по датуму"><span>РЕГИСТАР ФУНКЦИЈА</span><h2>Ко је обављао функцију на изабрани дан?</h2><p>Претрага обухвата преузете записе из огледала регистра. Датуми и органи именовања су приказани онако како су забележени. Увоз није потпун, а огледало није независна потврда тренутног мандата.</p><form class="office-controls"><label>Датум<input type="date" name="day" required value="${escape(day)}"></label><label>Орган именовања<select name="authority"><option value="">Сви органи, укључујући ненаведене</option>${authorities.map(a => `<option value="${escape(a)}" ${a === authority ? 'selected' : ''}>${escape(a)}</option>`).join('')}</select></label><button type="submit">Прикажи</button></form>${error ? `<p class="office-error" role="alert">${error}</p>` : `<div class="office-results" aria-live="polite">${group('withinRecordedBounds','Према забележеном периоду','Изабрани дан је унутар оба наведена датума. Ово је приказ податка из извора, не независна провера мандата.')}${group('uncertain','Непотпун или непрецизан период','Запис може обухватати изабрани дан, али недостаје датум или његова прецизност није довољна. Отворен крај не потврђује садашњу функцију.')}</div>`}</section>`;
+      root.innerHTML = `<section class="office-explorer" aria-label="Функције по датуму"><span>РЕГИСТАР ФУНКЦИЈА</span><h2>Ко је обављао функцију на изабрани дан?</h2><p>Претрага обухвата преузете записе из огледала регистра. Датуми и органи именовања су приказани онако како су забележени. Увоз није потпун, а огледало није независна потврда тренутног мандата.</p><form class="office-controls"><label>Датум<input type="date" name="day" required value="${escape(day)}"></label><label>Орган именовања<select name="authority"><option value="">Сви органи, укључујући ненаведене</option><option value="${escape(missingAuthority)}" ${authority === missingAuthority ? 'selected' : ''}>Само орган именовања није наведен</option>${authorities.map(a => `<option value="${escape(a)}" ${a === authority ? 'selected' : ''}>${escape(a)}</option>`).join('')}</select></label><button type="submit">Прикажи</button></form>${error ? `<p class="office-error" role="alert">${error}</p>` : `<div class="office-results" aria-live="polite">${group('withinRecordedBounds','Према забележеном периоду','Изабрани дан је унутар оба наведена датума. Ово је приказ податка из извора, не независна провера мандата.')}${group('uncertain','Непотпун или непрецизан период','Запис може обухватати изабрани дан, али недостаје датум или његова прецизност није довољна. Отворен крај не потврђује садашњу функцију.')}</div>`}</section>`;
     }
     function submit(event) {
       if (!event.target.matches('.office-controls')) return;
@@ -52,8 +56,10 @@
       const button = event.target.closest('[data-office-page]');
       if (!button || !root.contains(button) || button.disabled) return;
       const key = button.dataset.officePage;
-      if (!(key in pages)) return;
+      if (!Object.hasOwn(pages, key)) return;
       pages[key] = Math.max(0, pages[key] + Number(button.dataset.step)); render();
+      const heading = root.querySelector(`[data-office-page="${key}"]`)?.closest('.office-group')?.querySelector('.office-record h4');
+      if (heading) { heading.tabIndex = -1; heading.focus(); }
     }
     root.addEventListener('submit', submit); root.addEventListener('click', click);
     calculate(); render();

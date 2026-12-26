@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/acas.xml</id>
  <title>Досије: Агенција за спречавање корупције</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/acas.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/acas" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/882513fd</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=8" />
+  <summary type="text">Датум: 2026-12-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/5aa77552</id>
+  <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: N1 и Mondo у насловима пишу да Шапић остаје градоначелник „упркос оптужници”, а у тексту и да се сумњичи. Саопштење тужилаштва о оптужници ниј…</title>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sapic-trieste-villa-asset-report?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-24. Извор: N1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/13381b58</id>
   <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Трећи основни суд у Београду одбио је предлог тужилаштва да се Шапићу одреди притвор до 30 дана. Брани се са слободе, уз забрану прилажења све…</title>
@@ -343,20 +357,6 @@
   <title>Чланак у архиви: Alta banka: Krediti povezani sa direktorkom Agencije za osiguranje depozita</title>
   <updated>2026-11-16T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/ekonomija/alta-banka-ljubica-pantelic-krediti-sukob-interesa/" />
-  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/7a4d7af0</id>
-  <title>Чланак у архиви: Prijava protiv Đedović Handanović zbog prikrivanja imovine</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/agencija-prijavila-dubravku-djedovic-handanovic-zbog-imovine/" />
-  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/4b1eb492</id>
-  <title>Чланак у архиви: Jovana Joksimović napušta Tanjug</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vesti/jovana-joksimovic-napusta-tanjug-potvrdjeno-je-vremenu/" />
   <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
  </entry>
 </feed>

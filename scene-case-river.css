@@ -3,3 +3,31 @@
 .scene-case-river-table :is(th, td) { border: 1px solid currentColor; padding: .35rem .55rem; text-align: left; }
 .scene-case-river-table :is(a, th) { white-space: nowrap; }
 .scene-case-river-events { font-weight: 700; }
+
+/* Keep the case river inside its scene; the full month table scrolls locally. */
+@media (max-width: 360px) {
+  .scene-case-river,
+  .scene-case-river > ol,
+  .scene-case-river > ol > li {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .scene-case-river > ol :is(a, time) {
+    font-size: max(14px, .875rem);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .scene-case-river-table {
+    box-sizing: border-box;
+    inline-size: 100%;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-x: auto;
+  }
+  .scene-case-river-table :is(th, td) {
+    font-size: max(14px, .875rem);
+    line-height: 1.45;
+  }
+}

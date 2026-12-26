@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="../izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <title>Case in two minutes | Dosije</title>
+  <meta name="description" content="Read a case in a few short cards, with the sources for each claim.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="prica.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="./">Dosije.</a><nav aria-label="English edition"><a href="./#cases">Cases in English</a><a href="../prica.html" hreflang="sr-Cyrl">Serbian Priča</a></nav></header>
+  <main id="main">
+    <h1>Case in two minutes</h1>
+    <p>Read a case in a few cards: what happened, people and roles, where it stands, and what is not known. Each card uses whole passages from the reviewed English translation; it is a short selection, not the complete record or a certified translation.</p>
+    <p id="status" role="status" aria-live="polite">Loading…</p>
+    <section id="directory" aria-label="Cases" hidden>
+      <form role="search" id="search"><label for="query">Find a case by its English title</label><input id="query" type="search" autocomplete="off" maxlength="80"></form>
+      <ul id="cases"></ul>
+    </section>
+    <section id="story" aria-label="Case cards" hidden>
+      <h2 id="story-title" tabindex="-1"></h2>
+      <p id="edition"></p>
+      <p><a id="full-case">Read the full English case and all its sources</a> · <a href="prica.html">Choose another case</a></p>
+      <p class="note">A role in a case does not establish guilt. The Serbian record applies if translations differ. Dates refer to the event where known.</p>
+      <div id="cards"></div>
+      <nav id="controls" aria-label="Card navigation"><button id="prev" type="button">Previous</button><span id="progress" role="status" aria-live="polite"></span><button id="next" type="button">Next</button><button id="print-story" type="button" disabled>Print all cards and sources</button></nav>
+    </section>
+    <noscript><p>Open the <a href="./#cases">full English case pages</a> without JavaScript.</p></noscript>
+  </main>
+  <script src="prica.js"></script>
+</body>
+</html>

@@ -70,8 +70,9 @@
     if (card.k === 'novac') return `<li><b class="pr-sum">${esc(r.a)}</b><span class="pr-kind">${esc(r.v[0].toUpperCase() + r.v.slice(1))}${r.d ? ` · ${esc(r.d)}` : ''}</span>${r.t ? `<p>${esc(r.t)}</p>` : r.u ? `<small>Реченица са овим износом је на картици „${esc(r.u)}“.</small>` : ''}</li>`;
     return `<li>${r.d ? `<time>${esc(r.d)}</time>` : ''}${r.i ? `<b class="pr-by">${esc(r.i)}</b>` : ''}<p>${esc(r.t)}</p></li>`;
   }
+  const displayWords = (card) => card.k === 'organi' && card.outcomeDisplay ? [...card.w.slice(0, -1), card.outcomeDisplay] : (card.w || []);
   function size(card) {
-    const n = card.r.reduce((sum, r) => sum + (r.t || '').length + (r.i || '').length + (r.f ? 60 : 0) + 25, 0) + (card.w || []).join('').length;
+    const n = card.r.reduce((sum, r) => sum + (r.t || '').length + (r.i || '').length + (r.f ? 60 : 0) + 25, 0) + displayWords(card).join('').length;
     return n < 220 ? 'xl' : n < 420 ? 'l' : n < 680 ? 'm' : 's';
   }
   function cardHTML(story, own, card, n, all) {
@@ -81,7 +82,7 @@
     return `<article class="pr-card pr-${size(card)} pr-k-${card.k}" id="kartica-${n + 1}" data-n="${n}" aria-labelledby="pr-h-${n}" tabindex="-1"><div class="pr-in">
       <p class="pr-kicker">${first ? 'Предмет за два минута' : esc(story.t)}</p>
       ${first ? `<h1 id="pr-h-0">${esc(story.t)}</h1>${place ? `<p class="pr-place">${esc(place)}</p>` : ''}` : `<h2 id="pr-h-${n}">${esc(card.h)}</h2>`}
-      ${card.w ? `<div class="pr-own">${card.w.map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
+      ${card.w ? `<div class="pr-own">${displayWords(card).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
       ${card.r.length ? `<ul class="pr-rows">${card.r.map((r) => rowHTML(card, r)).join('')}</ul>` : ''}
       ${card.v > 0 ? `<p class="pr-muted">И још ${card.v} у запису, на <a href="${caseHref(story)}">страни предмета</a>.</p>` : ''}
       ${card.o ? `<p class="pr-caution">${esc(own[card.o])}</p>` : ''}
@@ -112,7 +113,7 @@
     let head = '', text = '';
     if (card.k === 'ko') text = card.r.slice(0, 4).map((x) => `${x.i}: ${x.t}`).join('\n');
     else if (card.k === 'novac') { head = r.a; text = [`${r.v[0].toUpperCase()}${r.v.slice(1)}${r.d ? `, ${r.d}` : '.'}`, r.t || ''].join('\n').trim(); }
-    else if (card.k === 'organi') text = [...card.w, ...(r ? [`${r.d ? r.d + ' ' : ''}${r.t}`] : [])].join('\n');
+    else if (card.k === 'organi') text = [...displayWords(card), ...(r ? [`${r.d ? r.d + ' ' : ''}${r.t}`] : [])].join('\n');
     else { head = r.d || ''; text = r.t; }
     const src = [...new Set(card.s.map((i) => story.z[i]?.[0]).filter(Boolean))];
     return { title: story.t, label: card.k === 'sta' ? '' : card.h, head, text, caution: card.o ? own[card.o] : '',
@@ -194,8 +195,15 @@
       try {
         if (!validId(caseId)) throw new Error('404');
         [index, data] = await Promise.all([get('index.json'), get(`${caseId}.json`)]);
+        // The directory and story may be cached independently. Only the exact
+        // requested case, from this directory edition, can own the reader.
+        const matches = Array.isArray(index?.cases) ? index.cases.filter((row) => row?.i === caseId) : [];
+        if (index?.v !== 1 || data?.v !== 1 || typeof index.edition !== 'string' || !index.edition
+          || matches.length !== 1 || data.i !== caseId || data.e !== index.edition
+          || typeof data.t !== 'string' || !data.t || data.t !== matches[0].t
+          || !Array.isArray(data.c) || data.c.length + 1 !== matches[0].k) throw new Error('identity');
       } catch (e) {
-        message.innerHTML = e.message === '404' ? 'Нема предмета на овој адреси. <a href="prica.html">Нађи предмет</a>.' : 'Прича није учитана. Провери везу и освежи страницу.';
+        message.innerHTML = e.message === '404' ? 'Нема предмета на овој адреси. <a href="prica.html">Нађи предмет</a>.' : e.message === 'identity' ? 'Прича и списак предмета се не поклапају. Освежи страницу.' : 'Прича није учитана. Провери везу и освежи страницу.';
         return;
       }
       if (data.x && await silent()) {
@@ -218,10 +226,18 @@
       const track = $('pr-track'), list = [...track.children], bar = box.querySelector('.pr-progress');
       const calm = win.matchMedia('(prefers-reduced-motion: reduce)');
       const button = (what) => box.querySelector(`.pr-tools [data-do="${what}"]`);
-      function address(withCard) {
+      const forcedScript = params.get('pismo');
+      const explicitScript = forcedScript === 'lat' || forcedScript === 'cyr';
+      function address(withCard, withText = true) {
         const q = new win.URLSearchParams({ predmet: caseId });
         if (withCard && now) q.set('kartica', now + 1);
-        if (text) q.set('tekst', '1');
+        if (withText && text) q.set('tekst', '1');
+        // Keep only the supported explicit writing-script choice from this link.
+        // If the reader changes it, the link follows the current visible script.
+        if (explicitScript) {
+          const current = win.DOSIJE_PISMO?.script;
+          q.set('pismo', current === 'lat' || current === 'cyr' ? current : forcedScript);
+        }
         return `prica.html?${q}`;
       }
       function mark(speak) {
@@ -257,6 +273,13 @@
         }, 90);
       }, { passive: true });
       win.addEventListener('resize', () => { if (!text) track.scrollTo({ left: now * track.clientWidth, behavior: 'instant' }); });
+      if (explicitScript) {
+        const routePath = new win.URL(win.location.href).pathname;
+        win.addEventListener('dosije-pismo', () => {
+          const current = new win.URL(win.location.href);
+          if (current.pathname === routePath && current.searchParams.get('predmet') === caseId) win.history.replaceState(null, '', address(true));
+        });
+      }
       doc.addEventListener('keydown', (e) => {
         if (text || e.altKey || e.ctrlKey || e.metaKey || $('pr-slika').open) return;
         const to = { ArrowRight: now + 1, ArrowLeft: now - 1, PageDown: now + 1, PageUp: now - 1, Home: 0, End: all - 1 }[e.key];
@@ -269,7 +292,7 @@
         else if (what === 'posle') go(now + 1);
         else if (what === 'tekst') { text = !text; mode(); }
         else if (what === 'slika') picture(data, own, now, address(true));
-        else if (what === 'link') copy(new win.URL(`prica.html?predmet=${encodeURIComponent(caseId)}`, win.location.href).href, e.target.closest('button').querySelector('span'));
+        else if (what === 'link') copy(new win.URL(address(false, false), win.location.href).href, e.target.closest('button').querySelector('span'));
       });
       mode();
       // The address for a news reader is shown only when the edition has one for this case.

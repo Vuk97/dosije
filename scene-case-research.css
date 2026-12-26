@@ -8,3 +8,39 @@
 .case-research-flow summary{cursor:pointer;font-weight:600}
 .case-research-flow a:focus-visible,.case-research-flow summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 @media(max-width:760px){.case-research-flow-columns{grid-template-columns:minmax(0,1fr)}}
+
+/* The narrow case evidence flow keeps every source/question and disclosure usable. */
+@media (max-width: 360px) {
+  .case-research-flow,
+  .case-research-flow-columns,
+  .case-research-flow-columns > section,
+  .case-research-flow-summary > span,
+  .case-research-flow li,
+  .case-research-flow details {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .case-research-flow :is(small, time, code, .tiny, .eyebrow, .badge, .scope-badge, h5) {
+    font-size: max(14px, .875rem);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .case-research-flow :is(summary, button, [role="button"], select, textarea, input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), a.button, a.btn) {
+    box-sizing: border-box;
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    max-inline-size: 100%;
+    font-size: max(14px, .875rem);
+    line-height: 1.45;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .case-research-flow summary { padding-block: .5rem; }
+  .case-research-flow :is(a.button, a.btn) {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}

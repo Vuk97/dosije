@@ -28,7 +28,8 @@
   }
 
   function mount() {
-    const url = urlForHash(location.hash);
+    const hash = location.hash;
+    const url = urlForHash(hash);
     const main = document.querySelector('#main');
     if (!url || !main || main.querySelector('[data-preview-share]')) return;
     const button = document.createElement('button');
@@ -36,13 +37,19 @@
     button.dataset.previewShare = '';
     button.className = 'button secondary preview-share';
     button.textContent = 'Копирај везу за дељење';
+    let click = 0;
+    const current = token => token === click && location.hash === hash &&
+      document.querySelector('#main') === main && main.contains(button);
     button.addEventListener('click', async () => {
+      const token = ++click;
+      if (!current(token)) return;
       try {
         await navigator.clipboard.writeText(url);
-        button.textContent = 'Веза је копирана';
+        if (current(token)) button.textContent = 'Веза је копирана';
       } catch (_) {
+        if (!current(token)) return;
         window.prompt('Копирајте везу:', url);
-        button.textContent = 'Копирај везу за дељење';
+        if (current(token)) button.textContent = 'Копирај везу за дељење';
       }
     });
     const intro = main.querySelector('.directory-shell-intro, .scene-intro, .page-header');

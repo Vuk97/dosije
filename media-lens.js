@@ -55,7 +55,9 @@
         }).filter(Boolean);
         if (links.length) articles.push('<li>'+esc(group[0]||'датум непознат')+' · '+[...new Set(links)].join(' · ')+'</li>');
       }
-      if (articles.length) positives.push('<li>'+title+' <p>'+denom+'</p><ul>'+articles.join('')+'</ul></li>');
+      const linkedCount=period&&c.analyzed>0&&c.observedMonths>0&&c.matchedInPeriod>0
+        ?'<p class="media-lens-match-count">У наведеном периоду: '+fmt(c.matchedInPeriod)+' од '+fmt(c.analyzed)+' различитих записа корпуса повезано је са јавним изворима предмета.</p>':'';
+      if (articles.length) positives.push('<li>'+title+' <p>'+denom+'</p>'+linkedCount+'<ul>'+articles.join('')+'</ul></li>');
       // Zero numerator is displayed only with a positive exact denominator.
       // It is an absence of linked citations in this sample, never an absence of reporting.
       if (period && c.analyzed>0 && c.observedMonths>0 && c.matchedInPeriod===0)

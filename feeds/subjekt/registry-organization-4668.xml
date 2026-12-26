@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4668.xml</id>
  <title>Досије: ЈКП Београдске електране</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-19T00:00:00Z</updated>
+ <updated>2026-12-26T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4668.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4668" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/96334ce8</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Виши суд у Београду укинуо је Басти притвор уз јемство, наводе Нова и N1. Не сме да напусти Србију и јавља се полицији сваког пр…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-18. Извор: Нова.рс.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/ddc1af09</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Више јавно тужилаштво у Београду предложило је суду да Басти одреди притвор до 30 дана, због опасности од бекства и утицаја на с…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-14. Извор: Новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/94a5626a</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: МУП је саопштио хапшење Радета Басте и још седам особа, преноси Танјуг. Одређено им је задржавање до 48 сати. Баста се сумњичи з…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-11. Извор: Танјуг.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/e8efd24c</id>
+  <title>Догађај у повезаном предмету: Раде Баста: сумња на злоупотребу положаја због донација „Београдских електрана“: Почетак периода за који тужилаштво сумња да је Баста, као директор „Београдских електрана“, донео десет одлука о донацијама без…</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/basta-beogradske-elektrane-donations-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-11-27. Извор: Танјуг.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4668/ac62cbfd</id>
   <title>Чланак у архиви: Kvar na toplovodu ostavio delove centra Beograda bez grejanja: Evo koje ulice su pogođene</title>

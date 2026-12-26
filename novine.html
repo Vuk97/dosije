@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Зидне новине: изабери своје место и одштампај лист од једне стране о њему, са изворима, фазом предмета и датумом. За огласну таблу, улаз зграде, продавницу или месну канцеларију.">
+  <title>Зидне новине | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="novine-data/mesta.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="rentgen-view.css">
+  <link rel="stylesheet" href="novine.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="rg-body">
+  <a class="rg-skip" href="#nn-list">Пређи на лист</a>
+  <header class="rg-bar"><a class="rg-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html" aria-current="page"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="rg nn">
+    <p class="rg-kicker">За оне који нису на интернету</p>
+    <h1>Зидне новине</h1>
+    <p class="rg-lead">Изабери своје место и добићеш лист од једне стране: предмети, јавни новац, ко је на функцији и шта још не знамо, са изворима. Одштампај га и окачи на огласну таблу, у улаз зграде, у продавницу или месну канцеларију.</p>
+    <form id="nn-forma" class="rg-form" role="search">
+      <label for="nn-mesto">Место, ћирилицом или латиницом</label>
+      <input id="nn-mesto" type="search" autocomplete="off" spellcheck="false" maxlength="60" placeholder="На пример: Бор" aria-describedby="nn-poruka">
+      <ul id="nn-nadjeno" class="nn-found" aria-label="Нађена места"></ul>
+    </form>
+    <p id="nn-poruka" class="rg-message" role="status" aria-live="polite">Учитавање…</p>
+    <section id="nn-list" class="nn-work" tabindex="-1" aria-label="Лист" hidden>
+      <div class="nn-side">
+        <h2 id="nn-naslov"></h2>
+        <div class="rg-row"><button type="button" id="nn-stampaj" class="rg-main">Одштампај</button><button type="button" id="nn-slika">Сачувај као слику</button><button type="button" id="nn-podeli" hidden>Подели слику</button></div>
+        <fieldset class="nn-size"><legend>Величина папира</legend><label><input type="radio" name="nn-papir" value="A4" checked> A4</label><label><input type="radio" name="nn-papir" value="A3"> A3, већа слова</label></fieldset>
+        <p id="nn-savet" class="rg-muted">У прозору за штампу изабери исту величину папира и размеру 100%.</p>
+        <p id="nn-tisina" class="rg-note" hidden>До 27. децембра у 20.00 лист не садржи ништа о кандидатима ни о гласању.</p>
+        <fieldset class="nn-items"><legend>Шта стоји на листу</legend><p class="rg-muted">Искључи оно што не желиш. На празно место долази следеће по реду. Текст се не мења, да би остао веран извору.</p><div id="nn-stavke"></div></fieldset>
+      </div>
+      <div class="nn-view"><div id="nn-papir" class="nn-paper"></div></div>
+    </section>
+    <section class="rg-notes" aria-labelledby="nn-pravila">
+      <h2 id="nn-pravila">Како лист настаје</h2>
+      <ul>
+        <li>Прво иду предмети у којима поступак траје, од новијих ка старијим, па ко је на челу, прво питање без одговора и новац. Остало улази док има места.</li>
+        <li>Уз сваки запис стоје број извора и датум. Уз предмет стоји и докле је поступак стигао.</li>
+        <li>Кад је о месту забележено мало, лист то каже и нуди захтев који може да се исече и попуни.</li>
+        <li>Резултати избора, листе и кандидатуре се не штампају.</li>
+        <li>Лист се прави у твом прегледачу. Ништа се не шаље.</li>
+      </ul>
+    </section>
+    <noscript><p>За ову страну је потребан JavaScript. Подаци о местима су на <a href="index.html#/opstina">страни са општинама</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="novine-engine.js"></script>
+  <script src="novine-view.js"></script>
+</body>
+</html>

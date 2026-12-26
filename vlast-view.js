@@ -232,7 +232,9 @@
       const names = (keys) => keys.map((k) => base.post[k][2]).join(', ');
       const bucket = (title, list, text, none) => el('section', { class: 'vl-bucket' }, el('h3', {}, `${title} (${list.length})`),
         list.length ? el('ul', {}, list.map((r) => el('li', {}, person(r.p), r.u ? ' (несигурно)' : '', el('small', {}, text(r))))) : el('p', { class: 'vl-muted' }, none));
-      const cellOf = (row, day) => el('td', { 'data-day': E.srDate(day) }, row.holders.length ? row.holders.filter((h) => !h.out).map((h) => el('div', {}, person(h.p), el('small', {}, `${h.t.v ? `${STATE[h.t.v]}; ` : ''}${tagOf(h)}`)))
+      const cellOf = (row, day) => el('td', { 'data-day': E.srDate(day) }, row.holders.length ? [
+        row.state === 'sukob' ? el('span', { class: 'vl-tag sukob' }, stateText(row)) : null,
+        row.holders.filter((h) => !h.out).map((h) => el('div', {}, person(h.p), el('small', {}, `${h.t.v ? `${STATE[h.t.v]}; ` : ''}${tagOf(h)}`)))]
         : el('span', { class: 'vl-muted' }, stateText(row)));
       const changed = (p) => { const s = (r) => r.holders.filter((h) => !h.out).map((h) => h.p).sort().join(); return p.a.holders.length && p.b.holders.length && s(p.a) !== s(p.b); };
       return [el('h2', {}, `${longDate(a)} и ${longDate(b)}`),
@@ -259,9 +261,21 @@
         el('a', { href: `index.html#/slucaj/${encodeURIComponent(id)}?dogadjaj=${n}` }, happened.c[id]),
         el('p', {}, text), el('small', { class: 'vl-muted' }, `${planned ? 'заказано · ' : ''}${LEVEL[level]} · ${sources} ${plural(sources, 'извор', 'извора', 'извора')}`)));
       const list = near.exact, shown = state.all ? list : list.slice(0, FIRST_EVENTS);
-      if (list.length) box.appendChild(el('ol', { class: 'vl-events' }, shown.map(item)));
+      const rows = shown.map(item);
+      const eventList = list.length ? el('ol', { class: 'vl-events' }, rows) : null;
+      if (eventList) box.appendChild(eventList);
       else box.appendChild(el('p', {}, 'У том раздобљу немамо догађај са тачним даном.'));
-      if (shown.length < list.length) { const more = el('button', { type: 'button' }, `Прикажи свих ${list.length}`); more.addEventListener('click', () => { state.all = true; drawEvents(); }); box.appendChild(more); }
+      if (shown.length < list.length) {
+        const more = el('button', { type: 'button' }, `Прикажи свих ${list.length}`);
+        more.addEventListener('click', () => {
+          state.all = true;
+          const added = list.slice(shown.length).map(item);
+          for (const row of added) eventList.appendChild(row);
+          box.removeChild(more);
+          added[0]?.querySelector('a')?.focus();
+        });
+        box.appendChild(more);
+      }
       if (near.month.length) box.appendChild(el('details', {}, el('summary', {}, `Забележено само као тај месец (${near.month.length})`), el('ol', { class: 'vl-events' }, near.month.map(item))));
     }
 
@@ -318,7 +332,7 @@
         if (!ok(a) || (b && !ok(b))) say('Унеси дан од 1. јануара 2000. до данас.'); else go(a, b, true);
       });
       $('vl-dan').addEventListener('change', () => { const a = $('vl-dan').value; if (E.isDay(a) && a >= E.MIN && a <= today) go(a, state.other, true); });
-      $('vl-bez').addEventListener('click', () => go(state.day, '', true));
+      $('vl-bez').addEventListener('click', () => { go(state.day, '', true); $('vl-drugi').focus(); });
       $('vl-pre').addEventListener('click', () => go(days.filter((d) => d < state.day).pop() || state.day, state.other, true));
       $('vl-posle').addEventListener('click', () => go(days.find((d) => d > state.day) || state.day, state.other, true));
       $('vl-mesec').addEventListener('input', () => {

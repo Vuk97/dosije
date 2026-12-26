@@ -95,9 +95,13 @@
   }
   function totals(data, now) {
     const leads = data.cases.map((c) => lead(c, data, now)).filter(Boolean);
-    const open = data.cases.filter((c) => ['prijava', 'predistraga', 'istraga', 'pre', 'optuznica', 'sudjenje', 'prvostepena'].includes(c.z));
+    // A case may have a final proceeding alongside an open or unclear one.
+    const open = data.cases.filter((c) => c.p.some((p) => data.open.includes(p.z)));
     return { all: data.cases.length, open: open.length, final: data.cases.filter((c) => c.z === 'pravosnazno').length,
       year: open.filter((c) => { const l = lead(c, data, now); return l && l.w.n > 365; }).length, leads: leads.length };
+  }
+  function overviewText(t) {
+    return `У ${casesText(t.open)} бар један поступак је у запису разврстан као отворен или нејасан. У ${t.year} од њих за најдаље стигли такав поступак прошло је више од годину дана од последњег забележеног корака (или последње вести ако корак није наведен). У ${casesText(t.final)} бар један поступак је разврстан као правоснажан. Бројеви се могу преклапати; ово није потврда тренутног стања поступака.`;
   }
   /* The gaps between neighbouring steps, for the strip drawn to scale. */
   function gaps(proc, open, now) {
@@ -179,13 +183,30 @@
     const sources = (s) => `<span class="sd-src">Извор: ${s.s.map((i) => { const [name, day, url] = data.sources[i]; return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}${day ? `, ${esc(when(day))}` : ''}</a>`; }).join(' ')}</span>`;
     const stamp = (s) => `<time${s.d.length === 10 ? ` datetime="${s.d}"` : ''}>${esc(when(s.d))}</time>`;
 
+    // The card cites the selected step only, in its existing source order.
+    const additionalStepSources = (s) => {
+      const seen = new Set([s.s[0]]);
+      return s.s.slice(1).map(id => {
+        if (seen.has(id) || !Object.hasOwn(data.sources, id)) return '';
+        seen.add(id);
+        const row = data.sources[id];
+        if (!Array.isArray(row) || row.length !== 3 || typeof row[0] !== 'string' || typeof row[2] !== 'string' ||
+            !/^https:\/\/[^\s"'<>\\]+$/.test(row[2])) return '';
+        try {
+          const url = new URL(row[2]);
+          if (url.protocol !== 'https:' || url.username || url.password) return '';
+        } catch (_) { return ''; }
+        return ` · <a href="${esc(row[2])}" target="_blank" rel="noopener noreferrer">${esc(row[0])}</a>`;
+      }).join('');
+    };
+
     function card(c) {
       const l = lead(c, data, now), p = l ? l.p : c.p.find((x) => x.z === c.z), s = l ? l.w.step : lastStep(c);
       const rest = c.p.filter((x) => x !== p);
       return `<li class="sd-card z-${c.z}"><h3><button type="button" data-predmet="${esc(c.i)}">${esc(c.t)}</button></h3>
         <p class="sd-state"><span class="sd-tag z-${p.z}">${esc(data.stages[p.z])}</span>${p.n ? ` ${esc(p.n)}` : ''}</p>
         ${l ? `<p class="sd-wait">${esc(waitText(l.w))}</p>` : ''}
-        ${s ? `<p class="sd-last">${stamp(s)} ${esc(data.kinds[s.v])}${s.w === 'o' ? ' (дан објаве)' : ''}. <a href="${esc(data.sources[s.s[0]][2])}" target="_blank" rel="noopener noreferrer">${esc(data.sources[s.s[0]][0])}</a></p>` : ''}
+        ${s ? `<p class="sd-last">${stamp(s)} ${esc(data.kinds[s.v])}${s.w === 'o' ? ' (дан објаве)' : ''}. <a href="${esc(data.sources[s.s[0]][2])}" target="_blank" rel="noopener noreferrer">${esc(data.sources[s.s[0]][0])}</a>${additionalStepSources(s)}</p>` : ''}
         ${rest.length ? `<p class="sd-other">${rest.map((x) => `${esc(x.n || 'Други поступак')}: ${esc(data.stages[x.z].toLowerCase())}`).join('. ')}.</p>` : ''}</li>`;
     }
     const list = (key, rows, first) => {
@@ -288,7 +309,7 @@
     function ready(value) {
       data = value; f = readAddress(win.location.search, data);
       const t = totals(data, now);
-      $('sd-zbir').innerHTML = `У ${casesText(t.open)} поступак још траје или му крај није забележен. У ${t.year} од њих у нашем запису нема новог корака дуже од годину дана. Правоснажну пресуду или споразум има ${casesText(t.final)}.`;
+      $('sd-zbir').innerHTML = overviewText(t);
       $('sd-prikaz').innerHTML = VIEWS.map(([k, n]) => `<button type="button" data-prikaz="${k}">${n}</button>`).join('');
       $('sd-staza').innerHTML = BOARD.map((z) => `<button type="button" data-faza="${z}" class="z-${z}"><b></b><span>${esc(data.stages[z])}</span><em><i></i></em></button>`).join('');
       const options = (first, pairs) => `<option value="">${first}</option>${pairs.map(([v, n]) => `<option value="${esc(v)}">${esc(n)}</option>`).join('')}`;
@@ -301,7 +322,7 @@
       $('sd-staza').onclick = (e) => { const b = e.target.closest('[data-faza]'); if (b) { f = { ...f, faza: f.faza === b.dataset.faza ? '' : b.dataset.faza }; show(true); } };
       for (const k of ['organ', 'mesto', 'tema']) $(`sd-${k}`).onchange = (e) => { f = { ...f, [k]: e.target.value }; show(true); };
       let timer; $('sd-q').oninput = (e) => { win.clearTimeout(timer); timer = win.setTimeout(() => { f = { ...f, q: e.target.value.trim() }; show(false); }, 160); };
-      $('sd-forma').onsubmit = (e) => { e.preventDefault(); $('sd-spisak').focus(); };
+      $('sd-forma').onsubmit = (e) => { e.preventDefault(); win.clearTimeout(timer); const q = $('sd-q').value.trim(); if (q !== f.q) { f = { ...f, q }; show(false); } $('sd-spisak').focus(); };
       $('sd-ponisti').onclick = () => { f = { ...f, faza: '', organ: '', mesto: '', tema: '', q: '' }; show(true); };
       $('sd-veza').onclick = () => copy(full(writeAddress({ ...f, predmet: '' })), $('sd-poruka'));
       $('sd-tabla').onclick = (e) => {
@@ -322,5 +343,5 @@
     win.fetch('sudnica-data/osnova.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(ready)
       .catch(() => { $('sd-poruka').textContent = tr('Подаци нису учитани. Освежи страницу.'); });
   }
-  return { start, wait, lead, choose, readAddress, writeAddress, long, when, edge, today, totals, gaps, movedAfter, pictureText, waitText, fold, BOARD, ABOUT, VIEWS };
+  return { start, wait, lead, choose, readAddress, writeAddress, long, when, edge, today, totals, overviewText, gaps, movedAfter, pictureText, waitText, fold, BOARD, ABOUT, VIEWS };
 });

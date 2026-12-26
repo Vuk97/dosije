@@ -68,6 +68,20 @@
   }
   const link=(id,label)=>'<a href="#/izvori?source='+esc(encodeURIComponent(id))+'">'+esc(label)+'</a>';
   const list=(values,empty)=>values.length?'<ul>'+values.map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul>':'<p>'+empty+'</p>';
+  // The source catalogue's recorded date is not necessarily an event date or
+  // a verified date of publication. Preserve exact recorded precision only.
+  function recordedSourceDate(source) {
+    const value=source?.publishedAt;
+    if(typeof value!=='string')return '';
+    const match=/^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value);
+    if(!match||match[0]!==value||match[1]==='0000')return '';
+    const [year,month,day]=match.slice(1).map(Number);
+    if(match[2]&&(month<1||month>12))return '';
+    const days=[31,year%4===0&&(year%100!==0||year%400===0)?29:28,31,30,31,30,31,31,30,31,30,31];
+    if(match[3]&&(day<1||day>days[month-1]))return '';
+    return ' · Датум забележен уз извор: '+esc(value);
+  }
+
   function referenceGaps(review) {
     if(!review)return '';
     const labels={malformed:'Неисправна референца',missing:'ID није у учитаном каталогу',ambiguous:'ID или адреса нису једнозначни',unsafe:'Адреса није употребљива за безбедну навигацију',scope:'Задржано ради провере обухвата'};
@@ -143,7 +157,7 @@
       const questions=model.questions.filter(row=>row.shared.includes(source.id));
       const reviewed=previews<6?review(source):'';
       if(reviewed)previews++;
-      return '<li><h4>'+link(source.id,source.title||source.id)+'</h4><p>'+esc(source.publisher||'Издавач није наведен')+'</p><p>'+questions.length+' питања овог предмета такође изричито наводи овај ID. Заједничко навођење није потврда доказа.</p>'+
+      return '<li><h4>'+link(source.id,source.title||source.id)+'</h4><p>'+esc(source.publisher||'Издавач није наведен')+recordedSourceDate(source)+'</p><p>'+questions.length+' питања овог предмета такође изричито наводи овај ID. Заједничко навођење није потврда доказа.</p>'+
         (questions.length?'<ul>'+questions.map(row=>'<li><a href="#/signali?pitanje='+esc(encodeURIComponent(row.question.id))+'">'+esc(row.question.label)+'</a></li>').join('')+'</ul>':'')+
         (reviewed?'<details><summary>Прегледана места, противконтекст и права овог извора</summary>'+reviewed+'</details>':'<p>'+link(source.id,'Отвори извор, доступне прегледе и противконтекст')+'. Одсуство прегледа овде није доказ да преглед не постоји.</p>')+'</li>';
     }).join('');

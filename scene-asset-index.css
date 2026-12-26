@@ -42,5 +42,5 @@
 .asset-index-analytics-limits summary{cursor:pointer;font-weight:700}
 .asset-index-analytics-limits p{max-width:1000px;margin-bottom:0}
 .scene-stage .asset-index-analytics .asset-index-kicker{color:#52694d}
-@media(max-width:560px){.asset-index-analytics{padding:16px 12px}.asset-index-analytics-heading{display:block}.asset-index-analytics-heading>span{display:block;margin-top:12px}.asset-index-ranking-row{grid-template-columns:22px minmax(0,1fr) 74px;gap:8px}.asset-index-ranking-person>strong{font-size:15px}.asset-index-ranking-count strong{font-size:24px}.asset-index-ranking-count span{font-size:10px}.asset-index-ranking-links a{padding:5px 0}}
+@media(max-width:560px){.asset-index-analytics{padding:16px 12px}.asset-index-analytics-heading{display:block}.asset-index-analytics-heading>span{display:block;margin-top:12px}.asset-index-ranking-row{grid-template-columns:22px minmax(0,1fr) 74px;gap:8px}.asset-index-ranking-person>strong{font-size:15px}.asset-index-ranking-count strong{font-size:24px}.asset-index-ranking-count span{font-size:12px}.asset-index-kicker,.asset-index-hero aside>span,.asset-index-card header span,.asset-index-card dt{font-size:12px}.asset-index-ranking-links a{padding:5px 0}}
 @media(max-width:760px){.asset-index-org-options{max-height:15rem}.asset-index-org-selection{gap:8px}}

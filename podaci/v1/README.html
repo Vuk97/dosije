@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dosije – javni podaci, format v1</title></head><body>
 <main><h1>Dosije – javni mašinski čitljivi podaci</h1>
-<p>Format v1. Javno izdanje: <code>c3b16a36cc751beb6f5946eadb608bc7845cff76</code>. Datum izdanja: 2026-10-24.</p>
-<p><a href="indeks.json">Indeks zapisa (JSON)</a> · <a href="../LICENSE.txt">Licenca javnih metapodataka (CC BY 4.0)</a> · <a href="../../#/metodologija">Metodologija</a> · <a href="../../#/doprinesi">Pošaljite ispravku ili izvor</a> · <a href="../../">Početna strana</a></p>
+<p>Format v1. Javno izdanje: <code>950e147576bc0570bb0783ed616c0334dded9544</code>. Datum izdanja: 2026-10-24.</p>
+<p><a href="catalog.html">Pretraga i čitanje zapisa</a> · <a href="selection.mjs" download>Modul za preuzimanje izabranih zapisa</a> · <a href="indeks.json">Indeks zapisa (JSON)</a> · <a href="../LICENSE.txt">Licenca javnih metapodataka (CC BY 4.0)</a> · <a href="../../#/metodologija">Metodologija</a> · <a href="../../#/doprinesi">Pošaljite ispravku ili izvor</a> · <a href="../../">Početna strana</a></p>
 <p>Ovo su samo objavljeni metapodaci i navodi. Nema privatnog korpusa, punih tekstova članaka, niti dodatnih privatnih podataka. Indeks daje putanju do pojedinačnog JSON zapisa i odgovarajuće stranice za čitaoca. Pratite putanju iz indeksa, ne pogađajte je iz imena.</p>
 <h2>Skupovi u ovom izdanju</h2><table><thead><tr><th>Vrsta</th><th>Naziv</th><th>Zapisa</th><th>Obuhvat</th></tr></thead><tbody>
 <tr><td><code>osoba</code></td><td>Osobe</td><td>458</td><td>Javni profili osoba koje su već obuhvaćene objavljenim prikazom.</td></tr>
-<tr><td><code>predmet</code></td><td>Predmeti</td><td>176</td><td>Objavljeni predmeti: događaji, uloge učesnika i navodi sa izvorima.</td></tr>
+<tr><td><code>predmet</code></td><td>Predmeti</td><td>178</td><td>Objavljeni predmeti: događaji, uloge učesnika i navodi sa izvorima.</td></tr>
 <tr><td><code>subjekt</code></td><td>Subjekti</td><td>5012</td><td>Objavljene firme, organizacije i institucije u javnom prikazu.</td></tr>
 <tr><td><code>opstina</code></td><td>Opštine</td><td>202</td><td>Odvojeni javni pregledi opština, sa nepoznatim podacima gde nema potvrde.</td></tr>
 </tbody></table>
@@ -19,7 +19,7 @@
 <tr><th scope="row"><code>kind</code></th><td>Vrsta zapisa: osoba, predmet, subjekt ili opstina.</td></tr>
 <tr><th scope="row"><code>title</code></th><td>Naslov kojim je zapis predstavljen u javnom prikazu.</td></tr>
 <tr><th scope="row"><code>page</code></th><td>Puna adresa odgovarajuće stranice za čitaoca na javnom sajtu; oznaka #/ je deo adrese sajta.</td></tr>
-<tr><th scope="row"><code>status</code></th><td>Objavljeno stanje ili stanje pokrivenosti zapisom; nije ocena krivice. DATA znači da ima objavljenih podataka, ne da su potpuni; UNKNOWN znači da stanje nije utvrđeno.</td></tr>
+<tr><th scope="row"><code>status</code></th><td>Objavljeno stanje ili pokrivenost: tekstualna oznaka ili objekat stanja predmeta, zavisno od vrste. Nije ocena krivice. DATA znači da ima objavljenih podataka, ne da su potpuni; UNKNOWN znači da stanje nije utvrđeno.</td></tr>
 <tr><th scope="row"><code>claims</code></th><td>Lista objavljenih navoda. Svaki navod ima svoj nivo, tekst i listu upućivanja na izvore (lista može biti prazna); ne spajati ih po imenu.</td></tr>
 <tr><th scope="row"><code>claims[].level</code></th><td>Oznaka vrste ili nivoa navoda iz javnog prikaza. PROFILE_CONTEXT je kontekst profila, ne pojedinačna potvrda navoda. SOURCE_UNRESOLVED znači da vezani izvor nije razrešen, SOURCE_REVIEW_PENDING da pregled izvora nije završen, a UNKNOWN da nivo nije utvrđen. SOURCE_RECORD označava zapis kako je prenet iz izvora, CASE_LINK vezu sa predmetom, a MENTION_ONLY mašinski pronađeno pominjanje, ne potvrđen događaj. Prikazane ocene visoka, srednja i niska nisu pravne ocene.</td></tr>
 <tr><th scope="row"><code>claims[].text</code></th><td>Tekst navoda ili opis redakcije iz objavljenog prikaza, ne ceo izvorni dokument.</td></tr>
@@ -27,6 +27,18 @@
 <tr><th scope="row"><code>claims[].sourceRefs</code></th><td>Lista celih brojeva koji upućuju na tabelu sources istog zapisa, počevši od nule. Redosled i ponavljanja izvornih upućivanja ostaju isti.</td></tr>
 <tr><th scope="row"><code>profileSourceRefs</code></th><td>Ako postoji, lista upućivanja na izvore celog profila, u istoj tabeli sources i u izvornom redosledu. To nije lista potvrda pojedinačnih navoda.</td></tr>
 </tbody></table>
+<h2>Kako čitati status različitih vrsta zapisa</h2>
+<p><code>status</code> nije jedinstveni tip polja. Kod <code>osoba</code> to je tekstualna oznaka pokrivenosti profila, npr. <code>sourced-public-profile</code> ili <code>source-unresolved</code>; <code>ELECTION_CONTENT_EXCLUDED</code> označava sadržaj zadržan prema pravilu izborne tišine. Kod <code>subjekt</code> tekstualna oznaka prenosi objavljeni status pregleda ili zapisa, npr. <code>AI_SOURCE_REVIEW_PENDING_EDITORIAL</code> ili <code>UNKNOWN</code>. Kod <code>opstina</code> oznaka opisuje pokrivenost javnim prikazom. Nijedna od tih oznaka nije pravni ishod.</p>
+<p>Kada je stanje predmeta objavljeno kao objekat, <code>status.label</code> je zabeleženo stanje, a <code>status.asOf</code> datum tog stanja, ne datum svakog događaja niti potvrda današnjeg stanja. <code>availability</code> razlikuje zabeleženo stanje (<code>RECORDED</code>) od nepoznatog (<code>UNKNOWN</code>). <code>graphContext</code> govori da li je odgovarajući javni graf usaglašen sa objavljenim zapisom (<code>MATCHED</code> ili <code>UNAVAILABLE</code>), ne da li je navod istinit. <code>verificationStatus</code> i opcioni <code>reviewLabel</code>, <code>reviewNote</code> opisuju stanje pregleda, odvojeno od pravnog ishoda.</p>
+<p><code>status.legalOutcome</code> je oznaka pravnog ishoda u objavljenom zapisu predmeta; <code>status.legalOutcomeLabel</code> je tekst za čitaoca, koji može precizirati šta je u izvorima zabeleženo za taj predmet. Ne zaključujte oznaku iz teksta niti ishod pojedinačne osobe iz ishoda predmeta. Ako je <code>status</code> tekstualna oznaka <code>UNKNOWN</code> umesto objekta, ili tražena polja nedostaju, nemojte dopunjavati pravni ishod pretpostavkom.</p>
+<pre><code>function caseOutcome(record) {
+  const s = record?.status;
+  if (record?.kind !== "predmet" || !s || typeof s !== "object" || Array.isArray(s) ||
+      typeof s.legalOutcome !== "string" || typeof s.legalOutcomeLabel !== "string" ||
+      !(typeof s.asOf === "string" || s.asOf === null)) return null;
+  return {code: s.legalOutcome, label: s.legalOutcomeLabel, asOf: s.asOf};
+}</code></pre>
+<p>Primer vraća odvojenu oznaku, tekst i izvorni datum predmeta, ili <code>null</code> kada očekivani oblik nije dostupan. To nije zaključak o krivici niti potvrda da drugog zapisa nema.</p>
 <p>Dodatna polja zavise od vrste zapisa i od objavljenog prikaza. Gde postoji sourceCoverage, oznake resolved, partial i unknown opisuju pokrivenost izvorima; caveat je izdvojena napomena o ograničenju. U opštinskom prikazu section označava odeljak, role ulogu zapisa, data prikazane pojedinosti, a sourceAsset objavljeni polazni pregled. Indeks sadrži <code>schemaVersion</code>, <code>edition</code>, <code>editionDate</code>, <code>counts</code>, <code>records</code> i <code>exclusions</code>. Stavka u <code>records</code> navodi <code>id</code>, <code>title</code>, <code>page</code>, <code>path</code> i <code>sha256</code>.</p>
 <p><code>path</code> je relativna putanja prema direktorijumu <code>podaci/v1/</code>, u kome se nalazi <code>indeks.json</code>, a ne prema adresi <code>page</code>. Na primer, vrednost <code>predmet/&lt;id&gt;.json</code> iz indeksa vodi do zapisa u istom izdanju. <code>sha256</code> je SHA-256 sažetak tačnih bajtova izvezene JSON datoteke; proverava njen sadržaj, ne istinitost navoda ili originalni izvor.</p>
 <h2>Obuhvat pregleda opštinskih zapisa</h2><p>U opštinskim zapisima, gde postoji <code>sections[role].coverage</code>, to je napomena o tome šta je pregledano za konkretnu šifru, ne dodatni navod. Vrednost <code>scope</code> je <code>STAGED_REVIEWED_PROJECTION_ONLY</code>: samo zadržana, pregledana projekcija izvora, bez tvrdnje da je pretražen čitav internet ili svaki izvor. Ne spaja se po nazivu opštine.</p>
@@ -39,6 +51,27 @@
 <li><code>NO_QUALIFIED_ROWS</code> – pregledana veza mesta postoji, ali u zadržanoj projekciji nema kvalifikovanog reda za taj odeljak; nije dokaz da podaci ne postoje.</li></ul>
 <p><code>coverage.sources</code> sadrži neposredno navedene metapodatke izvora koji svedoče o obuhvatu pregleda (url, publisher, date, dateKind). To nisu brojevi <code>sourceRefs</code> niti potvrda pojedinačnih navoda. Kod pregleda postojećeg grafa ova lista može biti prazna; izvori kvalifikovanih navoda čitaju se pomoću upućivanja u tabeli sources konkretnog zapisa. Nepostojanje polja ili njegova vrednost null ne dokazuju da je izvor pregledan ili da podataka nema.</p>
 <p>Ako je sadržaj odeljka zadržan prema pravilu izborne tišine, dodatno <code>coverage.publicationStatus</code> i status odeljka mogu označiti <code>PARTIAL_ELECTION_EXCLUSION</code> ili <code>ELECTION_CONTENT_EXCLUDED</code>. Rezultat pregleda nije isto što i obim objavljenih navoda.</p>
+<h2>Gotov čitač podataka</h2><p><a href="reader.mjs" download>Preuzmite reader.mjs</a> (JavaScript modul bez dodatnih biblioteka, za savremeni pregledač ili Node.js 20+). Otvara indeks i proverava SHA-256 tačnih bajtova izabranog zapisa, oznaku izdanja, vrstu i id, pre nego što proširi upućivanja na izvore. Ne preuzima sadržaj članaka niti otvara adrese izvora.</p>
+<pre><code>import {openURL} from "./reader.mjs";
+const edition = await openURL(new URL("indeks.json", location.href).href);
+const listed = edition.list("predmet");
+if (listed.length) {
+  const {packed, expanded} = await edition.get("predmet", listed[0].id);
+  console.log(expanded.claims);
+}</code></pre>
+<p>Primer je namenjen modulu na ovoj adresi; za lokalne datoteke koristite <code>openEdition(readBytes)</code>, gde funkcija iz tačne relativne putanje vraća originalne bajtove (<code>Uint8Array</code>). <code>packed</code> čuva originalni JSON, a <code>expanded</code> razrešava izvore u istom redosledu sa ponavljanjima. Uspešna provera znači slaganje sa učitanim indeksom, ne potvrdu istinitosti ili autentičnosti izvora. Pri promeni izdanja ponovo učitajte indeks ako je provera zapisa neuspešna.</p>
+<h2>Pregled zapisa</h2><p>Na <a href="catalog.html">stranici za pretragu</a> dugme <strong>Pročitaj zapis</strong> proverava SHA-256 originalnih bajtova, vrstu, id i izdanje, pa prikazuje navode, nivo i izvore čitljivim rečima. Oznake, identifikatori, redosled i ponovljena upućivanja ostaju samo u JSON zapisu, koji je tamo povezan. Adresa izvora se otvara tek na klik.</p>
+<h2>Preuzimanje tačnog izbora</h2><p>U pretrazi označite pojedinačne zapise ili tekuću stranu, bez spajanja po imenu. Izbor ostaje pri promeni upita. Nakon provere svakog zapisa, preuzmite originalni JSON (jedan zapis) ili NDJSON (više zapisa) i posebnu potvrdu. Nijedan delimičan izvoz se ne priprema ako provera ne uspe. NDJSON zadržava originalne bajtove svakog JSON zapisa; samo ako nedostaje završni novi red, dodaje se razdvajač. Ako zapis nije u jednom redu, preuzmite ga kao pojedinačni JSON.</p>
+<p>Potvrda navodi izdanje, SHA-256 cele preuzete datoteke i za svaki zapis <code>kind</code>, <code>id</code>, <code>path</code>, <code>page</code>, <code>sha256</code>, <code>byteOffset</code> (počevši od nule) i <code>byteLength</code> originalnih bajtova. Uzmite taj raspon iz preuzete datoteke, bez dopisivanja ili preuređivanja, za nezavisnu proveru sažetka. Izbor ne preuzima tekstove izvora, a svi sadržani navodi i upućivanja ostaju u izvornom JSON obliku.</p>
+<pre><code>import {exportSelection} from "./selection.mjs";
+const picked = edition.list("predmet").slice(0, 1);
+if (picked.length) {
+  const files = await exportSelection(edition, [{kind:"predmet", id:picked[0].id}]);
+  // files.data / files.receipt: Uint8Array
+}</code></pre>
+<p>Preuzeti fajl i potvrdu možete proveriti lokalno, bez mreže, pomoću već ponuđenog modula <code>selection.mjs</code>. Funkcija <code>verifySelection(data, receipt)</code> prima oba originalna niza bajtova (Uint8Array), proverava SHA-256, svaki raspon i identitet zapisa, izdanje i tačne razdvajače. Vraća true ili prijavljuje grešku. To potvrđuje slaganje fajla sa dostavljenom potvrdom, ne autentičnost potvrde ili istinitost navoda.</p>
+<pre><code>import {verifySelection} from "./selection.mjs";
+await verifySelection(data, receipt); // oba originalna Uint8Array</code></pre>
 <h2>Kako pročitati izvore navoda</h2><p>Za svaku vrednost <code>i</code> u <code>sourceRefs</code> uzmite <code>sources[i]</code> iz istog JSON zapisa. Nula je prvi izvor, jedan drugi; brojevi nemaju značenje nivoa navoda ili identifikatora izvora. Na primer, lista <code>[2,0,2]</code> znači treći, prvi, pa ponovo treći izvor, tim redom. Ne uklanjajte ponavljanja i ne povezujte brojeve iz različitih zapisa. Isto važi za <code>profileSourceRefs</code>, ako postoji. Tabela ne spaja različite objekte samo zato što imaju isti id.</p>
 <p>Ako je <code>sourceScope</code> označen kao <code>profile-context-not-individual-claim</code>, navedeni izvori su kontekst profila, ne potvrda konkretnog navoda. Nedostajući izvor i prazna lista upućivanja ne znače da izvori ne postoje.</p>
 <h2>Kako koristiti i citirati podatke</h2><p>Navod, veza, uloga u predmetu i prisustvo u skupu nisu dokaz krivice, prekršaja ili odgovornosti. Pročitajte izvor i kontekst na stranici. Nivo navoda nije sudska odluka. Ne izvodite identitet ili vezu iz jednakih imena.</p>

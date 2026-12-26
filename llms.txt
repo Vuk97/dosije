@@ -2,21 +2,32 @@
 
 > Javni pregled predmeta, osoba, subjekata i opština u Srbiji, sa navodima i upućivanjem na izvore.
 
-Mašinski format v1. Javno izdanje: c3b16a36cc751beb6f5946eadb608bc7845cff76. Datum izdanja: 2026-10-24.
+Mašinski format v1. Javno izdanje: 950e147576bc0570bb0783ed616c0334dded9544. Datum izdanja: 2026-10-24.
 
 ## Podaci
 
 - [Uputstvo za javne podatke](podaci/v1/README.html): polja, obuhvat i način citiranja.
 - [Indeks zapisa](podaci/v1/indeks.json): putanje do JSON zapisa i javnih stranica.
+- [Gotov čitač v1](podaci/v1/reader.mjs): proverava sažetak i izdanje, pa razrešava upućivanja na izvore.
+- [Pretraga javnog indeksa](podaci/v1/catalog.html): naslov, vrsta, čitljiv prikaz navoda i izvora, izvoz izabranih zapisa, bez automatskog otvaranja izvora.
+- [Izvoz izabranih zapisa](podaci/v1/selection.mjs): izvorni JSON ili NDJSON i potvrda sa izdanjem, SHA-256 i tačnim rasponima bajtova.
 - [Licenca javnih metapodataka](podaci/LICENSE.txt): CC BY 4.0 za izvedene metapodatke; naslovi i linkovi članaka i dokumenata ostaju vlasništvo izdavača.
 - [Metodologija](./#/metodologija): kako su navodi i izvori predstavljeni.
 - [Ispravke i izvori](./#/doprinesi): prijava greške ili dodatnog izvora.
 
-Broj izvezenih zapisa: osoba=458, predmet=176, subjekt=5012, opstina=202.
+Broj izvezenih zapisa: osoba=458, predmet=178, subjekt=5012, opstina=202.
 
 U indeksu je path relativna putanja prema podaci/v1/ (gde je indeks.json), page je puna adresa javne stranice, a sha256 sažetak tačnih bajtova JSON zapisa. Oznaka editionDate je datum izdanja, ne datum izvora.
 
 Svaki zapis ima tabelu sources; claims[].sourceRefs i opcioni profileSourceRefs su celobrojni indeksi od nule u toj tabeli, ne identifikatori ili nivoi navoda. Izvorni redosled i ponavljanja se čuvaju: [2,0,2] znači sources[2], sources[0], sources[2]. Koristite istu tabelu konkretnog zapisa; ne spajajte različite izvore samo po imenu ili id.
+
+Modul selection.mjs nudi i verifySelection(data, receipt): lokalna provera oba originalna Uint8Array, SHA-256, raspona, identiteta, izdanja i razdvajača. Vraća true ili prijavljuje grešku. To je slaganje sa dostavljenom potvrdom, ne autentičnost potvrde ili istinitost navoda.
+
+## Status zapisa
+
+status može biti tekstualna oznaka ili objekat. Kod osoba tekst opisuje pokrivenost profila (sourced-public-profile, source-unresolved, ELECTION_CONTENT_EXCLUDED); kod subjekata objavljeni status pregleda ili zapisa (npr. AI_SOURCE_REVIEW_PENDING_EDITORIAL, UNKNOWN); kod opština pokrivenost javnim prikazom. Nemojte čitati te oznake kao pravni ishod.
+
+Objekat status predmeta, kada je dostupan, sadrži label i asOf (zabeleženo stanje i njegov datum), availability (RECORDED ili UNKNOWN), graphContext (MATCHED ili UNAVAILABLE), verificationStatus i opcione reviewLabel, reviewNote (stanje pregleda). legalOutcome je oznaka ishoda u objavljenom zapisu predmeta; legalOutcomeLabel je tekst za čitaoca, koji može precizirati izvorni zapis. Čitajte ih odvojeno, ne zaključujte oznaku iz teksta ili ishod pojedinačne osobe iz ishoda predmeta. Ako status nije objekat ili polja nedostaju, pravni ishod ne dopunjavajte pretpostavkom.
 
 ## Obuhvat opštinskih zapisa
 

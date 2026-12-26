@@ -36,6 +36,19 @@
   function render(assertions, names = {}, routes = {}) {
     const rows = Array.isArray(assertions) ? assertions : [];
     const indexes = new Map(rows.map((row, index) => [row.id, index]));
+    // Reverse navigation uses only the existing exact componentOf field;
+    // neither amounts nor counterparties can establish this relationship.
+    const exactId = id => typeof id === 'string' && id.length > 0 && id.trim() === id && !/[\u0000-\u001f\u007f]/.test(id);
+    const counts = new Map(), components = new Map();
+    for (const row of rows) if (exactId(row.id)) counts.set(row.id, (counts.get(row.id) || 0) + 1);
+    rows.forEach((row, index) => {
+      if (!exactId(row.id) || !exactId(row.componentOf) || row.id === row.componentOf ||
+          counts.get(row.id) !== 1 || counts.get(row.componentOf) !== 1) return;
+      const parentRow = rows[indexes.get(row.componentOf)];
+      if (parentRow.componentOf === row.id) return;
+      if (!components.has(row.componentOf)) components.set(row.componentOf, []);
+      components.get(row.componentOf).push(index);
+    });
     const cards = rows.map((item, index) => {
       const nature = labels[item.amountNature] || labels.UNKNOWN;
       const source = item.source || {};
@@ -48,6 +61,11 @@
       const component = item.componentOf
         ? parent === undefined ? '<p class="finance-component">Део другог записа који није у овом избору.</p>'
           : `<p class="finance-component">Део већег записа. <button type="button" data-finance-parent="${parent}">Прикажи надређену ставку</button></p>`
+        : '';
+      const childIndexes = components.get(item.id) || [];
+      const childLinks = childIndexes.length
+        ? `<p class="finance-components">Саставни записи у овом избору: ${childIndexes.map((target, i) =>
+          `<button type="button" data-finance-component="${target}">Прикажи саставни запис${childIndexes.length > 1 ? ' ' + (i + 1) : ''}</button>`).join(' ')}</p>`
         : '';
       const classText = classes[item.claimClass] || 'Статус извора захтева проверу';
       const from = escape(names[item.from] || item.from || 'Пошиљалац није наведен');
@@ -64,7 +82,7 @@
         ${item.percentage != null ? `<span class="finance-share">Удео: ${escape(item.percentage)}%</span>` : ''}
         <p class="finance-dates">Догађај: ${escape(item.eventDate || 'датум није утврђен')} · Период: ${escape(item.validity?.start || '?')} до ${escape(item.validity?.end || '?')}</p>
         <p class="finance-class">Статус записа: ${escape(classText)}</p>
-        ${amountNotice}${component}
+        ${amountNotice}${component}${childLinks}
         <div class="finance-source">
           <p>${escape(source.title || 'Наслов извора није наведен')} · ${escape(source.publisher || 'Издавач није наведен')}</p>
           <p>Сажетак извора: ${escape(source.passage || 'Опис извора није сачуван.')}</p>
@@ -82,9 +100,11 @@
   }
 
   if (typeof document !== 'undefined') document.addEventListener('click', event => {
-    const button = event.target.closest('[data-finance-parent]');
+    const button = event.target.closest('[data-finance-parent]') || event.target.closest('[data-finance-component]');
     if (!button) return;
-    const parent = document.querySelector(`[data-finance-record="${button.dataset.financeParent}"]`);
+    const target = button.dataset.financeParent ?? button.dataset.financeComponent;
+    if (button.dataset.financeParent === undefined && !/^(0|[1-9][0-9]*)$/.test(target)) return;
+    const parent = document.querySelector(`[data-finance-record="${target}"]`);
     if (parent) { parent.querySelector('details').open = true; parent.scrollIntoView({block:'center'}); parent.focus({preventScroll:true}); }
   });
 

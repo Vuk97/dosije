@@ -1,0 +1,30 @@
+/* The menu shared by every tool page: a few tools in the bar, all of them under „Сви алати". Markup: scripts/alati_nav.py. */
+header .alati-svi { position: relative; margin-left: auto; }
+header .alati-svi > summary { display: inline-flex; align-items: center; min-height: 40px; padding: 0 .8rem; border: 1px solid #789786; border-radius: 6px; color: #eaf5e5; font-weight: 800; cursor: pointer; list-style: none; white-space: nowrap; }
+header .alati-svi > summary::-webkit-details-marker { display: none; }
+header .alati-svi > summary::after { content: "▾"; margin-left: .45rem; }
+header .alati-svi[open] > summary::after { content: "▴"; }
+header .alati-svi > summary:focus-visible, header .alati-spisak a:focus-visible { outline: 3px solid #f1c77f; outline-offset: 2px; }
+header .alati-spisak { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 40; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem 1.5rem; width: min(58rem, calc(100vw - 2.5rem)); box-sizing: border-box; padding: 1rem 1.2rem; background: #173a37; border: 1px solid #789786; border-radius: 8px; box-shadow: 0 12px 30px rgba(0, 0, 0, .45); }
+header .alati-spisak p { margin: 0 0 .2rem; color: #f1c77f; font-weight: 800; }
+header .alati-spisak ul { margin: 0; padding: 0; list-style: none; }
+header .alati-spisak a { display: block; min-height: 0; padding: .4rem 0; color: #eaf5e5; font-weight: 400; text-decoration: none; line-height: 1.35; }
+header .alati-spisak a:hover strong { text-decoration: underline; }
+header .alati-spisak a[aria-current="page"] strong { color: #f1c77f; }
+header .alati-spisak span { display: block; font-size: .9rem; color: #c5d6c4; }
+@media (max-width: 1080px) {
+  body > header:has(> .alati-svi) { position: relative; }
+  body > header > .alati-svi { position: static; }
+  header .alati-spisak { left: 1.25rem; right: 1.25rem; top: 100%; width: auto; }
+}
+@media (max-width: 900px) { header .alati-spisak { grid-template-columns: 1fr 1fr; } header .alati-spisak > :last-child { grid-column: 1 / -1; } header .alati-spisak > :last-child ul { display: grid; column-gap: 1.5rem; grid-template-columns: 1fr 1fr; } }
+/* On a phone the menu stands beside the site's name, the short row under it slides sideways, and the open list lies over the page. */
+@media (max-width: 760px) {
+  body > header > .alati-svi { order: 1; }
+  body > header > .alati-svi ~ .pismo { margin-left: 0; }
+  body > header:has(> .alati-svi) > nav { flex: 1 1 100%; min-width: 0; max-width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 2rem; box-sizing: border-box; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+  body > header:has(> .alati-svi) > nav a { flex: none; white-space: nowrap; }
+  header .alati-spisak { left: .75rem; right: .75rem; top: 3.6rem; }
+}
+@media (max-width: 600px) { header .alati-spisak, header .alati-spisak > :last-child ul { grid-template-columns: 1fr; } }
+@media print { header .alati-svi { display: none; } }

@@ -19,9 +19,13 @@ Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja 
 | [Šta se pomerilo](posle-promene.md) | koji predmeti imaju nov korak organa posle izbora 25. oktobra 2026, koji stoje i koliko dana, bez zaključka o uzroku |
 | [Predmet za dva minuta](predmet-za-dva-minuta.md) | kako pravila od zapisa jednog predmeta prave nekoliko kartica, bez skraćivanja rečenica i bez jezičkog modela |
 | [Sudnica](sudnica.md) | kako je utvrđena faza svakog postupka, kako se broje dani od poslednjeg zabeleženog koraka i iz kojih predmeta je računato trajanje |
+| [Predmet kao film](film.md) | kako se od kartica predmeta pravi kratak video, šta mora da ostane u svakom kadru i kako nastaje datoteka |
 | [Dosije na engleskom](english.md) | kako se predmeti prevode rečenicu po rečenicu, šta se poredi i kako stranica kaže da prevod kasni |
+| [Zidne novine](novine.md) | šta ulazi na odštampan list o jednom mestu, kojim redom i šta se nikad ne štampa |
 | [Rentgen članka](rentgen.md) | koga i šta iz zapisa pominje nalepljeni tekst, i šta zapis o njima ima a tekst ne pominje |
+| [Dosije uz vest](dodatak.md) | isto to u samoj vesti: dodatak za pregledač, dugme za obeleživače i „Podeli“ na telefonu |
 | [Ko je nadležan](ko-je-nadlezan.md) | koji organ mora da postupi u konkretnom problemu, po kom zakonu i u kom roku, sa izvorom svake tvrdnje |
+| [Sef za dokaze](sef.md) | šta strana čita i čisti u datotekama čitaoca, kako je paket zaključan i od čega ne štiti |
 | [Živa hronologija](ziva-hronologija.md) | jedna vremenska osa predmeta, poslednji korak organa i dani bez pomaka |
 | [Ponovljena vest](ponovljena-vest.md) | kako se ista vest iz više medija prikazuje kao jedna stavka |
 | [Mere misije](mere-misije.md) | deset mera M1–M10 iz `scripts/mission_metrics.py` |

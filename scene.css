@@ -58,3 +58,96 @@
 @media(max-width:600px){.profile-hero{align-items:flex-start;gap:1rem}.profile-portrait .portrait{width:72px;height:72px}.profile-identity h1{font-size:1.8rem}.profile-tabs{padding:.8rem;gap:.3rem}.profile-tabs button{padding:.55rem .65rem;font-size:.82rem}.profile-content{padding:.8rem}.profile-fold>div{padding:.7rem}}
 .scene-monitoring{margin-top:2rem;border-top:1px solid #71988a}.scene-monitoring>p{color:#c3d2c5;font-size:.8rem}.scene-monitor{margin:.5rem 0;background:#193a36;border:1px solid #527266}.scene-monitor summary{cursor:pointer;padding:.8rem}.scene-monitor summary span,.scene-monitor summary strong{display:block}.scene-monitor summary span{color:#f1bf72;font-size:.7rem}.scene-monitor summary strong{margin-top:.3rem;font-size:.85rem}.scene-monitor>div{padding:0 .8rem 1rem;color:#d8e5d8;font-size:.8rem;line-height:1.5}.scene-monitor a{text-decoration:underline;color:#d5edc8}
 @media(max-width:600px){.scene-participants{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;overflow:visible}.scene-case-person{width:100%;min-width:0;min-height:0;flex:none;align-self:stretch}.scene-case-person>span{min-width:0}.scene-case-person strong,.scene-case-person small:last-child{overflow-wrap:anywhere}.scene-events{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;overflow:visible;padding:0 0 .4rem 1.15rem}.scene-events:before{content:'';position:absolute;top:.35rem;bottom:.55rem;left:.35rem;width:2px;background:#71988a}.scene-event{position:relative;width:100%;min-width:0;max-width:none;white-space:normal}.scene-event:before{content:'';position:absolute;top:1.05rem;left:-1.05rem;width:.55rem;height:.55rem;border:2px solid var(--night);border-radius:50%;background:#a9d8b7}.scene-event.selected:before{background:var(--amber)}.scene-event strong{display:block;-webkit-line-clamp:unset;-webkit-box-orient:unset;overflow:visible;overflow-wrap:anywhere}}
+
+/* Case and profile reading: allow the actual flex/grid children to shrink on phones.
+   Keep the desktop layout, portrait crop and existing scrollable relation drawer. */
+@media (max-width: 560px) {
+  :is(.scene[aria-label="Сцена предмета"], .person-profile),
+  .person-profile .scene {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    overflow: visible;
+    overflow-wrap: anywhere;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) .scene-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) :is(.scene-grid, .scene-stage, .scene-drawer, .scene-hud, .scene-intro, .scene-nav, .scene-paths, .scene-participants, .scene-events, .scene-case-status, .scene-evidence, .scene-sources, .scene-object > span, .scene-tags) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) :is(.scene-hud > a, .scene-hud > a.scene-brand, .scene-nav > a, .scene-hud label) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) .scene-hud > a.scene-brand {
+    flex: 1 1 12rem;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) .scene-hud label {
+    flex-wrap: wrap;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) .scene-hud select {
+    margin-left: 0;
+    min-inline-size: 40px;
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .person-profile .profile-hero {
+    flex-wrap: wrap;
+  }
+  .person-profile .profile-identity {
+    flex: 1 1 12rem;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+  .person-profile :is(.profile-content, .profile-panel, .profile-intro-card, .profile-registry, .profile-source-card, .profile-empty, .profile-fold, .profile-fold > div, .profile-dossier-fold, .person-dossier, .dossier-block, .profile-tabs, .profile-stats, .profile-hero-actions) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+  .person-profile :is(.profile-tabs > button, .profile-hero-actions > button, .profile-hero-actions > a, .profile-stats > span) {
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) :is(.scene-brand > span, .scene-intro > span, .scene-intro > small, .scene-case-status > small, .scene-case-status > p, .scene-object small, .scene-event small, .scene-event strong, .scene-evidence > span, .scene-tags > span, .scene-sources a small, .scene-case-link span, .scene-case-link small, .scene-hud label, .scene-hud select, .scene-review-pending) {
+    font-size: max(12px, .875rem);
+    line-height: 1.4;
+  }
+  .person-profile :is(.profile-kicker, .profile-stats > span, .profile-scope, .profile-tabs > button, .profile-hero-actions > button, .profile-hero-actions > a) {
+    font-size: max(12px, .875rem);
+  }
+  :is(.scene[aria-label="Сцена предмета"], .person-profile .scene) :is(button, select, summary),
+  .person-profile :is(button, select, summary, [role="button"], a.button, a.btn, .profile-hero-actions > a) {
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .person-profile .profile-hero-actions > a {
+    display: inline-flex;
+    align-items: center;
+  }
+  /* The years strip remains horizontally scrollable, with every year visible
+     on scroll; its individual links and captions no longer need tiny labels. */
+  .person-profile .person-years-row a {
+    flex: 1 0 40px;
+    min-inline-size: 40px;
+    min-block-size: 40px;
+    font-size: max(12px, .75rem);
+  }
+  .person-profile .person-years-row .py-dots {
+    font-size: max(12px, .75rem);
+  }
+  .person-profile .person-dossier :is(header > p, header > .eyebrow, .dossier-badge, .dossier-item small, .dossier-item .timeline-source, .dossier-block .scope-badge, .dossier-more > summary) {
+    font-size: max(12px, .75rem);
+  }
+  /* Source-tab evidence labels retain readable text at phone widths. */
+  .person-profile .profile-source-card .source-card :is(h3, p, .source-kind) {
+    font-size: max(12px, .875rem);
+    overflow-wrap: anywhere;
+  }
+}

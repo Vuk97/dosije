@@ -67,10 +67,49 @@
         return `<a href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${source.publisher||source.title?exactName(source.id,source.publisher||source.title):'Извор'} ↗</a>`;
       } catch {return '';}
     };
-    const ownershipRows=(owner?.chains||[]).flatMap(chain=>chain.steps.map(step=>{
+    const chainSteps=(owner?.chains||[]).flatMap(chain=>chain.steps||[]);
+    const holdings=owner?.holdings||[], approvals=owner?.approvalEvidence||[];
+    const edgesOf=step=>(step.edges||[]).filter(edge=>key(edge.relationId));
+    const pair=step=>key(step.ownerId)&&key(step.toId)?step.ownerId+'/'+step.toId:null;
+    const variants=new Map();
+    for(const step of [...chainSteps,...holdings,...approvals]){
+      const at=pair(step),edges=edgesOf(step);
+      if(!at||!edges.length)continue;
+      if(!variants.has(at))variants.set(at,new Set());
+      variants.get(at).add(JSON.stringify([step.period,step.percent,edges.map(edge=>edge.relationId).sort()]));
+    }
+    const approvalIds=new Set(approvals.flatMap(step=>edgesOf(step).map(edge=>edge.relationId)));
+    const seenRelations=new Set(), seenLegacyRows=new Set();
+    const ownershipRows=[], approvalRows=[];
+    let separateEvidence=false;
+    function append(step,target,explicit=false){
+      const edges=edgesOf(step), isApproval=target===approvalRows;
+      const unseen=edges.filter(edge=>!seenRelations.has(edge.relationId)&&(isApproval||!approvalIds.has(edge.relationId)));
+      if(edges.length&&!unseen.length)return;
+      // A path may contain only part of a source step already displayed. Never
+      // attach its old aggregate citation list to an unseen relation.
+      if(edges.length&&unseen.length!==edges.length){
+        for(const edge of unseen)append({...step,edges:[edge],percent:edge.percent,period:edge.period,
+          claimLevel:edge.claimLevel,sources:edge.sources},target,true);
+        return;
+      }
       const cited=(step.sources||[]).map(src).filter(Boolean);
-      return cited.length&&step.ownerName&&step.toName?`<li>${exactName(step.ownerId,step.ownerName)} → ${exactName(step.toId,step.toName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')} · ${cited.join(' · ')}</li>`:'';
-    })).filter(Boolean);
+      if(!cited.length||!step.ownerName||!step.toName)return;
+      const showEvidence=edges.length&&(explicit||isApproval||(variants.get(pair(step))?.size||0)>1);
+      const labels=showEvidence?[...new Set(edges.map(edge=>edge.label).filter(label=>typeof label==='string'&&label))]:[];
+      const row=`<li${showEvidence?` data-ownership-relations="${esc(edges.map(edge=>edge.relationId).join(' '))}"`:''}>${exactName(step.ownerId,step.ownerName)} → ${exactName(step.toId,step.toName)}${step.percent==null?'':` · ${esc(fmt.format(step.percent))}%`} · ${esc(step.period||'период није утврђен')} · ${esc(step.claimLevel||'према извору')}${labels.length?` · ${labels.map(label=>esc(label)).join(' ; ')}`:''} · ${cited.join(' · ')}</li>`;
+      if(!edges.length){
+        if(seenLegacyRows.has(row))return;
+        seenLegacyRows.add(row);
+      }else edges.forEach(edge=>seenRelations.add(edge.relationId));
+      if(showEvidence)separateEvidence=true;
+      target.push(row);
+    }
+    // Keep the established chain order, then show direct retained evidence
+    // even when no qualified chain can be derived from it.
+    chainSteps.forEach(step=>append(step,ownershipRows));
+    holdings.forEach(step=>append(step,ownershipRows,true));
+    approvals.forEach(step=>append(step,approvalRows,true));
     const coverage=data?.months.size?`<p>${data.months.size} месеци са датираним чланцима у обрађеном узорку; остали месеци су непознати.</p><details><summary>Чланци у узорку по месецима</summary>${archiveEnabled?'<p>Јавна архива је засебан избор и не мора обухватити све чланке у обрађеном узорку.</p>':''}<ul>${[...data.months].sort(([a],[b])=>b.localeCompare(a)).map(([month,total])=>`<li>${esc(month)} · ${fmt.format(total)}${archiveEnabled?` · <a data-publisher-month-archive href="#/arhiva?medij=${encodeURIComponent(id)}&amp;mesec=${encodeURIComponent(month)}">Јавна архива: ${esc(month)}</a>`:''}</li>`).join('')}</ul></details>`:'<p>Број обрађених чланака по месецу није доступан за овај медиј у овом издању.</p>';
     const frequencyMonths=data?.months.size&&frequencyView?.publisherRows?[...data.months.keys()].sort().reverse().map(month=>{
       const result=frequencyView.publisherRows(id,month,frequency);
@@ -86,7 +125,7 @@
     const relative=[...(data?.comparison||[])].filter(([c])=>caseTitle(c)).sort((a,b)=>a[0].localeCompare(b[0])).map(([c,months])=>
       `<li>${caseLink(c)}<ul>${[...months].sort(([a],[b])=>b.localeCompare(a)).map(([month,{total,peers}])=>`<li>${esc(month)}: нема повезаног извора у узорку; ${fmt.format(total)} чланака по медију · ${peers.map(peer=>`<a href="${link(peer.id)}">${snapshot.publishers[peer.id]?exactName(peer.id,snapshot.publishers[peer.id]):esc(peer.id)}</a> (${fmt.format(peer.count)})`).join(' · ')}</li>`).join('')}</ul></li>`);
     return {heading,headingHtml:exactName(id,heading),html:`<p><a href="#/mediji">Сви медији</a>${archiveEnabled?` · <a href="#/arhiva?medij=${encodeURIComponent(id)}">Чланци овог медија у архиви</a>`:''}</p>
-      <h2>Власништво према изворима</h2>${ownershipRows.length?`<ul>${[...new Set(ownershipRows)].join('')}</ul>`:'<p>Власничка веза са проверљивим извором није унета за овај идентификатор.</p>'}
+      <h2>Власништво према изворима</h2>${ownershipRows.length?`<ul>${ownershipRows.join('')}</ul>`:'<p>Власничка веза са проверљивим извором није унета за овај идентификатор.</p>'}${separateEvidence?'<p>Ово су засебни записи извора за наведене периоде, не утврђивање садашњег власника.</p>':''}${approvalRows.length?`<h2>Регулаторна одобрења — закључење није потврђено</h2><p>Одобрење предложеног стицања није доказ да је продаја или пренос удела завршен.</p><ul>${approvalRows.join('')}</ul>`:''}
       <h2>Обрађени чланци</h2>${coverage}
       <h2>Учесталост помена у обрађеном узорку</h2><p>Механички препознати помени су сигнали ниске поузданости. Удео је број чланака са поменом подељен бројем обрађених датираних чланака тог месеца.</p>
       ${frequencyMonths?`<details><summary>Отворите месечне уделе</summary>${frequencyMonths}</details>`:'<p>Учесталост није доступна за овај медиј у овом издању.</p>'}

@@ -18,7 +18,14 @@ const yearLabel=k=>k==='UNKNOWN'?'година непозната':k;
 const identifier=x=>typeof x==='string'&&/^[a-z0-9][a-z0-9_-]{0,119}$/.test(x);
 const yearValid=x=>x==='UNKNOWN'||typeof x==='string'&&/^\d{4}$/.test(x);
 const fields=['resourceName','knownUrls','discovered','referenced','queued','done','pending','failed','storedObjectPresent','indexedStoredHash','analyzedStoredHash'];
-const matches=(labels,q)=>q.split(/\s+/u).every(t=>tx(labels.join(' ')).includes(t));
+// Match displayed human labels across Serbian scripts; identifiers remain literal search tokens.
+const cyrillic=Object.freeze({а:'a',б:'b',в:'v',г:'g',д:'d',ђ:'đ',е:'e',ж:'ž',з:'z',и:'i',ј:'j',к:'k',л:'l',љ:'lj',м:'m',н:'n',њ:'nj',о:'o',п:'p',р:'r',с:'s',т:'t',ћ:'ć',у:'u',ф:'f',х:'h',ц:'c',ч:'č',џ:'dž',ш:'š'});
+const human=s=>tx(s).replace(/[а-яђјљњћџ]/g,c=>cyrillic[c]||c);
+const labelOnly=s=>/^[\p{L}\p{N}-]+(?:\.[\p{L}\p{N}-]+)+$/u.test(s)?'':s;
+const matches=(labels,q,display=[])=>{
+ const literal=tx(labels.join(' ')),folded=human(display.join(' '));
+ return q.split(/\s+/u).every(t=>literal.includes(t)||(display.length>0&&folded.includes(human(t))));
+};
 function read(data,hash=route){
  const request=parse(hash),c=data?.coverage,h=data?.historicalCues,r=data?.historicalResources;
  if(!request||data?.schema!=='dosije.public-corpus-census.v1'||data?.automaticGraphFacts!==0||data?.scope!=='PUBLIC_METADATA_CENSUS_NOT_CONTENT_ANALYSIS'||!c||!coverageKeys.every(k=>count(c[k]))||
@@ -63,6 +70,8 @@ function read(data,hash=route){
  }
  for(const row of r.rows)if(!Array.isArray(row)||row.length!==fields.length||!text(row[0])||!row.slice(1).every(count))return null;
  const q=tx(request.q),axis=request.axis;
+ const scope=request.theme===undefined?null:themes.find(t=>t.id===request.theme);
+ if(request.theme!==undefined&&(!scope||!groups.some(g=>g.themeId===request.theme&&g.outletId===request.outlet)))return null;
  if(axis==='coverage'){
   const theme=request.q?themes.find(t=>t.id===request.q):themes[0];
   if(!theme)return null;
@@ -85,23 +94,23 @@ function read(data,hash=route){
  }
  let hits=[];
  if(axis==='theme'){
-  hits=themes.filter(t=>matches([t.label,t.id],q)).sort((a,b)=>b.value-a.value);
+  hits=themes.filter(t=>matches([t.label,t.id],q,[t.label])).sort((a,b)=>b.value-a.value);
  }else if(historicalAxes.has(axis)){
   const byValue=(a,b)=>b.value-a.value;
-  hits=groups.filter(g=>matches([g.theme,g.themeId,g.outlet,g.outletId,g.year,yearLabel(g.year)],q)).sort(axis==='outlet'?byValue:(a,b)=>(a.year==='UNKNOWN')-(b.year==='UNKNOWN')||b.year.localeCompare(a.year)||byValue(a,b));
+  hits=groups.filter(g=>(!scope||(g.themeId===request.theme&&g.outletId===request.outlet))&&matches([g.theme,g.themeId,g.outlet,g.outletId,g.year,yearLabel(g.year)],q,[g.theme,labelOnly(g.outlet),yearLabel(g.year)])).sort(axis==='outlet'?byValue:(a,b)=>(a.year==='UNKNOWN')-(b.year==='UNKNOWN')||b.year.localeCompare(a.year)||byValue(a,b));
  }else if(axis==='resources'){
-  hits=r.rows.map(([label,value,...metrics])=>({label,value,metrics})).filter(g=>matches([g.label],q)).sort((a,b)=>b.value-a.value);
+  hits=r.rows.map(([label,value,...metrics])=>({label,value,metrics})).filter(g=>matches([g.label],q,[labelOnly(g.label)])).sort((a,b)=>b.value-a.value);
  }else{
   hits=data[axisFields[axis]].map(x=>({label:axis==='publisher'?x.key:axis==='date'?x.month:topicLabels[x.topic],token:x.topic,value:x.versions,urls:x.urls}))
-    .filter(x=>matches([x.label,x.token||''],q))
+    .filter(x=>matches([x.label,x.token||''],q,axis==='topic'?[x.label]:[]))
     .sort(axis==='date'?(a,b)=>b.label.localeCompare(a.label):(a,b)=>b.value-a.value);
  }
  const scale=hits.reduce((max,x)=>Math.max(max,x.value),1);
  const pageSize=20,pages=Math.max(1,Math.ceil(hits.length/pageSize));
  if(request.page>pages)return null;
- return {c,summary,request,rows:hits.slice((request.page-1)*pageSize,request.page*pageSize),total:hits.length,pages,scale,themeCount:themes.length,groupCount:groups.length,resourceCount:r.rows.length};
+ return {c,summary,request,rows:hits.slice((request.page-1)*pageSize,request.page*pageSize),total:hits.length,pages,scale,themeCount:themes.length,groupCount:groups.length,resourceCount:r.rows.length,...(scope?{scope:{theme:scope.label,outlet:names.get(request.outlet)}}:{})};
 }
-const href=({axis='theme',q='',page=1}={})=>route+'&axis='+encodeURIComponent(axis)+(q?'&q='+encodeURIComponent(q):'')+(page!==1?'&page='+page:'');
+const href=({axis='theme',q='',page=1,theme,outlet}={})=>route+'&axis='+encodeURIComponent(axis)+(theme?'&theme='+encodeURIComponent(theme)+'&outlet='+encodeURIComponent(outlet):'')+(q?'&q='+encodeURIComponent(q):'')+(page!==1?'&page='+page:'');
 const descriptions={
  theme:'Механички препознати трагови у историјским текстовима. Изаберите тему да видите расподелу по извору и години.',
  outlet:'Редови показују тему, извор и годину, по броју текстова са трагом. Упишите име извора, годину или тему да сузите поређење.',
@@ -115,7 +124,7 @@ const metricLabels=['Откривено','Референцирано','Став�
 function renderCoverage(m,compact){
  const {theme,choices,outlets,unknownYear,unknownOutlet,bothUnknown,concentration:c,summary}=m;
  const bar=(n,max)=>'<meter min="0" max="'+max+'" value="'+n+'" aria-hidden="true"></meter>';
- const table=outlets.map(r=>'<li><a href="'+esc(href({axis:'outlet',q:theme.id+' '+r.id}))+'">'+esc(r.label)+'</a> · '+r.value+' текстова'+bar(r.value,outlets[0].value)+'</li>').join('');
+ const table=outlets.map(r=>'<li><a href="'+esc(href({axis:'outlet',theme:theme.id,outlet:r.id}))+'">'+esc(r.label)+'</a> · '+r.value+' текстова'+bar(r.value,outlets[0].value)+'</li>').join('');
  const focus=c?'<aside class="atlas-concentration"><h3>Водећи именовани извор у овом узорку</h3><p><strong>'+esc(c.source)+'</strong></p><ul>'+
  '<li><strong>'+c.URLs+' / '+c.allURLs+'</strong> обрађених адреса у историјском снимку'+bar(c.URLs,c.allURLs)+'</li>'+
  '<li><strong>'+c.cued+' / '+c.allCued+'</strong> текстова са трагом ове теме, приписаних извору'+bar(c.cued,c.allCued)+'</li></ul>'+
@@ -151,6 +160,7 @@ function render(data,hash=route,{compact=false}={}){
   '<p>'+summary.documentsWithCues+' текстова са траговима · '+summary.documentsWithoutCues+' без трагова · '+summary.undatedDocuments+' без утврђене године. Година се односи на метаподатке објаве извора, не на догађај. Неусаглашен извор или датум не добија претпостављену вредност. Категорије се могу преклапати; не сабирају се као јединствени текстови.</p>'+
   axesHtml(['theme','coverage','outlet','year','resources'],'Историјска анализа')+
   '<h2>'+axes[axis]+'</h2><p>'+descriptions[axis]+(axis==='resources'?' Укупно '+m.resourceCount+' група ресурса.':'')+'</p>'+
+  (m.scope?'<p>Тачан избор: '+esc(m.scope.theme)+' · '+esc(m.scope.outlet)+' · <a href="'+esc(href({axis:'outlet',q:request.q}))+'">Уклони тачан избор</a></p>':'')+
   '<form data-corpus-atlas-search><label for="corpus-atlas-query">Претражи приказ: '+axes[axis]+'</label> <input type="search" id="corpus-atlas-query" name="q" maxlength="96" value="'+esc(request.q)+'"> <button type="submit">Претражи</button></form>'+
   '<p role="status">Групе у избору: '+total+'. Страна '+request.page+' од '+pages+'.</p>'+
   (cards?'<ol class="corpus-atlas-clusters">'+cards+'</ol>':'<p>Нема подударања у овом приказу.</p>')+
@@ -193,7 +203,7 @@ function mount(host,{data,readHash,navigate,compact=false}={}){
   if(!form?.matches?.('[data-corpus-atlas-search]')||!host.contains(form))return;
   const request=parse(readHash()),q=form.elements?.q?.value;
   if(!request||typeof q!=='string'||q.length>96||/[\p{Cc}]/u.test(q))return;
-  e.preventDefault();navigate(href({axis:request.axis,q:q.trim()}));
+  e.preventDefault();navigate(href({...request,page:1,q:q.trim()}));
  };
  host.addEventListener('submit',submit);
  return ()=>host.removeEventListener('submit',submit);

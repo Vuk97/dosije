@@ -38,3 +38,4 @@
 .item-feed-list{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.4rem;font-size:12px}
 .item-feed-list .item-feed-link{padding:2px 8px;font-size:9px}
 .follow-case-strip .item-feed-link{border-color:#527266;padding:9px 12px;font-size:inherit}
+@media(max-width:560px){.item-feed-help .item-feed-list .item-feed-link{font-size:12px;min-block-size:40px;white-space:normal;overflow-wrap:anywhere}}

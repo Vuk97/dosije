@@ -191,7 +191,10 @@
       ? `<th scope="row"><a href="${esc(link(ctx.base, state, { organ: cell, trag: '', n: PAGE }))}">${esc(cell)}</a></th>`
       : `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>` : '';
     const { chosen, shown, hasMore } = selection(tool, state);
-    const chips = [''].concat(LEVELS).map((l) => `<a class="lupa-chip${state.nivo === l ? ' active' : ''}" href="${esc(link(ctx.base, state, { nivo: l, trag: '', n: PAGE }))}">${l ? `${esc(l)} (${esc((tool.counts || {})[l] || 0)})` : 'сви нивои'}</a>`).join('');
+    // Confidence chips retain the group and text filters, but clear the selected trace.
+    const facetCounts = new Map(LEVELS.map(l => [l, 0]));
+    for (const f of select(tool, { ...state, nivo: '' })) facetCounts.set(f.level, (facetCounts.get(f.level) || 0) + 1);
+    const chips = [''].concat(LEVELS).map((l) => `<a class="lupa-chip${state.nivo === l ? ' active' : ''}" href="${esc(link(ctx.base, state, { nivo: l, trag: '', n: PAGE }))}">${l ? `${esc(l)} (${esc(facetCounts.get(l))})` : 'сви нивои'}</a>`).join('');
     const active = [state.organ ? `${tool.groupLabel || 'орган'}: ${state.organ}` : '', state.q ? `текст: ${state.q}` : '', state.trag ? 'један траг' : ''].filter(Boolean);
     const more = chosen.length > shown.length ? `<p><a class="lupa-more" href="${esc(link(ctx.base, state, { n: state.n + PAGE * 2 }))}">Прикажи још (${esc(chosen.length - shown.length)})</a></p>` : '';
     return `<section class="lupa-tool">

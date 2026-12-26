@@ -156,8 +156,23 @@
     const words = fold(query, latin).split(/[^a-z0-9]+/).filter(Boolean), hay = ` ${fold(text, latin).replace(/[^a-z0-9]+/g, ' ')}`;
     return words.length > 0 && words.every((w) => hay.includes(` ${w}`) || (w.length > 5 && hay.includes(` ${w.slice(0, -2)}`)));
   }
-  function rowHTML(card, r) {
-    if (card.k === 'ko') return `<li><b>${esc(r.i)}</b><span>${esc(r.t)}</span>${r.f ? `<small class="dz-soft">Функција ${esc(r.f[0].replace(/\.$/, ''))}: ${esc(r.f[1])}.</small>` : ''}</li>`;
+  // Actor routes are already authored by Priča; the same-edition pocket roster independently supplies their type.
+  function actorRoster(price, changes) {
+    return typeof price?.v === 'string' && price.v.length === 16 && /^[a-f0-9]{16}$/.test(price.v) && price.v === changes?.v
+      && typeof price.e === 'string' && price.e.length === 10 && /^\d{4}-\d{2}-\d{2}$/.test(price.e) && price.e === changes.e
+      && changes.ko && typeof changes.ko === 'object' && !Array.isArray(changes.ko) ? changes.ko : null;
+  }
+  function participantName(row, actors) {
+    const name = esc(row.i);
+    if (!actors || typeof row.a !== 'string' || row.a.trim() !== row.a) return name;
+    const parts = row.a.split('/');
+    if (parts.length !== 2 || !['osoba', 'subjekt'].includes(parts[0]) || !ID.test(parts[1]) || !Object.hasOwn(actors, parts[1])) return name;
+    const actor = actors[parts[1]];
+    if (!Array.isArray(actor) || actor.length !== 2 || typeof actor[0] !== 'string' || !actor[0] || actor[1] !== (parts[0] === 'osoba' ? 'o' : 's')) return name;
+    return `<a class="dz-actor-link" href="index.html#/${esc(row.a)}" aria-label="${name} — Отвори профил (потребан интернет)">${name}</a>`;
+  }
+  function rowHTML(card, r, actors) {
+    if (card.k === 'ko') return `<li><b>${participantName(r, actors)}</b><span>${esc(r.t)}</span>${r.f ? `<small class="dz-soft">Функција ${esc(r.f[0].replace(/\.$/, ''))}: ${esc(r.f[1])}.</small>` : ''}</li>`;
     if (card.k === 'novac') return `<li><b class="dz-sum">${esc(r.a)}</b><b>${esc(r.v[0].toUpperCase() + r.v.slice(1))}${r.d ? ` · ${esc(r.d)}` : ''}</b>${r.t ? `<p>${esc(r.t)}</p>` : ''}</li>`;
     return `<li>${r.d ? `<time>${esc(r.d)}</time>` : ''}${r.i ? `<b>${esc(r.i)}</b>` : ''}<p>${esc(r.t)}</p></li>`;
   }
@@ -165,11 +180,11 @@
     const rows = [...new Set(ids)].map((i) => story.z[i]).filter((z) => z && link(z[3]));
     return rows.length ? `<details class="dz-src"${open ? ' open' : ''}><summary>Извори (${rows.length})</summary><ul>${rows.map(([who, title, when, url]) => `<li><a href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(title || who)}</a> <span>${esc(who)}${when ? `, ${day(when)}` : ''}</span></li>`).join('')}</ul></details>` : '';
   }
-  function cardHTML(story, own, card, n) {
+  function cardHTML(story, own, card, n, actors) {
     const not = card.k === 'ne-znamo';
     return `<article class="dz-page" data-n="${n}" tabindex="-1" aria-labelledby="dz-h${n}"><div class="dz-in"><p class="dz-tag${not ? ' dz-not' : ''}">${not ? 'Шта не знамо' : 'Шта пише у запису'}</p>
       ${n ? `<h2 id="dz-h${n}">${esc(not ? story.t : card.h)}</h2>` : `<h1 id="dz-h0">${esc(story.t)}</h1><p class="dz-soft">${esc([story.m.join(', '), story.y].filter(Boolean).join(' · '))}</p>`}
-      ${(card.w || []).map((t) => `<p><b>${esc(t)}</b></p>`).join('')}${card.r.length ? `<ul class="dz-rows">${card.r.map((r) => rowHTML(card, r)).join('')}</ul>` : ''}
+      ${(card.w || []).map((t) => `<p><b>${esc(t)}</b></p>`).join('')}${card.r.length ? `<ul class="dz-rows">${card.r.map((r) => rowHTML(card, r, actors)).join('')}</ul>` : ''}
       ${card.v > 0 ? `<p class="dz-soft">И још ${card.v} на страни предмета.</p>` : ''}${card.o ? `<p class="dz-care">${esc(own[card.o])}</p>` : ''}${sourceHTML(story, card.s)}</div></article>`;
   }
 
@@ -289,6 +304,7 @@
       box.innerHTML = `<h2>На твом телефону</h2><p role="status">${esc(status)}</p>
         ${alone ? '' : install ? '<p class="dz-row"><button type="button" data-do="instaliraj">Стави на почетни екран</button></p>' : `<p class="dz-soft">${apple ? 'На почетни екран: у Сафарију притисни Подели, па „Додај на почетни екран“.' : 'На почетни екран: отвори мени прегледача, па „Додај на почетни екран“ или „Инсталирај“.'}</p>`}
         ${offline === 'da' ? '<p>Без интернета ради и <a href="nadlezni.html">Ко је надлежан</a>.</p>' : ''}
+        ${apple ? '' : `<p class="dz-soft">${alone ? 'Кад читаш вест, означи текст, притисни „Подели“ и изабери Досије.' : 'Кад је Досије на почетном екрану, означени текст вести можеш да му пошаљеш дугметом „Подели“.'} Отвара се <a href="rentgen.html">Рентген чланка</a>. Текст остаје на телефону.</p>`}
         <p class="dz-soft">Шта пратиш, читаш и одговараш остаје на овом уређају. Ништа се не шаље и нема бројача посета. Током изборне тишине неки предмети нису у џепном издању.</p>
         <details><summary>Избриши или искључи</summary><p class="dz-row"><button type="button" class="dz-alt" data-do="iskljuci">${offline === 'stop' ? 'Укључи' : 'Искључи'} рад без интернета</button><button type="button" class="dz-alt" data-do="obrisi">Избриши резултате и ознаке прочитаног</button></p></details>`;
     }
@@ -310,7 +326,7 @@
     const kindName = (id) => (id.startsWith('m:') ? `општина или град${promene.mesta[id.slice(2)]?.length ? `, предмета: ${promene.mesta[id.slice(2)].length}` : ', још нема предмет'}` : stories.has(id) ? 'предмет' : promene.ko[id]?.[1] === 'o' ? 'особа' : 'установа, фирма или странка');
     const known = (id) => Boolean(nameOf(promene, stories, id)) && (id.startsWith('m:') ? promene.mesta[id.slice(2)] : promene.stavke[id]);
     const pickRow = (id) => { const name = nameOf(promene, stories, id); return `<li class="dz-pick"><span>${stories.has(id) ? `<a href="#predmet=${esc(id)}">${esc(name)}</a>` : esc(name)}<small>${esc(kindName(id))}</small></span>${followButton(id, name)}</li>`; };
-    let everything = null;
+    let everything = null, importGeneration = 0;
     function screenFollow(add) {
       const fresh = add ? add.filter((id) => known(id) && !followed().includes(id)) : [];
       view.innerHTML = `<h1 tabindex="-1">Пратим</h1>
@@ -323,10 +339,19 @@
       drawFollowed();
       $('dz-ko').addEventListener('input', () => drawFound());
       view.querySelector('[data-do="dodaj"]')?.addEventListener('click', () => { fresh.forEach((id) => setFollow(id, true)); win.location.hash = '#pratim'; });
-      $('dz-uvoz').addEventListener('change', async (e) => {
+      const importField = $('dz-uvoz'), importStatus = $('dz-prenos');
+      importField.addEventListener('change', async (e) => {
+        if ($('dz-uvoz') !== importField) return;
+        const generation = ++importGeneration, hash = win.location.hash;
+        const current = () => generation === importGeneration && hash === win.location.hash && $('dz-uvoz') === importField;
         const file = e.target.files[0];
-        if (!file) return;
-        try { if (file.size > 5e6) throw new Error('size'); const ids = readFile(await file.text()); win.location.hash = listLink(ids); } catch { $('dz-prenos').textContent = 'Ово није списак из Досијеа.'; }
+        if (!file || !current()) return;
+        try {
+          if (file.size > 5e6) throw new Error('size');
+          const text = await file.text();
+          if (!current()) return;
+          win.location.hash = listLink(readFile(text));
+        } catch { if (current()) importStatus.textContent = 'Ово није списак из Досијеа.'; }
       });
     }
     function drawFollowed() {
@@ -384,7 +409,7 @@
       body.classList.add('dz-reading');
       const all = s.c.length + 1, people = s.c.filter((c) => c.k === 'ko').flatMap((c) => c.r).map((r) => String(r.a || '').split('/')[1]).filter((x) => x && promene.stavke[x]);
       view.innerHTML = `<div class="dz-steps" role="progressbar" aria-label="Картица" aria-valuemin="1" aria-valuemax="${all}">${'<i></i>'.repeat(all)}</div><div class="dz-head"><button type="button" class="dz-alt" data-do="zatvori">✕<span class="dz-sr"> Затвори</span></button><p>${esc(s.t)}</p></div>
-        <div class="dz-track">${s.c.map((c, n) => cardHTML(s, price.own, c, n)).join('')}<article class="dz-page" data-n="${all - 1}" tabindex="-1" aria-labelledby="dz-kraj"><div class="dz-in"><h2 id="dz-kraj">Прати или сазнај више</h2><ul class="dz-list">${[id, ...s.m.map((m) => `m:${m}`), ...people].filter(known).map(pickRow).join('')}</ul>
+        <div class="dz-track">${s.c.map((c, n) => cardHTML(s, price.own, c, n, actorRoster(price, promene))).join('')}<article class="dz-page" data-n="${all - 1}" tabindex="-1" aria-labelledby="dz-kraj"><div class="dz-in"><h2 id="dz-kraj">Прати или сазнај више</h2><ul class="dz-list">${[id, ...s.m.map((m) => `m:${m}`), ...people].filter(known).map(pickRow).join('')}</ul>
           <p class="dz-row"><a class="dz-go" href="index.html#/slucaj/${encodeURIComponent(id)}">Цео предмет</a><a class="dz-go" href="trazi.html?predmet=${encodeURIComponent(id)}">Затражи документ</a></p><p class="dz-soft">За ове две стране је потребан интернет.</p>${sourceHTML(s, Object.keys(s.z))}</div></article></div>
         <div class="dz-foot"><button type="button" class="dz-alt" data-do="nazad">‹ Назад</button><button type="button" data-do="napred">Даље ›</button></div>`;
       const track = view.querySelector('.dz-track'), pages = [...track.children], bar = view.querySelector('.dz-steps');
@@ -408,6 +433,8 @@
     let from = '#predmeti';
     function route(event) {
       if (!price) return;
+      // A local file import belongs to the screen and reader action that began it.
+      ++importGeneration;
       today = belgradeDay(win.Date.now());
       const hash = win.location.hash || '#danas', add = readLink(hash), story = /^#predmet=([A-Za-z0-9._~-]+)$/.exec(hash);
       const tab = story ? 'predmeti' : add ? 'pratim' : { '#predmeti': 'predmeti', '#pratim': 'pratim', '#pitanja': 'pitanja' }[hash] || 'danas';
@@ -482,6 +509,8 @@
     async function worker() {
       const sw = win.navigator.serviceWorker;
       if (!sw) { set('ne'); return; }
+      // Catches what another app shares (dzep.webmanifest). It keeps no page, so turning the offline copies off does not touch it.
+      sw.register('podela-sw.js', { scope: './podela', updateViaCache: 'none' }).catch(() => {});
       if (doc.querySelector('meta[name="dzep-radnik"]')?.content === '0') { await remove().catch(() => {}); set('server'); return; }   // the kill switch
       if (store.get(`${KEY}.stop`)) { set('stop'); return; }
       let leaving = false;
@@ -513,5 +542,5 @@
       } catch { set(sw.controller ? 'da' : 'greska'); }
     }
   }
-  return { questionsOfDay, streak, totals, resultText, belgradeDay, storyOfDay, readState, readDesk, rowsOf, compare, news, listLink, readLink, readFile, matches, cardHTML, emptyState, plural, SLOTS, start };
+  return { questionsOfDay, streak, totals, resultText, belgradeDay, storyOfDay, readState, readDesk, rowsOf, compare, news, listLink, readLink, readFile, matches, cardHTML, actorRoster, emptyState, plural, SLOTS, start };
 });

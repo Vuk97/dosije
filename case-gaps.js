@@ -29,20 +29,31 @@
         detail: `Последња забележена радња органа је од ${day(doc.lastStep.date)}. Новији корак можда постоји, али није у запису.`});
     }
     const map = sourceMap(sources);
+    const unresolved = [];
     const secondary = (Array.isArray(caseRecord.events) ? caseRecord.events : []).filter(e => {
-      const known = (e.sourceIds || []).map(id => map.get(id)).filter(Boolean);
-      return known.length > 0 && known.every(s => s.kind !== 'document');
+      const refs = Array.isArray(e.sourceIds) ? e.sourceIds : [];
+      const known = refs.map(id => map.get(id)).filter(Boolean);
+      if (!known.length || known.some(s => s.kind === 'document')) return false;
+      // Missing cited IDs do not establish the kind of the missing source.
+      if (known.length !== refs.length || known.some(s => typeof s.kind !== 'string' || !s.kind.trim())) {
+        unresolved.push(e); return false;
+      }
+      return true;
     });
-    if (secondary.length) out.push({kind: 'secondary-only', title: `${secondary.length} ${plural(secondary.length, 'догађај', 'догађаја', 'догађаја')} без изворног акта`,
-      detail: 'Ови догађаји су потврђени само новинским или другим извештајем, без самог решења, оптужнице, пресуде или саопштења органа.',
-      examples: secondary.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3).map(e => ({date: e.date, text: String(e.text || '').slice(0, 160)}))});
+    const examples = rows => rows.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3).map(e => ({date: e.date, text: String(e.text || '').slice(0, 160)}));
+    if (secondary.length) out.push({kind: 'secondary-only', title: `${secondary.length} ${plural(secondary.length, 'догађај', 'догађаја', 'догађаја')} без извора означеног као документ`,
+      detail: 'Међу разрешеним наведеним изворима нема извора означеног као документ. Наведени извори нису независна потврда догађаја; то не значи да изворни акт не постоји.',
+      examples: examples(secondary)});
+    if (unresolved.length) out.push({kind: 'source-unresolved', title: `${unresolved.length} ${plural(unresolved.length, 'догађај', 'догађаја', 'догађаја')} са неразрешеним изворним референцама`,
+      detail: 'Нису разрешени сви наведени извори или њихове врсте; није утврђено да ли међу њима има изворног акта.',
+      examples: examples(unresolved)});
     const outcome = caseRecord.legalOutcome, status = caseRecord.status || {};
     if (status.kind === 'judgment' && !/_FINAL$/.test(String(outcome || ''))) out.push({kind: 'not-final', title: 'Пресуда без податка о правноснажности',
       detail: 'Запис има судску одлуку, али не и потврду да је постала правноснажна.'});
     else if (outcome === 'UNKNOWN' && !OUTCOME_FREE.has(outcome)) out.push({kind: 'outcome-unknown', title: 'Исход није познат',
       detail: status.label ? `Последње познато стање: ${status.label}${status.asOf ? ` (${day(status.asOf)})` : ''}.` : 'Запис не наводи исход поступка.'});
-    if (doc && Number.isSafeInteger(doc.undatedCount) && doc.undatedCount > 0) out.push({kind: 'undated', title: `${doc.undatedCount} ${plural(doc.undatedCount, 'медијски сигнал', 'медијска сигнала', 'медијских сигнала')} без датума`,
-      detail: 'Без датума не могу да уђу у хронологију ни у поређење са радњама органа.'});
+    if (doc && Number.isSafeInteger(doc.undatedCount) && doc.undatedCount > 0) out.push({kind: 'undated', title: `${doc.undatedCount} ${plural(doc.undatedCount, 'запис', 'записа', 'записа')} без поузданог датума`,
+      detail: 'Без поузданог датума ови записи не могу да уђу у хронологију ни у поређење са радњама органа.'});
     if (typeof caseRecord.unknownNote === 'string' && caseRecord.unknownNote.trim()) out.push({kind: 'stated', title: 'Шта запис наводи као непознато', detail: caseRecord.unknownNote.trim()});
     return out;
   }

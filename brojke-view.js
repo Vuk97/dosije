@@ -5,6 +5,26 @@
     'poverty-risk','outside-labour-force','material-per-capita','freshwater-abstraction',
     'cereal-price','wheat-price','agricultural-input-price','industrial-price',
     'research-investment','unemployment-rate','employment-rate','natural-increase','population'];
+  // Existing LEGACY_SPECS producer roles; exact national typed coordinates for mounted cards.
+  const LEGACY_WITNESS = Object.freeze({
+    'agricultural-input-price':["03020201IND02","quarter","индекс","INX","index",{"IDIndeksVrsta":"83","IDProizvod":"00"}],
+    'cereal-price':["03020203IND01","month","индекс","INX","index",{"IDIndeksVrsta":"3","IDProizvod":"01"}],
+    'completed-dwellings':["050502IND01","year","број станова",null,null,{"IDVrPod":1}],
+    'employment-rate':["240003020205IND01","year","%","PC","%",{"IDPol":0,"IDStarGrupa":"15"}],
+    'freshwater-abstraction':["25010100IND01","year","милиона m³","MIO_M3","Million cubic metres",{"IDZahVode":12}],
+    'gross-earnings':["2403040403IND02","year","динара","RSD","RSD",{}],
+    'industrial-price':["030201010101IND01","month","индекс","INX","индекс",{"IDIndeksVrsta":"3","IDKD08":"0"}],
+    'material-per-capita':["09020302IND07","year","тона по становнику","T","tonne",{}],
+    'natural-increase':["180304IND06","year","број","NR","број",{}],
+    'net-earnings':["2403040403IND01","year","динара","RSD","RSD",{}],
+    'outside-labour-force':["240003020501IND01","year","хиљада","THS","thousand",{"IDPol":0,"IDStarGrupa":"15"}],
+    'population':["180107IND03","year","број становника",null,null,{"IDPol":0,"IDStarGrupa":"0","IDVrPod":1}],
+    'poverty-risk':["01020513IND01","year","%","PC","%",{"IDPol":0,"IDStarGrupa":"0"}],
+    'registered-employment':["24021105IND01","year","број","NR","number",{"IDPol":0}],
+    'research-investment':["09050101IND01","year","%","PC","%",{"IDSektorNaucOrg":0}],
+    'unemployment-rate':["240003020102IND03","year","%","PC","%",{"IDPol":0,"IDStarGrupa":"15"}],
+    'wheat-price':["03020203IND01","month","индекс","INX","index",{"IDIndeksVrsta":"3","IDProizvod":"01000"}]
+  });
   const ADDED = Object.freeze({
     'household-consumption':'010201IND01','household-income':'010101IND01','renewable-capacity':'070501IND01',
     'researcher-workforce-share':'100109IND14','wheat-area':'130102IND01','wheat-output':'130102IND01','wheat-yield':'130102IND01',
@@ -262,7 +282,7 @@
       (Object.hasOwn(ADDED,s.id)&&s.caveat!==undefined?'<p class="brojke-source brojke-caveat">'+esc(s.caveat)+'</p>':'')+
       '<details><summary>Изворна шифра, јединица и селекција</summary><p>'+exactSource(s.source.datasetId+' — '+s.source.literalTitle)+'</p><p>Изворна јединица: '+literal+'</p><p>'+coords+'</p></details>'+
       '<button type="button" class="brojke-csv">Преузми CSV</button>'+
-      '<details><summary>Табела вредности и изворних статуса</summary><div class="brojke-table"><table><thead><tr><th>'+(category?'Категорија (изворна ознака)':'Период')+'</th><th>Вредност</th><th>Статус</th></tr></thead><tbody>'+
+      '<details><summary>Табела вредности и изворних статуса</summary><div class="brojke-table" tabindex="0" role="region" aria-label="Табела вредности и изворних статуса — '+esc(s.title)+'"><table><thead><tr><th>'+(category?'Категорија (изворна ознака)':'Период')+'</th><th>Вредност</th><th>Статус</th></tr></thead><tbody>'+
       s.points.map(p=>'<tr><td>'+(category?exactSource(p.category.label+' ('+p.category.field+'='+String(p.category.value)+')'):esc(p.period))+'</td><td>'+esc(state(p))+'</td><td>'+esc(readerStatus(p))+'</td></tr>').join('')+
       '</tbody></table></div></details></article>';
   }
@@ -270,7 +290,7 @@
     return '<section class="brojke-view" data-brojke-root lang="sr-Cyrl"><style>'+
       '.brojke-view{max-width:100%;min-width:0}.brojke-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem}'+
       '.brojke-card{min-width:0;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 25%,transparent);padding:.75rem;border-radius:.375rem;overflow-wrap:anywhere}'+
-      '.brojke-card h2{font-size:1rem;line-height:1.4}.brojke-chart{display:block;width:100%;height:auto}.brojke-table{overflow-x:auto;max-width:100%}'+
+      '.brojke-card h2{font-size:1rem;line-height:1.4}.brojke-chart{display:block;width:100%;height:auto}.brojke-table{overflow-x:auto;max-width:100%}.brojke-table:focus-visible{outline:2px solid currentColor;outline-offset:2px}'+
       '.brojke-table table{width:100%;text-align:left}.brojke-table td,.brojke-table th{padding:.25rem}.brojke-csv{min-height:44px;margin:.5rem 0}'+
       '.brojke-source,.brojke-markers,.brojke-card details{font-size:.85rem}.brojke-status{min-height:1.5em}'+
       '.brojke-category-chart{margin:.5rem 0;min-width:0;overflow-wrap:anywhere}.brojke-category-chart ul{list-style:none;padding:0;margin:.5rem 0}.brojke-category-chart li{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;margin:.6rem 0}.brojke-category-chart svg{display:block;width:100%;height:auto}.brojke-category-chart span,.brojke-category-chart strong{min-width:0;overflow-wrap:anywhere;font-size:14px}'+
@@ -278,6 +298,18 @@
       '.brojke-card[data-brojke-long-axis] .brojke-chart text{display:none}.brojke-card[data-brojke-long-axis] .brojke-axis-mobile{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem}'+
       '@media(max-width:560px){.brojke-chart text{display:none}.brojke-axis-mobile{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem}}'+
       '</style><h1>Бројке</h1><p>Званичне статистичке серије, независно приказане.</p><div class="brojke-status" role="status">Учитавање података…</div><div class="brojke-context"></div><div class="brojke-grid"></div></section>';
+  }
+  // A public card and its CSV must retain the same reviewed measure as its
+  // directory entry, especially when different series share a source URI.
+  function mountedSeries(raw, entry) {
+    const s=validateSeries(raw,entry.id);
+    need(s.title===entry.title);
+    if(Object.hasOwn(LEGACY_WITNESS,entry.id)){
+      const [dataset,period,display,code,literal,filters]=LEGACY_WITNESS[entry.id],expected={IDTer:'RS',...filters};
+      need(s.source.datasetId===dataset&&s.periodKind===period&&s.unit.display===display&&s.unit.code===code&&s.unit.literal===literal);
+      need(s.source.selector.length===Object.keys(expected).length&&s.source.selector.every(k=>Object.hasOwn(expected,k.field)&&k.value===expected[k.field]&&k.type===(typeof expected[k.field]==='number'?'int':'str')));
+    }
+    return s;
   }
   async function read(path){
     const response=await root.fetch(path,{credentials:'same-origin',redirect:'error'});
@@ -298,7 +330,7 @@
     try {
       const index=validateIndex(await read('brojke-data/index.json'));if(!active())return;
       context.textContent=index.notice+' '+index.modification+' '+index.missing;
-      const results=await Promise.allSettled(index.series.map(async d=>d.file===null?null:validateSeries(await read('brojke-data/'+d.file),d.id)));
+      const results=await Promise.allSettled(index.series.map(async d=>d.file===null?null:mountedSeries(await read('brojke-data/'+d.file),d)));
       if(!active())return;
       grid.innerHTML='';let success=0;
       for(let i=0;i<results.length;i++){

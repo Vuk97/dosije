@@ -180,10 +180,23 @@
     return row.x.map((id) => data.sources[id]).filter((s) => s && safeHref(s.u))
       .map((s) => `<a href="${esc(safeHref(s.u))}" rel="noopener">${esc(s.t || s.u)}</a>${s.p || s.d ? ` (${esc([s.p, s.d].filter(Boolean).join(', '))})` : ''}`).join('; ');
   }
+  function listSourcePreview(data, row) {
+    // Only already recorded source references; preview does not attest possession of the requested document.
+    const ids = Array.isArray(row.x) ? [...new Set(row.x)].filter(id => {
+      if (typeof id !== 'string' || !data.sources || !Object.hasOwn(data.sources, id)) return false;
+      const s = data.sources[id];
+      if (!s || typeof s.u !== 'string' || !safeHref(s.u) || s.u.includes('\\')) return false;
+      try { const u = new URL(s.u); return ['http:', 'https:'].includes(u.protocol) && !u.username && !u.password; }
+      catch (_) { return false; }
+    }) : [];
+    const links = sourceLinks(data, { x: ids });
+    return links ? `<details class="tz-list-sources"><summary>Извор који повезује орган са предметом</summary><p>${links}</p></details>` : '';
+  }
   function item(data, row, active) {
     return `<li class="tz-item${active === row.i ? ' tz-on' : ''}"><h3>${esc(row.h)}</h3>`
       + `<p>${esc(row.r)}</p><p class="tz-meta"><span>${esc(data.bodies[row.b].n)}</span><span>${esc(data.types[row.t].n)}</span><span>${esc(row.p)}</span></p>`
       + `<p class="tz-muted">Предмет: <a href="${esc(caseLink(row.c))}">${esc(data.cases[row.c].t)}</a></p>`
+      + listSourcePreview(data, row)
       + `<a class="tz-ask" href="trazi.html?z=${encodeURIComponent(row.i)}" data-z="${esc(row.i)}" aria-label="Затражи: ${esc(row.h)}">Затражи</a></li>`;
   }
   function about(data, row) {
@@ -323,7 +336,11 @@
       list();
     }));
     on('tz-reset', 'click', () => { ['tz-q', 'tz-organ', 'tz-tema', 'tz-vrsta', 'tz-predmet'].forEach((id) => put(id, '')); state.n = PAGE; address(''); list(); });
-    on('tz-more', 'click', () => { state.n += PAGE; list(); });
+    on('tz-more', 'click', () => {
+      const first = state.n; state.n += PAGE; list();
+      const heading = $('lista').querySelectorAll('.tz-item > h3')[first];
+      if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+    });
     on('tz-free', 'click', () => { const id = val('tz-predmet'); address(id ? `predmet=${encodeURIComponent(id)}` : ''); free(id); });
     on('tz-f-case', 'change', () => { const kept = person(); free(val('tz-f-case')); put('tz-f-body', kept.body); put('tz-f-ask', kept.ask); put('tz-f-period', kept.period); letters(); });
     on('lista', 'click', (event) => {
@@ -359,7 +376,7 @@
 
     const now = new Date();
     put('tz-f-date', `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
-    const start = params(win.location && win.location.search);
+    const start = params((win.location && win.location.search) || (win.DOSIJE_PREDAJA ? win.DOSIJE_PREDAJA('trazi.html') : ''));
     if (start.predmet && data.cases[start.predmet]) put('tz-predmet', start.predmet);
     list();
     if (start.z && byId.has(start.z)) open(byId.get(start.z), true);

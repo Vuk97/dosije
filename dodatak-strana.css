@@ -1,0 +1,15 @@
+/* Досије уз вест: the page of the extension. The base is rentgen-view.css. */
+.rg h3 { margin: 1.4rem 0 .3rem; font-size: 1.1rem; }
+.rg ol, .rg ul { max-width: 72ch; }
+.rg li { margin: .3rem 0; }
+.rg section > p { max-width: 72ch; }
+.rg code { padding: .1rem .35rem; border-radius: 4px; background: #0c2223; }
+.dd-list { max-width: 640px; padding: 1rem 1.2rem; border-radius: 4px; background: #fdfcf7; color: #1c1c1c; font: 1.05rem/1.6 Georgia, serif; }
+.dd-list .dd-ime { margin: 0 0 .8rem; padding-bottom: .4rem; border-bottom: 3px double #999; color: #555; font-size: .95rem; text-align: center; letter-spacing: .12em; }
+.dd-list h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; }
+.dd-list .dd-dan { margin: .3rem 0 .8rem; color: #555; font-size: .9rem; }
+.rg .dd-uzmi { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 48px; padding: .5rem 1.2rem; border-radius: 8px; background: #f1c77f; color: #10292a; font-weight: 800; text-decoration: none; }
+.dd-otisak { font: .85rem/1.4 ui-monospace, monospace; overflow-wrap: anywhere; }
+.rg details summary { min-height: 32px; cursor: pointer; }
+/* Room for the panel beside the trial article on a wide screen. */
+@media (min-width: 1000px) { .dd-otvoren .rg { margin-right: 420px; } }

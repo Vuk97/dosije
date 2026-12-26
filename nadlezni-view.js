@@ -13,7 +13,7 @@
   let D = null, ix = null, state = { problem: '', oblast: '', q: '' }, edited = false;
 
   function readAddress() {
-    const p = new URLSearchParams(location.search);
+    const p = new URLSearchParams(location.search || (window.DOSIJE_PREDAJA ? window.DOSIJE_PREDAJA('nadlezni.html') : ''));
     const problem = p.get('problem') || '', oblast = p.get('oblast') || '';
     return { problem: D.problemi.some((c) => c.id === problem) ? problem : '', oblast: D.oblasti.some((o) => o[0] === oblast) ? oblast : '', q: (p.get('q') || '').slice(0, 120) };
   }
@@ -37,7 +37,8 @@
     return `<li><p>${esc(c.tekst)}</p><details><summary>${esc(where)}</summary>`
       + `<blockquote${latin ? ' lang="sr-Latn"' : ''} translate="no">„${esc(c.citat)}“</blockquote>`
       + `<p class="nd-muted">${law.glasnik ? `${/^\d/.test(law.glasnik) ? 'Службени гласник РС ' : ''}${esc(law.glasnik)}. ` : ''}Прочитано ${esc(E.srDate(law.procitano))}${c.provera ? ` Друга провера ${esc(E.srDate(c.provera.dan))}` : ' Није проверено други пут.'}${law.napomena ? ` ${esc(law.napomena)}` : ''}</p>`
-      + `<p><a href="${esc(href(law.url))}" rel="noopener">Отвори извор</a></p></details></li>`;
+      + `<p class="nd-muted nd-reading-scope">Обухват читања извора: ${law.citanje === 'tekst' ? 'пун текст' : law.citanje === 'izvod' ? 'извод' : 'није утврђен'}.</p>`
+      + `<p><a href="${esc(href(law.url))}" rel="noopener" aria-label="Отвори извор: ${esc(where)}">Отвори извор</a></p></details></li>`;
   }
   const claims = (ids) => (ids.length ? `<ul class="nd-claims">${ids.map(claim).join('')}</ul>` : '');
   const site = (key) => { const s = D.sajtovi[key]; return `<a class="nd-link" href="${esc(href(s.url))}" rel="noopener">${esc(s.ime)}</a>`; };
@@ -101,8 +102,25 @@ ${c.pisma.length > 1 ? `<label for="nd-f-vrsta">Који допис<select id="n
   }
   async function copy(text, area) {
     if (navigator.clipboard) return navigator.clipboard.writeText(text);
-    area.focus(); area.select();
-    if (!document.execCommand('copy')) throw new Error('copy');
+    if (area.value === text) {
+      area.focus(); area.select();
+      if (!document.execCommand('copy')) throw new Error('copy');
+      return undefined;
+    }
+    // The link is not the current search field value. Copy the requested text, not the query.
+    const previous = document.activeElement;
+    const temporary = document.createElement('textarea');
+    temporary.value = text;
+    temporary.readOnly = true;
+    temporary.style.cssText = 'position:fixed;left:0;top:0;opacity:0;';
+    document.body.appendChild(temporary);
+    try {
+      temporary.focus(); temporary.select();
+      if (!document.execCommand('copy')) throw new Error('copy');
+    } finally {
+      temporary.remove();
+      if (previous && previous.isConnected) previous.focus({ preventScroll: true });
+    }
     return undefined;
   }
   async function act(what, text, id) {

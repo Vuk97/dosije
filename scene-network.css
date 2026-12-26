@@ -53,7 +53,7 @@
 .network-document-sources li { margin:10px 0; }
 .network-document-sources :is(a,strong,span,small) { display:block; }
 .network-document-sources a { min-height:44px; font-size:.78rem; line-height:1.45; }
-.network-document-sources a span { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.network-document-sources a span { overflow-wrap:anywhere; }
 .network-document-sources small { color:#526350; font-size:.7rem; line-height:1.45; margin-top:5px; }
 .network-document summary { cursor:pointer; font-size:.78rem; line-height:1.4; font-weight:700; }
 .network-document code { overflow-wrap:anywhere; font-size:.7rem; }

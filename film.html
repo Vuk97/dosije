@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <script src="izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Предмет као филм: од сваког предмета Досијеа кратак видео који правиш на свом телефону или рачунару. Датуми, износи, докле је стигао поступак и шта не знамо, са извором у сваком кадру.">
+  <title>Предмет као филм | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="film-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="fi-body">
+  <a class="fi-skip" href="#fi-glavno">Пређи на садржај</a>
+  <header class="fi-bar"><a class="fi-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html" aria-current="page">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html" aria-current="page"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="fi" id="fi-glavno" tabindex="-1">
+    <section id="fi-ulaz" hidden>
+      <p class="fi-kicker">За телефон и друштвене мреже</p>
+      <h1>Предмет као филм</h1>
+      <p class="fi-lead">Изабери предмет и добијаш кратак видео: шта је било и када, колики је износ, докле је стигао поступак и шта не знамо. Извор је у сваком кадру. Видео настаје у твом прегледачу, а ти га поделиш где хоћеш.</p>
+      <form id="fi-trazi" class="fi-form" role="search">
+        <label for="fi-q">Нађи предмет по називу, месту или имену</label>
+        <input id="fi-q" type="search" autocomplete="off" maxlength="80">
+      </form>
+      <p id="fi-broj" class="fi-muted" role="status" aria-live="polite"></p>
+      <ul id="fi-nadjeno" class="fi-list"></ul>
+    </section>
+    <section id="fi-film" hidden aria-labelledby="fi-naslov">
+      <p class="fi-kicker">Предмет као филм</p>
+      <h1 id="fi-naslov"></h1>
+      <p class="fi-links"><a id="fi-prica" href="prica.html">Исти предмет по картицама</a> <a id="fi-ceo" href="index.html">Цео предмет</a> <a href="film.html">Други предмет</a></p>
+      <div class="fi-two">
+        <div class="fi-left">
+          <canvas id="fi-platno" role="img" width="540" height="960"></canvas>
+          <div class="fi-play"><button type="button" id="fi-pusti" class="fi-main">Пусти</button>
+            <label class="fi-sr" for="fi-vreme">Место у филму</label><input id="fi-vreme" type="range" min="0" max="60" step="0.05" value="0"><span id="fi-sat" class="fi-clock"></span></div>
+        </div>
+        <div class="fi-right">
+          <h2>Направи видео</h2>
+          <p id="fi-trajanje" class="fi-muted"></p>
+          <fieldset class="fi-shapes"><legend>Облик</legend>
+            <label><input type="radio" name="fi-oblik" value="9x16" checked> <span>Усправно <small>Инстаграм, ТикТок, Вајбер</small></span></label>
+            <label><input type="radio" name="fi-oblik" value="1x1"> <span>Квадрат</span></label>
+            <label><input type="radio" name="fi-oblik" value="16x9"> <span>Положено <small>рачунар, ТВ</small></span></label></fieldset>
+          <div class="fi-row">
+            <label for="fi-brzina">Брзина <select id="fi-brzina"><option value="0.8">Спорије</option><option value="1" selected>Обично</option><option value="1.25">Брже</option></select></label>
+            <label for="fi-velicina">Величина <select id="fi-velicina"><option value="1" selected>Пуна, 1080</option><option value="0.6667">Мања датотека, 720</option></select></label></div>
+          <p class="fi-ticks"><label><input type="checkbox" id="fi-zvuk"> <span>Тиха музика у позадини</span></label> <label><input type="checkbox" id="fi-mirno"> <span>Без покрета</span></label></p>
+          <p class="fi-row"><button type="button" id="fi-napravi" class="fi-main">Направи видео</button><button type="button" id="fi-odustani" hidden>Одустани</button></p>
+          <p class="fi-made"><progress id="fi-napredak" max="100" value="0" aria-label="Напредак" hidden></progress> <span id="fi-posto"></span></p>
+          <p id="fi-stanje" role="status" aria-live="polite"></p>
+          <div id="fi-gotovo" hidden>
+            <p class="fi-row"><button type="button" id="fi-podeli" class="fi-main" hidden>Подели</button><button type="button" id="fi-preuzmi" class="fi-main">Преузми видео</button></p>
+            <video id="fi-video" controls playsinline preload="metadata" aria-label="Готов видео"></video>
+          </div>
+          <details class="fi-pick"><summary>Изабери кадрове</summary><p class="fi-muted">Наслов, стање поступка и извори увек остају, да нико не испадне крив пре пресуде.</p><div id="fi-scene" role="group" aria-label="Кадрови"></div></details>
+          <p class="fi-row"><button type="button" id="fi-srt">Титлови (SRT)</button><button type="button" id="fi-txt">Текст са изворима</button></p>
+        </div>
+      </div>
+      <h2 id="fi-t">Цео текст филма</h2>
+      <p class="fi-muted">Реченице су из записа, без дописивања. Кад предмет има више записа него што стане у минут, филм узима први и последњи датум и најкраће реченице између њих.</p>
+      <ol id="fi-tekst" class="fi-script" aria-labelledby="fi-t"></ol>
+    </section>
+    <p id="fi-poruka" class="fi-message" role="status" aria-live="polite">Учитавање…</p>
+    <noscript><p>За ову страну је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="film-engine.js"></script>
+  <script src="film-mux.js"></script>
+  <script src="film-view.js"></script>
+</body>
+</html>

@@ -106,8 +106,10 @@
         return;
       }
       if (event.key === 'Enter') {
+        const list = root.querySelector('#registry-organization-options');
+        if (!list || list.hidden || event.target.getAttribute('aria-expanded') !== 'true') return;
         const active = Number(event.target.dataset.activeIndex);
-        if (!matches.length || !Number.isFinite(active)) return;
+        if (!Number.isInteger(active) || active < 0 || active >= Math.min(matches.length, 8)) return;
         event.preventDefault();
         selectOrganization(root, matches[active]);
       }

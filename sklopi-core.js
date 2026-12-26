@@ -182,8 +182,19 @@
     const caseIds = uniq([...chosenCases, ...actors.flatMap(a => (a.sl || []).map(r => r.p))]).filter(id => shards.get(`p/${id}.json`));
     const cases = new Map(caseIds.map(id => [id, shards.get(`p/${id}.json`)]));
     const names = new Map([...actors.map(a => ['a' + a.id, a.ime]), ...[...cases].map(([id, c]) => ['p' + id, c.ime])]);
-    const sources = new Map();
-    for (const shard of [...actors, ...cases.values()]) for (const [id, s] of Object.entries(shard.i || {})) sources.set(id, s);
+    const sources = new Map(), sourceRows = new Map(), conflictingIds = new Set(), urlIds = new Map();
+    for (const shard of [...actors, ...cases.values()]) for (const [id, s] of Object.entries(shard.i || {})) {
+      sources.set(id, s); // Existing bibliography selection and URL numbering remain unchanged.
+      const rowKey = JSON.stringify(s);
+      if (sourceRows.has(id) && sourceRows.get(id) !== rowKey) conflictingIds.add(id);
+      sourceRows.set(id, rowKey);
+      const url = safeUrl(s?.[2]);
+      if (url) { if (!urlIds.has(url)) urlIds.set(url, new Set()); urlIds.get(url).add(id); }
+    }
+    // ID is an exact recorded identity, not an inferred URL alias or new route.
+    const sourceIdentity = (id, s, url) => RID.test(id) && Array.isArray(s) && s.length === 5 &&
+      s.every(v => typeof v === 'string') && s[2] === url && !conflictingIds.has(id) &&
+      urlIds.get(url)?.size === 1 ? { sourceId: id } : {};
     const hidden = new Set(state.skr);
     const onlyChosen = state.pr && chosenCases.size > 0;
     const link = x => (x.k === 'p' ? `${base}index.html#/slucaj/${x.id}` : `${base}index.html#/${x.tip === 'person' ? 'osoba' : 'subjekt'}/${x.id}`);
@@ -193,7 +204,7 @@
     const cite = ids => uniq((ids || []).map(id => {
       const s = sources.get(id), url = s && safeUrl(s[2]);
       if (!url) return 0;
-      if (!numbers.has(url)) { numbers.set(url, izvori.length + 1); izvori.push({ n: izvori.length + 1, naslov: s[0] || url, izdavac: s[1], url, datum: s[3], provereno: s[4] }); }
+      if (!numbers.has(url)) { numbers.set(url, izvori.length + 1); izvori.push({ n: izvori.length + 1, naslov: s[0] || url, izdavac: s[1], url, datum: s[3], provereno: s[4], ...sourceIdentity(id, s, url) }); }
       return numbers.get(url);
     }).filter(Boolean)).sort((a, b) => a - b);
 

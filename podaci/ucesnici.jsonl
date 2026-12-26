@@ -55,6 +55,8 @@
 {"akter":"bratislav-gasic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Министар одбране у техничком мандату; саслушан 16. децембра на захтев ЈТОК-а, према сопственој изјави у својству грађанина"}
 {"akter":"ivica-dacic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"По службеној дужности: министар унутрашњих послова у техничком мандату, саопштавао број погинулих"}
 {"akter":"aleksandar-cupic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Председник Народне скупштине; сазвао седницу Савета за националну безбедност 19. децембра"}
+{"akter":"vjt-beograd","predmet":"basta-beogradske-elektrane-donations-2026","uloga":"Води поступак и предложило је притвор."}
+{"akter":"higher-court-belgrade","predmet":"basta-beogradske-elektrane-donations-2026","uloga":"Укинуо притвор уз јемство."}
 {"akter":"vinci-airports","predmet":"belgrade-airport-concession-disclosure","uloga":"Концесионар за управљање и развој аеродромске инфраструктуре."}
 {"akter":"vlada","predmet":"belgrade-airport-concession-disclosure","uloga":"Јавни уговарач који је најављивао објављивање уговора."}
 {"akter":"infrastructure-railways-serbia","predmet":"belgrade-budapest-railway-chinese-financing","uloga":"Српска страна комерцијалног уговора"}
@@ -145,7 +147,7 @@
 {"akter":"predrag-rankovic","predmet":"happy-tv-official-and-claimed-control","uloga":"Лице наведено у непотврђеним јавним тврдњама о стварној контроли; кроз овај досије није утврђен као власник."}
 {"akter":"ivana-markovic","predmet":"harassment-ivana-markovic-nis-rally","uloga":"Новинарка и оштећена"}
 {"akter":"vjt-beograd","predmet":"hotel-jugoslavija-site-construction-without-permit-2026","uloga":"Усвојило захтеве за изузеће главног тужиоца Трећег ОЈТ-а и одредило друго тужилаштво."}
-{"akter":"first-basic-prosecutor-belgrade","predmet":"hotel-jugoslavija-site-construction-without-permit-2026","uloga":"Тужилаштво коме је предмет био упућен у новембру 2026; та одлука је поништена."}
+{"akter":"first-basic-prosecutor-belgrade","predmet":"hotel-jugoslavija-site-construction-without-permit-2026","uloga":"Тужилаштво коме је предмет упућиван у новембру и 4. децембра 2026; Апелационо тужилаштво га је враћало Трећем."}
 {"akter":"mgsi","predmet":"hotel-jugoslavija-site-construction-without-permit-2026","uloga":"Одбило захтев за грађевинску дозволу за прву фазу пројекта."}
 {"akter":"ministry-economy-serbia","predmet":"hotel-jugoslavija-site-construction-without-permit-2026","uloga":"Уговорна страна у уговору о подстицају, према Форбсу Србија."}
 {"akter":"dijana-hrkalovic","predmet":"hrkalovic-influence-trial-appeal","uloga":"Према извештају од 13. маја 2026, била је окривљена у поновљеном суђењу. Према саопштењу Вишег суда, ослобођена је од гоњења за члан 366 у предмету КПо1 214/21."}
@@ -268,8 +270,8 @@
 {"akter":"nebojsa-surlan","predmet":"novi-sad","uloga":"Осумњичени бивши в.д. генералног директора инвеститора."}
 {"akter":"cric-cccc","predmet":"novi-sad","uloga":"Извођач за ког је ТОК навео да је према сумњама стекао корист; конзорцијум није овим податком означен као правноснажно крив."}
 {"akter":"ukp-srbije","predmet":"novi-sad","uloga":"Орган од кога тужилаштво очекује извештај"}
-{"akter":"goran-vesic","predmet":"novi-sad-station-canopy-collapse","uloga":"Окривљени; Виши суд је у децембру 2025. обуставио поступак против њега, али је Апелациони суд, према НС Репортеру, потврдио оптужницу против свих 13 лица. Одбрана тражи заштиту законитости; кривица није утврђена."}
-{"akter":"anita-dimoski","predmet":"novi-sad-station-canopy-collapse","uloga":"Окривљена; Виши суд је у децембру 2025. обуставио поступак против ње, али је Апелациони суд, према НС Репортеру, потврдио оптужницу против свих 13 лица. Одбрана тражи заштиту законитости; кривица није утврђена."}
+{"akter":"goran-vesic","predmet":"novi-sad-station-canopy-collapse","uloga":"Окривљени; Виши суд је у децембру 2025. обуставио поступак против њега, али је Апелациони суд, према НС Репортеру, потврдио оптужницу против свих 13 лица. Врховни суд није усвојио захтеве одбране за заштиту законитости, објављено 24. децембра 2026; кривица није утврђена."}
+{"akter":"anita-dimoski","predmet":"novi-sad-station-canopy-collapse","uloga":"Окривљена; Виши суд је у децембру 2025. обуставио поступак против ње, али је Апелациони суд, према НС Репортеру, потврдио оптужницу против свих 13 лица. Врховни суд није усвојио захтеве одбране за заштиту законитости, објављено 24. децембра 2026; кривица није утврђена."}
 {"akter":"srpska-napredna-stranka","predmet":"onlajn-kampanje","uloga":"поменут у изворима о кампањама; врста везе је наведена у графу"}
 {"akter":"org-sns-internet-team","predmet":"onlajn-kampanje","uloga":"поменут у изворима о кампањама; врста везе је наведена у графу"}
 {"akter":"software-votr2","predmet":"onlajn-kampanje","uloga":"поменут у изворима о кампањама; врста везе је наведена у графу"}
@@ -347,6 +349,10 @@
 {"akter":"ombudsman","predmet":"savamala-police-response","uloga":"институција која је спровела контролу"}
 {"akter":"dri","predmet":"secondary-school-procurement-audit","uloga":"Ревизор и извор утврђених системских неправилности"}
 {"akter":"secondary-schools-serbia","predmet":"secondary-school-procurement-audit","uloga":"Категорија установа и домова обухваћених ревизијом"}
+{"akter":"marko-kricak","predmet":"senjak-police-officials-abuse-of-office-2026","uloga":"Начелник Управе криминалистичке полиције у време хапшења; тужилаштво га терети за злоупотребу положаја и два дела злостављања и мучења."}
+{"akter":"vjt-beograd","predmet":"senjak-police-officials-abuse-of-office-2026","uloga":"Поднело оптужни предлог."}
+{"akter":"higher-court-belgrade","predmet":"senjak-police-officials-abuse-of-office-2026","uloga":"Продужио притвор за троје окривљених."}
+{"akter":"veselin-milic","predmet":"senjak-police-officials-abuse-of-office-2026","uloga":"Тадашњи начелник београдске полиције; према тужилаштву, оштећен поступањем окривљених. Против њега се води одвојен поступак."}
 {"akter":"european-union","predmet":"serbia-eu-reform-growth-loan","uloga":"Зајмодавац"}
 {"akter":"republic-of-serbia","predmet":"serbia-eu-reform-growth-loan","uloga":"Зајмопримац"}
 {"akter":"serbian-ministry-defence","predmet":"serbia-france-rafale-purchase","uloga":"Купац и потписник у име Србије"}

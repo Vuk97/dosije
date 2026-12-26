@@ -1,7 +1,7 @@
 /* Election silence, on every page: while it lasts nothing on the page pairs a presidential candidate with the vote.
    Loaded in <head>, before the page draws anything. What it hides comes back by itself when the silence ends.
-   A second round needs its window in SILENCE here and in izbori-27.js (a test keeps the two equal), the new
-   end of the silence is then also used by scripts/tisina_izdanje.cjs, which cleans the files no script can cover. */
+   A second round needs its window at the end of SILENCE here and in izbori-27.js (a test keeps the two equal), nowhere else:
+   scripts/tisina_izdanje.cjs, which cleans the files no script can cover, and the texts below read it from here. */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -11,9 +11,13 @@
   const SILENCE = [{ from: '2026-12-25T00:00:00+01:00', to: '2026-12-27T20:00:00+01:00' }];
   const CASE = 'izbori-za-predsednika-republike-2026';
   const PEOPLE = ['ivica-dacic', 'bogoljub-karic', 'registry-person-35967'];
-  const LINE = 'Сакривено током изборне тишине, до 27. децембра у 20.00.';
   const windows = SILENCE.map(w => ({ from: Date.parse(w.from), to: Date.parse(w.to) }));
   const LAST = Math.max(...windows.map(w => w.to));
+  const MONTHS = ['јануара', 'фебруара', 'марта', 'априла', 'маја', 'јуна', 'јула', 'августа', 'септембра', 'октобра', 'новембра', 'децембра'];
+  const END = SILENCE.at(-1).to.replace(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d).*$/, (_, y, m, d, h, min) => `${+d}. ${MONTHS[m - 1]} у ${h}.${min}`);
+  const LINE = `Сакривено током изборне тишине, до ${END}.`;
+  // An edition is cleaned while a silence lasts and from a day before it, because its files stay up when the silence starts.
+  const editionQuiet = ms => !Number.isFinite(ms) || windows.some(w => ms >= w.from - 864e5 && ms < w.to);
   const isSilent = ms => !Number.isFinite(ms) || windows.some(w => ms >= w.from && ms < w.to);
   const nextChange = ms => { const l = windows.flatMap(w => [w.from, w.to]).filter(t => t > ms); return l.length ? Math.min(...l) : null; };
 
@@ -76,12 +80,18 @@
     let asking = null, timer = 0, on = false, watcher = null;
     function ask() {
       return asking ||= (async () => {
+        let verified = false;
         try {
           const sent = win.Date.now();
-          const r = await win.fetch(home + 'izbori-27.html', { method: 'HEAD', cache: 'no-store' });
+          const target = new URL(home + 'izbori-27.html', win.location.href);
+          if (target.origin !== new URL(win.location.href).origin) throw new Error('foreign clock');
+          const r = await win.fetch(target.href, { method: 'HEAD', cache: 'no-store', redirect: 'error' });
+          if (r.ok !== true || r.redirected !== false || r.url !== target.href) throw new Error('unverified clock response');
           const server = Date.parse(r.headers.get('date') || '');
-          if (Number.isFinite(server)) { clock.offset = server - win.Date.now(); clock.slack = 1000 + Math.max(0, win.Date.now() - sent); clock.sure = true; }
+          if (Number.isFinite(server)) { clock.offset = server - win.Date.now(); clock.slack = 1000 + Math.max(0, win.Date.now() - sent); clock.sure = verified = true; }
         } catch { /* offline: stay hidden */ }
+        // An already hidden page needs a fresh server observation before reveal.
+        if (!verified && on) clock.sure = false;
         asking = null;
         decide();
       })();
@@ -89,7 +99,7 @@
     function decide() {
       win.clearTimeout(timer);
       if (!clock.sure) timer = win.setTimeout(ask, 60000);
-      else if (silent()) timer = win.setTimeout(ask, Math.min(600000, Math.max(1000, (nextChange(now()) || 0) - now() + 500)));
+      else if (silent()) timer = win.setTimeout(ask, Math.min(600000, Math.max(1, (nextChange(now()) || 0) - now())));
       else {
         const next = nextChange(now());
         if (next === null) { try { win.localStorage.setItem(MEMO, String(LAST)); } catch { /* no storage */ } }
@@ -263,7 +273,7 @@
     return { ask, clock, silent };
   }
 
-  return { SILENCE, CASE, PEOPLE, LINE, LAST, isSilent, nextChange, hits, strip, question, without, about, start,
+  return { SILENCE, CASE, PEOPLE, LINE, END, LAST, isSilent, editionQuiet, nextChange, hits, named, strip, question, without, about, start,
     /* Before the time is known the answer is yes. */
     quiet() { return !!this.page && this.page.silent(); }, ready() { return this.page && !this.page.clock.sure ? this.page.ask() : undefined; } };
 });

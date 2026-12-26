@@ -63,7 +63,7 @@
     thread.setAttribute('class', 'pitaj-nit'); thread.setAttribute('aria-label', 'Разговор до сада'); thread.hidden = true;
     if (box.parentNode && box.parentNode.insertBefore) box.parentNode.insertBefore(thread, box);
     const asked = () => talk.map((t) => t.q);
-    const brief = (a) => ({q: a.q, said: a.najblize ? `${NEAREST}: ${a.lead}` : a.nesiguran || a.status === 'izbor' ? 'Тражен је избор, одговор није дат.' : a.lead || a.sentence, src: a.records.flatMap((r) => r.sources).filter((s) => s.url)[0] || null});
+    const brief = (a) => ({q: a.q, said: a.najblize && !a.nisamSiguran ? `${NEAREST}: ${a.lead}` : a.nesiguran || a.status === 'izbor' ? 'Тражен је избор, одговор није дат.' : a.lead || a.sentence, src: a.records.flatMap((r) => r.sources).filter((s) => s.url)[0] || null});
     function drawTalk() {
       clear(thread); thread.hidden = !talk.length; if (!talk.length) return;
       const said = h('span', {cls: 'pitaj-muted', role: 'status'});
@@ -127,7 +127,7 @@
     function draw(a, picks) {
       clear(box);
       let card = h('article', {cls: `pitaj-card ${a.status}`});
-      card.appendChild(h('p', {cls: 'pitaj-tag', text: (a.najblize ? [NEAREST, 'реченице из записа, без измене'] : a.nesiguran ? [UNSURE, 'потребан је ваш избор'] : [STATUS[a.status], TYPES[a.type]]).filter(Boolean).join(' · ')}));
+      card.appendChild(h('p', {cls: 'pitaj-tag', text: (a.nisamSiguran ? [UNSURE, 'питање је покривено само делом'] : a.najblize ? [NEAREST, 'реченице из записа, без измене'] : a.nesiguran ? [UNSURE, 'потребан је ваш избор'] : [STATUS[a.status], TYPES[a.type]]).filter(Boolean).join(' · ')}));
       if (joined && joined === a.q) card.appendChild(h('p', {cls: 'pitaj-muted', text: `Прочитано као наставак разговора: ${typed && typed !== a.q ? `„${typed}" је постало „${a.q}"` : `„${a.q}"`}`}));
       // ten seconds: one sentence, its sources, what must be said beside it; everything else is folded
       card.appendChild(h('p', {cls: 'pitaj-sentence', text: a.lead || a.sentence}));
@@ -163,13 +163,15 @@
       if (a.links.length) { card.appendChild(h('h2', {text: a.status === 'odbijeno' ? 'Најближе странице' : 'Даље на сајту'})); card.appendChild(h('ul', {}, a.links.map((l) => h('li', {}, out(l.href, l.text))))); }
       main.appendChild(fold);
       card = main;
+      const loud = aloud && aloud.make(a, a.najblize && !a.nisamSiguran ? `${NEAREST}.` : a.nesiguran || a.nisamSiguran ? '' : `${STATUS[a.status]}.`);
+      if (loud && !(a.status === 'odgovor' || a.status === 'nema' || a.status === 'pregled')) card.appendChild(h('div', {cls: 'pitaj-actions'}, loud));
       if (a.status === 'odgovor' || a.status === 'nema' || a.status === 'pregled') {
         const said = h('span', {cls: 'pitaj-muted', role: 'status'});
         const copy = h('button', {type: 'button', text: 'Копирај одговор са изворима', on: {click: async () => {
           const now = new Date(), text = citation(a, link(a.q, picks), `${now.getDate()}. ${now.getMonth() + 1}. ${now.getFullYear()}.`);
           said.textContent = (await toClipboard(script(text))) ? 'Копирано, са издањем и везом.' : 'Копирање није успело. Означите текст ручно.';
         }}});
-        card.appendChild(h('div', {cls: 'pitaj-actions'}, copy, said));
+        card.appendChild(h('div', {cls: 'pitaj-actions'}, copy, loud, said));
       }
       card.appendChild(h('p', {cls: 'pitaj-muted', text: `Издање ${day(a.edition)}`}));
       box.appendChild(card);
@@ -192,6 +194,7 @@
     }
     async function show(q, picks, focus) {
       const mine = turn += 1;
+      if (aloud) aloud.stop();
       hide();
       input.value = script(q);
       doc.title = q ? `${q} | Питај Досије` : 'Питај | Досије';
@@ -215,6 +218,9 @@
       joined = whole; typed = q;
       return go(whole || q, {}, true);
     }
+    // ---- voice: only where the reader's browser has it ----
+    const Voice = win.DOSIJE_GLAS, aloud = Voice ? Voice.reader(win, h) : null;
+    if (Voice) Voice.microphone(win, h, {row: (form.querySelector && form.querySelector('.pitaj-row')) || form, form, write: (text) => { hide(); input.value = script(text); }});
     // ---- suggestions ----
     function hide() { items = []; choice = -1; if (list) { clear(list); list.hidden = true; } input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); }
     function suggest() {
@@ -223,7 +229,17 @@
       hide();
       if (!found.length) return;
       items = found;
-      found.forEach((q, i) => list.appendChild(h('li', {id: `pitaj-predlog-${i}`, role: 'option', 'aria-selected': 'false', text: q, on: {mousedown: (e) => { if (e && e.preventDefault) e.preventDefault(); go(q, {}, true); }}})));
+      found.forEach((q, i) => {
+        // A click-only activation (for example from assistive technology) must
+        // work too. The mouse path hides this option before any later click.
+        const choose = (e) => {
+          if (list.children[i] !== option) return;
+          e?.preventDefault();
+          return go(q, {}, true);
+        };
+        const option = h('li', {id: `pitaj-predlog-${i}`, role: 'option', 'aria-selected': 'false', text: q, on: {mousedown: choose, click: choose}});
+        list.appendChild(option);
+      });
       list.hidden = false;
       input.setAttribute('aria-expanded', 'true');
     }
@@ -287,9 +303,27 @@
       });
       return sentences;
     };
-    const quietly = () => { nearest().catch(() => null); kinds().catch(() => null); }, field = win.document.getElementById('pitaj-polje');
+    let steps0 = null;
+    const steps = () => {
+      steps0 = steps0 || new Promise((resolve, reject) => {
+        const s = win.document.createElement('script'), fail = () => { steps0 = null; reject(new Error('Део за кораке у поступку није учитан')); };
+        s.src = 'pitaj-korak.js'; s.onload = () => (win.DOSIJE_PITAJ_KORAK ? resolve(win.DOSIJE_PITAJ_KORAK) : fail()); s.onerror = fail;
+        win.document.head.appendChild(s);
+      });
+      return steps0;
+    };
+    let sure0 = null;
+    const sure = () => {
+      sure0 = sure0 || new Promise((resolve, reject) => {
+        const s = win.document.createElement('script'), fail = () => { sure0 = null; reject(new Error('Део за проверу одговора није учитан')); };
+        s.src = 'pitaj-sigurnost.js'; s.onload = () => (win.DOSIJE_PITAJ_SIGURNOST ? resolve(win.DOSIJE_PITAJ_SIGURNOST) : fail()); s.onerror = fail;
+        win.document.head.appendChild(s);
+      });
+      return sure0;
+    };
+    const quietly = () => { sure().catch(() => null); steps().catch(() => null); nearest().catch(() => null); kinds().catch(() => null); }, field = win.document.getElementById('pitaj-polje');
     if (/[?&]q=./.test(win.location.search || '')) quietly(); else if (field) field.addEventListener('focus', quietly);
-    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent, kinds, nearest}));
+    return mount(win, win.DOSIJE_PITAJ.createEngine({load, board, silent, kinds, nearest, steps, sure}));
   }
   return {mount, boot, readAddress, writeAddress, citation};
 });

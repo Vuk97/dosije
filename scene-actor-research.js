@@ -27,7 +27,8 @@
     });
     return {entity,ambiguousSubjectId,actorSources,unresolvedActorSources:declared.length-actorSources.length,cases,directQuestions:direct,questionsLoaded:loaded,automaticGraphFacts:0};
   }
-  const sourceLink=s=>'<a href="#/izvori?source='+esc(encodeURIComponent(s.id))+'">'+esc(s.title||s.id)+'</a>';
+  const sourceLink=s=>'<a href="#/izvori?source='+esc(encodeURIComponent(s.id))+'">'+esc(s.title||s.id)+'</a>'+
+    (typeof s.publisher==='string'&&s.publisher.trim()?' · <small>Издавач у запису: <span translate="no" data-exact-source-id>'+esc(s.publisher)+'</span></small>':'');
   const questionLink=q=>'<a href="#/signali?pitanje='+esc(encodeURIComponent(q.id))+'">'+esc(q.label)+'</a>';
   function render(options={}) {
     const m=build(options);if(!m)return '';

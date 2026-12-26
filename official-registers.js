@@ -52,9 +52,11 @@
   }
   /* Rows of one list, best share first. Row: [code,name,region,map,stations,registered,voted,valid,invalid,votes]. */
   function ranking(election, listNo, query) {
-    const needle = (query || '').trim().toLowerCase();
+    const needle = (query || '').trim().normalize('NFC').toLowerCase();
+    const latinQuery = /[a-zčćđšž]/.test(needle);
+    const asciiQuery = latinQuery && /^[\x00-\x7f]+$/.test(needle);
     return election.municipalities
-      .filter(row => !needle || row[1].toLowerCase().includes(needle))
+      .filter(row => placeMatches(row[1], needle, latinQuery, asciiQuery))
       .map(row => ({row, votes: row[9][listNo - 1], valid: row[7], share: row[7] ? row[9][listNo - 1] / row[7] : 0}))
       .sort((a, b) => b.share - a.share || b.votes - a.votes);
   }
@@ -280,11 +282,13 @@
       }
     }
     append(host, 'p', `${place(row[1])}: ${number(stations.length)} бирачких места. Записник је скенирани документ бирачког одбора на сајту РИК-а.`);
+    append(host, 'p', 'Удео листе и листе са највише гласова рачуна се према важећим гласовима; излазност према броју уписаних бирача. Важећи гласови и неважећи листићи приказани су као одвојена поља снимка.');
+    const ballotCount = value => Number.isSafeInteger(value) && value >= 0 ? number(value) : '–';
     const table = append(host, 'table');
     const head = append(append(table, 'thead'), 'tr');
-    for (const label of ['Бр.', 'Бирачко место', 'Уписано', 'Изашло на биралишта', `Листа ${listNo}`, 'Удео', 'Највише гласова', 'Записник']) append(head, 'th', label);
+    for (const label of ['Бр.', 'Бирачко место', 'Уписано', 'Изашло на биралишта', `Листа ${listNo}`, 'Удео у важећим гласовима', 'Највише гласова', 'Записник', 'Важећих гласова', 'Неважећих листића']) append(head, 'th', label);
     const body = append(table, 'tbody');
-    for (const [, no, title, registered, voted, valid, , votes, record] of stations) {
+    for (const [, no, title, registered, voted, valid, invalid, votes, record] of stations) {
       const line = append(body, 'tr');
       append(line, 'td', String(no));
       const withheld = hold !== null && hold.stations.includes(no);
@@ -303,6 +307,8 @@
       else if (record) link(cell, 'PDF', RECORDS + encodeURI(record), true);
       else if (confirmedReruns.has(no)) link(cell, 'Поновљено гласање · PDF', confirmedReruns.get(no), true);
       else cell.textContent = '–';
+      append(line, 'td', ballotCount(valid));
+      append(line, 'td', ballotCount(invalid));
     }
   }
 
@@ -1173,13 +1179,13 @@
     }
     else {
       const bodyName = detail.bodies[mine[0][0]][0];
-      append(area, 'p', `Орган „${bodyName}”: ${number(mine.length)} ${code === '70262' ? 'редова у архивском снимку, без уклањања преклапања' : 'додела евидентираних у архивском снимку'}, укупно ${money(row.rsd)}, ${row.years[0]}–${row.years[1]}. Збир обухвата само записе у датотеци; одсуство записа није нулти износ. Додела новца на конкурсу није знак неправилности.`);
+      append(area, 'p', `Орган „${bodyName}”: ${number(mine.length)} ${code === '70262' ? 'редова у архивском снимку, без уклањања преклапања' : 'редова у архивском снимку који могу да се преклапају'}, номинални збир ${money(row.rsd)}, ${row.years[0]}–${row.years[1]}. Број редова није број јединствених додела. Збир обухвата само записе у датотеци; одсуство записа није нулти износ. Додела новца на конкурсу није знак неправилности.`);
       append(area, 'p', GRANT_VALUE_NOTE, 'official-source');
       const years = new Map();
       for (const item of mine) { const sum = years.get(item[1]) || [0, 0]; sum[0] += 1; sum[1] += grantAmount(detail, item); years.set(item[1], sum); }
       const yearTable = append(area, 'table');
       const yearHead = append(append(yearTable, 'thead'), 'tr');
-      for (const label of ['Година', code === '70262' ? 'Архивски редови (без уклањања преклапања)' : 'Додела', 'Номинални динари']) append(yearHead, 'th', label);
+      for (const label of ['Година', code === '70262' ? 'Архивски редови (без уклањања преклапања)' : 'Архивски редови', 'Номинални динари']) append(yearHead, 'th', label);
       const yearBody = append(yearTable, 'tbody');
       for (const year of [...catalogFiscalYears].sort((a, b) => a - b)) {
         const line = append(yearBody, 'tr');
@@ -1214,13 +1220,13 @@
       if (code === '71064') showSvrljigSignedAward(area, detail, mine);
       append(area, 'p', 'Десет подносилаца са највећим номиналним збиром у архивском снимку:');
       const top = append(area, 'ol');
-      for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} ${code === '70262' ? 'архивских редова' : 'додела'}, ${share(item.rsd, row.rsd)} од ${code === '70262' ? 'номиналног збира архивских редова овог органа' : 'евидентираних номиналних додела овог органа'})`);
+      for (const item of grantRecipients(detail, mine).slice(0, 10)) append(top, 'li', `${detail.applicants[item.at][0]}: ${money(item.rsd)} (${number(item.awards)} архивских редова, ${share(item.rsd, row.rsd)} од номиналног збира архивских редова овог органа)`);
       showDisputedGrants(append(area, 'div'), detail, mine);
       showAmountReview(append(area, 'div'), detail, mine);
       if (code==='70262') showBlaceArchiveOverlap(area, detail, mine);
       if (code==='70602') showKnjazevacAggregateCheck(area, detail, mine);
       if (code==='80152') showZrenjaninSupplement(append(area, 'div'), detail);
-      link(append(area, 'p'), 'Све евидентиране доделе овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
+      link(append(area, 'p'), 'Сви архивски редови овог органа →', `#/konkursi?organ=${encodeURIComponent(bodyName)}`);
     }
     const selectedYears = query.getAll('godina');
     const wholeAuthority = !query.size || (query.size === 1 && selectedYears.length === 1 && /^[0-9]{4}$/.test(selectedYears[0]));
