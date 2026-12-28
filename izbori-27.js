@@ -9,7 +9,8 @@
   'use strict';
   // Absolute instants with the Belgrade offset, so the visitor's time zone does not matter.
   // Law on the Election of MPs, art. 6 para. 3: 48 hours before the voting day, and that day until polls close.
-  // If there is a second round, add its window here.
+  // A second round: add its window at the end of this list and of the same list in izborna-tisina.js, nowhere else.
+  // tools/tests/test-izbori27.cjs keeps the two equal and tries both, and the edition script, with a made-up second window.
   const SILENCE = [{ from: '2026-12-25T00:00:00+01:00', to: '2026-12-27T20:00:00+01:00' }];
   const DATA = 'izbori-27-data.json';
   const windows = SILENCE.map(w => ({ from: Date.parse(w.from), to: Date.parse(w.to) }));
@@ -69,11 +70,23 @@
       <ol class="iz-open">${data.openCases.map(c => `<li><h3>${caseLink(c)}</h3><p><b>${day(c.date)}</b> ${esc(c.step)}${cite(data, c.sourceIds)}</p><p class="iz-muted">Стање: ${dot(c.status)} Издавача: ${c.publishers}, извора: ${c.sources}.</p></li>`).join('')}</ol></section>`;
   }
 
-  const SILENT_LINE = 'Траје изборна тишина, до недеље 27. децембра у 20.00. Ова страна сада приказује само податке о гласању. Остали делови враћају се после затварања бирачких места.';
-  const BEFORE_LINE = 'Изборна тишина почиње у петак 25. децембра у 00.00 и траје до недеље 27. децембра у 20.00. Тада ова страна приказује само податке о гласању.';
-  const AFTER_LINE = 'Бирачка места су затворена 27. децембра у 20.00 и изборна тишина је завршена. Резултате објављује Републичка изборна комисија.';
+  // „петак 25. децембра" from the text of the window itself: written with the Belgrade offset, so the visitor's zone does not matter.
+  const MONTHS = ['јануара', 'фебруара', 'марта', 'априла', 'маја', 'јуна', 'јула', 'августа', 'септембра', 'октобра', 'новембра', 'децембра'];
+  const IN = ['у недељу', 'у понедељак', 'у уторак', 'у среду', 'у четвртак', 'у петак', 'у суботу'];
+  const UNTIL = ['недеље', 'понедељка', 'уторка', 'среде', 'четвртка', 'петка', 'суботе'];
+  function moment(iso, days) {
+    const [, y, m, d, h, min] = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(iso);
+    return `${days[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]} ${+d}. ${MONTHS[m - 1]} у ${h}.${min}`;
+  }
   const UNSURE_LINE = 'Тачно време сада не може да се провери, па ова страна приказује само податке о гласању. Освежите страну кад имате везу.';
-  const line = ms => isSilent(ms) ? SILENT_LINE : ms < windows[0].from ? BEFORE_LINE : AFTER_LINE;
+  function line(ms) {
+    const now = SILENCE.find((w, i) => ms >= windows[i].from && ms < windows[i].to), next = SILENCE.find((w, i) => ms < windows[i].from);
+    if (now || !Number.isFinite(ms)) return `Траје изборна тишина, до ${moment((now || SILENCE.at(-1)).to, UNTIL)}. Ова страна сада приказује само податке о гласању. Остали делови враћају се после затварања бирачких места.`;
+    const past = SILENCE.filter((w, i) => ms >= windows[i].to).at(-1);
+    const after = past ? `Бирачка места су затворена ${moment(past.to, IN).replace(/^у \S+ /, '')} и изборна тишина је завршена. Резултате објављује Републичка изборна комисија.` : '';
+    const before = next ? `Изборна тишина ${past ? 'пред други круг ' : ''}почиње ${moment(next.from, IN)} и траје до ${moment(next.to, UNTIL)}. Тада ова страна приказује само податке о гласању.` : '';
+    return [after, before].filter(Boolean).join(' ');
+  }
 
   /* One clock for every page that must respect the silence (this page and pitaj.html). */
   function serverClock(win) {
@@ -102,18 +115,77 @@
     if (!box || !status) return null;
     let data = null, timer = 0, ready = null;
     const { now, quiet, sync, state } = serverClock(win);
+
+    /* Results: only after the polls of the first round have closed, and never during a later silence. */
+    const R = win.DOSIJE_IZBORI27_REZULTAT, place = doc.getElementById('iz-rezultat');
+    const counted = () => state.sure && !quiet() && now() >= windows[0].to;
+    let shown = '', result = null, extra = null, beat = 0;
+    const clear = () => { if (place) { place.replaceChildren(); shown = ''; result = null; } };
+    const json = async (name, o) => { const r = await win.fetch(name, o); if (!r.ok) throw new Error(String(r.status)); return r.json(); };
+    async function results() {
+      win.clearTimeout(beat);
+      if (!R || !place) return;
+      if (!counted()) return clear();
+      let got = null, failed = false;
+      try { got = await json(`${R.FILE}?m=${Math.floor(now() / 60000)}`, { cache: 'no-store' }); failed = R.check(got) !== ''; } catch { failed = true; }
+      if (!counted()) return clear();                                            // a silence may have started meanwhile
+      // A lost connection does not take away the numbers that were already checked.
+      if (!(failed && result)) {
+        const has = !failed && got.state !== 'empty', key = failed ? 'x' : JSON.stringify(got);
+        if (key !== shown) {
+          if (has && !extra) try { extra = (await json('official-registers.json')).elections.find(e => e.id === 'parlament-2026') || null; } catch { extra = null; }
+          if (!counted()) return clear();
+          shown = key; result = has ? got : null;
+          place.innerHTML = has ? R.html(got, extra && extra.totals) : R.empty(failed ? null : got, failed);
+          if (has && got.municipalities && got.municipalities.length) await byPlace(got);
+        }
+      }
+      beat = win.setTimeout(results, result && result.state === 'final' ? 900000 : 120000);
+    }
+    let choice = { what: 0, order: 'ime', find: '' };
+    async function byPlace(d) {
+      const host = doc.getElementById('iz-opstine');
+      if (!host) return;
+      if (!win.DOSIJE_MUNICIPALITY_GEO) await new Promise(done => { const s = doc.createElement('script'); s.src = 'municipality-geo-data.js'; s.onload = s.onerror = done; doc.head.append(s); });
+      if (!counted() || result !== d) return;
+      const list = R.places(d, extra ? extra.municipalities : []), names = d.candidates.map(c => c.name), geo = win.DOSIJE_MUNICIPALITY_GEO;
+      host.innerHTML = `<h3>По општинама</h3><div class="iz-izbor"><label>Прикажи <select id="iz-sta"><option value="0">Излазност</option>${names.map((n, i) => `<option value="${i + 1}">${esc(n)}</option>`).join('')}</select></label>
+        <label>Поређај <select id="iz-red"><option value="ime">по азбуци</option><option value="broj">од највећег</option></select></label></div>
+        <div class="iz-dvoje"><div id="iz-karta"></div><div id="iz-tabela" class="iz-klizi" tabindex="0" role="region" aria-label="Табела по општинама"></div></div>`;
+      const what = doc.getElementById('iz-sta'), order = doc.getElementById('iz-red');
+      what.value = String(choice.what); order.value = choice.order;
+      const paint = () => {
+        choice = { what: Number(what.value), order: order.value };
+        doc.getElementById('iz-karta').innerHTML = R.map(list, choice.what, geo, names);
+        doc.getElementById('iz-tabela').innerHTML = R.table(list, choice.what, choice.order === 'broj', names);
+      };
+      what.addEventListener('change', paint); order.addEventListener('change', paint);
+      paint();
+    }
+    // The static page is written for the days before the vote.
+    let intro = '';
+    function heading() {
+      const over = counted(), h = doc.getElementById('iz-naslov'), p = doc.getElementById('iz-uvod');
+      if (p && !intro) intro = p.textContent;
+      if (over) doc.title = 'Резултати гласања 27. децембра | Досије';
+      if (h) h.textContent = over ? 'Резултати гласања 27. децембра' : 'Пред гласање 27. децембра';
+      if (p) p.textContent = !over ? intro : 'Овде су само званични бројеви Републичке изборне комисије, са извором и временом. Испод су правила гласања и шта Досије има о кандидатима.';
+    }
+
     async function draw() {
       win.clearTimeout(timer);
       // Without the server's time a wrong device clock would show the candidates during the silence: show less instead.
       if (!state.sure) {
         status.textContent = UNSURE_LINE;
-        box.replaceChildren(); data = null;
+        box.replaceChildren(); data = null; clear();
         timer = win.setTimeout(again, 60000);
         return;
       }
-      status.textContent = quiet() ? SILENT_LINE : line(now());
-      if (quiet()) { box.replaceChildren(); data = null; }
-      else if (!data) {
+      status.textContent = line(quiet() && !isSilent(now()) ? now() + state.slack : now());
+      heading();
+      if (quiet()) { box.replaceChildren(); data = null; clear(); }
+      else await results();                                                      // the numbers first, the rest of the page after them
+      if (!quiet() && !data) {
         try {
           const r = await win.fetch(DATA);
           if (!r.ok) throw new Error(String(r.status));
@@ -128,8 +200,8 @@
       if (next !== null) timer = win.setTimeout(draw, Math.max(250, Math.min(next - now() - state.slack, 60000)));
     }
     const again = () => { ready = sync().then(draw); return ready; };
-    doc.addEventListener('visibilitychange', () => { if (!doc.hidden) { if (quiet()) box.replaceChildren(); again(); } });
-    win.addEventListener('pageshow', e => { if (e.persisted) { box.replaceChildren(); data = null; again(); } });
+    doc.addEventListener('visibilitychange', () => { if (!doc.hidden) { if (quiet()) { box.replaceChildren(); clear(); } again(); } });
+    win.addEventListener('pageshow', e => { if (e.persisted) { box.replaceChildren(); data = null; clear(); again(); } });
     again();
     return { settled: () => ready };
   }

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Времеплов: повуци клизач од 2000. године до данас и гледај ко је био на функцији, који су предмети постојали, докле су стигли и колико су стајали, са изворима.">
+  <title>Времеплов | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="vremeplov-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="preload" href="vlast-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="preload" href="vlast-data/dogadjaji.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="vremeplov-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="vp-body">
+  <a class="vp-skip" href="#vp-klizac">Пређи на клизач</a>
+  <header class="vp-bar"><a class="vp-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="sat.html"><strong>Шта истиче</strong> <span>докле траје притвор и шта застарева</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="poslanici.html"><strong>Посланици</strong> <span>ко су, шта пријављују и шта вреди проверити</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="vremeplov.html" aria-current="page"><strong>Времеплов</strong> <span>повуци кроз године и гледај шта се мења</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="provera.html"><strong>Шта вреди проверити</strong> <span>функционери твог места: шта у пријавама нема објашњење</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="vp">
+    <div class="vp-intro"><h1>Времеплов</h1><p>Повуци клизач. Функције, предмети и вести померају се заједно, како их данас показује запис.</p></div>
+    <section class="vp-scena" id="vp-scena" aria-label="Стање на изабрани дан">
+      <div class="vp-levo">
+        <p class="vp-dan" id="vp-dan"><span id="vp-dm">&nbsp;</span> <b id="vp-god">2000.</b></p>
+        <p class="vp-okvir" id="vp-okvir">Учитавање записа…</p>
+        <dl class="vp-zbir" id="vp-zbir">
+          <div><dt>отворено</dt><dd id="vp-otv">0</dd></div>
+          <div class="stoji"><dt>стоји преко&nbsp;2&nbsp;г.</dt><dd id="vp-sto">0</dd></div>
+          <div class="kraj"><dt>правоснажно</dt><dd id="vp-pra">0</dd></div>
+        </dl>
+        <ul class="vp-tabla" id="vp-tabla" aria-label="Ко је на функцији"></ul>
+      </div>
+      <div class="vp-desno">
+        <div class="vp-vest" id="vp-vest"></div>
+        <div class="vp-platno"><canvas id="vp-platno" role="img" aria-label="Предмети по фазама. Исти садржај је испод, под насловом Исти дан као текст."></canvas><div id="vp-oblak" class="vp-oblak" hidden></div></div>
+        <p class="vp-legenda"><span><i class="pun"></i> круг је један предмет; што је даље десно, дуже је без новог корака</span><span><i class="prazan"></i> отворен предмет без корака дуже од две године</span><span id="vp-sumnja" hidden>испрекидан оквир око имена: запис за тај дан није сигуран</span><span>Ако је неко тада био на функцији, то није доказ да је одговоран за предмет.</span></p>
+      </div>
+    </section>
+
+    <section class="vp-alat" aria-label="Скок и праћење">
+      <div class="vp-polje"><label for="vp-datum">Иди на дан</label><input id="vp-datum" type="date" min="2000-01-01"></div>
+      <div class="vp-polje"><label for="vp-prekretnica">Прекретница</label><select id="vp-prekretnica"><option value="">Изабери</option></select></div>
+      <div class="vp-polje vp-trazi"><label for="vp-q">Прати само један предмет или особу</label><input id="vp-q" type="search" autocomplete="off" maxlength="80" placeholder="На пример: Јовањица"><ul id="vp-nadjeno" class="vp-nadjeno" hidden></ul></div>
+      <div class="vp-polje vp-dugmad"><button type="button" id="vp-slika">Слика овог дана</button><button type="button" id="vp-veza">Копирај везу</button></div>
+      <p id="vp-poruka" class="vp-poruka" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="vp-filter" class="vp-filter" tabindex="-1" hidden aria-label="Шта пратиш"></section>
+
+    <div class="vp-dole">
+      <section id="vp-dogadjaji" aria-labelledby="vp-d-n"><h2 id="vp-d-n">Тог дана</h2><div id="vp-d"></div></section>
+      <section id="vp-naslovi" aria-labelledby="vp-n-n"><h2 id="vp-n-n">Наслови те недеље</h2><div id="vp-n"></div></section>
+    </div>
+
+    <details id="vp-tekst" class="vp-tekst"><summary>Исти дан као текст: све функције и сви предмети</summary><div id="vp-t"></div></details>
+
+    <section class="vp-pravila" aria-labelledby="vp-p-n">
+      <h2 id="vp-p-n">Како читати</h2>
+      <ul>
+        <li>Ово је данашњи запис поређан по данима. Нешто од тога тада није било познато јавности.</li>
+        <li>Наслов предмета је данашњи, па може да помене и нешто што се десило касније.</li>
+        <li>Празна година није мирна година. До 2012. запис има само по неколико догађаја годишње, па трака изнад клизача показује колико података имамо за сваки месец. Косе црте су месеци без иједног записа, а висина стубића има четири степена: до 2, до 9, до 49 и 50 или више записа.</li>
+        <li>Фаза предмета је иста као у <a href="sudnica.html">Судници</a>. Хапшење није оптужница, оптужница није пресуда, а првостепена пресуда није коначна.</li>
+        <li>„Без новог корака“ значи да корак није забележен код нас. Орган је могао да уради и нешто што није објављено.</li>
+        <li>Кад извор даје само месец или годину, предмет и догађај се појављују тек последњег дана тог месеца или године.</li>
+        <li>Размак по ширини није једнак за сваку годину: прва година заузима више места од десете, да би се видели и скорашњи предмети. Ознаке на врху слике показују тачне године.</li>
+        <li>Функције су исте као на страни <a href="vlast.html">Власт на дан</a>, где пише и извор за сваку.</li>
+      </ul>
+      <p>Тастери: размак пушта и зауставља, стрелице померају дан, PageUp и PageDown годину, а тачка и зарез иду на следећи и претходни догађај.</p>
+    </section>
+    <noscript><p>За ову страницу је потребан JavaScript. Предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+
+  <div class="vp-pult" id="vp-pult" role="group" aria-label="Клизач кроз године">
+    <div class="vp-traka"><canvas id="vp-gustina" aria-hidden="true"></canvas><input id="vp-klizac" type="range" min="0" max="1" value="0" step="1" aria-label="Дан, од 2000. године до данас"></div>
+    <p class="vp-gust" id="vp-gust"></p>
+    <div class="vp-komande">
+      <button type="button" id="vp-nazad" aria-label="Претходни догађај"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9.6 12z"/></svg></button>
+      <button type="button" id="vp-pusti" class="glavno"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Пусти</span></button>
+      <button type="button" id="vp-napred" aria-label="Следећи догађај"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.6 5H18v14h-2.4zM5 5l9.4 7L5 19z"/></svg></button>
+      <label class="vp-brzina">Брзина <select id="vp-brzina"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+    </div>
+  </div>
+  <dialog id="vp-kartica" aria-labelledby="vp-kartica-n"></dialog>
+  <script src="pismo.js"></script>
+  <script src="vlast-engine.js"></script>
+  <script src="vremeplov-engine.js"></script>
+  <script src="vremeplov-view.js"></script>
+</body>
+</html>

@@ -84,9 +84,9 @@
       return more('Прикажи све уписе', sorted, 8, part => table(['Функционер','Функција и период','Извор'], part.map(r=>[esc(r.officeholder ?? UNKNOWN),
         `${esc(String(r.publicFunction ?? UNKNOWN).replace(/^функција према регистру:\s*/u,''))}${r.institution?`, ${esc(r.institution)}`:''}<br><small>${esc(period(r))}</small>`, citations(r.sources)])));
     },
-    cases(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0"><a href="${caseHref(r.caseId)||'#/slucajevi'}">${esc(r.title || 'Отвори предмет')}</a>${r.category?` · ${esc(r.category)}`:''}<br><small>Стање на дан ${esc(day(r.date))} Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
+    cases(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0"><a href="${caseHref(r.caseId)||'#/slucajevi'}">${esc(r.title || 'Отвори предмет')}</a>${r.category?` · ${esc(r.category)}`:''}<br><small>${r.localityRole&&r.dateKind==='reviewed source event date'?'Датум/период из записа':'Стање на дан'} ${esc(day(r.date))} ${r.localityRole&&r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
     procurement(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0">${r.procurementId?`Набавка ${esc(r.procurementId)}`:`<a href="${caseHref(r.caseId)||'#/slucajevi'}">Отвори предмет</a>`} · ${esc(day(r.date))}<br><small>${r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
-    articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}</li>`).join('')}</ul>`); },
+    articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}${['reviewed-city-authority','reviewed-local-project'].includes(r.localityRole)&&r.qualification?' <small>'+esc(r.qualification)+'</small>':''}</li>`).join('')}</ul>`); },
   };
   const COVERAGE_NOTES = Object.freeze({
     TYPED_REGISTER_ROWS:Object.freeze({
@@ -128,7 +128,7 @@
     if (o.length) out.push(`${num(o.length)} уписа јавних функција`);
     return out.length ? `<ul style="padding-left:1.2rem">${out.map(x=>`<li>${x[0].toLocaleUpperCase('sr-RS')+x.slice(1)}</li>`).join('')}</ul>` : '';
   }
-  function render(data, code) {
+  function qualifiedSections(data, code) {
     if (!codeOK(code) || !data || data.version!==1 || data.code!==code || typeof data.name!=='string' ||
         !data.sections || Object.keys(data.sections).length!==SECTIONS.length ||
         SECTIONS.some(([key]) => !Object.hasOwn(data.sections,key))) throw new Error('Invalid municipal dossier identity');
@@ -138,8 +138,13 @@
       if (!s || !['DATA','UNKNOWN'].includes(s.status) || !Array.isArray(s.rows)) throw new Error('Invalid municipal dossier section');
       qualified[key] = s.status==='DATA' ? (key==='grants'?grantUsable(s.rows):key==='election'?electionUsable(s.rows):usable(s.rows)) : [];
     }
+    return qualified;
+  }
+  function render(data, code) {
+    const qualified=qualifiedSections(data,code);
     const empty = SECTIONS.every(([key])=>!qualified[key].length);
     let html=`<section style="${STYLE}" aria-label="Досије општине"><h2 style="${STYLE}">${esc(data.name)}</h2>${empty?`<p><strong>0/6 одељака са доступним изворним записима.</strong> ${EMPTY_COVERAGE}</p>`:''}${summary(data.sections,qualified)}`;
+    html+='<p><button type="button" data-opstina-share-card>Преузми картицу за дељење (PNG)</button> <span role="status" data-opstina-share-status></span></p><p><small>Слика садржи само број доступних одељака, приказаних редова и изворних URL-ова; нема изборних резултата или личних података.</small></p>';
     for (const [key,label] of SECTIONS) {
       const s = data.sections[key], rows = qualified[key];
       const heading=key==='election'&&!rows.length?'Избори за народне посланике 2026.':label;
@@ -188,6 +193,129 @@
   function shell(code) {
     return targetOK(code) ? `<div style="${STYLE}" data-opstina-dosije="${esc(code)}"><p role="status">Учитавање досијеа…</p></div>` : `<p role="status">${UNKNOWN}</p>`;
   }
+
+  // A share card is a locally generated image of the currently qualified
+  // evidence projection. Its three counts are not counts of world events,
+  // people, payments or independent corroboration. No election rows, names,
+  // candidate identities or voting results are painted.
+  function shareCardData(data, code, locationImpl=typeof location!=='undefined'?location:null) {
+    const q=qualifiedSections(data,code);
+    if (!data.name.trim() || data.name.length>180) throw new Error('Invalid municipal card title');
+    const dated = {};
+    for (const [key] of SECTIONS) {
+      dated[key]=q[key].filter(row=>row.date && datedRefs(row.sources).some(ref=>safeURL(ref.url)));
+    }
+    const nonElection=SECTIONS.filter(([key])=>key!=='election').flatMap(([key])=>dated[key]);
+    const urls=new Set(nonElection.flatMap(row=>datedRefs(row.sources).map(ref=>safeURL(ref.url)).filter(Boolean)));
+    return {
+      title:data.name, code,
+      metrics:[
+        {label:'Одељци са доступним записима',value:SECTIONS.filter(([key])=>dated[key].length).length+'/6'},
+        {label:'Приказани изворни редови (без избора)',value:num(nonElection.length)},
+        {label:'Различити URL-ови извора (без избора)',value:num(urls.size)}
+      ],
+      source:'Извор: Досије · '+(locationImpl?.origin==='https://vuk97.github.io'&&
+        locationImpl?.pathname==='/dosije/'?'vuk97.github.io/dosije/':'')+'#/opstina/'+code,
+      note:'Бројеви су за основне редове, без изведених прималаца, не за све догађаје, лица или исплате. Различити URL-ови нису нужно независни извори.'
+    };
+  }
+  function wrapCardText(ctx, text, maxWidth) {
+    const chunks=[];
+    for (const word of text.trim().split(/\s+/u)) {
+      if(ctx.measureText(word).width<=maxWidth) { chunks.push(word); continue; }
+      let part='';
+      for (const char of word) {
+        if(part && ctx.measureText(part+char).width>maxWidth){chunks.push(part);part='';}
+        part+=char;
+      }
+      if(part)chunks.push(part);
+    }
+    const lines=[];
+    let line='';
+    for(const chunk of chunks) {
+      const next=line?line+' '+chunk:chunk;
+      if(line && ctx.measureText(next).width>maxWidth){lines.push(line);line=chunk;}
+      else line=next;
+    }
+    if(line)lines.push(line);
+    return lines;
+  }
+  function drawShareCard(canvas, card) {
+    canvas.width=1080;canvas.height=1080;
+    const ctx=canvas.getContext('2d');
+    if(!ctx)throw new Error('Municipality card canvas unavailable');
+    ctx.textBaseline='top';ctx.textAlign='left';
+    ctx.fillStyle='#11251e';ctx.fillRect(0,0,1080,1080);
+    ctx.fillStyle='#8fdda5';ctx.font='600 27px Arial, sans-serif';ctx.fillText('ДОСИЈЕ / ОПШТИНА',64,56);
+    ctx.fillStyle='#f1f7ed';let titleLines=[],titleSize=56;
+    for (;titleSize>=30;titleSize-=2) {
+      ctx.font='700 '+titleSize+'px Arial, sans-serif';
+      titleLines=wrapCardText(ctx,card.title,952);
+      if(titleLines.length<=3)break;
+    }
+    if(titleLines.length>3)throw new Error('Municipality card title cannot fit');
+    titleLines.forEach((line,i)=>ctx.fillText(line,64,105+i*(titleSize+7)));
+    for (const [i,metric] of card.metrics.entries()) {
+      const y=310+i*155;
+      ctx.fillStyle='#20382c';ctx.fillRect(64,y,952,139);
+      ctx.fillStyle='#b5d9b8';ctx.font='500 27px Arial, sans-serif';
+      ctx.fillText(metric.label,88,y+20,904);
+      ctx.fillStyle='#f1f7ed';ctx.font='700 65px Arial, sans-serif';ctx.fillText(metric.value,88,y+57,904);
+    }
+    ctx.fillStyle='#8fdda5';ctx.font='600 27px Arial, sans-serif';
+    wrapCardText(ctx,card.source,952).forEach((line,i)=>ctx.fillText(line,64,800+i*31));
+    ctx.fillStyle='#d0ded1';ctx.font='400 25px Arial, sans-serif';
+    wrapCardText(ctx,card.note,952).forEach((line,i)=>ctx.fillText(line,64,870+i*35));
+    return canvas;
+  }
+  async function downloadShareCard(data, code, {
+    active=()=>true, documentImpl=typeof document!=='undefined'?document:null,
+    URLImpl=typeof URL!=='undefined'?URL:null,
+    defer=typeof setTimeout==='function'?setTimeout:(fn=>fn())
+  }={}) {
+    if(!active()||!documentImpl?.createElement||!documentImpl.body||!URLImpl?.createObjectURL)return false;
+    let objectURL=null,anchor=null;
+    try {
+      const card=shareCardData(data,code);
+      const canvas=drawShareCard(documentImpl.createElement('canvas'),card);
+      if(!active()||typeof canvas.toBlob!=='function')return false;
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+      if(!active()||!blob||blob.type!=='image/png'||!Number.isFinite(blob.size)||blob.size<=0)return false;
+      objectURL=URLImpl.createObjectURL(blob);
+      if(!active())return false;
+      anchor=documentImpl.createElement('a');
+      anchor.href=objectURL;anchor.download='dosije-opstina-'+code+'.png';anchor.style.display='none';
+      documentImpl.body.appendChild(anchor);
+      if(!active())return false;
+      anchor.click();
+      return true;
+    } catch {
+      return false;
+    } finally {
+      if(anchor)anchor.remove();
+      if(objectURL) {
+        const owned=objectURL;
+        try { defer(()=>URLImpl.revokeObjectURL(owned),1000); }
+        catch { URLImpl.revokeObjectURL(owned); }
+      }
+    }
+  }
+  function bindShareCard(node,data,code,active) {
+    if(code==='index'||typeof node.querySelector!=='function')return;
+    const button=node.querySelector('[data-opstina-share-card]');
+    const status=node.querySelector('[data-opstina-share-status]');
+    if(!button||!status||typeof button.addEventListener!=='function')return;
+    const current=()=>active()&&button.isConnected!==false&&node.querySelector('[data-opstina-share-card]')===button;
+    button.addEventListener('click',async()=>{
+      if(!current()||button.disabled)return;
+      button.disabled=true;status.textContent='Припрема слике…';
+      const ok=await downloadShareCard(data,code,{active:current});
+      if(!current())return;
+      button.disabled=false;
+      status.textContent=ok?'PNG картица је преузета.':'Слика није доступна у овом прегледачу.';
+    });
+  }
+
   const requests = new WeakMap();
   async function load(node, code, {fetchImpl = (...args)=>fetch(...args), current = c => typeof location!=='undefined' && location.hash===exactHash(c)}={}) {
     if (!node || !targetOK(code) || node.dataset?.opstinaDosije !== code) return false;
@@ -203,13 +331,14 @@
       const html=code==='index'?renderDirectory(data):render(data,code);
       if (!active()) return false;
       node.innerHTML=html;
+      bindShareCard(node,data,code,active);
       return true;
     } catch {
       if (active()) node.innerHTML=`<p role="status">${UNKNOWN}</p>`;
       return false;
     }
   }
-  const api=Object.freeze({shell,render,renderDirectory,load});
+  const api=Object.freeze({shell,render,renderDirectory,load,shareCardData,drawShareCard,downloadShareCard});
   if (typeof module!=='undefined' && module.exports) module.exports=api;
   if (typeof window!=='undefined') window.DOSIJE_OPSTINA_DOSIJE=api;
 })();

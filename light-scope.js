@@ -200,6 +200,7 @@
   // existing signs member, not a second projection or a replacement ranking.
   const earlyMarkerNode=()=>document.querySelector?.('meta[name="dosije-early-navigation"]')??null;
   const earlyMarker=()=>earlyMarkerNode()?.content??null;
+  const earlySplitNode=()=>document.querySelector?.('meta[name="dosije-early-navigation-split"]')??null;
   const earlyLimit=400000;
   const earlyHex=v=>typeof v==='string'&&/^[a-f0-9]{64}$/.test(v);
   const earlySize=(v,max)=>Number.isSafeInteger(v)&&v>0&&v<=max;
@@ -209,23 +210,32 @@
     if(typeof marker!=='string'||marker.length>2048)return null;
     try{
       const p=JSON.parse(marker),keys=['version','revision','coreSha256','relationsSha256','versionSha256','versionBytes','path','gzipSha256','gzipBytes','rawSha256','rawBytes','navSha256','navBytes'];
+      const splitKeys=['splitSha256','splitManifestBytes','splitGzipBytes','splitRawBytes','splitSourceSha256','splitSourceBytes'];
+      if(p&&Object.hasOwn(p,'splitSha256'))keys.push(...splitKeys);
       if(!p||Object.keys(p).length!==keys.length||keys.some(k=>!Object.hasOwn(p,k))||p.version!==1||
         !['revision','coreSha256','relationsSha256','versionSha256','gzipSha256','rawSha256','navSha256'].every(k=>earlyHex(p[k]))||
         !earlySize(p.versionBytes,4096)||!earlySize(p.gzipBytes,earlyLimit)||!earlySize(p.rawBytes,LIMIT)||!earlySize(p.navBytes,100000)||
         p.versionBytes+p.gzipBytes+p.navBytes>earlyLimit||p.path!=='route-slices/'+p.gzipSha256+'.json.gz')return null;
+      if(Object.hasOwn(p,'splitSha256')){
+        if(typeof earlyModule?.splitPin!=='function')return null;
+        earlyModule.splitPin(p);
+      }
       return p;
     }catch{return null;}
   }
   const earlyModule=window.DOSIJE_PUBLIC_NAVIGATION_SEARCH;
   const earlyReceipts=new WeakMap();
   function earlyNavigationAvailable(){
-    const p=earlyPin(earlyMarker()),tag=document.getElementById('dosije-early-navigation-module');
+    const p=earlyPin(earlyMarker()),tag=document.getElementById('dosije-early-navigation-module'),split=earlySplitNode();
+    const extended=!!p&&Object.hasOwn(p,'splitSha256');
     return !!(p&&typeof earlyModule?.create==='function'&&tag?.getAttribute('src')==='public-navigation-search.js'&&
-      tag.getAttribute('integrity')===earlySRI(p.navSha256)&&tag.getAttribute('crossorigin')==='anonymous');
+      tag.getAttribute('integrity')===earlySRI(p.navSha256)&&tag.getAttribute('crossorigin')==='anonymous'&&
+      (extended?split&&earlyHex(p.splitSha256)&&split.content===p.splitSha256&&typeof earlyModule?.loadSplit==='function'&&typeof earlyModule?.queryKind==='function':!split));
   }
   function earlyNavigationVerified(receipt){
     const own=receipt?.index&&earlyReceipts.get(receipt.index);
-    return !!(own&&earlyNavigationAvailable()&&own.node===earlyMarkerNode()&&own.marker===earlyMarker()&&own.marker===receipt.marker&&own.path===receipt.path&&own.revision===receipt.revision);
+    return !!(own&&earlyNavigationAvailable()&&own.node===earlyMarkerNode()&&own.marker===earlyMarker()&&own.marker===receipt.marker&&own.path===receipt.path&&own.revision===receipt.revision&&
+      own.splitNode===earlySplitNode()&&(!own.splitNode||own.splitNode.content===own.splitMarker));
   }
   let earlyFlight=null;
   const earlyCheck=flight=>{
@@ -258,6 +268,16 @@
     const versionRaw=await earlyVerified(await earlyStream(versionResponse.body,p.versionBytes,flight),p.versionBytes,p.versionSha256,flight);
     const version=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(versionRaw));
     if(!same(version,p))throw Error('Early search edition differs');
+    if(flight.splitNode){
+      const split=await earlyModule.loadSplit(async(path,opts)=>{earlyCheck(flight);const response=await fetch(path,opts);earlyCheck(flight);return response;},
+        {pin:p,kind:flight.kind,signal:flight.controller.signal});
+      earlyCheck(flight);
+      if(!earlyNavigationAvailable()||split.index.revision!==p.revision||split.kind!==flight.kind||
+         split.complete!==(flight.kind===null)||earlyMarkerNode()!==flight.node||earlyMarker()!==marker||
+         earlySplitNode()!==flight.splitNode||flight.splitNode.content!==flight.splitMarker)throw Error('Early split receipt differs');
+      const receipt=Object.freeze({index:split.index,revision:p.revision,path:p.path,marker,kind:split.kind,complete:split.complete});
+      earlyReceipts.set(split.index,{...receipt,node:flight.node,splitNode:flight.splitNode,splitMarker:flight.splitMarker});return receipt;
+    }
     let rawText=texts.get(p.path);
     if(rawText!==undefined){
       // A previous stock sealed load is accepted only after the independent
@@ -283,17 +303,22 @@
     if(index.revision!==p.revision)throw Error('Early search index edition differs');
     earlyCheck(flight);if(earlyMarkerNode()!==flight.node||earlyMarker()!==marker)throw Error('Early search marker changed');
     texts.set(p.path,rawText);if(texts.size>24)texts.delete(texts.keys().next().value);
-    const receipt=Object.freeze({index,revision:p.revision,path:p.path,marker});earlyReceipts.set(index,{...receipt,node:flight.node});return receipt;
+    const receipt=Object.freeze({index,revision:p.revision,path:p.path,marker});earlyReceipts.set(index,{...receipt,node:flight.node,splitNode:null});return receipt;
   }
   async function earlyNavigation(scope){
-    const node=earlyMarkerNode(),marker=node?.content??null,p=earlyPin(marker),epoch=searchEpoch;
+    const node=earlyMarkerNode(),marker=node?.content??null,p=earlyPin(marker),epoch=searchEpoch,splitNode=earlySplitNode(),splitMarker=splitNode?.content??null;
     if(!p||!earlyNavigationAvailable()||!scope||typeof scope.hash!=='string'||typeof scope.current!=='function'||scope.revision!==p.revision||!globalThis.crypto?.subtle||typeof DecompressionStream!=='function'||typeof AbortController!=='function')return null;
-    const live=()=>{try{return scope.hash===location.hash&&epoch===searchEpoch&&earlyMarkerNode()===node&&earlyMarker()===marker&&scope.current()===true;}catch{return false;}};
+    // A caller without a query (the ordinary app/typed-search mount) always
+    // receives the complete index. Only the standalone early preview can ask
+    // for a provably explicit kind.
+    const kind=splitNode&&typeof scope.query==='string'?earlyModule.queryKind(scope.query):null;
+    const live=()=>{try{return scope.hash===location.hash&&epoch===searchEpoch&&earlyMarkerNode()===node&&earlyMarker()===marker&&
+      earlySplitNode()===splitNode&&(!splitNode||splitNode.content===splitMarker)&&scope.current()===true;}catch{return false;}};
     if(!live())return null;
     let flight=earlyFlight;
-    if(!flight||flight.marker!==marker||flight.node!==node||flight.controller.signal.aborted){
+    if(!flight||flight.marker!==marker||flight.node!==node||flight.splitNode!==splitNode||flight.splitMarker!==splitMarker||flight.kind!==kind||flight.controller.signal.aborted){
       if(flight)flight.controller.abort();
-      flight={marker,node,controller:new AbortController(),scopes:[live]};earlyFlight=flight;
+      flight={marker,node,splitNode,splitMarker,kind,controller:new AbortController(),scopes:[live]};earlyFlight=flight;
       flight.promise=earlyLoad(flight,p,marker).finally(()=>{if(earlyFlight===flight)earlyFlight=null;});
     }else flight.scopes.push(live);
     try{const receipt=await flight.promise;return live()?receipt:null;}catch{return null;}
@@ -322,7 +347,11 @@
       if (!globalThis.crypto?.subtle || typeof DecompressionStream !== 'function') return null;
       const [version, index] = await Promise.all([json('data-version.json'), json(INDEX)]);
       const route = routeOf(hash), profile = profileOf(hash);
-      if (profile && index.profiles && same(version, index)) return await profileSnapshot(profile, version, index);
+      if (profile && index.profiles && same(version, index)) {
+        const result=await profileSnapshot(profile,version,index);
+        if(result&&recordFirstIntent(hash)&&location.hash===hash) recordFirstProfile={hash,result};
+        return result;
+      }
       if (!same(version, index) || !index.routes || !Object.hasOwn(index.routes, route)) return null;
       const slice = await sealed(index.routes[route]);
       if (slice.revision !== version.revision || !slice.routes?.includes(route) || slice.core?.meta?.revision !== version.revision ||
@@ -353,12 +382,72 @@
     deferredFlights.set(item, flight);
     return flight;
   }
+  // First content is an additive, staged reader. The existing Home bootstrap
+  // retains all scope authority and the normal app is restored in original order.
+  let recordFirstProfile=null, recordFirstStarted=false;
+  const recordFirstModule=()=>window.DOSIJE_RECORD_FIRST;
+  function recordFirstIntent(hash){
+    // The normal app owns a saved script preference/workbench and all
+    // non-admitted addresses. Never substitute the default-script preview.
+    try{const saved=JSON.parse(localStorage.getItem('dosije.workspace.v1')||'null');if(saved?.script==='lat'||saved?.saved?.length||saved?.drafts?.length)return false;}catch{return false;}
+    const marker=document.querySelector?.('meta[name="dosije-record-first"]')?.content;
+    const tag=document.getElementById('dosije-record-first-module');
+    return marker&&/^sha256-[A-Za-z0-9+/]{43}=$/.test(marker)&&tag?.getAttribute?.('src')==='record-first-preview.js'&&
+      tag.getAttribute('integrity')===marker&&tag.getAttribute('crossorigin')==='anonymous'&&
+      typeof recordFirstModule()?.intent==='function'&&typeof recordFirstModule()?.render==='function'&&recordFirstModule().intent(hash);
+  }
+  function beginRecordFirst(scripts,hash,pinned){
+    const intent=recordFirstIntent(hash);
+    if(!intent||pinned||recordFirstStarted)return false;
+    const candidate=intent.family==='osoba'&&recordFirstProfile?.hash===hash?recordFirstProfile.result:
+      {data:window.DOSIJE_DATA,stamp:window.DOSIJE_ROUTE_SLICE};
+    recordFirstProfile=null;
+    const container=document.getElementById('app');
+    let preview;
+    try{preview=recordFirstModule().render(hash,candidate.data,candidate.stamp);}catch{return false;}
+    if(!container||!preview||location.hash!==hash)return false;
+    const roster=scripts.filter(item=>!/^data-(?:core|relations)\.js$/.test(item.getAttribute('src')));
+    const required=roster.filter(item=>item.getAttribute('src')==='app.js');
+    if(required.length!==1)return false;
+    document.documentElement?.classList?.add('record-first-font');
+    container.innerHTML=preview.html;
+    const open=container.querySelector('[data-record-first-open]'),status=container.querySelector('[data-record-first-status]');
+    if(!open||!status)return false;
+    document.title=preview.title+' | Досије';
+    recordFirstStarted=true;
+    scripts.splice(0,scripts.length);
+    let promotion=null;
+    const promote=()=>{
+      if(promotion)return promotion;
+      open.disabled=true;status.textContent='Пун приказ се учитава…';
+      removeEventListener('hashchange',promote);
+      promotion=Promise.all(roster.map(item=>new Promise((resolve,reject)=>{
+        const script=document.createElement('script'),name=item.getAttribute('src');
+        script.async=false;script.src=name;
+        script.onload=resolve;script.onerror=()=>name==='app.js'?reject(Error(name)):resolve();
+        document.head.appendChild(script);
+      }))).then(()=>document.documentElement?.classList?.remove('record-first-font')).catch(()=>{
+        if(container.contains?.(status))status.textContent='Пун приказ није учитан. Освежите страницу и покушајте поново.';
+        if(container.contains?.(open)){open.disabled=false;open.textContent='Покушајте поново';open.onclick=()=>location.reload();}
+      });
+      return promotion;
+    };
+    open.addEventListener('click',promote,{once:true});
+    addEventListener('hashchange',promote,{once:true});
+    if(preview.selected)container.querySelector('#record-first-selected-event')?.scrollIntoView?.({block:'nearest'});
+    // Two frame turns give the initial substantive content a paint opportunity;
+    // no browser timing or visual result is inferred from the native controls.
+    if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>requestAnimationFrame(promote));
+    else setTimeout(promote,0);
+    return true;
+  }
   window.DOSIJE_LIGHT = {
     snapshot, unpack, unpackFind, finder, signs, earlyNavigation, earlyNavigationAvailable, earlyNavigationVerified, profileOf, caseOf, record: null,
     covers: (stamp, hash) => !!stamp?.light && (stamp.profile?profileOf(hash)===stamp.profile:stamp.compactSearch?compactSearchRoute(hash):stamp.routes.includes(routeOf(hash))),
     // The scripts of the first page can travel while the small data does.
     warm(scripts) {
       const hash = globalThis.location?.hash;
+      if(recordFirstIntent(hash)&&!document.querySelector?.('meta[name="dosije-compact-search-experiment"]'))return;
       for (const src of scripts.map(item => item.getAttribute('src'))) {
         if (/^data-(?:core|relations)\.js$/.test(src) || lateFor(src, hash)) continue;
         const link = document.createElement('link');
@@ -384,6 +473,7 @@
       const pinned=Boolean(document.querySelector?.('meta[name="dosije-compact-search-experiment"]')?.content);
       waiting = scripts.filter(late).map(item => ({src:item.getAttribute('src'),integrity:pinned?item.getAttribute('integrity'):null}));
       scripts.splice(0, scripts.length, ...scripts.filter(item => !late(item)));
+      beginRecordFirst(scripts,hash,pinned);
     },
     rest: () => later ||= (waiting.some(x=>x.integrity || deferredFlights.has(x))?(async()=>{
       while(waiting.length)await restoreDeferred(waiting[0]);

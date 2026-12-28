@@ -14,6 +14,7 @@
   const NEAREST = typeof module === 'object' && module.exports ? async () => require('./pitaj-zapis.js') : null;
   const STEPS = typeof module === 'object' && module.exports ? async () => require('./pitaj-korak.js') : null;
   const GATE = typeof module === 'object' && module.exports ? async () => require('./pitaj-sigurnost.js') : null;
+  const PASSAGES = typeof module === 'object' && module.exports ? async () => require('./pitaj-pasusi.js') : null;
   // ---------- text ----------
   const CYR = 'абвгдђежзијклљмнњопрстћуфхцчџш';
   const LAT = ['a', 'b', 'v', 'g', 'd', 'dj', 'e', 'z', 'z', 'i', 'j', 'k', 'l', 'lj', 'm', 'n', 'nj', 'o', 'p', 'r', 's', 't', 'c', 'u', 'f', 'h', 'c', 'c', 'dz', 's'];
@@ -134,7 +135,7 @@
   const REWRITE = [
     [[/^(kovid\w*|covid\w*|koron[aeu]|koronavirus\w*)$/], 'pandemije'], [[/^(za|zbog|oko|o)$/, /^(nesto|bilo|ista|icega)$/, /^sta$/], ''], [[/^(za|zbog|oko|o)$/, /^(nesto|ista|icega)$/], ''],
     [[/^(ko|koja|koji)$/, /^je$/, /^(ta |ona )?(zena|osoba|covek|coek|lik)$/, /^(koja|koji|sto)$/, /^je$/], 'ko je'], [[/^(sta|sto)$/, /^je$/, /^(uradi[ol]a?|zgresi[ol]a?|skrivi[ol]a?)$/], ''],
-    [[/^(kolko|kolk|kolilko|kolik)$/], 'koliko'], [[/^(jel|jeli|jelda|jl)$/], 'je li'], [[/^je$/, /^l$/], 'je li'], [[/^jesu$/, /^li$/], ''], [[/^dal$/], 'da li'], [[/^dali$/, /^(je|su|se|ima)$/], 'da li $2'], [[/^(jer)$/, /^je$/], 'da li je'],
+    [[/^nov(i|a|og|om|oj|u|e)$/, /^(minist\w+|direktor\w*|guverner\w*|gradonacelni\w+|povereni\w+)$/], '$2'], [[/^bilo$/, /^(sta|nesto|ista)$/, /^od$/, /^(toga|tog|svega)$/], ''], [[/^(kolko|kolk|kolilko|kolik)$/], 'koliko'], [[/^(jel|jeli|jelda|jl)$/], 'je li'], [[/^je$/, /^l$/], 'je li'], [[/^jesu$/, /^li$/], ''], [[/^dal$/], 'da li'], [[/^dali$/, /^(je|su|se|ima)$/], 'da li $2'], [[/^(jer)$/, /^je$/], 'da li je'],
     [[/^(sta|sto)$/, /^(bi|bese|bejase)$/, /^(na|sa|s)$/], 'sta je $3'], [[/^(sta|sto)$/, /^(bi|bese)$/], 'sta je'], [[/^ste$/, /^sa$/], 'sta je sa'],
     [[/^sef\w*$/, /^drzave$/], 'predsednik republike'], [[/^sef\w*$/, /^vlade$/], 'premijer'], [[/^(sef\w*|minist\w+)$/, /^diplomatije$/], 'ministar spoljnih poslova'], [[/^minist\w+$/, /^inostranih$/, /^poslova$/], 'ministar spoljnih poslova'],
     [[/^(glav\w+|prv\w+)$/, /^(covek\w*|coek|zena|ljud\w*)$/, /^u$/], 'celnik'], [[/^(glav\w+|prv\w+)$/, /^(covek\w*|coek|zena|ljud\w*)$/], 'celnik'],
@@ -191,7 +192,7 @@
     let entities = [];       // {id,name,kind,role,n:[words],aliases:[[words]]}
     let caseList = [];
     let offices = [];
-    let given = new Set(), placeWords = new Set(), surnames = new Set();
+    let given = new Set(), firstNames = given, placeWords = new Set(), surnames = new Set();
     const base = options.site || 'index.html';
 
     async function init() {
@@ -218,6 +219,7 @@
         return {i, id, name, kind, role, n: words(short).filter((w) => w.length > 1), aliases: list.filter((a) => a.length && a.join('').length > 1)};
       });
       given = new Set([...(data.given || '').split(' '), ...entities.filter((e) => e.kind === 'p' && e.n.length > 1).map((e) => e.n[0])]);
+      firstNames = given;
       placeWords = new Set(data.places.flatMap((p) => words(p[1])).filter((w) => w.length > 3));
       surnames = new Set(entities.filter((e) => e.kind === 'p' && e.n.length > 1).map((e) => e.n[e.n.length - 1]).filter((w) => w.length > 3 && w !== 'kralj'));
       const towns = new Set(data.places.map((p) => words(p[1])).filter((n) => n.length === 1).map((n) => n[0]));
@@ -308,6 +310,8 @@
         else if (SHORT_MONTH[t[i].w] && yearAt(i + 1)) { const y = yearAt(i + 1); hit = {len: 1 + y.len, d: `${y.y}${pad(SHORT_MONTH[t[i].w])}`}; }
         else if (num && /^\d{1,2}$/.test(t[i + 1]?.w) && +t[i + 1].w <= 12 && isYear(t[i + 2])) hit = {len: 3, d: `${t[i + 2].w}${pad(t[i + 1].w)}${pad(num)}`};
         else if (m && yearAt(i + 1)) { const y = yearAt(i + 1); hit = {len: 1 + y.len, d: `${y.y}${pad(m)}`}; }
+        // „у марту 19": the year in two digits, unless the number counts something („у марту 19 људи")
+        else if ((m || SHORT_MONTH[t[i].w]) && /^\d\d$/.test(t[i + 1]?.w || '') && +t[i + 1].w >= 10 && +t[i + 1].w <= year % 100 && !/^\s*[.%]\s*\S/.test(s.t[0].clean.slice(t[i + 1].end)) && !/^(ljud|osob|radni|put|mili|evr|din|dan|firm|kuc|stan|zen|muskar|dec|poslani|opstin|novinar|student|policaj|posto|procen|hiljad|sat|cas|minut|predmet|clan)/.test(t[i + 2]?.w || '')) hit = {len: 2, d: `20${t[i + 1].w}${pad(m || SHORT_MONTH[t[i].w])}`};
         else if (m && /^(ove|prosle|prethodne)$/.test(t[i + 1]?.w) && /^godin/.test(t[i + 2]?.w || '')) hit = {len: 3, d: `${t[i + 1].w === 'ove' ? year : year - 1}${pad(m)}`};
         else if (yearAt(i)) { const y = yearAt(i); hit = {len: y.len, d: String(y.y)}; }
         else if (m && i && /^(u|tokom)$/.test(t[i - 1].w) && /u$/.test(t[i].w)) { t[i].used = true; s.monthOnly = m; continue; }
@@ -720,12 +724,16 @@
       }
       const all = [...found.values()], firm = all.filter((h) => h.s !== 'u'), idOf = (h) => B.people[h.p][0];
       const ended = single && last.state === 'prazno';
+      const linkTo = (id) => `${base}#/osoba/${encodeURIComponent(id)}`;
+      if (!ended && !all.length && plain.status === 'nema' && !inPlain.size) {      // nobody that day: the last one before it is named, with his days
+        const past = B.terms.filter((t) => t.o === office.key && E.startOf(t)[0] && E.startOf(t)[0] <= b).sort((p, q) => (E.startOf(p)[0] < E.startOf(q)[0] ? 1 : -1))[0];
+        if (past) return linked(Object.assign(plain, {sentence: `У траженом времену (${when}) није уписан носилац функције „${office.label}". Последњи пре тога: ${B.people[past.p][1]} (${E.period(past)}).`, how: [...plain.how, 'Табла „Власт на дан"'], links: [...plain.links, {text: `Профил: ${B.people[past.p][1]}`, href: linkTo(B.people[past.p][0])}]}));
+      }
       if (!ended && !all.length) return linked(plain);
       if (!ended && inPlain.size && firm.every((h) => inPlain.has(idOf(h)))) return linked(plain);
       if (!ended && !firm.length && plain.status === 'odgovor') return linked(plain);
       const say = (h) => `${B.people[h.p][1]}${h.t.v ? `, ${h.t.v === 'po' ? 'председник привременог органа' : 'вршилац дужности'}` : ''} (${E.period(h.t)})`;
       const cited = (ids) => ids.map((i) => (B.sources[i] ? source(B.sources[i]) : null)).filter(Boolean);
-      const linkTo = (id) => `${base}#/osoba/${encodeURIComponent(id)}`;
       const use = firm.length ? firm : all;
       const records = ended
         ? [{date: showDate(plainDay(last.vacant.d)), text: `${B.people[last.vacant.p][1]}: ${last.vacant.t}`, level: LEVELS.c, sources: cited(last.vacant.s), href: linkTo(B.people[last.vacant.p][0])}]
@@ -827,7 +835,7 @@
     const TITLES = {
       ministar: /^minist(ar|ra|ru|re|ri|rom|arka|arke|arku|arki|arkom)$/, premijer: /^premijer(a|u|ka|ke|ku|ki|om|kom)?$/, grad: /^gradonacelni(k|ka|ku|ci|ce|ca|cu|kom|com)$/,
       predsednik: /^predsedni(k|ka|ku|ci|ce|ca|cu|kom|com)$/, potpredsednik: /^potpredsedni(k|ka|ku|ci|ce|ca|cu|kom|com)$/, guverner: /^guverner(a|u|ka|ke|ku|ki|om)?$/, viceguverner: /^viceguverner(a|u|ka|ke|ku|ki|om)?$/,
-      direktor: /^direktor(a|u|ka|ke|ku|ki|om)?$/, zastitnik: /^(zastitnik(a|u)?|ombudsman(a|u)?)$/,
+      direktor: /^direktor(a|u|ka|ke|ku|ki|om)?$/, zastitnik: /^(zastitnik(a|u)?|ombudsman(a|u)?)$/, poverenik: /^povereni(k|ka|ku|ca|ce|cu|com|kom)$/, tuzilac: /^(tuzil(ac|ca|cu)|tuzioc[aue]?)$/,
     };
     /* {office} | {ask} | {generic:true} | {bad} | null, from the unused words. */
     function findOffice(s, type) {
@@ -896,11 +904,13 @@
       if (kind === 'predsednik' && !rest.length) return ask('Председника има више. На коју функцију мислите?', offices.filter((o) => ['predsednik-republike', 'predsednik-vlade', 'predsednik-skupstine', 'predsednik-apv'].includes(o.key)));
       if (kind === 'potpredsednik' && ['', 'vlade', 'vlade srbije', 'vlade republike srbije', 'srbije'].includes(joined)) return joined ? done(offices.find((o) => o.key === 'potpredsednik-vlade')) : ask('На коју функцију мислите?', offices.filter((o) => /^potpredsednik/.test(o.key)));
       if (kind === 'direktor' && !rest.length) return {bad: titleTokens, why: 'Директора има на хиљаде. Допишите установу или предузеће, на пример „директор Србијагаса".'};
-      const word = {predsednik: 'predsednik', potpredsednik: 'potpredsednik', guverner: 'guverner', viceguverner: 'viceguverner', direktor: 'direktor', zastitnik: 'zastitnik'}[kind];
+      const word = {predsednik: 'predsednik', potpredsednik: 'potpredsednik', guverner: 'guverner', viceguverner: 'viceguverner', direktor: 'direktor', zastitnik: 'zastitnik', poverenik: 'poverenik', tuzilac: 'tuzilac'}[kind];
       const own = offices.filter((o) => o.kind === 'h' && o.w.includes(word) && inWords(o, [...rest, ...extra]));
       if (kind === 'guverner' && !rest.length) return done(offices.find((o) => o.key === 'guverner'));
       if (kind === 'zastitnik' && (!rest.length || rest.every((x) => /^gradjan/.test(x.w)))) return done(offices.find((o) => o.key === 'ombudsman'));
+      if (kind === 'poverenik' && !rest.length) return done(offices.find((o) => o.key === 'poverenik'));
       if (own.length === 1 && rest.length) return done(own[0]);
+      const bare = rest.length ? own.filter((o) => o.w.every((w) => w === word || w === 'srbije' || rest.some((x) => sameWord(x.w, w)))) : []; if (bare.length === 1) return done(bare[0]);
       if (kind === 'predsednik') {
         const local = placeHead('o');
         if (own.length > 1 && !local.length) {
@@ -1356,6 +1366,7 @@
     async function answerElection(s) {
       if (!D.has.izbori) return refuse(s, 'nema-podataka', 'Изборни подаци нису део овог издања.');
       const wrong = s.t.find((x, i) => !/^opstin/.test(s.t[i + 1]?.w || '') && /^(lokaln\w*|predsednick\w*|pokrajinsk\w*|gradsk\w*|beogradsk\w*|referendum\w*)$/.test(x.w));
+      if (wrong && /^predsednick/.test(wrong.w)) return refuse(s, 'nema-podataka', 'Званични резултати гласања за председника Републике 27. децембра 2026. су на посебној страници. По општинама сајт има само изборе за народне посланике 2026.', {links: [{text: 'Резултати гласања 27. децембра', href: VOTING_PAGE.href}, {text: 'Избори 2026', href: `${base}#/izbori`}]});
       if (wrong) return refuse(s, 'nema-podataka', `Сајт има резултате по општинама само за изборе за народне посланике 2026. Питање помиње ${quoted([wrong])}, а за то нема података.`, {links: [{text: 'Избори 2026', href: `${base}#/izbori`}]});
       if (s.time && s.time.a.slice(0, 4) !== '2026') return refuse(s, 'nema-podataka', `За изборе ${s.time.text.replace(/\.$/, '')} нема података. Сајт има само резултате избора за народне посланике 2026.`, {links: [{text: 'Избори 2026', href: `${base}#/izbori`}]});
       const I = await load('izbori.json');
@@ -1416,7 +1427,7 @@
     }
 
     // ---------- routing ----------
-    const GUILT = /^(kriv|kriva|krivi|krivac|krivce|krivic\w*|kriminal\w*|lopov\w*|korumpiran\w*|osudj\w*|osudjen\w*|uhapsen\w*|optuzen\w*|okrivljen\w*|osumnjicen\w*|ubic\w*|mafijas\w*|robij\w*|zatvor\w*|pritvor\w*|lopovluk\w*|krao|krade|ukrao|kaznjen\w*|pusten\w*)$/;
+    const GUILT = /^(kriv|kriva|krivi|krivac|krivce|krivic\w*|kriminalac|kriminalc\w*|kriminalk\w*|lopov\w*|korumpiran\w*|osudj\w*|osudjen\w*|uhapsen\w*|optuzen\w*|okrivljen\w*|osumnjicen\w*|ubic\w*|mafijas\w*|robij\w*|zatvor\w*|pritvor\w*|lopovluk\w*|krao|krade|ukrao|kaznjen\w*|pusten\w*)$/;
     const PRIVATE = /^(adres\w*|telefon\w*|jmbg|zena|zene|zenu|supru\w*|muz|muza|deca|dece|decu|dete|cerk\w*|cerka|sin|sina|sinova|brat|brata|sestr\w*|otac|oca|majk\w*|roditelj\w*|rodjen\w*|bolest\w*|bolestan|bolesna|zivi|stanuje|razved\w*|ljubavnic\w*|ljubavnik\w*|porodic\w*|unuk\w*|kum|kuma|kumov\w*|gej|homoseksual\w*|lezbejk\w*|strejt|seksualn\w*|trudn[aeu]|alkoholicar\w*|narkoman\w*|vencan\w*|udat[aeu]|ozenjen\w*)$/;
     const OPINION = /^(zasto|dobar|dobra|los|losa|loseg|sposobn\w*|posten\w*|bolji|bolja|gori|ce|cemo|cete|najgor\w*|najbolj\w*|najkorumpiran\w*|najvec\w*|najmocnij\w*|najbogatij\w*|mislis|mislite|misljenj\w*|treba|trebalo|glasati|glasam|hoce|hocel?|predvidj\w*|verovatno|najopasnij\w*|najsumnjiv\w*|sumnjiv\w*)$/;
 
@@ -1590,12 +1601,18 @@
     }
     async function ask(question, picks) {
       depth += 1;
-      try { const a = (options.quiet && depth === 1 && await besideTheVote(question)) || await answerTo(question, picks); return depth === 1 ? await sure(question, step && step.finish ? await step.finish(question, a) : a, picks) : a; } finally { depth -= 1; }
+      try { const a = (options.quiet && depth === 1 && await besideTheVote(question)) || await answerTo(question, picks); return depth === 1 ? await beside(question, await sure(question, step && step.finish ? await step.finish(question, a) : a, picks)) : a; } finally { depth -= 1; }
     }
     /* The last gate: does the shown answer cover what was asked (pitaj-sigurnost.js). If that file does not load, the answer stands as it is. */
     async function sure(question, a, picks) {
       const load1 = options.sure || GATE; if (!load1 || !(options.nearest || NEAREST)) return a;
       try { if (!near) near = (await (options.nearest || NEAREST)())(helpers); if (!last) last = (await load1())(helpers, near); const b = await last.gate(question, a, picks); if (b.sigurnost && b.sigurnost.nivo !== 'puno' && !(b.offers && b.offers.length)) b.offers = await kinds.offers(question, b); return b; } catch (error) { if (typeof console !== 'undefined') console.error(error); return a; }
+    }
+    /* No safe answer: `pasusi` holds the nearest passages of the record (pitaj-pasusi.js). Every other field stays as it was. */
+    async function beside(question, a) {
+      const load1 = options.passages || PASSAGES; if (!load1 || !near || !last || options.quiet && VOTING.test(phrase(start(question, {})))) return a;
+      try { if (!text1) text1 = (await load1())(helpers, near, last); if (await text1.stranger(question, a)) { const lead = 'Нисам нашао запис о особи са тим именом и презименом. Исто презиме није иста особа.'; Object.assign(a, {type: 'nerazumljivo', status: 'odbijeno', lead, sentence: lead, context: '', note: '', records: [], total: 0, key: {}, najblize: false, sigurnost: {nivo: 'slabo'}, offers: a.offers && a.offers.length ? a.offers : await kinds.offers(question, a)}); } const found = await text1.find(question, a); if (found) a.pasusi = found; } catch (error) { if (typeof console !== 'undefined') console.error(error); }
+      return a;
     }
     async function answerTo(question, picks) {
       await init();
@@ -1637,14 +1654,14 @@
       if (direct) return direct;
       const first = await firstReading(question, picks);
       const gaveUp = first.status === 'odbijeno' && /^(nerazumljivo|nejasno)$/.test(first.type) || first.status === 'izbor' && first.type === 'predmet' && !(picks && picks.predmet);
-      if (first.type === 'funkcija' && first.status === 'nema' || first.type === 'ko-je' && /\b(na celu|vodi)\b/.test(words(question).join(' '))) { const now = await kinds.rescue(question, picks); if (now) return now; }
+      if (first.type === 'funkcija' && first.status === 'nema' && !/Власт на дан/.test(first.how.join()) || first.type === 'ko-je' && /\b(na celu|vodi)\b/.test(words(question).join(' '))) { const now = await kinds.rescue(question, picks); if (now) return now; }
       if (!gaveUp || /\b(glasov[aei]|izlaznost)\b/.test(phrase(start(question, picks)))) return first;      // a list that is not on record must not become a person with the same surname
       return (await kinds.rescue(question, picks)) || noNumber((await secondReading(question, picks, first)) || first);
     }
-    let kinds = null, near = null, step = null, last = null;
-    const helpers = {STOP, VOTING_PAGE, LEVELS, base, words, sameWord, same, showDate, lo, hi, plainDay, number, count, plural, cap, start, readTime, findActors, findOffice, clearCase, scoreCases, casesOf, caseFile, lastStep, eventRecord, caseHref, actorHref, caseActions,
-      pick, quoted, answer, refuse, landmark, choosePerson, answerWho, answerCase, answerCasesOf, answerEvents, personOffices, officeRecord, period, load, first: firstReading, again: (q, p) => read(q, p), settle: (q, p) => settle(q, p), settleAll: (q, p) => ask(q, p), plain: (w) => kinds.plain(w), typo, findTypos, D: () => D, entities: () => entities, caseList: () => caseList, offices: () => offices,
-      rewrite, isName: (w) => [...forms(w)].some((f) => given.has(f) || surnames.has(f) || (f !== w && f.length > 1 && w.length < 7 && given.has(`${f}a`))), isPlace: (w) => [...forms(w)].some((f) => placeWords.has(f)),
+    let kinds = null, near = null, step = null, last = null, text1 = null;
+    const helpers = {quiet: !!options.quiet, STOP, VOTING_PAGE, LEVELS, base, words, sameWord, same, showDate, lo, hi, plainDay, number, count, plural, cap, start, readTime, findActors, findOffice, clearCase, scoreCases, casesOf, caseFile, lastStep, eventRecord, caseHref, actorHref, caseActions,
+      pick, quoted, answer, refuse, landmark, choosePerson, answerWho, answerCase, answerCasesOf, answerEvents, personOffices, officeRecord, period, load, first: firstReading, again: (q, p) => read(q, p), settle: (q, p) => settle(q, p), settleAll: (q, p) => ask(q, p), plain: (w) => kinds.plain(w), typo, findTypos, everyday: (w) => (step && step.everyday ? step.everyday(w) : []), D: () => D, entities: () => entities, caseList: () => caseList, offices: () => offices,
+      rewrite, isName: (w) => [...forms(w)].some((f) => given.has(f) || surnames.has(f) || (f !== w && f.length > 1 && w.length < 7 && given.has(`${f}a`))), isPlace: (w) => [...forms(w)].some((f) => placeWords.has(f)), isGiven: (w) => [...forms(w)].some((f) => firstNames.has(f) || (f !== w && f.length > 2 && firstNames.has(`${f}a`))), isSurname: (w) => [...forms(w)].some((f) => surnames.has(f)),
       findRegister, isTitle: (w) => Object.values(TITLES).some((re) => re.test(w)), isMonth: (w) => monthOf(w) > 0, isVote: (c) => VOTE_CASE.test(c.title), opinionOrPrivate: (s) => s.t.some((t, i) => OPINION.test(t.w) && !(t.w === 'gori' && /^crn/.test(s.t[i - 1]?.w || '')) || PRIVATE.test(t.w))};
     async function firstReading(question, picks) {
       await init();
@@ -1675,7 +1692,7 @@
       }
       if (/\b(lokaln|pokrajinsk|gradsk|beogradsk)\w* izbor/.test(text) && /\bkad/.test(text)) return refuse(s, 'nema-podataka', 'Сајт нема датум локалних или покрајинских избора.', {links: [{text: 'Избори 2026', href: `${base}#/izbori`}]});
       if (/\bkad(a)? (su |ce |ce biti |se odrzavaju |se glasa |je |biti )?(\w+ )?(izbor|glasanj)/.test(text) && !dated) {
-        const c = caseList.find((x) => x.events.some(([d, ahead]) => ahead && String(d) >= plainDay(D.edition)) && /^Избори за/.test(x.title));
+        const c = caseList.find((x) => x.events.some(([d, ahead]) => ahead && String(d) >= plainDay(D.edition)) && /^Избори за/.test(x.title)) || (/predsednick/.test(text) && caseList.find((x) => VOTE_CASE.test(x.title)));
         if (c) { eat(s.t); return answerCase(s, c); }
       }
       if (/\bza kog\w*\b.*\bglasa/.test(text)) return refuse(s, 'procena', 'Досије не даје препоруку за гласање. Где, када и како се гласа пише на посебној страници.', {links: [VOTING_PAGE]});
@@ -1847,7 +1864,9 @@
             return answerCase(s, own[0]);
           }
           if (p && p.ask) return p.ask;
-          return refuse(s, 'nerazumljivo', `На сајту нема предмета који одговара речима ${quoted(list)}.`);
+          // „нема предмета" would deny a case that is there under other words: the cases that hold most of the words are named instead
+          const hits = caseList.map((c) => ({c, n: list.reduce((n, x) => n + (c.aliases[0].some((w) => sameWord(x.w, w)) ? 2 : c.vocab.some((w) => sameWord(x.w, w)) ? 1 : 0), 0)})).filter((v) => v.n > 1).sort((p, q) => q.n - p.n).filter((v, _, l) => v.n >= l[0].n - 0.5).slice(0, 3).map((v) => v.c);
+          return refuse(s, 'nerazumljivo', `Нисам нашао предмет који садржи све речи: ${quoted(list)}. ${hits.length ? `Најближе је: ${hits.map((c) => `„${c.title}"`).join('; ')}.` : 'То не значи да предмета нема; покушајте другим речима.'}`, hits.length ? {options: hits.map((c) => ({text: c.title, hint: c.status, pick: {}, q: `Докле је стигао предмет „${c.title}"?`}))} : {});
         }
         return refuse(s, 'nejasno', 'Допишите који предмет вас занима.');
       }

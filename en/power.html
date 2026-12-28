@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="../izborna-tisina.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Compare recorded public offices in Serbia on two dates, with source links and the limits of the record.">
+  <title>Public offices on a date | Dosije</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="power.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="./">Dosije.</a><nav aria-label="English edition"><a href="./#cases">Cases in English</a><a href="../vlast.html" hreflang="sr-Cyrl">Serbian authority board</a></nav></header>
+  <main id="main">
+    <p class="kicker">Public records from Serbia</p>
+    <h1>Public offices on a date</h1>
+    <p>Compare the public offices recorded on two days. Each result uses the same dated source records and term rules as the Serbian authority board. A recorded role is not proof of guilt or of responsibility for a case.</p>
+    <form id="power-form" method="get" action="power.html">
+      <div><label for="power-date">Date to examine</label><input id="power-date" name="date" type="date" min="2000-01-01" required disabled></div>
+      <div><label for="power-compare">Compare with</label><input id="power-compare" name="compare" type="date" min="2000-01-01" required disabled></div>
+      <button id="power-submit" type="submit" disabled>Compare records</button>
+    </form>
+    <p id="power-status" role="status" aria-live="polite">Loading the existing Serbian authority board…</p>
+    <section id="power-board" aria-label="Recorded office comparison" hidden></section>
+    <noscript><p>This interactive comparison needs JavaScript. See the <a href="../vlast.html">Serbian authority board</a> for the underlying record.</p></noscript>
+  </main>
+  <script src="../vlast-engine.js"></script>
+  <script src="power.js"></script>
+</body>
+</html>

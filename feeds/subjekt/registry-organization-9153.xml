@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml</id>
  <title>Досије: Треће основно јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-9153.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-9153" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/cc92653d</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Трећи основни суд у Београду није одредио притвор тројици осумњичених. Пуштени су да се бране са слободе,…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-27. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/882513fd</id>
   <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
@@ -350,13 +357,6 @@
   <title>Чланак у архиви: Poslovi "Milenijum tima": Kako je rušen hotel „Jugoslavija"</title>
   <updated>2026-11-11T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/ekonomija/milenijum-tim-hotel-jugoslavija/" />
-  <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-9153/584d9e65</id>
-  <title>Чланак у архиви: Branko Stamenković: Kako je nastala paralelna struktura u tužilaštvu</title>
-  <updated>2026-11-11T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/vreme/crna-slika-i-slom-pravne-drzave/" />
   <summary type="text">Датум: 2026-11-11. Извор: vreme-magazine.</summary>
  </entry>
 </feed>

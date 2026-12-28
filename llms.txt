@@ -2,7 +2,7 @@
 
 > Javni pregled predmeta, osoba, subjekata i opština u Srbiji, sa navodima i upućivanjem na izvore.
 
-Mašinski format v1. Javno izdanje: 950e147576bc0570bb0783ed616c0334dded9544. Datum izdanja: 2026-10-24.
+Mašinski format v1. Javno izdanje: 6beb1ba0fe3ab43e6d898d609c49b42be47aab17. Datum izdanja: 2026-10-24.
 
 ## Podaci
 

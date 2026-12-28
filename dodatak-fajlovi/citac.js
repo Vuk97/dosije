@@ -1412,8 +1412,17 @@ const files = {
       if (got) arrive(got, 'Поделио си га из друге апликације.'); else say('Подељени текст више није ту. Подели га поново или га налепи.');
     }
 
+    /* The box on the home page (primopredaja.js): the reader already asked for this text to be read. */
+    async function fromBox() {
+      const got = await win.DOSIJE_PRIMOPREDAJA.arrived('rentgen.html');
+      if (!got || typeof got.tekst !== 'string' || !got.tekst.trim()) { say('Текст са почетне стране више није ту. Налепи га овде.'); box.focus(); return; }
+      typed = false; box.value = got.tekst.slice(0, E.MAX_TEXT);
+      await read('');
+    }
+
     async function fromAddress() {
       const hash = win.location.hash;
+      if (win.DOSIJE_PRIMOPREDAJA && hash === win.DOSIJE_PRIMOPREDAJA.SIGN) { await fromBox(); return; }
       if (hash === '#prima' || hash === '#podeljeno') { try { win.history.replaceState(null, '', win.location.pathname + win.location.search); } catch { /* keep going */ } (hash === '#prima' ? listen : fetchShared)(); return; }
       if (!/[#&]s=/.test(hash)) return;
       const generation = ++readGeneration, current = () => generation === readGeneration && win.location.hash === hash;

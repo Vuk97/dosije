@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://vuk97.github.io/dosije/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+<url><loc>https://vuk97.github.io/dosije/</loc><lastmod>2026-12-28</lastmod><priority>1.0</priority></url>
 <url><loc>https://vuk97.github.io/dosije/pitaj.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/prica.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/film.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/sudnica.html</loc></url>
+<url><loc>https://vuk97.github.io/dosije/sat.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/rentgen.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/skener.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/dodatak.html</loc></url>
@@ -15,7 +16,10 @@
 <url><loc>https://vuk97.github.io/dosije/posle-promene.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/novine.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/sklopi.html</loc></url>
+<url><loc>https://vuk97.github.io/dosije/poslanici.html</loc></url>
+<url><loc>https://vuk97.github.io/dosije/provera.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/vlast.html</loc></url>
+<url><loc>https://vuk97.github.io/dosije/vremeplov.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/lupa.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/dzep.html</loc></url>
 <url><loc>https://vuk97.github.io/dosije/izbori-27.html</loc></url>
@@ -105,7 +109,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/national-savings-zop/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/galenika1-procurement/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/veterinarski-zavod-privatization/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/slucaj/azotara-fertilizer-sales/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/slucaj/azotara-fertilizer-sales/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/sns-valter-skynet-fortress-2014-2015/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/sns-votr2-comment-voting-2019/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/sns-castle-network-2019-2020/</loc><lastmod>2026-10-24</lastmod></url>
@@ -173,7 +177,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/jovina-gimnazija-director-court-orders/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/vjt-beograd-supreme-prosecutor-commission-2026/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/dif-novi-sad-dean-abuse-of-office-2026/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/slucaj/hotel-jugoslavija-site-construction-without-permit-2026/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/sound-device-15-march-2025-investigation-echr/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/rem-campaign-broadcaster-measures-2026/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/vucic-pardons-student-attacks-echr/</loc><lastmod>2026-12-13</lastmod></url>
@@ -185,6 +189,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/smena-vlasti-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/izvoz-oruzja-moratorijum-2025-izrael/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/bac-pio-fund-temporary-contracts-2026/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/slucaj/izbori-za-predsednika-republike-2026/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/baric-prva-iskra-eksplozije-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/vucevic-novi-sad-expropriation-arrests-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/msk-kikinda-rally-payments-indictment-2026/</loc><lastmod>2026-12-22</lastmod></url>
@@ -194,7 +199,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/government-garage-abuse-investigation-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/novi-sad-associations-projects-negligence-2026/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/vucicevic-informer-panic-disorder-detention-2026/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/senjak-police-officials-abuse-of-office-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/slucaj/basta-beogradske-elektrane-donations-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/abu-dhabi-finance-department/</loc><lastmod>2026-12-13</lastmod></url>
@@ -282,7 +287,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/expo-2027-company/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/federal-republic-of-yugoslavia/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/firefly-productions/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/first-basic-prosecutor-belgrade/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/first-basic-prosecutor-belgrade/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/fk-novi-pazar/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/fon/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/forbes-serbia/</loc><lastmod>2026-10-24</lastmod></url>
@@ -303,7 +308,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/happy-tv/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/higher-court-belgrade/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/higher-court-smederevo/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/hip-azotara/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/hip-azotara/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/hotel-prag/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ideogram/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ineks-morava/</loc><lastmod>2026-10-24</lastmod></url>
@@ -340,12 +345,12 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/luka-beograd/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/masina-newsroom/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/medical-innovation-solutions/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/mgsi/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/mgsi/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/millennium-team/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/mini-hydro-investments/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ministarstvo-finansija/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-agriculture-environment/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-economy-serbia/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-economy-serbia/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-energy-serbia/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-environment/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/ministry-mining-energy/</loc><lastmod>2026-10-27</lastmod></url>
@@ -1354,7 +1359,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3948/</loc><lastmod>2026-10-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3949/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3950/</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3954/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3954/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3955/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3959/</loc><lastmod>2026-10-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-3960/</loc><lastmod>2026-10-26</lastmod></url>
@@ -1642,7 +1647,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4421/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4422/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4423/</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4424/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4424/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4425/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4426/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-4427/</loc><lastmod>2026-10-27</lastmod></url>
@@ -2945,7 +2950,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6850/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6857/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6875/</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6876/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6876/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-689/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6893/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-6896/</loc><lastmod>2026-10-27</lastmod></url>
@@ -3367,7 +3372,7 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9145/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9147/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9149/</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9153/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9153/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9154/</loc><lastmod>2026-10-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9155/</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/registry-organization-9156/</loc><lastmod>2026-10-27</lastmod></url>
@@ -3744,9 +3749,9 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/veterinarski-zavod-zemun/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vinci-airports/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-belgrade/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-beograd/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-beograd/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-kraljevo/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-nis/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekt/vjt-nis/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vlada/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vreme-magazine/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/vrsacki-vinogradi/</loc><lastmod>2026-10-24</lastmod></url>
@@ -3759,13 +3764,13 @@
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/zijin-copper/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/zijin-mining/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/subjekt/zrenjanin-city/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/slucajevi/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/share/subjekti/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/slucajevi/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/share/subjekti/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/o-projektu/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/metodologija/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/share/pravno/</loc><lastmod>2026-10-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/en/prica.html</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/en/film.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/prica.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/film.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/smena-vlasti-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/serbia-parliamentary-election-2026/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/novi-sad-station-canopy-collapse/</loc><lastmod>2026-12-25</lastmod></url>
@@ -3791,7 +3796,7 @@
 <url><loc>https://vuk97.github.io/dosije/en/case/vucevic-novi-sad-expropriation-arrests-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/vucicevic-informer-panic-disorder-detention-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/alta-banka-license-revocation-2026/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/en/case/hotel-jugoslavija-site-construction-without-permit-2026/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/case/hotel-jugoslavija-site-construction-without-permit-2026/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/baric-prva-iskra-eksplozije-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/smederevo-landfill-arrests-waste-emergency-2026/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/mitrovic-fatal-traffic-collision/</loc><lastmod>2026-10-24</lastmod></url>
@@ -3888,7 +3893,7 @@
 <url><loc>https://vuk97.github.io/dosije/en/case/national-savings-zop/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/galenika1-procurement/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/veterinarski-zavod-privatization/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/en/case/azotara-fertilizer-sales/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/case/azotara-fertilizer-sales/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/sns-valter-skynet-fortress-2014-2015/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/sns-votr2-comment-voting-2019/</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/sns-castle-network-2019-2020/</loc><lastmod>2026-10-24</lastmod></url>
@@ -3940,8 +3945,22 @@
 <url><loc>https://vuk97.github.io/dosije/en/case/vuletic-provincial-housing-grants-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/indjija-mayor-road-marking-procurement-2026/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/novi-sad-associations-projects-negligence-2026/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://vuk97.github.io/dosije/en/case/dimitrovgrad-employee-health-insurance-arrests-2026/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/case/dimitrovgrad-employee-health-insurance-arrests-2026/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/senjak-police-officials-abuse-of-office-2026/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/case/basta-beogradske-elektrane-donations-2026/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/aleksandar-vulin/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/aleksandar-vucic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/aleksandar-cupic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/registry-person-6136/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/anita-dimoski/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/bratislav-gasic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/goran-vesic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/marinika-tepic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/marko-kricak/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/nikola-petrovic-energy/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/nikola-selakovic/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/sinisa-mali/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/person/vladimir-putin/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vuk97.github.io/dosije/en/power.html</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://vuk97.github.io/dosije/en/</loc><lastmod>2026-10-24</lastmod></url>
 </urlset>

@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/first-basic-prosecutor-belgrade.xml</id>
  <title>Досије: Прво основно јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/first-basic-prosecutor-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/first-basic-prosecutor-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/first-basic-prosecutor-belgrade/cc92653d</id>
+  <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Трећи основни суд у Београду није одредио притвор тројици осумњичених. Пуштени су да се бране са слободе,…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/hotel-jugoslavija-site-construction-without-permit-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-27. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/first-basic-prosecutor-belgrade/80bce41e</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Тројица осумњичених саслушана су и негирала су дело. Треће основно јавно тужилаштво предложило је суду да…</title>

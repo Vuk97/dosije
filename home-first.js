@@ -311,7 +311,9 @@
     } catch {}
     earlyLegacySearch();
   });
-  requestAnimationFrame(() => requestAnimationFrame(() => {
+  // While the reader uses the box (kutija.js) the rest of the page waits, so typing stays quick on a slow phone.
+  const whenFree = start => { if (window.DOSIJE_KUTIJA) window.DOSIJE_KUTIJA.hold(start); else start(); };
+  whenFree(() => requestAnimationFrame(() => requestAnimationFrame(() => {
     const earlyIdleLoad = () => {
       if(!isHome())return loadApp();
       const intent=earlyHomeIntent(),pending=appPromise;
@@ -328,5 +330,5 @@
     };
     if (typeof requestIdleCallback === 'function') requestIdleCallback(earlyIdle, {timeout: 1200});
     else setTimeout(earlyIdle, 0);
-  }));
+  })));
 })();

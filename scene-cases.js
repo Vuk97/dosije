@@ -143,7 +143,7 @@
         <div class="cases-file-head"><div class="cases-file-meta"><span>${escape(item.category || 'ПРЕДМЕТ')}</span><span class="cases-file-number">${String(index + 1).padStart(2, '0')}</span></div>
           <h3><a href="${escape(href)}">${escape(item.title || 'Назив није наведен')}</a></h3>
           ${item.subtitle ? `<p class="cases-file-subtitle">${escape(item.subtitle)}</p>` : ''}</div>
-        <div class="cases-file-status"><small>СТАЊЕ ПРЕМА ИЗВОРУ</small><strong>${item.verificationStatus === 'AI_SOURCE_REVIEW_PENDING_EDITORIAL' ? 'По извору: ' : ''}${escape(status.label || 'Статус није наведен')}</strong><span>${status.asOf ? `На дан ${escape(date(status.asOf))}` : 'Датум није наведен'}</span></div>
+        <div class="cases-file-status"><small>СТАЊЕ ПРЕМА ИЗВОРУ</small><strong>${item.verificationStatus === 'AI_SOURCE_REVIEW_PENDING_EDITORIAL' ? 'По извору: ' : ''}${escape(window.DOSIJE_CASE_STATUS_DISPLAY?.(item)?.sr || status.label || 'Статус није наведен')}</strong><span>${status.asOf ? `На дан ${escape(date(status.asOf))}` : 'Датум није наведен'}</span></div>
         ${statusContextNote(item,groups)}
         ${institutionalStep(item,sources)}
         <details class="cases-file-timeline"><summary>Догађаји у запису (${events.length})</summary>

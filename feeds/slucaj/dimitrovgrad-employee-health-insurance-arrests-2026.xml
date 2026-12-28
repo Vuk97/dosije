@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026.xml</id>
  <title>Досије: Димитровград: хапшење 28 особа због осигурања запослених плаћеног из буџета</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/e584ae6b</id>
+  <title>Стање предмета: Председнику општине одређен је притвор до 30 дана, објављено 28. децембра 2026. Од 28 ухапшених, 22 особе су раније пуштене. Оптужнице нема.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026" />
+  <summary type="text">Датум: 2026-12-28.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/1878b6cf</id>
+  <title>Нов догађај у предмету: Виши суд у Нишу, Посебно одељење за сузбијање корупције, одредио је председнику општине Владици Димитрову притвор до 30 дана, потврдила је портпаролка суда, на…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-28. Извор: Mondo.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/bc2e2a17</id>
   <title>Нов догађај у предмету: После саслушања су 22 особе пуштене да се бране са слободе, потврдило је Више јавно тужилаштво у Нишу за РТС; 021 је раније истог дана навео 20. За исти дан на…</title>
@@ -22,13 +36,6 @@
   <updated>2026-12-26T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026?dogadjaj=3" />
   <summary type="text">Датум: 2026-12-24. Извор: Влада Републике Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/e084a68c</id>
-  <title>Стање предмета: Од 28 ухапшених, 22 особе су пуштене после саслушања, објављено 25. децембра 2026. Исход за остале, међу њима и за председника општине, није нађен. Оптужнице н…</title>
-  <updated>2026-12-25T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026" />
-  <summary type="text">Датум: 2026-12-25.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/dimitrovgrad-employee-health-insurance-arrests-2026/e4a34f4e</id>

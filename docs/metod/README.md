@@ -22,6 +22,7 @@ Sve mere su mehaničke. Prepoznato ime, zajedničko pominjanje, vrsta događaja 
 | [Predmet kao film](film.md) | kako se od kartica predmeta pravi kratak video, šta mora da ostane u svakom kadru i kako nastaje datoteka |
 | [Dosije na engleskom](english.md) | kako se predmeti prevode rečenicu po rečenicu, šta se poredi i kako stranica kaže da prevod kasni |
 | [Zidne novine](novine.md) | šta ulazi na odštampan list o jednom mestu, kojim redom i šta se nikad ne štampa |
+| [Vremeplov](vremeplov.md) | kako se za jedan dan spajaju funkcije, faze predmeta, događaji i naslovi, i šta se radi sa datumom bez dana |
 | [Rentgen članka](rentgen.md) | koga i šta iz zapisa pominje nalepljeni tekst, i šta zapis o njima ima a tekst ne pominje |
 | [Dosije uz vest](dodatak.md) | isto to u samoj vesti: dodatak za pregledač, dugme za obeleživače i „Podeli“ na telefonu |
 | [Ko je nadležan](ko-je-nadlezan.md) | koji organ mora da postupi u konkretnom problemu, po kom zakonu i u kom roku, sa izvorom svake tvrdnje |

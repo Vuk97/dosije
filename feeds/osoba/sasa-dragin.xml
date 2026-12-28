@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/sasa-dragin.xml</id>
  <title>Досије: Саша Драгин</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/sasa-dragin.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/sasa-dragin" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-dragin/c957b0c1</id>
+  <title>Нов извор: Драгину укинута ослобађајућа пресуда у случају „Азотара“: Понавља се суђење</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/story/Info/Srbija/442778/Draginu-ukinuta-oslobadjajuca-presuda-u-slucaju-Azotara-Ponavlja-se-sudjenje.html" />
+  <summary type="text">Датум: 2026-05-07. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-dragin/a4f178a0</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Апелациони суд је укинуо осуђујући део пресуде и ослобађајући део за Сашу Драгина и још тројицу и наложио да се суђење понови, преноси 021 вест Танј…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=6" />
+  <summary type="text">Датум: 2026-05-07. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-dragin/0799505e</id>
+  <title>Функција или улога: Апелациони суд је укинуо првостепену пресуду којом је ослобођен у предмету Азотара и наложио ново суђење, преноси 021 вест Танјуга.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.021.rs/story/Info/Srbija/442778/Draginu-ukinuta-oslobadjajuca-presuda-u-slucaju-Azotara-Ponavlja-se-sudjenje.html" />
+  <summary type="text">Датум: 2026-05-07. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/sasa-dragin/e005c490</id>
   <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Према ЦИНС-у, који преноси саопштење МУП-а, ухапшени су Драган Ђурић и још двојица одговорних лица фирми због сумње на злоупотребе при набавци субве…</title>

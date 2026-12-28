@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/hip-azotara.xml</id>
  <title>Досије: ХИП Азотара Панчево</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/hip-azotara.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/hip-azotara" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/a4f178a0</id>
+  <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Апелациони суд је укинуо осуђујући део пресуде и ослобађајући део за Сашу Драгина и још тројицу и наложио да се суђење понови, преноси 021 вест Танј…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=6" />
+  <summary type="text">Датум: 2026-05-07. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/hip-azotara/e005c490</id>
   <title>Догађај у повезаном предмету: Азотара: продаја регресираног ђубрива и првостепена пресуда: Према ЦИНС-у, који преноси саопштење МУП-а, ухапшени су Драган Ђурић и још двојица одговорних лица фирми због сумње на злоупотребе при набавци субве…</title>

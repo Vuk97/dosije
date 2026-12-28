@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Шта истиче: докле траје притвор у предметима из Досијеа, када дело застарева и шта је заказано, са рачуном и изворима.">
+  <title>Шта истиче | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="sat-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="sat-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="st-body">
+  <a class="st-skip" href="#pritvor">Пређи на рокове</a>
+  <header class="st-bar"><a class="st-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="sat.html" aria-current="page"><strong>Шта истиче</strong> <span>докле траје притвор и шта застарева</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="poslanici.html"><strong>Посланици</strong> <span>ко су, шта пријављују и шта вреди проверити</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="vremeplov.html"><strong>Времеплов</strong> <span>повуци кроз године и гледај шта се мења</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="provera.html"><strong>Шта вреди проверити</strong> <span>функционери твог места: шта у пријавама нема објашњење</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="st">
+    <p class="st-kicker">Рокови у предметима из Досијеа</p>
+    <h1>Шта истиче</h1>
+    <p id="st-zbir" class="st-lead">Докле траје притвор, када дело застарева и шта је заказано.</p>
+    <p class="st-muted">Дани се броје по твом сату, до краја дана у Београду. Сумња и оптужба нису пресуда.</p>
+    <nav id="st-skok" class="st-jump" aria-label="Делови странице"></nav>
+    <div class="st-actions"><button type="button" data-sve>Сви рокови у календар</button><p id="st-poruka" class="st-message" role="status" aria-live="polite">Учитавање рокова…</p></div>
+    <section id="pritvor" aria-labelledby="st-h1">
+      <h2 id="st-h1">Притвор</h2>
+      <p class="st-muted">Притвори, задржавања и мере уместо притвора из предмета од октобра 2026. Рок рачунамо од дана лишења слободе. По томе се слажу и датуми које извори наводе. Притвор може да буде укинут пре рока или поново продужен.</p>
+      <div id="st-pritvor"></div>
+    </section>
+    <section id="zastarelost" aria-labelledby="st-h2">
+      <h2 id="st-h2">Застарелост</h2>
+      <p class="st-muted">После овог датума гоњење више није могуће, ма колико пута рок био прекинут. Прво иде оно што истиче најраније. Ово је рачун за читаоца, а не правно мишљење.</p>
+      <div id="st-zastarelost"></div>
+      <details class="st-how"><summary>Како рачунамо</summary>
+        <p>Рок зависи од највеће казне за дело. Сваки потез органа у поступку прекида рок, па он креће испочетка. Зато постоји и крајња граница: гоњење застарева у сваком случају када прође двоструки рок. Овде рачунамо ту границу.</p>
+        <p>Краћи рок наводимо само где извор каже када је био последњи потез. Код дела које је трајало, рачунамо од последњег дана или периода који извор наводи. Где извор даје само месец или годину, рачунамо до њиховог краја.</p>
+        <p>Рок може да стоји док закон не дозвољава гоњење. Ако се закон мењао после дела, важи онај који је блажи за окривљеног, па рок може да буде и краћи. Од правоснажне пресуде овај рок више не важи.</p>
+        <div id="st-rokovi"></div>
+      </details>
+      <div id="st-izvan"></div>
+    </section>
+    <section id="gotovo" aria-labelledby="st-h3">
+      <h2 id="st-h3">Већ застарело</h2>
+      <p id="st-gotovo-broj" class="st-muted"></p>
+      <div id="st-gotovo"></div>
+    </section>
+    <section id="zakazano" aria-labelledby="st-h4">
+      <h2 id="st-h4">Заказано</h2>
+      <p class="st-muted">Рочишта и рокови који су објављени унапред. Суд може да их помери.</p>
+      <div id="st-zakazano"></div>
+    </section>
+    <noscript><p>За ову страницу је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="sat-view.js"></script>
+</body>
+</html>

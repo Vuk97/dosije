@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "election": "2026-12-27",
+ "state": "partial",
+ "source": {
+  "publisher": "Републичка изборна комисија",
+  "title": "Резултати избора: Председнички 2026",
+  "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
+ },
+ "publishedAt": "2026-12-28T16:57:00+01:00",
+ "updatedAt": "2026-12-28T17:27:16+01:00",
+ "stations": {
+  "processed": 8226,
+  "total": 8307
+ },
+ "registered": 6448150,
+ "appeared": 2119409,
+ "ballots": 2119023,
+ "valid": 2065020,
+ "invalid": 54003,
+ "candidates": [
+  {
+   "order": 1,
+   "name": "Богољуб Карић",
+   "votes": 88459,
+   "share": 4.17
+  },
+  {
+   "order": 2,
+   "name": "Ивица Дачић",
+   "votes": 179698,
+   "share": 8.48
+  },
+  {
+   "order": 3,
+   "name": "Радомир Саичић",
+   "votes": 1796863,
+   "share": 84.8
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <script src="izborna-tisina.js"></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Посланици: свих 250 посланика 15. сазива Народне скупштине, њихове друге функције, пријаве имовине, предмети и питања за проверу, са изворима.">
+  <title>Посланици | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="poslanici-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="sudnica-view.css">
+  <link rel="stylesheet" href="poslanici-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="sd-body">
+  <a class="sd-skip" href="#po-spisak">Пређи на посланике</a>
+  <header class="sd-bar"><a class="sd-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="sat.html"><strong>Шта истиче</strong> <span>докле траје притвор и шта застарева</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="poslanici.html" aria-current="page"><strong>Посланици</strong> <span>ко су, шта пријављују и шта вреди проверити</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="vremeplov.html"><strong>Времеплов</strong> <span>повуци кроз године и гледај шта се мења</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="provera.html"><strong>Шта вреди проверити</strong> <span>функционери твог места: шта у пријавама нема објашњење</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sd">
+    <p class="sd-kicker">Петнаести сазив Народне скупштине</p>
+    <h1>Посланици</h1>
+    <p id="po-zbir" class="sd-lead">Ко су, које друге функције имају и шта пријављују.</p>
+    <p class="sd-muted">Овде су сви којима је мандат потврђен 17. новембра 2026. Исто име није иста особа: посланик је повезан са регистром само када се, поред имена, поклапа још једна чињеница. Где тога нема, пише да нема.</p>
+    <nav class="sd-chips po-skok" aria-label="Делови стране"><a href="#po-spisak">Сви посланици</a><a href="#po-pitanja">Шта вреди проверити</a><a href="#po-liste">По листама</a><a href="#po-pravila">Како је рађено</a></nav>
+    <form id="po-forma" class="sd-form po-form" role="search" action="poslanici.html" method="get">
+      <div class="sd-field"><label for="po-q">Нађи посланика, функцију или орган</label><input id="po-q" name="q" type="search" autocomplete="off" maxlength="80"></div>
+      <div class="sd-field"><label for="po-lista">Изборна листа</label><select id="po-lista" name="lista"></select></div>
+      <div class="sd-field"><label for="po-uz">Прикажи</label><select id="po-uz" name="uz"></select></div>
+      <div class="sd-field"><label for="po-pri">Број пријава</label><select id="po-pri" name="pri"></select></div>
+      <button type="button" id="po-ponisti">Поништи</button>
+    </form>
+    <div id="po-par" class="po-par" hidden></div>
+    <section id="po-spisak" tabindex="-1" aria-label="Посланици">
+      <p id="po-poruka" class="sd-message" role="status" aria-live="polite">Учитавање посланика…</p>
+      <ul id="po-karte" class="sd-cards"></ul>
+      <p><button type="button" id="po-jos" hidden>Прикажи још</button></p>
+    </section>
+    <section id="po-pitanja" tabindex="-1" aria-label="Шта вреди проверити"></section>
+    <section id="po-liste" tabindex="-1" aria-label="По листама"></section>
+    <section id="po-pravila" tabindex="-1" aria-label="Како је рађено"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Званични списак је на <a href="https://www.parlament.gov.rs/">сајту Народне скупштине</a>.</p></noscript>
+  </main>
+  <dialog id="po-dijalog" aria-labelledby="po-naslov"></dialog>
+  <script src="pismo.js"></script>
+  <script src="poslanici-view.js"></script>
+</body>
+</html>

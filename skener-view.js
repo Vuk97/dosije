@@ -333,6 +333,10 @@
       else if (el.dataset.radi === 'stampa') gate(() => print());
       else if (el.dataset.radi === 'novo') forget();
     });
+    // a document chosen in the box on the home page (primopredaja.js) opens at once
+    if (win.DOSIJE_PRIMOPREDAJA && win.location && win.location.hash === win.DOSIJE_PRIMOPREDAJA.SIGN) win.DOSIJE_PRIMOPREDAJA.arrived('skener.html').then((got) => {
+      if (got && Array.isArray(got.files) && got.files.length) openFiles(got.files); else say('Документ са почетне стране више није ту. Изабери га овде.');
+    });
     return {openFiles, study: () => s};
   }
   return {draw, pagesHtml, mount, EXAMPLE, HAND};

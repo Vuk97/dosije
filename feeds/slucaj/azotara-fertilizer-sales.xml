@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/azotara-fertilizer-sales.xml</id>
  <title>Досије: Азотара: продаја регресираног ђубрива и првостепена пресуда</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/azotara-fertilizer-sales.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/a4f178a0</id>
+  <title>Нов догађај у предмету: Апелациони суд је укинуо осуђујући део пресуде и ослобађајући део за Сашу Драгина и још тројицу и наложио да се суђење понови, преноси 021 вест Танјуга. Потврд…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=6" />
+  <summary type="text">Датум: 2026-05-07. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/e005c490</id>
   <title>Нов догађај у предмету: Према ЦИНС-у, који преноси саопштење МУП-а, ухапшени су Драган Ђурић и још двојица одговорних лица фирми због сумње на злоупотребе при набавци субвенционисаног…</title>
@@ -22,13 +29,6 @@
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=1" />
   <summary type="text">Датум: 2012-11. Извор: ЦИНС.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/5430e7b1</id>
-  <title>Стање предмета: Првостепена пресуда из јануара 2025; Апелациони суд донео одлуку 6. марта 2026, исход по жалбама није утврђен</title>
-  <updated>2026-10-25T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales" />
-  <summary type="text">Датум: 2026-10-25.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/da2b91f6</id>
@@ -57,5 +57,12 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales?dogadjaj=0" />
   <summary type="text">Датум: 2009-07-01. Извор: ЦИНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/azotara-fertilizer-sales/4b3af8fb</id>
+  <title>Стање предмета: Осуде и ослобађање Саше Драгина су укинути одлуком Апелационог суда од 6. марта 2026; суђење се понавља. Ослобађање двојице је потврђено.</title>
+  <updated>2026-05-07T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/azotara-fertilizer-sales" />
+  <summary type="text">Датум: 2026-05-07.</summary>
  </entry>
 </feed>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <script src="izborna-tisina.js"></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Шта вреди проверити код функционера твог места: више плаћених функција, удели у фирмама и куповине које пријаве не објашњавају. Питања, не налази.">
+  <title>Шта вреди проверити | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="provera-data/osnova.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="sudnica-view.css">
+  <link rel="stylesheet" href="provera-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="sd-body">
+  <a class="sd-skip" href="#pr-spisak">Пређи на питања</a>
+  <header class="sd-bar"><a class="sd-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="sat.html"><strong>Шта истиче</strong> <span>докле траје притвор и шта застарева</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="poslanici.html"><strong>Посланици</strong> <span>ко су, шта пријављују и шта вреди проверити</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="vremeplov.html"><strong>Времеплов</strong> <span>повуци кроз године и гледај шта се мења</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="provera.html" aria-current="page"><strong>Шта вреди проверити</strong> <span>функционери твог места: шта у пријавама нема објашњење</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sd">
+    <p class="sd-kicker">Функционери твог места</p>
+    <h1>Шта вреди проверити</h1>
+    <p class="sd-lead">Изабери своје место и види где званични уписи остављају питање без одговора.</p>
+    <p class="sd-muted"><strong>Ово су питања, не налази.</strong> Сваки ред долази из једног профила у регистру Агенције за спречавање корупције, па нема мешања људи истог имена. Готово свако питање може да има обичан одговор.</p>
+    <div id="pr-zbir"></div>
+    <form id="pr-forma" class="sd-form pr-form" role="search" action="provera.html" method="get">
+      <div class="sd-field"><label for="pr-mesto">Место</label><select id="pr-mesto" name="mesto"></select></div>
+      <div class="sd-field"><label for="pr-vrsta">Врста питања</label><select id="pr-vrsta" name="vrsta"></select></div>
+      <div class="sd-field"><label for="pr-q">Име, орган или фирма</label><input id="pr-q" name="q" type="search" autocomplete="off" maxlength="80"></div>
+      <button type="button" id="pr-ponisti">Поништи</button>
+    </form>
+    <section id="pr-spisak" tabindex="-1" aria-label="Питања за проверу">
+      <p id="pr-poruka" class="sd-message" role="status" aria-live="polite">Учитавање питања…</p>
+      <div id="pr-mesni"></div>
+      <div id="pr-redovi"></div>
+      <p><button type="button" id="pr-jos" hidden>Прикажи још</button></p>
+    </section>
+    <section id="pr-pravila" tabindex="-1" aria-label="Како је рађено"></section>
+    <noscript><p>За ову страницу је потребан JavaScript. Оригинални регистар је на <a href="https://publicacas.acas.rs/">сајту Агенције за спречавање корупције</a>.</p></noscript>
+  </main>
+  <script src="pismo.js"></script>
+  <script src="provera-view.js"></script>
+</body>
+</html>

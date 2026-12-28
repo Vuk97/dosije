@@ -23,7 +23,7 @@
   const SUMS = [
     {ask: /^(kredit\w*|zaj\w*|pozajm\w*|zaduz\w*|dug|duga|dugu\w*)$/, told: /кредит|зај|задуж|позајм|дуг/i, must: true, name: 'кредита или дуга'},
     {ask: /^(kazn\w*|kaznjen\w*)$/, told: /казн/i, must: true, name: 'казне'}, {ask: /^stet\w*$/, told: /штет|оштећ|узел|губит|присвој/i, must: true, name: 'штете'},
-    {ask: /^(kost\w*|cen[aeu]|plac\w*|plati\w*|prodat\w*|prodal\w*|kuplj\w*|kupil\w*|vred\w*)$/, told: /вредн|цен|процен|кошт|понуд|укупн|плат|плаћ|прода|купов|купи/i, not: /кредит|зај|задуж|рат[аеу] |казн/i},
+    {ask: /^(kost\w*|cen[aeu]|plac\w*|plati\w*|prodat\w*|prodal\w*|kuplj\w*|kupil\w*|vred\w*)$/, told: /вредн|вредан|цен|процен|кошт|понуд|укупн|плат|плаћ|прода|купов|купи|издвој/i, not: /кредит|зај|задуж|рат[аеу] |казн|накнад|отштет|обавезан/i, price: true},
     {ask: /^(dobi\w*|dobij\w*|uze\w*|dao|dala|dali|dalo|dat[aoi]?|daje|potros\w*)$/, told: /додел|доби|издвој|дал[аио]? |уплат|исплат|плат|кредит|зај|одобр|прод|вредн/i, not: /казн/i},
   ];
   const YEARS = /(?:\d+|годину|две|три|четири|пет|шест|седам|осам|девет|десет)\s*(?:година|године|годину|месец[аи]?)\s+(?:затвор|робиј|кућн)|казн[а-яђјљњћџ]+ од (?:по )?\d+ (?:година|године|месец)|на \d+ (?:година|године|месец)|новчан[а-я]+ казн/i;
@@ -161,6 +161,8 @@
       if (kind && kind.must && !rows.some((r) => r.kind)) return t.c ? silentRecord(s, 'novac', t.c, `У запису о предмету „${t.c.title}" нисам нашао износ ${kind.name}. Други износи из записа су испод.`, {records: rows.slice(0, 8).map((r) => r.rec), total: Math.min(8, rows.length)}) : null;
       if (/\bdugu(je|ju)\b|\bkoliko (\w+ ){0,3}dug\b/.test(text)) { const n = newest(rows.filter((r) => /дуг/i.test(r.text))); if (n) n.fit += 3; }
       const best = top(rows), cases = new Set(rows.map((r) => r.c.id)).size;
+      // a compensation, a fine or a loan is not what the thing cost
+      if (kind && kind.price && (!best.kind || kind.not.test(best.text)) && best.c) return silentRecord(s, 'novac', best.c, `Цену нисам нашао у запису о предмету „${best.c.title}". Други износи из записа су испод; не говоре о цени.`, {records: rows.slice(0, 8).map((r) => r.rec), total: Math.min(8, rows.length)});
       return told(s, 'novac', best, rows.sort((a, b) => b.fit - a.fit || a.order - b.order), {note: rows.length > 1 ? `У запису има још ${count(rows.length - 1, 'реченица', 'реченице', 'реченица')} са износима; стоје у делу „Цео одговор".` : '', how: `Износ је преписан из записа; у ${cases > 1 ? 'тим предметима' : 'том предмету'} износи стоје у ${count(rows.length, 'реченици', 'реченице', 'реченица')}`, gaps: ['Износи из различитих тачака нису сабирани и могу да значе различите ствари: процену, понуду, уговор или исплату.']});
     }
     async function when(s, text) {

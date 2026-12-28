@@ -1,0 +1,40 @@
+/* Посланици: додаци изгледу Суднице (sudnica-view.css). */
+.po-skok a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .9rem; border: 1px solid #69877a; border-radius: 22px; color: #eef1df; font-weight: 600; text-decoration: none; }
+.po-skok a:hover { background: #28574b; }
+.po-form { grid-template-columns: 1.6fr 1.3fr 1.2fr .9fr auto; }
+.po-karta { --z: #69877a; }
+.po-karta.ima { --z: #f1c77f; }
+.po-dugmad { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; }
+.sd-body .po-dugmad button { min-height: 44px; font-size: .92rem; }
+.sd-body button[aria-pressed="true"] { background: #f1c77f; color: #10292a; }
+.po-par { position: sticky; bottom: .5rem; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .6rem 0; padding: .6rem .9rem; border: 1px solid #f1c77f; border-radius: 8px; background: #173a37; }
+.po-par p { margin: 0; flex: 1 1 200px; }
+.po-red { margin: .5rem 0; padding: 0; list-style: none; }
+.po-red li { margin: .4rem 0; padding-left: .8rem; border-left: 3px solid #3c5f57; }
+.po-red small, .po-tabla small { display: block; color: #c4d4c5; font-size: .85rem; }
+.po-tabla { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.po-tabla th, .po-tabla td { padding: .5rem .6rem; border-bottom: 1px solid #3c5f57; text-align: left; vertical-align: top; }
+.po-tabla th { color: #d6e2d2; font-weight: 700; }
+.po-dvoje { table-layout: fixed; }
+.po-dvoje tbody th { width: 9rem; }
+.po-pitanje { --z: #f1c77f; margin: .8rem 0; padding: .8rem .95rem; border: 1px solid #54766b; border-left: 5px solid var(--z); border-radius: 8px; background: #143433; }
+.po-pitanje h3, .po-pitanje h4 { margin: .3rem 0; font: 700 1.1rem/1.35 Georgia, serif; }
+.po-pitanje p { margin: .4rem 0; }
+.po-pitanje ul { margin: .3rem 0; padding-left: 1.2rem; }
+.po-pitanje ul a { line-height: 1.7; }
+.po-zahtev { padding: .6rem .8rem; border-radius: 8px; background: #0c2223; }
+#po-dijalog h3 { margin: 1.3rem 0 .3rem; font: 800 1.15rem/1.3 Georgia, serif; }
+.po-siroko { width: min(1080px, calc(100% - 1.2rem)) !important; }
+@media (max-width: 860px) { .po-form { grid-template-columns: 1fr 1fr; } .po-form .sd-field:first-child { grid-column: 1 / -1; } }
+@media (max-width: 600px) {
+  /* Tables become blocks: every cell names its column. */
+  .po-slog thead { position: absolute; left: -999px; }
+  .po-slog tr { display: block; padding: .5rem 0; border-bottom: 1px solid #3c5f57; }
+  .po-slog th, .po-slog td { display: block; padding: .1rem 0; border: 0; }
+  .po-slog td::before { content: attr(data-n) ": "; color: #c4d4c5; }
+  .po-dvoje, .po-dvoje tbody, .po-dvoje thead, .po-dvoje tr { display: block; }
+  .po-dvoje tr { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid #3c5f57; }
+  .po-dvoje tbody th { grid-column: 1 / -1; width: auto; border: 0; padding-bottom: 0; }
+  .po-dvoje thead th:first-child { display: none; }
+  .po-dvoje td { min-width: 0; border: 0; }
+}

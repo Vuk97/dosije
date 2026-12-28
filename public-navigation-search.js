@@ -223,9 +223,107 @@
     if(actual!==pin)throw immutableFailure('Public search projection digest differs');
     return raw;
   }
+  // The existing public navigation projection is partitioned by its exact
+  // authored type. Untyped queries must load every type; an explicit kind
+  // parsed by the existing ranker may load only that type without losing any
+  // candidate. Never use a partial index for a different kind or bare query.
+  const EARLY_SPLIT_MARKER='dosije-early-navigation-split', EARLY_SPLIT_BUDGET=1500000;
+  const EARLY_SPLIT_KINDS=['case','event','lupa','municipality','organization','person','year'];
+  const hex=v=>typeof v==='string'&&/^[a-f0-9]{64}$/.test(v);
+  const size=(v,min,max)=>Number.isSafeInteger(v)&&v>=min&&v<=max;
+  const ownKeys=(v,names)=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).length===names.length&&names.every(k=>Object.hasOwn(v,k));
+  const requireSplit=(ok,message)=>{if(!ok)throw immutableFailure(message);};
+  function splitPin(value){
+    const p=value&&typeof value==='object'?value:null;
+    requireSplit(p&&p.version===1&&hex(p.revision)&&hex(p.splitSha256)&&hex(p.splitSourceSha256)&&
+      size(p.splitManifestBytes,1,8192)&&size(p.splitGzipBytes,20,EARLY_SPLIT_BUDGET)&&
+      size(p.splitRawBytes,1,12010000)&&size(p.splitSourceBytes,1,MAX_BYTES)&&
+      size(p.versionBytes,1,4096)&&size(p.navBytes,1,100000)&&
+      p.versionBytes+p.navBytes+p.splitManifestBytes+p.splitGzipBytes<=EARLY_SPLIT_BUDGET,
+      'Invalid early split marker or first-result budget');
+    return p;
+  }
+  async function splitMember(fetcher,part,signal,opts){
+    cancelled(signal);
+    const response=await fetcher('early-navigation/'+part.gzipSha256+'.json.gz',opts);
+    if(!response.ok)throw immutableFailure('Early split part unavailable');
+    const encoding=(response.headers?.get?.('content-encoding')||'').trim().toLowerCase();
+    const codings=encoding?encoding.split(',').map(v=>v.trim()):[];
+    requireSplit(!codings.some(v=>!['gzip','x-gzip','br','deflate','zstd','identity'].includes(v)),'Unsupported early split coding');
+    const httpDecoded=codings.some(v=>v!=='identity');
+    const body=await readStream(response.body,httpDecoded?Math.max(part.rawBytes,part.gzipBytes):part.gzipBytes,0,signal,true);
+    if(httpDecoded&&!(body[0]===31&&body[1]===139))return verified(body,part.rawBytes,part.rawSha256,signal);
+    const packed=await verified(body,part.gzipBytes,part.gzipSha256,signal);
+    const raw=await readStream(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip')),part.rawBytes,0,signal,true);
+    return verified(raw,part.rawBytes,part.rawSha256,signal);
+  }
+  async function loadSplit(fetcher=globalThis.fetch,{pin,kind=null,signal=null}={}){
+    const p=splitPin(pin);
+    requireSplit(kind===null||EARLY_SPLIT_KINDS.includes(kind),'Invalid requested early split kind');
+    requireSplit(typeof fetcher==='function'&&globalThis.crypto?.subtle&&typeof DecompressionStream==='function','Early split transport unavailable');
+    const opts={cache:'no-store',mode:'same-origin',redirect:'error',...(signal?{signal}:{})};
+    const parseRaw=raw=>{try{return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));}catch{throw immutableFailure('Invalid early split JSON');}};
+    const response=await fetcher('early-navigation/'+p.splitSha256+'.json',opts);
+    if(!response.ok)throw immutableFailure('Early split manifest unavailable');
+    const raw=await verified(await readStream(response.body,p.splitManifestBytes,0,signal,true),p.splitManifestBytes,p.splitSha256,signal);
+    const m=parseRaw(raw);
+    requireSplit(ownKeys(m,['version','revision','sourceSha256','sourceBytes','hasDetails','trailingNewline','rowCount','detailCount','parts'])&&
+      m.version===1&&m.revision===p.revision&&m.sourceSha256===p.splitSourceSha256&&m.sourceBytes===p.splitSourceBytes&&
+      typeof m.hasDetails==='boolean'&&typeof m.trailingNewline==='boolean'&&size(m.rowCount,1,150000)&&
+      size(m.detailCount,0,m.rowCount)&&(!m.detailCount||m.hasDetails)&&Array.isArray(m.parts)&&
+      size(m.parts.length,1,EARLY_SPLIT_KINDS.length),'Invalid early split manifest');
+    let last=-1,rows=0,details=0,packed=0,decoded=0;const seen=new Set();
+    for(const d of m.parts){
+      const at=EARLY_SPLIT_KINDS.indexOf(d?.kind);
+      requireSplit(ownKeys(d,['kind','rows','details','rawBytes','rawSha256','gzipBytes','gzipSha256'])&&at>last&&
+        size(d.rows,1,m.rowCount)&&size(d.details,0,d.rows)&&size(d.rawBytes,1,MAX_BYTES)&&
+        size(d.gzipBytes,20,EARLY_SPLIT_BUDGET)&&hex(d.rawSha256)&&hex(d.gzipSha256)&&!seen.has(d.gzipSha256),
+        'Invalid early split member descriptor');
+      last=at;seen.add(d.gzipSha256);rows+=d.rows;details+=d.details;packed+=d.gzipBytes;decoded+=d.rawBytes;
+    }
+    requireSplit(rows===m.rowCount&&details===m.detailCount&&packed===p.splitGzipBytes&&decoded===p.splitRawBytes,
+      'Early split aggregate inventory differs');
+    // Admission is complete before any shard request. Failed required members
+    // reject atomically; there is no partial-result or raw-index retry.
+    const selected=kind===null?m.parts:m.parts.filter(d=>d.kind===kind);
+    const loaded=await Promise.all(selected.map(d=>splitMember(fetcher,d,signal,opts)));
+    const combined={version:1,revision:p.revision,rows:[]};
+    if(m.hasDetails)combined.details={};
+    for(let i=0;i<selected.length;i++){
+      cancelled(signal);const d=selected[i],v=parseRaw(loaded[i]);
+      requireSplit(ownKeys(v,m.hasDetails?['version','revision','rows','details']:['version','revision','rows'])&&
+        v.version===1&&v.revision===p.revision&&Array.isArray(v.rows)&&v.rows.length===d.rows&&
+        v.rows.every(r=>Array.isArray(r)&&r.length===5&&r[0]===d.kind)&&
+        (!m.hasDetails||v.details&&typeof v.details==='object'&&!Array.isArray(v.details)&&Object.keys(v.details).length===d.details&&
+          Object.keys(v.details).every(k=>k.startsWith(d.kind+':'))),'Early split shard scope differs');
+      combined.rows.push(...v.rows);
+      for(const [key,value] of Object.entries(v.details||{})){
+        requireSplit(!Object.hasOwn(combined.details,key),'Duplicate early split detail');
+        combined.details[key]=value;
+      }
+    }
+    if(kind===null){
+      const source=new TextEncoder().encode(JSON.stringify(combined)+(m.trailingNewline?'\n':''));
+      await verified(source,p.splitSourceBytes,p.splitSourceSha256,signal);
+    }
+    const index=create(combined);
+    // A scoped index is safe only for queries the native parser binds to
+    // the same kind; callers must not transfer it as a complete index.
+    return {index,kind,complete:kind===null,requests:1+selected.length,bytes:p.splitManifestBytes+selected.reduce((n,d)=>n+d.gzipBytes,0)};
+  }
   async function load(fetcher=globalThis.fetch,{signal=null,marker=markerValue()}={}){
     if(typeof fetcher!=='function')throw Error('Search projection fetch unavailable');
     cancelled(signal);
+    const splitNode=globalThis.document?.querySelector?.('meta[name="'+EARLY_SPLIT_MARKER+'"]');
+    // Respect the explicit existing gzip transport when it is configured.
+    // Otherwise, the generated current-edition split avoids a multi-MB raw
+    // typed-navigation fetch, with the same complete rank and source scope.
+    if(marker==null&&splitNode){
+      let pin;try{pin=splitPin(JSON.parse(globalThis.document?.querySelector?.('meta[name="dosije-early-navigation"]')?.content));}
+      catch{throw immutableFailure('Invalid early split authority');}
+      requireSplit(splitNode.content===pin.splitSha256,'Early split marker differs');
+      return (await loadSplit(fetcher,{pin,signal})).index;
+    }
     const parse=raw=>{try{return create(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw)));}catch(error){if(marker!=null&&!(error instanceof RangeError))throw immutableFailure(error.message);throw error;}};
     if(marker==null){
       // The unmarked stock path remains exactly one ordinary JSON fetch.
@@ -280,10 +378,17 @@
         if(!parsed||parsed.version!==1||typeof parsed.revision!=='string'||!/^[a-f0-9]{64}$/.test(parsed.revision)||
           typeof parsed.gzipSha256!=='string'||!/^[a-f0-9]{64}$/.test(parsed.gzipSha256)||
           parsed.path!=='route-slices/'+parsed.gzipSha256+'.json.gz')return null;
-        return {node,marker,revision:parsed.revision,path:parsed.path};
+        const splitNode=doc.querySelector('meta[name="'+EARLY_SPLIT_MARKER+'"]');
+        const extended=['splitSha256','splitManifestBytes','splitGzipBytes','splitRawBytes','splitSourceSha256','splitSourceBytes'].some(k=>Object.hasOwn(parsed,k));
+        // A genuine v1 marker has neither extension nor activation. A split
+        // edition must have both, otherwise limited signs are not its scope.
+        if(extended!==Boolean(splitNode))return null;
+        if(splitNode){splitPin(parsed);if(splitNode.content!==parsed.splitSha256)return null;}
+        return {node,marker,revision:parsed.revision,path:parsed.path,splitNode:splitNode??null,splitMarker:splitNode?.content??null};
       }catch{return null;}
     };
-    const current=s=>active===s&&!s.closed&&observedHash()===s.hash&&doc.querySelector(selector)===s.markerNode&&s.markerNode.content===s.marker;
+    const current=s=>active===s&&!s.closed&&observedHash()===s.hash&&doc.querySelector(selector)===s.markerNode&&s.markerNode.content===s.marker&&
+      (doc.querySelector('meta[name="'+EARLY_SPLIT_MARKER+'"]')??null)===s.splitNode&&(!s.splitNode||s.splitNode.content===s.splitMarker);
     const scoped=(s,scope)=>current(s)&&scope&&scope.hash===s.hash&&scope.revision===s.revision&&scope.marker===s.marker;
     const element=(tag,cls,text)=>{
       const node=doc.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;
@@ -315,8 +420,11 @@
       const s=active;
       if(!s||!alive(s)||!scoped(s,scope)||!s.index)return null;
       if(!verified(s)){previewFailure(s);return null;}
-      const receipt=Object.freeze({...queryReceipt(s),revision:s.revision,marker:s.marker,path:s.path,index:s.index,
-        orderedHits:s.hits,focus:focusOf(s)});
+      // The app's later ordinary Find may receive a different query. Keep
+      // the typed query but never transfer a single-kind index as complete.
+      const transferable=!(s.splitNode&&s.receipt?.kind);
+      const receipt=Object.freeze({...queryReceipt(s),revision:s.revision,marker:s.marker,path:s.path,
+        index:transferable?s.index:null,orderedHits:transferable?s.hits:[],focus:transferable?focusOf(s):null});
       if(transfer)discard(s);
       return receipt;
     }
@@ -376,7 +484,7 @@
       s.previewEpoch++;s.links=[];s.hits=Object.freeze([]);s.results.replaceChildren();
       if(s.previewState==='error'){previewFailure(s);return;}
       if(!s.index){
-        s.status.textContent='Проверавамо ограничени јавни навигациони избор…';
+        s.status.textContent=s.splitNode&&!s.query.trim()?'Упишите име, назив, предмет, општину или годину.':'Проверавамо ограничени јавни навигациони избор…';
         return;
       }
       if(!verified(s)){previewFailure(s);return;}
@@ -406,14 +514,16 @@
     }
     function loadEarly(s){
       if(!current(s))return;
-      const attempt=++s.attempt;s.previewState='pending';s.index=null;s.receipt=null;s.retry.hidden=true;render(s);
+      const kind=s.splitNode?parse(s.query)?.kind??null:null;
+      if(s.splitNode&&!s.query.trim()){s.attempt++;s.index=null;s.receipt=null;s.previewState='idle';s.requestedKind=null;render(s);return;}
+      const attempt=++s.attempt;s.requestedKind=kind;s.previewState='pending';s.index=null;s.receipt=null;s.retry.hidden=true;render(s);
       Promise.resolve().then(()=>{
         if(!alive(s)||s.attempt!==attempt)return null;
-        return root.DOSIJE_LIGHT.earlyNavigation({hash:s.hash,revision:s.revision,current:()=>current(s)&&s.attempt===attempt});
+        return root.DOSIJE_LIGHT.earlyNavigation({hash:s.hash,revision:s.revision,...(s.splitNode?{query:s.query}:{}),current:()=>current(s)&&s.attempt===attempt});
       }).then(receipt=>{
         if(!alive(s)||s.attempt!==attempt)return;
         if(!receipt||receipt.revision!==s.revision||receipt.marker!==s.marker||receipt.path!==s.path||
-          receipt.index?.revision!==s.revision||typeof receipt.index.search!=='function')throw Error('Early navigation receipt mismatch');
+          receipt.index?.revision!==s.revision||typeof receipt.index.search!=='function'||(s.splitNode&&(receipt.kind!==kind||receipt.complete!==(kind===null))))throw Error('Early navigation receipt mismatch');
         s.receipt=receipt;if(!verified(s))throw Error('Unverified early navigation receipt');
         s.index=receipt.index;s.previewState='ready';s.retry.hidden=true;render(s);
       }).catch(()=>{if(current(s)&&s.attempt===attempt)previewFailure(s);});
@@ -439,14 +549,21 @@
       const regular=element('button','button secondary','Отвори редовну претрагу');regular.type='button';
       const retry=element('button','button secondary','Понови брзи избор');retry.type='button';retry.hidden=true;
       foot.append(boundary,late,regular,retry);dialog.append(title,box,status,results,foot);
-      const s={id,hash,revision:pin.revision,marker:pin.marker,path:pin.path,markerNode:pin.node,opener,loadLegacy,dialog,input,status,results,regular,retry,lateStatus:late,
+      const s={id,hash,revision:pin.revision,marker:pin.marker,path:pin.path,markerNode:pin.node,splitNode:pin.splitNode,splitMarker:pin.splitMarker,requestedKind:null,opener,loadLegacy,dialog,input,status,results,regular,retry,lateStatus:late,
         query:'',previewState:'pending',index:null,receipt:null,hits:Object.freeze([]),links:[],attempt:0,previewEpoch:0,lateRequested:false,lateFailed:false,explicitRegularSearch:false,closed:false};
       active=s;
       const exit=()=>discard(s,{focus:true,resume:true});
       close.addEventListener('click',exit);
       dialog.addEventListener('cancel',event=>{event.preventDefault();exit();});
       dialog.addEventListener('close',()=>{if(active===s)exit();});
-      input.addEventListener('input',()=>{if(current(s)){s.query=input.value;render(s);}});
+      input.addEventListener('input',()=>{if(current(s)){
+        s.query=input.value;
+        if(s.splitNode){
+          const kind=parse(s.query)?.kind??null;
+          if(!s.query.trim()||s.requestedKind!==kind||!s.index&&s.previewState!=='pending')return loadEarly(s);
+        }
+        render(s);
+      }});
       retry.addEventListener('click',()=>{if(current(s))loadEarly(s);});
       regular.addEventListener('click',()=>startLate(s,true));
       dialog.addEventListener('keydown',event=>{
@@ -468,8 +585,8 @@
       // scripts/head elements are not a marker mutation.
       if(typeof root.MutationObserver==='function'&&doc.head){
         s.observer=new root.MutationObserver(records=>{
-          if(active===s&&(!current(s)||records.some(record=>record.type==='attributes'&&record.target===s.markerNode||
-              record.type==='childList'&&Array.from(record.removedNodes||[]).some(node=>node===s.markerNode||node.contains?.(s.markerNode)))))
+          if(active===s&&(!current(s)||records.some(record=>record.type==='attributes'&&(record.target===s.markerNode||record.target===s.splitNode)||
+              record.type==='childList'&&Array.from(record.removedNodes||[]).some(node=>node===s.markerNode||node.contains?.(s.markerNode)||s.splitNode&&(node===s.splitNode||node.contains?.(s.splitNode))))))
             discard(s,{resume:true});
         });
         s.observer.observe(doc.head,{subtree:true,childList:true,attributes:true,attributeFilter:['content','name']});
@@ -489,5 +606,5 @@
     }});
     return root.DOSIJE_EARLY_NAV_HOST;
   }
-  return Object.freeze({ASSET,MAX_BYTES,MAX_QUERY,create,load,installEarlyHost});
+  return Object.freeze({ASSET,MAX_BYTES,MAX_QUERY,create,load,loadSplit,splitPin,queryKind:query=>parse(query)?.kind??null,installEarlyHost});
 });

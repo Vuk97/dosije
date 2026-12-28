@@ -70,7 +70,7 @@
     load().then(data => {
       if (!isHome() || root.querySelector('[data-home-lupa]')) return;
       const html = render(data);
-      const anchor = root.querySelector('.home-now') || root.querySelector('.home-world > .world-hero') || root.querySelector('.intro');
+      const anchor = root.querySelector('.world-news ~ .world-actions') || root.querySelector('.home-now') || root.querySelector('.home-world > .world-hero') || root.querySelector('.intro');
       if (html && anchor) anchor.insertAdjacentHTML('afterend', html);
     }).catch(() => {});
   }

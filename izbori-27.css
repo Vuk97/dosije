@@ -39,3 +39,37 @@
   .iz-facts > div, .iz-missing > div { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; }
 }
 @media (max-width: 640px) { .iz-bar nav { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .iz-bar nav a { flex: none; white-space: nowrap; } }
+
+/* Резултати, после 20.00 */
+.iz-stanje { padding: .6rem .9rem; border-left: 5px solid #f1c77f; background: #1c4440; }
+.iz-stanje[data-stanje="final"] { border-color: #a9d3b0; }
+.iz table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.iz caption { padding: .4rem 0; text-align: left; color: #c4d4c5; font-size: .92rem; }
+.iz thead th { color: #c4d4c5; font-size: .86rem; text-align: right; vertical-align: bottom; }
+.iz thead th:first-child, .iz tbody th { text-align: left; }
+.iz td, .iz tbody th, .iz thead th { padding: .35rem .3rem; overflow-wrap: normal; }
+.iz td { text-align: right; white-space: nowrap; }
+.iz-glasovi { max-width: 46rem; }
+.iz-glasovi tbody th { font-size: 1.1rem; }
+.iz-glasovi .iz-no { width: 1.6rem; height: 1.6rem; font-size: .86rem; }
+.iz-traka td { padding: 0 0 .7rem; }
+.iz-traka i { position: relative; display: block; height: 1rem; background: #1c4440; border: 1px solid #54766b; }
+.iz-traka i::after { content: ""; position: absolute; left: 50%; top: -4px; bottom: -4px; border-left: 2px solid #f1c77f; }
+.iz-traka b { display: block; height: 100%; background: #b9cfbd; }
+.iz-krug { margin: 1.2rem 0; padding: .3rem 1rem .8rem; border: 1px solid #f1c77f; border-radius: 8px; background: #153634; }
+.iz details summary { min-height: 32px; padding: .3rem 0; cursor: pointer; font-weight: 800; }
+.iz-body :is(select, summary, .iz-klizi):focus-visible { outline: 3px solid #f1c77f; outline-offset: 2px; }
+.iz-izbor { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; margin: .5rem 0; }
+.iz-izbor select { min-height: 40px; max-width: 100%; padding: .3rem .5rem; font: inherit; color: #eef1df; background: #153634; border: 1px solid #789786; border-radius: 6px; }
+.iz-klizi { max-height: 34rem; overflow: auto; border: 1px solid #54766b; border-radius: 8px; padding: 0 .6rem; }
+.iz-klizi tbody tr { border-top: 1px solid #3c5f57; }
+.iz-klizi thead th { position: sticky; top: 0; background: #0f2a2b; }
+.iz-karta { margin: 0 0 1rem; }
+.iz-karta svg { display: block; width: 100%; max-height: 34rem; }
+.iz-karta path { stroke: #0f2a2b; stroke-width: .6; }
+.iz-karta figcaption { color: #c4d4c5; font-size: .86rem; }
+.iz-karta figcaption ul { display: flex; flex-wrap: wrap; gap: .2rem .9rem; padding: 0; list-style: none; }
+.iz-karta li i { display: inline-block; width: .9rem; height: .9rem; margin-right: .3rem; vertical-align: -.1rem; border: 1px solid #789786; }
+.iz-karta .k0 { fill: #2f5d58; background: #2f5d58; } .iz-karta .k1 { fill: #55857a; background: #55857a; } .iz-karta .k2 { fill: #86ab97; background: #86ab97; }
+.iz-karta .k3 { fill: #bccfab; background: #bccfab; } .iz-karta .k4 { fill: #f3eec2; background: #f3eec2; } .iz-karta .nema { fill: #16201f; background: #16201f; }
+@media (min-width: 800px) { .iz-dvoje { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 1.5rem; align-items: start; } }
