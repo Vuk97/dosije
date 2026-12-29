@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4051.xml</id>
+ <title>Досије: Основни суд у Шапцу</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4051.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4051" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/113d1478</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Скупштина града Шапца именовала је глумца из ансамбла за вршиоца дужности директора и нове чланове управног и надзорног одбора. Најављен је конкурс…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/1f784d84</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Директорка Александра Делић поднела је оставку. Поручила је да одлази мирне савести. Синдикат је рекао да се на оставку предуго чекало.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/3b904014</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Синдикат „Независност“ тражио је смену управе, ванредну контролу пословања и укидање измена из фебруара 2025. Најавио је штрајкове упозорења.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/80f3ea68</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Пред Основним судом у Шапцу одржано је прво рочиште по тужби отпуштене запослене. Директорка није дошла, а њени адвокати су доставили доказ да је на…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-11-07. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/17d9e4b8</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Запослена на укинутом месту добила је отказ. Према N1, претпоставља се да је разлог њена јавна подршка студентима. То није потврђено.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-02-07. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/42906245</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Донете су измене распореда радних места у позоришту. Укинуто је место организатора програма.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-06. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/fff287cb</id>
+  <title>Нов извор: Имовина и функције: Milica Mijailović Despotović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012063-milica-mijailovic-despotovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/ffeb0978</id>
+  <title>Нов извор: Имовина и функције: Jovana Stanić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005123-jovana-stanic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/f6f03b09</id>
+  <title>Нов извор: Имовина и функције: Aleksandar Milosavljević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012054-aleksandar-milosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/ddbde950</id>
+  <title>Нов извор: Имовина и функције: Marijana Jović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029561-marijana-jovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/66befec7</id>
+  <title>Нов извор: Имовина и функције: Danijela Savić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029818-danijela-savic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/5e22a4bb</id>
+  <title>Нов извор: Имовина и функције: Bojana Čurović (Mršić)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44771-bojana-curovic-mrsic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/0b919f42</id>
+  <title>Нов извор: Имовина и функције: Tanja Đorđević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029714-tanja-djordjevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/08a063e5</id>
+  <title>Нов извор: Имовина и функције: Maja Šakan</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022549-maja-sakan" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/07a06252</id>
+  <title>Нов извор: Имовина и функције: Ana Veselinović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022548-ana-veselinovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/05f2913d</id>
+  <title>Нов извор: Имовина и функције: Marija Mićanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012065-marija-micanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/02eb0e31</id>
+  <title>Нов извор: Имовина и функције: Nada Janković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005120-nada-jankovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/01eb0c9e</id>
+  <title>Нов извор: Имовина и функције: Ivan Ković</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005121-ivan-kovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/00f2895e</id>
+  <title>Нов извор: Имовина и функције: Jelena Stanojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5012060-jelena-stanojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/00eb0b0b</id>
+  <title>Нов извор: Имовина и функције: Marija Topalović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5005122-marija-topalovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/ffd56963</id>
+  <title>Нов извор: Имовина и функције: Radenka Dražić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8313-radenka-drazic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/a5190ddd</id>
+  <title>Нов извор: Имовина и функције: Biljana Reljanović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8298-biljana-reljanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/a4190c4a</id>
+  <title>Нов извор: Имовина и функције: Biljana Ružić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8299-biljana-ruzic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/5711c328</id>
+  <title>Нов извор: Имовина и функције: Zoran Savić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4770-zoran-savic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/50671ef8</id>
+  <title>Нов извор: Имовина и функције: Vesna Todorović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/6475-vesna-todorovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/459480b7</id>
+  <title>Нов извор: Имовина и функције: Dragica Jocković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/23747-dragica-jockovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/0ed7bf97</id>
+  <title>Нов извор: Имовина и функције: Živoslav Lukić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8308-zivoslav-lukic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/0dd7be04</id>
+  <title>Нов извор: Имовина и функције: Jelena Stanisavljević</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8309-jelena-stanisavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/07d7b492</id>
+  <title>Нов извор: Имовина и функције: Dragan Mašić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8303-dragan-masic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/06d7b2ff</id>
+  <title>Нов извор: Имовина и функције: Biljana Šašić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8300-biljana-sasic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/05d7b16c</id>
+  <title>Нов извор: Имовина и функције: Vera Isaković</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8301-vera-isakovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/03d56faf</id>
+  <title>Нов извор: Имовина и функције: Tatjana Ilić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8317-tatjana-ilic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/02d56e1c</id>
+  <title>Нов извор: Имовина и функције: Slavica Božić</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8316-slavica-bozic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/023641dd</id>
+  <title>Нов извор: Имовина и функције: Dragana Filipović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/4874-dragana-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/01d56c89</id>
+  <title>Нов извор: Имовина и функције: Mirjana Mihailović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8311-mirjana-mihailovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4051/00d56af6</id>
+  <title>Нов извор: Имовина и функције: Marija Mihajlović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/8310-marija-mihajlovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

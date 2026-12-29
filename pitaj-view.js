@@ -57,7 +57,7 @@
     };
     const clear = (node) => { while (node.firstChild) node.removeChild(node.firstChild); };
     const out = (href, text) => h('a', /^https?:/.test(href) ? {href, text, target: '_blank', rel: 'noopener noreferrer'} : {href, text});
-    let turn = 0, choice = -1, items = [], last = null, joined = '', typed = '';
+    let turn = 0, choice = -1, items = [], last = null, joined = '', typed = '', suggestionTurn = 0;
     /* The conversation: earlier questions with the first sentence of their answers. It lives on the page and in the address, nowhere else. */
     let talk = [], now = null;
     const thread = doc.createElement('section');
@@ -255,12 +255,15 @@
     const Voice = win.DOSIJE_GLAS, aloud = Voice ? Voice.reader(win, h) : null;
     if (Voice) Voice.microphone(win, h, {row: (form.querySelector && form.querySelector('.pitaj-row')) || form, form, write: (text) => { hide(); input.value = script(text); }});
     // ---- suggestions ----
-    function hide() { items = []; choice = -1; if (list) { clear(list); list.hidden = true; } input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); }
-    function suggest() {
+    function hide() { suggestionTurn += 1; items = []; choice = -1; if (list) { clear(list); list.hidden = true; } input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); }
+    async function suggest() {
       if (!list) return;
-      const found = engine.suggest(input.value);
       hide();
-      if (!found.length) return;
+      const mine = suggestionTurn, value = input.value;
+      let found;
+      try { found = engine.suggestAsync ? await engine.suggestAsync(value) : engine.suggest(value); }
+      catch (error) { if (win.console && win.console.error) win.console.error(error); return; }
+      if (mine !== suggestionTurn || value !== input.value || !found.length) return;
       items = found;
       found.forEach((q, i) => {
         // A click-only activation (for example from assistive technology) must
@@ -276,8 +279,8 @@
       list.hidden = false;
       input.setAttribute('aria-expanded', 'true');
     }
-    function move(step) {
-      if (!items.length) { suggest(); if (!items.length) return; }
+    async function move(step) {
+      if (!items.length) { await suggest(); if (!items.length) return; }
       choice = (choice + step + items.length + (choice < 0 && step < 0 ? 1 : 0)) % items.length;
       [...list.children].forEach((li, i) => li.setAttribute('aria-selected', i === choice ? 'true' : 'false'));
       input.setAttribute('aria-activedescendant', `pitaj-predlog-${choice}`);
@@ -285,7 +288,7 @@
     input.addEventListener('input', suggest);
     input.addEventListener('blur', hide);
     input.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowDown') { e.preventDefault(); move(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); } else if (e.key === 'Escape' && items.length) { e.preventDefault(); hide(); } else if (e.key === 'Enter' && choice >= 0) { e.preventDefault(); go(items[choice], {}, true); }
+      if (e.key === 'ArrowDown') { e.preventDefault(); return move(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); return move(-1); } else if (e.key === 'Escape') { if (items.length) e.preventDefault(); hide(); } else if (e.key === 'Enter' && choice >= 0) { e.preventDefault(); go(items[choice], {}, true); }
     });
     form.addEventListener('submit', (e) => { e.preventDefault(); return ask(input.value.trim()); });
     if (win.addEventListener) win.addEventListener('popstate', () => {
@@ -299,16 +302,16 @@
       examples.appendChild(h('p', {cls: 'pitaj-muted', text: 'Питање се обрађује у вашем прегледачу и не шаље се никоме. Име у било ком падежу, латиница без квачица и једно погрешно слово су у реду.'}));
     }
     const first = readAddress(win.location && win.location.search);
-    // the index is needed for suggestions too, so load it before the first question
+    // Only the fixed header is needed before interaction. Queries and suggestions load their own index.
     const initial = ++turn;
-    const ready = engine.init().then(() => { if (initial === turn) return restoreAddress(first, initial); },
+    const ready = (engine.bootstrap ? engine.bootstrap() : engine.init()).then(() => { if (initial === turn) return restoreAddress(first, initial); },
       () => { if (initial === turn) drawError(first.q, first.picks); });
     return {ready, go, ask, show, suggest, move};
   }
   function boot(win) {
     if (!win || !win.document || !win.DOSIJE_PITAJ || !win.fetch) return null;
     const load = (name) => {
-      if (!/^[a-z]+(-[a-z0-9]+)?\.json$/.test(name)) return Promise.reject(new Error('Непознат део индекса'));
+      if (!/^(?:[a-z]+(?:-[a-z0-9]+)?|case-catalog-[0-9]+)\.json$/.test(name)) return Promise.reject(new Error('Непознат део индекса'));
       return win.fetch(`pitaj-data/${name}`, {credentials: 'same-origin'}).then((r) => { if (!r.ok) throw new Error(`Део индекса ${name} није учитан`); return r.json(); });
     };
     // „Власт на дан": the same records must answer here, or two pages of one site contradict each other

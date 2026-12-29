@@ -3,17 +3,45 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/vjt-kraljevo.xml</id>
  <title>Досије: Више јавно тужилаштво у Краљеву</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vjt-kraljevo.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vjt-kraljevo" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-kraljevo/a611356f</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Адвокат бившег комуналног инспектора рекао је за N1 да је инспектор раније указивао на сличне случајеве, у којима су заштићене и фирме. То је његов…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-kraljevo/54b19cb3</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Објављено је да је Виши суд у Краљеву обома одредио притвор до 30 дана, да не би утицали на сведоке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-09. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-kraljevo/c8b02240</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Ухапшени су в.д. начелника градске управе за инспекције и комуналну милицију и координатор њених послова. Сумња се на злоупотребу службеног положај…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-12-08. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-kraljevo/57fca647</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: Осумњичени управник је на саслушању искористио право да ћути и није изнео одбрану, објавио је Б92.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-09. Извор: Б92.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-kraljevo/67e249cb</id>
   <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: N1 је, према Данасу, објавио да је притвор продужен до 30 дана. Дан одлуке није наведен.</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=3" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=4" />
   <summary type="text">Датум: 2026-12-08. Извор: N1, према Данасу.</summary>
  </entry>
  <entry>

@@ -3,12 +3,47 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4527.xml</id>
  <title>Досије: Град Ужице</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-20T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4527.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4527" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/17502090</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Објављено је саопштење удружења о тој одлуци.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-26. Извор: Наслови.нет.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/193ceab5</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Републичка инспекторка одбила је да удружењу „Да (не) дишемо Дубоко“ призна својство странке у поступку затварања и санације. Оценила је…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-03. Извор: Наслови.нет.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/c389197f</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Објављено је да је републички инспектор после ванредног надзора наложио затварање и забранио пријем и одлагање било ког отпада.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=2" />
+  <summary type="text">Датум: 2024-11-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/b0d2889f</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Грађани су блокирали пут до депоније. Градоначелница Јелена Раковић Радивојевић рекла је увече да ће депонија бити затворена.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11-04. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/fd7ea488</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Министарство заштите животне средине расписало је међународни тендер за санацију и проширење депоније, рекла је министарка Ирена Вујовић.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=0" />
+  <summary type="text">Датум: 2024-05-10. Извор: Euronews Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4527/cd76efec</id>
   <title>Чланак у архиви: Čudo u Užicu! Meštani će slaviti do jutra</title>

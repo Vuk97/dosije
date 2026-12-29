@@ -416,20 +416,54 @@
     document.title=preview.title+' | Досије';
     recordFirstStarted=true;
     scripts.splice(0,scripts.length);
-    let promotion=null;
+    let promotion=null, focusedRecord=null, routeMoved=false;
+    const inside=node=>!!(node&&container.contains?.(node));
+    const previewRoot=container.querySelector('[data-record-first]');
+    const insidePreview=node=>inside(previewRoot)&&!!(node&&(node===previewRoot||previewRoot?.contains?.(node)));
+    const captureFocus=event=>{focusedRecord=insidePreview(event.target)?event.target:null;};
+    const relinquishRoute=()=>{routeMoved=true;focusedRecord=null;};
+    // A pointer outside the preview or focus leaving a still-mounted node
+    // relinquishes custody. A removed focused node may instead be the stock
+    // renderer's synchronous replacement, so do not treat it as user intent.
+    const relinquishPointer=event=>{if(!insidePreview(event.target))focusedRecord=null;};
+    const relinquishFocus=event=>{
+      const target=event.target;
+      queueMicrotask(()=>{if(focusedRecord===target&&insidePreview(target)&&!insidePreview(document.activeElement))focusedRecord=null;});
+    };
+    const releaseFocus=()=>{
+      document.removeEventListener?.('focusin',captureFocus,true);
+      document.removeEventListener?.('focusout',relinquishFocus,true);
+      document.removeEventListener?.('pointerdown',relinquishPointer,true);
+      removeEventListener('hashchange',relinquishRoute);
+    };
     const promote=()=>{
       if(promotion)return promotion;
-      open.disabled=true;status.textContent='Пун приказ се учитава…';
+      focusedRecord=insidePreview(document.activeElement)?document.activeElement:null;
+      routeMoved=location.hash!==hash;
+      document.addEventListener?.('focusin',captureFocus,true);
+      document.addEventListener?.('focusout',relinquishFocus,true);
+      document.addEventListener?.('pointerdown',relinquishPointer,true);
+      // Keep the activating button focusable until the interactive renderer
+      // replaces it. The promotion promise is the duplicate-activation guard.
+      open.setAttribute?.('aria-disabled','true');status.textContent='Пун приказ се учитава…';
       removeEventListener('hashchange',promote);
+      addEventListener('hashchange',relinquishRoute);
       promotion=Promise.all(roster.map(item=>new Promise((resolve,reject)=>{
         const script=document.createElement('script'),name=item.getAttribute('src');
         script.async=false;script.src=name;
         script.onload=resolve;script.onerror=()=>name==='app.js'?reject(Error(name)):resolve();
         document.head.appendChild(script);
-      }))).then(()=>document.documentElement?.classList?.remove('record-first-font')).catch(()=>{
+      }))).then(()=>{
+        document.documentElement?.classList?.remove('record-first-font');
+        const active=document.activeElement,main=document.getElementById('main');
+        if(focusedRecord&&!routeMoved&&!inside(focusedRecord)&&location.hash===hash&&
+           (!active||active===document.body)&&document.hasFocus?.()!==false&&inside(main)){
+          main.focus?.({preventScroll:true});
+        }
+      }).catch(()=>{
         if(container.contains?.(status))status.textContent='Пун приказ није учитан. Освежите страницу и покушајте поново.';
-        if(container.contains?.(open)){open.disabled=false;open.textContent='Покушајте поново';open.onclick=()=>location.reload();}
-      });
+        if(container.contains?.(open)){open.removeAttribute?.('aria-disabled');open.textContent='Покушајте поново';open.onclick=()=>location.reload();}
+      }).finally(releaseFocus);
       return promotion;
     };
     open.addEventListener('click',promote,{once:true});

@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/eps.xml</id>
  <title>Досије: Електропривреда Србије (ЕПС)</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/eps.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/eps" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/555bf76f</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Објављено је да директор Душан Живковић и члан Надзорног одбора Дејан Остојић нису доставили извештаје о имовини. Агенција је то…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-21. Извор: Нова економија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/a7ac12dc</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Форбс Србија је објавио да је уредба током 2026. измењена тако да ограничење накнада у надзорним одборима више не важи за ЕПС. ЕП…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-18. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/bb885fc8</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Министарка Дубравка Ђедовић представила је седам чланова новог Надзорног одбора, међу њима троје стручњака из Норвешке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2023-06-08. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/57f304b0</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Надзорни одбор ЕПС-а изменио је оснивачки акт и статут. Транспарентност Србија упозорила је да директор и чланови одбора више нећ…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-04-04. Извор: Транспарентност Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/2b93b115</id>
   <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Према ЦИНС-у, држава је само у 2020. од малих хидроелектрана повезаних са Петровићем откупила струју за скоро два милиона евра.</title>
@@ -200,7 +228,7 @@
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/eps/17594726</id>
-  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Пријављено је око 23,4 милиона евра државних исплата.</title>
+  <title>Догађај у повезаном предмету: Државне исплате за струју из хидроелектрана повезаних са Петровићем: Према ЦИНС-у, држава је од 2013. до 2023. исплатила око 23,4 милиона евра за струју из малих хидроелектрана чији је један од власника био Пе…</title>
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/petrovic-hydro-state-electricity-purchases?dogadjaj=0" />
   <summary type="text">Датум: 2013. Извор: Center for Investigative Journalism of Serbia (CINS).</summary>

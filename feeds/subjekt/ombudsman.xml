@@ -3,15 +3,29 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/ombudsman.xml</id>
  <title>Досије: Заштитник грађана</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ombudsman.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ombudsman" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
  <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/7137c402</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Полиција је известила тужилаштво да још није утврђено ко су непозната лица осумњичена за рушење. Предмет је у априлу 2023. и даље био у предистражном поступку,…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=7" />
+  <summary type="text">Датум: 2023-02-20. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/c89a62b4</id>
+  <title>Догађај у повезаном предмету: Савамала: рушење објеката и поступање полиције: Прво основно тужилаштво у Београду послало је полицији шесту ургенцију са захтевом да прикупи обавештења о рушењу у Савамали, пренео је N1.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala-police-response?dogadjaj=6" />
+  <summary type="text">Датум: 2023-01-27. Извор: N1.</summary>
+ </entry>
+ <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/ombudsman/8c57d04e</id>
-  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Према Форбс Србија, у Службеном гласнику од 5. децембра 2025. објављена је новембарска пресуда Европског суда за људска права по представци предузећа Искра доо…</title>
+  <title>Догађај у повезаном предмету: Савамала: ко је заштитио грађане?: Према Форбс Србија, у Службеном гласнику од 5. децембра 2025. објављена је новембарска пресуда Европског суда за људска права по засебној представци предузећа…</title>
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/savamala?dogadjaj=4" />
   <summary type="text">Датум: 2025-12-05. Извор: Форбс Србија.</summary>

@@ -1,0 +1,56 @@
+/* „Истражни сто": допуна sudnica-view.css. Табла носи своје боје у самом цртежу, да би и сачувана слика била иста. */
+.st-form { position: relative; max-width: 640px; margin: 1.2rem 0 .6rem; }
+.st-form label { display: block; margin-bottom: .3rem; font-weight: 700; }
+.st-form input { box-sizing: border-box; width: 100%; min-height: 50px; padding: .5rem .8rem; border: 1px solid #8aa89a; border-radius: 8px; background: #0c2223; color: #eef1df; font: inherit; }
+.st-form input::placeholder { color: #a9bdb0; }
+.st-form ul { position: absolute; z-index: 4; left: 0; right: 0; max-height: 60vh; margin: 2px 0 0; padding: .25rem; overflow: auto; list-style: none; border: 1px solid #789786; border-radius: 8px; background: #123031; box-shadow: 0 12px 30px rgb(0 0 0 / .5); }
+.st-form li { min-height: 44px; box-sizing: border-box; padding: .4rem .6rem; border-radius: 6px; cursor: pointer; }
+.st-form li small { display: block; color: #c4d4c5; font-size: .82rem; }
+.st-form li[aria-selected="true"], .st-form li:hover { background: #28574b; }
+.st-small { font-size: .85rem; }
+.st-ready { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: .6rem; margin: .4rem 0 1rem; padding: 0; list-style: none; }
+.sd-body .st-ready a { display: block; box-sizing: border-box; height: 100%; padding: .7rem .85rem; border: 1px solid #54766b; border-left: 5px solid #e58d62; border-radius: 8px; background: #143433; color: #fff; text-decoration: none; font-weight: 700; }
+.st-ready a small { display: block; margin-top: .2rem; color: #c4d4c5; font-weight: 400; font-size: .86rem; }
+.sd-body .st-ready a:hover { background: #28574b; }
+.st-pins { display: flex; flex-wrap: wrap; gap: .45rem; margin: .4rem 0; padding: 0; list-style: none; }
+.st-pins li { display: inline-flex; align-items: center; gap: .5rem; max-width: 100%; box-sizing: border-box; padding: 0 0 0 .5rem; border: 1px solid #69877a; border-radius: 8px; background: #143433; }
+.st-pins b { flex: none; }
+.st-pins a { padding: .5rem 0; color: #fff; }
+.sd-body .st-pins button { min-width: 44px; padding: 0; border: 0; border-left: 1px solid #54766b; border-radius: 0 8px 8px 0; color: #eef1df; font-size: 1.1rem; }
+.st-no { display: inline-grid; place-items: center; box-sizing: border-box; min-width: 1.55em; height: 1.55em; padding: 0 .3em; border-radius: 1em; background: #e58d62; color: #10292a; font: 800 .82rem/1 system-ui, sans-serif; }
+.st .sd-actions { justify-content: flex-start; margin: .4rem 0 .8rem; }
+.st-board { overflow: hidden; border: 1px solid #54766b; border-radius: 10px; }
+.st-board svg { display: block; width: 100%; height: auto; }
+.st-board g[role="button"] { cursor: pointer; }
+.st-board g[role="button"]:focus { outline: none; }
+.st-board g[role="button"]:hover .l, .st-board g[role="button"]:focus-visible .l { stroke-width: 5; }
+.st-board g[role="button"]:focus-visible .h { stroke: #fff; stroke-opacity: .45; }
+.st-legend { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: .5rem 0; padding: 0; list-style: none; color: #d6e2d2; font-size: .86rem; }
+.st-legend svg { vertical-align: middle; margin-right: .4rem; }
+.st-pair { margin: .6rem 0; padding: .7rem .9rem; border: 1px solid #54766b; border-radius: 8px; background: #143433; }
+.st-pair h3 { margin: 0 0 .3rem; font: 700 1.08rem/1.35 Georgia, serif; }
+.st-pair ul, .st-holes, .st-years ol { margin: 0; padding: 0; list-style: none; }
+.st-pair li { padding: .35rem 0; border-top: 1px solid #2c4f4a; }
+.st-pair li:first-child { border-top: 0; }
+.sd-body .st-pair button, .sd-body .st-line { display: inline; min-height: 28px; padding: .15rem 0; border: 0; border-radius: 0; background: none; color: #f1c77f; font: inherit; font-weight: 700; text-align: left; text-decoration: underline; text-underline-offset: .2em; }
+.st-steps { display: block; margin-top: .15rem; }
+.st-lvl { display: inline-block; margin-left: .3rem; padding: 0 .5rem; border: 1px solid var(--c, #69877a); border-radius: 999px; color: #eef1df; font-size: .78rem; font-weight: 700; }
+.lv-FACT { --c: #7fc39a; } .lv-ALLEGATION { --c: #f1c77f; } .lv-DISPUTED { --c: #ff9d8c; } .lv-ZAPIS { --c: #8fc6d6; }
+.st-same { margin: .6rem 0; padding: .7rem .9rem; border-left: 5px solid #8fc6d6; border-radius: 0 8px 8px 0; background: #143433; }
+.st-same.maybe { border-left-style: dashed; }
+.st-same p { margin: .15rem 0; }
+.st-years details { border-bottom: 1px solid #2c4f4a; }
+.st-years summary b { font: 800 1.15rem Georgia, serif; }
+.st-years li { display: grid; grid-template-columns: 4.4rem 1fr; gap: .1rem .8rem; padding: .5rem 0; }
+.st-years li > div:first-child { display: flex; flex-wrap: wrap; align-content: flex-start; gap: .2rem; }
+.st-years p { margin: 0; }
+.st-years .gap { display: block; padding: .1rem 0 .1rem 5.2rem; color: #f1c77f; font-size: .86rem; font-weight: 700; }
+.st-meta { color: #c4d4c5; font-size: .86rem; }
+.st-warn { padding: .55rem .8rem; border-radius: 6px; background: #1b4240; }
+.st-holes li { padding: .6rem 0; border-top: 1px solid #2c4f4a; }
+.st-holes p { margin: .1rem 0; }
+.st-holes a, .st-src a { display: inline-block; padding: .2rem .5rem .2rem 0; }
+.st-src { margin: .3rem 0; padding-left: 1.2rem; font-size: .92rem; }
+.st-src li { margin: .3rem 0; }
+@media (max-width: 620px) { .st-years li { grid-template-columns: 1fr; } .st-years .gap { padding-left: 0; } }
+@media print { .st-form, #st-gotovi, #st-radnje { display: none; } }

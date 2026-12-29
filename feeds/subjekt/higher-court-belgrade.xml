@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml</id>
  <title>Досије: Виши суд у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/higher-court-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/higher-court-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/332c2c31</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Објављено је да је Виши суд у Београду директору РХМЗ-а одредио притвор до 30 дана због могућег утицаја на сведоке и понављања дела. Једна особа не…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/eda929ce</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Објављено је да су осумњичени саслушани и да нису износили одбрану. Тужилаштво је предложило притвор за све троје. Навело је опасност од бекства, у…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-04. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/870c0429</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Полиција је по налогу Вишег јавног тужилаштва у Београду ухапсила директора РХМЗ-а Југослава Николића и још две особе због сумње на прање новца. Од…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-03. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/fac52d63</id>
   <title>Догађај у повезаном предмету: Случај „Сењак“: оптужни предлог против Марка Кричка и још двоје полицијских руководилаца: Виши суд у Београду продужио је притвор Кричку и још двоје окривљених најдуже 30 дана, због могућности да понове дело,…</title>
@@ -336,27 +357,6 @@
   <title>Чланак у архиви: NUNS: Pritisci na novinarku iz Kragujevca zbog izveštavanja o privatizaciji RTK moraju prestati</title>
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://www.021.rs/info/srbija/462092/nuns-pritisci-na-novinarku-iz-kragujevca-zbog-izvestavanja-o-privatizaciji-rtk-moraju-prestati" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/5e0a49cd</id>
-  <title>Чланак у архиви: Delegacija EU u Srbiji: Čupić neće prisustvovati Samitu Zapadnog Balkana u Briselu</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462139/delegacija-eu-u-srbiji-cupic-nece-prisustvovati-samitu-zapadnog-balkana-u-briselu" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/5bafeb7b</id>
-  <title>Чланак у архиви: OSMOSMERKA: Za Beograd</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/461987/osmosmerka-za-beograd" />
-  <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/higher-court-belgrade/55a90bd3</id>
-  <title>Чланак у архиви: Predsednička trka u Srbiji: Ko su mogući kandidati i ko još vaga izlazak na izbore</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/srbija/462029/predsednicka-trka-u-srbiji-ko-su-moguci-kandidati-i-ko-jos-vaga-izlazak-na-izbore" />
   <summary type="text">Датум: 2026-11-21. Извор: 021-newsroom.</summary>
  </entry>
 </feed>

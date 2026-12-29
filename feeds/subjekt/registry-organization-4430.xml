@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4430.xml</id>
+ <title>Досије: Општина Житорађа</title>
+ <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4430.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4430" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/994162cb</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Јужне вести су објавиле да је суђење почело, пошто је Виши суд у Нишу потврдио оптужницу. Свих пет оптужених изјаснило се да нису криви. Тужилаш…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-20. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/29a20396</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Председнику општине је укинут кућни притвор.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2025-10-24. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/1a63eefb</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Виши суд у Нишу продужио је председнику општине кућни притвор са електронским надзором за још три месеца. Он је остао на функцији, привремено уд…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2025-09-26. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/4c79537b</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Председнику општине је притвор замењен кућним притвором. Жалба тужилаштва на ту одлуку одбијена је 4. јула.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-06-26. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/812c570f</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Посебно одељење за сузбијање корупције подигло је оптужницу против председника општине и још четворо функционера и службеника.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05-28. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/ca159e63</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Полиција је ухапсила председника општине Ивана Станојевића и још пет општинских функционера и службеника. МУП је навео сумњу на злоупотребу служ…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-04-01. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/b198f234</id>
+  <title>Нов извор: Имовина и функције: Slađan Mladenović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35752-sladjan-mladenovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/4b96ee6e</id>
+  <title>Нов извор: Имовина и функције: Nebojša Stevanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5004221-nebojsa-stevanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/279446a1</id>
+  <title>Нов извор: Имовина и функције: Saša Cekić</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44328-sasa-cekic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/20943b9c</id>
+  <title>Нов извор: Имовина и функције: Ivan Stanojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44327-ivan-stanojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/1efce418</id>
+  <title>Нов извор: Имовина и функције: Marjana Stevanović</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5011337-marjana-stevanovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4430/84fea018</id>
+  <title>Нов извор: Имовина и функције: Ljubiša Filipović</title>
+  <updated>2026-10-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/15170-ljubisa-filipovic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

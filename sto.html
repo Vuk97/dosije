@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173a34">
+  <meta name="description" content="Истражни сто: закачи до осам људи, фирми, органа или предмета и види шта их по записима повезује, када, по ком извору и шта још не знамо.">
+  <title>Истражни сто | Досије</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="sto-data/graf.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="sudnica-view.css">
+  <link rel="stylesheet" href="sto-view.css">
+  <link rel="stylesheet" href="alati-nav.css">
+</head>
+<body class="sd-body">
+  <a class="sd-skip" href="#st-sto">Пређи на сто</a>
+  <header class="sd-bar"><a class="sd-brand" href="index.html">Досије<b>.</b></a><nav aria-label="Алати"><a href="index.html">Почетна</a><a href="pitaj.html">Питај</a><a href="sudnica.html">Судница</a><a href="skener.html">Скенер докумената</a><a href="dodatak.html">Досије уз вест</a><a href="film.html">Предмет као филм</a></nav><details class="alati-svi"><summary>Сви алати</summary><div class="alati-spisak" role="group" aria-label="Сви алати"><div><p>Сазнај</p><ul><li><a href="pitaj.html"><strong>Питај</strong> <span>питање речима или гласом, одговор из записа</span></a></li><li><a href="sudnica.html"><strong>Судница</strong> <span>докле је стигао сваки предмет</span></a></li><li><a href="zastoj.html"><strong>Где запне</strong> <span>докле стигну предмети и када је био последњи корак</span></a></li><li><a href="sat.html"><strong>Шта истиче</strong> <span>докле траје притвор и шта застарева</span></a></li><li><a href="ustanova.html"><strong>Рентген установе</strong> <span>ко је водио твоју школу, болницу или предузеће</span></a></li><li><a href="ekipa.html"><strong>Из установе у установу</strong> <span>ко је заједно прешао и ко се вратио на исто место</span></a></li><li><a href="prati-novac.html"><strong>Прати новац</strong> <span>сваки забележен траг јавног новца</span></a></li><li><a href="budzet.html"><strong>Буџет твог места</strong> <span>шта твоје место планира да плати, по становнику</span></a></li><li><a href="poslanici.html"><strong>Посланици</strong> <span>ко су, шта пријављују и шта вреди проверити</span></a></li><li><a href="vlast.html"><strong>Власт на дан</strong> <span>ко је држао коју функцију</span></a></li><li><a href="vremeplov.html"><strong>Времеплов</strong> <span>повуци кроз године и гледај шта се мења</span></a></li><li><a href="posle-promene.html"><strong>Шта се померило</strong> <span>нови кораци после избора</span></a></li><li><a href="cutanje.html"><strong>Исти дан у насловима</strong> <span>исти предмет код разних медија, један поред другог</span></a></li><li><a href="lupa.html"><strong>Лупа</strong> <span>истраживачки алати</span></a></li></ul></div><div><p>Провери</p><ul><li><a href="grad.html"><strong>Провери свој град</strong> <span>све што запис држи о твом месту, на једној страни</span></a></li><li><a href="sema.html"><strong>Препознај шему</strong> <span>шест питања о чудном тендеру, продаји или притиску</span></a></li><li><a href="sto.html" aria-current="page"><strong>Истражни сто</strong> <span>закачи људе, фирме и предмете и види шта их повезује</span></a></li><li><a href="dodatak.html"><strong>Досије уз вест</strong> <span>запис поред вести коју читаш</span></a></li><li><a href="skener.html"><strong>Скенер докумената</strong> <span>отвори уговор, одлуку или слику папира</span></a></li><li><a href="provera.html"><strong>Шта вреди проверити</strong> <span>функционери твог места: шта у пријавама нема објашњење</span></a></li><li><a href="rentgen.html"><strong>Рентген чланка</strong> <span>налепи текст и види ко је у њему</span></a></li><li><a href="nadlezni.html"><strong>Ко је надлежан</strong> <span>коме се пише и у ком року</span></a></li><li><a href="trazi.html"><strong>Затражи документ</strong> <span>готов захтев органу</span></a></li><li><a href="sef.html"><strong>Сеф за доказе</strong> <span>очисти, закључај и опиши оно што имаш</span></a></li></ul></div><div><p>Подели</p><ul><li><a href="film.html"><strong>Предмет као филм</strong> <span>кратак видео са изворима</span></a></li><li><a href="novine.html"><strong>Зидне новине</strong> <span>лист о твом месту, за штампу</span></a></li><li><a href="prica.html"><strong>Предмет за два минута</strong> <span>предмет у неколико картица</span></a></li><li><a href="sklopi.html"><strong>Склопи досије</strong> <span>једна хронологија за дељење</span></a></li><li><a href="dzep.html"><strong>Досије у џепу</strong> <span>на телефону и без интернета</span></a></li></ul></div></div></details></header>
+  <main class="sd st">
+    <p class="sd-kicker">Закачи, повежи, провери</p>
+    <h1>Истражни сто</h1>
+    <p class="sd-lead">Закачи до осам људи, фирми, органа или предмета. Страна из записа извлачи шта их повезује, када, по ком извору, и шта још не знамо.</p>
+    <p class="sd-muted">Веза није кривица. Линија постоји само ако је у запису уписана са извором. Исто презиме, заједничко помињање и наслов у новинама овде нису веза.</p>
+    <form id="st-forma" class="st-form" role="search">
+      <label for="st-q">Кога или шта да закачимо</label>
+      <input id="st-q" type="search" autocomplete="off" maxlength="80" role="combobox" aria-expanded="false" aria-controls="st-predlozi" aria-autocomplete="list" placeholder="име, фирма, орган или предмет">
+      <ul id="st-predlozi" role="listbox" aria-label="Предлози" hidden></ul>
+      <p class="sd-muted st-small">Нуде се носиоци јавних функција, фирме, органи и предмети. Људи без јавне функције се не нуде.</p>
+    </form>
+    <section id="st-gotovi" aria-label="Готови столови"></section>
+    <section id="st-sto" tabindex="-1" aria-label="Сто">
+      <p id="st-poruka" class="sd-message" role="status" aria-live="polite">Учитавање записа…</p>
+      <ol id="st-zakaceno" class="st-pins"></ol>
+      <div id="st-radnje" class="sd-actions" hidden><button type="button" id="st-veza" class="sd-soft">Копирај везу ка столу</button><button type="button" id="st-sacuvaj" class="sd-soft">Сачувај слику и досије</button><button type="button" id="st-ocisti" class="sd-soft">Очисти сто</button></div>
+      <div id="st-tabla"></div>
+    </section>
+    <section id="st-veze" aria-label="Шта их повезује"></section>
+    <section id="st-isto" aria-label="Исто време, исто место"></section>
+    <section id="st-vreme" aria-label="Заједничка временска линија"></section>
+    <section id="st-rupe" aria-label="Шта не знамо"></section>
+    <section id="st-pravila" aria-label="Како је рађено">
+      <h2>Како је рађено</h2>
+      <p class="sd-muted">Сваки запис има своју ознаку и повезује се само по њој, никад по имену. Линија значи да запис наводи однос са извором или да је неко уписан као учесник предмета. „Документовано по извору“ значи да то наводи извор до ког води веза, не да је Досије видео оригинални документ. „Приписано извору“ је тврдња оног ко се наводи. „Спорно“ значи да је неко оспорава.</p>
+      <p class="sd-muted">Када двоје немају ни директну везу ни заједнички запис, тражи се најкраћи пут од три везе. Пут не иде преко записа са двадесет или више веза, као што су Скупштина, Влада и највећа странка, ни преко судова, тужилаштава, полиције, ревизора и надзорних тела, јер би тада свако био повезан са сваким. Пут преко двоје других не значи да се људи на крајевима познају.</p>
+      <p class="sd-muted">Породичне везе и пријављени приходи се не приказују. Сто се памти само у адреси, у делу који прегледач не шаље серверу. Ништа се не шаље никоме и нема налога.</p>
+    </section>
+    <noscript><p>За ову страницу је потребан JavaScript. Сви предмети су на <a href="index.html#/slucajevi">страни Предмети</a>.</p></noscript>
+  </main>
+  <dialog id="st-prozor" aria-labelledby="st-prozor-naslov"></dialog>
+  <script src="pismo.js"></script>
+  <script src="sklopi-core.js"></script>
+  <script src="sto-engine.js"></script>
+  <script src="sto-view.js"></script>
+</body>
+</html>

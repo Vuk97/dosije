@@ -3,12 +3,68 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml</id>
  <title>Досије: Министарство унутрашњих послова Републике Србије</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/police-ministry.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/police-ministry" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/6b21769d</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Објављено је да је поднето 2.730 пријава штете. Према градском секретару, 23 одсто прегледаних објеката тражи потпуну обнову, а 45 одсто мање радо…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=24" />
+  <summary type="text">Датум: 2026-12-27. Извор: Наслови.нет.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/b6e78fb3</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Заштитник грађана саопштио је да прати поступање органа према радницима из Индонезије у Баричу. Позвао је органе да утврде да ли је било радне екс…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=23" />
+  <summary type="text">Датум: 2026-12-25. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/87a48b59</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Институт „Батут“ упозорио је становнике Барича на могући азбест у оштећеним крововима, плочама и цевима током обнове кућа.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=22" />
+  <summary type="text">Датум: 2026-12-25. Извор: Србија Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/005558a5</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Скупштина града Београда одбила је предлоге опозиције да на дневни ред уђу хитан смештај, новчана помоћ и праћење опоравка Барича.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=17" />
+  <summary type="text">Датум: 2026-12-20. Извор: Србија Данас.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/7900eb13</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Републички штаб за ванредне ситуације саопштио је да је последњи пожар у фабрици угашен 16. децембра и да санацију даље воде град Београд и општин…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=14" />
+  <summary type="text">Датум: 2026-12-18. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/1c624402</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Институт „Батут“ саопштио је да не препоручује воду из приватних бунара, јавних чесми и извора у угроженом подручју, због могућег загађења земљишт…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=13" />
+  <summary type="text">Датум: 2026-12-18. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/954bae65</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министарство здравља укинуло је ограничења за воду из обреновачког водовода. Навело је да су сви узорци од 12. до 17. децембра били исправни.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=12" />
+  <summary type="text">Датум: 2026-12-17. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/4caac36f</id>
+  <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Портпаролка Евроџаста рекла је за РТС да су стручњаци те агенције у понедељак у Београду имали прелиминарне разговоре са српским властима. Додала…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=21" />
+  <summary type="text">Датум: 2026-12-23. Извор: N1.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/3f11a631</id>
   <title>Догађај у повезаном предмету: Гаража Владе: истрага о злостављању и мучењу студената и грађана у августу 2025.: У одвојеном предмету о истрази убиства на Сењаку Виши суд у Београду продужио је Кричку притвор најдуже 30 дана, наводи Време.…</title>
@@ -20,7 +76,7 @@
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/f79190d3</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Шеф кабинета министра одбране, члан Надзорног одбора фабрике, позван је на информативни разговор у ЈТОК у својству грађанина, наводе Данас и Нова…</title>
   <updated>2026-12-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=20" />
   <summary type="text">Датум: 2026-12-23. Извор: Данас.</summary>
  </entry>
  <entry>
@@ -34,28 +90,28 @@
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/01019f27</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Министар унутрашњих послова у техничком мандату Ивица Дачић изјавио је за К1 да је потврђено 20 погинулих. Уз ранијих 16, једна особа је преминула…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=15" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=19" />
   <summary type="text">Датум: 2026-12-22. Извор: Нова.рс.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/9d4d6b77</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Представник београдске Управе за ванредне ситуације саопштио је да је ванредна ситуација и даље на снази и да је улазак у црвену зону забрањен, чи…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=14" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=18" />
   <summary type="text">Датум: 2026-12-21. Извор: Вечерње новости.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/cff121fd</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: У разговору за ФоНет, објављеном 20. децембра, тужилац Стаменковић је рекао да је радна претпоставка ЈТОК-а тешко дело против опште сигурности и д…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=13" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=16" />
   <summary type="text">Датум: 2026-12-20. Извор: Инсајдер.</summary>
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/942219ab</id>
   <title>Догађај у повезаном предмету: Експлозије у фабрици „Прва искра” у Баричу 12. децембра 2026.: Савет за националну безбедност закључио је да се у истрагу укључе међународни стручњаци, на захтев тужилаштва. Тужилац ВЈТ-а Бранко Стаменковић на…</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=12" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/baric-prva-iskra-eksplozije-2026?dogadjaj=15" />
   <summary type="text">Датум: 2026-12-19. Извор: Влада Републике Србије.</summary>
  </entry>
  <entry>
@@ -301,62 +357,6 @@
   <title>Нов извор: Имовина и функције: Nebojša Pantelić</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5013130-nebojsa-pantelic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/8517e0bb</id>
-  <title>Нов извор: Имовина и функције: Vladan Zagrađanin</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/40267-vladan-zagradjanin" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/66a218e0</id>
-  <title>Нов извор: Имовина и функције: Hadži Radosav Popović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/31723-hadzi-radosav-popovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/65bb88bc</id>
-  <title>Нов извор: Имовина и функције: Katarina Pavičić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/50326-katarina-pavicic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/5f0f8eda</id>
-  <title>Нов извор: Имовина и функције: Milan Žižović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/34267-milan-zizovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/56cc3b55</id>
-  <title>Нов извор: Имовина и функције: Željko Brkić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5022325-zeljko-brkic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/52be0c04</id>
-  <title>Нов извор: Имовина и функције: Dragan Kujundžić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44460-dragan-kujundzic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/518aba07</id>
-  <title>Нов извор: Имовина и функције: Dika Kajević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/35810-dika-kajevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/police-ministry/49bac942</id>
-  <title>Нов извор: Имовина и функције: Miroslav Paunović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5033696-miroslav-paunovic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

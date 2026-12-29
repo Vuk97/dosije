@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/eps-corporate-governance-transformation-2023-2026.xml</id>
+ <title>Досије: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/eps-corporate-governance-transformation-2023-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-corporate-governance-transformation-2023-2026/555bf76f</id>
+  <title>Нов догађај у предмету: Објављено је да директор Душан Живковић и члан Надзорног одбора Дејан Остојић нису доставили извештаје о имовини. Агенција је то потврдила за Nova.rs и најавил…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-21. Извор: Нова економија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-corporate-governance-transformation-2023-2026/a7ac12dc</id>
+  <title>Нов догађај у предмету: Форбс Србија је објавио да је уредба током 2026. измењена тако да ограничење накнада у надзорним одборима више не важи за ЕПС. ЕПС на питање о износу није конк…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-18. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-corporate-governance-transformation-2023-2026/bb885fc8</id>
+  <title>Нов догађај у предмету: Министарка Дубравка Ђедовић представила је седам чланова новог Надзорног одбора, међу њима троје стручњака из Норвешке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2023-06-08. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-corporate-governance-transformation-2023-2026/57f304b0</id>
+  <title>Нов догађај у предмету: Надзорни одбор ЕПС-а изменио је оснивачки акт и статут. Транспарентност Србија упозорила је да директор и чланови одбора више неће морати да пријављују имовину.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-04-04. Извор: Транспарентност Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/eps-corporate-governance-transformation-2023-2026/fb10bd17</id>
+  <title>Стање предмета: Агенција за спречавање корупције најавила је проверу да ли има услова за поступак, објављено 21. децембра 2026. Одлука није нађена.</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026" />
+  <summary type="text">Датум: 2026-12-21.</summary>
+ </entry>
+</feed>

@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/veljko-belivuk.xml</id>
  <title>Досије: Вељко Беливук</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/veljko-belivuk.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/veljko-belivuk" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/b50ba4b5</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: Апелациони суд у Београду усвојио је жалбу Вишег јавног тужилаштва и повећао Горану Папићу казну на две године затвора због трговине…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=6" />
+  <summary type="text">Датум: 2022-12-05. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/9e4e0b0b</id>
+  <title>Догађај у повезаном предмету: Беливуков исказ о политичким контактима и поступање по пријави функционера: Виши суд у Београду првостепено је осудио Горана Папића на годину и четири месеца затвора и забранио му да десет година ради као поли…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belivuk-political-protection-allegations?dogadjaj=5" />
+  <summary type="text">Датум: 2022-08-23. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/veljko-belivuk/485be955</id>
   <title>Догађај у повезаном предмету: Вељко Беливук и група: предмет за убиства, отмице и трговину дрогом: У одвојеном поступку због прања новца Виши суд у Београду првостепено је осудио Беливука на пет година затвора и 800.000 динара казне, навод…</title>

@@ -178,6 +178,40 @@
     return { overflow: body.lines.length * body.step > room, cut, size: body.s };
   }
 
+  // The generated HTML independently anchors the exact header bytes. A declared proof
+  // edition never falls back to the full legacy catalogue on malformed or stale data.
+  async function directStory(win, getBytes, id, anchor) {
+    const fail = () => { throw new Error('identity'); };
+    if (!validId(id) || !/^[0-9a-f]{64}$/.test(anchor || '') || !win.crypto?.subtle || !win.TextEncoder || !win.TextDecoder) fail();
+    const enc = new win.TextEncoder(), dec = new win.TextDecoder('utf-8', {fatal:true});
+    const hex = v => Array.from(v, b => b.toString(16).padStart(2,'0')).join('');
+    const unhex = v => { if (typeof v !== 'string' || !/^[0-9a-f]{64}$/.test(v)) fail(); return Uint8Array.from(v.match(/../g), x => parseInt(x,16)); };
+    const hash = async (...parts) => { const b = new Uint8Array(parts.reduce((n,p) => n+p.length,0)); let n=0; for (const p of parts) {b.set(p,n);n+=p.length;} return new Uint8Array(await win.crypto.subtle.digest('SHA-256',b)); };
+    const same = (v, keys) => !!v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).length===keys.split(',').length && keys.split(',').every(k=>Object.hasOwn(v,k));
+    const [h,p,story] = await Promise.all([getBytes('story-proof/root.json',2048),getBytes(`story-proof/case-${id}.json`,2048),getBytes(`${id}.json`,12000)]);
+    if(h.length>2048 || p.length>2048 || story.length>12000 || hex(await hash(h)) !== anchor) fail();
+    let root, proof, data;
+    try { root=JSON.parse(dec.decode(h)); proof=JSON.parse(dec.decode(p)); } catch (_) { fail(); }
+    if (!same(root,'count,edition,own,root,v') || root.v !== 1 || typeof root.edition !== 'string' || !root.edition || !Number.isSafeInteger(root.count) || root.count < 1 || !same(root.own,'iznosi,navod,prvo,sud,uloga') || Object.values(root.own).some(v=>typeof v!=='string'||!v)) fail();
+    const editionDate = new Date(`${root.edition}T00:00:00Z`);
+    if(!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(root.edition) || root.edition.startsWith('0000-') || !Number.isFinite(editionDate.getTime()) || editionDate.toISOString().slice(0,10)!==root.edition) fail();
+    if(Object.values(root.own).some(v=>!v.replace(/[\p{White_Space}\u001c-\u001f\uFEFF]/gu,''))) fail();
+    const own={iznosi:root.own.iznosi,navod:root.own.navod,prvo:root.own.prvo,sud:root.own.sud,uloga:root.own.uloga};
+    if(JSON.stringify({count:root.count,edition:root.edition,own,root:root.root,v:root.v})!==dec.decode(h)) fail();
+    if (!same(proof,'ordinal,row,siblings') || !Number.isSafeInteger(proof.ordinal) || proof.ordinal < 0 || proof.ordinal >= root.count || !Array.isArray(proof.siblings)) fail();
+    const r=proof.row;
+    if (!same(r,'edition,held,i,k,storySHA256,t') || r.i !== id || r.edition !== root.edition || typeof r.t !== 'string' || !r.t || typeof r.held !== 'boolean' || !Number.isSafeInteger(r.k) || r.k < 1 || hex(await hash(story)) !== r.storySHA256) fail();
+    // Exact scalar canonical object: all keys are literal ASCII and values are typed above.
+    const canonical=JSON.stringify({edition:r.edition,held:r.held,i:r.i,k:r.k,storySHA256:r.storySHA256,t:r.t});
+    if(`{"ordinal":${proof.ordinal},"row":${canonical},"siblings":${JSON.stringify(proof.siblings)}}`!==dec.decode(p)) fail();
+    let digest=await hash(enc.encode('prica-row-v1\0'),enc.encode(canonical)), i=proof.ordinal, n=root.count, pos=0;
+    while(n>1){const sibling=unhex(proof.siblings[pos++]); if(i===n-1 && n%2 && hex(sibling)!==hex(digest)) fail(); digest=await hash(enc.encode('prica-node-v1\0'),...(i%2?[sibling,digest]:[digest,sibling])); i=Math.floor(i/2); n=Math.ceil(n/2);}
+    if(pos!==proof.siblings.length || hex(digest)!==hex(unhex(root.root))) fail();
+    try { data=JSON.parse(dec.decode(story)); } catch (_) { fail(); }
+    if(data?.v!==1 || data.i!==id || data.e!==root.edition || data.t!==r.t || !Array.isArray(data.c) || data.c.length+1!==r.k) fail();
+    return [{v:1,edition:root.edition,own:root.own,cases:[{i:r.i,t:r.t,k:r.k}]},data];
+  }
+
   function start(win) {
     const doc = win.document, $ = (id) => doc.getElementById(id);
     const params = new win.URLSearchParams(win.location.search);
@@ -194,7 +228,17 @@
       let index, data;
       try {
         if (!validId(caseId)) throw new Error('404');
-        [index, data] = await Promise.all([get('index.json'), get(`${caseId}.json`)]);
+        const proofAnchor = doc.querySelector?.('meta[name="dosije-prica-proof"]');
+        if (proofAnchor) {
+          const getBytes = async (name, cap) => {
+            const response = await win.fetch(DIR+name); if (!response.ok) throw new Error(String(response.status));
+            const bytes = new Uint8Array(await response.arrayBuffer()); if (bytes.length>cap) throw new Error('identity'); return bytes;
+          };
+          [index,data] = await directStory(win,getBytes,caseId,proofAnchor.getAttribute('content'));
+        } else {
+          // Only an actual old, unsealed HTML edition takes the unchanged v1 path.
+          [index, data] = await Promise.all([get('index.json'), get(`${caseId}.json`)]);
+        }
         // The directory and story may be cached independently. Only the exact
         // requested case, from this directory edition, can own the reader.
         const matches = Array.isArray(index?.cases) ? index.cases.filter((row) => row?.i === caseId) : [];
@@ -365,5 +409,5 @@
       search();
     }
   }
-  return { validId, day, longDay, days, cards, belgradeDay, storyOfDay, shelves, find, pictureText, wrap, draw, cardHTML, lastHTML, start };
+  return { validId, day, longDay, days, cards, belgradeDay, storyOfDay, shelves, find, pictureText, wrap, draw, cardHTML, lastHTML, directStory, start };
 });

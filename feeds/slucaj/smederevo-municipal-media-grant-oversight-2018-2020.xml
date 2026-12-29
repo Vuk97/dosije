@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/smederevo-municipal-media-grant-oversight-2018-2020.xml</id>
+ <title>Досије: Смедерево: спор око девет милиона динара датих порталу и телевизији</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/smederevo-municipal-media-grant-oversight-2018-2020.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/38572e75</id>
+  <title>Нов догађај у предмету: УНС је објавио да је издавач еПодунавља на новом конкурсу добио око 1,5 милиона динара. УНС наводи да ранији пројекат није остварен.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020?dogadjaj=4" />
+  <summary type="text">Датум: 2020-02-25. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/bc91d42b</id>
+  <title>Нов догађај у предмету: Објављено је да је Привредни суд у Пожаревцу одбио захтев града да ТВ Смедерево врати два милиона динара. Град се жалио на пресуду.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020?dogadjaj=3" />
+  <summary type="text">Датум: 2019-01-25. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/76369742</id>
+  <title>Нов догађај у предмету: Цензоловка је објавила налаз УНС-а да је око 280 од 300 текстова преузето из других медија, од тога око 180 без навођења извора.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020?dogadjaj=2" />
+  <summary type="text">Датум: 2018-04-18. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/1adf1a15</id>
+  <title>Нов догађај у предмету: УНС је објавио да је фирма прво послала само 15 вести и пет видео прилога уместо 300 садржаја. Град јој је дао још десет дана, па тражио додатно објашњење.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020?dogadjaj=1" />
+  <summary type="text">Датум: 2018-04-04. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/d82229f3</id>
+  <title>Нов догађај у предмету: Град и фирма Open View, издавач портала еПодунавље, потписали су уговор о медијском пројекту вредном седам милиона динара.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020?dogadjaj=0" />
+  <summary type="text">Датум: 2017-11-29. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/smederevo-municipal-media-grant-oversight-2018-2020/ca719ce6</id>
+  <title>Стање предмета: Издавач еПодунавља поново је добио градски новац, објављено 25. фебруара 2020. Исход жалбе града у спору са ТВ Смедерево није нађен.</title>
+  <updated>2020-02-25T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/smederevo-municipal-media-grant-oversight-2018-2020" />
+  <summary type="text">Датум: 2020-02-25.</summary>
+ </entry>
+</feed>

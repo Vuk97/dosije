@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-44327.xml</id>
+ <title>Досије: Иван Станојевић</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-44327.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-44327" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/994162cb</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Јужне вести су објавиле да је суђење почело, пошто је Виши суд у Нишу потврдио оптужницу. Свих пет оптужених изјаснило се да нису криви. Тужилаш…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-10-20. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/29a20396</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Председнику општине је укинут кућни притвор.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2025-10-24. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/1a63eefb</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Виши суд у Нишу продужио је председнику општине кућни притвор са електронским надзором за још три месеца. Он је остао на функцији, привремено уд…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2025-09-26. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/4c79537b</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Председнику општине је притвор замењен кућним притвором. Жалба тужилаштва на ту одлуку одбијена је 4. јула.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-06-26. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/812c570f</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Посебно одељење за сузбијање корупције подигло је оптужницу против председника општине и још четворо функционера и службеника.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-05-28. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/ca159e63</id>
+  <title>Догађај у повезаном предмету: Житорађа: суђење председнику општине због размене непокретности: Полиција је ухапсила председника општине Ивана Станојевића и још пет општинских функционера и службеника. МУП је навео сумњу на злоупотребу служ…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zitoradja-municipal-property-exchange-procedure-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-04-01. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/95fa3836</id>
+  <title>Функција или улога: Председник / Општина Житорађа. Именовао: Скупштина општине Житорађа.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44327-ivan-stanojevic" />
+  <summary type="text">Датум: 2024-01-24. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/c3c08704</id>
+  <title>Функција или улога: Председник привременог органа / Општина Житорађа. Именовао: Влада Републике Србије.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44327-ivan-stanojevic" />
+  <summary type="text">Датум: 2023-10-30. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/66813fc4</id>
+  <title>Функција или улога: Председник / Општина Житорађа. Именовао: Скупштина општине Житорађа.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44327-ivan-stanojevic" />
+  <summary type="text">Датум: 2020-08-21. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-44327/20943b9c</id>
+  <title>Нов извор: Имовина и функције: Ivan Stanojević</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/44327-ivan-stanojevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

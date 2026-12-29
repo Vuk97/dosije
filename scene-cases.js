@@ -100,13 +100,34 @@
       (missing?`<p>Још ${missing} наведених референци није доступно као безбедна веза; не рачунају се као проверени извори.</p>`:'')+
       (locator?`<details><summary>Место у извору</summary><p>${escape(locator)}</p><p>Локатор је пренет из записа; сам приказ не потврђује тврдњу.</p></details>`:'');
   }
+  // The dedicated directory may qualify an authored date without changing the shared timeline.
+  // A note is not a typed action or publication role: preserve the recorded date and original row.
+  function authoredDateNote(event) {
+    return typeof event?.dateNote==='string'&&event.dateNote.trim()?event.dateNote:'';
+  }
+  function directoryTimelineGroups(events) {
+    const groups=timelineGroups(events);
+    const qualified=[];
+    for(const key of ['dated','uncertain']) {
+      groups[key]=groups[key].filter(row=>{
+        const e=row.event;
+        if((e.dateKind===undefined||e.dateKind===null||e.dateKind==='')&&authoredDateNote(e)){
+          qualified.push(row);return false;
+        }
+        return true;
+      });
+    }
+    groups.qualifiedDateNotes=qualified.sort((a,b)=>a.index-b.index);
+    return groups;
+  }
   function timelinePreview(groups,sources) {
-    const block=(rows,title,note)=>rows.length?`<h4>${title} (${rows.length})</h4><ol>${rows.slice(0,3).map(({event})=>`<li><small>${escape(date(event.date))}${event.dateKind?` · ${escape(({registration:'РЕГИСТРАЦИЈА',response:'ОДГОВОР','action-plan-acceptance':'ПРИХВАТАЊЕ ПЛАНА',published:'ОБЈАВА',updated:'АЖУРИРАЊЕ',publication:'ОБЈАВА', 'report-month':'МЕСЕЦ ИЗВЕШТАЈА', 'document-update':'АЖУРИРАЊЕ ДОКУМЕНТА',capture:'СНИМАЊЕ',retrieval:'ПРЕУЗИМАЊЕ'})[event.dateKind]||event.dateKind)}`:''}${event.scheduled?' · НАЈАВЉЕНО':''}</small><p>${escape(event.title||event.text||event.summary||'Опис није наведен')}</p>${typeof event.summary==='string'&&event.summary!==event.title?`<p>${escape(event.summary)}</p>`:''}${eventSources(event,sources)}</li>`).join('')}</ol>${rows.length>3?`<p>Приказано 3 од ${rows.length}; преостали записи су у досијеу.</p>`:''}${note?`<p>${note}</p>`:''}`:'';
+    const block=(rows,title,note)=>rows.length?`<h4>${title} (${rows.length})</h4><ol>${rows.slice(0,3).map(({event})=>`<li><small>${escape(date(event.date))}${event.dateKind?` · ${escape(({registration:'РЕГИСТРАЦИЈА',response:'ОДГОВОР','action-plan-acceptance':'ПРИХВАТАЊЕ ПЛАНА',published:'ОБЈАВА',updated:'АЖУРИРАЊЕ',publication:'ОБЈАВА', 'report-month':'МЕСЕЦ ИЗВЕШТАЈА', 'document-update':'АЖУРИРАЊЕ ДОКУМЕНТА',capture:'СНИМАЊЕ',retrieval:'ПРЕУЗИМАЊЕ'})[event.dateKind]||event.dateKind)}`:''}${event.scheduled?' · НАЈАВЉЕНО':''}</small><p>${escape(event.title||event.text||event.summary||'Опис није наведен')}</p>${typeof event.summary==='string'&&event.summary!==event.title?`<p>${escape(event.summary)}</p>`:''}${authoredDateNote(event)?`<p class="cases-file-date-note">Напомена о датуму: ${escape(authoredDateNote(event))}</p>`:''}${eventSources(event,sources)}</li>`).join('')}</ol>${rows.length>3?`<p>Приказано 3 од ${rows.length}; преостали записи су у досијеу.</p>`:''}${note?`<p>${note}</p>`:''}`:'';
     return block(groups.dated,'Најскорији унети записи са пуним датумом','Датум догађаја није датум објаве извора нити потврда исхода.')+
       block(groups.scheduled,'Најављени догађаји','Најава не потврђује да се догађај одржао; укључене су и раније најаве без унетог исхода.')+
       block(groups.uncertain,'Записи без поузданог пуног датума','Непотпуни или неважећи датуми нису хронолошки рангирани; приказан је редослед у запису.')+
       block(groups.sourceDates,'Датуми докумената, не догађаја','Објава, извештај, ажурирање или преузимање документа не датирају догађај који документ описује. Приказан је редослед у запису.')+
-      block(groups.unknownRole,'Записи са неразјашњеном врстом датума','Унета врста датума није препозната. Запис је сачуван, али није коришћен за поређење датума догађаја и стања.');
+      block(groups.unknownRole,'Записи са неразјашњеном врстом датума','Унета врста датума није препозната. Запис је сачуван, али није коришћен за поређење датума догађаја и стања.')+
+      block(groups.qualifiedDateNotes,'Записи са напоменом о датуму','Датум и напомена су пренети из записа, без извођења врсте или датума радње. Приказан је редослед у запису.');
   }
 
   function institutionalStep(item,sources) {
@@ -135,7 +156,7 @@
     if (!Array.isArray(items)) throw new TypeError('Cases scene needs the filtered case list.');
     const cards = items.map((item, index) => {
       const events = Array.isArray(item.events) ? item.events : [];
-      const groups = timelineGroups(events);
+      const groups = directoryTimelineGroups(events);
       const href = `#/slucaj/${encodeURIComponent(String(item.id ?? ''))}`;
       const status = item.status || {};
       const sourceCount = Array.isArray(item.sourceIds) ? item.sourceIds.length : 0;

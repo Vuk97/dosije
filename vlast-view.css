@@ -33,7 +33,7 @@
 .vl-turns { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .8rem; }
 .vl .vl-turns button { border-color: #69877a; border-radius: 20px; color: #eef1df; font-size: .88rem; font-weight: 600; text-align: left; }
 .vl .vl-turns button[aria-pressed="true"] { background: #f1c77f; border-color: #f1c77f; color: #10292a; }
-.vl-turns small { margin-right: .4rem; opacity: .85; font-variant-numeric: tabular-nums; }
+.vl-turns small { font-size: .8rem; margin-right: .4rem; opacity: .85; font-variant-numeric: tabular-nums; }
 .vl-message { min-height: 1.5em; margin: .6rem 0; color: #d6e2d2; }
 .vl-sum { display: flex; flex-wrap: wrap; gap: .4rem .6rem; margin: .5rem 0; padding: 0; list-style: none; }
 .vl-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0; }
@@ -72,7 +72,7 @@
 .vl-bucket h3 { margin: 0 0 .4rem; border: 0; }
 .vl-bucket ul { margin: 0; padding: 0; list-style: none; font-size: .92rem; }
 .vl-bucket li { padding: .35rem 0; border-top: 1px solid #3c5f57; }
-.vl-bucket small, .vl-table small { display: block; color: #c4d4c5; }
+.vl-bucket small, .vl-table small { display: block; color: #c4d4c5; font-size: .8rem; }
 .vl-table { overflow-x: auto; }
 .vl-table table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .vl-table caption { padding: .4rem 0; text-align: left; color: #c4d4c5; }

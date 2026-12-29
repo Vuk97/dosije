@@ -267,21 +267,26 @@
     if(!response.ok)throw immutableFailure('Early split manifest unavailable');
     const raw=await verified(await readStream(response.body,p.splitManifestBytes,0,signal,true),p.splitManifestBytes,p.splitSha256,signal);
     const m=parseRaw(raw);
-    requireSplit(ownKeys(m,['version','revision','sourceSha256','sourceBytes','hasDetails','trailingNewline','rowCount','detailCount','parts'])&&
-      m.version===1&&m.revision===p.revision&&m.sourceSha256===p.splitSourceSha256&&m.sourceBytes===p.splitSourceBytes&&
+    const dictionary=m?.version===3, factored=m?.version===2||dictionary;
+    const fields=['version','revision','sourceSha256','sourceBytes','hasDetails','trailingNewline','rowCount','detailCount','parts'];
+    requireSplit(ownKeys(m,factored?[...fields,'encoding']:fields)&&
+      (m.version===1||m.version===2&&m.encoding==='row-kind-factored-v1'||dictionary&&m.encoding==='row-kind-context-dictionary-v1')&&m.revision===p.revision&&m.sourceSha256===p.splitSourceSha256&&m.sourceBytes===p.splitSourceBytes&&
       typeof m.hasDetails==='boolean'&&typeof m.trailingNewline==='boolean'&&size(m.rowCount,1,150000)&&
       size(m.detailCount,0,m.rowCount)&&(!m.detailCount||m.hasDetails)&&Array.isArray(m.parts)&&
       size(m.parts.length,1,EARLY_SPLIT_KINDS.length),'Invalid early split manifest');
-    let last=-1,rows=0,details=0,packed=0,decoded=0;const seen=new Set();
+    let last=-1,rows=0,details=0,packed=0,decoded=0,canonical=0;const seen=new Set();
     for(const d of m.parts){
       const at=EARLY_SPLIT_KINDS.indexOf(d?.kind);
-      requireSplit(ownKeys(d,['kind','rows','details','rawBytes','rawSha256','gzipBytes','gzipSha256'])&&at>last&&
+      const keys=['kind','rows','details','rawBytes','rawSha256','gzipBytes','gzipSha256'];
+      requireSplit(ownKeys(d,factored?[...keys,'canonicalRawBytes','canonicalRawSha256']:keys)&&at>last&&
         size(d.rows,1,m.rowCount)&&size(d.details,0,d.rows)&&size(d.rawBytes,1,MAX_BYTES)&&
-        size(d.gzipBytes,20,EARLY_SPLIT_BUDGET)&&hex(d.rawSha256)&&hex(d.gzipSha256)&&!seen.has(d.gzipSha256),
+        size(d.gzipBytes,20,EARLY_SPLIT_BUDGET)&&hex(d.rawSha256)&&hex(d.gzipSha256)&&!seen.has(d.gzipSha256)&&
+        (!factored||size(d.canonicalRawBytes,1,MAX_BYTES)&&hex(d.canonicalRawSha256)),
         'Invalid early split member descriptor');
       last=at;seen.add(d.gzipSha256);rows+=d.rows;details+=d.details;packed+=d.gzipBytes;decoded+=d.rawBytes;
+      if(factored)canonical+=d.canonicalRawBytes;
     }
-    requireSplit(rows===m.rowCount&&details===m.detailCount&&packed===p.splitGzipBytes&&decoded===p.splitRawBytes,
+    requireSplit(rows===m.rowCount&&details===m.detailCount&&packed===p.splitGzipBytes&&decoded===p.splitRawBytes&&(!factored||canonical<=12010000),
       'Early split aggregate inventory differs');
     // Admission is complete before any shard request. Failed required members
     // reject atomically; there is no partial-result or raw-index retry.
@@ -291,13 +296,50 @@
     if(m.hasDetails)combined.details={};
     for(let i=0;i<selected.length;i++){
       cancelled(signal);const d=selected[i],v=parseRaw(loaded[i]);
-      requireSplit(ownKeys(v,m.hasDetails?['version','revision','rows','details']:['version','revision','rows'])&&
-        v.version===1&&v.revision===p.revision&&Array.isArray(v.rows)&&v.rows.length===d.rows&&
-        v.rows.every(r=>Array.isArray(r)&&r.length===5&&r[0]===d.kind)&&
+      const shardFields=['version','revision','rows',...(dictionary?['kind','contexts']:[]),...(m.hasDetails?['details']:[])];
+      requireSplit(ownKeys(v,shardFields)&&
+        v.version===m.version&&v.revision===p.revision&&(!dictionary||v.kind===d.kind)&&Array.isArray(v.rows)&&v.rows.length===d.rows&&
+        v.rows.every(r=>Array.isArray(r)&&(factored?r.length===4:r.length===5&&r[0]===d.kind))&&
         (!m.hasDetails||v.details&&typeof v.details==='object'&&!Array.isArray(v.details)&&Object.keys(v.details).length===d.details&&
           Object.keys(v.details).every(k=>k.startsWith(d.kind+':'))),'Early split shard scope differs');
-      combined.rows.push(...v.rows);
-      for(const [key,value] of Object.entries(v.details||{})){
+      let shard=v;
+      if(factored){
+        let previous='',nextContext=0;const ids=new Set(),usedContexts=new Set();
+        requireSplit(!dictionary||Array.isArray(v.contexts)&&size(v.contexts.length,1,d.rows)&&
+          v.contexts.every(x=>typeof x==='string')&&new Set(v.contexts).size===v.contexts.length,'Invalid literal context dictionary');
+        const encoder=new TextEncoder();
+        // A compact dictionary can otherwise expand the same long string many
+        // times before verified() sees the declared canonical byte cap.
+        const contextBytes=dictionary?v.contexts.map(x=>encoder.encode(JSON.stringify(x)).length):[];
+        let canonicalBytes=dictionary?encoder.encode(JSON.stringify({version:1,revision:p.revision,rows:[],...(m.hasDetails?{details:v.details}:{})})).length:0;
+        requireSplit(!dictionary||canonicalBytes<=d.canonicalRawBytes,'Expanded literal context exceeds canonical byte pin');
+        const rows=v.rows.map((r,i)=>{
+          requireSplit(typeof r[0]==='string'&&r[0]&&previous<r[0]&&!ids.has(r[0]),'Invalid factored row identity or order');
+          previous=r[0];ids.add(r[0]);
+          if(!dictionary)return [d.kind,...r];
+          const index=r[2];
+          requireSplit(size(index,0,v.contexts.length-1),'Invalid literal context index');
+          if(!usedContexts.has(index)){
+            requireSplit(index===nextContext++,'Invalid literal context first-use order');
+            usedContexts.add(index);
+          }
+          requireSplit(typeof r[1]==='string'&&(r[3]===0||r[3]===1),'Invalid literal context row fields');
+          // Subtract the four-byte null placeholder and add the exact
+          // JSON-escaped UTF-8 context length before expanded serialization.
+          canonicalBytes+=(i?1:0)+encoder.encode(JSON.stringify([d.kind,r[0],r[1],null,r[3]])).length-4+contextBytes[index];
+          requireSplit(canonicalBytes<=d.canonicalRawBytes,'Expanded literal context exceeds canonical byte pin');
+          return [d.kind,r[0],r[1],v.contexts[index],r[3]];
+        });
+        requireSplit(!dictionary||nextContext===v.contexts.length,'Unused literal context dictionary entry');
+        requireSplit(!dictionary||canonicalBytes===d.canonicalRawBytes,'Expanded literal context canonical byte pin differs');
+        requireSplit(!m.hasDetails||Object.keys(v.details).every(k=>ids.has(k.slice(d.kind.length+1))),'Unmatched factored shard detail');
+        const exact=new TextEncoder().encode(JSON.stringify(v));
+        await verified(exact,d.rawBytes,d.rawSha256,signal);
+        shard={version:1,revision:p.revision,rows,...(m.hasDetails?{details:v.details}:{})};
+        await verified(new TextEncoder().encode(JSON.stringify(shard)),d.canonicalRawBytes,d.canonicalRawSha256,signal);
+      }
+      combined.rows.push(...shard.rows);
+      for(const [key,value] of Object.entries(shard.details||{})){
         requireSplit(!Object.hasOwn(combined.details,key),'Duplicate early split detail');
         combined.details[key]=value;
       }

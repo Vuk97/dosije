@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml</id>
  <title>Досије: Синиша Мали</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/sinisa-mali.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/sinisa-mali" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/e69b0086</id>
+  <title>Догађај у повезаном предмету: 24 стана у Бугарској: Више јавно тужилаштво у Београду навело је да је 2017. разматрало извештај о имовини Малог и да није нашло доказе за кривично дело из своје надлежности. Део па…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/24-stana?dogadjaj=7" />
+  <summary type="text">Датум: 2021-10-08. Извор: Новости.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/904cbe30</id>
   <title>Догађај у повезаном предмету: Смена власти 2026: од оставке председника до формирања нове Владе: После консултација са посланичким групама Чупић је предложио посланика Студентске листе Дејана Шошкића за мандатара. Предлог је предала Студен…</title>
@@ -351,12 +358,5 @@
   <updated>2026-11-21T00:00:00Z</updated>
   <link rel="alternate" href="https://una.rs/biznis/ekonomija/drzava-pocela-prevremeni-otkup-obveznica-postanska-stedionica-najavila-jacanje-likvidnosti" />
   <summary type="text">Датум: 2026-11-21. Извор: una-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/sinisa-mali/8ac5c381</id>
-  <title>Чланак у архиви: "Fič" potvrdio kreditni rejting Srbije BB+ sa pozitivnim izgledima</title>
-  <updated>2026-11-21T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.alo.rs/biz/novac/17064459/fic-potvrdio-kreditni-rejting-srbije-bb-sa-pozitivnim-izgledima.html" />
-  <summary type="text">Датум: 2026-11-21. Извор: alo-newsroom.</summary>
  </entry>
 </feed>

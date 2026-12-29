@@ -3,12 +3,19 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/rodoljub-roncevic.xml</id>
  <title>Досије: Родољуб Рончевић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/rodoljub-roncevic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/rodoljub-roncevic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/57fca647</id>
+  <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: Осумњичени управник је на саслушању искористио право да ћути и није изнео одбрану, објавио је Б92.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-09. Извор: Б92.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/93714d2f</id>
   <title>Нов извор: Управнику Забеле Родољубу Рончевићу продужен притвор</title>
@@ -20,7 +27,7 @@
   <id>tag:vuk97.github.io,2026:dosije/osoba/rodoljub-roncevic/67e249cb</id>
   <title>Догађај у повезаном предмету: КПЗ Забела: управник у притвору због сумње на мито у вези са гласањем: N1 је, према Данасу, објавио да је притвор продужен до 30 дана. Дан одлуке није наведен.</title>
   <updated>2026-12-22T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=3" />
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zabela-prison-warden-voting-bribery-2026?dogadjaj=4" />
   <summary type="text">Датум: 2026-12-08. Извор: N1, према Данасу.</summary>
  </entry>
  <entry>

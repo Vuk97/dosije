@@ -164,7 +164,9 @@
   const VOTING_PAGE = {text: 'Како се гласа 27. децембра', href: 'izbori-27.html'};
   function withoutCandidates(name, data) {
     const trim = (role) => String(role || '').split(';').map((x) => x.trim()).filter((x) => x && !CANDIDACY.test(x)).join('; ');
-    if (name === 'osnova.json') return Object.assign({}, data, {c: data.c.filter((row) => !VOTE_CASE.test(row[1])), e: data.e.map((row) => (CANDIDACY.test(row[3]) ? Object.assign([...row], {3: trim(row[3]) || 'Јавна личност'}) : row))});
+    const entities = (rows) => rows.map((row) => (CANDIDACY.test(row[3]) ? Object.assign([...row], {3: trim(row[3]) || 'Јавна личност'}) : row));
+    if (name === 'osnova.json' && data.v === 1) return Object.assign({}, data, {c: data.c.filter((row) => !VOTE_CASE.test(row[1])), e: entities(data.e)});
+    if (name === 'upiti.json') return Object.assign({}, data, {e: entities(data.e)});
     const pool = (s) => Object.fromEntries(Object.entries(s || {}).filter(([, row]) => !/кандида|kandida/i.test(`${row[0]} ${row[3]}`)));
     if (name === 'profili.json') return Object.assign({}, data, {s: pool(data.s), e: Object.fromEntries(Object.entries(data.e).map(([id, rows]) => [id, rows.filter((e) => !CANDIDACY.test(e[1]))]))});
     if (/^predmeti-/.test(name)) return Object.assign({}, data, {s: pool(data.s), c: Object.fromEntries(Object.entries(data.c).map(([id, body]) => [id, Object.assign({}, body, {ev: body.ev.filter((e) => String(e[0]) < '20260927' || !CANDIDACY.test(e[1])), ul: body.ul.map((r) => (CANDIDACY.test(r) ? trim(r) || 'Јавна личност' : r)), sum: String(body.sum || '').split(/(?<=[.!?])\s+/).filter((x) => !CANDIDACY.test(x)).join(' ')})]))});
@@ -175,30 +177,145 @@
     if (!options.silent) return oneEngine(options);
     const seen = new Map(), load = (name) => { if (!seen.has(name)) seen.set(name, Promise.resolve().then(() => options.load(name)).catch((error) => { seen.delete(name); throw error; })); return seen.get(name); };
     const open = oneEngine(Object.assign({}, options, {load, silent: null}));
-    const quiet = oneEngine(Object.assign({}, options, {load: (name) => load(name).then((data) => withoutCandidates(name, data)), silent: null, quiet: true}));
+    const quiet = oneEngine(Object.assign({}, options, {load, silent: null, quiet: true}));
     let now = quiet;
     const pickOne = async () => { now = (await options.silent()) ? quiet : open; return now; };
-    return Object.assign({}, open, {init: async () => { await Promise.all([open.init(), quiet.init()]); await pickOne(); return now.info(); },
-      ask: async (question, picks) => (await pickOne()).ask(question, picks), follow: async (question, prev) => (await pickOne()).follow(question, prev), suggest: (...args) => now.suggest(...args), info: () => now.info()});
+    return Object.assign({}, open, {bootstrap: async () => { await Promise.all([open.bootstrap(), quiet.bootstrap()]); await pickOne(); },
+      init: async () => { await Promise.all([open.init(), quiet.init()]); await pickOne(); return now.info(); },
+      ask: async (question, picks) => (await pickOne()).ask(question, picks), follow: async (question, prev) => (await pickOne()).follow(question, prev), suggest: (...args) => now.suggest(...args),
+      suggestAsync: async (...args) => (await pickOne()).suggestAsync(...args), info: () => now.info()});
+  }
+  const isDigest = (value) => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
+  const compareKeys = (a, b) => {
+    const x = [...a], y = [...b];
+    for (let i = 0; i < Math.min(x.length, y.length); i++) {
+      const diff = x[i].codePointAt(0) - y[i].codePointAt(0);
+      if (diff) return diff;
+    }
+    return x.length - y.length;
+  };
+  function canonical(value) {
+    if (value === null || typeof value === 'boolean' || typeof value === 'string') return JSON.stringify(value);
+    if (typeof value === 'number' && Number.isSafeInteger(value)) return JSON.stringify(value);
+    if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
+    if (value && typeof value === 'object') return '{' + Object.keys(value).sort(compareKeys).map((k) => JSON.stringify(k) + ':' + canonical(value[k])).join(',') + '}';
+    throw new Error('Непознат облик индекса');
+  }
+  async function contentDigest(value) {
+    const raw = canonical(value);
+    if (typeof module === 'object' && module.exports) return require('node:crypto').createHash('sha256').update(raw, 'utf8').digest('hex');
+    if (!globalThis.crypto?.subtle || typeof TextEncoder !== 'function') throw new Error('Провера индекса није доступна');
+    return Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw))), (b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  const validDay = (x) => x === 0 || typeof x === 'string';
+  function validCaseRow(row, entityCount) {
+    return Array.isArray(row) && row.length === 12 && typeof row[0] === 'string' && !!row[0] &&
+      typeof row[1] === 'string' && !!row[1] && [2, 3, 4, 6, 10].every((i) => typeof row[i] === 'string') && validDay(row[5]) &&
+      Array.isArray(row[7]) && row[7].every((e) => Array.isArray(e) && e.length === 2 && validDay(e[0]) && [0, 1].includes(e[1])) &&
+      Array.isArray(row[8]) && new Set(row[8]).size === row[8].length && row[8].every((i) => Number.isSafeInteger(i) && i >= 0 && i < entityCount) &&
+      Array.isArray(row[9]) && row[9].every((v) => typeof v === 'string') && Number.isSafeInteger(row[11]) && row[11] >= 0;
   }
   function oneEngine(options) {
     const fetchJson = options.load;
-    const cache = new Map();
+    const cache = new Map(), expectedDigests = new Map();
+    const pin = (name, digest) => {
+      if (!isDigest(digest) || expectedDigests.has(name) && expectedDigests.get(name) !== digest) throw new Error('Непознат облик индекса');
+      expectedDigests.set(name, digest);
+    };
     const load = (name) => {
-      if (!cache.has(name)) cache.set(name, Promise.resolve().then(() => fetchJson(name)).catch((error) => { cache.delete(name); throw error; }));
+      if (!cache.has(name)) cache.set(name, Promise.resolve().then(() => fetchJson(name)).then(async (raw) => {
+        if (expectedDigests.has(name) && await contentDigest(raw) !== expectedDigests.get(name)) throw new Error('Део индекса не одговара издању');
+        if (caseFiles && /^predmeti-[0-9]+\.json$/.test(name)) {
+          const n = +name.slice(9, -5), ids = detailRosters.get(n);
+          if (!raw || raw.n !== n || !ids || !raw.c || Object.keys(raw.c).length !== ids.size || Object.keys(raw.c).some((id) => !ids.has(id))) throw new Error('Предмет није учитан');
+        }
+        if (name === 'mesta.json') {
+          if (caseFiles) { if (raw?.v !== 2) throw new Error('Непознат облик индекса места'); return readPlaces(raw); }
+          if (raw?.v === 2) throw new Error('Непознат облик индекса места');
+        }
+        return options.quiet ? withoutCandidates(name, raw) : raw;
+      }).catch((error) => { cache.delete(name); throw error; }));
       return cache.get(name);
     };
-    let D = null;            // osnova.json
+    async function readPlaces(manifest) {
+      if (Object.keys(manifest).sort().join(',') !== 'parts,places,refs,root,v' ||
+          !['parts', 'places', 'refs'].every((k) => Number.isSafeInteger(manifest[k]) && manifest[k] >= 0) ||
+          manifest.parts > manifest.refs || manifest.places > manifest.refs ||
+          (!!manifest.parts !== !!manifest.refs) || (!!manifest.places !== !!manifest.refs) || (manifest.parts ? !isDigest(manifest.root) : manifest.root !== null)) throw new Error('Непознат облик индекса места');
+      const out = new Map(); let count = 0, next = manifest.root;
+      for (let n = 0; n < manifest.parts; n++) {
+        const name = `mesta-${n}.json`; pin(name, next);
+        const part = await load(name);
+        if (!part || part.n !== n || Object.keys(part).sort().join(',') !== 'n,next,rows' || !Array.isArray(part.rows) || !part.rows.length || (n + 1 < manifest.parts ? !isDigest(part.next) : part.next !== null)) throw new Error('Непознат облик индекса места');
+        next = part.next;
+        for (const row of part.rows) {
+          if (!Array.isArray(row) || row.length !== 3 || typeof row[0] !== 'string' || !row[0] || ![0, 1].includes(row[1]) || typeof row[2] !== 'string' || !caseFiles.has(row[2])) throw new Error('Непознат облик индекса места');
+          const [name, role, id] = row;
+          if (!out.has(name)) out.set(name, {lists: [[], []], seen: new Set()});
+          const group = out.get(name);
+          if (group.seen.has(id)) throw new Error('Дупли запис у индексу места');
+          group.seen.add(id); group.lists[role].push(id);
+          if (++count > manifest.refs) throw new Error('Непознат облик индекса места');
+        }
+      }
+      if (count !== manifest.refs || out.size !== manifest.places) throw new Error('Непознат облик индекса места');
+      return Object.fromEntries([...out].map(([name, {lists}]) => [name, options.quiet ? lists.map((ids) => ids.filter((id) => visibleCaseIds.has(id))) : lists]));
+    }
+    let D = null, opening = null; // complete lazy query index
+    let caseFiles = null, detailRosters = null, visibleCaseIds = null; // raw exact cases/shards, null for legacy v1
     let entities = [];       // {id,name,kind,role,n:[words],aliases:[[words]]}
     let caseList = [];
     let offices = [];
     let given = new Set(), firstNames = given, placeWords = new Set(), surnames = new Set();
     const base = options.site || 'index.html';
 
+    async function bootstrap() {
+      const header = await load('osnova.json');
+      if (!header || ![1, 2].includes(header.v)) throw new Error('Непознат облик индекса');
+      if (header.v === 2) {
+        if (Object.keys(header).sort().join(',') !== 'edition,querySHA256,snapshot,v') throw new Error('Непознат облик индекса');
+        pin('upiti.json', header.querySHA256);
+      }
+      return header;
+    }
     async function init() {
       if (D) return D;
-      const data = await load('osnova.json');
-      if (!data || data.v !== 1) throw new Error('Непознат облик индекса');
+      if (!opening) opening = initialize().catch((error) => { opening = null; throw error; });
+      return opening;
+    }
+    async function initialize() {
+      const header = await bootstrap();
+      let data = header, routes = null, rosters = null;
+      if (header.v === 2) {
+        const index = await load('upiti.json');
+        if (!index || index.v !== 1 || index.edition !== header.edition || index.snapshot !== header.snapshot || !Array.isArray(index.e) ||
+            !['catalogs', 'caseCount', 'detailShards'].every((k) => Number.isSafeInteger(index[k]) && index[k] >= 0) ||
+            index.catalogs > index.caseCount || index.detailShards > index.caseCount ||
+            (!!index.catalogs !== !!index.caseCount) || (!!index.detailShards !== !!index.caseCount) || (index.catalogs ? !isDigest(index.catalogRoot) : index.catalogRoot !== null) || !isDigest(index.placesSHA256)) throw new Error('Непознат облик индекса');
+        const rows = []; let rawCount = 0, next = index.catalogRoot; routes = new Map(); rosters = new Map();
+        pin('mesta.json', index.placesSHA256);
+        for (let n = 0; n < index.catalogs; n++) {
+          const name = `case-catalog-${n}.json`; pin(name, next);
+          const part = await load(name);
+          if (!part || part.n !== n || Object.keys(part).sort().join(',') !== 'n,next,rows' ||
+              !Array.isArray(part.rows) || !part.rows.length || (n + 1 < index.catalogs ? !isDigest(part.next) : part.next !== null)) throw new Error('Непознат облик индекса');
+          next = part.next; rawCount += part.rows.length;
+          if (rawCount > index.caseCount) throw new Error('Непознат облик индекса');
+          for (const item of part.rows) {
+            if (!Array.isArray(item) || item.length !== 3 || !validCaseRow(item[0], index.e.length) || routes.has(item[0][0]) || !Number.isSafeInteger(item[1]) || item[1] < 0 || item[1] >= index.detailShards || !isDigest(item[2])) throw new Error('Непознат облик индекса');
+            const [row, n, digest] = item;
+            pin(`predmeti-${n}.json`, digest);
+            routes.set(row[0], n);
+            if (!rosters.has(n)) rosters.set(n, new Set());
+            rosters.get(n).add(row[0]);
+            if (!options.quiet || !VOTE_CASE.test(row[1])) rows.push(row);
+          }
+        }
+        if (rawCount !== index.caseCount || rosters.size !== index.detailShards) throw new Error('Непознат облик индекса');
+        const {catalogs, caseCount, detailShards, catalogRoot, placesSHA256, ...rest} = index;
+        data = {...rest, c: rows};
+      }
+      caseFiles = routes; detailRosters = rosters; visibleCaseIds = new Set(data.c.map((row) => row[0]));
       entities = data.e.map((row, i) => {
         const [id, name, kind, role, aliases] = row;
         const legal = /(^|\s)(д\.?\s?о\.?\s?о\.?|а\.?\s?д\.?|ј\.?\s?п\.?|a\.?\s?d\.?|d\.?\s?o\.?\s?o\.?)(?=[\s,]|$)/i;
@@ -1055,7 +1172,7 @@
     }
 
     // ---------- cases and events ----------
-    const caseFile = async (c) => { const g = await load(`predmeti-${caseGroup(c.id)}.json`); g.c[c.id].ul.forEach((role, i) => { c.people[i][1] = role; }); return {body: g.c[c.id], s: g.s}; };
+    const caseFile = async (c) => { const n = caseFiles ? caseFiles.get(c.id) : caseGroup(c.id); if (!Number.isSafeInteger(n)) throw new Error('Предмет није учитан'); const g = await load(`predmeti-${n}.json`); if (caseFiles && (!g || g.n !== n || !Object.prototype.hasOwnProperty.call(g.c || {}, c.id))) throw new Error('Предмет није учитан'); g.c[c.id].ul.forEach((role, i) => { c.people[i][1] = role; }); return {body: g.c[c.id], s: g.s}; };
     function caseGroup(id) { let n = 0; [...id].forEach((ch, i) => { n += ch.codePointAt(0) * (i + 7); }); return n % D.groups[0]; }
     function eventRecord(e, c, pool) {
       const [date, text, ids, scheduled, level, , pos] = e;
@@ -1983,7 +2100,7 @@
       'Како су повезани Горан Весић и Томислав Момировић?', 'У којим предметима се појављује Братислав Гашић?', 'Колико новца за медије је дао Ниш 2021?', 'Колика је била излазност у Новом Саду?',
       'Колико предмета нема исход?', 'Ко је био градоначелник Београда у марту 2015?', 'Да ли је Предраг Колувија осуђен?', 'Шта се десило у предмету Јовањица 2024?', 'Ко је био директор БИА 2021?', 'Колико предмета је из 2024?',
     ];
-    /* Suggestions use only the first index file, so they work while typing. */
+    /* Suggestions use the lazy query index, never the detail shards. */
     function suggest(text, limit = 7) {
       if (!D) return [];
       const list = words(text), out = [];
@@ -2003,7 +2120,7 @@
       for (const {c} of hits.slice(0, 3)) add(`Докле је стигао предмет „${c.title}"?`);
       return out;
     }
-    return {init, ask, suggest, EXAMPLES, info: () => D, follow: async (question, prev) => { await init(); if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers); const nearest = options.nearest || NEAREST; if (nearest && !near) { try { near = (await nearest())(helpers); } catch (_) { /* the older rule below still works */ } } return (near && await near.carry(question, prev).catch(() => '')) || kinds.follow(question, prev); }};
+    return {bootstrap, init, ask, suggest, suggestAsync: async (text, limit) => { if (!words(text).length) return []; await init(); return suggest(text, limit); }, EXAMPLES, info: () => D, follow: async (question, prev) => { await init(); if (!kinds) kinds = (await (options.kinds || KINDS)())(helpers); const nearest = options.nearest || NEAREST; if (nearest && !near) { try { near = (await nearest())(helpers); } catch (_) { /* the older rule below still works */ } } return (near && await near.carry(question, prev).catch(() => '')) || kinds.follow(question, prev); }};
   }
 
   return {createEngine, words, forms, same, sameWord, typo, foldWord, showDate, LEVELS};

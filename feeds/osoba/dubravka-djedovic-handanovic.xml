@@ -3,12 +3,75 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/dubravka-djedovic-handanovic.xml</id>
  <title>Досије: Дубравка Ђедовић Хандановић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-22T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dubravka-djedovic-handanovic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dubravka-djedovic-handanovic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/555bf76f</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Објављено је да директор Душан Живковић и члан Надзорног одбора Дејан Остојић нису доставили извештаје о имовини. Агенција је то…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-21. Извор: Нова економија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/a7ac12dc</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Форбс Србија је објавио да је уредба током 2026. измењена тако да ограничење накнада у надзорним одборима више не важи за ЕПС. ЕП…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-18. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/e7dba8b7</id>
+  <title>Догађај у повезаном предмету: НИС: америчке дозволе и продаја руског удела компанији MOL: Руски амбасадор Александар Боцан-Харченко рекао је да Русија са разговорима о НИС-у чека нову Владу Србије.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-mol-operating-negotiation-transfer-licenses-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-17. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/90282c53</id>
+  <title>Догађај у повезаном предмету: НИС: америчке дозволе и продаја руског удела компанији MOL: Објављено је да је MOL-у дозвола за преговоре продужена до 15. јануара 2027, до када је продужена и дозвола за рад НИС-а.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-mol-operating-negotiation-transfer-licenses-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-12. Извор: Вечерње новости.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/873af84f</id>
+  <title>Догађај у повезаном предмету: НИС: америчке дозволе и продаја руског удела компанији MOL: Стратешки директор MOL-а Ђерђ Бача рекао је да су преговори са државом Србијом и руским продавцем завршени и да се чекају америчка одобрења.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-mol-operating-negotiation-transfer-licenses-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-10. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/0a774525</id>
+  <title>Догађај у повезаном предмету: НИС: америчке дозволе и продаја руског удела компанији MOL: MOL је објавио да има дозволу за припремне радње до 28. фебруара 2027. Завршетак продаје тражи посебно одобрење.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-mol-operating-negotiation-transfer-licenses-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-05. Извор: Бета.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/88fabcdc</id>
+  <title>Догађај у повезаном предмету: НИС: америчке дозволе и продаја руског удела компанији MOL: Министарка Дубравка Ђедовић Хандановић објавила је да је НИС-у дозвола за рад продужена до 30. октобра. Истог дана је MOL добио дозволу за наставак п…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-mol-operating-negotiation-transfer-licenses-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-09-30. Извор: Влада Републике Србије.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/bb885fc8</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Министарка Дубравка Ђедовић представила је седам чланова новог Надзорног одбора, међу њима троје стручњака из Норвешке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2023-06-08. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/57f304b0</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Надзорни одбор ЕПС-а изменио је оснивачки акт и статут. Транспарентност Србија упозорила је да директор и чланови одбора више нећ…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-04-04. Извор: Транспарентност Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/c7609790</id>
   <title>Нов извор: Одлука о избору Владе, 2. мај 2024.</title>
@@ -295,68 +358,5 @@
   <updated>2026-01-22T00:00:00Z</updated>
   <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-ulazi-li-adnoc-u-nis-zbog-petrohemije-postaje-li-nezeljeno-siroce-odjednom-pozeljno/" />
   <summary type="text">Датум: 2026-01-22. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/a29c639d</id>
-  <title>Чланак у архиви: CINS Info kviz #108 - 16.1.2026.</title>
-  <updated>2026-01-15T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/cins-info-kviz-108-16-1-2026/" />
-  <summary type="text">Датум: 2026-01-15. Извор: cins-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/299559d6</id>
-  <title>Чланак у архиви: Tvrdnje Ministarstva o 51 mestu bez alternativnih pumpi NIS-u se ne poklapaju sa stanjem na terenu juga Srbije</title>
-  <updated>2025-12-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.juznevesti.com/drustvo/tvrdnje-ministarstva-o-51-mestu-bez-alternativnih-pumpi-nis-u-se-ne-poklapaju-sa-stanjem-na-terenu-juga-srbije/" />
-  <summary type="text">Датум: 2025-12-13. Извор: juzne-vesti-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/2a4eac11</id>
-  <title>Чланак у архиви: ISTRAŽUJEMO Kvazi liberalizacija na Bajatovićev način: Da li je osnivanje Gas infrastrukture u skladu sa propisima i šta Rusi imaju sa tim</title>
-  <updated>2025-12-09T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-kvazi-liberalizacija-na-bajatovicev-nacin-da-li-je-osnivanje-gas-infrastrukture-u-skladu-sa-propisima-i-sta-rusi-imaju-sa-tim/" />
-  <summary type="text">Датум: 2025-12-09. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/7fc14129</id>
-  <title>Чланак у архиви: Srbijagas osnovao novo zavisno preduzeće Gas infrastruktura - Bez Cenzure</title>
-  <updated>2025-12-05T00:00:00Z</updated>
-  <link rel="alternate" href="https://bezcenzure.rs/vesti/ekonomija/srbijagas-osnovao-novo-zavisno-preduzece-gas-infrastruktura" />
-  <summary type="text">Датум: 2025-12-05. Извор: bezcenzure-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/b3c4c698</id>
-  <title>Чланак у архиви: Niški poslanici ministarki rudarstva: Donesite odluku o zabrani istraživanja i iskopavanja u Studeni</title>
-  <updated>2025-12-03T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.juznevesti.com/politika/niski-poslanici-ministarki-rudarstva-donesite-odluku-o-zabrani-istrazivanja-i-iskopavanja-u-studeni/" />
-  <summary type="text">Датум: 2025-12-03. Извор: juzne-vesti-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/7cd17e8f</id>
-  <title>Чланак у архиви: Niška opozicija podnosi zahtev za zabranu iskopavanja i istražne radnje u oblasti Studene</title>
-  <updated>2025-12-02T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.juznevesti.com/drustvo/opozicija-zahteva-zabranu-iskopavanja-i-istrazne-radnje-u-oblasti-studene/" />
-  <summary type="text">Датум: 2025-12-02. Извор: juzne-vesti-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/72469728</id>
-  <title>Чланак у архиви: Savić: Na jugu Srbije 5.000 ljudi ostalo bez posla, dovođenje investitora bilo neselektivno i koruptivno</title>
-  <updated>2025-11-15T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/426827/savic-na-jugu-srbije-5000-ljudi-ostalo-bez-posla-dovodjenje-investitora-bilo-neselektivno-i-koruptivno" />
-  <summary type="text">Датум: 2025-11-15. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/bdfd21cd</id>
-  <title>Чланак у архиви: ISTRAŽUJEMO Neizvesna izgradnja prioritetnih energetskih projekata: Cena raste, a radovi stoje</title>
-  <updated>2025-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/biznis/istrazujemo-neizvesna-izgradnja-prioritetnih-energetskih-projekata-cena-raste-a-radovi-stoje/" />
-  <summary type="text">Датум: 2025-10-27. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/osoba/dubravka-djedovic-handanovic/f8634052</id>
-  <title>Чланак у архиви: Programeri i dalje među najplaćenijim delatnostima: Prosečna plata premašila 300.000 dinara</title>
-  <updated>2025-09-29T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/422333/programeri-i-dalje-medju-najplacenijim-delatnostima-prosecna-plata-premasila-300000-dinara" />
-  <summary type="text">Датум: 2025-09-29. Извор: 021-newsroom.</summary>
  </entry>
 </feed>

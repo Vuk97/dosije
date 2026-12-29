@@ -1,19 +1,19 @@
 {
- "baseSha": "6beb1ba0fe3ab43e6d898d609c49b42be47aab17",
+ "baseSha": "95e9fc9035f60a8da47f61799ffd8c19177edc49",
  "brojevi": {
-  "akteri": 375,
-  "izvori": 734,
-  "predmeti": 179,
+  "akteri": 379,
+  "izvori": 862,
+  "predmeti": 201,
   "signali": 34,
-  "tackePredmeta": 782,
+  "tackePredmeta": 927,
   "veze": 153
  },
  "fajlovi": {
   "akteri.jsonl": {
-   "bajtova": 57199,
+   "bajtova": 58991,
    "opis": "Актери који се јављају у предметима или у везама са извором.",
-   "redova": 375,
-   "sha256": "161bb8d6cd2cb67d1055a6c907721d5b543d5e7b5f1739bb62a91186a0a2435a"
+   "redova": 379,
+   "sha256": "00eb357243b0ee5025c154a23c1dc479911ba99fc361cb665c1b5f2c5b807e28"
   },
   "arhiva-meta.json": {
    "bajtova": 188,
@@ -22,22 +22,22 @@
    "sha256": "8211983c2ea7d07c8a52b4f52db98c41f331949ac5624018e4e5945062715d6a"
   },
   "dogadjaji-predmeta.jsonl": {
-   "bajtova": 323991,
+   "bajtova": 385179,
    "opis": "Датиране тачке предмета, са описом редакције и изворима.",
-   "redova": 782,
-   "sha256": "d824d9eed0032f9e98054ca62826424f87b498aff471d690ac4808c4308f76cb"
+   "redova": 927,
+   "sha256": "5738c8ae3e8675b906ef3578d02dfc78685fc5815f686bbfccb39bea6e1b5a21"
   },
   "izvori.jsonl": {
-   "bajtova": 228585,
+   "bajtova": 275990,
    "opis": "Извори на које се позивају предмети и везе: наслов, издавач, датум, линк.",
-   "redova": 734,
-   "sha256": "b2c6807ffea9cb687f024aa67013b10552cde9b7075954d63f9c2a170eef5e8e"
+   "redova": 862,
+   "sha256": "28af71c97b742c9e1790ebadb075ebe9965b53fcfac7b3e70fe5ca31e783a244"
   },
   "predmeti.jsonl": {
-   "bajtova": 100750,
+   "bajtova": 116166,
    "opis": "Предмети: назив, статус, област и распон датираних тачака.",
-   "redova": 179,
-   "sha256": "0bf3f1e22ce5087d5d199674b70071d416b45362653130224f27d8d9df172241"
+   "redova": 201,
+   "sha256": "bee6d1100f67074509dc7713be315a0eee4824e8b13e0633d78f7b902b4f809c"
   },
   "sema.json": {
    "bajtova": 5088,
@@ -52,10 +52,10 @@
    "sha256": "ef8764d12421a98c4d7214d34ef8880e3b7f28cc522b73773b864126bfdc28b7"
   },
   "ucesnici.jsonl": {
-   "bajtova": 93665,
+   "bajtova": 98655,
    "opis": "Учесници предмета и њихова улога у предмету.",
-   "redova": 497,
-   "sha256": "a079f548b98adb0d2707c505f688c980e15a0590f2f52093719aee33f26a62a3"
+   "redova": 522,
+   "sha256": "ac6247166a62e72bce2b7bc4515b45d6e908b68bbd47e54fb75cc74aa2cf3f2e"
   },
   "veze.jsonl": {
    "bajtova": 36627,
@@ -64,7 +64,7 @@
    "sha256": "042f16d4af88fbeba8187257348a3c4418084a6e83a7e293f7c73abef656da71"
   }
  },
- "izdanje": "6beb1ba0",
+ "izdanje": "95e9fc90",
  "licenca": "CC BY 4.0 за изведене метаподатке; наслови и линкови остају власништво издавача.",
  "prethodnoIzdanje": null
 }

@@ -86,7 +86,7 @@
     },
     cases(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0"><a href="${caseHref(r.caseId)||'#/slucajevi'}">${esc(r.title || 'Отвори предмет')}</a>${r.category?` · ${esc(r.category)}`:''}<br><small>${r.localityRole&&r.dateKind==='reviewed source event date'?'Датум/период из записа':'Стање на дан'} ${esc(day(r.date))} ${r.localityRole&&r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
     procurement(rows) { return `<ul style="padding-left:1.2rem">${rows.map(r=>`<li style="margin:.5rem 0">${r.procurementId?`Набавка ${esc(r.procurementId)}`:`<a href="${caseHref(r.caseId)||'#/slucajevi'}">Отвори предмет</a>`} · ${esc(day(r.date))}<br><small>${r.qualification?esc(r.qualification)+' ':''}Извор: ${citations(r.sources)}</small></li>`).join('')}</ul>`; },
-    articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}${['reviewed-city-authority','reviewed-local-project'].includes(r.localityRole)&&r.qualification?' <small>'+esc(r.qualification)+'</small>':''}</li>`).join('')}</ul>`); },
+    articles(rows) { return more('Прикажи све чланке', rows, 6, part => `<ul style="padding-left:1.2rem">${part.map(r=>`<li style="margin:.3rem 0">${citations(r.sources)}${['reviewed-city-authority','reviewed-local-project','reviewed-municipal-authority'].includes(r.localityRole)&&r.qualification?' <small>'+esc(r.qualification)+'</small>':''}</li>`).join('')}</ul>`); },
   };
   const COVERAGE_NOTES = Object.freeze({
     TYPED_REGISTER_ROWS:Object.freeze({

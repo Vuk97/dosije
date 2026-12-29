@@ -8,8 +8,8 @@
     "galenika1-procurement":{"hash":"eec56cbf079578576c15f7d27e84a6c3d41036dc4e5bc2d431ef6a1b0427259b","sr":"Огњеновић и Вучићевић су правноснажно осуђени 2022. Оптужба против Павловића за прање новца је одбијена. Галеника 2 је посебан предмет.","en":"Ognjenović and Vučićević were convicted in a final ruling in 2022. The money-laundering charge against Pavlović was rejected. Galenika 2 is a separate case."},
     "hotel-jugoslavija-site-construction-without-permit-2026":{"hash":"1d3bef7a7440ffb3b431539838dcab08483700b4e818e889469ab51e207c7bc7","stage":"Pre-investigation; no indictment"},
     "sapic-trieste-villa-asset-report":{"hash":"49fab1ba30eb215d7f9ce4329a67db96d72781dd1179396dbc38af75701b45b3","stage":"Pre-investigation; no indictment confirmed"},
-    "vjt-beograd-supreme-prosecutor-commission-2026":{"hash":"cdda4948e19afadad02514b2f7f7533f702d36dfefcdea0d8501cba109509abd","stage":"Case file opened; disciplinary proceedings proposed"},
-    "savamala-police-response":{"hash":"a9ab6fbc66f8e6e7e1df7a3e5fc9b30e84b6f1f09b1a9313ac7c6a8adfb4d84b","stage":"Ombudsman’s finding; one police officer sanctioned separately"},
+    "vjt-beograd-supreme-prosecutor-commission-2026":{"hash":"cfb710abe3b4c6e77efec3cf900d9641f7bf844a7b249ce7ed56b238d7144abd","stage":"Chief prosecutor questioned; disciplinary proceedings proposed"},
+    "savamala-police-response":{"hash":"2aaba4ee8310d14bc2d89d01ae0b22d1f06353efad45a581a6f5aef515b3f19f","stage":"Ombudsman’s finding; one police officer sanctioned separately"},
     "hrkalovic-influence-trial-appeal":{"hash":"cce231f42ed51eef16b202bad9d9f6269b85408658bcff68ecc55b236868b65f","stage":"Proceedings split after a pardon; co-defendant convicted at first instance"}
   };
   // Synchronous SHA-256 of the small, canonical status object: rendering is synchronous.

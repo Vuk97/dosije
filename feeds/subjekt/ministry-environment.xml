@@ -3,12 +3,82 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/ministry-environment.xml</id>
  <title>Досије: Министарство заштите животне средине</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/ministry-environment.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/ministry-environment" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/fca8a9d3</id>
+  <title>Догађај у повезаном предмету: Кривељ: пријава због буке из рудника одбачена док се чекало мерење: CORE је саопштио да тужилаштво није сачекало резултате мерења буке ни саслушало мештане.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-26. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/17502090</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Објављено је саопштење удружења о тој одлуци.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-26. Извор: Наслови.нет.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/1d7cfd68</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: РЕРИ је објавио да је Виши суд у Зајечару потврдио пресуду Основног суда у Бору против компаније Serbia Zijin Copper због загађења ваздуха крајем 2019. и током…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/759cd292</id>
+  <title>Догађај у повезаном предмету: Кривељ: пријава због буке из рудника одбачена док се чекало мерење: Основно јавно тужилаштво у Зајечару одбацило је пријаву мештана за привредни преступ због буке. Навело је да нема доказа да је преступ изврше…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/193ceab5</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Републичка инспекторка одбила је да удружењу „Да (не) дишемо Дубоко“ призна својство странке у поступку затварања и санације. Оценила је…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-03. Извор: Наслови.нет.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/c6e6a7e4</id>
+  <title>Догађај у повезаном предмету: Кривељ: пријава због буке из рудника одбачена док се чекало мерење: 021.rs је пренео тврдње удружења CORE да се рудник приближио кућама, школи и гробљу и да се не зна када ће и под којим условима село бити пре…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-06. Извор: 021.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/c389197f</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Објављено је да је републички инспектор после ванредног надзора наложио затварање и забранио пријем и одлагање било ког отпада.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=2" />
+  <summary type="text">Датум: 2024-11-15. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/b0d2889f</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Грађани су блокирали пут до депоније. Градоначелница Јелена Раковић Радивојевић рекла је увече да ће депонија бити затворена.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=1" />
+  <summary type="text">Датум: 2024-11-04. Извор: Машина.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/fd7ea488</id>
+  <title>Догађај у повезаном предмету: Депонија Дубоко код Ужица: пожари, затварање и грађани који траже увид: Министарство заштите животне средине расписало је међународни тендер за санацију и проширење депоније, рекла је министарка Ирена Вујовић.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/uzice-duboko-regional-landfill-management-closure-2024?dogadjaj=0" />
+  <summary type="text">Датум: 2024-05-10. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/6e1a5d39</id>
+  <title>Догађај у повезаном предмету: Бор: инспекцијски поступци због загађења ваздуха: Привредни апелациони суд у Београду казнио је компанију са 400.000 динара, пренео је ББЦ позивајући се на ЦИНС. Одлука је донета 14 месеци после првостепене од…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=5" />
+  <summary type="text">Датум: 2021. Извор: Јужне вести.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/ef1bda6c</id>
   <title>Догађај у повезаном предмету: Јадар: спор о обухвату процене утицаја рударског пројекта: Према Forbes Србији, Рио Тинто је пројекат Јадар ставио у фазу „надзора и одржавања“ и наставио смањење броја запослених у Србији; компанија није желе…</title>
@@ -288,19 +358,5 @@
   <updated>2023-11-09T00:00:00Z</updated>
   <link rel="alternate" href="https://www.cins.rs/djurdjevic-srbija-najgora-u-evropi-po-pitanju-prevremenih-smrti-zbog-zagadjenja-vazduha/" />
   <summary type="text">Датум: 2023-11-09. Извор: cins-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/5796faf0</id>
-  <title>Чланак у архиви: Švedska ostaje bez gotovine - bukvalno</title>
-  <updated>2023-10-29T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.021.rs/info/biznis-i-ekonomija/356904/svedska-ostaje-bez-gotovine-bukvalno" />
-  <summary type="text">Датум: 2023-10-29. Извор: 021-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/ministry-environment/9abd075e</id>
-  <title>Чланак у архиви: Počeli eko-časovi u Srbiji: Pred đacima potpuno nove navike i lekcije - Obrazovanje</title>
-  <updated>2021-11-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://obrazovanje.srbijadanas.com/poceli-eko-casovi-u-srbiji-pred-dacima-potpuno-nove-navike-i-lekcije/" />
-  <summary type="text">Датум: 2021-11-24. Извор: srbijadanas-newsroom.</summary>
  </entry>
 </feed>

@@ -1,5 +1,6 @@
 /* Затражи документ: претрага питања и састављање писма. Све ради у прегледачу; ништа се не шаље,
-   не чува и не уписује у адресу осим ознаке захтева (z) или предмета (predmet). Списак послатих
+   не чува и не уписује у адресу осим ознаке захтева (z) или предмета (predmet). „Рентген установе" отвара
+   ову страну са врстом документа (dokument), називом установе (telo) и годином (od). Списак послатих
    захтева, који читалац сам чува, ради у trazi-moji.js.
    Правни основ текстова: docs/metod/zatrazi-dokument.md. */
 (function (root, factory) {
@@ -174,6 +175,18 @@
       if (key in out) { try { const v = decodeURIComponent(value); if (/^[a-z0-9-]{1,120}$/.test(v)) out[key] = v; } catch (_) { /* ignored */ } }
     }
     return out;
+  }
+  /* The letters „Рентген установе" can open. The address names one of these and the body; it never brings the text itself. */
+  const BODY_DOCS = {
+    resenja: ['Решења о именовању и разрешењу руководилаца', 'копије свих решења о именовању, постављењу и разрешењу руководиоца и вршиоца дужности руководиоца, са предлозима на основу којих су донета'],
+    konkurs: ['Конкурс за руководиоца', 'копију одлуке о расписивању јавног конкурса за руководиоца, јавног огласа и акта којим је конкурс завршен. Ако конкурс није расписан, молим за податак о томе и за акт у коме је наведен разлог, ако такав акт постоји'],
+    ovlascenje: ['Ко је заступао установу', 'копију одлуке, решења или овлашћења из ког се види ко је у наведеном периоду руководио установом, заступао је и потписивао њена акта'],
+    odbor: ['Именовање одбора и накнаде', 'копије решења о именовању и разрешењу чланова управног, надзорног или школског одбора и податак о укупном износу накнада исплаћених за рад у сваком од ових одбора, по годинама'],
+    izvestaj: ['Извештај о раду и финансијски извештај', 'копију усвојеног годишњег извештаја о раду и годишњег финансијског извештаја, са одлуком о њиховом усвајању']
+  };
+  function bodyParams(search) {
+    const q = new URLSearchParams(String(search || '')), kind = q.get('dokument') || '', body = (q.get('telo') || '').trim(), from = q.get('od') || '';
+    return Object.prototype.hasOwnProperty.call(BODY_DOCS, kind) && /^[^<>{}\p{C}]{3,160}$/u.test(body) ? { kind, body, from: /^20[0-3]\d$/.test(from) ? from : '' } : null;
   }
   const caseLink = (id) => `index.html#/slucaj/${encodeURIComponent(id)}`;
   function sourceLinks(data, row) {
@@ -379,7 +392,16 @@
     const start = params((win.location && win.location.search) || (win.DOSIJE_PREDAJA ? win.DOSIJE_PREDAJA('trazi.html') : ''));
     if (start.predmet && data.cases[start.predmet]) put('tz-predmet', start.predmet);
     list();
-    if (start.z && byId.has(start.z)) open(byId.get(start.z), true);
+    const wanted = bodyParams(win.location && win.location.search);
+    if (wanted) {
+      open(null, true);
+      text('tz-title', BODY_DOCS[wanted.kind][0]);
+      put('tz-f-body', wanted.body);
+      put('tz-f-ask', BODY_DOCS[wanted.kind][1]);
+      put('tz-f-period', wanted.from ? `од 1. јануара ${wanted.from}. до дана одговора` : 'без ограничења периода');
+      letters();
+      text('tz-count', 'Захтев је попуњен називом установе. Провери га, додај своје податке и пошаљи.');
+    } else if (start.z && byId.has(start.z)) open(byId.get(start.z), true);
     else if (start.z) text('tz-count', 'Тај захтев више није у списку. Потражи слично питање.');
     else if (start.predmet && (data.other || {})[start.predmet]) {
       free(start.predmet);
@@ -388,5 +410,5 @@
     return { state, letters, open, free, act, save, person, remedy };
   }
 
-  return { mount, select, params, fold, plural, esc, addDays, srDate, ics, calendar, rtf, requestLetter, secondLetter, remedyOf, askText, about, item, LETTERS, REMEDY, NOTES };
+  return { mount, select, params, bodyParams, BODY_DOCS, fold, plural, esc, addDays, srDate, ics, calendar, rtf, requestLetter, secondLetter, remedyOf, askText, about, item, LETTERS, REMEDY, NOTES };
 });

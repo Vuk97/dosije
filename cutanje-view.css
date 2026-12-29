@@ -1,0 +1,30 @@
+/* „Исти дан у насловима": допуна sudnica-view.css. */
+.cu-napomena { max-width: 74ch; margin: .8rem 0 1.2rem; padding: .7rem .95rem; border-left: 5px solid #f1c77f; border-radius: 0 8px 8px 0; background: #143433; color: #d6e2d2; font-size: .95rem; }
+.cu-napomena b { color: #fff; }
+.cu-izbor label { display: block; margin-bottom: .3rem; font-weight: 700; }
+.cu-izbor select { box-sizing: border-box; width: 100%; max-width: 640px; min-height: 50px; padding: .4rem .7rem; border: 1px solid #f1c77f; border-radius: 8px; background: #0c2223; color: #eef1df; font: inherit; font-weight: 700; text-overflow: ellipsis; }
+.cu-dani { display: flex; gap: .45rem; margin: .4rem 0 1rem; padding: 3px 3px .5rem; overflow-x: auto; }
+.sd-body .cu-dani button { flex: none; flex-direction: column; min-height: 52px; padding: .3rem .8rem; border-color: #69877a; color: #eef1df; line-height: 1.2; }
+.cu-dani small { color: #c4d4c5; font-size: .8rem; font-weight: 400; }
+.sd-body .cu-dani button[aria-pressed="true"] { background: #f1c77f; border-color: #f1c77f; color: #10292a; }
+.cu-dani button[aria-pressed="true"] small { color: #10292a; }
+.cu #cu-dan h2 { margin-top: 0; }
+.cu #cu-dan:focus { outline: none; }
+.cu-sta { margin: .3rem 0 1rem; padding: 0; list-style: none; }
+.cu-sta li { max-width: 78ch; margin: .35rem 0; color: #d6e2d2; }
+.cu-sta small { display: block; font-size: .85rem; }
+.cu-mreza { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: .7rem; margin: .5rem 0; padding: 0; list-style: none; }
+.cu-mreza > li, .cu-par > div { box-sizing: border-box; min-width: 0; padding: .7rem .9rem .8rem; border: 1px solid #54766b; border-top: 4px solid #8fc6d6; border-radius: 8px; background: #143433; }
+.cu-ko { display: flex; justify-content: space-between; gap: .6rem; margin: 0 0 .25rem; color: #8fc6d6; font-size: .9rem; font-weight: 800; }
+.cu-ko span { color: #c4d4c5; font-weight: 400; }
+.cu .cu-n { display: block; padding: .3rem 0; color: #fff; font: 700 1.05rem/1.35 Georgia, serif; text-decoration: underline; text-decoration-color: #69877a; text-underline-offset: .18em; }
+.cu .cu-n:hover { text-decoration-color: #f1c77f; }
+.cu-jos { margin: .3rem 0 0; color: #c4d4c5; font-size: .86rem; }
+.cu-par { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.cu-par > div + div { border-top-color: #e58d62; }
+.cu-par > div + div .cu-ko { color: #f0a47e; }
+.cu-parovi { margin: .6rem 0; padding: 0; list-style: none; }
+.cu-parovi > li { margin: 0 0 1.2rem; }
+.cu-parovi h3 { margin: 0 0 .4rem; font: 700 1rem/1.35 system-ui, sans-serif; }
+.cu details > ul { margin-top: .5rem; }
+@media (max-width: 560px) { .cu-par { gap: .4rem; } .cu-par > div { padding: .55rem .6rem; } .cu-par .cu-n { font-size: .95rem; } .cu-par .cu-ko { font-size: .82rem; } }

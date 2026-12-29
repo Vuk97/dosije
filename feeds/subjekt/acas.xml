@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/acas.xml</id>
  <title>Досије: Агенција за спречавање корупције</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-26T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/acas.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/acas" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/555bf76f</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Објављено је да директор Душан Живковић и члан Надзорног одбора Дејан Остојић нису доставили извештаје о имовини. Агенција је то…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-21. Извор: Нова економија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/a7ac12dc</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Форбс Србија је објавио да је уредба током 2026. измењена тако да ограничење накнада у надзорним одборима више не важи за ЕПС. ЕП…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-18. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/bb885fc8</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Министарка Дубравка Ђедовић представила је седам чланова новог Надзорног одбора, међу њима троје стручњака из Норвешке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2023-06-08. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/57f304b0</id>
+  <title>Догађај у повезаном предмету: ЕПС: накнаде Надзорног одбора и извештај о имовини који директор није доставио: Надзорни одбор ЕПС-а изменио је оснивачки акт и статут. Транспарентност Србија упозорила је да директор и чланови одбора више нећ…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/eps-corporate-governance-transformation-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2023-04-04. Извор: Транспарентност Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/882513fd</id>
   <title>Догађај у повезаном предмету: Шапић: кривична пријава због пријаве имовине и некретнине у Трсту: Треће основно јавно тужилаштво у Београду жалило се на решење суда од 23. децембра, по коме се Шапић брани са слободе, наводе N1 и Танјуг. О ж…</title>
@@ -329,34 +357,6 @@
   <title>Чланак у архиви: Ko je Patrik Drid, simbol SNS u Novom Sadu?</title>
   <updated>2026-11-16T00:00:00Z</updated>
   <link rel="alternate" href="https://vreme.com/vesti/ko-je-patrik-drid-jedan-od-simbola-vlasti-sns-a-u-novom-sadu/" />
-  <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/ea085b2e</id>
-  <title>Чланак у архиви: KRIK: Bivša ministarka rudarstva Đedović Handanović prijavljena tužilaštvu zbog prikrivanja imovine</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.masina.rs/krik-bivsa-ministarka-rudarstva-dedovic-handanovic-prijavljena-tuzilastvu-zbog-prikrivanja-imovine/" />
-  <summary type="text">Датум: 2026-11-16. Извор: masina-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/c6da3fa5</id>
-  <title>Чланак у архиви: Krivična prijava protiv tužiteljke za ratne zločine Snežane Stanojković</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.blic.rs/vesti/hronika/krivicna-prijava-protiv-tuziteljke-za-ratne-zlocine-snezane-stanojkovic/z33979h" />
-  <summary type="text">Датум: 2026-11-16. Извор: blic.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/b7a1b3a1</id>
-  <title>Чланак у архиви: Krivična prijava protiv tužiteljke za ratne zločine u Srbiji</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.slobodnaevropa.org/a/krivicna-prijava-tuziteljka-ratni-zlocini-srbija/33899540.html" />
-  <summary type="text">Датум: 2026-11-16. Извор: rfe-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/acas/7b47769e</id>
-  <title>Чланак у архиви: Alta banka: Krediti povezani sa direktorkom Agencije za osiguranje depozita</title>
-  <updated>2026-11-16T00:00:00Z</updated>
-  <link rel="alternate" href="https://vreme.com/ekonomija/alta-banka-ljubica-pantelic-krediti-sukob-interesa/" />
   <summary type="text">Датум: 2026-11-16. Извор: vreme-magazine.</summary>
  </entry>
 </feed>

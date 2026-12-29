@@ -3,12 +3,110 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/grad-beograd.xml</id>
  <title>Досије: Град Београд</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/grad-beograd.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/grad-beograd" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/608a653f</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Управа је саопштила да се концесија не наставља и да чека нову Владу. Тврди да су запослени једногласно подржали нови мандат директора. Синдикат „Опстанак“ т…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-23. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/9e5c4025</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Скупштина града усвојила је ребаланс буџета. Градска секретарка за финансије Катарина Чубрић рекла је да је у њему издвојено 100 милиона динара за апотеке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-20. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/54a7b9ff</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Синдикат „Опстанак“ тражио је исплату три заостале плате, оверу здравствених књижица и план отплате дугова добављачима.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-07. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/5fa304cd</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Biznis.rs је објавио да је рачун апотека блокиран за више од 720 милиона динара. Држава је обезбедила новац за 16 заосталих плата, али део радника још није д…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-10-09. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/55d17cfd</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Председник Скупштине града Никола Никодијевић рекао је за РТС да то није приватизација, него тражење партнера, и да запослени скоро осам месеци не примају пл…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2025-12-23. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/398657f4</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Скупштина града прихватила је информацију о потреби концесије. Чланица синдиката каже да запослени нису питани и да је предлог одборницима предат 15 минута п…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-22. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/38a0f3d1</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: В.д. директора Никола Прелевић рекао је за Biznis.rs да је град уплатио 250 милиона динара у 2024. и 135 милиона у 2025, а да је за дуг обезбедио 1,34 милија…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-04-30. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/f90b4298</id>
+  <title>Догађај у повезаном предмету: Апотека Београд: дуг, концесија и плате које касне: Објављено је да је Градско веће почетком марта одлучило да Секретаријат за здравство плаћа дуг апотека од 1,37 милијарди динара у ратама. Запосленима су тада…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-public-pharmacies-debt-labor-concession-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-04-23. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/929fe994</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Председник Скупштине града Никола Никодијевић рекао је да ће бити плаћено свима који су на конкурсу добили новац и купили машину и тражио…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ceaea95f</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Народни покрет Србије тражио је да сваки пријављени добије писмено обавештење са разлозима и правним основом поништавања.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-04. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/f5cb351b</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Закључцима од овог дана поништено је свих пет јавних позива. Град је то објавио 29. октобра. Према Куриру, разлози нису наведени, а новац…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-10-28. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/57329ec2</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Biznis.rs је објавио да су пољопривредници купили машине, а затим добили обавештење да ове године новца неће бити. Градска управа није одг…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-10-27. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/701e576e</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Секретаријат за пољопривреду објавио је коначну ранг-листу за субвенције.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-16. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/10ece1ff</id>
+  <title>Догађај у повезаном предмету: Београд: град поништио субвенције после ранг-листе за пољопривреднике: Град Београд је објавио пет јавних позива за помоћ пољопривредницима у 2026: за тракторе, прикључне машине, сточарство, пчеларство и гајењ…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-07-01. Извор: Курир.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b49124b9</id>
   <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Према Forbes Србији, неколико компанија из састава турског Кенткарта поднело је у априлу 2024. захтев за арбитражу против Србије пред Међународни…</title>
@@ -260,103 +358,5 @@
   <updated>2026-11-09T00:00:00Z</updated>
   <link rel="alternate" href="https://www.krik.rs/milicu-pocelo-sudjenje-za-neprijavljivanje-ubistva-negirao-krivicu/" />
   <summary type="text">Датум: 2026-11-09. Извор: krik-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b4b8994a</id>
-  <title>Чланак у архиви: Mogu li BIA i MUP da izbrišu tragove zloupotreba</title>
-  <updated>2026-11-07T00:00:00Z</updated>
-  <link rel="alternate" href="https://radar.nova.rs/drustvo/bia-mup-nestala-dokumentacija-odgovornost/" />
-  <summary type="text">Датум: 2026-11-07. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/3b8f4aca</id>
-  <title>Чланак у архиви: Novih 63 miliona evra za stare povlašćene partnere</title>
-  <updated>2026-11-06T00:00:00Z</updated>
-  <link rel="alternate" href="https://radar.nova.rs/ekonomija/kome-je-ekspo-poverio-poslove-obezbedenja/" />
-  <summary type="text">Датум: 2026-11-06. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/eccf845e</id>
-  <title>Чланак у архиви: REM zabranio Informerovu emisiju na sedam dana - Raskrikavanje</title>
-  <updated>2026-11-04T00:00:00Z</updated>
-  <link rel="alternate" href="https://raskrikavanje.rs/rem-zabranio-informerovu-emisiju-na-sedam-dana/" />
-  <summary type="text">Датум: 2026-11-04. Извор: raskrikavanje-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/fc94eb06</id>
-  <title>Чланак у архиви: Udruženja traže oduzimanje dozvole Informeru: Godine manipulacija, oko dve hiljade sudskih sporova i finansiranja javnim novcem - Raskrikavanje</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://raskrikavanje.rs/udruzenja-traze-oduzimanje-dozvole-informeru-godine-manipulacija-oko-dve-hiljade-sudskih-sporova-i-finansiranja-javnim-novcem/" />
-  <summary type="text">Датум: 2026-10-27. Извор: raskrikavanje-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/495bca94</id>
-  <title>Нов извор: Влада поништила решење за спалионицу отпада Винча: Министарство одобрило студију уз нетачно утврђено чињенично стање</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.insajder.net/vesti/vlada-ponistila-resenje-za-spalionicu-otpada-vinca-ministarstvo-odobrilo-studiju-uz-netacno-utvrdeno-cinjenicno-stanje" />
-  <summary type="text">Датум: 2019-01-21. Извор: Инсајдер.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/7b38b5ed</id>
-  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Влада је поништила решење Министарства о обиму студије и вратила предмет на поновно одлучивање.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=1" />
-  <summary type="text">Датум: 2019. Извор: Инсајдер.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/9a7fc8ed</id>
-  <title>Догађај у повезаном предмету: Винча: поништено решење о обиму студије утицаја спалионице: Потписан је уговор о јавноприватном партнерству за развој постројења у Винчи.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/vinca-waste-plant-environmental-review?dogadjaj=0" />
-  <summary type="text">Датум: 2017-09. Извор: Инсајдер.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/73a5a19c</id>
-  <title>Нов извор: До БусПлуса кроз рупе у систему</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/do-busplusa-kroz-rupe-u-sistemu/" />
-  <summary type="text">Датум: 2012-07-13. Извор: Центар за истраживачко новинарство Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/d963a490</id>
-  <title>Догађај у повезаном предмету: БусПлус: конкурс са једном исправном понудом за наплату карата: Град је потписао уговор са конзорцијумом који је предводио Апекс након конкурса са једном исправном понудом.</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/busplus-ticketing-contract?dogadjaj=0" />
-  <summary type="text">Датум: 2010-09. Извор: Центар за истраживачко новинарство Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/ff7db31f</id>
-  <title>Нов извор: Синиша Мали</title>
-  <updated>2026-10-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.srbija.gov.rs/biografija/67114/sinisa-mali.php" />
-  <summary type="text">Датум није наведен. Извор: Влада Републике Србије.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/cfb2dcf8</id>
-  <title>Чланак у архиви: Radnici Apoteke Beograd pitaju gde je novac koji im je Vučić obećao za kupovinu lekova</title>
-  <updated>2026-10-19T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnici-apoteke-beograd-pitaju-gde-je-novac-koji-im-je-vucic-obecao-za-kupovinu-lekova/" />
-  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/b4a9f1df</id>
-  <title>Чланак у архиви: Jovanjica: Na sudu prikazane poruke iz aplikacije „Razgovor“ | BIRN</title>
-  <updated>2026-06-11T00:00:00Z</updated>
-  <link rel="alternate" href="https://birn.rs/jovanjica-poruke-aplikacija-razgovor/" />
-  <summary type="text">Датум: 2026-06-11. Извор: birn-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/31381a32</id>
-  <title>Чланак у архиви: SEO U BMW I PRAVIO HAOS OD GRANICE! Bahati Bosanac probio dve granične rampe i bežao do Surčina!</title>
-  <updated>2025-08-31T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.republika.rs/hronika/hronika/689350/bih-srbija-surcin-bmw-policija-hapsenje" />
-  <summary type="text">Датум: 2025-08-31. Извор: republika-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/grad-beograd/231dffa6</id>
-  <title>Чланак у архиви: Slučaj Informer: Gaženje novinarskih standarda koje građani godinama plaćaju</title>
-  <updated>2022-09-29T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.cins.rs/slucaj-informer-gazenje-novinarskih-standarda-koje-gradani-godinama-placaju/" />
-  <summary type="text">Датум: 2022-09-29. Извор: cins-newsroom.</summary>
  </entry>
 </feed>

@@ -75,7 +75,7 @@
         if (i && lane.open !== L.lanes[i - 1].open) { tall = y; y = two ? L.top : y + 24; }
         lane.rows = two ? rows[i] : Math.min(rows[i], LOW[i]);
         lane.y = y; lane.h = L.name + lane.rows * d + d * 0.4;
-        y += lane.h + 3;
+        y += lane.h + (two ? 3 : 2);
       });
       // Two columns end on the same line.
       if (two) [[true, tall], [false, y]].forEach(([open, end]) => { const mine = L.lanes.filter((l) => !!l.open === open), more = (Math.max(tall, y) - end) / mine.length; mine.forEach((l, i) => { l.y += more * i; l.h += more; }); });
@@ -169,6 +169,131 @@
   }
 
   /* ---------- the page ---------- */
+  /* The whole-case scene is drawn only after every authored role has been recovered.
+     The header has a fixed role list; each next file is content-addressed and bounded. */
+  const PART_ROLES = ['cases', 'people', 'who', 'refs', 'sources', 'before'], MAP_ROLES = new Set(['people', 'refs']);
+  const SHA = /^[0-9a-f]{64}$/, PART_BYTES = 100000, beforeVlast = new WeakMap(), companionPins = new WeakMap();
+  const BASE_KEYS = ['v','edition','from','byMonth','stages','open','kinds','turning','outlets','months','held'];
+  const object = x => x && typeof x === 'object' && !Array.isArray(x);
+  const sameKeys = (x, keys) => object(x) && Object.keys(x).length === keys.length && keys.every(k => Object.hasOwn(x,k));
+  const validDate = x => {
+    if (typeof x !== 'string' || !/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(x)) return false;
+    const day = x.length === 4 ? x+'-01-01' : x.length === 7 ? x+'-01' : x, ms = Date.parse(day+'T00:00:00Z');
+    return Number.isFinite(ms) && new Date(ms).toISOString().slice(0,10) === day;
+  };
+  const ordinal = n => Number.isSafeInteger(n) && n >= 0;
+  const eventKey = (id,n) => JSON.stringify([id,n]);
+  function needPart(ok) { if (!ok) throw new Error('vremeplov: incomplete or malformed base'); }
+  async function loadBase(fetcher, crypto = globalThis.crypto, Decoder = TextDecoder) {
+    const res = await fetcher('vremeplov-data/osnova.json');
+    if (!res.ok) throw new Error('vremeplov-data/osnova.json');
+    const header = await res.json();
+    needPart(header && typeof header === 'object' && !Array.isArray(header));
+    if (header.v === 1) { // a genuinely old complete edition
+      needPart(!Object.hasOwn(header, 'parts') && !Object.hasOwn(header,'companions') && PART_ROLES.filter(r => r !== 'before').every(r => MAP_ROLES.has(r) ? header[r] && typeof header[r] === 'object' && !Array.isArray(header[r]) : Array.isArray(header[r])));
+      return header;
+    }
+    const { parts, companions, ...base } = header;
+    needPart(header.v === 2 && sameKeys(header,[...BASE_KEYS,'parts','companions']) && sameKeys(companions,['happened','board'])
+      && Object.values(companions).every(h=>typeof h==='string'&&SHA.test(h)) && validDate(header.edition) && header.edition.length === 10
+      && validDate(base.from) && base.from.length === 10 && Number.isSafeInteger(base.byMonth)
+      && object(base.stages) && Object.keys(base.stages).length > 0 && Object.values(base.stages).every(x=>typeof x==='string')
+      && Array.isArray(base.open) && base.open.every(x=>Object.hasOwn(base.stages,x)) && new Set(base.open).size===base.open.length
+      && object(base.kinds) && Object.keys(base.kinds).length > 0 && Object.values(base.kinds).every(x=>typeof x==='string')
+      && Array.isArray(base.outlets) && base.outlets.every(x=>typeof x==='string') && object(base.months)
+      && Object.values(base.months).every(ordinal) && typeof base.held==='boolean'
+      && parts && typeof parts === 'object' && !Array.isArray(parts) && Object.keys(parts).length === PART_ROLES.length
+      && PART_ROLES.every(r => Object.hasOwn(parts, r) && !Object.hasOwn(base, r)) && crypto?.subtle);
+    const seen = new Set();
+    const loaded = await Promise.all(PART_ROLES.map(async role => {
+      const spec = parts[role]; needPart(spec && Object.keys(spec).length === 2 && Object.hasOwn(spec, 'first') && Object.hasOwn(spec, 'count')
+        && Number.isSafeInteger(spec.count) && spec.count >= 0 && (spec.count === 0 ? spec.first === null : typeof spec.first === 'string' && SHA.test(spec.first)));
+      let h = spec.first, rows = [];
+      while (h !== null) {
+        needPart(typeof h === 'string' && SHA.test(h) && !seen.has(h)); seen.add(h);
+        const res = await fetcher(`vremeplov-data/part-${h}.json`);
+        needPart(res.ok);
+        const raw = await res.arrayBuffer(); needPart(raw.byteLength <= PART_BYTES);
+        const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', raw)), b => b.toString(16).padStart(2, '0')).join('');
+        needPart(digest === h);
+        const row = JSON.parse(new Decoder('utf-8', { fatal: true }).decode(raw));
+        needPart(row && Object.keys(row).length === 6 && row.v === 2 && row.edition === header.edition && row.role === role && row.offset === rows.length
+          && Array.isArray(row.rows) && row.rows.length > 0 && rows.length + row.rows.length <= spec.count && Object.hasOwn(row, 'next'));
+        for (const item of row.rows) rows.push(item);
+        h = row.next;
+      }
+      needPart(rows.length === spec.count);
+      if (MAP_ROLES.has(role)) {
+        needPart(rows.every(r => Array.isArray(r) && r.length === 2 && typeof r[0] === 'string' && r[0].length)
+          && new Set(rows.map(r => r[0])).size === rows.length);
+        return Object.fromEntries(rows);
+      }
+      return rows;
+    }));
+    PART_ROLES.forEach((r, i) => { if (r === 'before') beforeVlast.set(base, loaded[i]); else base[r] = loaded[i]; });
+    base.v = 1;
+    companionPins.set(base, companions);
+    // Do not silently turn missing or crosswired cases, source indices, or person roles into unknowns.
+    const validId = x => typeof x === 'string' && x.length > 0;
+    const knownStage = x => typeof x==='string' && Object.hasOwn(base.stages,x);
+    const knownKind = x => typeof x==='string' && Object.hasOwn(base.kinds,x);
+    const stepOk = s=>Array.isArray(s)&&s.length===6&&validDate(s[0])&&validDate(s[1])&&s[1].length===10
+      && knownKind(s[2])&&knownStage(s[3])&&ordinal(s[4])&&[0,1].includes(s[5]);
+    const procOk = p=>sameKeys(p,['n','z','k'])&&typeof p.n==='string'&&knownStage(p.z)&&Array.isArray(p.k)&&p.k.every(stepOk);
+    needPart(base.cases.every(c => sameKeys(c,Object.hasOwn(c||{},'m')?['i','t','b','g','p','m']:['i','t','b','g','p'])
+      && validId(c.i)&&typeof c.t==='string'&&validDate(c.b)&&c.b.length===10&&typeof c.g==='string'&&Array.isArray(c.p)&&c.p.every(procOk)) && new Set(base.cases.map(c => c.i)).size === base.cases.length
+      && base.who.every(validId) && new Set(base.who).size === base.who.length);
+    const ids = new Set(base.cases.map(c => c.i)), people = new Set(base.who);
+    const cited = x => Array.isArray(x) && x.length > 0 && x.every(i => Number.isSafeInteger(i) && i >= 0 && i < base.sources.length);
+    const https = x=>{try{const u=new URL(x);return typeof x==='string'&&x.startsWith('https://')&&u.protocol==='https:'&&!!u.hostname}catch{return false}};
+    needPart(base.sources.every(s => Array.isArray(s) && s.length === 3 && typeof s[0]==='string'&&typeof s[1]==='string'&&https(s[2]))
+      && Object.keys(base.people).every(id => people.has(id) && typeof base.people[id] === 'string')
+      && base.cases.every(c => !Object.hasOwn(c, 'm') || Array.isArray(c.m) && c.m.every(p => Array.isArray(p) && p.length === 2 && people.has(p[0]) && typeof p[1] === 'string'))
+      && Object.entries(base.refs).every(([id, r]) => ids.has(id) && r && typeof r === 'object' && !Array.isArray(r) && Object.entries(r).every(([n, x]) => /^(0|[1-9]\d*)$/.test(n) && cited(x)))
+      && Array.isArray(base.turning) && base.turning.every(r => Array.isArray(r)&&r.length===3&&validDate(r[0])&&typeof r[1]==='string'&&cited(r[2])));
+    const before = beforeVlast.get(base);
+    needPart(before.every(r=>Array.isArray(r)&&r.length===3&&ids.has(r[0])&&ordinal(r[1])&&validDate(r[2])&&r[2]<'1999-12'
+      && Object.hasOwn(base.refs[r[0]]||{},String(r[1])))&&new Set(before.map(r=>eventKey(r[0],r[1]))).size===before.length);
+    return base;
+  }
+
+  function validateEvents(base, happened) {
+    // V1 was a complete legacy transport. V2 carries exact pre-Vlast source roles separately.
+    if (!beforeVlast.has(base)) return;
+    needPart(happened && Array.isArray(happened.e));
+    const events = new Set();
+    for (const row of happened.e) {
+      needPart(Array.isArray(row)&&typeof row[1]==='string'&&ordinal(row[2]));
+      const key=eventKey(row[1],row[2]);needPart(!events.has(key));events.add(key);
+    }
+    const before=new Set(beforeVlast.get(base).map(r=>eventKey(r[0],r[1])));
+    const missing=new Set();
+    for (const [id,refs] of Object.entries(base.refs)) for (const n of Object.keys(refs)){
+      const key=eventKey(id,Number(n));if (!events.has(key))missing.add(key);
+    }
+    needPart(missing.size===before.size&&[...missing].every(k=>before.has(k)));
+    for(const c of base.cases)for(const p of c.p)for(const step of p.k)needPart(events.has(eventKey(c.i,step[4])));
+  }
+
+  // The two other files already used by this reader are part of the same emitted edition.
+  // Fetch concurrently; on V2 verify their exact raw bytes before parse or prepare.
+  async function loadEdition(fetcher, crypto=globalThis.crypto, Decoder=TextDecoder) {
+    const raw = async name=>{const r=await fetcher(name);if(!r.ok)throw new Error(name);return r.arrayBuffer()};
+    const [data,happenedRaw,boardRaw] = await Promise.all([loadBase(fetcher,crypto,Decoder),
+      raw('vlast-data/dogadjaji.json'),raw('vlast-data/osnova.json')]);
+    const pins=companionPins.get(data);
+    if(pins){
+      needPart(crypto?.subtle);
+      const digest=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+      const [h,b]=await Promise.all([digest(happenedRaw),digest(boardRaw)]);
+      needPart(h===pins.happened&&b===pins.board);
+    }
+    const decoder=new Decoder('utf-8',{fatal:true}), happened=JSON.parse(decoder.decode(happenedRaw)), seats=JSON.parse(decoder.decode(boardRaw));
+    validateEvents(data,happened);
+    if(pins)needPart(seats&&seats.edition===data.edition);
+    return [data,happened,seats];
+  }
+
   function start(win) {
     const doc = win.document, E = win.VremeplovEngine, V = win.VlastEngine, T = win.DOSIJE_TISINA;
     const $ = (id) => doc.getElementById(id), tr = (s) => (win.DOSIJE_PISMO ? win.DOSIJE_PISMO.text(s) : s);
@@ -600,9 +725,8 @@
     function redraw() { measure(); aim('still'); paintStrip(); paint(0); }
 
     (async () => {
-      const get = async (name) => { const r = await win.fetch(name); if (!r.ok) throw new Error(name); return r.json(); };
       try {
-        const [data, happened, seats] = await Promise.all(['vremeplov-data/osnova.json', 'vlast-data/dogadjaji.json', 'vlast-data/osnova.json'].map(get));
+        const [data, happened, seats] = await loadEdition(win.fetch.bind(win), win.crypto, win.TextDecoder);
         raw = { data, happened, board: seats }; board = V.prepare(seats);
         prepare();
         const h = E.readHash(win.location.hash, base);
@@ -619,5 +743,5 @@
       }
     })();
   }
-  return { start, scene, level, long, when, allowIn, LANES, KEY };
+  return { start, loadBase, loadEdition, validateEvents, scene, level, long, when, allowIn, LANES, KEY };
 }));

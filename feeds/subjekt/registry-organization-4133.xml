@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml</id>
  <title>Досије: Више јавно тужилаштво у Новом Саду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4133.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4133" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/665676f1</id>
+  <title>Догађај у повезаном предмету: Оџаци: спорни општински новац за сценографију: УНС је објавио да је новинар почетком године дао изјаву полицији и да му исход није саопштен. Полиција у Сомбору није одговорила УНС-у.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=2" />
+  <summary type="text">Датум: 2024-06-28. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/e122085a</id>
+  <title>Догађај у повезаном предмету: Оџаци: спорни општински новац за сценографију: Посебно одељење Вишег јавног тужилаштва у Новом Саду обавестило је новинара да је формирало предмет због његових навода о медијским конкурсима.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=1" />
+  <summary type="text">Датум: 2022-11-16. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/f2711159</id>
+  <title>Догађај у повезаном предмету: Оџаци: спорни општински новац за сценографију: Новинар Бранко Жујовић објавио је да је фирма Daisy Production 230.000 динара од општинског новца платила фирми V Production за идејно решење сценографије.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=0" />
+  <summary type="text">Датум: 2022-08-10. Извор: Цензоловка.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/c250d326</id>
   <title>Догађај у повезаном предмету: Нови Сад: хапшење Милоша Вучевића и још осам особа због сумњи око експропријације: Виши суд у Новом Саду саопштио је да је притвор до 30 дана одређен за свих девет осумњичених, међу њима и Вучевића, због могућ…</title>
@@ -337,26 +358,5 @@
   <updated>2026-10-28T00:00:00Z</updated>
   <link rel="alternate" href="https://www.slobodnaevropa.org/a/jovina-gimnazija-direktor-hapsenje/33886183.html" />
   <summary type="text">Датум: 2026-10-28. Извор: rfe-newsroom.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/7f8c0dca</id>
-  <title>Чланак у архиви: Poziv koji se ne odbija: Zašto bi tužioci sada trebalo da saslušaju Vučića o padu nadstrešnice</title>
-  <updated>2026-10-28T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/biznis/propisi/poziv-koji-se-ne-odbija-zasto-bi-tuzioci-sada-trebalo-da-saslusaju-vucica-o-padu-nadstresnice/" />
-  <summary type="text">Датум: 2026-10-28. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/8418fd01</id>
-  <title>Нов извор: Имовина и функције: Rajko Vukosavljević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41125-rajko-vukosavljevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4133/308e10d0</id>
-  <title>Нов извор: Имовина и функције: Dragan Crnomarković</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/48598-dragan-crnomarkovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

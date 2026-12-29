@@ -3,12 +3,68 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1993.xml</id>
  <title>Досије: Министарство здравља</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-21T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-1993.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-1993" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/fe136818</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: M Enterijer Gradnja је саопштила да је зграда стабилна, да се тло не помера и да је пукотина у малтеру, а не у носећем зиду. Извешта…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=7" />
+  <summary type="text">Датум: 2026-12-26. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/6fbbba58</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: В.д. директорке Клиничког центра рекла је да се операције од тог дана раде у новој згради центра, а да породилиште иде у стару зград…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-10. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/96aa0bd7</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: N1 је објавио документ по ком је инспекција обуставила радове и наложила снимање зграде и тла. Прва оцена је била да зграда није неп…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-12-02. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/825d3561</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: Прво основно јавно тужилаштво у Београду објавило је да је формирало предмет. Од полиције тражи да провери дозволе, радове и узрок о…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-01. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/2c5fbef1</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: Министарство здравља наложило је да се зграда одмах испразни и да се пацијенткиње и запослени распореде у друге болнице у Београду.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-30. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/ab042aeb</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: У згради су уочене пукотине на зидовима.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-26. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/439b1cc5</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: Уговор је измењен због додатних радова. Цена је повећана за 205 милиона динара без ПДВ-а, а рок продужен са 730 на 923 дана.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-02. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/3a19e374</id>
+  <title>Догађај у повезаном предмету: Клиника у Вишеградској: пукотине, исељење и радови од 4,59 милијарди динара: Донета је одлука о додели уговора конзорцијуму који води M Enterijer Gradnja, за 4,59 милијарди динара без ПДВ-а.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-visegradska-clinic-evacuation-service-relocation-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-06-16. Извор: Форбс Србија.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/87df184d</id>
   <title>Чланак у архиви: Жена преминула од беснила у Израелу, сумња се да се заразила од пса луталице</title>
@@ -302,61 +358,5 @@
   <updated>2026-10-26T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9208-nada-vasiljevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/d06c90c6</id>
-  <title>Нов извор: Имовина и функције: Slobodan Bjelotomić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9209-slobodan-bjelotomic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/c10b662c</id>
-  <title>Нов извор: Имовина и функције: Aleksandar Milošević</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9539-aleksandar-milosevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/5f26b5e9</id>
-  <title>Нов извор: Имовина и функције: Nataša Gudović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/18497-natasa-gudovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/2be26d10</id>
-  <title>Нов извор: Имовина и функције: Aleksandar Stefoski</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3018-aleksandar-stefoski" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/cfb2dcf8</id>
-  <title>Чланак у архиви: Radnici Apoteke Beograd pitaju gde je novac koji im je Vučić obećao za kupovinu lekova</title>
-  <updated>2026-10-19T00:00:00Z</updated>
-  <link rel="alternate" href="https://forbes.n1info.rs/vesti/radnici-apoteke-beograd-pitaju-gde-je-novac-koji-im-je-vucic-obecao-za-kupovinu-lekova/" />
-  <summary type="text">Датум: 2026-10-19. Извор: forbes-serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/396a7364</id>
-  <title>Чланак у архиви: Laž koja truje</title>
-  <updated>2026-10-13T00:00:00Z</updated>
-  <link rel="alternate" href="https://radar.nova.rs/drustvo/zrenjanin-voda-stetne-materije-reri/" />
-  <summary type="text">Датум: 2026-10-13. Извор: radar-weekly.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/f08a8252</id>
-  <title>Чланак у архиви: Gospodin Čipulja grize metak</title>
-  <updated>2026-10-09T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.danas.rs/kolumna/marko-vidojkovic/gospodin-cipulja-grize-metak/" />
-  <summary type="text">Датум: 2026-10-09. Извор: danas-newspaper.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-1993/ecfc3239</id>
-  <title>Чланак у архиви: Prvi put s Kesićem na jut(jub)renje</title>
-  <updated>2026-09-24T00:00:00Z</updated>
-  <link rel="alternate" href="https://www.danas.rs/kolumna/dragoljub-petrovic/prvi-put-s-kesicem-na-jutjubrenje/" />
-  <summary type="text">Датум: 2026-09-24. Извор: danas-newspaper.</summary>
  </entry>
 </feed>

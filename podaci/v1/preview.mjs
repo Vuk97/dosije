@@ -21,13 +21,143 @@ export const plainDates = text => String(text).replace(/\b(\d{4})-(\d{2})-(\d{2}
 const MONTH = ['јануар', 'фебруар', 'март', 'април', 'мај', 'јун', 'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'];
 const day = value => { const m = /^(\d{4})-(\d{2})$/.exec(value); return m && MONTH[m[2] - 1] ? `${MONTH[m[2] - 1]} ${m[1]}.` : plainDates(value); };
 
+const literalText = value => typeof value === 'string' && value.trim() ? value : '';
+const MUNICIPAL_ROW_DATE_ROLE = Object.freeze({
+  'case status date': 'Стање на дан',
+  'reviewed source event date': 'Датум/период из записа',
+  'registry last modification': 'Последња измена у регистру',
+  'article date in geo index': 'Датум чланка у географском индексу',
+  'article date in retained exact URL and publisher metadata': 'Датум чланка у задржаним метаподацима URL-а и издавача',
+});
+const INTERVAL_PRECISION = Object.freeze({ DAY: 'дан', MONTH: 'месец', YEAR: 'година', UNKNOWN: 'није утврђена' });
+const SUBJECT_SCOPE = 'Извори профила нису засебна потврда сваког навода у опису профила.';
+
+function roleDetails(claim) {
+  const details = [];
+  if (claim.field === 'relation' && literalText(claim.period))
+    details.push('Период/временска напомена: ' + claim.period);
+  if (claim.field === 'reviewFact') {
+    const dates = Array.isArray(claim.eventDates) ? claim.eventDates.filter(literalText) : [];
+    if (dates.length) details.push('Догађај или стање: ' + dates.join('; '));
+    if (Array.isArray(claim.reviewNotices)) details.push(...claim.reviewNotices.filter(literalText));
+    if (literalText(claim.caveat)) details.push(claim.caveat);
+  }
+  if (['role','bio','timeline','relation'].includes(claim.field)) {
+    if (claim.sourceScope === SUBJECT_SCOPE) details.push(claim.sourceScope);
+    if (literalText(claim.attributionCaveat)) details.push(claim.attributionCaveat);
+  }
+  const data = claim.data;
+  if (data && typeof data === 'object' && !Array.isArray(data) &&
+      ['offices','cases','procurement','articles'].includes(claim.role) && claim.section === claim.role) {
+    if (claim.role === 'offices') {
+      // Distinguish absent and explicit null; never interpret 0, false or
+      // malformed values as dates or infer a current mandate from openness.
+      const bound = (key, label) => !Object.hasOwn(data,key) ? label + ' није наведен'
+        : data[key] === null ? label + ' није уписан'
+        : literalText(data[key]) ? day(data[key]) : null;
+      const from = bound('from','почетак'), to = bound('to','крај');
+      if (from && to && (Object.hasOwn(data,'from') || Object.hasOwn(data,'to'))) {
+        details.push('Уписани период: ' + from + ' – ' + to + '.');
+        if (data.to === null || !Object.hasOwn(data,'to')) details.push('Отворен крај не потврђује да функција још траје.');
+      }
+      if (typeof data.precision === 'string' && Object.hasOwn(INTERVAL_PRECISION,data.precision))
+        details.push('Прецизност уписа: ' + INTERVAL_PRECISION[data.precision] + '.');
+    } else if (literalText(data.date) && typeof data.dateKind === 'string' && Object.hasOwn(MUNICIPAL_ROW_DATE_ROLE,data.dateKind)) {
+      details.push(MUNICIPAL_ROW_DATE_ROLE[data.dateKind] + ': ' + day(data.date));
+    }
+    if (literalText(data.qualification)) details.push(data.qualification);
+  }
+  return details;
+}
+
 /** During the election silence a claim that names a candidate beside the vote is not shown or exported.
  * The rule itself is izborna-tisina.js; results and lists with a candidate's name are held here as well. */
-export const silence = () => { const rule = globalThis.DOSIJE_TISINA; return rule && rule.quiet() ? rule : null; };
+// The shared script is loaded before the catalogue module. Its CASE is the
+// permanent machine-record authority even when the temporary quiet window ends.
+let admittedMachineCase;
+export function machinePolicy() {
+  const rule = globalThis.DOSIJE_TISINA;
+  if (!rule || typeof rule !== 'object' || Array.isArray(rule) ||
+      !Object.hasOwn(rule, 'CASE') || typeof rule.CASE !== 'string' ||
+      !/^[a-z0-9]+(?:-[a-z0-9]+)+$/u.test(rule.CASE) ||
+      !['quiet','ready','hits','named','about'].every(k => typeof rule[k] === 'function') ||
+      rule.hits(rule.CASE) !== true || (admittedMachineCase !== undefined && admittedMachineCase !== rule.CASE))
+    throw new TypeError('Unavailable machine-record policy');
+  admittedMachineCase = rule.CASE;
+  return rule;
+}
+export const silence = () => {
+  const rule = machinePolicy(), quiet = rule.quiet();
+  if (typeof quiet !== 'boolean') throw new TypeError('Unavailable machine-record policy clock');
+  return quiet ? rule : null;
+};
 export function held(rule, claim) {
   if (!rule) return false;
-  const text = [claim.text, claim.relatedSubjectTitle, claim.data?.label].filter(Boolean).join(' ');
+  const text = [claim.text, claim.relatedSubjectTitle, claim.data?.label, typeof claim.dateNote === 'string' && claim.dateNote, typeof claim.publishedAt === 'string' && claim.publishedAt, ...roleDetails(claim)].filter(Boolean).join(' ');
   return rule.hits(text) || (rule.named(text) && (claim.section === 'election' || /глас|избор|листа|кандид/iu.test(text)));
+}
+
+/** A case participant row is an existing released role, not a new claim or
+ * participant-specific citation. No ID, inferred identity, or additional IO. */
+// Permanent machine-record guard uses the exact shared CASE, not an independent identity.
+const permanentSpecial = (value, policy) => typeof value === 'string' && (/(^|[\/#])izbori-27(?:\.html|[\/#?]|$)/i.test(value) || value.includes(policy.CASE));
+export const machineRecordHeld = (record, policy = machinePolicy()) => record.id === policy.CASE || permanentSpecial(record.page, policy);
+const MACHINE_HELD_MESSAGE = 'Овај запис није доступан у машинском издању.';
+export function participantDisclosure(record, rule = null) {
+  const hasParticipants = Object.prototype.hasOwnProperty.call(record, 'participants');
+  const present = record.kind === 'predmet' && hasParticipants;
+  const result = { present, rows: [], held: 0, malformed: 0, recordHeld: false };
+  let policy;
+  try { policy = machinePolicy(); } catch {
+    result.recordHeld = true; result.policyUnavailable = true;
+    result.held = Array.isArray(record.participants) ? record.participants.length : 0; return result;
+  }
+  const special = value => permanentSpecial(value, policy);
+  if (machineRecordHeld(record, policy)) {
+    result.recordHeld = true; result.held = Array.isArray(record.participants) ? record.participants.length : 0; return result;
+  }
+  if (!present) { if (hasParticipants) result.malformed++; return result; }
+  if (!Array.isArray(record.participants)) { result.malformed++; return result; }
+  const fields = ['id','name','role','status','type'], identities = new Map();
+  for (const row of record.participants) if (row && typeof row.id === 'string')
+    identities.set(row.id, (identities.get(row.id) ?? 0) + 1);
+  for (const row of record.participants) {
+    if (!row || typeof row !== 'object' || Array.isArray(row) || Object.keys(row).length !== fields.length ||
+        !fields.every(k => Object.prototype.hasOwnProperty.call(row,k)) ||
+        typeof row.id !== 'string' || row.id.startsWith('registry-') || !/^[A-Za-z0-9][A-Za-z0-9._~-]*$/u.test(row.id) || identities.get(row.id) !== 1 || !literalText(row.role) ||
+        !((row.status === 'RELEASED' && literalText(row.name) && literalText(row.type)) ||
+          (row.status === 'UNAVAILABLE' && row.name === null && row.type === null))) { result.malformed++; continue; }
+    const values = fields.map(k => row[k]).filter(v => typeof v === 'string');
+    const text = values.join(' ');
+    if (values.some(special)) { result.held++; continue; }
+    if (rule) {
+      const about = rule.about(record.page);
+      const blocked = value => special(value) || rule.hits(value, about) || rule.hits(record.title + ' ' + value, about);
+      if (values.some(blocked) || blocked(text) || (rule.named(text) && /глас|избор|листа|кандид/iu.test(text))) { result.held++; continue; }
+    }
+    result.rows.push({ name: row.name, role: row.role });
+  }
+  return result;
+}
+
+function participantSection(doc, disclosure) {
+  if (!disclosure.present) return null;
+  const section = element(doc, 'section');
+  section.append(element(doc,'h3','Забележени учесници у предмету'),
+    element(doc,'p','Ово су улоге забележене у овом предмету; нису доказ кривице или правног исхода појединца, нити засебна потврда из извора за сваког учесника.','sc-muted'));
+  if (disclosure.rows.length) {
+    const list = element(doc,'ul',undefined,'op-list');
+    for (const row of disclosure.rows) {
+      const item = element(doc,'li');
+      item.append(element(doc,'p',row.name ?? 'Име није доступно.'),element(doc,'p',row.role));
+      list.append(item);
+    }
+    section.append(list);
+  } else if (!disclosure.held && !disclosure.malformed) {
+    section.append(element(doc,'p','У овом издању нема доступних квалификованих записа о учесницима. То не значи да учесника није било.','sc-muted'));
+  }
+  if (disclosure.malformed) section.append(element(doc,'p','Неки записи о учесницима нису могли бити безбедно приказани.','sc-muted'));
+  return section;
 }
 
 function element(doc, tag, text, className) {
@@ -63,10 +193,15 @@ export function previewData(record, { titles = new Map(), rule = null } = {}) {
     if (claim.field === 'relation' && !/[\u0400-\u04ff]/.test(text)) text = 'Забележена веза; опис је у оригиналном запису.';
     const other = claim.relatedSubjectTitle ? ` (${claim.relatedSubjectTitle})` : '';
     const level = claim.level === 'SOURCE_REVIEW_PENDING' ? [LEVEL[claim.displayedLevel], 'уреднички преглед није завршен'].filter(Boolean).join(', ') : LEVEL[claim.level];
-    const notes = [PART[claim.field ?? claim.kind], claim.date && day(claim.date), claim.scheduled === true && 'заказано', level].filter(Boolean);
+    const dateNote = typeof claim.dateNote === 'string' && claim.dateNote.trim() ? claim.dateNote : '';
+    const publishedAt = typeof claim.publishedAt === 'string' && claim.publishedAt.trim() ? claim.publishedAt : '';
+    const recordedDate = claim.date && ((dateNote || publishedAt) ? 'датум у запису: ' + day(claim.date) : day(claim.date));
+    const notes = [PART[claim.field ?? claim.kind], recordedDate, dateNote && 'напомена о датуму: ' + dateNote, publishedAt && 'објављено: ' + day(publishedAt), claim.scheduled === true && 'заказано', level].filter(Boolean);
     const sources = cited(claim.sourceRefs);
     const citationNote = incompleteCitation(claim, sources);
+    const details = roleDetails(claim);
     return { text: plainDates(text) + other, note: notes.join(' · '), section: claim.section ?? null, sources,
+      ...(details.length ? { roleDetails: details } : {}),
       ...(citationNote ? { citationNote } : ['PARTIAL', 'UNAVAILABLE'].includes(claim.citationStatus) && !sources.length
         ? { citationNote: 'Доступност наведених извора није утврђена.' } : {}) };
   });
@@ -114,6 +249,7 @@ function claimList(doc, claims) {
     const row = element(doc, 'li');
     if (claim.note) row.append(element(doc, 'p', claim.note, 'sc-muted'));
     row.append(element(doc, 'p', claim.text));
+    for (const detail of claim.roleDetails ?? []) row.append(element(doc, 'p', detail, 'sc-muted'));
     if (claim.sources.length) row.append(sourceList(doc, 'Извори', claim.sources));
     if (claim.citationNote) row.append(element(doc, 'p', claim.citationNote, 'sc-muted'));
     else if (!claim.sources.length) row.append(element(doc, 'p', 'Извор уз овај навод није забележен.', 'sc-muted'));
@@ -202,7 +338,9 @@ function municipalUnknownSections(doc, record, rule) {
 
 /** Text nodes and links only, never HTML. */
 export function renderRecordPreview(doc, record, options = {}) {
-  const view = previewData(record, options), root = element(doc, 'article');
+  const disclosure = participantDisclosure(record, options.rule), root = element(doc, 'article');
+  if (disclosure.recordHeld) { root.append(element(doc,'p',disclosure.policyUnavailable ? MACHINE_HELD_MESSAGE : options.rule?.LINE ?? MACHINE_HELD_MESSAGE)); return root; }
+  const view = previewData(record, options);
   root.append(element(doc, 'h2', record.title), element(doc, 'p', KIND[record.kind], 'sc-muted'));
   const status = record.status;
   if (status && typeof status === 'object') {
@@ -210,9 +348,12 @@ export function renderRecordPreview(doc, record, options = {}) {
   }
   const links = element(doc, 'p', undefined, 'op-links');
   const page = element(doc, 'a', 'Отвори страну у Досијеу'); page.href = record.page; links.append(page);
-  if (options.path && !view.hidden) { const file = element(doc, 'a', 'Оригинални запис (JSON)'); file.href = options.path; links.append(file); }
+  if (options.path && !view.hidden && !disclosure.held && !disclosure.malformed) { const file = element(doc, 'a', 'Оригинални запис (JSON)'); file.href = options.path; links.append(file); }
   root.append(links);
-  if (view.hidden) root.append(element(doc, 'p', options.rule.LINE));
+  if (view.hidden || disclosure.held) root.append(element(doc, 'p', options.rule?.LINE ?? 'Део записа није доступан у машинском издању.'));
+  const participants = participantSection(doc, disclosure);
+  if (participants) root.append(participants);
+  else if (disclosure.malformed) root.append(element(doc,'p','Неки записи о учесницима нису могли бити безбедно приказани.','sc-muted'));
   if (!view.shown.length && !view.hidden) root.append(element(doc, 'p', 'У овом запису нема објављених навода.'));
   const sections = new Map();
   for (const claim of view.shown) sections.set(claim.section, [...(sections.get(claim.section) ?? []), claim]);
@@ -225,6 +366,11 @@ export function renderRecordPreview(doc, record, options = {}) {
       root.append(place);
     } else root.append(element(doc, 'h3', section ? SECTION[section] ?? 'Остало' : 'Шта пише у запису'));
     if (typeof note === 'string') place.append(element(doc, 'p', plainDates(note), 'sc-muted'));
+    const recipientNote = record.sections?.grants?.recipientNote;
+    if (section === 'grants' && typeof recipientNote === 'string' && recipientNote.trim() &&
+        record.claims.some(c => c.section === 'grants' && c.role === 'recipients' && !held(options.rule,c)) &&
+        !(options.rule && options.rule.hits(recipientNote)))
+      place.append(element(doc, 'p', recipientNote, 'sc-muted'));
     place.append(claimList(doc, claims));
   }
   const missing = municipalUnknownSections(doc, record, options.rule);

@@ -112,6 +112,13 @@
     const x=b.people[p];need(x&&id(x[0])&&isText(x[1]),'person identity');
     return {id:x[0],name:latin(x[1]),original:x[1],href:'../index.html#/osoba/'+encodeURIComponent(x[0])};
   }
+  // A recorded date preserves its literal precision. Empty means no date was supplied;
+  // non-date strings are not admissible evidence or quiet-mode presentation text.
+  function recordedDate(E,value){
+    if(value==='')return true;
+    if(!isText(value)||!/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(value)||value.slice(0,4)==='0000')return false;
+    return E.isDay(value+(value.length===4?'-01-01':value.length===7?'-01':''));
+  }
   // The stock engine consumes the existing board. These checks reject malformed identities, not valid roles.
   function prepare(E,raw){
     need(raw&&raw.v===1&&E.isDay(raw.edition)&&E.isDay(raw.snapshot)&&Array.isArray(raw.groups)&&Array.isArray(raw.posts)&&Array.isArray(raw.people)&&Array.isArray(raw.terms)&&Array.isArray(raw.vacant)&&Array.isArray(raw.cabinets)&&raw.sources&&typeof raw.sources==='object'&&!Array.isArray(raw.sources),'board shape');
@@ -122,10 +129,10 @@
     const window=w=>Array.isArray(w)&&w.length===2&&w.every(E.isDay)&&w[0]<=w[1];
     const personIndex=n=>Number.isInteger(n)&&n>=0&&n<raw.people.length;
     const sources=a=>Array.isArray(a)&&a.every(i=>isText(i)&&own(raw.sources,i));
-    for(const [k,s] of Object.entries(raw.sources))need(k&&Array.isArray(s)&&s.length===4&&s.every(isText),'source');
+    for(const [k,s] of Object.entries(raw.sources))need(k&&Array.isArray(s)&&s.length===4&&s.every(isText)&&recordedDate(E,s[2]),'source');
     for(const t of raw.terms){
       need(t&&posts.has(t.o)&&personIndex(t.p)&&(!t.v||own(ACTING,t.v))&&Array.isArray(t.r)&&t.r.length>0&&(t.seen?Array.isArray(t.seen)&&t.seen.length&&t.seen.every(window):window(t.a)&&(!t.b||window(t.b))),'term');
-      for(const r of t.r)need(Array.isArray(r)&&r.length===11&&r.slice(0,7).every(isText)&&sources(r[7])&&isText(r[8])&&(!r[9]||Array.isArray(r[9])&&r[9].every(isText))&&(!r[10]||Array.isArray(r[10])&&isText(r[10][0])&&sources(r[10][1])),'record');
+      for(const r of t.r)need(Array.isArray(r)&&r.length===11&&r.slice(0,7).every(isText)&&recordedDate(E,r[3])&&recordedDate(E,r[4])&&sources(r[7])&&isText(r[8])&&(r[9]===0||Array.isArray(r[9])&&r[9].length>0&&r[9].every(value=>value!==''&&recordedDate(E,value)))&&(!r[10]||Array.isArray(r[10])&&isText(r[10][0])&&sources(r[10][1])),'record');
     }
     for(const v of raw.vacant)need(v&&posts.has(v.o)&&personIndex(v.p)&&E.isDay(v.d)&&isText(v.t)&&sources(v.s),'cessation');
     need(raw.cabinets.every(window)&&(!raw.cabinetSeen||Array.isArray(raw.cabinetSeen)&&raw.cabinetSeen.length===3&&E.isDay(raw.cabinetSeen[0])&&isText(raw.cabinetSeen[1])&&sources(raw.cabinetSeen[2])),'cabinet');
@@ -151,7 +158,24 @@
     function link(parent,label,url,lang){
       const a=add(parent,'a',label);a.href=url;a.rel='noopener noreferrer';if(lang)a.lang=lang;return a;
     }
-    function sourceList(parent,b,ids,context){
+    let sourceAnchors=[];
+    const officeDay=(b,row,day)=>lookup(POSTS,row.key,latin(b.post[row.key][2]))+' · Compared on '+dateText(day);
+    function qualifySourceNames(){
+      // Only already-visible, safe anchors participate. Distinct destinations
+      // sharing the same visible label get a derived ordinal, not a raw ID.
+      const groups=new Map();
+      for(const {label,url} of sourceAnchors){
+        if(!groups.has(label))groups.set(label,new Set());
+        groups.get(label).add(url);
+      }
+      const ranks=new Map([...groups].map(([label,urls])=>[label,[...urls].sort()]));
+      for(const {anchor,label,url,parts} of sourceAnchors){
+        const group=ranks.get(label);
+        const suffix=group.length>1?'Source link '+(group.indexOf(url)+1)+' of '+group.length+' with this label':'';
+        anchor.setAttribute('aria-label',[label,...parts,suffix].filter(Boolean).join(' · '));
+      }
+    }
+    function sourceList(parent,b,ids,context,meaning){
       const list=add(parent,'ul');
       for(const sid of [...new Set(ids)]){
         const item=add(list,'li'),s=b.sources[sid];
@@ -159,7 +183,12 @@
         const [title,publisher,published,url]=s;
         if(guarded([context,sid,title,publisher,url])){add(item,'span','Source details held during election silence.');continue;}
         const label=(publisher?publisher+': ':'')+title;
-        if(safeURL(url))link(item,label,url,'sr-Cyrl');else add(item,'span',label+' (no safe source link)');
+        if(safeURL(url)){
+          const anchor=link(item,label,url,'sr-Cyrl');
+          const parts=[...meaning,context?'Person named in the record: '+latin(context):'',published?'Source dated '+dateText(published):'Source date not recorded']
+            .filter(part=>part&&!guarded([part]));
+          sourceAnchors.push({anchor,label,url,parts});
+        }else add(item,'span',label+' (no safe source link)');
         if(published)add(item,'span',' · '+dateText(published));
       }
     }
@@ -169,16 +198,18 @@
       link(parent,who.name,who.href);if(who.name!==who.original){const o=add(parent,'small',' · '+who.original,'muted');o.lang='sr-Cyrl';}
       return who.original;
     }
-    function sourceRecord(parent,b,r,context){
+    function sourceRecord(parent,b,r,context,office){
       const item=add(parent,'li');
       if(guarded([context,...r.slice(0,7),r[8],r[10]&&r[10][0]])){add(item,'p','Source record details held during election silence.');return;}
-      add(item,'p',lookup(KINDS,r[0],'Record kind not recorded')+' · '+lookup(LEVELS,r[6],LEVELS.u));
+      const kindLevel=lookup(KINDS,r[0],'Record kind not recorded')+' · '+lookup(LEVELS,r[6],LEVELS.u);
+      add(item,'p',kindLevel);
       const sr=add(item,'p',[r[1],r[2],r[8]].filter(Boolean).join(' · '));sr.lang='sr-Cyrl';
-      add(item,'p',r[9]?'Observed: '+r[9].map(dateText).join(', '):'Recorded period: '+dateText(r[3])+(r[4]?' to '+dateText(r[4]):'; no end recorded'));
+      const timing=r[9]?'Observed: '+r[9].map(dateText).join(', '):'Recorded period: '+dateText(r[3])+(r[4]?' to '+dateText(r[4]):'; no end recorded');
+      add(item,'p',timing);
       if(r[5]){const by=add(item,'p','Appointing authority in the record: '+r[5]);by.lang='sr-Cyrl';}
       else if(r[0]!=='p')add(item,'p','Appointing authority not recorded.','muted');
-      sourceList(item,b,r[7],context);
-      if(r[10]){const end=add(item,'p','Recorded cessation: '+r[10][0]);end.lang='sr-Cyrl';sourceList(item,b,r[10][1],context);}
+      sourceList(item,b,r[7],context,[office,kindLevel,timing]);
+      if(r[10]){const end=add(item,'p','Recorded cessation: '+r[10][0]);end.lang='sr-Cyrl';sourceList(item,b,r[10][1],context,[office,'Recorded cessation']);}
     }
     function holder(parent,b,row,h,day){
       const box=add(parent,'div',undefined,'person'),name=add(box,'p'),context=personName(name,b,h.p);
@@ -188,8 +219,8 @@
       if(row.state==='smena')add(box,'span',h.out?'Outgoing on this date':'Incoming on this date','status-tag');
       const why=reason(E,b,h);if(why)add(box,'p',why,'muted');
       const details=add(box,'details');add(details,'summary','Records and sources ('+h.t.r.length+')');
-      const list=add(details,'ul');for(const r of h.t.r)sourceRecord(list,b,r,context);
-      if((h.why==='vlada'||h.why==='posle-vlade')&&b.cabinetSeen){add(details,'p','Source for cabinet observation:');sourceList(details,b,b.cabinetSeen[2],context);}
+      const list=add(details,'ul');for(const r of h.t.r)sourceRecord(list,b,r,context,officeDay(b,row,day));
+      if((h.why==='vlada'||h.why==='posle-vlade')&&b.cabinetSeen){add(details,'p','Source for cabinet observation:');sourceList(details,b,b.cabinetSeen[2],context,[officeDay(b,row,day),'Source for cabinet observation: '+dateText(b.cabinetSeen[0])]);}
     }
     function side(parent,b,row,day){
       const box=add(parent,'section',undefined,'day');add(box,'h4',dateText(day));const state=rowState(row);
@@ -201,7 +232,7 @@
         const note=add(box,'p');const context=personName(note,b,v.p);
         if(!guarded([context,v.t])){const raw=add(box,'p',v.t);raw.lang='sr-Cyrl';}
         else add(box,'p','Record detail held during election silence.');
-        sourceList(box,b,v.s,context);
+        sourceList(box,b,v.s,context,[officeDay(b,row,day),v.k==='t'?'Temporary authority is recorded; no holder is established for this date.':'The source records cessation of a term; no holder is established for this date.']);
       }
       for(const h of row.holders)holder(box,b,row,h,day);
       if(row.maybe.length){add(box,'p','Other possible recorded holders:','muted');for(const h of row.maybe)holder(box,b,row,h,day);}
@@ -215,6 +246,7 @@
       if(!still())return hide('The address changed. Reload to read its records.');
       const A=E.board(b,a),B=E.board(b,c);
       need(A.length===b.posts.length&&B.length===b.posts.length&&A.every((r,i)=>r.key===B[i].key&&r.key===b.posts[i][0]),'board order');
+      sourceAnchors=[];
       const fragment=doc.createDocumentFragment();
       add(fragment,'h2','Recorded office comparison');
       add(fragment,'p','Source edition: '+dateText(b.edition)+' · register snapshot: '+dateText(b.snapshot)+(b.cabinetSeen?' · cabinet observation: '+dateText(b.cabinetSeen[0]):'' )+'.','note');
@@ -237,6 +269,7 @@
       }
       // Nothing from a malformed or superseded response is committed to the live DOM.
       if(!still())return hide('The address changed. Reload to read its records.');
+      qualifySourceNames();
       clear(host);host.append(fragment);host.hidden=false;status.textContent=A.length+' offices compared.';
     }
     async function open(){

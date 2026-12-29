@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/slucaj/zijin-bor-air-pollution-oversight.xml</id>
  <title>Досије: Бор: инспекцијски поступци због загађења ваздуха</title>
  <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/zijin-bor-air-pollution-oversight.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-bor-air-pollution-oversight/1d7cfd68</id>
+  <title>Нов догађај у предмету: РЕРИ је објавио да је Виши суд у Зајечару потврдио пресуду Основног суда у Бору против компаније Serbia Zijin Copper због загађења ваздуха крајем 2019. и током…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=6" />
+  <summary type="text">Датум: 2026-12-23. Извор: Форбс Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-bor-air-pollution-oversight/6e1a5d39</id>
+  <title>Нов догађај у предмету: Привредни апелациони суд у Београду казнио је компанију са 400.000 динара, пренео је ББЦ позивајући се на ЦИНС. Одлука је донета 14 месеци после првостепене од…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=5" />
+  <summary type="text">Датум: 2021. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-bor-air-pollution-oversight/193eb5cd</id>
+  <title>Стање предмета: Према РЕРИ-ју, компанија је у октобру 2026. правноснажно осуђена на милион динара због загађења ваздуха; објављено 23. децембра 2026.</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight" />
+  <summary type="text">Датум: 2026-12-23.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-bor-air-pollution-oversight/8a4e1a1a</id>
   <title>Нов догађај у предмету: ЦИНС је у октобру 2020. навео да је компанија Зиђин Бор Копер у јулу 2020. првостепено осуђена због загађења; извор не наводи ток жалбе.</title>
@@ -43,12 +64,5 @@
   <updated>2026-10-24T00:00:00Z</updated>
   <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight?dogadjaj=0" />
   <summary type="text">Датум: 2018. Извор: Center for Investigative Journalism of Serbia.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/slucaj/zijin-bor-air-pollution-oversight/6ea28e7f</id>
-  <title>Стање предмета: Првостепена осуда компаније у јулу 2020, према ЦИНС-у; ток жалбе није наведен</title>
-  <updated>2020-07-01T00:00:00Z</updated>
-  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zijin-bor-air-pollution-oversight" />
-  <summary type="text">Датум: 2020-07.</summary>
  </entry>
 </feed>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/osoba/registry-person-5029030.xml</id>
+ <title>Досије: Александра Делић (Радосављевић)</title>
+ <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/registry-person-5029030.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/registry-person-5029030" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/113d1478</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Скупштина града Шапца именовала је глумца из ансамбла за вршиоца дужности директора и нове чланове управног и надзорног одбора. Најављен је конкурс…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-25. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/1f784d84</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Директорка Александра Делић поднела је оставку. Поручила је да одлази мирне савести. Синдикат је рекао да се на оставку предуго чекало.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-23. Извор: Радар.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/3b904014</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Синдикат „Независност“ тражио је смену управе, ванредну контролу пословања и укидање измена из фебруара 2025. Најавио је штрајкове упозорења.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-03. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/80f3ea68</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Пред Основним судом у Шапцу одржано је прво рочиште по тужби отпуштене запослене. Директорка није дошла, а њени адвокати су доставили доказ да је на…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-11-07. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/17d9e4b8</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Запослена на укинутом месту добила је отказ. Према N1, претпоставља се да је разлог њена јавна подршка студентима. То није потврђено.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-02-07. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/42906245</id>
+  <title>Догађај у повезаном предмету: Шабачко позориште: отказ, протести запослених и нова управа: Донете су измене распореда радних места у позоришту. Укинуто је место организатора програма.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/sabac-public-theatre-management-labour-dispute-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-02-06. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/c439219a</id>
+  <title>Функција или улога: Директор / Шабачко позориште. Именовао: Скупштина града Шапца.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029030-aleksandra-delic-radosavljevic" />
+  <summary type="text">Датум: 2025-04-02. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/9bbbacaa</id>
+  <title>Функција или улога: В.Д. Директора / Шабачко позориште. Именовао: Скупштина града Шапца.</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029030-aleksandra-delic-radosavljevic" />
+  <summary type="text">Датум: 2024-02-09. Извор: Imovina funkcionera.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/registry-person-5029030/4add7f15</id>
+  <title>Нов извор: Имовина и функције: Aleksandra Delić (Radosavljević)</title>
+  <updated>2026-10-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5029030-aleksandra-delic-radosavljevic" />
+  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
+ </entry>
+</feed>

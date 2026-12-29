@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/krivelj-village-relocation-noise-oversight-2023-2026.xml</id>
+ <title>Досије: Кривељ: пријава због буке из рудника одбачена док се чекало мерење</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/krivelj-village-relocation-noise-oversight-2023-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krivelj-village-relocation-noise-oversight-2023-2026/fca8a9d3</id>
+  <title>Нов догађај у предмету: CORE је саопштио да тужилаштво није сачекало резултате мерења буке ни саслушало мештане.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-26. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krivelj-village-relocation-noise-oversight-2023-2026/759cd292</id>
+  <title>Нов догађај у предмету: Основно јавно тужилаштво у Зајечару одбацило је пријаву мештана за привредни преступ због буке. Навело је да нема доказа да је преступ извршен.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-14. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krivelj-village-relocation-noise-oversight-2023-2026/c6e6a7e4</id>
+  <title>Нов догађај у предмету: 021.rs је пренео тврдње удружења CORE да се рудник приближио кућама, школи и гробљу и да се не зна када ће и под којим условима село бити пресељено.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-10-06. Извор: 021.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/krivelj-village-relocation-noise-oversight-2023-2026/2cde2466</id>
+  <title>Стање предмета: Тужилаштво је пријаву одбацило 14. децембра 2026, објављено 26. децембра. Резултат мерења буке није нађен.</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/krivelj-village-relocation-noise-oversight-2023-2026" />
+  <summary type="text">Датум: 2026-12-26.</summary>
+ </entry>
+</feed>

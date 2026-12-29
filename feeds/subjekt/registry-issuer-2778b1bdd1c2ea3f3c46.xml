@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46.xml</id>
  <title>Досије: Алта Банка (некад Јубмес банка) Београд</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-24T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46/87129ac4</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Банка Поштанска штедионица објавила је да је клијентима Алта банке исплатила 318,79 милиона евра осигураних депозита, око 94 одсто укупног износа.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=14" />
+  <summary type="text">Датум: 2026-12-27. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46/93e3a5a8</id>
+  <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Гувернерка Јоргованка Табаковић рекла је скупштинском Одбору за финансије да НБС до 28. октобра није знала за проблеме у банци. Председник Одбора Д…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/alta-banka-license-revocation-2026?dogadjaj=13" />
+  <summary type="text">Датум: 2026-12-21. Извор: Инсајдер.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-issuer-2778b1bdd1c2ea3f3c46/50c21490</id>
   <title>Догађај у повезаном предмету: АЛТА банка: одузимање дозволе за рад, стечај и истрага ТОК-а: Виши суд у Београду продужио је за 30 дана притвор власнику банке и двојици запослених, због могућег утицаја на сведоке и понављања дела, а власник…</title>

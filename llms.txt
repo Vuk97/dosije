@@ -2,7 +2,7 @@
 
 > Javni pregled predmeta, osoba, subjekata i opština u Srbiji, sa navodima i upućivanjem na izvore.
 
-Mašinski format v1. Javno izdanje: 6beb1ba0fe3ab43e6d898d609c49b42be47aab17. Datum izdanja: 2026-10-24.
+Mašinski format v1. Javno izdanje: 95e9fc9035f60a8da47f61799ffd8c19177edc49. Datum sklapanja grafa: 2026-10-24.
 
 ## Podaci
 
@@ -15,11 +15,21 @@ Mašinski format v1. Javno izdanje: 6beb1ba0fe3ab43e6d898d609c49b42be47aab17. Da
 - [Metodologija](./#/metodologija): kako su navodi i izvori predstavljeni.
 - [Ispravke i izvori](./#/doprinesi): prijava greške ili dodatnog izvora.
 
-Broj izvezenih zapisa: osoba=458, predmet=178, subjekt=5012, opstina=202.
+Broj izvezenih zapisa: osoba=458, predmet=200, subjekt=5012, opstina=202.
 
-U indeksu je path relativna putanja prema podaci/v1/ (gde je indeks.json), page je puna adresa javne stranice, a sha256 sažetak tačnih bajtova JSON zapisa. Oznaka editionDate je datum izdanja, ne datum izvora.
+U indeksu je path relativna putanja prema podaci/v1/ (gde je indeks.json), page je puna adresa javne stranice, a sha256 sažetak tačnih bajtova JSON zapisa. Oznaka editionDate je datum sklapanja objavljenog grafa iz meta.assembledAt (prvih 10 znakova), ne datum objave izdanja, izvora ili događaja, niti period obuhvata; null znači da datum nije naveden.
 
 Svaki zapis ima tabelu sources; claims[].sourceRefs i opcioni profileSourceRefs su celobrojni indeksi od nule u toj tabeli, ne identifikatori ili nivoi navoda. Izvorni redosled i ponavljanja se čuvaju: [2,0,2] znači sources[2], sources[0], sources[2]. Koristite istu tabelu konkretnog zapisa; ne spajajte različite izvore samo po imenu ili id.
+
+firstDate i lastDate su najmanja i najveća neprazna datumska oznaka iz evidentirane hronologije, poređena kao tekst u izvornoj preciznosti; uključuju najavljene tačke. Null znači da nema datumske oznake, ne period obuhvata. claims[].scheduled=true nije potvrda izvršenja, čak ni kada je poslednja datumska oznaka.
+
+recordedEventCount i recordedParticipantCount su broj tačaka hronologije i broj različitih identifikatora kvalifikovanih učesnika u sažetku konkretnog predmeta. Nula ne dokazuje da događaja ili učesnika nije bilo; zbir između predmeta nije broj jedinstvenih osoba. releasedEventCount i releasedParticipantCount broje redove prethodno pripremljenih i proverenih skupova podataka pre dodatnog zadržavanja sadržaja u mašinskom izvezu. Za stvarno dostupne redove čitati claims sa kind=event i participants iz konačnog zapisa, ne pretpostavljati potpunost.
+
+Opciona polja claims[].dateNote i claims[].publishedAt čuvaju izričito zabeleženu ulogu datuma i datum objave istog događaja; datum objave nije datum događaja. Izostanak polja nije potvrda datuma.
+
+claims[].data.date / dateKind: Datumska oznaka konkretnog opštinskog reda i njena izričita uloga (dateKind), odvojene od sources[].date pojedinačnih citata. case status date je datum stanja ili rezervni datum provere predmeta; reviewed source event date je zabeležena datumska oznaka pregledane hronološke tačke, ne nužno dan događaja. award year, day unknown je samo godina dodele, ne datum snimka arhive; archive capture je datum snimka arhive, ne dan izbora. observed register je datum zapažanja registra, ne početak ili kraj mandata. article date in geo index i article date in retained exact URL and publisher metadata čuvaju datum iz odgovarajućih metapodataka, ne potvrđuju vreme događaja. registry last modification je datum prijavljene poslednje izmene registra, ne datum ugovora, plaćanja ili izvršenja. Jednaki datumi ne znače istu ulogu; izostanak ne potvrđuje datum.
+
+U konkursima count je broj arhivskih redova, ne broj jedinstvenih odluka o dodeli. rsd je nominalni zbir, ne dokaz isplate. sections.grants.note čuva izvorni vremenski obuhvat; recipientNote čuva odvojeni obuhvat pregledanih identiteta primalaca. Redovi mogu da se preklapaju; ne sabirati zbir primalaca sa ukupnim zbirom.
 
 Modul selection.mjs nudi i verifySelection(data, receipt): lokalna provera oba originalna Uint8Array, SHA-256, raspona, identiteta, izdanja i razdvajača. Vraća true ili prijavljuje grešku. To je slaganje sa dostavljenom potvrdom, ne autentičnost potvrde ili istinitost navoda.
 
@@ -28,6 +38,38 @@ Modul selection.mjs nudi i verifySelection(data, receipt): lokalna provera oba o
 status može biti tekstualna oznaka ili objekat. Kod osoba tekst opisuje pokrivenost profila (sourced-public-profile, source-unresolved, ELECTION_CONTENT_EXCLUDED); kod subjekata objavljeni status pregleda ili zapisa (npr. AI_SOURCE_REVIEW_PENDING_EDITORIAL, UNKNOWN); kod opština pokrivenost javnim prikazom. Nemojte čitati te oznake kao pravni ishod.
 
 Objekat status predmeta, kada je dostupan, sadrži label i asOf (zabeleženo stanje i njegov datum), availability (RECORDED ili UNKNOWN), graphContext (MATCHED ili UNAVAILABLE), verificationStatus i opcione reviewLabel, reviewNote (stanje pregleda). legalOutcome je oznaka ishoda u objavljenom zapisu predmeta; legalOutcomeLabel je tekst za čitaoca, koji može precizirati izvorni zapis. Čitajte ih odvojeno, ne zaključujte oznaku iz teksta ili ishod pojedinačne osobe iz ishoda predmeta. Ako status nije objekat ili polja nedostaju, pravni ishod ne dopunjavajte pretpostavkom.
+
+## Uloge navoda, citata i učesnika
+
+claims[].citationStatus: Status razrešenja citata predmeta: NONE_RECORDED (nema navedenih identifikatora), UNAVAILABLE (nijedan nije razrešen), PARTIAL (deo je razrešen), RESOLVED (svi navedeni su razrešeni). Ne potvrđuje istinitost navoda.
+
+claims[].sourceCoverage / attribution / attributionCaveat: Pokrivenost citatima pojedinačnog navoda osobe (resolved, partial, unknown) i pripisivanje kod subjekta (CITED, PARTIAL, UNAVAILABLE) nisu iste oznake. attributionCaveat je napomena o ograničenju; ni razrešen citat nije dokaz istinitosti.
+
+claims[].claimClass / displayedLevel / verificationStatus / verificationLabel: Kod pregleda navoda osobe claimClass i displayedLevel su izvorna/prikazana klasifikacija, a level je kvalifikovani nivo (npr. SOURCE_REVIEW_PENDING ili SOURCE_UNRESOLVED). verificationStatus i verificationLabel opisuju pregled; predloženi FACT nije potvrđena činjenica. Izostanak statusa nije potvrda pregleda. Kod opcionog objavljenog mašinskog sažetka profila displayedLevel čuva izvornu oznaku pouzdanosti (visoka, srednja, niska), dok level može biti SOURCE_UNRESOLVED ako nedostaje ili nije razrešena neka referenca; oznaka pouzdanosti nije potvrda navoda. Kod hronološke tačke predmeta verificationStatus pripada samo tačno usaglašenom izvornom događaju; kod navoda subjekta čuva izričito navedenu vrednost pregleda tog navoda. To nije status pregleda celog profila, predmeta ili izvora.
+
+claims[].reviewId / claimClassLabel / reviewNotices: Identifikator pregleda, oznaka izvorne klase i objavljene napomene o pregledu, uključujući prethodni predlog koji čeka pregled i istorijski predlog. Ne menjaju kvalifikovani nivo navoda.
+
+claims[].period: Izvorna oznaka perioda navoda subjekta, kada je navedena; kod veze subjekata nije nužno početak ili kraj odnosa, niti dokaz trenutnog odnosa. Izostanak nije potvrđen period.
+
+sources[].verificationStatus: Status pregleda izvora, odvojen od statusa navoda ili predmeta. Nije potvrda istinitosti niti dozvola za preuzimanje teksta.
+
+participants[].id / role / name / type / status: Evidentirana uloga u konkretnom predmetu; RELEASED čuva objavljeno ime i vrstu, UNAVAILABLE ima name i type null. Ne utvrđuje krivicu ni ishod, niti citat za svakog učesnika; prazna lista znači da nema kvalifikovanih objavljenih redova, ne da niko nije učestvovao.
+
+status.availability / graphContext / verificationStatus / reviewLabel / reviewNote: RECORDED/UNKNOWN označava dostupnost zabeleženog stanja. MATCHED znači slaganje javnog grafa sa objavljenim zapisom po naslovu, oblasti, oznaci i datumu stanja i skupu identifikatora izvora; ne potvrđuje svaki navod ili učesnika. UNAVAILABLE znači da takvo slaganje nije utvrđeno; pregled stanja odvojiti od pravnog ishoda i istinitosti navoda.
+
+claims[].eventKind / by: eventKind je izvorna vrsta hronološke tačke, null znači da vrsta nije navedena, ne pravni ishod. by je izvorno pripisani davalac odgovora, null znači da nije naveden; nije nezavisna potvrda identiteta.
+
+claims[].relatedSubjectId / relatedSubjectTitle: Kod veze subjekta: izvorni identifikator povezanog subjekta i prikazani naslov. Za spajanje koristiti kind=subjekt i relatedSubjectId, ne naslov; veza nije dokaz kontrole ili odgovornosti.
+
+claims[].section / role: section je opštinski odeljak; role je uloga konkretnog reda, npr. grants za arhivske zbirne redove i recipients za pregledane primaoce u istom odeljku. To nisu dodatni zbirni iznosi niti dokaz isplate.
+
+claims[].caveat / caveats / confidence / reviewStatus: Objavljena napomena, niz napomena, izvorna ocena pouzdanosti ako je navedena i status pregleda navoda. Ne izvoditi novu ocenu ili skalu iz izostanka polja; to nisu pravne ocene ni potvrde istinitosti.
+
+sections.*.coverage.scope / basis / result: scope=STAGED_REVIEWED_PROJECTION_ONLY znači samo zadržanu pregledanu projekciju, ne potpunu pretragu. TYPED_REGISTER_ROWS je registar po šifri, REVIEWED_PLACE_GRAPH pregledana veza šifre i mesta. QUALIFIED_ROWS znači da postoje kvalifikovani redovi. NO_TYPED_ROW znači da nema reda sa šifrom u zadržanom registru; TYPED_ROW_NO_QUALIFIED_ROWS da šifra postoji bez kvalifikovanog reda; NO_REVIEWED_PLACE_LINK da veza nije ustanovljena; NO_QUALIFIED_ROWS da veza postoji bez kvalifikovanih redova. Ništa od toga ne dokazuje nulu, odsustvo aktivnosti ili potpuni obuhvat.
+
+sections.*.coverage.sources[].url / publisher / date / dateKind: Neposredni javni citati o obuhvatu pregleda, sa izričitim datumom i ulogom datuma, ne sourceRefs pojedinačnog navoda. Prazan niz ne znači da je sve pregledano.
+
+sections.*.coverage.publicationStatus: Opciona oznaka zadržanog izbornog sadržaja: PARTIAL_ELECTION_EXCLUSION ili ELECTION_CONTENT_EXCLUDED; odvojena od rezultata pregleda. Izostanak oznake ne dokazuje da je obuhvat potpun.
 
 ## Obuhvat opštinskih zapisa
 

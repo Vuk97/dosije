@@ -1,0 +1,30 @@
+/* Провери свој град: додаци изгледу Суднице (sudnica-view.css). */
+.gr-form { grid-template-columns: 1fr auto; }
+.gr-list, .gr-rows, .gr-table, .gr-more { margin: 0; padding: 0; list-style: none; }
+.gr-list li { border-bottom: 1px solid #3c5f57; }
+.gr-list a { display: block; padding: .65rem .2rem; font-weight: 700; text-decoration: none; }
+.gr-list a:hover { background: #28574b; }
+.gr-list small { display: block; color: #c4d4c5; font-size: .88rem; font-weight: 400; }
+.sd .gr-name { margin-top: 1.2rem; font-size: clamp(2rem, 7vw, 3rem); }
+.gr-know { max-width: 72ch; margin: 1rem 0; padding: .8rem 1rem; border: 1px dashed #8aa89a; border-radius: 8px; }
+.gr-know h2 { margin-top: 0; }
+.gr-know li { margin: .35rem 0; }
+.gr-know ul { margin: .4rem 0; padding-left: 1.2rem; }
+.gr-level { display: flex; align-items: baseline; gap: .6rem; }
+.gr-level i { flex: none; font: 900 1rem/1 Georgia, serif; font-style: normal; color: #10292a; background: var(--n); border-radius: 50%; width: 1.7rem; height: 1.7rem; display: inline-flex; align-items: center; justify-content: center; }
+.n1 { --n: #e58d62; } .n2 { --n: #f1c77f; } .n3 { --n: #d9cf7c; } .n4 { --n: #b3cfae; } .n5 { --n: #a9b8ad; }
+.gr-row { max-width: 82ch; margin: .7rem 0; padding: .8rem .95rem; border: 1px solid #54766b; border-left: 5px solid var(--n); border-radius: 8px; background: #143433; }
+.gr-row h3 { margin: .3rem 0; font: 700 1.12rem/1.3 Georgia, serif; }
+.gr-row p { margin: .35rem 0; }
+.gr-carry { color: #d6e2d2; font-size: .92rem; }
+.gr-term { color: #f1c77f; font-weight: 700; }
+.gr-more li { margin: .3rem 0; font-size: .95rem; }
+.gr-go { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+.gr-go a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.gr-tools { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0; }
+.gr-table { columns: 3 300px; column-gap: 2rem; }
+.gr-table li { break-inside: avoid; border-bottom: 1px solid #28494a; }
+.gr-table a { display: block; padding: .5rem 0; font-weight: 700; text-decoration: none; }
+.gr-table small { display: block; color: #c4d4c5; font-size: .85rem; font-weight: 400; }
+.gr-table a:hover { background: #28574b; }
+@media (max-width: 520px) { .gr-form { grid-template-columns: 1fr; } }

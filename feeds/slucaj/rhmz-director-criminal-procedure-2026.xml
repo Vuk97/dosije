@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/rhmz-director-criminal-procedure-2026.xml</id>
+ <title>Досије: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/rhmz-director-criminal-procedure-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/rhmz-director-criminal-procedure-2026/332c2c31</id>
+  <title>Нов догађај у предмету: Објављено је да је Виши суд у Београду директору РХМЗ-а одредио притвор до 30 дана због могућег утицаја на сведоке и понављања дела. Једна особа не сме да напу…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/rhmz-director-criminal-procedure-2026/eda929ce</id>
+  <title>Нов догађај у предмету: Објављено је да су осумњичени саслушани и да нису износили одбрану. Тужилаштво је предложило притвор за све троје. Навело је опасност од бекства, утицаја на св…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-04. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/rhmz-director-criminal-procedure-2026/870c0429</id>
+  <title>Нов догађај у предмету: Полиција је по налогу Вишег јавног тужилаштва у Београду ухапсила директора РХМЗ-а Југослава Николића и још две особе због сумње на прање новца. Одређено им је…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-03. Извор: 021.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/rhmz-director-criminal-procedure-2026/0060dff3</id>
+  <title>Стање предмета: Директору је одређен притвор до 30 дана, објављено је 5. новембра 2026. Није нађено да ли је притвор продужен ни да ли има оптужнице.</title>
+  <updated>2026-11-05T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026" />
+  <summary type="text">Датум: 2026-11-05.</summary>
+ </entry>
+</feed>

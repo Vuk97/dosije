@@ -1,7 +1,7 @@
 /** Public index search only. No record bodies or source URLs are requested. */
 import { openURL } from './reader.mjs';
 import { exportSelection } from './selection.mjs';
-import { KIND as LABEL, held, mountRecordPreview, silence } from './preview.mjs';
+import { KIND as LABEL, held, mountRecordPreview, participantDisclosure, silence, machinePolicy, machineRecordHeld } from './preview.mjs';
 
 const KINDS = Object.freeze(['osoba', 'predmet', 'subjekt', 'opstina']);
 const CYR = Object.freeze(Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш').map((letter, i) => [letter,
@@ -14,8 +14,11 @@ const folded = value => Array.from(value.normalize('NFC').toLocaleLowerCase('sr'
 /** Literal textual search, with case and Serbian script variants folded only
  * for retrieval. No identity joins or deduplication. Source ordering retained.
  */
-export function createCatalog(edition) {
-  const records = Object.freeze(KINDS.flatMap(kind => edition.list(kind).map(entry => Object.freeze({
+export function createCatalog(edition, policy = null) {
+  // Offline callers already own the verified index; this is a pure query helper.
+  // Browser disclosure explicitly supplies the existing shared policy.
+  if (policy !== null && (typeof policy.CASE !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)+$/u.test(policy.CASE) || typeof policy.hits !== 'function' || policy.hits(policy.CASE) !== true)) throw new TypeError('Invalid catalogue policy');
+  const records = Object.freeze(KINDS.flatMap(kind => edition.list(kind).filter(entry => policy === null || !machineRecordHeld(entry, policy)).map(entry => Object.freeze({
     ...entry, kind, titleSearch: folded(entry.title), idSearch: folded(entry.id),
   }))));
   return Object.freeze({
@@ -63,8 +66,15 @@ function resultRow(doc, row, checked, onChoose, onPreview) {
 /** Names of the records in an exported file that hold what the election silence covers. The file is exact
  * published bytes, so a record is either whole in it or not there. */
 function withheld(rule, bytes) {
-  return new TextDecoder().decode(bytes).split('\n').filter(Boolean).map(line => JSON.parse(line))
-    .filter(record => record.claims.some(claim => held(rule, claim)) || record.sources.some(source => rule.hits(source.title)))
+  const text = new TextDecoder().decode(bytes);
+  // Exact single-record JSON may be formatted. Multiple records are NDJSON.
+  let records;
+  try { records = [JSON.parse(text)]; } catch { records = text.split('\n').filter(Boolean).map(line => JSON.parse(line)); }
+  return records.filter(record => {
+      const participants = participantDisclosure(record, rule);
+      if (participants.malformed || participants.recordHeld || (!rule && participants.held)) throw new TypeError('Invalid or unavailable released participant record');
+      return rule && (participants.held || record.claims.some(claim => held(rule, claim)) || record.sources.some(source => rule.hits(source.title)));
+    })
     .map(record => record.title);
 }
 
@@ -72,13 +82,17 @@ function withheld(rule, bytes) {
  * record-body data. Text is always assigned via textContent, never HTML.
  */
 export function mountCatalog(doc, edition) {
-  const catalog = createCatalog(edition);
+  const catalog = createCatalog(edition, machinePolicy());
   const detail = mountRecordPreview(doc, edition);
   const byId = id => doc.getElementById(id);
   const query = byId('query'), kind = byId('kind'), list = byId('results');
   const prev = byId('previous'), next = byId('next'), pageNumber = byId('page-number');
   const status = byId('results-status'), editionStatus = byId('edition');
-  editionStatus.textContent = `Укупно записа: ${catalog.size.toLocaleString('sr-RS')}.`;
+  const { edition: editionId, editionDate } = edition.metadata;
+  const assemblyDate = typeof editionDate === 'string' && editionDate.trim() ? editionDate : 'није наведен';
+  editionStatus.textContent = `Укупно записа: ${catalog.size.toLocaleString('sr-RS')}. ` +
+    `Ознака издања: ${editionId}. Датум склапања графа: ${assemblyDate}. ` +
+    'То није датум појединачног извора или догађаја, нити период покривености записа.';
   query.disabled = false; kind.disabled = false;
   const selectPage = byId('select-page'), clear = byId('clear-selection'), prepare = byId('prepare-export');
   const selectionCount = byId('selection-count'), exportStatus = byId('export-status');
@@ -99,10 +113,21 @@ export function mountCatalog(doc, edition) {
   };
   // The existing policy can change after preparation. Recheck the same exact
   // bytes synchronously before either download can be activated, without IO.
+  const clearUnavailable = () => {
+    generation++; clearPrepared(); selected.clear(); current = [];
+    detail.close(); list.replaceChildren(); selectionList.replaceChildren();
+    selectionReview.hidden = true; query.disabled = kind.disabled = prev.disabled = next.disabled = true;
+    status.textContent = 'Записи нису могли да се провере.';
+    pageNumber.textContent = ''; refreshSelection();
+  };
   const revalidatePrepared = event => {
+    try { machinePolicy(); } catch {
+      event?.preventDefault(); clearUnavailable();
+      exportStatus.textContent = 'Записи нису могли да се провере. Освежи страну и покушај поново.'; return;
+    }
     if (!preparedData) return;
     try {
-      const rule = silence(), blocked = rule ? withheld(rule, preparedData) : [];
+      const rule = silence(), blocked = withheld(rule, preparedData);
       if (!blocked.length) return;
       event?.preventDefault();
       clearPrepared(); reportBlocked(blocked);
@@ -139,12 +164,14 @@ export function mountCatalog(doc, edition) {
   };
   const invalidate = () => { generation++; clearPrepared(); exportStatus.textContent = ''; refreshSelection(); reviewSelection(); };
   const choose = (row, checked) => {
+    try { machinePolicy(); } catch { clearUnavailable(); return; }
     if (checked) selected.set(identity(row), { kind: row.kind, id: row.id, title: row.title });
     else selected.delete(identity(row));
     invalidate();
   };
   const render = () => {
-    const page = catalog.page(query.value, kind.value, active);
+    let page;
+    try { machinePolicy(); page = catalog.page(query.value, kind.value, active); } catch { clearUnavailable(); return; }
     active = page.page; current = page.results;
     list.replaceChildren(...current.map(row => resultRow(doc, row, selected.has(identity(row)), checked => choose(row, checked), button => detail.show(row, button))));
     refreshSelection();
@@ -157,6 +184,7 @@ export function mountCatalog(doc, edition) {
   prev.addEventListener('click', () => { active -= 1; render(); });
   next.addEventListener('click', () => { active += 1; render(); });
   selectPage.addEventListener('click', () => {
+    try { machinePolicy(); } catch { clearUnavailable(); return; }
     for (const row of current) selected.set(identity(row), { kind: row.kind, id: row.id, title: row.title });
     invalidate(); render();
   });
@@ -167,11 +195,12 @@ export function mountCatalog(doc, edition) {
     clearPrepared(); preparing = true; refreshSelection();
     exportStatus.textContent = 'Записи се преузимају и проверавају…';
     try {
+      machinePolicy();
       const picks = Array.from(selected.values(), ({ kind, id }) => ({ kind, id }));
       const result = await exportSelection(edition, picks);
       await globalThis.DOSIJE_TISINA?.ready();
       if (token !== generation) return;
-      const rule = silence(), blocked = rule ? withheld(rule, result.data) : [];
+      const rule = silence(), blocked = withheld(rule, result.data);
       if (blocked.length) {
         reportBlocked(blocked);
         return;

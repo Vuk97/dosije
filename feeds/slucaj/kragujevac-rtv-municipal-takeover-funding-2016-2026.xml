@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026.xml</id>
+ <title>Досије: РТВ Крагујевац: телевизија коју град плаћа директно из буџета</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026/99c7e94c</id>
+  <title>Нов догађај у предмету: Скупштина града није прихватила предлог опозиције да се преиспита финансирање телевизије. Одборник Никола Нешић каже да је у новом буџету планирано још 75 мили…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-27. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026/ae7f51f4</id>
+  <title>Нов догађај у предмету: У тексту удружења Res Publika на Цензоловци наведено је да је телевизија само у 2026. из градског буџета добила 87 милиона динара.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-03. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026/b615d53b</id>
+  <title>Нов догађај у предмету: Објављено је да је Скупштина града по хитном поступку преузела сто одсто удела у телевизији. Градоначелник је рекао да телевизија има око 70 милиона динара дуг…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2017-06-28. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026/1fb38d67</id>
+  <title>Нов догађај у предмету: Објављено је да се за социјални програм пријавило 49 од 59 запослених, пошто је Градско веће одлучило да град поново преузме телевизију.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05-15. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026/0e297990</id>
+  <title>Стање предмета: Скупштина града 27. новембра 2026. није прихватила предлог да се преиспита финансирање телевизије.</title>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026" />
+  <summary type="text">Датум: 2026-11-27.</summary>
+ </entry>
+</feed>

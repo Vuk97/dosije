@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/indjija-in-medija-civil-proceedings-2024-2026.xml</id>
+ <title>Досије: Портал ИН Медија: седам тужби због фотографије са пријема код председника општине</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/indjija-in-medija-civil-proceedings-2024-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-in-medija-civil-proceedings-2024-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/indjija-in-medija-civil-proceedings-2024-2026/4641b580</id>
+  <title>Нов догађај у предмету: АНЕМ је објавио да је редакција добила нову претећу поруку и да је претња пријављена надлежном тужилаштву.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-in-medija-civil-proceedings-2024-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-09-16. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/indjija-in-medija-civil-proceedings-2024-2026/fb9360b1</id>
+  <title>Нов догађај у предмету: Раскрикавање је објавило да је портал изгубио и четврти спор пред Апелационим судом. Мора да плати још више од 300.000 динара, а пре тога је по три пресуде пла…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-in-medija-civil-proceedings-2024-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-04-15. Извор: Раскрикавање.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/indjija-in-medija-civil-proceedings-2024-2026/03518292</id>
+  <title>Нов догађај у предмету: АНЕМ је позвао медије и удружења да подрже редакцију ИН Медије због судских трошкова.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-in-medija-civil-proceedings-2024-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-04-06. Извор: Аутономија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/indjija-in-medija-civil-proceedings-2024-2026/6bd77a77</id>
+  <title>Стање предмета: Портал је изгубио четврти спор пред Апелационим судом, објављено 15. априла 2026. Исход осталих тужби није нађен.</title>
+  <updated>2026-04-15T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/indjija-in-medija-civil-proceedings-2024-2026" />
+  <summary type="text">Датум: 2026-04-15.</summary>
+ </entry>
+</feed>

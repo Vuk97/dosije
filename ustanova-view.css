@@ -1,0 +1,39 @@
+/* Рентген установе: додаци изгледу Суднице (sudnica-view.css). */
+.us-form { grid-template-columns: 1fr auto; }
+.us-list, .us-strip, .us-people, .us-posts { margin: 0; padding: 0; list-style: none; }
+.us-list li { border-bottom: 1px solid #3c5f57; }
+.us-list a { display: block; padding: .65rem .2rem; font-weight: 700; text-decoration: none; }
+.us-list a:hover { background: #28574b; }
+.us-list small, .us-people small { display: block; color: #c4d4c5; font-size: .88rem; font-weight: 400; }
+.us-fronts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 2.2rem; }
+.us-meta { display: flex; flex-wrap: wrap; gap: .3rem .5rem; margin: .5rem 0; padding: 0; list-style: none; }
+.us-one { max-width: 62ch; margin: .8rem 0; padding: .8rem 1rem; border-left: 5px solid #f1c77f; background: #143433; font: 400 clamp(1.1rem, 2.4vw, 1.3rem)/1.45 Georgia, serif; }
+.sd .us-name { margin-top: 1.2rem; font-size: clamp(1.6rem, 5vw, 2.4rem); }
+/* the strip of heads: one row per person, the bar under the name */
+.us-axis { position: relative; height: 1.4rem; margin-top: .8rem; color: #c4d4c5; font-size: .8rem; }
+.us-axis span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.us-strip li { padding: .5rem 0 .6rem; border-bottom: 1px solid #28494a; }
+.us-strip p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0 0 .35rem; }
+.us-strip p span { color: #d6e2d2; font-size: .92rem; }
+.us-track { position: relative; height: 14px; border-radius: 3px; background: #0c2223; }
+.us-track i { position: absolute; top: 0; bottom: 0; box-sizing: border-box; min-width: 3px; border-radius: 3px; background: #7fc39a; }
+.us-track i.vd { background: repeating-linear-gradient(135deg, #f1c77f 0 6px, #8a6a33 6px 10px); }
+.us-track i.nz { opacity: .45; }
+.us-track i.rupa { border: 2px dashed #e58d62; background: none; }
+.us-strip li.rupa b { color: #f0a47e; }
+.us-key { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; margin: .6rem 0; color: #d6e2d2; font-size: .88rem; }
+.us-key span { display: inline-flex; align-items: center; gap: .45rem; }
+.us-key .us-track { display: inline-block; width: 34px; }
+.us-key .us-track i { left: 0; width: 100%; }
+.us-people > li { padding: .7rem 0; border-bottom: 1px solid #28494a; }
+.us-posts { margin-top: .25rem; }
+.us-posts li { margin: .15rem 0; padding-left: .8rem; border-left: 3px solid #3c5f57; font-size: .95rem; }
+.us-posts li.ovde { border-left-color: #f1c77f; }
+.us-people.dva { columns: 2 340px; column-gap: 2rem; }
+.us-people.dva > li { break-inside: avoid; padding: .35rem 0; }
+.us-ask { margin: .7rem 0; padding: .7rem .95rem; border: 1px solid #54766b; border-left: 5px solid #f1c77f; border-radius: 8px; background: #143433; }
+.us-ask p { margin: .2rem 0; }
+.us-ask a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.us-rec li { margin: .3rem 0; }
+.us-rec a { display: inline-block; padding: .25rem 0; }
+@media (max-width: 520px) { .us-form { grid-template-columns: 1fr; } }

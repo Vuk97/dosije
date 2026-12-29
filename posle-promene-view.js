@@ -96,6 +96,113 @@
     return `\ufeff${out.map((r) => r.map(cell).join(',')).join('\r\n')}\r\n`;
   }
 
+  // Exact HTML-pinned, bounded public data. An advertised compact edition
+  // never falls back to a different, independently cached legacy catalogue.
+  async function openCompact(win, getBytes, anchor) {
+    const fail = () => { throw new Error('identity'); };
+    const exact = (v,k) => !!v && typeof v==='object' && !Array.isArray(v) && Object.keys(v).length===k.length && k.every(x=>Object.hasOwn(v,x));
+    const hex = v => typeof v==='string' && /^[a-f0-9]{64}$/.test(v);
+    const cap=64000, wholeCap=900000;
+    if(!hex(anchor)||!win.crypto?.subtle||!win.TextEncoder||!win.TextDecoder) fail();
+    const enc=new win.TextEncoder(), dec=new win.TextDecoder('utf-8',{fatal:true});
+    const hash=async b=>Array.from(new Uint8Array(await win.crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+    const parse=b=>{const t=dec.decode(b),v=JSON.parse(t);if(JSON.stringify(v)!==t)fail();return v;};
+    const refs=new Map();
+    async function atom(ref){
+      if(!exact(ref,['sha256','bytes'])||!hex(ref.sha256)||!Number.isSafeInteger(ref.bytes)||ref.bytes<1||ref.bytes>cap)fail();
+      const key=ref.sha256;
+      if(!refs.has(key))refs.set(key,(async()=>{const raw=await getBytes('compact/'+key+'.json',cap);if(!(raw instanceof Uint8Array)||raw.length!==ref.bytes||await hash(raw)!==key)fail();return raw;})().catch(e=>{refs.delete(key);throw e;}));
+      const b=await refs.get(key);if(b.length!==ref.bytes)fail();return b;
+    }
+    async function packet(ref){
+      if(!ref||!hex(ref.sha256)||!Number.isSafeInteger(ref.bytes)||ref.bytes<1||ref.bytes>wholeCap)fail();
+      if(!Object.hasOwn(ref,'parts'))return parse(await atom(ref));
+      if(!exact(ref,['sha256','bytes','parts'])||!Array.isArray(ref.parts)||!ref.parts.length||ref.parts.length>wholeCap)fail();
+      const parts=await Promise.all(ref.parts.map(atom)),texts=parts.map(b=>{const v=parse(b);if(!exact(v,['text'])||typeof v.text!=='string'||!v.text)fail();return v.text;});
+      const b=enc.encode(texts.join(''));if(b.length!==ref.bytes||await hash(b)!==ref.sha256)fail();return parse(b);
+    }
+    const raw=await getBytes('compact/root.json',cap);if(!(raw instanceof Uint8Array)||raw.length>cap||await hash(raw)!==anchor)fail();
+    const root=parse(raw);
+    if(!exact(root,['v','edition','caseCount','meta','summaryParts','sourceCount','sourceParts'])||root.v!==1||typeof root.edition!=='string'||!root.edition||!Number.isSafeInteger(root.caseCount)||root.caseCount<1||!Number.isSafeInteger(root.sourceCount)||root.sourceCount<0||!Array.isArray(root.summaryParts)||!root.summaryParts.length||!Array.isArray(root.sourceParts))fail();
+    const m=await packet(root.meta);
+    if(!exact(m,['v','edition','change','kinds','bodies','offices','promises','officeSources'])||m.v!==1||m.edition!==root.edition||typeof m.change!=='string'||!Array.isArray(m.promises)||!m.officeSources||typeof m.officeSources!=='object'||Array.isArray(m.officeSources))fail();
+    const chunks=await Promise.all(root.summaryParts.map(packet));if(!chunks.every(Array.isArray))fail();
+    const rows=chunks.flat(),by=new Map(),groups=new Map();
+    if(rows.length!==root.caseCount)fail();
+    for(const r of rows){
+      const c=r?.summary;
+      if(!exact(r,['summary','ref'])||!c||typeof c.i!=='string'||!c.i||by.has(c.i)||typeof c.t!=='string'||!Array.isArray(c.m)||!Array.isArray(c.k)||!Array.isArray(c.u)||!Object.hasOwn(STATE,c.z))fail();
+      by.set(c.i,r);
+      const ref=r.ref;
+      if(!ref||typeof ref!=='object')fail();
+      if(Object.hasOwn(ref,'caseSHA256')){
+        if(!exact(ref,['sha256','bytes','caseSHA256'])||!hex(ref.sha256)||!hex(ref.caseSHA256)||!Number.isSafeInteger(ref.bytes)||ref.bytes<1||ref.bytes>cap||c.x)fail();
+        if(!groups.has(ref.sha256))groups.set(ref.sha256,[]);
+        groups.get(ref.sha256).push(r);
+      }
+    }
+    function summary(c){
+      const step=s=>Object.fromEntries(Object.entries(s).filter(([k])=>['d','n','k','b','a','o'].includes(k)));
+      const r={i:c.i,t:c.t,z:c.z,m:c.m,n:c.n,p:c.p?Object.fromEntries(Object.entries(c.p).filter(([k])=>['d','n','o'].includes(k))):null,k:c.k.map(step),u:c.u.map(step)};
+      for(const k of ['x','c'])if(Object.hasOwn(c,k))r[k]=c[k];return r;
+    }
+    const data={...m,sources:{...m.officeSources},cases:rows.map(r=>r.summary)};
+    const cached=new Map(),groupCache=new Map();
+    function validateCase(r,p){
+      const c=p?.case;
+      if(!exact(p,['case','sources'])||!c||c.i!==r.summary.i||JSON.stringify(summary(c))!==JSON.stringify(r.summary)||!p.sources||typeof p.sources!=='object'||Array.isArray(p.sources))fail();
+      const ids=[...new Set([...(c.p?.s||[]),...c.k.flatMap(s=>s.s),...c.u.flatMap(s=>s.s)])];
+      if(ids.length!==Object.keys(p.sources).length||ids.some(i=>!Object.hasOwn(p.sources,i)||!Array.isArray(p.sources[i])||p.sources[i].length!==3||p.sources[i].some(v=>typeof v!=='string')))fail();
+      return p;
+    }
+    function groupPacket(ref){
+      const key=ref.sha256;
+      if(!groupCache.has(key))groupCache.set(key,(async()=>{
+        const members=groups.get(key),raw=await packet({sha256:key,bytes:ref.bytes});
+        if(!members||members.length<2||members.some(r=>r.ref.bytes!==ref.bytes||r.summary.x)||!exact(raw,['packets'])||!Array.isArray(raw.packets)||raw.packets.length!==members.length)fail();
+        const expected=new Map(members.map(r=>[r.summary.i,r])),verified=new Map(),sources={};
+        for(const p of raw.packets){
+          const id=p?.case?.i,r=expected.get(id);
+          if(!r||verified.has(id)||await hash(enc.encode(JSON.stringify(p)))!==r.ref.caseSHA256)fail();
+          verified.set(id,validateCase(r,p));
+          for(const [sid,v]of Object.entries(p.sources)){
+            if(Object.hasOwn(sources,sid)&&JSON.stringify(sources[sid])!==JSON.stringify(v))fail();
+            sources[sid]=v;
+          }
+        }
+        return verified;
+      })().catch(e=>{groupCache.delete(key);throw e;}));
+      return groupCache.get(key);
+    }
+    function casePacket(id){
+      if(!by.has(id))return Promise.reject(new Error('identity'));
+      if(!cached.has(id))cached.set(id,(async()=>{
+        const r=by.get(id);
+        if(Object.hasOwn(r.ref,'caseSHA256')){
+          const verified=await groupPacket(r.ref),p=verified.get(id);if(!p)fail();return p;
+        }
+        return validateCase(r,await packet(r.ref));
+      })().catch(e=>{cached.delete(id);throw e;}));
+      return cached.get(id);
+    }
+    async function loadCases(ids){
+      const packets=await Promise.all(ids.map(casePacket)),sources={...data.sources};
+      for(const p of packets)for(const [i,v]of Object.entries(p.sources)){
+        if(Object.hasOwn(sources,i)&&JSON.stringify(sources[i])!==JSON.stringify(v))fail();
+        sources[i]=v;
+      }
+      data.sources=sources;return packets.map(p=>p.case);
+    }
+    async function loadCalendar(contexts){
+      const cases=await loadCases(contexts.map(r=>r.c.i));
+      return contexts.map((r,i)=>{
+        const c=cases[i],steps=c.k.filter(s=>s.n===r.s.n&&s.d===r.s.d&&s.a===r.s.a);
+        if(steps.length!==1)fail();return {c,s:steps[0]};
+      });
+    }
+    return {data,loadCases,loadCalendar};
+  }
+
   function mount(win) {
     const doc = win.document, $ = (id) => doc.getElementById(id);
     const el = (tag, attrs, ...kids) => {
@@ -106,7 +213,7 @@
     };
     const fill = (node, ...kids) => { while (node.firstChild) node.removeChild(node.firstChild); node.append(...kids.flat(3).filter(Boolean)); return node; };
     const on = (node, fn) => { node.addEventListener('click', fn); return node; };
-    let data, f, shown = PAGE;
+    let data, f, shown = PAGE, lazy = null, drawEpoch = 0, loadingMore = false;
 
     const src = (ids) => el('p', { class: 'pp-src' }, 'Извор: ', ids.map((i) => { const [name, day, url] = data.sources[i]; return el('a', { href: url, rel: 'noopener noreferrer', target: '_blank' }, day ? `${name}, ${when(day)}` : name); }));
     const link = (c) => el('a', { href: `index.html#/slucaj/${encodeURIComponent(c.i)}` }, c.t);
@@ -128,8 +235,7 @@
         c.z === 'okoncano' ? el('p', { class: 'pp-muted' }, `Стање: ${c.l}`) : next(c));
     }
 
-    function draw(push, appendFrom = null) {
-      const rows = choose(data, f);
+    function paintRows(rows, push, appendFrom = null, hydrated = null) {
       const address = writeAddress(f);
       if (push) win.history.replaceState(null, '', address);
       for (const b of doc.querySelectorAll('[data-prikaz]')) b.setAttribute('aria-pressed', String(b.dataset.prikaz === f.prikaz));
@@ -138,34 +244,76 @@
       $('pp-poruka').textContent = rows.length ? `${label}: ${rows.length} ${plural(rows.length, 'предмет', 'предмета', 'предмета')}` : `${label}: нема предмета за овај избор. Промени орган или место.`;
       const list = $('pp-lista');
       // More must retain the reader's open disclosures and earlier card nodes.
-      if (appendFrom === null) fill(list, rows.slice(0, shown).map(card));
-      else list.append(...rows.slice(appendFrom, shown).map(card));
+      if (appendFrom === null) fill(list, (hydrated || rows.slice(0, shown)).map(card));
+      else list.append(...(hydrated || rows.slice(appendFrom, shown)).map(card));
       $('pp-jos').hidden = rows.length <= shown;
       $('pp-jos').textContent = `Прикажи још (${Math.max(0, rows.length - shown)})`;
     }
+    function focusMore(at) { const a = $('pp-lista').children[at]; if (a) a.querySelector('a').focus(); }
+    function draw(push, appendFrom = null, focus = false) {
+      const rows = choose(data, f), epoch=++drawEpoch;
+      if(!lazy){paintRows(rows,push,appendFrom);if(focus)focusMore(appendFrom);return;}
+      if(push)win.history.replaceState(null,'',writeAddress(f));
+      if(appendFrom===null){
+        fill($('pp-lista'));$('pp-poruka').textContent='Учитавање предмета…';$('pp-jos').hidden=true;
+      }
+      loadingMore=true;$('pp-jos').disabled=true;
+      return lazy.loadCases(rows.slice(appendFrom===null?0:appendFrom,shown).map(c=>c.i)).then(cases=>{
+        if(epoch!==drawEpoch)return;
+        paintRows(rows,false,appendFrom,cases);if(focus)focusMore(appendFrom);
+      }).catch(()=>{
+        if(epoch!==drawEpoch)return;
+        if(appendFrom!==null){shown=appendFrom;$('pp-jos').hidden=false;}
+        $('pp-poruka').textContent='Подаци нису учитани. Освежи страницу или пробај касније.';
+      }).finally(()=>{if(epoch===drawEpoch){loadingMore=false;$('pp-jos').disabled=false;}});
+    }
     const set = (change) => { f = { ...f, ...change }; shown = PAGE; draw(true); };
+    function detail(summary, load, render) {
+      if(!lazy)return el('details',{},summary,render(load));
+      const status=el('p',{role:'status',class:'pp-muted'},'Отвори за учитавање.');
+      const node=el('details',{},summary,status);let pending=false,done=false;
+      node.addEventListener('toggle',()=>{
+        if(!node.open||pending||done)return;
+        pending=true;status.textContent='Учитавање…';
+        Promise.resolve().then(load).then(value=>{
+          const content=render(value);node.removeChild(status);node.append(content);done=true;
+        }).catch(()=>{status.textContent='Подаци нису учитани. Затвори и отвори поново.';}).finally(()=>{pending=false;});
+      });
+      return node;
+    }
 
     function calendar() {
       const w = weeks(data), top = Math.max(1, ...w.rows.map((r) => r.items.length));
       // One calendar act still counts once, but each case retains its own
       // recorded wording, date role and sources rather than borrowing another's.
       const items = (list) => el('ul', { class: 'pp-steps' }, list.map((r) => el('li', {}, r.contexts.map(({ c, s }) => [el('p', {}, link(c)), stepBody(s)]))));
+      const calDetail=(summary,list)=>{
+        if(!lazy)return el('details',{},summary,items(list));
+        return detail(summary,async()=>{
+          const contexts=await lazy.loadCalendar(list.flatMap(r=>r.contexts));let at=0;
+          return list.map(r=>({contexts:contexts.slice(at,at+=r.contexts.length)}));
+        },items);
+      };
       const count = (n) => `${n} ${plural(n, 'корак', 'корака', 'корака')}`;
       const span = (r) => (r.from === r.to ? when(r.from) : r.from.slice(0, 7) === r.to.slice(0, 7) ? `${+r.from.slice(8)}–${+r.to.slice(8)}. ${MONTHS_OF[+r.to.slice(5, 7) - 1]}` : `${+r.from.slice(8)}. ${MONTHS_OF[+r.from.slice(5, 7) - 1]} – ${+r.to.slice(8)}. ${MONTHS_OF[+r.to.slice(5, 7) - 1]}`);
       fill($('pp-nedelje'), el('h2', {}, 'Кораци по недељама'),
         el('p', { class: 'pp-muted' }, 'Сваки корак органа после избора, са извором. Исти чин забележен у више предмета броји се једном.'),
-        el('ul', { class: 'pp-weeks' }, w.rows.map((r) => el('li', {}, r.items.length ? el('details', {}, el('summary', {}, el('span', { class: 'pp-week' }, span(r)),
-          el('span', { class: 'pp-track', 'aria-hidden': 'true' }, el('span', { class: 'pp-fill', style: `width:${(100 * r.items.length) / top}%` })), el('span', { class: 'pp-num' }, count(r.items.length))), items(r.items)) : el('p', { class: 'pp-muted' }, `${span(r)}: нема забележеног корака`))),
-        w.months.map((m) => el('li', {}, el('details', {}, el('summary', {}, el('span', { class: 'pp-week' }, `${when(m.d)[0].toUpperCase()}${when(m.d).slice(1)} Дан није забележен`), el('span', { class: 'pp-track' }), el('span', { class: 'pp-num' }, count(m.items.length))), items(m.items))))));
+        el('ul', { class: 'pp-weeks' }, w.rows.map((r) => el('li', {}, r.items.length ? calDetail(el('summary', {}, el('span', { class: 'pp-week' }, span(r)),
+          el('span', { class: 'pp-track', 'aria-hidden': 'true' }, el('span', { class: 'pp-fill', style: `width:${(100 * r.items.length) / top}%` })), el('span', { class: 'pp-num' }, count(r.items.length))), r.items) : el('p', { class: 'pp-muted' }, `${span(r)}: нема забележеног корака`))),
+        w.months.map((m) => el('li', {}, calDetail(el('summary', {}, el('span', { class: 'pp-week' }, `${when(m.d)[0].toUpperCase()}${when(m.d).slice(1)} Дан није забележен`), el('span', { class: 'pp-track' }), el('span', { class: 'pp-num' }, count(m.items.length))), m.items)))));
     }
     function still() {
       const rows = longest(data), undated = data.cases.filter((c) => c.z === 'stoji' && c.n === null && !c.c).length;
       const row = (c) => el('li', {}, el('p', {}, el('b', { class: 'days' }, daysText(c.n)), ' · ', link(c)), el('p', { class: 'pp-src' }, `Последњи забележени корак: ${when(c.p.d)}`), next(c));
-      fill($('pp-najduze'), el('h2', {}, 'Најдуже без новог корака'),
+      const render = visible => fill($('pp-najduze'), el('h2', {}, 'Најдуже без новог корака'),
         el('p', { class: 'pp-muted' }, 'Предмети у којима се може чекати одлука органа, а у прегледаним изворима нема новог корака. То не значи да орган не ради. Уговори, извештаји и медијска истраживања нису у овом списку.',
           undated ? ` За још ${undated} ${plural(undated, 'такав предмет', 'таква предмета', 'таквих предмета')} последњи корак нема дан, па дани нису рачунати.` : ''),
-        el('ol', { class: 'pp-plain' }, rows.slice(0, LONGEST).map(row)),
-        rows.length > LONGEST ? el('details', {}, el('summary', {}, `Прикажи осталих ${rows.length - LONGEST}`), el('ol', { class: 'pp-plain' }, rows.slice(LONGEST).map(row))) : '');
+        el('ol', { class: 'pp-plain' }, visible.map(row)),
+        rows.length > LONGEST ? detail(el('summary', {}, `Прикажи осталих ${rows.length - LONGEST}`),
+          lazy?()=>lazy.loadCases(rows.slice(LONGEST).map(c=>c.i)):rows.slice(LONGEST), c=>el('ol',{class:'pp-plain'},c.map(row))) : '');
+      if(!lazy)return render(rows.slice(0,LONGEST));
+      fill($('pp-najduze'),el('p',{role:'status'},'Учитавање…'));
+      return lazy.loadCases(rows.slice(0,LONGEST).map(c=>c.i)).then(render).catch(()=>fill($('pp-najduze'),el('p',{role:'status'},'Подаци нису учитани. Освежи страницу.')));
     }
     function offices() {
       const WHAT = { od: 'почетак мандата', do: 'престанак мандата', vd: 'почетак вршења дужности', 'kraj-vd': 'престанак вршења дужности', ovl: 'привремена овлашћења' };
@@ -192,8 +340,8 @@
         `Нових корака има у ${many} ${plural(many, 'предмету', 'предмета', 'предмета')}, од укупно ${data.cases.length}.`].map((t) => el('li', {}, t))));
     }
 
-    function start(d) {
-      data = d; f = readAddress(win.location.search, data);
+    function start(d, transport = null) {
+      data = d; lazy=transport; f = readAddress(win.location.search, data);
       const n = (z) => data.cases.filter((c) => c.z === z).length;
       const tiles = [['pomera', 'има нов корак органа после избора'], ['stoji', 'нема забележен нов корак'], ['okoncano', 'окончано пре избора'], ['bez', 'нема ниједан забележен корак органа']];
       fill($('pp-zbir'), tiles.map(([z, t]) => on(el('button', { type: 'button', class: z, 'data-prikaz': z, 'aria-pressed': 'false' }, el('b', {}, n(z)), t), () => set({ prikaz: z, organ: '', mesto: '' }))));
@@ -205,20 +353,32 @@
       $('pp-mesto').addEventListener('change', (e) => set({ mesto: e.target.value, prikaz: e.target.value ? 'svi' : f.prikaz }));
       $('pp-forma').addEventListener('submit', (e) => e.preventDefault());
       on($('pp-ponisti'), () => set({ prikaz: 'pomera', organ: '', mesto: '' }));
-      on($('pp-jos'), () => { const at = shown; shown += PAGE * 2; draw(false, at); const a = $('pp-lista').children[at]; if (a) a.querySelector('a').focus(); });
+      on($('pp-jos'), () => { if(loadingMore)return;const at = shown; shown += PAGE * 2; draw(false, at, true); });
       on($('pp-podeli'), async () => {
         const url = new URL(writeAddress(f), win.location.href).href, b = $('pp-podeli');
         try { await win.navigator.clipboard.writeText(url); b.textContent = 'Веза је копирана'; } catch (_) { win.prompt('Копирај везу:', url); }
         win.setTimeout(() => { b.textContent = 'Копирај везу ка овом приказу'; }, 2500);
       });
       on($('pp-csv'), () => {
-        const url = win.URL.createObjectURL(new win.Blob([csv(data, choose(data, f), new URL(writeAddress(f), win.location.href).href)], { type: 'text/csv;charset=utf-8' }));
-        const a = el('a', { href: url, download: `sta-se-pomerilo-${f.prikaz}-${data.edition}.csv` }); doc.body.append(a); a.click(); a.remove(); win.setTimeout(() => win.URL.revokeObjectURL(url), 1000);
+        const choice={...f},rows=choose(data,choice),address=new URL(writeAddress(choice),win.location.href).href;
+        const save=checked=>{
+          const url = win.URL.createObjectURL(new win.Blob([csv(data, checked, address)], { type: 'text/csv;charset=utf-8' }));
+          const a = el('a', { href: url, download: `sta-se-pomerilo-${choice.prikaz}-${data.edition}.csv` }); doc.body.append(a); a.click(); a.remove(); win.setTimeout(() => win.URL.revokeObjectURL(url), 1000);
+        };
+        if(!lazy){save(rows);return;}
+        const button=$('pp-csv');button.disabled=true;
+        lazy.loadCases(rows.map(c=>c.i)).then(save).catch(()=>{$('pp-poruka').textContent='Подаци за CSV нису учитани. Покушај поново.';}).finally(()=>{button.disabled=false;});
       });
       draw(false); calendar(); still(); offices(); deadlines(); rules();
     }
-    win.fetch('posle-data/osnova.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
-      .catch(() => { $('pp-poruka').textContent = 'Подаци нису учитани. Освежи страницу или пробај касније.'; });
+    const marker=doc.querySelector?.('meta[name="dosije-posle-compact"]');
+    const fail=()=>{$('pp-poruka').textContent='Подаци нису учитани. Освежи страницу или пробај касније.';};
+    if(marker){
+      const getBytes=async(name,cap)=>{const r=await win.fetch('posle-data/'+name);if(!r.ok)throw new Error(r.status);const b=new Uint8Array(await r.arrayBuffer());if(b.length>cap)throw new Error('identity');return b;};
+      openCompact(win,getBytes,marker.getAttribute('content')).then(t=>start(t.data,t)).catch(fail);
+    }else{
+      win.fetch('posle-data/osnova.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d=>start(d)).catch(fail);
+    }
   }
-  return { mount, when, readAddress, writeAddress, places, fits, choose, acts, weeks, longest, daysLine, csv, plural, VIEWS };
+  return { mount, openCompact, when, readAddress, writeAddress, places, fits, choose, acts, weeks, longest, daysLine, csv, plural, VIEWS };
 }));

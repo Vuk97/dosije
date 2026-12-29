@@ -392,7 +392,27 @@
         put(p, tx, tall ? y + gap * n + 24 : middle(y, p.h, .3), C.text);
       } else {
         const label = scene.procs.length ? scene.procs.map((q) => `${q[0] ? `${q[0]}: ` : ''}${q[2]}`).join('. ') : 'Фаза није прегледана';
-        const a = fit(label, font.title, tall ? 104 : 80, 40, w, (bottom - y) * .5, 1.12, even), p = fit(text, font.text, tall ? 54 : 46, wide || tall ? small : 30, w, bottom - y - a.h - 34, 1.32), y0 = middle(y, a.h + p.h + 34, .3);
+        const priorOver = over;  // header, source, caution and stage failures are independent
+        let a = fit(label, font.title, tall ? 104 : 80, 40, w, (bottom - y) * .5, 1.12, even), p = fit(text, font.text, tall ? 54 : 46, wide || tall ? small : 30, w, bottom - y - a.h - 34, 1.32);
+        // Only a failed portrait phase pair may jointly fit; retain the original font floors,
+        // text, wrapping rules, gap and all other scene failures. Never shrink an old-green pair.
+        if (tall && !priorOver && over) {
+          const room = bottom - y, make = (value, face, size, ratio, lay) => {
+            const f = face(size), lines = lay(measure, value, f, w), step = Math.round(size * ratio);
+            return { lines, step, size, face: f, h: lines.length * step };
+          }, fits = (q) => q.lines.every((line) => measure(line, q.face) <= w + 1);
+          let joint = null;
+          for (let size = a.size; size >= 40 && !joint; size -= 2) {
+            const A = make(label, font.title, size, 1.12, even);
+            if (A.h > room * .5 || !fits(A)) continue;
+            for (let n = 54; n >= small; n -= 2) {
+              const P = make(text, font.text, n, 1.32, wrap);
+              if (A.h + P.h + 34 <= room && fits(P)) { joint = [A, P]; break; }
+            }
+          }
+          if (joint) { [a, p] = joint; over = priorOver; }
+        }
+        const y0 = middle(y, a.h + p.h + 34, .3);
         put(p, x, put(a, x, y0, C.strong) + 34, C.text);
       }
     } else if (scene.k === 'kraj') {

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026.xml</id>
+ <title>Досије: Linglong у Зрењанину: дозволе и поништена студија о животној средини</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/203728a8</id>
+  <title>Нов догађај у предмету: N1 је објавио да је у фабрици погинуо радник, други за шест месеци. Полиција и тужилаштво обавили су увиђај, а наложена је обдукција.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-12-17. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/cc345d7a</id>
+  <title>Нов догађај у предмету: N1 је објавио да је Linglong питао Покрајински секретаријат за урбанизам и заштиту животне средине да ли му треба процена утицаја за ново складиште чађи. Јавно…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-12-02. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/61d5f049</id>
+  <title>Нов догађај у предмету: Грађански преокрет је објавио да је Покрајински секретаријат уважио његову жалбу. Град мора поново да одлучи о захтеву да се преиспита десет дозвола.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-09-16. Извор: Аутономија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/12010c52</id>
+  <title>Нов догађај у предмету: Министар Томислав Момировић рекао је да је на градилишту било више од педесет инспекцијских надзора и да нису утврђене битније неправилности.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2021-12-24. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/dc23c1d5</id>
+  <title>Нов догађај у предмету: РЕРИ је навео да град није смео да изда дозволу без процене утицаја и да је одбацио 215 примедби грађана. РЕРИ је на дозволу поднео жалбу.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2020-06-19. Извор: 021.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026/88916a72</id>
+  <title>Стање предмета: Град треба поново да одлучи о преиспитивању десет дозвола, објављено 16. септембра 2025. Нова одлука није нађена до 17. децембра 2026.</title>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/zrenjanin-linglong-permits-environmental-oversight-2020-2026" />
+  <summary type="text">Датум: 2026-12-17.</summary>
+ </entry>
+</feed>

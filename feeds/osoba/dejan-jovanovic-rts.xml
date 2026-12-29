@@ -3,12 +3,40 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/dejan-jovanovic-rts.xml</id>
  <title>Досије: Дејан Јовановић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-13T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/dejan-jovanovic-rts.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/dejan-jovanovic-rts" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/ad21d0f6</id>
+  <title>Функција или улога: Управни одбор је објавио да до избора вршиоца дужности послове генералног директора врши Дејан Јовановић, заменик генералног директора и лице овлашћено за заст…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/drustvo/6072992/upravni-odbor-rts-a-pozvao-zainteresovane-zaposlene-da-se-prijave-za-mesto-v-d-generalnog-direktora.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/02c2fc2d</id>
+  <title>Нов извор: Управни одбор РТС-а позвао заинтересоване запослене да се пријаве за место в. д. генералног директора</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.rts.rs/lat/vesti/drustvo/6072992/upravni-odbor-rts-a-pozvao-zainteresovane-zaposlene-da-se-prijave-za-mesto-v-d-generalnog-direktora.html" />
+  <summary type="text">Датум: 2026-10-30. Извор: РТС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/9b6b9325</id>
+  <title>Функција или улога: Председник Управног одбора РТС-а Бранислав Кланшчек рекао је да није било седнице и да Јовановић није изабран за вршиоца дужности генералног директора.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/klanscek-demantuje-da-je-izabran-novi-direktor-rts-a-nije-bilo-nikakve-sednice-niti-je-doneta-odluka/" />
+  <summary type="text">Датум: 2026-10-29. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/4df7e478</id>
+  <title>Нов извор: Кланшчек демантује да је изабран нови директор РТС-а: Није било никакве седнице, нити је донета одлука</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://www.cenzolovka.rs/drzava-i-mediji/klanscek-demantuje-da-je-izabran-novi-direktor-rts-a-nije-bilo-nikakve-sednice-niti-je-doneta-odluka/" />
+  <summary type="text">Датум: 2026-10-29. Извор: Цензоловка.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/a1807fb8</id>
   <title>Нов извор: Јовановић преузео вођење јавног сервиса: изабран нови в. д. генералног директора РТС-а</title>
@@ -18,7 +46,7 @@
  </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/dejan-jovanovic-rts/5d89e610</id>
-  <title>Функција или улога: Према НС Репортеру, после оставке Манје Грчић одређен је за вршиоца дужности генералног директора РТС-а; до тада је био заменик генералне директорке.</title>
+  <title>Функција или улога: НС Репортер је објавио да је после оставке Мање Грчић именован за вршиоца дужности генералног директора РТС-а. Председник Управног одбора сутрадан је негирао д…</title>
   <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://nsreporter.rs/2026/10/jovanovic-preuzeo-kormilo-javnog-servisa-upravni-odbor-i-sindikati-izabrali-novog-v-d-generalnog-direktora-rts-a/" />
   <summary type="text">Датум: 2026-10-28. Извор: НС Репортер.</summary>

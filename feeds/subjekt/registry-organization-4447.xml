@@ -3,12 +3,61 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4447.xml</id>
  <title>Досије: Град Крагујевац</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-11-20T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/registry-organization-4447.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/registry-organization-4447" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/a611356f</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Адвокат бившег комуналног инспектора рекао је за N1 да је инспектор раније указивао на сличне случајеве, у којима су заштићене и фирме. То је његов…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-12-09. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/54b19cb3</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Објављено је да је Виши суд у Краљеву обома одредио притвор до 30 дана, да не би утицали на сведоке.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-12-09. Извор: Телеграф.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/c8b02240</id>
+  <title>Догађај у повезаном предмету: Крагујевац: притвор за двоје руководилаца комуналне милиције: Ухапшени су в.д. начелника градске управе за инспекције и комуналну милицију и координатор њених послова. Сумња се на злоупотребу службеног положај…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-municipal-militia-abuse-procedure-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-12-08. Извор: Инсајдер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/99c7e94c</id>
+  <title>Догађај у повезаном предмету: РТВ Крагујевац: телевизија коју град плаћа директно из буџета: Скупштина града није прихватила предлог опозиције да се преиспита финансирање телевизије. Одборник Никола Нешић каже да је у новом буџету планиран…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-11-27. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/ae7f51f4</id>
+  <title>Догађај у повезаном предмету: РТВ Крагујевац: телевизија коју град плаћа директно из буџета: У тексту удружења Res Publika на Цензоловци наведено је да је телевизија само у 2026. из градског буџета добила 87 милиона динара.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-03. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/b615d53b</id>
+  <title>Догађај у повезаном предмету: РТВ Крагујевац: телевизија коју град плаћа директно из буџета: Објављено је да је Скупштина града по хитном поступку преузела сто одсто удела у телевизији. Градоначелник је рекао да телевизија има око 70 милио…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2017-06-28. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/1fb38d67</id>
+  <title>Догађај у повезаном предмету: РТВ Крагујевац: телевизија коју град плаћа директно из буџета: Објављено је да се за социјални програм пријавило 49 од 59 запослених, пошто је Градско веће одлучило да град поново преузме телевизију.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/kragujevac-rtv-municipal-takeover-funding-2016-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2017-05-15. Извор: Цензоловка.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/85fc665b</id>
   <title>Чланак у архиви: Афричка куга свиња стигла у шумадијска села</title>
@@ -308,55 +357,6 @@
   <title>Нов извор: Имовина и функције: Željko Vasiljević</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025555-zeljko-vasiljevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/05d4b460</id>
-  <title>Нов извор: Имовина и функције: Marija Leković (Živković)</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5025554-marija-lekovic-zivkovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/044c342c</id>
-  <title>Нов извор: Имовина и функције: Stefan Bulatović</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5024153-stefan-bulatovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/03cc130f</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Šobić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5040774-ljiljana-sobic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/02cee9b7</id>
-  <title>Нов извор: Имовина и функције: Dušica Ćupić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/41848-dusica-cupic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/ff98e9bd</id>
-  <title>Нов извор: Имовина и функције: Vesna Stanišić</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/3509-vesna-stanisic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/cd506dc6</id>
-  <title>Нов извор: Имовина и функције: Gordana Jevtović</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5645-gordana-jevtovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/registry-organization-4447/c10b662c</id>
-  <title>Нов извор: Имовина и функције: Aleksandar Milošević</title>
-  <updated>2026-10-26T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/9539-aleksandar-milosevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

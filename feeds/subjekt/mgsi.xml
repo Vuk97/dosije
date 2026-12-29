@@ -3,12 +3,47 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml</id>
  <title>Досије: Министарство грађевинарства, саобраћаја и инфраструктуре</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-12-27T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/mgsi.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/mgsi" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/2ae86dae</id>
+  <title>Догађај у повезаном предмету: Рума–Шабац–Лозница: пут од 467,5 милиона евра без јавне набавке: Брзи пут Шабац–Лозница, дуг 54,5 километара, отворен је за саобраћај.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ruma-sabac-loznica-road-contract-transparency-2019-2024?dogadjaj=4" />
+  <summary type="text">Датум: 2024-12-30. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/31648c29</id>
+  <title>Догађај у повезаном предмету: Рума–Шабац–Лозница: пут од 467,5 милиона евра без јавне набавке: Посланик Мирослав Алексић показао је делове писма које, како је рекао, указује на могућу корупцију и тражио проверу тужилаштва. Посланик СНС Мил…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ruma-sabac-loznica-road-contract-transparency-2019-2024?dogadjaj=3" />
+  <summary type="text">Датум: 2023-12-09. Извор: Транспарентност Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/a5b84417</id>
+  <title>Догађај у повезаном предмету: Рума–Шабац–Лозница: пут од 467,5 милиона евра без јавне набавке: Обележен је почетак радова на брзом путу Шабац–Лозница.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ruma-sabac-loznica-road-contract-transparency-2019-2024?dogadjaj=2" />
+  <summary type="text">Датум: 2022-02-14. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/09df632d</id>
+  <title>Догађај у повезаном предмету: Рума–Шабац–Лозница: пут од 467,5 милиона евра без јавне набавке: Народна скупштина усвојила је измену споразума са Азербејџаном, по којој овај пут не подлеже јавној набавци. Припремни радови почели су још 5. д…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ruma-sabac-loznica-road-contract-transparency-2019-2024?dogadjaj=1" />
+  <summary type="text">Датум: 2020-03-04. Извор: Транспарентност Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/ed98ac0a</id>
+  <title>Догађај у повезаном предмету: Рума–Шабац–Лозница: пут од 467,5 милиона евра без јавне набавке: Закључен је уговор са фирмом Azvirt. Уговорена цена од Руме до Лознице је 467,5 милиона евра, од тога 247,5 милиона за део од Шапца до Лознице.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/ruma-sabac-loznica-road-contract-transparency-2019-2024?dogadjaj=0" />
+  <summary type="text">Датум: 2019-11-19. Извор: Министарство грађевинарства, саобраћаја и инфраструктуре.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cc92653d</id>
   <title>Догађај у повезаном предмету: Хотел „Југославија“: државни подстицај, одбијена грађевинска дозвола и истрага због градње без дозволе: Трећи основни суд у Београду није одредио притвор тројици осумњичених. Пуштени су да се бране са слободе,…</title>
@@ -322,41 +357,6 @@
   <title>Нов извор: Имовина и функције: Vuk Perović</title>
   <updated>2026-10-27T00:00:00Z</updated>
   <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33726-vuk-perovic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d4933481</id>
-  <title>Нов извор: Имовина и функције: Ljiljana Đorđević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5003742-ljiljana-djordjevic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/d21ffe61</id>
-  <title>Нов извор: Имовина и функције: Goran Kanjavac</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5030410-goran-kanjavac" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cdb2ec15</id>
-  <title>Нов извор: Имовина и функције: Vladimir Mučenski</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/51573-vladimir-mucenski" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cdb246cf</id>
-  <title>Нов извор: Имовина и функције: Dušan Radonjić</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/33140-dusan-radonjic" />
-  <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
- </entry>
- <entry>
-  <id>tag:vuk97.github.io,2026:dosije/subjekt/mgsi/cd347ec3</id>
-  <title>Нов извор: Имовина и функције: Vesna Jovanović Milošević</title>
-  <updated>2026-10-27T00:00:00Z</updated>
-  <link rel="alternate" href="https://imovina-funkcionera.online/funkcioner/5007854-vesna-jovanovic-milosevic" />
   <summary type="text">Датум није наведен. Извор: Imovina funkcionera.</summary>
  </entry>
 </feed>

@@ -3,12 +3,33 @@
  <id>https://vuk97.github.io/dosije/feeds/subjekt/vjt-belgrade.xml</id>
  <title>Досије: Више јавно тужилаштво у Београду</title>
  <subtitle>Субјект у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-27T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/subjekt/vjt-belgrade.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/subjekt/vjt-belgrade" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-belgrade/332c2c31</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Објављено је да је Виши суд у Београду директору РХМЗ-а одредио притвор до 30 дана због могућег утицаја на сведоке и понављања дела. Једна особа не…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-11-05. Извор: НС Репортер.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-belgrade/eda929ce</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Објављено је да су осумњичени саслушани и да нису износили одбрану. Тужилаштво је предложило притвор за све троје. Навело је опасност од бекства, у…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-11-04. Извор: Euronews Србија.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-belgrade/870c0429</id>
+  <title>Догађај у повезаном предмету: Директор РХМЗ-а: хапшење и притвор због сумње на прање новца: Полиција је по налогу Вишег јавног тужилаштва у Београду ухапсила директора РХМЗ-а Југослава Николића и још две особе због сумње на прање новца. Од…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/rhmz-director-criminal-procedure-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-11-03. Извор: 021.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/subjekt/vjt-belgrade/d36a4ef2</id>
   <title>Догађај у повезаном предмету: ЕПС: исплате за спорну индустријску пругу до Костолца Б: Према Инсајдеру, ТОК је затражио рок за дораду оптужнице.</title>

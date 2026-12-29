@@ -3,12 +3,26 @@
  <id>https://vuk97.github.io/dosije/feeds/osoba/marija-lukic.xml</id>
  <title>Досије: Марија Лукић</title>
  <subtitle>Особа у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
- <updated>2026-10-24T00:00:00Z</updated>
+ <updated>2026-12-28T00:00:00Z</updated>
  <link rel="self" href="https://vuk97.github.io/dosije/feeds/osoba/marija-lukic.xml" type="application/atom+xml" />
  <link rel="alternate" href="https://vuk97.github.io/dosije/#/osoba/marija-lukic" type="text/html" />
  <author>
   <name>Досије</name>
  </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marija-lukic/aaa27027</id>
+  <title>Догађај у повезаном предмету: Брус: првостепена пресуда Милутину Јеличићу: Јеличић је изашао из затвора у Ћуприји када му је истекла казна од три месеца, објавио је N1.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/brus-jelicic-lukic-proceeding?dogadjaj=2" />
+  <summary type="text">Датум: 2021-04-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/osoba/marija-lukic/3b69fe1f</id>
+  <title>Догађај у повезаном предмету: Брус: првостепена пресуда Милутину Јеличићу: Јеличићу је потврђена казна од три месеца затвора, објавио је Курир. Данас је у јануару 2021. навео да је осуда правноснажна. Чланци не кажу који суд је о томе…</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/brus-jelicic-lukic-proceeding?dogadjaj=1" />
+  <summary type="text">Датум: 2020-11-03. Извор: Курир.</summary>
+ </entry>
  <entry>
   <id>tag:vuk97.github.io,2026:dosije/osoba/marija-lukic/f78dae6c</id>
   <title>Нов извор: Milutin Jeličić Jutka osuđen na tri meseca zatvora, Marija Lukić: Zadovoljna sam</title>

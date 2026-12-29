@@ -57,6 +57,8 @@
 {"akter":"aleksandar-cupic","predmet":"baric-prva-iskra-eksplozije-2026","uloga":"Председник Народне скупштине; сазвао седницу Савета за националну безбедност 19. децембра"}
 {"akter":"vjt-beograd","predmet":"basta-beogradske-elektrane-donations-2026","uloga":"Води поступак и предложило је притвор."}
 {"akter":"higher-court-belgrade","predmet":"basta-beogradske-elektrane-donations-2026","uloga":"Укинуо притвор уз јемство."}
+{"akter":"grad-beograd","predmet":"belgrade-agricultural-subsidy-calls-annulment-2026","uloga":"Град који је објавио, па поништио јавне позиве."}
+{"akter":"aleksandar-sapic","predmet":"belgrade-agricultural-subsidy-calls-annulment-2026","uloga":"Градоначелник; према N1, поништио је позиве закључцима од 28. октобра."}
 {"akter":"vinci-airports","predmet":"belgrade-airport-concession-disclosure","uloga":"Концесионар за управљање и развој аеродромске инфраструктуре."}
 {"akter":"vlada","predmet":"belgrade-airport-concession-disclosure","uloga":"Јавни уговарач који је најављивао објављивање уговора."}
 {"akter":"infrastructure-railways-serbia","predmet":"belgrade-budapest-railway-chinese-financing","uloga":"Српска страна комерцијалног уговора"}
@@ -65,9 +67,11 @@
 {"akter":"mgsi","predmet":"belgrade-metro-direct-contracting","uloga":"Уговорни орган и финансијер према опису пројекта Министарства."}
 {"akter":"power-china","predmet":"belgrade-metro-direct-contracting","uloga":"Извођач грађевинских радова."}
 {"akter":"alstom","predmet":"belgrade-metro-direct-contracting","uloga":"Извођач транспортних система и набавке возова."}
+{"akter":"grad-beograd","predmet":"belgrade-public-pharmacies-debt-labor-concession-2025-2026","uloga":"Оснивач установе. Преузео је део дуга и покренуо питање концесије."}
 {"akter":"university-belgrade","predmet":"belgrade-university-financial-audit-and-rector-election","uloga":"Јавни универзитет чије је пословање било предмет ревизије и чији се ректор бирао"}
 {"akter":"dri","predmet":"belgrade-university-financial-audit-and-rector-election","uloga":"Ревизорска институција која је поднела пријаву"}
 {"akter":"ivanka-popovic","predmet":"belgrade-university-financial-audit-and-rector-election","uloga":"Тадашња ректорка и лице против кога је поднета пријава, без претпоставке кривице"}
+{"akter":"first-basic-prosecutor-belgrade","predmet":"belgrade-visegradska-clinic-evacuation-service-relocation-2026","uloga":"Формирало је предмет због пукотина."}
 {"akter":"serbia-property-directorate","predmet":"belgrade-waterfront-public-property","uloga":"Управљач имовином и закуподавац"}
 {"akter":"beograd-na-vodi","predmet":"belgrade-waterfront-public-property","uloga":"Прималац имовине на коришћење"}
 {"akter":"aleksandar-vucic","predmet":"belgrade-waterfront-public-property","uloga":"Функционер на отварању 2014. године"}
@@ -76,7 +80,7 @@
 {"akter":"veljko-belivuk","predmet":"belivuk-political-protection-allegations","uloga":"Извор спорних тврдњи у исказу; оптужени у одвојеном кривичном предмету"}
 {"akter":"bia","predmet":"bia-hybrid-threats-centre-surveillance-claims-2026","uloga":"Агенција у којој је, према тврдњама, радио центар; на питања није одговорила."}
 {"akter":"police-ministry","predmet":"bia-hybrid-threats-centre-surveillance-claims-2026","uloga":"Негирао је да су полицајци учествовали у описаним активностима."}
-{"akter":"milutin-jelicic","predmet":"brus-jelicic-lukic-proceeding","uloga":"Окривљени и бивши председник општине; првостепено осуђен"}
+{"akter":"milutin-jelicic","predmet":"brus-jelicic-lukic-proceeding","uloga":"Бивши председник општине; осуђен на три месеца затвора"}
 {"akter":"marija-lukic","predmet":"brus-jelicic-lukic-proceeding","uloga":"Подноситељка пријаве и оштећена"}
 {"akter":"opstina-brus","predmet":"brus-jelicic-lukic-proceeding","uloga":"Општина чији је председник био окривљени у време догађаја"}
 {"akter":"apex-solution-technology","predmet":"busplus-ticketing-contract","uloga":"Представник победничког конзорцијума."}
@@ -110,6 +114,10 @@
 {"akter":"koridori-srbije","predmet":"doljevac-crash","uloga":"предузеће чије је возило учествовало"}
 {"akter":"milan-jovetic","predmet":"drumska-mafija-toll-fraud","uloga":"Првооптужени; суд га је означио као организатора."}
 {"akter":"radenko-kecojevic","predmet":"drumska-mafija-toll-fraud","uloga":"Другоптужени и бивши запослени у предузећу „Путеви Србије“. "}
+{"akter":"eps","predmet":"eps-corporate-governance-transformation-2023-2026","uloga":"Државна енергетска компанија о чијем се управљању ради."}
+{"akter":"dusan-zivkovic-eps","predmet":"eps-corporate-governance-transformation-2023-2026","uloga":"Генерални директор. Према Агенцији, није доставио извештај о имовини."}
+{"akter":"dubravka-djedovic-handanovic","predmet":"eps-corporate-governance-transformation-2023-2026","uloga":"Министарка енергетике која је представила нови Надзорни одбор."}
+{"akter":"acas","predmet":"eps-corporate-governance-transformation-2023-2026","uloga":"Најавила је проверу због извештаја о имовини."}
 {"akter":"eps","predmet":"eps-kostolac-industrial-railway","uloga":"Јавно предузеће и наводно оштећена страна."}
 {"akter":"kostolac-thermal-plant","predmet":"eps-kostolac-industrial-railway","uloga":"Електрана до које је требало изградити спорну пругу."}
 {"akter":"vjt-belgrade","predmet":"eps-kostolac-industrial-railway","uloga":"Тужилаштво које је водило предмет."}
@@ -201,6 +209,9 @@
 {"akter":"republic-of-serbia","predmet":"kostolac-b-china-exim-loan","uloga":"Зајмопримац"}
 {"akter":"china-exim-bank","predmet":"kostolac-b-china-exim-loan","uloga":"Зајмодавац"}
 {"akter":"china-machinery-engineering-corporation","predmet":"kostolac-b-china-exim-loan","uloga":"Извођач радова у описаној уговорној документацији"}
+{"akter":"vjt-kraljevo","predmet":"kragujevac-municipal-militia-abuse-procedure-2026","uloga":"Његово одељење за сузбијање корупције води поступак."}
+{"akter":"serbia-zijin-copper","predmet":"krivelj-village-relocation-noise-oversight-2023-2026","uloga":"Компанија чији се рудник шири ка селу."}
+{"akter":"ministry-environment","predmet":"krivelj-village-relocation-noise-oversight-2023-2026","uloga":"Према удружењу CORE, наложило је ванредно мерење буке."}
 {"akter":"bratislav-gasic","predmet":"krusevac-gasic-family-contracts","uloga":"Градоначелник који је потписао уговоре; Агенција утврдила сукоб интереса, а он оспорио повреду "}
 {"akter":"krusevac-city","predmet":"krusevac-gasic-family-contracts","uloga":"Јединица локалне самоуправе која је исплатила уговорена средства"}
 {"akter":"add-production","predmet":"krusevac-gasic-family-contracts","uloga":"Уговорна страна у власништву супруге функционера"}
@@ -261,6 +272,9 @@
 {"akter":"national-savings-bank","predmet":"national-savings-zop","uloga":"Банка која је добила послове и користила простор ЗОП-а"}
 {"akter":"mladjan-dinkic","predmet":"national-savings-zop","uloga":"Тадашњи гувернер и лице против кога је истрага обустављена"}
 {"akter":"tok","predmet":"national-savings-zop","uloga":"Тужилаштво за организовани криминал које је спровело и обуставило истрагу"}
+{"akter":"vjt-nis","predmet":"nis-former-mayor-sotirovski-office-abuse-trial-2025-2026","uloga":"Тужилаштво које води предмет."}
+{"akter":"dubravka-djedovic-handanovic","predmet":"nis-mol-operating-negotiation-transfer-licenses-2026","uloga":"Министарка енергетике у техничком мандату која је објављивала дозволе."}
+{"akter":"vjt-nis","predmet":"nis-tv-ini-media-public-funding-oversight-2025-2026","uloga":"Тужилаштво које проверава наводе из кривичне пријаве."}
 {"akter":"company-novi-pazar-put-doo","predmet":"novi-pazar-bypass-procurement-2021","uloga":"Једини понуђач и извођач."}
 {"akter":"putevi-srbije","predmet":"novi-pazar-bypass-procurement-2021","uloga":"Наручилац; образложење је цене назвало тржишним."}
 {"akter":"company-novi-pazar-put-doo","predmet":"novi-pazar-local-road-brush-cutting-2024","uloga":"Изабрани понуђач са најнижом понудом."}
@@ -286,6 +300,7 @@
 {"akter":"special-prosecutor-high-tech","predmet":"online-threat-pera-jovovic","uloga":"Тужилаштво које је прикупљало обавештења"}
 {"akter":"aleksandar-jovicic","predmet":"palilula-jovicic-illegal-building-case","uloga":"Окривљени и бивши председник општине; негирао је оптужне наводе"}
 {"akter":"opstina-palilula-beograd","predmet":"palilula-jovicic-illegal-building-case","uloga":"Локална управа чији су запослени поменути у оптужници"}
+{"akter":"radoica-milosavljevic","predmet":"pancevo-rtv-media-funding-rem-oversight-2017-2019","uloga":"Власник телевизије од 2015, према Раскрикавању."}
 {"akter":"nikola-petrovic-energy","predmet":"petrovic-hydro-state-electricity-purchases","uloga":"Један од власника електрана које су примале исплате"}
 {"akter":"eps","predmet":"petrovic-hydro-state-electricity-purchases","uloga":"Купац електричне енергије"}
 {"akter":"nikola-petrovic-energy","predmet":"petrovic-post-ems-hydro-approval","uloga":"Каснији власник енергетске фирме"}
@@ -336,8 +351,12 @@
 {"akter":"aleksandar-vucic","predmet":"republika-srpska-support-vucic-election-2026","uloga":"Политички лидер у Србији, коме је Додик јавно дао подршку."}
 {"akter":"policija-republike-srpske","predmet":"republika-srpska-support-vucic-election-2026","uloga":"Полиција која је забранила планирани скуп у Бањој Луци, наводећи безбедносне разлоге."}
 {"akter":"students-list-students-win","predmet":"republika-srpska-support-vucic-election-2026","uloga":"Изборна листа у Србији коју је забрањени скуп подржавао, супарник СНС-а."}
+{"akter":"vjt-belgrade","predmet":"rhmz-director-criminal-procedure-2026","uloga":"Тужилаштво које води предмет и које је предложило притвор."}
+{"akter":"higher-court-belgrade","predmet":"rhmz-director-criminal-procedure-2026","uloga":"Суд који је одлучивао о притвору."}
 {"akter":"koridori-srbije","predmet":"roads-opened-before-completion-and-use-permit","uloga":"Инвеститор деонице Лајковац–Иверак и јавни субјект чији је инжењер вршио контролу."}
 {"akter":"mgsi","predmet":"roads-opened-before-completion-and-use-permit","uloga":"Ресорно министарство чија грађевинска инспекција није одговорила на питања Инсајдера."}
+{"akter":"mgsi","predmet":"ruma-sabac-loznica-road-contract-transparency-2019-2024","uloga":"Министарство које је објавило датум и цену уговора."}
+{"akter":"tomislav-momirovic","predmet":"ruma-sabac-loznica-road-contract-transparency-2019-2024","uloga":"Министар у време почетка радова на делу Шабац–Лозница 2022. Није био министар кад је уговор закључен 2019."}
 {"akter":"acas","predmet":"sapic-trieste-villa-asset-report","uloga":"Спровела ванредну проверу и поднела кривичну пријаву."}
 {"akter":"vjt-beograd","predmet":"sapic-trieste-villa-asset-report","uloga":"Примило пријаву и предмет проследило Трећем основном јавном тужилаштву."}
 {"akter":"higher-court-belgrade","predmet":"sapic-trieste-villa-asset-report","uloga":"Првостепено одбио Шапићеву тужбу против БИРН-а."}
@@ -448,6 +467,7 @@
 {"akter":"vladica-gavrilovic","predmet":"tri-plus-local-funding","uloga":"Један од оснивача и вођа удружења; нема налаза о личној кривичној одговорности"}
 {"akter":"republic-of-serbia","predmet":"uae-billion-dollar-serbia-loan","uloga":"Прималац кредита"}
 {"akter":"abu-dhabi-finance-department","predmet":"uae-billion-dollar-serbia-loan","uloga":"Страна зајмодавца из УАЕ"}
+{"akter":"ministry-environment","predmet":"uzice-duboko-regional-landfill-management-closure-2024","uloga":"Његова инспекција затворила је депонију и одбила захтев удружења."}
 {"akter":"dd-energy","predmet":"veliko-gradiste-biomass-land-lease","uloga":"Једини понуђач и закупац земљишта."}
 {"akter":"ministry-agriculture-environment","predmet":"veliko-gradiste-biomass-land-lease","uloga":"Закуподавац и орган који је накнадно раскинуо уговор."}
 {"akter":"veliko-gradiste-municipality","predmet":"veliko-gradiste-biomass-land-lease","uloga":"Локална самоуправа која је расписала конкурс."}
@@ -466,6 +486,7 @@
 {"akter":"beo-cista-energija","predmet":"vinca-waste-plant-environmental-review","uloga":"Компанија повезана са финансирањем постројења по уговору о партнерству."}
 {"akter":"vjt-beograd","predmet":"vjt-beograd-supreme-prosecutor-commission-2026","uloga":"Тужилаштво над којим је вршен надзор; оспорило је извештај."}
 {"akter":"tok","predmet":"vjt-beograd-supreme-prosecutor-commission-2026","uloga":"Формирало предмет по извештају."}
+{"akter":"ministarstvo-finansija","predmet":"vranje-dinic-gimnazija-legacy-land-transfer-2025-2026","uloga":"Министарство које одлучује по жалби гимназије."}
 {"akter":"predrag-mali","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Улога приписана сведоком."}
 {"akter":"guan-nan-doo-belgrade","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Једини понуђач."}
 {"akter":"vrsacki-vinogradi","predmet":"vrsacki-vinogradi-guan-nan-sale","uloga":"Продавац имовине."}
@@ -492,6 +513,10 @@
 {"akter":"vjt-nis","predmet":"zijin-mining-procurement-bribery","uloga":"Тужилаштво чије је посебно одељење наложило хапшења."}
 {"akter":"zijin-mining","predmet":"zijin-rtb-bor-control-investment","uloga":"Стицалац 63 одсто удела"}
 {"akter":"rtb-bor","predmet":"zijin-rtb-bor-control-investment","uloga":"Предмет улагања и промене контроле"}
+{"akter":"vjt-nis","predmet":"zitoradja-municipal-property-exchange-procedure-2025-2026","uloga":"Тужилаштво које води предмет."}
+{"akter":"reri","predmet":"zrenjanin-drinking-water-treatment-oversight-2004-2026","uloga":"Оспорава укидање забране пред Управним судом."}
 {"akter":"goran-knezevic","predmet":"zrenjanin-land-case","uloga":"Председник општине у време дела."}
 {"akter":"ivan-devic","predmet":"zrenjanin-land-case","uloga":"Помоћник градоначелника за привреду."}
 {"akter":"nikola-halas","predmet":"zrenjanin-land-case","uloga":"Начелник урбанизма; осуда укинута."}
+{"akter":"tomislav-momirovic","predmet":"zrenjanin-linglong-permits-environmental-oversight-2020-2026","uloga":"Министар грађевинарства у време надзора 2021."}
+{"akter":"reri","predmet":"zrenjanin-linglong-permits-environmental-oversight-2020-2026","uloga":"Организација која је оспорила прву дозволу."}

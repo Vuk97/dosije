@@ -43,6 +43,45 @@
     let state = C.empty(), linkNotes = {}, rows = [], byKey = new Map(), index = null, data = null, dossier = null, turn = 0, written = '';
 
     const say = text => { const s = el('sk-status'); if (s) s.textContent = text; };
+    const indexError = 'Подаци нису могли да се учитају. Проверите везу и поново отворите страницу.';
+    let indexFlight = null, searchTurn = 0;
+    // The blank reader has no catalogue dependency. Every real intent shares the
+    // exact same full directory and existing shard loader; no partial results.
+    const wantsSearch = q => C.fold(q).split(' ').filter(Boolean).join('').length >= 2;
+    function ensureIndex() {
+      if (data) return Promise.resolve(true);
+      if (indexFlight) return indexFlight;
+      indexFlight = (async () => {
+        try {
+          const r = await win.fetch(`${DIR}indeks.json`, { cache: 'no-cache' });
+          if (!r.ok) throw new Error(String(r.status));
+          const value = await r.json();
+          if (value?.v !== 1 || typeof value.izdanje !== 'string' || !value.izdanje.trim() || typeof value.datum !== 'string' || !value.datum.trim() ||
+              !Array.isArray(value.akteri) || !Array.isArray(value.predmeti)) throw new Error('index');
+          // Match the existing typed address/shard identity contract. Validate the
+          // complete directory before exposing it: no skipped or collapsed rows.
+          const routeId = id => typeof id === 'string' && /^[a-z0-9][a-z0-9-]{0,120}$/.test(id) && !id.startsWith('registry-');
+          const meaningful = text => typeof text === 'string' && !!text.trim();
+          const cases = new Set(), actors = new Set();
+          for (const row of value.predmeti) {
+            if (!Array.isArray(row) || row.length !== 3 || !routeId(row[0]) || cases.has(row[0]) ||
+                !meaningful(row[1]) || typeof row[2] !== 'string') throw new Error('index case identity');
+            cases.add(row[0]);
+          }
+          for (const row of value.akteri) {
+            if (!Array.isArray(row) || ![4, 5].includes(row.length) || !routeId(row[0]) || actors.has(row[0]) ||
+                !meaningful(row[1]) || !meaningful(row[2]) || typeof row[3] !== 'string' ||
+                (row.length === 5 && (!Array.isArray(row[4]) || row[4].some(a => typeof a !== 'string')))) throw new Error('index actor identity');
+            actors.add(row[0]);
+          }
+          const nextRows = C.searchable(value), nextByKey = new Map(nextRows.map(r => [r.k + r.id, r]));
+          const nextData = loader((...x) => win.fetch(...x), value.izdanje);
+          index = value; rows = nextRows; byKey = nextByKey; data = nextData;
+          return true;
+        } catch { return false; }
+      })().finally(() => { indexFlight = null; });
+      return indexFlight;
+    }
     const key = () => state.s.map(x => `${x.k}.${x.id}`).sort().join(',');
     const save = () => { try { store.setItem(STORE, JSON.stringify(mine)); return true; } catch { return false; } };
     function loadMine() {
@@ -73,6 +112,15 @@
     function drawHits() {
       const q = el('sk-q').value, found = index ? C.search(rows, q) : [];
       el('sk-hits').innerHTML = found.map(hit).join('') || (C.fold(q).length > 1 ? '<li class="sk-muted">Нема уређеног профила ни предмета за тај упит. Службена лица која постоје само у регистру овде се не могу изабрати.</li>' : '');
+    }
+    async function requestHits() {
+      const me = ++searchTurn, q = el('sk-q').value;
+      if (index || !wantsSearch(q)) { drawHits(); return; }
+      el('sk-hits').innerHTML = '<li class="sk-muted" role="status">Учитавање списка…</li>';
+      const ok = await ensureIndex();
+      if (me !== searchTurn || el('sk-q').value !== q) return;
+      if (ok) drawHits();
+      else el('sk-hits').innerHTML = '<li class="sk-muted" role="status">' + esc(indexError) + '</li>';
     }
     function drawShare() {
       const inLink = el('sk-notes').checked, own = shareState(), code = C.encode(own, { notes: inLink });
@@ -112,9 +160,15 @@
     }
     async function update(focus) {
       const me = ++turn;
+      if (state.s.length && !data) {
+        say('Учитавање списка…');
+        const ok = await ensureIndex();
+        if (me !== turn) return;
+        if (!ok) { say(indexError); return; }
+      }
       writeAddress();
       drawChips();
-      if (C.needed(state, data.shards).length) { say('Учитавање записа…'); await data.ensure(state); }
+      if (data && C.needed(state, data.shards).length) { say('Учитавање записа…'); await data.ensure(state); }
       await win.DOSIJE_TISINA?.ready?.();
       if (me === turn) draw(focus);
     }
@@ -169,7 +223,13 @@
         state.pr = true; await update('#sk-izabrani');
         say(`Додато учесника: ${r.added}. Приказани су догађаји само из изабраних предмета; то можете да промените у филтеру.${r.left ? ` Није додато: ${r.left}, јер досије прима највише ${C.MAX}.` : ''}`);
       }
-      else if (what === 'radni-sto') importDesk();
+      else if (what === 'radni-sto') {
+        if (!data) {
+          el('sk-uvoz').textContent = 'Учитавање списка…';
+          if (!await ensureIndex()) { el('sk-uvoz').textContent = indexError; return; }
+        }
+        importDesk();
+      }
       else if (what === 'uvezi-sve') { const r = add(el('sk-uvoz').known || []); await update('#sk-izabrani'); after(r); }
       else if (what === 'poslednji') { state = { ...C.decode(mine.last), notes: {} }; await update('#sk-naslov'); }
       else if (what === 'skr') {
@@ -186,7 +246,7 @@
     }
     function onClick(e) {
       const t = e.target?.closest?.('[data-act]');
-      if (!t || !data) return undefined;
+      if (!t || (!data && !['radni-sto', 'poslednji'].includes(t.dataset.act))) return undefined;
       if (e.preventDefault && t.dataset.act === 'izvor') e.preventDefault();
       return act(t);
     }
@@ -227,15 +287,7 @@
 
     async function start() {
       loadMine();
-      try {
-        const r = await win.fetch(`${DIR}indeks.json`, { cache: 'no-cache' });
-        if (!r.ok) throw new Error(String(r.status));
-        index = await r.json();
-      } catch { say('Подаци нису могли да се учитају. Проверите везу и поново отворите страницу.'); return; }
-      rows = C.searchable(index);
-      byKey = new Map(rows.map(r => [r.k + r.id, r]));
-      data = loader((...x) => win.fetch(...x), index.izdanje);
-      el('sk-q').addEventListener('input', drawHits);
+      el('sk-q').addEventListener('input', requestHits);
       el('sklopi').addEventListener('click', onClick);
       el('sklopi').addEventListener('change', onChange);
       el('sk-filter').addEventListener('submit', onFilter);
@@ -244,8 +296,9 @@
       win.addEventListener('hashchange', fromAddress);
       win.addEventListener('beforeprint', printable);
       win.addEventListener('afterprint', () => { el('sk-print').innerHTML = ''; });
-      if (el('sk-q').value) drawHits();
-      await fromAddress();
+      const address = fromAddress();
+      if (el('sk-q').value) await Promise.all([address, requestHits()]);
+      else await address;
     }
     return { ready: start(), onClick, onChange, onFilter, get dossier() { return dossier; }, get state() { return state; } };
   }

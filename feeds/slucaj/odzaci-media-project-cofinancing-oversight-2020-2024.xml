@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024.xml</id>
+ <title>Досије: Оџаци: спорни општински новац за сценографију</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-28T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024/665676f1</id>
+  <title>Нов догађај у предмету: УНС је објавио да је новинар почетком године дао изјаву полицији и да му исход није саопштен. Полиција у Сомбору није одговорила УНС-у.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=2" />
+  <summary type="text">Датум: 2024-06-28. Извор: УНС.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024/e122085a</id>
+  <title>Нов догађај у предмету: Посебно одељење Вишег јавног тужилаштва у Новом Саду обавестило је новинара да је формирало предмет због његових навода о медијским конкурсима.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=1" />
+  <summary type="text">Датум: 2022-11-16. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024/f2711159</id>
+  <title>Нов догађај у предмету: Новинар Бранко Жујовић објавио је да је фирма Daisy Production 230.000 динара од општинског новца платила фирми V Production за идејно решење сценографије.</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024?dogadjaj=0" />
+  <summary type="text">Датум: 2022-08-10. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024/50b623ac</id>
+  <title>Стање предмета: Новинар је дао изјаву полицији, а исход му није саопштен, објављено 28. јуна 2024. Каснији корак није нађен.</title>
+  <updated>2024-06-28T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/odzaci-media-project-cofinancing-oversight-2020-2024" />
+  <summary type="text">Датум: 2024-06-28.</summary>
+ </entry>
+</feed>

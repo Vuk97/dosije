@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026.xml</id>
+ <title>Досије: Ниш ТВ: милиони из градског буџета и провера у тужилаштву</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/60f81b9e</id>
+  <title>Нов догађај у предмету: Објављено је да је Више јавно тужилаштво у Нишу формирало предмет по кривичној пријави због доделе градског новца. Јужне вести пишу да је фирма на градским кон…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-06. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/af59061b</id>
+  <title>Нов догађај у предмету: Јужне вести су објавиле пет уговора INI Media из 2025: један са Дирекцијом за изградњу Ниша, два са ЈКП Медиана и два са Туристичком организацијом Ниша. Укупна…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-04-13. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/924bb9c5</id>
+  <title>Нов догађај у предмету: Град Ниш је објавио резултате медијског конкурса. INI Media је добила 11.900.000 динара, највише од свих на том конкурсу. Са ранијом доделом то је 15.928.400 д…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2025-12-15. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/02bbf717</id>
+  <title>Нов догађај у предмету: Пет медијских удружења питало је град по ком закону и критеријуму је дао новац издавачу Ниш ТВ-а. Навела су да је та телевизија почела са радом тек у мају 2025.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2025-11-05. Извор: Цензоловка.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/16051e11</id>
+  <title>Нов догађај у предмету: Објављено је решење Градске управе Ниша да INI Media добије 4.028.400 динара за пројекат о екологији.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2025-11-03. Извор: Јужне вести.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026/fa949629</id>
+  <title>Стање предмета: Више јавно тужилаштво у Нишу формирало је предмет по кривичној пријави и проверава наводе, објављено је 6. новембра 2026. Исход није нађен.</title>
+  <updated>2026-11-06T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/nis-tv-ini-media-public-funding-oversight-2025-2026" />
+  <summary type="text">Датум: 2026-11-06.</summary>
+ </entry>
+</feed>

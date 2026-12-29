@@ -1562,7 +1562,7 @@
       const chosen=[...party.map(t=>t.relation),...selected];const unique=[...new Map(chosen.map(r=>[r.id,r])).values()];
       const visible=unique.length?unique:related.get(e.id).slice(0,4);
       const sourceSelection=profileSourceSelection(e);
-      return {id:e.id,name:e.name,href:entityRoute(e),type:e.type,typeLabel:kindName(e.type),role:e.role==='народни посланик у актуелном сазиву'?'Народни посланик према извору; период није наведен':e.role,
+      return {id:e.id,name:e.name,href:entityRoute(e),type:e.type,typeLabel:kindName(e.type),role:typeof e.sourceEntityId==='string'&&(e.id==='mp-'+e.sourceEntityId||(['dragan-djilas:700','milos-jovanovic:585','marinika-tepic:848'].includes(e.id+':'+e.sourceEntityId)&&Array.isArray(e.sourceIds)&&e.sourceIds.includes('s-224fbc00e')))&&e.role==='народни посланик у 14. сазиву'?'Народни посланик у 14. сазиву према извору; тренутни статус није потврђен':e.role==='народни посланик у актуелном сазиву'?'Народни посланик према извору; период није наведен':e.role,
       image:e.image||e.logo,roles:(e.roleCategories||[]).map(id=>categories.get(id)).filter(Boolean),incomeRoles:e.registrySummary?.incomeRoles,
       relationCount:related.get(e.id).length,caseCount:caseCounts.get(e.id)||0,sourceCount:sourceSelection.ids.length,sourceCountUnresolved:!!sourceSelection.notice,
       relations:visible.slice(0,4).map(r=>`${E.get(r.from)?.name||'Непознат субјект'} → ${E.get(r.to)?.name||'Непознат субјект'}: ${r.label||'однос без описа'} · ${r.period||'период није наведен'} · ${r.claimClass==='HYPOTHESIS'?'хипотеза за проверу':r.claimClass==='INFERENCE'?'закључак за проверу':r.claimClass==='DISPUTED'?'оспорено':r.kind==='attributed'||r.claimClass==='ALLEGATION'?'приписани навод':'према извору'}`),
@@ -1969,10 +1969,17 @@
     if(e.type==='person'){
       const {ids:sources,notice:sourceIdentityNotice}=profileSourceSelection(e);
       // This exact imported Assembly label described the source snapshot, not current tenure.
-      const assemblySnapshot=e.id==='mp-'+e.sourceEntityId && e.role==='народни посланик у актуелном сазиву';
-      const profileRole=assemblySnapshot?'Народни посланик према извору; тренутни статус није потврђен':e.role;
-      const profileBio=assemblySnapshot&&e.bio==='Народни посланик у актуелном сазиву.'
-        ?'Извор бележи посланички статус у тренутку објаве. Овај запис не потврђује тренутни статус.':e.bio;
+      const assemblyIdentity=typeof e.sourceEntityId==='string' && (e.id==='mp-'+e.sourceEntityId ||
+        (['dragan-djilas:700','milos-jovanovic:585','marinika-tepic:848'].includes(e.id+':'+e.sourceEntityId) &&
+          Array.isArray(e.sourceIds) && e.sourceIds.includes('s-224fbc00e')));
+      const assembly14th=assemblyIdentity && e.role==='народни посланик у 14. сазиву';
+      const assemblySnapshot=assemblyIdentity && e.role==='народни посланик у актуелном сазиву';
+      const profileRole=assembly14th?'Народни посланик у 14. сазиву према извору; тренутни статус није потврђен'
+        :assemblySnapshot?'Народни посланик према извору; тренутни статус није потврђен':e.role;
+      const profileBio=(assembly14th||assemblySnapshot)&&e.bio==='Народни посланик у актуелном сазиву.'
+        ?'Извор бележи посланички статус у тренутку објаве. Овај запис не потврђује тренутни статус.'
+        :(assembly14th||assemblySnapshot)&&e.bio==='Народни посланик у 14. сазиву.'
+        ?'Извор бележи посланички статус у 14. сазиву. Овај запис не потврђује тренутни статус.':e.bio;
       const credit=D.credits.find(c=>c.id===e.creditId);
       const registry=e.registryRecord;
       const summary=e.registrySummary;

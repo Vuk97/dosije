@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sr-Cyrl">
+ <id>https://vuk97.github.io/dosije/feeds/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026.xml</id>
+ <title>Досије: Београд: град поништио субвенције после ранг-листе за пољопривреднике</title>
+ <subtitle>Предмет у Досијеу: нове промене у јавним подацима издања (догађаји, извори, функције и наслови из архиве).</subtitle>
+ <updated>2026-12-27T00:00:00Z</updated>
+ <link rel="self" href="https://vuk97.github.io/dosije/feeds/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026.xml" type="application/atom+xml" />
+ <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026" type="text/html" />
+ <author>
+  <name>Досије</name>
+ </author>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/929fe994</id>
+  <title>Нов догађај у предмету: Председник Скупштине града Никола Никодијевић рекао је да ће бити плаћено свима који су на конкурсу добили новац и купили машину и тражио још једну проверу. Ск…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=5" />
+  <summary type="text">Датум: 2026-11-23. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/ceaea95f</id>
+  <title>Нов догађај у предмету: Народни покрет Србије тражио је да сваки пријављени добије писмено обавештење са разлозима и правним основом поништавања.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=4" />
+  <summary type="text">Датум: 2026-11-04. Извор: N1.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/f5cb351b</id>
+  <title>Нов догађај у предмету: Закључцима од овог дана поништено је свих пет јавних позива. Град је то објавио 29. октобра. Према Куриру, разлози нису наведени, а новац се враћа у градски бу…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=3" />
+  <summary type="text">Датум: 2026-10-28. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/57329ec2</id>
+  <title>Нов догађај у предмету: Biznis.rs је објавио да су пољопривредници купили машине, а затим добили обавештење да ове године новца неће бити. Градска управа није одговорила где је новац.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=2" />
+  <summary type="text">Датум: 2026-10-27. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/701e576e</id>
+  <title>Нов догађај у предмету: Секретаријат за пољопривреду објавио је коначну ранг-листу за субвенције.</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=1" />
+  <summary type="text">Датум: 2026-10-16. Извор: Biznis.rs.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/10ece1ff</id>
+  <title>Нов догађај у предмету: Град Београд је објавио пет јавних позива за помоћ пољопривредницима у 2026: за тракторе, прикључне машине, сточарство, пчеларство и гајење воћа, поврћа и рата…</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026?dogadjaj=0" />
+  <summary type="text">Датум: 2026-07-01. Извор: Курир.</summary>
+ </entry>
+ <entry>
+  <id>tag:vuk97.github.io,2026:dosije/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026/5d97dde2</id>
+  <title>Стање предмета: Позиви су поништени 28. октобра 2026. Председник Скупштине града је 23. новембра најавио још једну проверу. Исход није нађен.</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <link rel="alternate" href="https://vuk97.github.io/dosije/#/slucaj/belgrade-agricultural-subsidy-calls-annulment-2026" />
+  <summary type="text">Датум: 2026-11-23.</summary>
+ </entry>
+</feed>
